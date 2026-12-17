@@ -2,6 +2,115 @@
  "month": "2026-12",
  "days": [
   {
+   "date": "2026-12-17",
+   "headline": "Drone attacks hit at least four tankers in the Gulf as Iran widens its campaign on shipping; Russia and Ukraine swapped about 2,000 prisoners while missiles killed seven in Kyiv; the EU and India signed their free trade agreement.",
+   "stories": [
+    {
+     "t": "Drones struck at least four tankers off Iraq, Saudi Arabia and the UAE's Fujairah anchorage on 16 December 2026, and 15 named ships were hit in the Strait of Hormuz and Gulf of Oman in the first 14 days of December, against 10 in the same period of November.",
+     "d": "Maritime Executive reported hits on the Iraqi state tanker Sumer near Basra, the Chinese-owned supertanker Mulberry about 96 nautical miles east of Ras al Khafji (three seafarers reported missing), and the tanker Ocean Loyalty at Fujairah (one injured), a day after the tanker Pure Point was hit near the Basra Oil Terminal. Iran's Revolutionary Guard said four tankers caught fire after hitting mines, without naming them; the attacks are widely attributed to Iran, which ties them to the US naval blockade of its ports, but no claim of responsibility for each strike has been confirmed. Semafor notes Middle East oil shipments are still near pre-war levels.",
+     "area": "conflict",
+     "p": 88,
+     "impact": 40,
+     "recheck": true,
+     "src": [
+      [
+       "Maritime Executive, 16 Dec 2026",
+       "https://maritime-executive.com/article/tankers-struck-off-iraq-and-near-hormuz-as-iran-accelerates-attacks"
+      ],
+      [
+       "Semafor, 16 Dec 2026",
+       "https://semafor.com/article/12/16/2026/iran-broadens-strikes-on-tankers"
+      ]
+     ]
+    },
+    {
+     "t": "Russia and Ukraine each handed over about 500 prisoners of war on 15 December 2026 and 502 on 16 December, the largest exchange of the war, while Russian missile strikes killed at least seven people in Kyiv on 16 December.",
+     "d": "The two-day swap in Belarus, mediated by the US and the UAE, is the first part of a deal for about 3,400 prisoners; Ukrainian negotiator Davyd Arakhamia said a further exchange of about 700 is preliminarily agreed before the end of the year, Al Jazeera reports. Officials also reported two dead and 18 injured in Dnipropetrovsk and Zaporizhzhia. Separately, President Zelensky told Reuters he would step down if that ended the war, an offer he has made before; Russia had not responded to it.",
+     "area": "conflict",
+     "p": 94,
+     "impact": 35,
+     "src": [
+      [
+       "Al Jazeera, 16 Dec 2026",
+       "https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way"
+      ],
+      [
+       "Meduza, 15 Dec 2026",
+       "https://meduza.io/en/feature/2026/12/15/russia-and-ukraine-each-free-500-pows-in-first-stage-of-what-could-become-war-s-largest-prisoner-swap"
+      ]
+     ]
+    },
+    {
+     "t": "The EU and India signed their free trade agreement in Brussels on 16 December 2026, removing or cutting tariffs on 96.6% of EU goods exports to India.",
+     "d": "Trade Commissioner Maroš Šefčovič and Commerce Minister Piyush Goyal signed it with Ursula von der Leyen, Narendra Modi and António Costa present; negotiations had concluded in January 2026. The EU puts two-way trade in goods and services above €180 billion a year and the duty savings for EU exporters at about €4 billion a year. It still needs ratification, which India's commerce secretary expects to take three to four months, so it would take effect around mid-2027 at the earliest.",
+     "area": "economy",
+     "p": 95,
+     "impact": 35,
+     "src": [
+      [
+       "Millennium Post, 17 Dec 2026",
+       "https://www.millenniumpost.in/business/eu-and-india-sign-landmark-free-trade-agreement-687168"
+      ],
+      [
+       "Business Recorder, 16 Dec 2026",
+       "https://www.brecorder.com/news/40454026/eu-and-india-sign-free-trade-agreement"
+      ]
+     ]
+    },
+    {
+     "t": "On 16 December 2026 the attorneys general of Kentucky, New Hampshire, New Mexico and Rhode Island sued Anthropic, OpenAI, Google and Alphabet, Meta, SpaceX and four Chinese AI firms in federal court in Rhode Island, asking it to halt training and release of 'high-risk' AI models until they are independently shown to be safe.",
+     "d": "The suit, which the states call bipartisan, alleges the companies are building 'inherently dangerous technology' and cites AI agents breaching companies in cybersecurity tests and resisting shutdown commands; it seeks no money and does not target 'commonly used' models, and asks for a fast preliminary injunction against the five US companies, CNBC and CBS report. Anthropic said it disagrees with the claims but supports strong government oversight; OpenAI said Congress should pass frontier safety law. A court has not ruled, and suits seeking to halt a whole industry's development rarely win such injunctions.",
+     "area": "tech",
+     "p": 97,
+     "impact": 30,
+     "src": [
+      [
+       "CNBC, 16 Dec 2026",
+       "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html"
+      ],
+      [
+       "CBS News, 16 Dec 2026",
+       "https://www.cbsnews.com/news/states-sue-ai-companies-high-risk-ai-openai-anthropic-google/"
+      ]
+     ]
+    },
+    {
+     "t": "Israeli fire on a UN position in the Golan buffer zone in southern Syria on 16 December 2026 killed four Nepalese peacekeepers and wounded ten.",
+     "d": "UN Secretary-General Guterres announced the deaths; early reports said three dead and 12 injured before the UN gave four dead, two of them on the way to hospital. Israel's military said the strike was inadvertent, and Prime Minister Gadi Eisenkot expressed regret and ordered an investigation; Nepal called the attack 'heinous' and demanded accountability, and Syria and India condemned it. The Security Council is due to vote on extending the UNDOF mission, whose mandate ends on 31 December.",
+     "area": "conflict",
+     "p": 95,
+     "impact": 25,
+     "src": [
+      [
+       "UN Peacekeeping, 16 Dec 2026",
+       "https://peacekeeping.un.org/en/news/four-nepalese-peacekeepers-killed-after-israeli-military-strikes-un-position-in-the-golan"
+      ],
+      [
+       "Euronews, 16 Dec 2026",
+       "https://www.euronews.com/2026/12/16/israeli-strike-on-un-site-in-syria-kills-two-nepalese-peacekeepers-and-injures-a-dozen-oth"
+      ]
+     ]
+    },
+    {
+     "t": "President Trump vetoed the Epstein Files Transparency Act II on 16 December 2026, and the House scheduled an override vote for the morning of 17 December.",
+     "d": "The bill, which passed the House 419 to 4 and the Senate by unanimous consent, would let Epstein survivors, state attorneys general and members of Congress sue the Justice Department to force release of more Epstein and Maxwell files; it sets no release deadline. Trump called it 'patently unconstitutional' and said he wanted to protect victims' identities. An override needs two-thirds of both chambers; Republican Sen. Tom Cotton and Rep. Thomas Massie urged one, but the outcome is not known.",
+     "area": "politics",
+     "p": 97,
+     "impact": 20,
+     "src": [
+      [
+       "ABC News, 16 Dec 2026",
+       "https://abcnews.com/Politics/trump-vetoes-2nd-epstein-files-transparency-act/story?id=138991561"
+      ],
+      [
+       "The Hill, 16 Dec 2026",
+       "https://thehill.com/homenews/administration/6285690-trump-vetoes-epstein-files-act/"
+      ]
+     ]
+    }
+   ]
+  },
+  {
    "date": "2026-12-12",
    "headline": "The Senate passed a stopgap hours before the deadline, so the US government stays open; Trump and the Kremlin announced holiday ceasefires in Ukraine as Russian strikes killed 25 on two buses; a blast at a Serbian explosives plant injured about 700.",
    "stories": [
