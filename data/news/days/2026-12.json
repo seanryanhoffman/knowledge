@@ -2,6 +2,98 @@
  "month": "2026-12",
  "days": [
   {
+   "date": "2026-12-18",
+   "headline": "Attacks hit at least eight tankers in a day, the most since the Iran war began; Congress overrode Trump's veto of the second Epstein files bill; the ECB raised rates while the Bank of England held; the Philippine Senate removed Vice President Sara Duterte.",
+   "stories": [
+    {
+     "t": "At least eight oil tankers were struck in the Gulf, the Strait of Hormuz, the Gulf of Oman and the Gulf of Aden in the 24 hours to early 17 December 2026, the most in a single day since the US-Israel war on Iran began.",
+     "d": "Al Jazeera, citing maritime security sources who spoke to Reuters, counts hits near Basra, at and off Fujairah, in the Strait of Hormuz and about 96 nautical miles off Saudi Arabia's Ras al-Khafji, and says the tanker Lilac sank off Djibouti, where seven crew remain missing; three sailors from the Mulberry are also missing. No one has claimed the attacks: Iran did not comment, Iraq called the drones near Basra 'unidentified', and Reuters reported the Houthis may have hit the Lilac. Iran's Revolutionary Guard said two tankers caught fire after hitting mines during a ship-to-ship transfer. The count overlaps with the attacks in yesterday's briefing.",
+     "area": "conflict",
+     "p": 85,
+     "impact": 40,
+     "recheck": true,
+     "src": [
+      [
+       "Al Jazeera, 17 Dec 2026",
+       "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war"
+      ],
+      [
+       "AP, 17 Dec 2026",
+       "https://apnews.com/article/djibouti-saudi-oil-tanker-lilac-sinking-gulf-of-aden-bab-el-mandeb-red-sea-c2cf5500fe2f465c4c482bcc134e4cfc"
+      ]
+     ]
+    },
+    {
+     "t": "On 17 December 2026 the US House voted 415 to 5 and the Senate 98 to 1 to override President Trump's veto of the Epstein Files Transparency Act II, so it became law.",
+     "d": "It is the first veto override of Trump's second term. The law lets Epstein survivors, members of Congress and state attorneys general sue the Justice Department to force release of withheld Epstein files. Attorney General Todd Blanche said the department will challenge it in court as unconstitutional, and Trump said he would 'VETO again and again' if it were resubmitted; no court has ruled.",
+     "area": "politics",
+     "p": 98,
+     "impact": 25,
+     "src": [
+      [
+       "CNBC, 17 Dec 2026",
+       "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html"
+      ],
+      [
+       "NPR, 17 Dec 2026",
+       "https://www.npr.org/2026/12/17/nx-s1-6070704/donald-trump-veto-jeffrey-epstein"
+      ]
+     ]
+    },
+    {
+     "t": "On 17 December 2026 the European Central Bank raised its deposit rate by 0.25 points to 2.75%, its third increase of 2026, while the Bank of England held Bank Rate at 4% by a 5 to 4 vote.",
+     "d": "ECB staff forecast euro-area inflation averaging 3.1% in 2026 and 2027 and reaching the 2% target only in 2029; November inflation was 3.7%, with energy prices up 17.9% on a year earlier, and the bank said the energy shock that began in March had proved more persistent. Markets had priced more than an 80% chance of a UK increase; the Bank of England, which calls it 'a close decision', now expects UK inflation (3.6% in November) to peak around 4% in mid-2027, lower than its earlier projection of about 5%. Both follow the Fed's increase on 9 December.",
+     "area": "economy",
+     "p": 93,
+     "impact": 30,
+     "src": [
+      [
+       "Bank of England, 17 Dec 2026",
+       "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate"
+      ],
+      [
+       "CNBC, 17 Dec 2026",
+       "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html"
+      ]
+     ]
+    },
+    {
+     "t": "On 17 December 2026 the Philippine Senate, sitting as an impeachment court, convicted Vice President Sara Duterte by 15 votes to 4 with one abstention, removing her from office and barring her from any public office.",
+     "d": "Fourteen votes, two-thirds of the 20 senators able to vote, were needed. The charge was culpable violation of the constitution and betrayal of public trust over at least ₱817 million (about $12.7 million) in unexplained wealth, undeclared assets and failure to divest businesses, GMA and the state news agency PNA report. She is the first Philippine vice president removed this way, and the disqualification blocks the run for president in 2028 she had announced. Whether she will challenge the verdict at the Supreme Court is not yet reported.",
+     "area": "politics",
+     "p": 96,
+     "impact": 25,
+     "src": [
+      [
+       "Philippine News Agency, 17 Dec 2026",
+       "https://www.pna.gov.ph/article/senate-court-convicts-vp-sara-bars-her-from-public-office"
+      ],
+      [
+       "GMA News, 17 Dec 2026",
+       "https://www.gmanetwork.com/news/topstories/nation/1012946/senate-reaches-14-votes-to-convict-sara-duterte/story/"
+      ]
+     ]
+    },
+    {
+     "t": "US Census Bureau estimates released on 17 December 2026 show net international migration of minus 28,344 people in the year to 1 July 2026, the first net loss since 1954, and population growth of 0.15%, the lowest on record.",
+     "d": "Net migration was +2.7 million in 2024 and +1.3 million in 2025, and in January the bureau had projected about +321,000 for 2026; the population grew by 507,881 to about 342.3 million, all from births exceeding deaths, and 17 states plus DC lost population. A bureau researcher attributed the change to immigration policies that slowed arrivals and increased deportations. These are estimates that will be revised, and this vintage counts removals more fully than older ones, so the comparison with 1954 is approximate.",
+     "area": "society",
+     "p": 88,
+     "impact": 30,
+     "src": [
+      [
+       "StockAnalysis (citing Census Bureau and AP), 17 Dec 2026",
+       "https://stockanalysis.com/news/us-net-international-migration-negative-2026/"
+      ],
+      [
+       "Latin Times, 17 Dec 2026",
+       "https://www.latintimes.com/us-first-negative-net-international-migration-census-602992"
+      ]
+     ]
+    }
+   ]
+  },
+  {
    "date": "2026-12-17",
    "headline": "Drone attacks hit at least four tankers in the Gulf as Iran widens its campaign on shipping; Russia and Ukraine swapped about 2,000 prisoners while missiles killed seven in Kyiv; the EU and India signed their free trade agreement.",
    "stories": [
