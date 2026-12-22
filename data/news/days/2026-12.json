@@ -2,6 +2,106 @@
  "month": "2026-12",
  "days": [
   {
+   "date": "2026-12-22",
+   "headline": "Congress sent Trump a bill barring the sale of advanced AI chips to companies in China, and Beijing threatened countermeasures; a US strike killed Iranians in Iraq and Iran said it fired missiles at a US-used base in Kuwait; a drone attack killed at least 43 in Sudan.",
+   "stories": [
+    {
+     "t": "On 21 December 2026 the US House passed the Export Controls Modernization Act by 331 to 0, a day after the Senate passed it unanimously, sending President Trump a bill that bars licences to sell the most advanced AI chips to companies in China.",
+     "d": "ABC News reports that the ban covers chips such as Nvidia's Blackwell, that older ones such as the H200 could be licensed after 15 days' notice to Congress, and that exported AI data-centre chips would have to be trackable. The bill also presses allies to match US limits on chipmaking equipment, which affects the Dutch firm ASML; the EU said it regrets this. China's Commerce Ministry warned on 22 December that it would act to protect its interests, without naming a measure. It is not law yet: the White House has not said whether Trump will sign.",
+     "area": "tech",
+     "p": 98,
+     "impact": 45,
+     "src": [
+      [
+       "ABC News, 21 Dec 2026",
+       "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252"
+      ],
+      [
+       "AP via KSAT, 22 Dec 2026",
+       "https://www.ksat.com/business/2026/12/22/china-warns-of-countermeasures-if-us-proceeds-with-ai-export-controls-passed-by-congress/"
+      ],
+      [
+       "CNBC, 22 Dec 2026",
+       "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html"
+      ]
+     ]
+    },
+    {
+     "t": "A US drone strike on a vehicle in Dhi Qar province, southern Iraq, on 21 December 2026 killed four people, three of them Iranians.",
+     "d": "Iran's consul general in Basra gave the toll, and unnamed US officials told ABC News and Axios that the US carried out the strike; US Central Command declined to comment, and Iraq's government condemned it as a violation of sovereignty. Hours later Iran's Revolutionary Guard said it had fired missiles at a US Patriot system at Ali Al Salem Air Base in Kuwait, giving as its reason a separate, failed US attack near Jask in Iran. Kuwait said it was intercepting missiles and drones, did not name the attacker and reported no casualties or damage. Neither a hit on the Patriot system nor the Jask attack is confirmed.",
+     "area": "conflict",
+     "p": 92,
+     "impact": 40,
+     "recheck": true,
+     "src": [
+      [
+       "The Defense Post, 22 Dec 2026",
+       "https://thedefensepost.com/2026/12/22/iran-us-patriot-kuwait/"
+      ],
+      [
+       "ABC News, 21 Dec 2026",
+       "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063"
+      ],
+      [
+       "The Independent via Yahoo News, 22 Dec 2026",
+       "https://uk.news.yahoo.com/iran-targets-kuwait-military-us-083509392.html"
+      ]
+     ]
+    },
+    {
+     "t": "A drone attack on a market and football pitch in Nyala, South Darfur, Sudan, on 19 December 2026 killed at least 43 people, including 10 children.",
+     "d": "Doctors Without Borders (MSF) gave the toll on 21 December from the hospital it supports in Nyala, and said more than 150 people were wounded; earlier counts were as low as 13. The market serves the Dereig camp for displaced people, and MSF says markets in the city have been struck at least four times since mid-October. The rights group Emergency Lawyers blamed the Sudanese army. A military source told Xinhua that the air force had targeted fighters and depots of the rival Rapid Support Forces, and denied hitting civilian sites.",
+     "area": "conflict",
+     "p": 93,
+     "impact": 35,
+     "src": [
+      [
+       "Radio Tamazuj, 21 Dec 2026",
+       "https://radiotamazuj.org/en/news/article/msf-reports-43-killed-in-nyala-drone-strike"
+      ],
+      [
+       "Xinhua, 20 Dec 2026",
+       "https://english.news.cn/20261220/361c3a5df744440b885d1912dad0aa33/c.html"
+      ]
+     ]
+    },
+    {
+     "t": "DR Congo had recorded 13,566 confirmed Ebola cases and 6,800 deaths by 18 December 2026, according to WHO.",
+     "d": "That is up from about 12,700 cases and 6,300 deaths reported on 9 December; CIDRAP cited 13,668 cases and 6,847 confirmed deaths on 21 December. Ending his third visit, WHO chief Tedros again asked for truces of at least six months in North Kivu, Ituri and Haut-Uélé, and WHO counts 138 attacks on health care since May. No vaccine is approved for this strain, Bundibugyo; first trial results are expected in early 2027. WHO says six in ten Ebola deaths happen outside treatment centres, while timely care can raise survival to as much as 80%.",
+     "area": "health",
+     "p": 95,
+     "impact": 50,
+     "src": [
+      [
+       "WHO, 20 Dec 2026",
+       "https://www.who.int/news/item/20-12-2026-who-chief-concludes-dr-congo-visit-with-urgent-appeal-for-peace-to-stop-ebola"
+      ],
+      [
+       "CIDRAP, 21 Dec 2026",
+       "https://www.cidrap.umn.edu/ebola/who-director-warns-huge-ebola-outbreak-won-t-stop-until-targeted-vaccine-available"
+      ]
+     ]
+    },
+    {
+     "t": "On 21 December 2026 the UN Security Council recommended Catherine Pollard of Guyana as caretaker Secretary-General from 1 January to 28 February 2027, having failed to agree on a successor to António Guterres.",
+     "d": "Eleven rounds of voting since July produced no candidate acceptable to all five permanent members, the Times of Israel reports; the last such failure was in 1961. Resolution 2846 says Pollard, a UN official since 1989, cannot be considered for the permanent post. The General Assembly still has to appoint her, which is expected before Guterres's term ends on 31 December; she would be the first woman to lead the UN. How far her powers would go in practice is not settled.",
+     "area": "politics",
+     "p": 99,
+     "impact": 25,
+     "src": [
+      [
+       "UN News, 21 Dec 2026",
+       "https://news.un.org/en/story/2026/12/1169042"
+      ],
+      [
+       "Times of Israel, 22 Dec 2026",
+       "https://www.timesofisrael.com/security-council-taps-senior-un-official-catherine-pollard-as-caretaker-secretary-general/"
+      ]
+     ]
+    }
+   ]
+  },
+  {
    "date": "2026-12-18",
    "headline": "Attacks hit at least eight tankers in a day, the most since the Iran war began; Congress overrode Trump's veto of the second Epstein files bill; the ECB raised rates while the Bank of England held; the Philippine Senate removed Vice President Sara Duterte.",
    "stories": [
