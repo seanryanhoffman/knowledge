@@ -2,6 +2,110 @@
  "month": "2026-12",
  "days": [
   {
+   "date": "2026-12-23",
+   "headline": "Russian strikes killed at least 14 people in Ukraine hours before a two-day Christmas truce is due to start; the CDC said a second type of mpox is now spreading inside the US; Trump would not say whether he will sign the AI chip export bill.",
+   "stories": [
+    {
+     "t": "Russian strikes on Ukraine from the evening of 22 December to the morning of 23 December 2026 killed at least 14 people, hours before a Christmas truce due to start at 00:01 Moscow time on 24 December.",
+     "d": "Ukrainian officials reported most of the deaths in Zaporizhzhia (9 to 11, depending on the report) and two in Kyiv; President Zelensky said Russia fired about 30 ballistic missiles. Russia's Defence Ministry said it hit military, energy and port infrastructure. Russia's order halts all strikes until 26 December if Ukraine does the same, with further pauses from 31 December to 2 January and 6 to 8 January; Zelensky has said Ukraine will take part. No monitoring has been announced, and whether the truce holds is not known.",
+     "area": "conflict",
+     "p": 95,
+     "impact": 45,
+     "src": [
+      [
+       "Al Jazeera, 23 Dec 2026",
+       "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire"
+      ],
+      [
+       "Euromaidan Press, 23 Dec 2026",
+       "https://euromaidanpress.com/2026/12/23/russia-fired-at-kyiv-again-this-morning-ballistic-missiles-crossed-belarus-on-their-way-monitors-say/"
+      ],
+      [
+       "Kyiv Post, on the truce terms, 17 Dec 2026",
+       "https://www.kyivpost.com/post/93269"
+      ]
+     ],
+     "recheck": true
+    },
+    {
+     "t": "On 22 December 2026 President Trump declined to say whether he will sign the bill limiting exports of advanced AI chips to China, which Congress passed without a vote against.",
+     "d": "Asked at Mar-a-Lago, Trump said 'We'll see, I'm looking at it now' and that he had just received it; he told the Wall Street Journal it could push chip shares down. Normally a bill becomes law after 10 days, not counting Sundays, if the president does nothing. By BigGo Finance's count that is 2 January, a day before this Congress ends, and lawyers could dispute whether the holiday recess lets him block it by not signing.",
+     "area": "politics",
+     "p": 98,
+     "impact": 40,
+     "src": [
+      [
+       "ABC News, 22 Dec 2026",
+       "https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170"
+      ],
+      [
+       "CNBC, 22 Dec 2026",
+       "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html"
+      ],
+      [
+       "BigGo Finance, 22 Dec 2026",
+       "https://finance.biggo.com/news/53b7dbb4-81d9-4562-80b1-4134c499deaa"
+      ]
+     ]
+    },
+    {
+     "t": "The US CDC said on 21 December 2026 that clade Ib mpox is in sustained transmission inside the United States, with more than 360 confirmed cases since November 2024, over 300 of them since June 2026.",
+     "d": "Most new cases in November had no reported international travel; earlier ones were mostly linked to it. All mpox cases rose from about 30 a week in summer to about 56 in the fall, against about 3,000 at the 2022 peak. The CDC rates the risk to the general population as low and says it spreads mainly through close intimate or sexual contact. It recommends two doses of the JYNNEOS vaccine for people at higher risk, or a dose within 14 days of exposure, ideally within 4. Whether this type is more severe than the one already in the US is not settled.",
+     "area": "health",
+     "p": 96,
+     "impact": 30,
+     "src": [
+      [
+       "CDC health advisory 535, 21 Dec 2026",
+       "https://www.cdc.gov/han/php/notices/han00535.html"
+      ],
+      [
+       "American Hospital Association, 22 Dec 2026",
+       "https://www.aha.org/news/headline/2026-12-22-cdc-issues-health-advisory-increased-domestic-transmission-monkeypox"
+      ]
+     ]
+    },
+    {
+     "t": "After meeting Israeli Prime Minister Gadi Eisenkot on 22 December 2026, President Trump said the US has 'no immediate plan' for new military action against Iran.",
+     "d": "Trump added that the US would 'make a decision' if Iran does not 'virtually surrender', and said Israel no longer expects or needs US military aid, about $3.8 billion a year; Eisenkot took no questions. The statement does not bind either side. The same day Iran's Revolutionary Guard promised a 'harsh' response to the 21 December strike in Iraq. The Guard's claim, reported on 23 December, that two more tankers hit mines in the Strait of Hormuz is not independently confirmed.",
+     "area": "conflict",
+     "p": 98,
+     "impact": 35,
+     "src": [
+      [
+       "Al Jazeera, 23 Dec 2026",
+       "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran"
+      ],
+      [
+       "Times of Israel, 22 Dec 2026",
+       "https://www.timesofisrael.com/trump-answers-questions-on-iran-syria-us-aid-and-netanyahus-street-protests-eisenkot-silent-after-brief-statement/"
+      ],
+      [
+       "Arab Times, on the Guard's statement, 22 Dec 2026",
+       "https://www.arabtimesonline.com/news/iran-vows-harsh-response-to-us-over-deadly-iraq-strike-irgc-disputes-victims-identities/"
+      ]
+     ]
+    },
+    {
+     "t": "On 22 December 2026 SpaceX caught the Starship upper stage at its Texas launch tower, a day after catching the booster from the same flight, the first time both stages of an orbital rocket have been recovered.",
+     "d": "The ship spent about 22 hours in orbit and released 24 Starlink satellites before returning. Recovering both stages is a condition for the much cheaper launches SpaceX aims for, but neither stage has flown again yet: Elon Musk says both are in good shape and will be reused, without a date. What refurbishment will cost is not known.",
+     "area": "space",
+     "p": 98,
+     "impact": 30,
+     "src": [
+      [
+       "Space.com, 22 Dec 2026",
+       "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt"
+      ],
+      [
+       "Engadget, 22 Dec 2026",
+       "https://www.engadget.com/2354936/spacex-recovers-starship-launch-vehicle-first-time/"
+      ]
+     ]
+    }
+   ]
+  },
+  {
    "date": "2026-12-22",
    "headline": "Congress sent Trump a bill barring the sale of advanced AI chips to companies in China, and Beijing threatened countermeasures; a US strike killed Iranians in Iraq and Iran said it fired missiles at a US-used base in Kuwait; a drone attack killed at least 43 in Sudan.",
    "stories": [
@@ -30,7 +134,7 @@
      "t": "A US drone strike on a vehicle in Dhi Qar province, southern Iraq, on 21 December 2026 killed four people, three of them Iranians.",
      "d": "Iran's consul general in Basra gave the toll, and unnamed US officials told ABC News and Axios that the US carried out the strike; US Central Command declined to comment, and Iraq's government condemned it as a violation of sovereignty. Hours later Iran's Revolutionary Guard said it had fired missiles at a US Patriot system at Ali Al Salem Air Base in Kuwait, giving as its reason a separate, failed US attack near Jask in Iran. Kuwait said it was intercepting missiles and drones, did not name the attacker and reported no casualties or damage. Neither a hit on the Patriot system nor the Jask attack is confirmed.",
      "area": "conflict",
-     "p": 92,
+     "p": 78,
      "impact": 40,
      "recheck": true,
      "src": [
@@ -46,7 +150,8 @@
        "The Independent via Yahoo News, 22 Dec 2026",
        "https://uk.news.yahoo.com/iran-targets-kuwait-military-us-083509392.html"
       ]
-     ]
+     ],
+     "fix": "23 Dec: lowered from 92 because Iran's Revolutionary Guard said on 22 December that all four dead were Iranians, which it called pilgrims; Iran's consulate in Basra, Reuters and AP had reported three Iranians and an Iraqi militia commander. The toll of four is not disputed, and the US has still not officially acknowledged the strike."
     },
     {
      "t": "A drone attack on a market and football pitch in Nyala, South Darfur, Sudan, on 19 December 2026 killed at least 43 people, including 10 children.",
