@@ -2,6 +2,120 @@
  "month": "2026-12",
  "days": [
   {
+   "date": "2026-12-25",
+   "headline": "Trump said he will sign the AI chip export bill, and China promised countermeasures; the Christmas truce in Ukraine has mostly stopped long-range strikes but not fighting at the front; Finland's president said the object shot down there was very likely a Russian cruise missile.",
+   "stories": [
+    {
+     "t": "On 24 December 2026 President Trump said he will sign, not veto, the bill that bars licences to sell the most advanced AI chips to companies in China.",
+     "d": "'It's a bill that can cause lots of problems, but I'm going to sign it', he told NBC News; no signing had been reported by the morning of 25 December, and Al Jazeera gives 1 January as his deadline. China's Foreign Ministry said it will take 'resolute countermeasures' if the bill goes ahead, without naming any, a day after the two countries extended their trade truce to July 2027. Al Jazeera says the bill also requires tracking of advanced chips and raises penalties from $300,000 to $1.2 million; ministers in the Netherlands and Japan have criticised its demands on their own chip-equipment makers.",
+     "area": "tech",
+     "p": 98,
+     "impact": 45,
+     "src": [
+      [
+       "UPI, 24 Dec 2026",
+       "https://www.upi.com/Top_News/US/2026/12/24/trump-will-sign-export-control-bill/7491798143013"
+      ],
+      [
+       "Al Jazeera, 25 Dec 2026",
+       "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know"
+      ]
+     ]
+    },
+    {
+     "t": "Russia launched no large long-range missile or drone attack on Ukraine in the first day and a half of the Christmas truce that began at 00:01 Moscow time on 24 December 2026.",
+     "d": "President Zelensky said Moscow had held off on long-range strikes but was breaking the truce at the front with small drones, artillery and firearms; Ukrainian police said Russian attacks killed two people in Donetsk region on 24 December. Russia's Defence Ministry alleges 3,210 Ukrainian violations in 24 hours, a figure no one has independently verified, while President Putin and his spokesman say the truce is holding. It ends at the close of 25 December Moscow time; Ukraine and several European governments want it extended into January, and Russia has promised only the two further pauses already agreed.",
+     "area": "conflict",
+     "p": 91,
+     "impact": 40,
+     "src": [
+      [
+       "Euronews, 25 Dec 2026",
+       "https://www.euronews.com/2026/12/25/russia-and-ukraine-accuse-each-other-of-breaching-fragile-christmas-ceasefire-putin-says-i"
+      ],
+      [
+       "TASS (Russian state agency), 25 Dec 2026",
+       "https://tass.com/politics/2241139"
+      ]
+     ],
+     "recheck": true
+    },
+    {
+     "t": "The object that Finnish fighter jets shot down over Finland on 23 December 2026 was a Russian cruise missile.",
+     "d": "President Alexander Stubb said on 25 December that it was 'highly likely' a Russian Kh-101 carrying explosives, and that there is no reason to believe it was aimed at Finland, a NATO member. The air force believes it is the first time Finland has fired on a hostile target inside its borders since the Second World War. The investigation is still open, no wreckage analysis has been cited in these reports, and Finland says Russia has not answered its request for information.",
+     "area": "conflict",
+     "p": 92,
+     "impact": 40,
+     "src": [
+      [
+       "AP via WSLS, 25 Dec 2026",
+       "https://www.wsls.com/news/world/2026/12/25/finnish-president-says-downed-object-was-likely-a-russian-cruise-missile/"
+      ],
+      [
+       "RTÉ/Reuters, 25 Dec 2026",
+       "https://www.rte.ie/news/world/2026/1225/1604036-finland-russia/"
+      ],
+      [
+       "Daily Northern, citing Yle, 25 Dec 2026",
+       "https://dailynorthern.com/43337/finland-shoots-down-likely-russian-cruise-missile-in-pyhajarvi"
+      ]
+     ],
+     "recheck": true
+    },
+    {
+     "t": "Flooding in Kinshasa, DR Congo, killed at least 115 people between 21 and 24 December 2026.",
+     "d": "The provincial health division gave the toll on 24 December, with 81 of the deaths on 23 and 24 December, 12 people missing and at least 5,600 households affected. The city's governor blamed collapsing walls, landslides and overflowing rivers. The count may still change, and the weather agency expects heavy rain until at least February; similar floods killed at least 120 people in December 2022.",
+     "area": "climate",
+     "p": 94,
+     "impact": 35,
+     "src": [
+      [
+       "AP via WSLS, 24 Dec 2026",
+       "https://www.wsls.com/news/world/2026/12/24/authorities-in-congo-say-at-least-115-people-have-been-killed-after-days-of-flooding-in-the-capital-kinshasa/"
+      ]
+     ]
+    },
+    {
+     "t": "A suicide bombing at a funeral in Bara, in Pakistan's Khyber district, killed at least 27 people on 24 December 2026.",
+     "d": "A provincial government spokesperson gave the toll, up from earlier official counts of 18 to 22; police blame the Pakistani Taliban (TTP), which denied involvement and condemned the attack, and no one has claimed it. A day earlier a Pakistani airstrike in Paktika, Afghanistan, killed at least 8 civilians and injured 19, according to the UN mission there. The Afghan government put the dead at 12 or more, while Pakistan says it killed militants.",
+     "area": "conflict",
+     "p": 94,
+     "impact": 35,
+     "src": [
+      [
+       "Al Jazeera, 24 Dec 2026",
+       "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan"
+      ],
+      [
+       "Dawn, 24 Dec 2026",
+       "https://www.dawn.com/news/2053455/over-20-killed-37-injured-in-suicide-attack-during-funeral-prayers-in-kps-khyber"
+      ],
+      [
+       "VOA via Eurasia Review, on the airstrike, 24 Dec 2026",
+       "https://www.eurasiareview.com/24122026-un-says-at-least-8-civilians-killed-in-pakistani-strike-in-eastern-afghanistan/"
+      ]
+     ]
+    },
+    {
+     "t": "On 23 December 2026 a US federal judge in Boston blocked, through 8 January 2027, the Trump administration's plan to make more than 4,400 Somali refugees deportable.",
+     "d": "Judge Myong Joun's order is a short administrative stay while he reviews the case, not a ruling on whether the plan is lawful. The plan covers people admitted legally as refugees since 2021 who do not yet have green cards; Secretary of State Marco Rubio says their presence has serious foreign policy consequences, and the groups suing say it violates due process and equal protection. The government gave the refugees until mid-February to leave, and the Homeland Security Department's top lawyer said trial judges like Joun 'never have the last word'.",
+     "area": "politics",
+     "p": 98,
+     "impact": 25,
+     "src": [
+      [
+       "Denver Gazette, 24 Dec 2026",
+       "https://www.denvergazette.com/2026/12/24/judge-temporarily-blocks-trump-effort-to-deport-somali-refugees/"
+      ],
+      [
+       "Yahoo News, Dec 2026",
+       "https://www.yahoo.com/news/us/articles/us-judge-temporarily-blocks-trump-190430718.html"
+      ]
+     ]
+    }
+   ]
+  },
+  {
    "date": "2026-12-24",
    "headline": "The US and China extended their trade truce to 10 July 2027; the Christmas truce in Ukraine began, with Russia already alleging violations; Trump is weighing military options against Cuba but has not decided.",
    "stories": [
