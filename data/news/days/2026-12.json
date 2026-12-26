@@ -2,6 +2,123 @@
  "month": "2026-12",
  "days": [
   {
+   "date": "2026-12-26",
+   "headline": "Russia fired missiles at Kyiv about an hour after the Christmas truce ended; confirmed Ebola deaths in DR Congo passed 7,000; Trump said he will decide on military action against Cuba within weeks.",
+   "stories": [
+    {
+     "t": "Russia fired ballistic missiles at Kyiv about an hour after the 48-hour Christmas truce ended late on 25 December 2026, killing at least one person.",
+     "d": "Kyiv officials reported one dead and 13 injured, and water cut on the city's left bank; a separate strike killed one person in Zaporizhzhia. Ukraine's air force counted 73 drones, 56 of them stopped, and said it intercepted none of the ballistic missiles. Russia's Defence Ministry says it hit a heat and power plant that supplied the Ukrainian military, which is not independently confirmed. The Kremlin rejected extending the truce to 8 January; pauses from 31 December to 2 January and 6 to 8 January are still planned.",
+     "area": "conflict",
+     "p": 98,
+     "impact": 40,
+     "src": [
+      [
+       "RTÉ/Reuters, 26 Dec 2026",
+       "https://www.rte.ie/news/2026/1226/1604044-ukraine-russia/"
+      ],
+      [
+       "Kyiv Post, 26 Dec 2026",
+       "https://www.kyivpost.com/post/94002"
+      ],
+      [
+       "LB.ua, on the air force figures, 26 Dec 2026",
+       "https://en.lb.ua/news/2026/12/26/56252_russia_attacks_ukraine_overnight.html"
+      ]
+     ]
+    },
+    {
+     "t": "DR Congo's Health Ministry had counted 7,021 deaths among 13,946 confirmed Ebola cases by 26 December 2026.",
+     "d": "That is up from 6,800 deaths and 13,566 cases on 18 December. Four of the eight affected provinces (South Kivu, Nord-Ubangi, Sud-Ubangi and Bas-Uélé) have gone 42 days without a new confirmed case, while fighting hampers the response elsewhere in the east. It is the second-deadliest Ebola outbreak on record, after West Africa's in 2014–2016, which killed more than 11,000. There is no approved vaccine or specific treatment for this strain, Bundibugyo. Only confirmed cases are counted, so the true toll is probably higher. The EU's disease agency rates the risk to people living in Europe as very low.",
+     "area": "health",
+     "p": 96,
+     "impact": 50,
+     "src": [
+      [
+       "AP via Yahoo News, 26 Dec 2026",
+       "https://www.yahoo.com/news/world/articles/death-toll-congo-ebola-outbreak-094012336.html"
+      ],
+      [
+       "European Centre for Disease Prevention and Control, 23 Dec 2026",
+       "https://www.ecdc.europa.eu/en/ebola-outbreak-democratic-republic-congo-and-uganda"
+      ]
+     ]
+    },
+    {
+     "t": "On 24 December 2026 President Trump said he would decide in the 'next couple of weeks' whether to launch military operations against Cuba.",
+     "d": "The same day cruise passengers filmed the US Navy ship Hershel 'Woody' Williams about 12 km off Cuba's north-east coast; Reuters verified the video, and US Southern Command did not immediately explain the ship's purpose. The US has been holding landing drills in the Caribbean, including near Guantanamo Bay, and a ship nearby does not show that an attack has been ordered. Trump told NBC News 'we don't know if they are making weapons or anything'. President Miguel Díaz-Canel says Cuba has reached 'high levels of combat readiness'.",
+     "area": "conflict",
+     "p": 95,
+     "impact": 40,
+     "src": [
+      [
+       "Al Jazeera, 26 Dec 2026",
+       "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far"
+      ],
+      [
+       "France 24/Reuters, 26 Dec 2026",
+       "https://www.france24.com/en/americas/20261226-us-warship-spotted-off-the-coast-of-cuba-amid-mounting-tensions"
+      ]
+     ]
+    },
+    {
+     "t": "On 25 December 2026 Japan's cabinet approved a draft budget with a record 13.39 trillion yen (about $83 billion) for defence in the year from April 2027, about 48% more than this year's initial budget.",
+     "d": "It is the first year of a new five-year build-up and pays for drones, AI, ammunition, missiles and work on submarines that can launch them; the figure includes costs of realigning US forces in Japan. The whole budget is a record 151.66 trillion yen, nearly 30 trillion more than this year's initial one, and debt costs rise 10.8% to 34.67 trillion yen. Parliament still has to approve it.",
+     "area": "politics",
+     "p": 98,
+     "impact": 35,
+     "src": [
+      [
+       "The Defense Post, 25 Dec 2026",
+       "https://thedefensepost.com/2026/12/25/japan-approves-record-82-7-billion-defense-budget-for-fiscal-2027/"
+      ],
+      [
+       "TRT World, citing Kyodo, Dec 2026",
+       "https://www.trtworld.com/article/a48548274e6f"
+      ]
+     ]
+    },
+    {
+     "t": "A Saudi-led air strike hit Yemen's Ras Isa port, a main entry point for fuel into Houthi-held areas, on 25 December 2026.",
+     "d": "Houthi-run television blamed Saudi Arabia; reports citing it give one or two dead and 10 wounded. Two Yemeni military sources told Reuters the strike hit a vessel trying to unload fuel. The Saudi-led coalition denied targeting civilians, and has accused vessels of smuggling supplies to the port. A day earlier it said it had shot down a missile fired at eastern Saudi Arabia, while the Houthis claimed to have hit the Shedgum gas plant there, which neither the Saudi authorities nor Aramco had confirmed.",
+     "area": "conflict",
+     "p": 90,
+     "impact": 30,
+     "src": [
+      [
+       "Jerusalem Post/Reuters, 25 Dec 2026",
+       "https://www.jpost.com/middle-east/article-919365"
+      ],
+      [
+       "Xinhua, 26 Dec 2026",
+       "https://english.news.cn/20261226/0762c2cb8f7245f7827d08ff28ab12ea/c.html"
+      ],
+      [
+       "Reuters via Yahoo News, on the Houthi claims, 24 Dec 2026",
+       "https://www.yahoo.com/news/articles/saudi-led-coalition-intercepts-houthi-024318566.html"
+      ]
+     ],
+     "recheck": true
+    },
+    {
+     "t": "A Boko Haram attack on an army patrol in Chad's Lake Chad region on 24 December 2026 killed at least 56 Chadian soldiers.",
+     "d": "The army gave the toll on 25 December, with 145 wounded, among them the general commanding the area, and called it one of the deadliest attacks on its forces. It also says it killed more than 200 attackers, a figure no one has independently confirmed. An attack on a Chadian outpost in the same region killed 23 soldiers in May. Niger left the regional force set up to fight these groups in March 2025.",
+     "area": "conflict",
+     "p": 93,
+     "impact": 30,
+     "src": [
+      [
+       "Al Jazeera, 26 Dec 2026",
+       "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack"
+      ],
+      [
+       "AP via WSLS, 26 Dec 2026",
+       "https://www.wsls.com/news/world/2026/12/26/an-attack-by-boko-haram-killed-56-chadian-soldiers-some-200-militia-members-also-died/"
+      ]
+     ]
+    }
+   ]
+  },
+  {
    "date": "2026-12-25",
    "headline": "Trump said he will sign the AI chip export bill, and China promised countermeasures; the Christmas truce in Ukraine has mostly stopped long-range strikes but not fighting at the front; Finland's president said the object shot down there was very likely a Russian cruise missile.",
    "stories": [
@@ -26,7 +143,7 @@
      "t": "Russia launched no large long-range missile or drone attack on Ukraine in the first day and a half of the Christmas truce that began at 00:01 Moscow time on 24 December 2026.",
      "d": "President Zelensky said Moscow had held off on long-range strikes but was breaking the truce at the front with small drones, artillery and firearms; Ukrainian police said Russian attacks killed two people in Donetsk region on 24 December. Russia's Defence Ministry alleges 3,210 Ukrainian violations in 24 hours, a figure no one has independently verified, while President Putin and his spokesman say the truce is holding. It ends at the close of 25 December Moscow time; Ukraine and several European governments want it extended into January, and Russia has promised only the two further pauses already agreed.",
      "area": "conflict",
-     "p": 91,
+     "p": 97,
      "impact": 40,
      "src": [
       [
@@ -38,7 +155,8 @@
        "https://tass.com/politics/2241139"
       ]
      ],
-     "recheck": true
+     "recheck": true,
+     "fix": "26 Dec: raised from 91 because the US military, which was monitoring the truce, said both sides had halted major long-range strikes, and Reuters reported no such attacks on cities far from the front during the pause. Russia fired missiles at Kyiv about an hour after it ended; see 26 December."
     },
     {
      "t": "The object that Finnish fighter jets shot down over Finland on 23 December 2026 was a Russian cruise missile.",
@@ -79,7 +197,7 @@
      "t": "A suicide bombing at a funeral in Bara, in Pakistan's Khyber district, killed at least 27 people on 24 December 2026.",
      "d": "A provincial government spokesperson gave the toll, up from earlier official counts of 18 to 22; police blame the Pakistani Taliban (TTP), which denied involvement and condemned the attack, and no one has claimed it. A day earlier a Pakistani airstrike in Paktika, Afghanistan, killed at least 8 civilians and injured 19, according to the UN mission there. The Afghan government put the dead at 12 or more, while Pakistan says it killed militants.",
      "area": "conflict",
-     "p": 94,
+     "p": 65,
      "impact": 35,
      "src": [
       [
@@ -94,7 +212,8 @@
        "VOA via Eurasia Review, on the airstrike, 24 Dec 2026",
        "https://www.eurasiareview.com/24122026-un-says-at-least-8-civilians-killed-in-pakistani-strike-in-eastern-afghanistan/"
       ]
-     ]
+     ],
+     "fix": "26 Dec: lowered from 94 because official counts conflict: Dawn's 25 December report gives 22 dead from one official and 19 from Samar Bilour, whom Al Jazeera cites for 27, while other Pakistani newspapers also report 27. That a bomber killed about 20 or more people is not in doubt."
     },
     {
      "t": "On 23 December 2026 a US federal judge in Boston blocked, through 8 January 2027, the Trump administration's plan to make more than 4,400 Somali refugees deportable.",
