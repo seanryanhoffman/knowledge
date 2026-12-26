@@ -1,0 +1,61 @@
+name: I love, you see
+goal: Say what I, you and we do, with verbs like *amō* and *videō*
+words: doceo, taceo, respondeo, rideo, sedeo, maneo, moueo, timeo, clamo, laboro, ambulo, pugno, paro, habito, intro, canto, narro, nauigo, saluto, rogo, do, sto, exspecto, magister, discipulus, schola, nunc, semper, saepe, numquam, hodie, itaque
+- Six endings | A Latin verb tells you who acts by its last letters. The same endings return in nearly every verb and tense: *-ō* (I), *-s* (you, one person), *-t* (he, she, it), *-mus* (we), *-tis* (you, several), *-nt* (they). Learn these six and you can read the person of almost any Latin verb.
+- The first conjugation | Verbs fall into four families called conjugations. The first has *-ā-* before the ending: *portās*, *portāmus*. In "I" the *ā* disappears: *portō*. Before *-t* and *-nt* the vowel is short: *portat*, *portant*.
+t: person | form | meaning
+t: I | portō | I carry
+t: you, one | portās | you carry
+t: he, she, it | portat | he, she, it carries
+t: we | portāmus | we carry
+t: you, several | portātis | you carry
+t: they | portant | they carry
+- The second conjugation | The second family has *-ē-*, and it keeps the vowel even in "I": *videō*. Again the vowel is short before another vowel, before *-t* and before *-nt*.
+t: person | form | meaning
+t: I | videō | I see
+t: you, one | vidēs | you see
+t: he, she, it | videt | he, she, it sees
+t: we | vidēmus | we see
+t: you, several | vidētis | you see
+t: they | vident | they see
+- How to know the family | Dictionaries give the "I" form and then the infinitive: *portō, portāre* is first conjugation, *videō, vidēre* second. The infinitive is the "to" form, "to carry", "to see". One verb misbehaves: *dō, dare* (give) has a short *a* in *damus* and *datis*, but *dās* is long.
+- One present for three in English | *Labōrō* means "I work", "I am working" and "I do work". There is no "am" or "do" to translate, so never put *sum* beside another verb: "I am working" is just *labōrō*. Negate with *nōn* before the verb: *nōn labōrō* (I'm not working).
+- I and you for contrast | The ending says who, so *ego* (I) and *tū* (you) are needed only when you stress or contrast them: *Ego labōrō, tū rīdēs* (I am working, and you are laughing). A Roman who said *ego* in every sentence would have sounded full of himself.
+- Now, always, often, never | *Nunc* (now), *hodiē* (today), *semper* (always), *saepe* (often) and *numquam* (never) usually stand before the verb. *Numquam* is negative by itself: *Numquam rīdet* (He never laughs). *Itaque* (and so) opens its sentence.
+d: Ego ___, tū cantās. (labōrō) | labōrō | I: -ō
+d: Tū semper ___. (rīdeō) | rīdēs | you: -s, with long ē
+d: Hodiē magister ___. (doceō) | docet | he: -t
+d: Nōs nōn ___. (timeō) | timēmus | nōs is "we": -mus
+d: Discipulī, semper ___. (ambulō, you) | ambulātis | several: -tis
+d: Nautae saepe ___. (nāvigō) | nāvigant | they: -nt
+d: Puellae magistrō nōn ___. (respondeō) | respondent | they: -nt
+d: Dōna magna ___. (dō, we) | damus | dō has a short a here
+d: Hīc ___. (sedeō, I) | sedeō | -eō in the second conjugation
+d: Fābulam ___. (narrō, you, one) | narrās | -
+d: I am waiting for the teacher. | Magistrum exspectō | exspectō already contains "for"
+d: We are silent. | Tacēmus | one verb, no "are"
+d: You never work. (to one) | Numquam labōrās / Tū numquam labōrās | numquam is negative by itself
+d: You see the horses. (to several) | Equōs vidētis | several: -tis
+d: Today we are staying here. | Hodiē hīc manēmus / Hīc hodiē manēmus | -
+d: The pupils greet the teacher. | Discipulī magistrum salūtant | -
+d: I am singing, and you are laughing. (to one; stress "I" and "you") | Ego cantō et tū rīdēs / Ego cantō, tū rīdēs | pronouns for contrast
+d: They are always fighting. | Semper pugnant | -
+f: present : porto, uideo, laboro, timeo, do
+read: Magister et discipulī
+> Hodiē discipulī in scholā sedent et magistrum exspectant. || Today the pupils are sitting in school and waiting for the teacher.
+> Magister intrat. Discipulī stant et magistrum salūtant. || The teacher comes in. The pupils stand and greet the teacher.
+> Magister: Salvēte, discipulī! Hodiē fābulam longam narrō. || Teacher: Hello, pupils! Today I am telling a long story.
+> Lūcius rīdet. || Lucius laughs.
+> Magister: Tū semper rīdēs, puer, et numquam labōrās! || Teacher: You are always laughing, boy, and you never work!
+> "Ego nōn rīdeō, magister," respondet Lūcius. "Taceō et labōrō." || "I'm not laughing, teacher," Lucius answers. "I'm silent and working."
+> Magister sedet et narrat: nautae nāvigant, virī pugnant, fēminae exspectant... || The teacher sits and tells the story: sailors sail, men fight, women wait...
+> Fābula longa est. Itaque nunc magister tacet. || The story is long. And so now the teacher is silent.
+> "Magister nōn docet!" clāmat Lūcius. "Dormit!" || "The teacher isn't teaching!" shouts Lucius. "He's asleep!"
+> Discipulī: Itaque hīc nōn manēmus. Ambulāmus et cantāmus! || Pupils: So we're not staying here. We're walking and singing!
+> Lūcius: Valē, magister! Hodiē bene docēs. || Lucius: Goodbye, teacher! You're teaching well today.
+q: What do the pupils do when the teacher comes in? | They stand and greet him | They laugh / They sing / They leave
+q: What does the teacher say about Lucius? | He never works | He never laughs / He always sings / He is always silent
+q: What are the women in the story doing? | Waiting | Sailing / Fighting / Singing
+q: Why does the teacher stop talking? | He has fallen asleep | The story is over / He is angry / Lucius sings
+q: What do the pupils do then? | Walk out and sing | Wait / Tell a story / Greet the teacher
+talk: You are a pupil in a Roman school and the teacher asks what you and your friends are doing, and why you are not working. Say what you do, what the others do, and what you never do.

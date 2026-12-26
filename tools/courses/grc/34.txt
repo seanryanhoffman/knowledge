@@ -1,0 +1,62 @@
+name: Plato: Socrates begins to speak
+goal: Read the opening of the Apology and hear how he turns a trial around
+words: κατήγορος, πιθανός, ἔπος, εὐλαβέομαι, αἰσχύνω, αὐτίκα, ὁμολογέω, ἔγωγε, κοσμέω, καίτοι, ῥῆμα, εἰκῇ, ἐπιτυγχάνω, προσδοκάω, ἄλλως
+- The trial | In 399 BC Socrates, seventy years old, stood before a court of several hundred citizens. The charge was that he did not honor the city's gods and corrupted the young. The accusers, Meletus, Anytus and Lycon, have just spoken. Plato, who was present, wrote down (or wrote anew) what Socrates answered. *Ἀπολογία* means "defense speech", not "apology"; he is not sorry about anything.
+- "What has been done to you" | *Πάσχω* with *ὑπό* is the passive of doing something to someone: *τί πεπόνθατε ὑπὸ αὐτῶν;* (what have they done to you?, how have they affected you?) The very first word of the text, *ὅτι*, is not "that" but the question word *ὅ τι* (what). Old manuscripts wrote both the same way, and editors choose.
+- Set phrases that soften | Socrates sounds easygoing because of little phrases with an infinitive or a genitive. They stand outside the grammar of the sentence.
+t: phrase | literally | English
+t: ὡς ἔπος εἰπεῖν | so to say a word | practically, almost
+t: ὀλίγου | lacking little | almost
+t: ὥς γέ μοι δοκεῖ | as it seems to me at least | in my opinion
+t: τῷ ὄντι | by the being | really
+- A relative that changes its case | "The many lies which they told": the relative ought to be accusative, as the object of "told". But next to a genitive or dative Greek likes to pull it into that case: *τῶν πολλῶν ὧν ἐψεύσαντο*. This is called attraction. If a relative stands in a case you cannot explain, look at the word before it.
+- Clever at speaking | An infinitive can stand with an adjective and tell in what respect: *δεινὸς λέγειν* (clever at speaking), *ἱκανὸς ποιεῖν* (able to do), *χαλεπὸν εὑρεῖν* (hard to find). *Δεινός* is a word to watch: "terrible, awesome, clever". Socrates plays with it: if they call a man who tells the truth *δεινός*, then he is one.
+- Let him, let them | Greek has an order for the third person: *-τω* for one, *-ντων* for several. "Not" is *μή*; the aorist forbids a single act, and with *μηδείς* you can use this form for that: *μηδεὶς προσδοκησάτω* (let nobody expect).
+t: verb | let him | let them
+t: λέγω | λεγέτω | λεγόντων
+t: ἀκούω, aorist | ἀκουσάτω | ἀκουσάντων
+t: ἔρχομαι, aorist | ἐλθέτω | ἐλθόντων
+t: εἰμί | ἔστω | ὄντων, ἔστων
+- Swearing | Oaths take the accusative: *μὰ Δία* or *οὐ μὰ Δία* is a strong no (no, by Zeus), *νὴ Δία* a strong yes. *Μὰ τὸν κύνα*, "by the dog", is a favorite of Socrates.
+- Two voices: *μέν* and *δέ* over a whole page | *Ὑμεῖς μέν* and *ἐγὼ δέ*, *οὗτοι μέν* and *ὑμεῖς δέ*: the speech stands on these contrasts. In court *οὗτος* points at the opponent, "that man there", often with contempt. Mark each pair when you read, and the long sentences fall apart by themselves.
+d: Οὐκ οἶδα τί πεπόνθατε ὑπὸ τῶν ___. (κατήγορος, plural) | κατηγόρων | ὑπό with the genitive
+d: Ἓν ἐθαύμασα τῶν πολλῶν ___ ἐψεύσαντο. (ὅς, attracted) | ὧν | takes the case of πολλῶν
+d: Ὁ Σωκράτης οὐκ ἔστι δεινὸς ___. (λέγω, present) | λέγειν | clever at speaking
+d: Πᾶς πολίτης τὴν ἀλήθειαν ___. (λέγω, present, "let every citizen speak") | λεγέτω | -τω: let him
+d: Μηδεὶς τοῦτο ___. (προσδοκάω, aorist, "let nobody expect") | προσδοκησάτω | -
+d: Ἀληθές γε, ὡς ἔπος ___, οὐδὲν εἰρήκασιν. (the set phrase, "practically") | εἰπεῖν | -
+d: ___ ἐμαυτοῦ ἐπελαθόμην. ("almost", from ὀλίγος) | Ὀλίγου | genitive
+d: Εὐλαβεῖσθε μὴ ὑπ’ ἐμοῦ ___. (ἐξαπατάω, aorist passive subjunctive, "that you are not deceived") | ἐξαπατηθῆτε | like fearing: μή and subjunctive
+d: Οὐ ___ Δία, οὐ τοῦτο λέγω. (the little word for "by" in an oath) | μὰ / μά | with the accusative
+d: You will hear the whole truth from me. (to several; ἀκούω, future, genitive; πᾶσα ἡ ἀλήθεια) | Ἀκούσεσθέ μου πᾶσαν τὴν ἀλήθειαν / Πᾶσαν τὴν ἀλήθειάν μου ἀκούσεσθε / Ὑμεῖς μου ἀκούσεσθε πᾶσαν τὴν ἀλήθειαν / Ἐμοῦ ἀκούσεσθε πᾶσαν τὴν ἀλήθειαν | the future of ἀκούω is middle
+d: So persuasively did they speak. (οὕτω, πιθανῶς, imperfect) | Οὕτω πιθανῶς ἔλεγον / Οὕτως πιθανῶς ἔλεγον | -
+d: These men have said nothing true. (οὗτοι, ἀληθές, εἴρηκα) | Οὗτοι οὐδὲν ἀληθὲς εἰρήκασιν / Οὗτοι οὐδὲν ἀληθὲς εἰρήκασι / Οὐδὲν ἀληθὲς εἰρήκασιν οὗτοι / Οὗτοι ἀληθὲς οὐδὲν εἰρήκασιν | -
+d: I am not clever at speaking. (δεινός) | Οὐκ εἰμὶ δεινὸς λέγειν / Δεινὸς λέγειν οὐκ εἰμί / Ἐγὼ οὐκ εἰμὶ δεινὸς λέγειν / Οὐ δεινός εἰμι λέγειν | -
+d: I believe that what I say is just. (πιστεύω, δίκαια, ἃ λέγω) | Πιστεύω δίκαια εἶναι ἃ λέγω / Πιστεύω ἃ λέγω δίκαια εἶναι | infinitive after πιστεύω
+d: Let nobody speak! (μηδείς, λέγω, present) | Μηδεὶς λεγέτω | -
+f: perfect : πάσχω
+f: middle future : ἀκούω
+f: middle aorist : ψεύδω
+read: Ὅτι μὲν ὑμεῖς πεπόνθατε
+src: Plato, Apology 17a-c
+> ὅτι μὲν ὑμεῖς, ὦ ἄνδρες Ἀθηναῖοι, πεπόνθατε ὑπὸ τῶν ἐμῶν κατηγόρων, οὐκ οἶδα· || How my accusers have affected you, men of Athens, I do not know;
+> ἐγὼ δ’ οὖν καὶ αὐτὸς ὑπ’ αὐτῶν ὀλίγου ἐμαυτοῦ ἐπελαθόμην, οὕτω πιθανῶς ἔλεγον. || but as for me, even I almost forgot who I was because of them, so persuasively did they speak.
+> καίτοι ἀληθές γε ὡς ἔπος εἰπεῖν οὐδὲν εἰρήκασιν. || And yet they have said practically nothing that is true.
+> μάλιστα δὲ αὐτῶν ἓν ἐθαύμασα τῶν πολλῶν ὧν ἐψεύσαντο, || But of the many lies they told, one surprised me most of all,
+> τοῦτο ἐν ᾧ ἔλεγον ὡς χρῆν ὑμᾶς εὐλαβεῖσθαι μὴ ὑπ’ ἐμοῦ ἐξαπατηθῆτε ὡς δεινοῦ ὄντος λέγειν. || the one in which they said that you must be on your guard not to be deceived by me, because I am a clever speaker.
+> τὸ γὰρ μὴ αἰσχυνθῆναι ὅτι αὐτίκα ὑπ’ ἐμοῦ ἐξελεγχθήσονται ἔργῳ, ἐπειδὰν μηδ’ ὁπωστιοῦν φαίνωμαι δεινὸς λέγειν, || That they were not ashamed of being about to be proved wrong by me at once in fact, when I turn out not to be a clever speaker in any way at all,
+> τοῦτό μοι ἔδοξεν αὐτῶν ἀναισχυντότατον εἶναι, || that seemed to me the most shameless thing about them,
+> εἰ μὴ ἄρα δεινὸν καλοῦσιν οὗτοι λέγειν τὸν τἀληθῆ λέγοντα· || unless of course these people call a man who tells the truth a clever speaker;
+> εἰ μὲν γὰρ τοῦτο λέγουσιν, ὁμολογοίην ἂν ἔγωγε οὐ κατὰ τούτους εἶναι ῥήτωρ. || for if that is what they mean, I would agree that I am an orator, though not in their manner.
+> οὗτοι μὲν οὖν, ὥσπερ ἐγὼ λέγω, ἤ τι ἢ οὐδὲν ἀληθὲς εἰρήκασιν, ὑμεῖς δέ μου ἀκούσεσθε πᾶσαν τὴν ἀλήθειαν || These men, then, as I say, have said little or nothing that is true, but from me you will hear the whole truth;
+> —οὐ μέντοι μὰ Δία, ὦ ἄνδρες Ἀθηναῖοι, κεκαλλιεπημένους γε λόγους, ὥσπερ οἱ τούτων, || not, however, by Zeus, men of Athens, speeches in fine language like theirs,
+> ῥήμασί τε καὶ ὀνόμασιν οὐδὲ κεκοσμημένους, || nor decked out with phrases and words,
+> ἀλλ’ ἀκούσεσθε εἰκῇ λεγόμενα τοῖς ἐπιτυχοῦσιν ὀνόμασιν || but you will hear things said at random in the words that come to me,
+> —πιστεύω γὰρ δίκαια εἶναι ἃ λέγω—καὶ μηδεὶς ὑμῶν προσδοκησάτω ἄλλως· || for I am confident that what I say is just, and let none of you expect anything else.
+q: Τί οὐκ οἶδεν ὁ Σωκράτης; | Τί οἱ Ἀθηναῖοι πεπόνθασιν | Τίνες οἱ κατήγοροί εἰσιν / Ποῦ τὸ δικαστήριόν ἐστιν / Τί ἐστιν ἡ ἀλήθεια
+q: Πῶς ἔλεγον οἱ κατήγοροι; | Πιθανῶς | Βραχέως / Ἀληθῶς / Ἡδέως
+q: Τί ἔλεγον οἱ κατήγοροι περὶ τοῦ Σωκράτους; | Δεινός ἐστι λέγειν | Σοφὸς οὐκ ἔστιν / Οὐδὲν λέγει / Πλούσιός ἐστιν
+q: Τί ἀκούσονται οἱ δικασταὶ τοῦ Σωκράτους; | Πᾶσαν τὴν ἀλήθειαν | Καλοὺς λόγους / Οὐδέν / Ὅ τι ἔμαθε παρὰ τῶν ῥητόρων
+q: Ποίοις ὀνόμασι λέξει ὁ Σωκράτης; | Τοῖς ἐπιτυχοῦσιν | Τοῖς τῶν ποιητῶν / Τοῖς τῶν κατηγόρων / Τοῖς καλλίστοις
+ok: ἐπελαθόμην, ἐξαπατηθῆτε, ἐξελεγχθήσονται, ἐπειδὰν, ὁπωστιοῦν, ἀναισχυντότατον, τἀληθῆ, κεκαλλιεπημένους, κεκοσμημένους, ἐπιτυχοῦσιν
+talk: You are accused of something you did not do, and the other side has just spoken very well. Begin your defense: say how their speech affected you, what was not true in it and what the judges will hear from you; the tutor is the judge.

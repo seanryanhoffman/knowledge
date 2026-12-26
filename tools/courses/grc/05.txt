@@ -1,0 +1,59 @@
+name: Gifts, deeds and good things
+goal: Use neuter nouns and adjectives, and say what things are like
+words: δῶρον, ἔργον, βιβλίον, δένδρον, πρόβατον, πλοῖον, ἱμάτιον, φάρμακον, παιδίον, χρυσός, καλός, ἀγαθός, κακός, μικρός, μακρός, νέος, σοφός, δεινός, πλούσιος, ἐλεύθερος, λευκός, χαλεπός, μόνος, πίνω, οἴμοι
+- Neuters: subject and object look the same | The third gender has the article *τό* and ends in *-ον*: *τὸ δῶρον* (DAW-ron; the gift), *τὸ ἔργον* (ER-gon; the deed, the work). Neuters have one form for subject and object, and in the plural both end in a short *-α*. So with a neuter you must let the rest of the sentence tell you which it is.
+t: case | singular | plural
+t: nominative | τὸ δῶρον | τὰ δῶρα
+t: accusative | τὸ δῶρον | τὰ δῶρα
+- Many things, one verb | A neuter plural takes a singular verb: *τὰ παιδία παίζει* (the children are playing, peye-DI-a), *τὰ δῶρα καλά ἐστιν* (the gifts are beautiful). Greeks felt a neuter plural as one heap. It looks wrong to every beginner and it is completely regular, so say it often. Masculine and feminine plurals keep their plural verb.
+- To be, in full | *Εἰμί* is irregular, so learn it by heart. All its forms except *εἶ* lean on the word before. When *ἔστιν* stands first, or comes after *οὐκ*, it is accented on the front and often means "there is, there exists": *ἔστι ποταμός* (po-ta-MOSS; there is a river), *οὐκ ἔστιν οἶνος* (there is no wine).
+t: person | form | with an adjective
+t: I | εἰμί | σοφός εἰμι
+t: you, one | εἶ | σοφὸς εἶ
+t: he, she, it | ἐστί(ν) | σοφός ἐστιν
+t: we | ἐσμέν | σοφοί ἐσμεν
+t: you, several | ἐστέ | σοφοί ἐστε
+t: they | εἰσί(ν) | σοφοί εἰσιν
+- Adjectives agree | An adjective takes the gender, number and case of its noun. Most have the endings you know: *καλός* (ka-LOSS; beautiful, fine) for masculines, *καλή* for feminines, *καλόν* for neuters. After *ε*, *ι* or *ρ* the feminine has *-α*: *μικρά* (mee-KRAH; small), *νέα*, *πλουσία*. They agree in gender, not in sound: *ὁ σοφὸς ναύτης* (the wise sailor), *ἡ μακρὰ ὁδός* (the long road).
+t: case | masculine | feminine | neuter
+t: nominative singular | καλός | καλή | καλόν
+t: accusative singular | καλόν | καλήν | καλόν
+t: nominative plural | καλοί | καλαί | καλά
+t: accusative plural | καλούς | καλάς | καλά
+- Inside or outside the article | The place of the adjective matters. Right after an article it picks out which one: *ὁ καλὸς ἵππος* or *ὁ ἵππος ὁ καλός*, both "the beautiful horse". Without an article right before it, it makes a statement: *καλὸς ὁ ἵππος* or *ὁ ἵππος καλός*, "the horse is beautiful". Greek often leaves out *ἐστί* here. So first ask whether there is an article directly in front of the adjective.
+- Adjectives as nouns | Put an article before an adjective and you have a noun. *Οἱ ἀγαθοί* (a-ga-T'OY) are good people, *ὁ σοφός* (so-P'OSS) is the wise man, *τὸ κακόν* (ka-KON) is what is bad, evil. *Τὰ καλά* are fine things. English needs an extra word such as "people" or "things".
+- *Μόνος* and *οἴμοι* | Outside the article *μόνος* (MO-noss) means "alone" or "only": *ὁ χρυσὸς μόνος καλός ἐστιν* (only gold is beautiful). *Οἴμοι* (OY-moy) is what you cry when things go wrong: "oh no!"
+d: ὁ ξένος ___ φέρει. (δῶρον, plural) | δῶρα | neuter plural: -α
+d: τὰ παιδία ἀεὶ ___. (παίζω) | παίζει | neuter plural, singular verb
+d: τὰ πλοῖα μακρά ___. (are) | ἐστιν / ἐστι | neuter plural, singular verb
+d: ἡμεῖς ἐλεύθεροί ___. (are) | ἐσμεν | leans on the word before
+d: ἡ θάλαττα ___ ἐστιν. (δεινός) | δεινή | feminine
+d: ἡ ___ κόρη ἥκει. (μικρός) | μικρὰ | feminine -α after ρ
+d: τοὺς ___ ἵππους θαυμάζω. (λευκός) | λευκοὺς | accusative plural
+d: ὁ ναύτης ὁ ___ τὴν νῆσον βλέπει. (σοφός) | σοφὸς | agrees in gender, not in sound
+d: τὸ ἔργον ___ ἐστιν. (χαλεπός) | χαλεπόν | neuter
+d: οἱ ___ τὸ φάρμακον πίνουσιν. (the bad: κακός) | κακοὶ | article + adjective: bad people
+d: The book is long. | τὸ βιβλίον μακρόν ἐστιν / μακρόν ἐστι τὸ βιβλίον / μακρὸν τὸ βιβλίον / τὸ βιβλίον ἐστὶ μακρόν / μακρόν ἐστιν τὸ βιβλίον / τὸ βιβλίον ἐστὶν μακρόν / τὸ βιβλίον μακρόν | no article before μακρόν: a statement
+d: The good friend brings gifts. | ὁ ἀγαθὸς φίλος δῶρα φέρει / ὁ φίλος ὁ ἀγαθὸς δῶρα φέρει / ὁ ἀγαθὸς φίλος φέρει δῶρα / δῶρα φέρει ὁ ἀγαθὸς φίλος / ὁ φίλος ὁ ἀγαθὸς φέρει δῶρα | the adjective follows an article
+d: The trees are beautiful. | τὰ δένδρα καλά ἐστιν / καλά ἐστι τὰ δένδρα / καλὰ τὰ δένδρα / τὰ δένδρα ἐστὶ καλά / καλά ἐστιν τὰ δένδρα / τὰ δένδρα ἐστὶν καλά / τὰ δένδρα καλά | singular verb
+d: You are rich, Midas, but not wise. (ὦ Μίδα) | πλούσιος εἶ, ὦ Μίδα, ἀλλ’ οὐ σοφός / πλούσιος εἶ, ὦ Μίδα, ἀλλὰ οὐ σοφός / ὦ Μίδα, πλούσιος εἶ, ἀλλ’ οὐ σοφός / πλούσιος εἶ, ὦ Μίδα, σοφὸς δ’ οὔ | -
+d: There is no wine. | οὐκ ἔστιν οἶνος / οἶνος οὐκ ἔστιν / οὐκ ἔστι οἶνος | after οὐκ: ἔστιν
+d: The slave has a white cloak. | ὁ δοῦλος λευκὸν ἱμάτιον ἔχει / ὁ δοῦλος ἱμάτιον λευκὸν ἔχει / ὁ δοῦλος ἔχει λευκὸν ἱμάτιον / ὁ δοῦλος ἔχει ἱμάτιον λευκόν / λευκὸν ἱμάτιον ἔχει ὁ δοῦλος | neuter
+f: cases : δῶρον, καλός, μικρός
+f: present : εἰμί
+read: Ὁ Μίδας καὶ ὁ χρυσός
+> Ὁ Μίδας πλούσιός ἐστιν, ἀλλ’ οὐ σοφός. || Midas is rich, but not wise.
+> "ὁ χρυσὸς μόνος καλός ἐστιν," λέγει. "τί χρυσὸν οὐ πέμπετε, ὦ θεοί;" || "Only gold is beautiful," he says. "Why don't you send gold, gods?"
+> ὁ Διόνυσος ἀκούει καὶ δῶρον πέμπει. δεινὸν τὸ δῶρον. || Dionysus hears and sends a gift. The gift is a terrible one.
+> νῦν ὁ Μίδας μικρὸν λίθον λαμβάνει. ἰδού, χρυσός ἐστιν ὁ λίθος! || Now Midas picks up a small stone. Look, the stone is gold!
+> τὰ δένδρα, τὰ πρόβατα, τὰ ἱμάτια χρυσός ἐστιν. || The trees, the sheep, the clothes are gold.
+> "μακρὸς ὁ βίος, πλούσιός εἰμι!" || "Life is long, I am rich!"
+> ἀλλὰ νῦν ὁ ἄρτος χρυσός ἐστιν, καὶ ὁ οἶνος χρυσός. || But now the bread is gold, and the wine is gold.
+> "οἴμοι! οὐκ ἐσθίω, οὐ πίνω. κακὸς ὁ χρυσός!" || "Oh no! I can't eat, I can't drink. Gold is bad!"
+> ὁ θεὸς λέγει· "τὸν ποταμὸν βλέπεις; ἰδοὺ τὸ φάρμακον." || The god says: "Do you see the river? There is your remedy."
+> νῦν ὁ μὲν Μίδας ἐλεύθερός ἐστιν, ὁ δὲ ποταμὸς χρυσὸν φέρει. || Now Midas is free, and the river carries gold.
+q: What does Midas think is the only beautiful thing? | Gold | Wisdom / Wine / Life
+q: Who sends the gift? | Dionysus | A stranger / The river / Apollo
+q: Why is Midas unhappy? | He can't eat or drink | His sheep run away / He loses his gold / The river is dry
+q: What is the remedy? | A river | Wine / A white stone / A tree
+talk: You show a visitor around your house and fields near Athens. Say what things and people there are like (small, white, beautiful, terrible), what is there and what is not, and answer the visitor's questions.

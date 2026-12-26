@@ -1,0 +1,52 @@
+name: In the ship, out of the water
+goal: Say where, where to, where from, with whom and with what
+words: in, ad, a, ex, de, cum, sine, pro, sub, per, inter, ante, post, prope, apud, trans, caelum, unda, uentus, ripa, saxum, nauigium, fluuius, taberna, uinum, patria, consilium, mensa, campus
+- The ablative | The fifth case, the ablative, answers "from, with, by, in". The first declension has a long *-ā*, the second *-ō*, and both have *-īs* in the plural, just like the dative. The long vowel is all that separates *puella* (the girl, subject) from *puellā* (ablative), so listen for it.
+t: case | first | second | neuter
+t: nominative singular | unda | ventus | saxum
+t: genitive singular | undae | ventī | saxī
+t: dative singular | undae | ventō | saxō
+t: accusative singular | undam | ventum | saxum
+t: ablative singular | undā | ventō | saxō
+t: ablative plural | undīs | ventīs | saxīs
+- Prepositions with the ablative | A preposition always wants one particular case. These take the ablative: *ab* (away from, by), *ex* (out of), *dē* (down from, about), *cum* (with), *sine* (without), *prō* (in front of, on behalf of), *sub* (under) and *in* (in, on). Before a consonant *ab* and *ex* are often *ā* and *ē*: *ā rīpā*, *ē tabernā*. Before a vowel or *h* use *ab* and *ex*.
+- Prepositions with the accusative | Most others take the accusative: *ad* (to, near), *per* (through), *trāns* (across), *inter* (between, among), *ante* (before, in front of), *post* (after, behind), *prope* (near) and *apud* (at the house of, among): *per campum*, *trāns fluvium*, *apud amīcum*.
+- *In* with two cases | With the ablative, *in* says where something is: *in tabernā sedet* (he sits in the inn). With the accusative it says where something goes: *in tabernam intrat* (he goes into the inn). English makes the same difference with "in" and "into". *Sub* works the same way.
+- With a friend, with a sword | "With" has two meanings. Company needs *cum*: *cum amīcō ambulat* (he walks with a friend). A tool or means is a bare ablative without any preposition: *gladiō pugnat* (he fights with a sword). If you can replace "with" by "using" or "by means of", leave out *cum*.
+- To give and to go | English "to" hides two ideas. The one who receives something is dative: *Amīcō vīnum dō* (I give wine to a friend). The place someone moves toward is *ad* with the accusative: *Ad tabernam ambulō* (I walk to the inn). *Ad amīcum ambulō* is right too, because the friend is where you are heading.
+d: Nautae in ___ sunt. (nāvigium) | nāvigiō | where: in + ablative
+d: Poēta in ___ intrat. (taberna) | tabernam | where to: in + accusative
+d: Agricola cum ___ ambulat. (fīlius) | fīliō | cum + ablative
+d: Vir ___ pugnat. (gladius: he uses a sword) | gladiō | a tool: ablative without cum
+d: Puerī per ___ ambulant. (campus) | campum | per + accusative
+d: Puella aquam ē ___ portat. (fluvius) | fluviō | ex + ablative
+d: Vīlla prope ___ est. (rīpa) | rīpam | prope + accusative
+d: Saxa sub ___ sunt. (unda, plural) | undīs | where: sub + ablative
+d: Dominus sine ___ in hortō sedet. (servus, plural) | servīs | sine + ablative
+d: Inter ___ taberna est. (mūrus, plural) | mūrōs | inter + accusative
+d: Lūna in ___ est. (caelum) | caelō | -
+d: The wine is on the table. | Vīnum in mēnsā est / In mēnsā est vīnum / In mēnsā vīnum est / Vīnum est in mēnsā | in also means "on"
+d: The sailors walk to the inn. | Nautae ad tabernam ambulant / Ad tabernam nautae ambulant | a place: ad, not the dative
+d: He gives wine to the sailor. | Nautae vīnum dat / Vīnum nautae dat | a receiver: dative, not ad
+d: We sail across the river. | Trāns fluvium nāvigāmus | -
+d: The boys are fighting with stones. | Puerī saxīs pugnant / Saxīs puerī pugnant | a tool: no cum
+d: I am walking with a friend through the town. | Cum amīcō per oppidum ambulō / Per oppidum cum amīcō ambulō | -
+d: without water and wine | Sine aquā et vīnō / Sine vīnō et aquā | both are ablative
+f: cases : unda, uentus, saxum, nauigium
+read: Arīōn poēta
+> Arīōn poēta cum nautīs ad patriam nāvigat. || The poet Arion is sailing to his homeland with sailors.
+> Multum aurum in nāvigiō habet. Nautae aurum vident et cōnsilium malum parant. || He has a lot of gold on the ship. The sailors see the gold and prepare an evil plan.
+> Cum gladiīs ante poētam stant. Arīōn sine gladiō, sine amīcīs est. || They stand before the poet with swords. Arion has no sword and no friends.
+> Inter nautās stat et cantat: dē caelō, dē ventīs, dē undīs. || He stands among the sailors and sings: about the sky, the winds, the waves.
+> Tum ē nāvigiō in aquam cadit. || Then he falls from the ship into the water.
+> Sed sub undīs delphīnus est, et fābulae poētae delphīnō placent. || But under the waves there is a dolphin, and the dolphin likes the poet's stories.
+> Per undās, inter saxa, poētam ad rīpam portat. || Through the waves, between the rocks, it carries the poet to the shore.
+> Post nautae oppidum intrant et in tabernā vīnum exspectant. || Afterward the sailors enter the town and wait for wine in the inn.
+> "Ubi est Arīōn?" amīcī rogant. "In Ītaliā," respondent nautae. || "Where is Arion?" his friends ask. "In Italy," the sailors answer.
+> Sed ecce, Arīōn prope mēnsam stat! || But look, Arion is standing by the table!
+q: What do the sailors want? | The poet's gold | His sword / His ship / A song about wine
+q: What does Arion do among the swords? | He sings | He fights / He gives them wine / He calls a friend
+q: Who saves him? | A dolphin | A sailor / The wind / A god
+q: Where do the sailors say Arion is? | In Italy | Under the waves / In the inn / On the ship
+q: Where is he really? | Beside their table | On the ship / In Italy / On a rock
+talk: You run an inn beside a Roman harbor. Tell a traveler where things are, how to walk to the temple and the river, with whom people come, and what they travel without.

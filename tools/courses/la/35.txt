@@ -1,0 +1,53 @@
+name: Livy: the hand in the fire
+goal: Follow a historian who tells everything at full speed
+words: gloria, sedes, uelut, sedeo, abeo, regius, forte, facinus, consisto, sensus, aperio, uter, temere, stipendium, hostilis, uilis, inicio, miraculum, tribunal, scriba, sacrificium
+- Livy | Titus Livius (59 BC to AD 17) wrote the history of Rome from its beginnings in 142 books; 35 survive. He is less strict than Caesar and more colorful, because he wants you to see the scene. Our story is set in 508 BC, just after the last king was driven out. The Etruscan king Porsenna is starving Rome into surrender, and a young man, Gaius Mucius, slips into his camp with a dagger under his clothes.
+- Everything into one sentence | Where English uses four short sentences, Livy hangs three on one main verb. Take each participle and each *cum* clause as a step of the story, in the order you meet it, and give each its own English sentence. The main verb is the last step.
+t: Latin | step
+t: timēns scīscitārī uter rēx esset | He was afraid to ask which one was the king,
+t: nē ipse aperīret quis esset | or he would give away who he was.
+t: scrībam prō rēge obtruncat. | He cut down the clerk instead of the king.
+- The present for speed | At the high point Livy jumps into the present: *obtruncat*, *inicit*. English keeps the past or jumps too. A second trick is the infinitive in place of a main verb, with its subject in the nominative: *Clāmāre omnēs, currere, arma capere* (everyone was shouting, running, grabbing weapons). It gives a rush of actions without counting them.
+- *-ēre* for *-ērunt* | Historians and poets like the shorter ending of the perfect: *vēnēre* is *vēnērunt*, *fuēre* is *fuērunt*. Look at the stem: *vēnēre* has the perfect stem, so it cannot be an infinitive.
+- Adjectives without a noun | A neuter plural means "things": *fortia* (brave deeds), *hostīlia* (acts of an enemy), *omnia*. A genitive or an adjective with *est* says what is typical of someone: *Et facere et patī fortia Rōmānum est* (to do and to suffer brave things is the Roman way), *Rēgis est regere* (it is a king's job to rule).
+- *Ausus*, *conterritus* | Two kinds of perfect participle stand side by side. From an ordinary verb it is passive: *conterritus* (terrified). From a deponent it is active: *ausus* (having dared). If you are not sure, ask whether the verb has an active form.
+- Help with the text | *Eō* and *quō* are "to that place" and "where". *Uter* is "which of the two". *Trāxit fortūna facinus*: luck dragged the deed along. *Nisi exprōmeret*: unless he told. *Ēn tibi* is "here you are!", *tū vērō abī* is "you, just go away". *Iūs bellī* would have allowed the king to kill him.
+ok: Porsenna, Mūcium
+d: Mūcius rogāre nōn ausus est, ___ ipse quis esset aperīret. (so as not to) | nē | purpose: nē
+d: Nesciēbat uter rēx ___. (sum) | esset | indirect question
+d: Rēx īrā ___ ignem ferrī iussit. (commoveō, perfect participle) | commōtus | passive: moved
+d: Magnus clāmor: omnēs currere, arma ___. (capiō, like currere) | capere | infinitive for a main verb
+d: Mīlitēs ad flūmen ___. (veniō, perfect, short form) | vēnēre | the same as vēnērunt
+d: Et facere et patī ___ Rōmānum est. (fortis, "brave things") | fortia | neuter plural
+d: ___ est regere. (rēx, "it is a king's job") | Rēgis | genitive with est
+d: Multa ausus, nihil ___, iuvenis ante rēgem stābat. (timeō, present participle) | timēns | -
+d: Rēx, cum ā sēde suā ___, iuvenem dīmīsit. (surgō) | surrēxisset | earlier: pluperfect subjunctive
+d: Rēx iussit iuvenem ab igne ___. (trahō, "to be dragged") | trahī | passive infinitive
+d: Hostis hostem ___ voluī. (occīdō) | occīdere | -
+d: Vidē quam vīle corpus ___! (sum) | sit | indirect question, present
+d: I am a Roman citizen. | Cīvis Rōmānus sum / Rōmānus sum cīvis / Rōmānus cīvis sum / Sum cīvis Rōmānus / Cīvis Rōmāna sum | -
+d: He killed the scribe instead of the king. (scrība, prō, occīdō) | Scrībam prō rēge occīdit / Prō rēge scrībam occīdit | -
+d: Fearing the enemy, the citizens fled. (hostēs, timeō, fugiō) | Cīvēs hostēs timentēs fūgērunt / Hostēs timentēs cīvēs fūgērunt / Hostēs timentēs, cīvēs fūgērunt / Cīvēs, hostēs timentēs, fūgērunt | -
+d: When the king had heard this, he sent the young man home. (cum, haec, dīmittō) | Rēx cum haec audīvisset iuvenem domum dīmīsit / Rēx, cum haec audīvisset, iuvenem domum dīmīsit / Cum rēx haec audīvisset, iuvenem domum dīmīsit / Cum haec audīvisset, rēx iuvenem domum dīmīsit | -
+d: The king did not know who he was. (nesciō) | Rēx nesciēbat quis esset / Rēx nescīvit quis esset / Nesciēbat rēx quis esset | indirect question
+d: I wanted to kill the king. (occīdō) | Rēgem occīdere voluī / Rēgem occīdere volēbam / Voluī rēgem occīdere / Volēbam rēgem occīdere | -
+f: perfect : uenio, traho, iubeo
+f: pluperfect subjunctive : iubeo, conuenio
+read: Mucius and the king
+src: Livy, History of Rome, 2.12 (shortened)
+> Ubi eo venit, in confertissima turba prope regium tribunal constitit. || When he got there, he took his stand in the thickest of the crowd, close to the king's platform.
+> Ibi cum stipendium militibus forte daretur et scriba cum rege sedens pari fere ornatu multa ageret eumque milites volgo adirent, || It happened that the soldiers were being paid there. A clerk, sitting with the king in almost the same dress, was very busy, and the soldiers were all going up to him.
+> timens sciscitari uter Porsinna esset, ne ignorando regem semet ipse aperiret quis esset, quo temere traxit fortuna facinus, scribam pro rege obtruncat. || Mucius was afraid to ask which one was Porsinna, for fear that not knowing the king would show who he himself was. He let luck blindly guide the deed and cut down the clerk instead of the king.
+> "Romanus sum" inquit, "civis; C. Mucium vocant. || "I am a Roman citizen", he said. "They call me Gaius Mucius.
+> Hostis hostem occidere volui, nec ad mortem minus animi est, quam fuit ad caedem; et facere et pati fortia Romanum est." || As an enemy I wanted to kill an enemy, and I have no less courage for dying than I had for killing. To do and to suffer brave things is the Roman way."
+> Cum rex simul ira infensus periculoque conterritus circumdari ignes minitabundus iuberet nisi expromeret propere quas insidiarum sibi minas per ambages iaceret, || The king, blazing with anger and at the same time terrified by the danger, threatened to have fires lit around him unless he quickly told what plots he was hinting at with his dark threats.
+> "en tibi" inquit, "ut sentias quam vile corpus sit iis qui magnam gloriam vident"; dextramque accenso ad sacrificium foculo inicit. || "Here you are", said Mucius, "so that you may feel how cheap the body is to those who have great glory before their eyes", and he thrust his right hand into a brazier lit for a sacrifice.
+> Quam cum velut alienato ab sensu torreret animo, prope attonitus miraculo rex cum ab sede sua prosiluisset amoverique ab altaribus iuvenem iussisset, || As he let it burn as if his mind were cut off from all feeling, the king, almost thunderstruck by the marvel, jumped up from his seat and ordered the young man to be moved away from the altar.
+> "tu vero abi" inquit, "in te magis quam in me hostilia ausus." || "You, just go away", he said, "you have dared to be more of an enemy to yourself than to me."
+ok: Porsinna
+q: Quem Mūcius prō rēge occīdit? | Scrībam | Fīlium rēgis / Mīlitem Rōmānum / Lēgātum
+q: Cūr Mūcius nōn rogāvit uter rēx esset? | Nē ipse aperīret quis esset | Quod rēgem bene nōverat / Quod nēmō aderat / Quod nox erat
+q: Quid mīlitibus dabātur? | Stīpendium | Cibus / Vīnum / Arma nova
+q: Quid Mūcius in ignem iniēcit? | Dextram | Gladium / Togam / Epistulam
+q: Quid rēx postrēmō iussit? | Mūcium abīre | Mūcium occīdī / Rōmam incendī / Scrībam sepelīrī
+talk: You saw Mucius in the camp with your own eyes. Tell the tutor, a curious friend in Rome, what happened step by step, quickly and with feeling, what each man said and what it shows about Romans and about the king.

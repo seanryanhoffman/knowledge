@@ -1,0 +1,45 @@
+name: Verbs in -ar
+goal: Say what you and other people do every day
+words: hablar, trabajar, estudiar, escuchar, comprar, cocinar, caminar, llegar, tomar, usar, necesitar, buscar, mirar, ayudar, viajar, bailar, cantar, descansar, enseñar, practicar, música, trabajo, oficina, café, radio, hoy, siempre, nunca, ahora, noche, mañana, tarde
+- One verb, six endings | An English verb hardly changes: I work, you work, they work. A Spanish verb changes for each person, and the ending tells you who it is. Take *hablar* (to speak), drop *-ar*, and add the ending. Thousands of verbs follow this one pattern, so it is worth getting automatic.
+t: person | hablar | meaning
+t: yo | hablo | I speak
+t: tú | hablas | you speak (one friend)
+t: él, ella, usted | habla | he, she speaks; you speak (formal)
+t: nosotros, nosotras | hablamos | we speak
+t: ustedes, ellos, ellas | hablan | you all speak; they speak
+- You can usually drop the pronoun | The ending already says who, so Spanish leaves the pronoun out: *Trabajo en una oficina* means "I work in an office". Saying *yo trabajo* every time sounds as if you keep pointing at yourself. Use the pronoun for contrast (*Yo cocino y ella descansa*, I cook and she rests) or when *habla* could be he, she or you.
+- One present for two in English | *Estudio español* means both "I study Spanish" and "I'm studying Spanish". Do not translate "am" or "do" word by word: "I am working" is just *trabajo*, and "Do you work?" is *¿Trabajas?*
+- *Usted* takes the third person | *Usted* means "you", but its verb is the one for he and she: *¿Usted habla inglés?* The same goes for *ustedes*, which works like "they": *Ustedes cantan bien* (You all sing well).
+- No | Put *no* right before the verb. There is no "don't": *No trabajo hoy* (I'm not working today). With *nunca* (never) before the verb you need no *no*: *Nunca bailo* (I never dance).
+- Verbs that hide a preposition | Some English prepositions are already inside the Spanish verb. *Buscar* is "to look for", *escuchar* is "to listen to" and *mirar* is "to look at", so you say *Busco un café* and *Escucho música*, with no extra word.
+d: Yo ___ español. (hablar) | hablo | yo: -o
+d: Tú ___ en casa. (trabajar) | trabajas | tú: -as
+d: Ana ___ muy bien. (cantar) | canta | one person: -a
+d: Nosotros ___ café. (tomar) | tomamos | nosotros: -amos
+d: Ellos ___ música. (escuchar) | escuchan | they: -an
+d: ¿Usted ___ inglés? (hablar) | habla | usted goes with the he/she form
+d: Ustedes ___ mucho. (caminar) | caminan | ustedes goes with the they form
+d: Mi amiga y yo ___ hoy. (cocinar) | cocinamos | "my friend and I" is we
+d: Busco ___ café. (a) | un | buscar already means "look for"
+d: I work in an office. | Trabajo en una oficina / Yo trabajo en una oficina | -
+d: She is studying Spanish. | Estudia español / Ella estudia español | one present for "studies" and "is studying"
+d: We don't dance. | No bailamos / Nosotros no bailamos / Nosotras no bailamos | no goes right before the verb
+d: Do you need help? (to a friend) | ¿Necesitas ayuda? / ¿Tú necesitas ayuda? | no word for "do"
+d: I never listen to the radio. | Nunca escucho la radio / No escucho nunca la radio / Yo nunca escucho la radio | -
+d: They arrive tomorrow. | Llegan mañana / Ellos llegan mañana / Ellas llegan mañana / Mañana llegan | -
+d: I cook and she rests. | Yo cocino y ella descansa | pronouns, because the two are contrasted
+f: present : hablar, trabajar, llegar, necesitar, buscar
+read: Dos hermanas
+> Marta y Elena son hermanas, pero son muy diferentes. || Marta and Elena are sisters, but they are very different.
+> Marta trabaja en una oficina. Llega temprano y toma mucho café. || Marta works in an office. She arrives early and drinks a lot of coffee.
+> Elena no trabaja en una oficina. Enseña música en una escuela y canta por la noche en un restaurante. || Elena doesn't work in an office. She teaches music in a school and sings at night in a restaurant.
+> Hoy Marta está cansada. No cocina y no escucha la radio. || Today Marta is tired. She doesn't cook and doesn't listen to the radio.
+> Camina a un restaurante pequeño. Una mujer canta. || She walks to a small restaurant. A woman is singing.
+> Marta mira a la mujer. ¡Es Elena! || Marta looks at the woman. It's Elena!
+> Ahora Marta nunca toma café por la noche. Escucha a su hermana. || Now Marta never drinks coffee at night. She listens to her sister.
+q: Where does Marta work? | In an office | In a school / In a restaurant / On the radio
+q: What does Elena teach? | Music | Spanish / Cooking / Dance
+q: Why doesn't Marta cook today? | She is tired | She has no food / She is at work / Elena cooks
+q: Who is singing in the restaurant? | Elena | Marta / A stranger / The teacher's mother
+talk: You meet someone at a party in Mexico City. Tell each other where you work, what you study, and what you always and never do on a normal day.

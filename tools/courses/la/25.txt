@@ -1,0 +1,56 @@
+name: The present subjunctive
+goal: Wish, suggest and wonder: long live, let us go, what should I do?
+words: maneo, incipio, comes, quantum, sustineo, paene, sonus, utinam, aro, incolumis, deleo, progredior, pons, despero, rescindo, nato, celer, exercitus
+- A second way to say a verb | So far every verb has stated facts or asked about them. The subjunctive is for what is wished, proposed or doubted. English has scraps of it: "Long live the king", "be that as it may". Latin has a full set of forms and uses them all the time. This unit has the present and its uses in a main sentence.
+- Change the vowel | The endings are the ones you know, with *-m* for "I". Only the vowel before them changes: *-ō, -āre* verbs take *e*, and all the others take *a*. A memory aid: the words "we fear a liar" have the vowels e, ea, a, ia in the order of the conjugations.
+t: person | laudō | moneō | mittō | capiō | audiō
+t: I | laudem | moneam | mittam | capiam | audiam
+t: you, one | laudēs | moneās | mittās | capiās | audiās
+t: he, she, it | laudet | moneat | mittat | capiat | audiat
+t: we | laudēmus | moneāmus | mittāmus | capiāmus | audiāmus
+t: you, several | laudētis | moneātis | mittātis | capiātis | audiātis
+t: they | laudent | moneant | mittant | capiant | audiant
+- *Sim*, *possim*, *velim*, *eam* | The most useful verbs go their own way. The first three have *i*: *sim, sīs, sit, sīmus, sītis, sint*, and just so *possim* and *velim*. "To go" has *eam, eās, eat, eāmus, eātis, eant*. The passive and the deponents take the passive endings: *laudētur* (let him be praised), *sequāmur* (let us follow).
+- Wishes | *Vīvat rēx!* is "Long live the king!" Often *utinam* (if only, I wish) opens the wish: *Utinam veniat!* (I hope he comes!) "Not" in a wish is *nē*: *Utinam nē cadat!* (I hope he doesn't fall!)
+- Let us, let him | The "we" form proposes something: *Eāmus!* (Let's go!), *Gaudeāmus!* (Let us rejoice!). The "he" and "they" forms give an order at a distance: *Taceat!* (Let him be quiet!) "Not" is again *nē*: *Nē timeāmus* (Let's not be afraid).
+- What should I do? | A question to yourself, when you are at a loss, is also subjunctive: *Quid faciam?* (What am I to do?), *Quō fugiāmus?* (Where should we run?) Here "not" is *nōn*: *Cūr nōn rīdeam?* (Why shouldn't I laugh?)
+- Future or subjunctive? | In *mittō* and *audiō* verbs the two look alike. The future has *e*, the subjunctive has *a*: *mittet* (he will send), *mittat* (let him send). The "I" form *mittam* is both, and the sentence decides. In *laudō* the *e* itself is the subjunctive: *laudet* (let him praise), but *laudābit* (he will praise).
+d: Vīvat rēgīna et diū ___! (regō) | regat | a wish, like vīvat
+d: ___ ad forum! (eō, let us) | Eāmus | -
+d: Utinam amīcus meus mox ___! (veniō) | veniat | wish: a in the ending
+d: Nē ___, amīcī! (timeō, let us) | timeāmus | nē for "not"
+d: Quid ___? Nihil sciō. (dīcō, I) | dīcam | a question at a loss
+d: Discipulī magistrum ___! (audiō, let them) | audiant | -
+d: Pāx in terrā ___! (sum, let there be) | sit | -
+d: Puer nunc ___, nam fessus est. (dormiō, let him) | dormiat | -
+d: Utinam cīvēs hanc lēgem ___! (laudō) | laudent | laudō verbs take e
+d: Ducem ___, mīlitēs! (sequor, let us) | sequāmur | deponent: passive endings
+d: Let's drink wine! | Vīnum bibāmus / Bibāmus vīnum | -
+d: Let the slaves be free! | Servī līberī sint / Servī sint līberī / Sint servī līberī / Līberī sint servī / Sint līberī servī | sint from sum
+d: What should we do? (faciō) | Quid faciāmus | subjunctive, no word for "should"
+d: I hope he can stay! (utinam, possum, maneō) | Utinam manēre possit / Utinam possit manēre | -
+d: Let's not flee! | Nē fugiāmus | -
+d: Let him send a letter! | Epistulam mittat / Mittat epistulam | mittet would be "he will send"
+f: present subjunctive : laudo, moneo, mitto, audio, possum
+f: passive present subjunctive : laudo, capio
+read: Horātius in ponte
+> Porsenna, rēx Etrūscōrum, cum magnō exercitū Rōmam petit. Inter hostēs et urbem est ūnus pōns. || Porsenna, king of the Etruscans, is making for Rome with a large army. Between the enemy and the city there is one bridge.
+> Rōmānī hostēs vident et fugere incipiunt. "Quid faciāmus?" clāmant. "Fugiāmus! Urbem relinquāmus!" || The Romans see the enemy and begin to run. "What are we to do?" they shout. "Let's flee! Let's leave the city!"
+> Sed Horātius in ponte stat. "Quō fugiāmus" inquit "urbe captā? Nē dēspērēmus!" || But Horatius stands on the bridge. "Where are we to flee", he says, "once the city is taken? Let us not lose hope!"
+> "Vōs pontem rescindite! Ego hostēs sustinēbō." || "You, cut down the bridge! I will hold off the enemy."
+> "Dī tē servent, Horātī!" inquiunt illī, et celerēs ad opus currunt. || "May the gods keep you safe, Horatius!" they say, and run quickly to the work.
+> Duo comitēs cum eō manent; cēterī pontem ferrō et ignī dēlent. || Two comrades stay with him; the others destroy the bridge with iron and fire.
+> Iam pōns paene cadit. "Redeant comitēs meī!" clāmat Horātius. "Ego sōlus maneam!" || Now the bridge is almost falling. "Let my comrades go back!" shouts Horatius. "Let me stay alone!"
+> Etrūscī ūnum virum vident. "Cūr stāmus?" clāmant. "Prōgrediāmur!" || The Etruscans see a single man. "Why are we standing here?" they shout. "Let's advance!"
+> Tum pōns magnō sonō in aquam cadit. Horātius sē ad flūmen vertit. || Then the bridge falls into the water with a great crash. Horatius turns to the river.
+> "Tiberīne pater," inquit "tē precor: haec arma et hunc mīlitem accipiās!" || "Father Tiber", he says, "I pray you: may you receive these weapons and this soldier!"
+> Armātus in Tiberim dēsilit et ad suōs incolumis natat. || In full armor he jumps down into the Tiber and swims unharmed to his own people.
+> "Vīvat Horātius!" clāmant cīvēs. "Utinam urbs semper tālēs virōs habeat!" || "Long live Horatius!" shout the citizens. "May the city always have such men!"
+> Tantum agrī accipit quantum ūnō diē arāre potest. || He receives as much land as he can plow in a single day.
+ok: Porsenna, Tiberīne
+q: Quid est inter hostēs et urbem? | Pōns | Mōns / Silva / Mūrus novus
+q: Quot comitēs cum Horātiō manent? | Duo | Nēmō / Decem / Omnēs
+q: Quid cēterī faciunt? | Pontem dēlent | Hostēs petunt / Dormiunt / In flūmen dēsiliunt
+q: Quem Horātius precātur? | Tiberim | Patrem suum / Senātum / Comitēs suōs
+q: Quantum agrī Horātius accipit? | Quantum ūnō diē arāre potest | Quantum rēx habet / Quantum ē ponte videt / Nihil
+talk: Your group of travelers has lost its way at night. Propose what everyone should do, wonder aloud where to go, wish for help and say what the others are to do; the tutor keeps finding reasons against it.

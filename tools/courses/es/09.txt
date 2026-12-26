@@ -1,0 +1,63 @@
+name: Numbers, time and dates
+goal: Count, tell the time, and say when something happens
+words: dos, tres, cuatro, cinco, seis, siete, ocho, nueve, diez, once, doce, trece, catorce, quince, veinte, treinta, cuarenta, cincuenta, sesenta, setenta, ochenta, noventa, cien, mil, número, hora, minuto, medio, semana, mes, fecha, lunes, martes, miércoles, jueves, viernes, sábado, domingo, enero, febrero, marzo, abril, mayo, junio, julio, agosto, septiembre, octubre, noviembre, diciembre, primero, primavera, verano, otoño, invierno, cumpleaños, fiesta, clase, medianoche, mediodía
+- From 0 to 29 | Up to fifteen each number has its own name. From sixteen on they are built: *dieciséis* is *diez y seis* written as one word. The twenties are one word too, and three of them, besides *dieciséis*, carry an accent: *veintidós*, *veintitrés*, *veintiséis*.
+t: 0–9 | 10–19 | 20–29
+t: cero | diez | veinte
+t: uno | once | veintiuno
+t: dos | doce | veintidós
+t: tres | trece | veintitrés
+t: cuatro | catorce | veinticuatro
+t: cinco | quince | veinticinco
+t: seis | dieciséis | veintiséis
+t: siete | diecisiete | veintisiete
+t: ocho | dieciocho | veintiocho
+t: nueve | diecinueve | veintinueve
+- From 30 on | Now it is three words, with *y* between tens and ones: *treinta y dos*. There is no *y* after hundreds: *ciento diez* (110). *Cien* is exactly 100; with a smaller number behind it, it becomes *ciento*. Years are read as full numbers: 1998 is *mil novecientos noventa y ocho*, never "nineteen ninety-eight".
+t: tens | hundreds | thousands
+t: 30 treinta | 100 cien | 1,000 mil
+t: 40 cuarenta | 200 doscientos | 2,000 dos mil
+t: 50 cincuenta | 300 trescientos | 10,000 diez mil
+t: 60 sesenta | 500 quinientos | 100,000 cien mil
+t: 70 setenta | 700 setecientos | 1,000,000 un millón
+t: 80 ochenta | 900 novecientos | 2,000,000 dos millones
+- Numbers that agree | Numbers ending in one copy *un* and *una*: *veintiún años*, *veintiuna semanas*, *treinta y un días*. The hundreds from 200 on have a feminine: *doscientas personas*. All others never change.
+- What time is it? | Ask *¿Qué hora es?* The hour is feminine and takes the article, because *hora* is understood. One o'clock is singular, *Es la una*; all others are plural, *Son las dos*. Add minutes with *y*. Before the hour, many people say *Son las seis menos diez*; in Mexico you will more often hear *Faltan diez para las seis*.
+t: time | Spanish
+t: 1:00 | Es la una.
+t: 2:10 | Son las dos y diez.
+t: 3:15 | Son las tres y cuarto.
+t: 4:30 | Son las cuatro y media.
+t: 5:45 | Son las seis menos cuarto.
+- At what time? | "At" is *a*: *¿A qué hora llegas? A las ocho.* After a clock time, morning is *de la mañana*, afternoon *de la tarde* and evening *de la noche*. Without a clock time use *por*: *Estudio por la mañana* (I study in the morning).
+- Days of the week | They take *el* or *los* instead of "on": *El lunes trabajo* (On Monday I'm working), *Los lunes trabajo* (On Mondays I work). Only *sábado* and *domingo* change in the plural: *los sábados*. Days and months are written with a small letter.
+- Dates | Say the day first, with *de* before the month and the year: *el cinco de mayo de dos mil diez*. The first of the month is *el primero*: *el primero de enero*. The other days use plain numbers. With a month or a season alone, "in" is *en*: *en julio*, *en verano*.
+d: ___ las dos de la tarde. (ser) | Son | plural from two on
+d: ___ la una y media. (ser) | Es | one o'clock is singular
+d: Son las cuatro y ___. (4:30) | media / treinta | -
+d: Son las siete y ___. (7:15) | cuarto / quince | -
+d: La fiesta es ___ sábado. (on) | el | no word for "on"
+d: La clase termina ___ las once. (at) | a | -
+d: Hoy es el ___ de enero. (first) | primero | only the first is special
+d: Hay ___ sillas en la sala. (21) | veintiuna | it agrees with sillas
+d: La escuela tiene ___ estudiantes. (100) | cien | exactly 100
+d: Hay ___ personas en la plaza. (500) | quinientas | feminine, irregular
+d: sixteen books | dieciséis libros | one word, with an accent
+d: thirty-one days | treinta y un días | un before a masculine noun
+d: What time is it? | ¿Qué hora es? / ¿Qué horas son? | -
+d: The train arrives at eight in the morning. | El tren llega a las ocho de la mañana / A las ocho de la mañana llega el tren | with a clock time: de la mañana
+d: I don't work on Sundays. | No trabajo los domingos / Los domingos no trabajo / Yo no trabajo los domingos | -
+d: My birthday is in July. | Mi cumpleaños es en julio | -
+d: Today is Thursday, March tenth. | Hoy es jueves, diez de marzo / Hoy es jueves diez de marzo / Hoy es jueves, el diez de marzo / Hoy es jueves 10 de marzo / Hoy es jueves, 10 de marzo | small letters
+read: La noche del quince
+> Es el quince de septiembre. Son las once menos diez de la noche. En la plaza hay miles de personas. || It is September 15. It is ten to eleven at night. In the square there are thousands of people.
+> A las once el presidente o la presidenta toca una campana en el Palacio Nacional de México. La gente grita: "¡Viva México!" || At eleven the president rings a bell at the National Palace. The people shout: "Long live Mexico!"
+> La campana es del pueblo de Dolores. El dieciséis de septiembre de mil ochocientos diez, muy temprano, el cura Miguel Hidalgo llama a la gente con ella. Así comienza la Independencia. || The bell is from the town of Dolores. On September 16, 1810, very early, the priest Miguel Hidalgo calls the people with it. That is how Independence begins.
+> ¿Y por qué es la fiesta el quince por la noche? Muchos creen que es por el cumpleaños del presidente Porfirio Díaz. || And why is the party on the night of the fifteenth? Many believe it is because of President Porfirio Díaz's birthday.
+> Su cumpleaños es el quince, sí, pero la fiesta es más vieja que su gobierno. || His birthday is the fifteenth, yes, but the party is older than his government.
+q: At what time does the bell ring in Mexico City? | At eleven at night | At ten at night / At midnight / Early in the morning
+q: Where is the bell from? | The town of Dolores | Spain / Puebla / The president's house
+q: When did Hidalgo call the people? | September 16, 1810 | September 15, 1810 / September 16, 1910 / May 5, 1810
+q: What do many people believe about the date? | It was chosen for a president's birthday | It is a mistake in the calendar / It is Hidalgo's birthday / It is a church holiday
+q: Why can't that be the whole story? | The celebration is older than his government | Díaz was born in May / Díaz disliked parties / The bell is new
+talk: You and a friend are trying to find a time to meet this week. Say on which days and at what times you work, study and are free, and agree on a day, a date and an hour.

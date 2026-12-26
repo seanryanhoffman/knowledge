@@ -1,0 +1,71 @@
+name: The past subjunctive
+goal: Say what you wanted, hoped or doubted back then, and ask for things very politely
+words: barrer, mono, bruja, turismo, guardia, vigilar, pisar, superficie, misterio, carretera, ave, sospechar, extraterrestre, dibujar, ganancia, figura, línea, vuelo, medir, alemán, gigante, suelo, ciego, pista, atraer
+ok: Reiche
+- When you need it | The reasons for the subjunctive stay the same: wanting, feeling, doubting, the unknown. What changes is the time. If the first verb is in the past, the second goes into the past subjunctive: *Quiero que vengas* (I want you to come), *Quería que vinieras* (I wanted you to come).
+- The forms come from *ellos* | Take the preterite for *ellos*, drop *-ron*, and add *-ra*, *-ras*, *-ra*, *-ramos*, *-ran*. This works for every verb in the language, with no exceptions. The *nosotros* form has an accent.
+t: person | hablar (hablaron) | comer (comieron) | tener (tuvieron)
+t: yo | hablara | comiera | tuviera
+t: tú | hablaras | comieras | tuvieras
+t: él, ella, usted | hablara | comiera | tuviera
+t: nosotros, nosotras | habláramos | comiéramos | tuviéramos
+t: ustedes, ellos, ellas | hablaran | comieran | tuvieran
+- So learn the *ellos* preterite well | Whatever is odd there is odd here.
+t: verb | ellos, preterite | past subjunctive
+t: ser, ir | fueron | fuera
+t: decir | dijeron | dijera
+t: hacer | hicieron | hiciera
+t: poder | pudieron | pudiera
+t: dormir | durmieron | durmiera
+t: leer | leyeron | leyera
+- The twin in *-se* | Every form has a second version with *-se*: *hablase*, *tuviese*, *fuésemos*. The meaning is the same. You will meet it in books and in Spain. Recognize it, and use *-ra* yourself.
+- The same triggers, one step back | Compare the pairs. The first verb decides which column you are in. The conditional counts as past here too.
+t: now | then
+t: Espero que estés bien. | Esperaba que estuvieras bien.
+t: Me pide que espere. | Me pidió que esperara.
+t: Dudo que lo sepa. | Dudaba que lo supiera.
+t: Es mejor que te vayas. | Sería mejor que te fueras.
+t: Busco a alguien que cocine. | Buscaba a alguien que cocinara.
+- Before, so that, without | *Antes de que*, *para que* and *sin que* take the subjunctive in the past as well: *Salió sin que nadie lo viera* (He left without anyone seeing him). But *cuando* with a past event is a plain fact: *cuando llegó*.
+- Very polite | *Quisiera* is a gentle "I would like": *Quisiera hablar con usted* (I would like to speak with you). You will also hear *pudiera* and *debiera* in place of *podría* and *debería*.
+- *Ojalá* with little hope | *Ojalá venga* means "I hope she comes", and she may. *Ojalá viniera* means "I wish she would come", and you do not expect it. So "I wish I had more time" is *Ojalá tuviera más tiempo*.
+d: Quería que tú ___ conmigo. (venir) | vinieras / vinieses | from vinieron
+d: Ayer mi jefa me pidió que ___ temprano. (llegar) | llegara / llegase | -
+d: Era importante que nosotros ___ juntos. (estar) | estuviéramos / estuviésemos | with an accent
+d: Yo no creía que ellos ___ la verdad. (decir) | dijeran / dijesen | from dijeron, with no i
+d: Buscaban a alguien que ___ alemán. (saber) | supiera / supiese | not found yet
+d: Se fue antes de que yo ___ hablar con él. (poder) | pudiera / pudiese | -
+d: Me sorprendió que no ___ nadie en la calle. (haber) | hubiera / hubiese | from hubieron
+d: Le leí un cuento para que se ___. (dormir) | durmiera / durmiese | from durmieron
+d: Ojalá ___ más tiempo, pero trabajo todo el día. (tener, yo) | tuviera / tuviese | not the case
+d: Cuando ella ___ anoche, yo ya dormía. (llegar) | llegó | a past fact, no subjunctive
+d: ___ hablar con el director, por favor. (querer, yo, -ra form) | Quisiera | very polite
+d: I wanted you to know it. (tú) | Quería que lo supieras / Quería que tú lo supieras / Yo quería que lo supieras / Yo quería que tú lo supieras / Quería que lo supieses | -
+d: They told us to wait. (decir) | Nos dijeron que esperáramos / Nos dijeron que esperásemos / Ellos nos dijeron que esperáramos / Ellas nos dijeron que esperáramos | an order in the past
+d: There was nobody who could help me. | No había nadie que pudiera ayudarme / No había nadie que me pudiera ayudar / No había nadie que pudiese ayudarme / No había nadie que me pudiese ayudar | nobody: subjunctive
+d: I would like you to come. (tú, me gustaría) | Me gustaría que vinieras / Me gustaría que tú vinieras / Me gustaría que vinieses / A mí me gustaría que vinieras | after a conditional
+d: My mother didn't want me to go out. (mi mamá, salir) | Mi mamá no quería que saliera / Mi mamá no quería que yo saliera / Mi mamá no quería que saliese / Mi mamá no quería que yo saliese | -
+d: I wanted to sleep. | Quería dormir / Yo quería dormir | same person: infinitive
+f: imperfect subjunctive : hablar, tener, ser, decir, poder, pedir, hacer, saber
+read: La mujer de la escoba
+> En el sur del Perú hay un desierto donde casi nunca llueve. || In the south of Peru there is a desert where it almost never rains.
+> Hace unos dos mil años, el pueblo nazca dibujó allí líneas y figuras gigantes: un mono, una araña, varias aves. || Some two thousand years ago, the Nazca people drew giant lines and figures there: a monkey, a spider, several birds.
+> Para hacerlas, quitaban las piedras oscuras de la superficie hasta que aparecía la tierra más clara de abajo. || To make them, they removed the dark stones from the surface until the lighter earth below appeared.
+> Desde el suelo es difícil entender los dibujos. Durante siglos, la gente cruzó el desierto sin que nadie les diera mucha importancia. || From the ground it is hard to make out the drawings. For centuries people crossed the desert without anyone giving them much importance.
+> Incluso se construyó una carretera que cortó en dos un lagarto enorme. || A highway was even built that cut an enormous lizard in two.
+> En los años cuarenta llegó Maria Reiche, una matemática alemana. Quería que alguien midiera las líneas antes de que desaparecieran, y como no había nadie que lo hiciera, lo hizo ella. || In the forties Maria Reiche arrived, a German mathematician. She wanted someone to measure the lines before they disappeared, and as there was nobody to do it, she did it herself.
+> Vivía en un cuarto pequeño, sin agua ni luz. Todos los días salía al desierto con una escalera, una cinta para medir y una escoba. || She lived in a small room, without water or electricity. Every day she went out into the desert with a ladder, a measuring tape and a broom.
+> Con la escoba barría el polvo para que las figuras volvieran a verse. || With the broom she swept away the dust so that the figures could be seen again.
+> A los vecinos les parecía muy raro que una extranjera barriera el desierto. Algunos sospechaban que era una bruja; otros, que buscaba oro. || The neighbors found it very odd that a foreign woman should sweep the desert. Some suspected that she was a witch; others, that she was looking for gold.
+> Años más tarde, un escritor contó al mundo que las líneas eran pistas para naves extraterrestres. || Years later, a writer told the world that the lines were runways for extraterrestrial ships.
+> A Reiche le molestaba que la gente creyera eso. Pero el libro atrajo a miles de turistas, que pisaban los dibujos y dejaban huellas que no se borran. || It annoyed Reiche that people believed that. But the book attracted thousands of tourists, who stepped on the drawings and left tracks that do not go away.
+> Entonces ella usó las ganancias de sus propios libros para pagar guardias que vigilaran el lugar. || Then she used the profits from her own books to pay guards to watch over the place.
+> También mandó construir una torre junto a la carretera, para que los visitantes vieran las figuras sin tocarlas. || She also had a tower built beside the highway, so that visitors could see the figures without touching them.
+> Dedicó más de cincuenta años a unas líneas que otros habían dibujado. Murió en 1998, casi ciega, a los noventa y cinco años. || She devoted more than fifty years to lines that others had drawn. She died in 1998, almost blind, at the age of ninety-five.
+> Hoy el aeropuerto de Nazca lleva su nombre, y ya nadie se ríe de la mujer de la escoba. || Today the airport of Nazca bears her name, and nobody laughs at the woman with the broom anymore.
+q: ¿Cómo hicieron las figuras los nazcas? | Quitando las piedras oscuras de la superficie | Pintando la arena de blanco / Poniendo piedras blancas en fila / Quemando las plantas del desierto
+q: ¿Qué quería Reiche? | Que alguien midiera las líneas antes de que desaparecieran | Que construyeran una carretera / Que los vecinos le dieran una casa / Que se vendieran las piedras
+q: ¿Para qué usaba la escoba? | Para quitar el polvo de las figuras | Para limpiar su cuarto / Para asustar a los turistas / Para borrar las huellas de los carros
+q: ¿Qué le molestaba? | Que la gente creyera en naves extraterrestres | Que hiciera tanto calor / Que sus libros no se vendieran / Que los guardias llegaran tarde
+q: ¿Para qué sirve la torre? | Para que se vean las figuras sin pisarlas | Para que los aviones no se pierdan / Para que los guardias duerman / Para medir el viento
+talk: You and an old friend remember your parents. Tell each other what they wanted you to do, what they didn't let you do, what they were afraid would happen, and what you wish were different today.

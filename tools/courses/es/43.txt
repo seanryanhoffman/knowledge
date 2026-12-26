@@ -1,0 +1,64 @@
+name: The finer points of the subjunctive
+goal: Express wishes, regrets, doubts and comparisons with things that are not so
+words: quizá, vagón, asiento, casualidad, posibilidad, conductor, entrevista, fantasma, decisión, oportunidad, incertidumbre, rumbo, ilusión, remoto, paisaje
+- *Ojalá*: three distances | *Ojalá* needs no *que* and always takes the subjunctive. The tense says how far the wish is from reality.
+t: form | meaning | example
+t: present subjunctive | it may happen | Ojalá venga.
+t: imperfect subjunctive | unlikely, or not so now | Ojalá viniera.
+t: pluperfect subjunctive | too late | Ojalá hubiera venido.
+- Perhaps | *Quizá, quizás* and *tal vez* take the subjunctive when you feel real doubt and the indicative when you think it is likely: *Quizá tenga razón*, *Quizá tiene razón*. Placed after the verb they always leave it in the indicative: *Tiene razón, quizá*. *A lo mejor* means the same but always takes the indicative: *A lo mejor viene*. That is the mistake to watch for.
+- *Como si*: as if | It compares with something that is not true, so it takes the imperfect subjunctive, never the present: *Habla como si lo supiera todo* (He talks as if he knew everything). For something earlier, use the pluperfect: *Me miró como si hubiera visto un fantasma* (She looked at me as if she had seen a ghost).
+- *El hecho de que* | "The fact that" mostly takes the subjunctive in Spanish, although a fact is a fact. The reason is that you are not announcing it but commenting on it: *El hecho de que sea joven no importa* (The fact that he is young doesn't matter). The same happens with *que* at the head of a sentence: *Que esté cansado es normal*. When the point is to report the fact as news, the indicative is also possible.
+- *De haber sabido* | *De* + infinitive can replace a whole *si* clause, usually about the past: *De haberlo sabido, no habría venido* equals *Si lo hubiera sabido, no habría venido*. It is a little formal, but you hear it often in regrets: *De haber sabido...* (If only I had known...).
+- *Haya lo que haya* | Repeat the subjunctive around *lo que, donde, quien* or *como* to say "no matter what": *pase lo que pase* (whatever happens), *digan lo que digan* (whatever they say), *sea como sea* (be that as it may), *vayas donde vayas* (wherever you go). With two options: *quieras o no quieras* (whether you want to or not).
+- Small frames that call for it | *Que yo sepa* is "as far as I know"; *que yo recuerde* is "as far as I remember". *Ni que* protests: *¡Ni que fuera rico!* (It's not as if I were rich!). *Quién* + imperfect subjunctive is an envious sigh: *¡Quién pudiera dormir así!* (If only I could sleep like that!).
+- Two forms, one meaning | The imperfect subjunctive has two sets of endings, *-ra* and *-se*: *hablara* or *hablase*, *hubiera* or *hubiese*. They mean the same. Use *-ra*, which is far more common in Latin America, and recognize *-se* when you read.
+d: Ojalá no ___ mañana. (llover, it is possible) | llueva | possible: present subjunctive
+d: Ojalá ___ más dinero, pero no tengo. (tener, yo) | tuviera / tuviese | not so now: imperfect subjunctive
+d: Ojalá me lo ___ dicho ayer; ya es tarde. (haber, tú) | hubieras / hubieses | too late: pluperfect subjunctive
+d: A lo mejor ___ en casa, vamos a ver. (estar, ella) | está | a lo mejor + indicative
+d: Me trata como si ___ un niño. (ser, yo) | fuera / fuese | como si + imperfect subjunctive
+d: Actúa como si no ___ pasado nada. (haber) | hubiera / hubiese | something earlier: pluperfect
+d: Pase lo que ___, estaré contigo. (pasar) | pase | the verb is repeated
+d: Que yo ___, no hay nadie en casa. (saber) | sepa | as far as I know
+d: De ___ sabido, me quedo en casa. (haber) | haber | de + infinitive replaces the si clause
+d: ¡Ni que ___ millonario! (ser, yo) | fuera / fuese | ni que + imperfect subjunctive
+d: I hope they win! (possible; ojalá, ganar) | ¡Ojalá ganen! / Ojalá ganen / ¡Ojalá que ganen! / Ojalá que ganen | -
+d: He talks as if he knew everything. (saberlo todo) | Habla como si lo supiera todo / Él habla como si lo supiera todo / Habla como si lo supiese todo | -
+d: Maybe she is right. (real doubt; quizá, razón) | Quizá tenga razón / Quizá ella tenga razón / Quizás tenga razón / Quizás ella tenga razón | doubt: subjunctive
+d: The fact that he is young doesn't matter. (importar) | El hecho de que sea joven no importa / El hecho de que él sea joven no importa / No importa el hecho de que sea joven | -
+d: Whatever they say, I'm going to go. (decir, ir) | Digan lo que digan, voy a ir / Digan lo que digan, yo voy a ir / Voy a ir, digan lo que digan | -
+d: As far as I remember, the store closes at eight. (tienda) | Que yo recuerde, la tienda cierra a las ocho / La tienda cierra a las ocho, que yo recuerde | -
+d: If only I could sleep like that! (the envious sigh with quién) | ¡Quién pudiera dormir así! / Quién pudiera dormir así / ¡Quién pudiese dormir así! | -
+f: imperfect subjunctive : saber, poder, ser, tener, ver
+f: present subjunctive : pasar, saber, decir, ir
+read: El tren equivocado
+> Quizá hayas tenido alguna vez un sueño así: subes a un tren, te sientas, y cuando arranca comprendes que no es el tuyo. || Perhaps you have had a dream like this some time: you get on a train, you sit down, and as it starts to move you realize that it isn't yours.
+> A mí me pasó despierta, un martes de noviembre. || To me it happened awake, one Tuesday in November.
+> Iba a una entrevista de trabajo. Había dormido poco y caminaba por el andén como si alguien me empujara. || I was on my way to a job interview. I had slept little, and I was walking along the platform as if someone were pushing me.
+> Subí al primer tren que vi. De haber levantado la vista, habría leído otro destino. || I got on the first train I saw. Had I looked up, I would have read another destination.
+> El revisor miró mi boleto y luego me miró a mí, con lástima. || The conductor looked at my ticket and then at me, with pity.
+> —Señorita, este tren va a la costa. Y que yo sepa, no para hasta dentro de tres horas. || "Miss, this train goes to the coast. And as far as I know, it doesn't stop for another three hours."
+> Me puse a llorar como si se hubiera muerto alguien. || I began to cry as if someone had died.
+> Frente a mí viajaba una mujer muy mayor, con un abrigo verde y una maleta sin ruedas. || Across from me sat a very old woman, with a green coat and a suitcase without wheels.
+> Quién sabe por qué, sacó dos naranjas y me dio la más grande, como si nos conociéramos de toda la vida. || Who knows why, she took out two oranges and gave me the bigger one, as if we had known each other all our lives.
+> —¿Era importante? —me preguntó. || "Was it important?" she asked me.
+> —Era un buen trabajo. Ojalá hubiera salido de casa cinco minutos antes. || "It was a good job. If only I had left home five minutes earlier."
+> —Ojalá, ojalá —repitió ella, como si probara la palabra—. ¿Y lo quería usted, ese trabajo? || "If only, if only," she repeated, as if she were tasting the word. "And did you want it, that job?"
+> Abrí la boca para decir que sí. El hecho de que no me saliera la respuesta me asustó más que el tren. || I opened my mouth to say yes. The fact that the answer did not come frightened me more than the train.
+> Le conté entonces lo que no le había contado a nadie: que llevaba años dibujando mapas de lugares que no existen, y que me daba vergüenza enseñarlos. || Then I told her what I had told no one: that for years I had been drawing maps of places that do not exist, and that I was ashamed to show them.
+> Esperé a que se riera, o a que me dijera, como todos, que con eso no se come. || I waited for her to laugh, or to tell me, like everyone else, that you can't eat off that.
+> No se rio. Me pidió que le dibujara uno. || She didn't laugh. She asked me to draw her one.
+> Pasamos tres horas inventando una isla. Ella ponía los nombres y yo, las montañas. || We spent three hours inventing an island. She supplied the names and I the mountains.
+> Cuando por fin apareció el mar, dobló el papel con cuidado y lo guardó en la maleta. || When at last the sea appeared, she folded the paper carefully and put it away in her suitcase.
+> —Pase lo que pase —me dijo—, no se baje usted de este tren. || "Whatever happens," she told me, "don't get off this train."
+> Tardé un momento en entender que no hablaba del tren. || It took me a moment to understand that she wasn't talking about the train.
+> No volví a verla. Que yo sepa, nunca salió en los periódicos ni escribió ningún libro. || I never saw her again. As far as I know, she was never in the newspapers and never wrote a book.
+> Hoy vivo de ilustrar libros. La gente supone que lo planeé todo, y yo la dejo suponer. || Today I make my living illustrating books. People assume that I planned it all, and I let them.
+> Pero hay días malos, días en que nada sale bien, y entonces voy a la estación y miro los trenes, por si acaso. || But there are bad days, days when nothing goes right, and then I go to the station and look at the trains, just in case.
+q: ¿Adónde iba la narradora aquella mañana? | A una entrevista de trabajo | A la playa / A casa de su abuela / A una escuela de dibujo
+q: ¿Qué habría pasado de haber levantado la vista? | Habría visto que el tren iba a otro lugar | Habría visto a una amiga / Habría perdido el boleto / Habría llegado antes a la costa
+q: ¿Qué la asustó más que el tren? | No saber decir que quería el trabajo | La cara del revisor / El mar / El precio del boleto
+q: ¿Qué hicieron las dos durante el viaje? | Inventaron una isla | Durmieron / Hablaron del trabajo / Leyeron un mapa de la costa
+q: ¿Qué significaba la frase de la mujer? | Que siguiera el camino de sus dibujos | Que no hablara con desconocidos / Que volviera a su casa / Que el tren era peligroso
+talk: Look back on a decision that changed your life. Say what you wish you had known, what might have happened otherwise, and what you hope will still happen.

@@ -1,0 +1,19 @@
+# The Ancient Greek course: header for tools/build_courses.py (format: HOW.txt). level: code | what you can do | first unit | last unit | words per unit
+name: Ancient Greek
+native: Ἑλληνική
+lang: grc
+speech: it-IT
+english first: 0
+goal: From the alphabet to reading Xenophon, Plato, Sophocles and a taste of Homer in their own words.
+time: 3,000 words in 40 units. Greek has more forms than Latin, so it takes longer: at an hour a day, expect about two years to the first real texts, and four or more to read Plato easily.
+level: I | The alphabet and simple sentences | 1 | 10 | 50
+level: II | Stories in plain Attic | 11 | 20 | 70
+level: III | The full grammar | 21 | 30 | 80
+level: IV | Real Athenian authors | 31 | 40 | 100
+about: Which Greek | Attic, the Greek of Athens around 400 BC: Plato, Xenophon, the orators and most of what you want to read. From there Homer, Herodotus and later Greek are short steps; unit 39 takes the first one.
+about: What fluent means here | Fluent means reading without translating in your head. Lots of easy reading gets you there, so reread the stories of earlier units until they feel plain. The Talk steps make you build your own sentences.
+about: How it sounds | The course teaches the classical sounds as scholars reconstruct them. Devices have no Ancient Greek voice, so 🔊 uses the Italian one with the word respelled. The stress falls on the accent. It leaves out the h of the rough breathing, the puff of air in θ, φ and χ, and the musical pitch.
+more: Lingua Graeca per se Illustrata | https://seumasjeltzz.github.io/LinguaeGraecaePerSeIllustrata/ | A free, growing reader of easy Greek that explains itself as it goes, in the slightly later Greek called Koine, which you will follow easily. Start around unit 8.
+more: Scorpio Martianus | https://www.scorpiomartianus.com | Ancient Greek and Latin spoken aloud, for your ear.
+more: Dickinson College Commentaries | https://dcc.dickinson.edu | Greek authors with notes and word lists, for after unit 30.
+more: Logeion | https://logeion.uchicago.edu | The big Greek dictionaries in one place.

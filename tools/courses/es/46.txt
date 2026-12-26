@@ -1,0 +1,62 @@
+name: Emphasis and word order
+goal: Put the weight of a sentence where you want it: it was Ana who, what I want is, that one I have read
+words: cuadro, vigilante, inspector, culpable, siquiera, estatua, retrato, colgar, precisamente, enfocar, resaltar, destacar, énfasis, detective, sospechoso, misterioso, crimen, subrayar, silencioso
+- New things come last | English marks the important word with the voice: "ANA paid". Spanish moves it. What is already known comes first and what is new comes at the end, so *Ana pagó* answers "What did Ana do?" and *Pagó Ana* answers "Who paid?" The subject after the verb is not a poetic trick; it is how you point at it.
+- It was Ana who | The strong way is *ser* + the person + *quien* or *el que, la que*: *Fue Ana quien pagó*, *Fue Ana la que pagó*. For time, place and manner use *cuando, donde* and *como*: *Fue ayer cuando lo vi*, *Es aquí donde vivo*. *Fue ayer que lo vi* is common in Latin America. If there is a preposition, it is repeated: *Es con ella con quien quiero hablar*.
+- What I want is | Start with *lo que* and keep the point for the end: *Lo que quiero es dormir* (What I want is to sleep), *Lo que pasa es que no tengo tiempo* (The thing is that I have no time). When the second part is a clause that needs the subjunctive, it still does: *Lo que quiero es que me escuches*.
+- Front the object, then repeat it | You can open with the object, to pick up a topic: *El libro ya lo leí* (The book, I've already read). A definite object in front of the verb must be repeated with a pronoun: *A tu hermana la vi ayer*, *Eso no lo sabía*. Without the pronoun it sounds wrong. No pronoun is needed with a vague, general object: *Dinero no tengo*.
+- *A mí me* | The short pronouns cannot carry stress, so *me gusta* is reinforced with *a mí*: *A mí me gusta, pero a él no*. The short one stays in place; the long one is the extra. In the same way *mismo* gives weight to a person or a moment: *yo mismo* (I myself), *ahora mismo*, *aquí mismo*.
+- *Sí que* and *sí* | English uses "do" to insist: "I do know". Spanish uses *sí* before the verb or *sí que*: *Yo sí lo sé*, *Eso sí que es raro* (Now that is strange). The accent on *sí* matters, since *si* is "if".
+- *Es que*, *ni siquiera*, *hasta* | *Es que* gives the reason behind something. *Ni siquiera* is "not even": *Ni siquiera me saludó* (He didn't even say hello to me). *Hasta* and *incluso* are "even": *Hasta los niños lo saben*. *Solo* goes right before what it limits: *Solo Ana pagó* and *Ana solo pagó el café* are different stories.
+- *Nadie* first, or last | A negative word before the verb needs no *no*: *Nadie vino*, *Nada me sorprende*, *Nunca lo dije*. After the verb it does: *No vino nadie*. The first order is stronger. *En mi vida* works the same way: *En mi vida he visto algo así* (Never in my life have I seen anything like it).
+d: Fue Ana ___ rompió el vaso. (who; one word) | quien | ser + person + quien
+d: Fue en 1985 ___ se conocieron. (when) | cuando | time: cuando
+d: La carta ya ___ mandé. (pronoun) | la | object in front: repeat it
+d: A tus padres ___ vi en el cine. (pronoun) | los | object in front: repeat it
+d: A ___ no me gusta el vino. (yo) | mí | a mí me
+d: Eso ___ que es una buena noticia. (indeed; mind the accent) | sí | sí que
+d: Ni ___ me miró. (even) | siquiera | ni siquiera: not even
+d: ___ que pasa es que estoy cansado. (what) | Lo | lo que pasa es que
+d: Lo que quiero es que me ___. (escuchar, tú) | escuches | querer que + subjunctive
+d: It was Pedro who called. (quien) | Fue Pedro quien llamó / Quien llamó fue Pedro | ser takes the past tense too
+d: What I want is to sleep. | Lo que quiero es dormir / Lo que yo quiero es dormir | -
+d: That movie, I've already seen. (start with the object; preterite) | Esa película ya la vi / Esa película yo ya la vi / Esa película ya la vi yo | the pronoun is needed
+d: I do know. (I, unlike you; saberlo, with sí) | Yo sí lo sé / Yo sí que lo sé | -
+d: Nobody came. (the stronger order) | Nadie vino | no "no" when nadie comes first
+d: He didn't even say goodbye. (despedirse) | Ni siquiera se despidió / Él ni siquiera se despidió / No se despidió siquiera | -
+d: I did it myself. (a woman speaks; preterite) | Lo hice yo misma / Yo misma lo hice | mismo agrees
+d: This is where I live. (aquí) | Es aquí donde vivo / Aquí es donde vivo | place: donde
+f: preterite : torcer, sospechar, robar, limpiar
+f: present subjunctive : escuchar, saber, ir
+read: El caso del cuadro torcido
+> En el museo de la ciudad no faltaba nada, y eso era precisamente lo que preocupaba a la directora. || In the city museum nothing was missing, and that was precisely what worried the director.
+> Todas las mañanas, desde hacía un mes, el mismo cuadro amanecía torcido. || Every morning, for the past month, the same painting had been found crooked.
+> No era el más caro ni el más famoso. Era el retrato de una lavandera, pintado por nadie sabía quién. || It was neither the most expensive nor the most famous. It was the portrait of a washerwoman, painted by nobody knew whom.
+> La directora llamó a la inspectora Salas, a quien los robos aburrían y los misterios no. || The director called Inspector Salas, who was bored by thefts but not by mysteries.
+> Salas: ¿Quién es el último que sale de aquí? || Salas: Who is the last person to leave here?
+> Directora: El vigilante, don Fermín. Pero en él confío yo más que en mí misma. || Director: The guard, Don Fermín. But him I trust more than myself.
+> Salas: No es de él de quien desconfío. Es del clavo. || Salas: It isn't him I distrust. It's the nail.
+> Directora: ¿Del clavo? A ese clavo no lo ha tocado nadie desde 1950. || Director: The nail? Nobody has touched that nail since 1950.
+> El clavo, sin embargo, estaba perfecto. Las cámaras no: a la medianoche alguien las tapaba con un trapo. || The nail, however, was perfect. The cameras were not: at midnight someone covered them with a rag.
+> Aquella noche fue la propia inspectora quien se quedó en la sala, a oscuras, detrás de una estatua. || That night it was the inspector herself who stayed in the gallery, in the dark, behind a statue.
+> A las doce oyó unos pasos. No eran los de don Fermín, que a esa hora roncaba en su silla. || At twelve she heard footsteps. They were not Don Fermín's, who at that hour was snoring in his chair.
+> Era Rosa, la señora de la limpieza. Llevaba una linterna y un paño húmedo. || It was Rosa, the cleaning lady. She was carrying a flashlight and a damp cloth.
+> Descolgó el retrato, le limpió el marco con muchísimo cuidado y le dio las buenas noches. || She took down the portrait, cleaned its frame with the greatest care and said good night to it.
+> Después lo volvió a colgar, pero ella veía mal, y el cuadro quedó torcido. || Then she hung it up again, but her eyesight was poor, and the painting was left crooked.
+> Salas: Robar no roba usted nada, eso ya lo veo. Lo que no entiendo es por qué tapa las cámaras. || Salas: Steal, you steal nothing; that much I can see. What I don't understand is why you cover the cameras.
+> Rosa: Porque está prohibido tocar los cuadros. A mí me lo han dicho mil veces. || Rosa: Because it is forbidden to touch the paintings. I've been told a thousand times.
+> Salas: ¿Y por qué este y no otro? || Salas: And why this one and not another?
+> Salas: Yo misma he visto retratos mucho más sucios en la sala de los reyes. || Salas: I myself have seen much dirtier portraits in the kings' gallery.
+> Rosa se quedó callada un momento. || Rosa was silent for a moment.
+> Rosa: A los reyes los limpia todo el mundo. A ella, no. Y con lo que habrá limpiado ella en su vida... || Rosa: Everybody cleans the kings. Not her. And with all that she must have cleaned in her life...
+> En su informe, la inspectora escribió que el culpable era el edificio, que se movía un poco por las noches. || In her report the inspector wrote that the culprit was the building, which moved a little at night.
+> Ni siquiera la directora se lo creyó. || Not even the director believed it.
+> Pero desde entonces hay junto al retrato una tarjeta pequeña que dice: «Este cuadro lo cuida Rosa». || But since then there has been a small card next to the portrait that says: "This painting is looked after by Rosa."
+> Y eso sí que es raro: ya nunca amanece torcido. Es don Fermín quien lo endereza. || And now that is strange: it is never found crooked anymore. It is Don Fermín who straightens it.
+q: ¿Qué preocupaba a la directora? | Que un cuadro amaneciera torcido | Que faltara un cuadro / Que nadie visitara el museo / Que el vigilante durmiera
+q: ¿Quién descubrió lo que pasaba? | La inspectora Salas | Don Fermín / La directora / Un visitante
+q: ¿Qué hacía Rosa cada noche con el retrato? | Lo limpiaba | Lo copiaba / Lo escondía / Lo fotografiaba
+q: ¿Por qué tapaba Rosa las cámaras? | Porque no se podían tocar los cuadros | Porque quería robar / Porque se lo pidió Fermín / Porque la luz le molestaba
+q: ¿Por qué cuidaba ese cuadro y no otro? | Porque la lavandera también limpiaba y nadie se ocupaba de ella | Porque era el más caro / Porque lo había pintado su madre / Porque estaba en su camino
+talk: Something in the kitchen is broken and three people live in the apartment. Say who it was and who it wasn't, what you did do and what you didn't, and what you really want, with the emphasis in the right place.
+ok: Salas, Fermín, Rosa, Pedro

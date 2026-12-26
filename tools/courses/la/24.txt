@@ -1,0 +1,65 @@
+name: Deponent verbs
+goal: Follow, speak, try, die: verbs that look passive but are active
+words: gaudeo, beatus, umquam, precor, miror, tectum, aureus, diuitiae, experior, celeriter, proficiscor, cibus, uereor, conor, fruor, arbitror, postea, tyrannus, cotidie, corona, intueor, pendeo, suspendo, demitto, uescor, unguentum, tango, lectus
+- Passive form, active meaning | *Sequor* looks like "I am followed", but it means "I follow". Verbs like this are said to have put off their active forms (*dēpōnō* is "put aside"), so they are called deponents. The ending cannot tell you; you have to know the verb. The dictionary shows it: the first form ends in *-or* and there are only three principal parts.
+t: like | principal parts | meaning
+t: laudō | hortor, hortārī, hortātus sum | encourage
+t: moneō | vereor, verērī, veritus sum | fear, respect
+t: mittō | sequor, sequī, secūtus sum | follow
+t: capiō | patior, patī, passus sum | suffer, allow
+t: audiō | mentior, mentīrī, mentītus sum | lie, tell a lie
+- Nothing new to conjugate | Use the passive endings you already know. *Loquor* goes exactly like the passive of *mittō*. An object stands in the accusative, because the meaning is active: *Canis puerum sequitur* (the dog follows the boy).
+t: tense | he, she | meaning
+t: present | loquitur | speaks
+t: imperfect | loquēbātur | was speaking
+t: future | loquētur | will speak
+t: perfect | locūtus est, locūta est | spoke
+t: pluperfect | locūtus erat, locūta erat | had spoken
+- The participle you were missing | The perfect participle of a deponent is active: *locūtus* is "having spoken", *ingressus* "having entered", *profectus* "having set out". So here you need no ablative absolute: *Haec locūtus sēdit* (having said this, he sat down). Livy and Vergil move their stories along with it.
+- Orders and infinitives | The infinitive has the passive ending: *sequī* (to follow), *hortārī* (to encourage). The order to one person looks like an active infinitive: *Sequere mē!* (Follow me!). To several it ends in *-minī*: *Sequiminī mē!* "Don't" is still *nōlī* with the infinitive: *Nōlī mīrārī!* (Don't be surprised!)
+- Three forms stay active | The present participle (*sequēns*, following), the future participle (*secūtūrus*, about to follow) and the future infinitive (*secūtūrum esse*) look active and are active. *Morior* has an odd one: *moritūrus* (about to die).
+- Five with the ablative | *Ūtor* (use), *fruor* (enjoy), *fungor* (carry out), *potior* (get hold of) and *vēscor* (feed on) take the ablative where English has an object: *gladiō ūtitur* (he uses a sword), *ōtiō fruimur* (we enjoy our free time). It helps to think "I serve myself with".
+- Half and half | A few verbs are active in the present and passive in form in the perfect. They are called semi-deponents. The mistake to avoid is a made-up active perfect: "I dared" is *ausus sum*.
+t: present | perfect | meaning
+t: audeō, audēre | ausus sum | dare
+t: gaudeō, gaudēre | gāvīsus sum | be glad
+t: soleō, solēre | solitus sum | be in the habit of
+t: cōnfīdō, cōnfīdere | cōnfīsus sum | trust
+d: Canis puerum ___. (sequor, present) | sequitur | active meaning: puerum is the object
+d: Nōs dē bellō ___. (loquor, present) | loquimur | -
+d: Hī puerī semper ___. (mentior, present) | mentiuntur | like audiuntur
+d: Mīlitēs mortem nōn ___. (vereor, imperfect) | verēbantur | -
+d: Nōs crās prīmā lūce ___. (proficīscor, future) | proficīscēmur | -
+d: Rēgīna diū ___ est. (loquor, perfect) | locūta | agrees with rēgīna
+d: Haec ___, dux sēdit. (loquor, "having said") | locūtus | an active perfect participle
+d: ___ mē, Mārce! (sequor, order) | Sequere | looks like an active infinitive
+d: Mīles ___ longō ūtitur. (gladius) | gladiō | ūtor takes the ablative
+d: Nēmō respondēre ___ est. (audeō, perfect) | ausus | semi-deponent
+d: The soldiers follow the commander. (dux) | Mīlitēs ducem sequuntur / Mīlitēs sequuntur ducem | -
+d: Don't follow me, boys! | Nōlīte mē sequī, puerī / Nōlīte, puerī, mē sequī / Puerī, nōlīte mē sequī / Nōlīte sequī mē, puerī | nōlīte with the infinitive
+d: The king died yesterday. (morior) | Rēx herī mortuus est / Herī rēx mortuus est | -
+d: We tried to speak. (cōnor, loquor) | Loquī cōnātī sumus / Loquī cōnātae sumus / Cōnātī sumus loquī / Cōnātae sumus loquī | -
+d: The girls were glad. (gaudeō, perfect) | Puellae gāvīsae sunt | semi-deponent
+d: I use this book. | Hōc librō ūtor / Ūtor hōc librō | ablative
+f: present : sequor, hortor, patior
+f: imperfect : loquor, uereor
+f: future : sequor, hortor
+read: Gladius Dāmoclis
+> Dionȳsius, tyrannus Syrācūsārum, maximīs dīvitiīs ūtēbātur, sed beātus nōn erat. || Dionysius, tyrant of Syracuse, had the use of enormous riches, but he was not happy.
+> Dāmoclēs quīdam vītam eius semper mīrābātur. "Nēmō" inquit "umquam beātior fuit!" || A certain Damocles always admired his life. "Nobody", he said, "was ever happier!"
+> Tum Dionȳsius "Vīsne" inquit "ipse hanc vītam experīrī et fortūnā meā fruī?" Dāmoclēs gāvīsus est. || Then Dionysius said: "Would you like to try this life yourself and enjoy my good fortune?" Damocles was delighted.
+> Rēx eum in lectō aureō sedēre iussit. Servī eum intuēbantur et omnia celeriter parābant. || The king told him to sit on a golden couch. Slaves watched him and quickly prepared everything.
+> Aderant corōnae, unguenta, cibī optimī. Dāmoclēs sē rēgem esse arbitrābātur. || There were garlands, perfumes, the best foods. Damocles thought that he was a king.
+> Sed Dionȳsius, nihil locūtus, gladium dē tēctō dēmittī iussit: is, saetā equī suspēnsus, super caput eius pendēbat. || But Dionysius, without saying anything, ordered a sword to be let down from the ceiling: hung by a horse's hair, it was dangling over his head.
+> Dāmoclēs, gladium cōnspicātus, neque servōs intuētur neque cibum tangere audet. || Damocles, having caught sight of the sword, neither looks at the slaves nor dares to touch the food.
+> "Cūr nōn vēsceris, amīce?" rogat rēx. Ille loquī cōnātur, sed vix ūllum verbum invenit. || "Why aren't you eating, my friend?" asks the king. He tries to speak, but hardly finds a word.
+> Tandem rēgem precātur: "Patere mē discēdere! Iam beātus esse nōlō." || At last he begs the king: "Allow me to leave! I no longer want to be happy."
+> "Nunc" inquit Dionȳsius "vītam meam expertus es. Sīc ego cotīdiē vīvō: semper mortem vereor." || "Now", said Dionysius, "you have tried my life. This is how I live every day: I am always afraid of death."
+> Dāmoclēs quam celerrimē profectus est, nec posteā dīvitiās rēgum mīrātus est. || Damocles set off as fast as he could, and he never admired the riches of kings again.
+ok: Dionȳsius, Dāmoclēs, Dāmoclis, Syrācūsārum
+q: Quid Dāmoclēs semper mīrābātur? | Vītam Dionȳsiī | Gladium suum / Equōs celerēs / Librōs sapientium
+q: Ubi Dāmoclēs sedēbat? | In lectō aureō | In equō / Sub arbore / In nāve
+q: Quid super caput eius pendēbat? | Gladius | Corōna / Spīna / Lūna
+q: Cūr Dāmoclēs cibum nōn tangit? | Quod mortem verētur | Quod cibus malus est / Quod iam cēnāvit / Quod rēx id vetat
+q: Quid Dāmoclēs tandem vult? | Discēdere | Rēx esse / Aurum capere / Cum rēge cēnāre
+talk: You are the master of a ship and set out at dawn. Encourage the crew, order them to follow you, say what you fear, what you have dared and tried, and what tools you use; the tutor is a nervous passenger.

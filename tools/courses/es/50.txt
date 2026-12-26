@@ -1,0 +1,92 @@
+name: Fluency for life
+goal: Clear out the last false friends and stubborn errors, and make a plan that keeps your Spanish growing
+words: sensible, actualmente, realizar, pretender, soportar, corregir, confundir, vocabulario, progreso, constancia, charlar, compromiso, eventual, argumentar, subtítulo, paciente
+- False friends | These words look like English and mean something else. They survive for years because the sentence still sounds fine to you.
+t: Spanish | means | and the English look-alike is
+t: actualmente | currently | actually: en realidad
+t: asistir a | to attend | to assist: ayudar
+t: carpeta | folder | carpet: alfombra
+t: compromiso | commitment, engagement | compromise: acuerdo, concesión
+t: embarazada | pregnant | embarrassed: avergonzada, me da pena
+t: éxito | success | exit: salida
+t: librería | bookstore | library: biblioteca
+t: pretender | to intend, to aim to | to pretend: fingir
+t: realizar | to carry out | to realize: darse cuenta de
+t: sensible | sensitive | sensible: sensato
+t: soportar | to stand, put up with | to support: apoyar
+t: suceso | event, incident | success: éxito
+- One English word, two in Spanish | The last errors are often a choice your own language never makes. "To know" is *saber* (facts) or *conocer* (people, places). "To ask" is *preguntar* (a question) or *pedir* (a thing or a favor). "To leave" is *salir* (go out), *irse* (go away) or *dejar* (leave something behind). "To take" is *tomar*, *llevar* (take along) or *tardar* (take time). "To play" is *jugar a* (a game) or *tocar* (an instrument). "Time" is *tiempo, hora* or *vez*.
+- Mistakes that outlive the beginner | Read this list once a month and check your own last message against it.
+t: English in your head | say
+t: I am excited | Estoy emocionado (never excitado: that is sexual)
+t: I look forward to it | Tengo muchas ganas
+t: I have been here for a year | Llevo un año aquí
+t: People are | La gente es (singular)
+t: I went to look for | Fui a buscar (no para, no por)
+t: She is a teacher | Es maestra (no una)
+t: I like it a lot | Me gusta mucho (not muy mucho)
+t: before eating | antes de comer (never antes de comiendo)
+t: The problem, a problem | el problema, un problema (masculine)
+- How long it really takes | The language school of the US State Department counts 24 to 30 weeks of full-time classes, 600 to 750 hours, for languages like Spanish, with homework on top, and its students are picked and paid to learn. That buys solid professional Spanish, not a native's ease. At an hour a day, reckon on two to three years. If you have finished these units, you probably read better than you listen and listen better than you speak. That is normal, and only hours of real talk close the gap.
+- Listen every day | Listening is where most learners fall short, because native speed is a skill of its own. Start with podcasts made for learners, then true stories told slowly and clearly (*Radio Ambulante* publishes transcripts of its episodes), then radio talk shows, series and films. Use Spanish subtitles, never English ones, and then none. If you catch less than half, choose something easier; if you catch everything, something harder. Songs are for joy, not for grammar.
+- Read a lot, and easy | Ten pages you enjoy beat one page with a dictionary. Begin with news, comics and novels you already know in translation, then short books by great writers: *Aura* by Carlos Fuentes, *Crónica de una muerte anunciada* by Gabriel García Márquez, stories by Horacio Quiroga or Mariana Enríquez. Look up a word only when it comes back a third time. The 5,000 words of this course cover nearly all of a conversation; a novel asks for several thousand more, and you collect those by reading.
+- Speak before you are ready | Two half-hours a week with a real person will change you more than any app: a tutor, a language exchange, a neighbor, a soccer team, a kitchen. Ask for one thing: *Corrígeme, por favor*. Between times, tell your day aloud, record yourself for one minute and listen, or write five lines in a diary. When a word is missing, go around it (*es una cosa que sirve para...*) and never switch to English.
+- Keep it for good | You will reach a point where nothing seems to improve. It has only become harder to see. Change the material, not the language: a subject you love, a job, a country, a novel in a new accent. If life gets in the way, ten minutes a day keep nearly everything alive. And a language that has slept for years comes back in weeks.
+t: a week that works | how much
+t: listening | 20 minutes a day, on the way to something
+t: reading | 15 minutes before bed
+t: word review | 10 minutes a day
+t: conversation | twice a week, 30 minutes
+t: writing | one short text, corrected by someone
+d: Actualmente ___ en un hospital. (trabajar, yo) | trabajo | actualmente: currently
+d: La conferencia fue un ___: vino muchísima gente. (success) | éxito | suceso is an event
+d: No ___ a mi jefe, es insoportable. (stand; present, yo) | soporto / aguanto | soportar: to put up with
+d: Mi hermana está ___ de seis meses. (pregnant) | embarazada | not embarrassed
+d: Compré esta novela en una ___. (bookstore) | librería | biblioteca is a library
+d: Le ___ un favor a mi vecina. (ask for; preterite, yo) | pedí | pedir a favor, preguntar a question
+d: La gente ___ muy amable aquí. (ser) | es | la gente is singular
+d: Antes de ___, cierra las ventanas. (salir) | salir | infinitive after a preposition
+d: ___ seis años estudiando español. (llevar, yo, present) | Llevo | llevar + time + gerund
+d: I realized that I was dreaming in Spanish. (preterite of darse cuenta, soñar) | Me di cuenta de que estaba soñando en español / Me di cuenta de que soñaba en español / Yo me di cuenta de que estaba soñando en español | not realizar
+d: She is very sensitive. | Es muy sensible / Ella es muy sensible | sensible means sensitive
+d: I attended the meeting. (asistir, reunión) | Asistí a la reunión / Yo asistí a la reunión | asistir a
+d: He pretended to be asleep. (fingir, imperfect of estar) | Fingió que estaba dormido / Él fingió que estaba dormido / Fingía que estaba dormido | not pretender
+d: I'm really looking forward to seeing you. (tú, ganas, muchas) | Tengo muchas ganas de verte / Yo tengo muchas ganas de verte | -
+d: Actually, I don't know her. (realidad) | En realidad, no la conozco / En realidad, yo no la conozco / En realidad no la conozco | actually: en realidad
+d: Correct me if I make a mistake, please. (tú, equivocarse) | Corrígeme si me equivoco, por favor / Por favor, corrígeme si me equivoco | -
+d: If I had started earlier, I would speak better now. (empezar, antes) | Si hubiera empezado antes, ahora hablaría mejor / Si hubiera empezado antes, hablaría mejor ahora / Si hubiese empezado antes, ahora hablaría mejor / Ahora hablaría mejor si hubiera empezado antes | past condition, present result
+f: preterite : pedir, traducir, realizar, corregir
+f: commands : corregir, decir, repetir, hacer
+f: present subjunctive : entender, traducir, seguir
+read: El día que me reí a tiempo
+> Durante años creí que la fluidez era un lugar. Uno llegaba, dejaba la maleta en el suelo y decía: «Ya hablo español». || For years I believed that fluency was a place. You arrived, put your suitcase down and said: "Now I speak Spanish."
+> Soy enfermera en Chicago, y la mitad de mis pacientes habla español. Empecé a estudiar a los treinta y cuatro años, de noche, cuando mis hijos dormían. || I am a nurse in Chicago, and half my patients speak Spanish. I began studying at thirty-four, at night, when my children were asleep.
+> El primer año aprendí mucho y entendí poco. || The first year I learned a lot and understood little.
+> Le dije a un señor que estaba embarazada, cuando lo que quería decir era que me daba pena haberme equivocado de cuarto. || I told a gentleman that I was "embarazada" (pregnant), when what I meant was that I was embarrassed to have gone into the wrong room.
+> Me felicitó. La semana siguiente me trajo unos zapatitos de bebé. || He congratulated me. The next week he brought me some little baby shoes.
+> El segundo año entendía a los médicos, pero no a los niños ni a los abuelos. || The second year I understood the doctors, but not the children or the grandparents.
+> El tercero dejé de preparar las frases antes de abrir la puerta. No me di cuenta: simplemente, un día ya no lo hacía. || The third, I stopped preparing my sentences before opening the door. I didn't notice: one day I simply wasn't doing it anymore.
+> Aun así, seguía sintiéndome como una invitada en casa ajena, que pide permiso hasta para sentarse. || Even so, I went on feeling like a guest in someone else's house, who asks permission even to sit down.
+> Entonces llegó doña Ofelia, de ochenta y nueve años, que no se callaba nunca. || Then Doña Ofelia arrived, eighty-nine years old, who never stopped talking.
+> Me contaba chistes malísimos, muy rápido y sin dientes. || She told me terrible jokes, very fast and with no teeth.
+> Yo sonreía siempre un segundo tarde, y ella lo notaba. || I always smiled a second late, and she noticed.
+> —Usted traduce, mija —me decía—. Los chistes no se traducen, se atrapan. || "You translate, dear," she would tell me. "Jokes aren't translated, they're caught."
+> Una mañana me contó uno sobre un loro y un cura. || One morning she told me one about a parrot and a priest.
+> No sé explicar lo que pasó: me estaba riendo antes de saber en qué idioma lo había oído. || I can't explain what happened: I was laughing before I knew in what language I had heard it.
+> El chiste, además, era malo. || The joke, moreover, was a bad one.
+> Doña Ofelia dio una palmada en la cama. || Doña Ofelia slapped the bed.
+> —¡Ahora sí! Ya puede usted equivocarse tranquila. || "That's it! Now you can make mistakes in peace."
+> De eso hace seis años. Todavía confundo algún género, todavía busco palabras, y por teléfono, con ruido, sufro como el primer día. || That was six years ago. I still mix up a gender now and then, I still search for words, and on the phone, with noise, I suffer as I did on the first day.
+> Los errores no se fueron; lo que se fue fue el miedo. || The mistakes didn't go away; what went away was the fear.
+> Pero he discutido en español, he consolado en español y he guardado secretos en español. || But I have argued in Spanish, I have comforted people in Spanish and I have kept secrets in Spanish.
+> La fluidez no era un lugar. Se parece más a un río: no se llega a él, se entra. || Fluency was not a place. It is more like a river: you don't arrive at it, you go in.
+> Y hay que seguir moviendo los brazos. || And you have to keep moving your arms.
+> Los zapatitos los tengo en mi armario del hospital. Cuando llega una enfermera nueva que estudia español y le da vergüenza hablar, se los enseño y le cuento la historia. || The little shoes I keep in my locker at the hospital. When a new nurse arrives who is studying Spanish and is too shy to speak, I show them to her and tell her the story.
+> Si se ríe a tiempo, le digo que ya casi está. Si se ríe tarde, también. || If she laughs in time, I tell her she is almost there. If she laughs late, I tell her the same.
+q: ¿Qué quería decir la enfermera cuando dijo «embarazada»? | Que le daba pena su error | Que esperaba un bebé / Que estaba enferma / Que tenía prisa
+q: ¿Qué cambió en el tercer año? | Dejó de preparar las frases | Empezó a estudiar de noche / Se fue a vivir a México / Dejó de equivocarse
+q: ¿Por qué notaba doña Ofelia que la enfermera traducía? | Porque sonreía un segundo tarde | Porque usaba un diccionario / Porque hablaba en inglés / Porque no contestaba
+q: ¿Qué pasó con el chiste del loro y el cura? | La enfermera se rio sin traducir | Nadie lo entendió / Doña Ofelia lo olvidó / La enfermera lo contó mal
+q: ¿Con qué compara la fluidez al final? | Con un río | Con una maleta / Con un lugar / Con una puerta
+talk: Tell the tutor the story of your Spanish: how you began, your most embarrassing mistake, what you would do differently if you started again, and what you are going to do every week from now on.
+ok: Chicago, Ofelia, mija, Aura, Márquez, García, Fuentes, Quiroga, Enríquez, Carlos, Gabriel, Horacio, Mariana, Ambulante

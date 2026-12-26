@@ -1,0 +1,61 @@
+name: The boy who cried wolf
+goal: Tell what was going on and what used to happen
+words: τότε, ὅτε, πάλαι, πολλάκις, οὐκέτι, οὐδέποτε, ἐπεί, εἶτα, ἑσπέρα, κώμη, ὕλη, βοή, ἡσυχία, κίνδυνος, ἄγω, τρέφω, θύω, ἁρπάζω, ὀνομάζω, αἴρω
+- What the imperfect is for | The imperfect shows a past action from the inside, without its end: something was going on, or happened again and again, or was being tried. *Ὁ δοῦλος ἔγραφεν* is "the slave was writing" or "used to write". For "he wrote it, done" Greek has another tense, the aorist, in unit 15. So use the imperfect for the background of a story, and for habits with words like *πολλάκις* (often) and *ἀεί*.
+- The augment: *ἐ-* in front | Every past tense that states a fact begins with a signal called the augment. For a verb that starts with a consonant it is *ἐ-*. Then come the past endings. "I" and "they" are the same, *ἔγραφον*, so the rest of the sentence must tell you which. The accent goes back as far as it can.
+t: person | present | imperfect
+t: I | γράφω | ἔγραφον
+t: you, one | γράφεις | ἔγραφες
+t: he, she, it | γράφει | ἔγραφε(ν)
+t: we | γράφομεν | ἐγράφομεν
+t: you, several | γράφετε | ἐγράφετε
+t: they | γράφουσι(ν) | ἔγραφον
+- Verbs that start with a vowel | Here nothing is added in front; the vowel is lengthened. *Ἀκούω* gives *ἤκουον*. In reading, turn it round: a word that starts with *η-* or *ω-* and has a past ending probably comes from a verb in *α-*, *ε-* or *ο-*.
+t: begins with | becomes | example
+t: α, ε | η | ἄγω, ἦγον; ἐθέλω, ἤθελον
+t: ο | ω | ὀνομάζω, ὠνόμαζον
+t: αι, ᾳ | ῃ | αἴρω, ᾖρον
+t: οι | ῳ | οἰκτίρω, ᾤκτιρον
+t: αυ, ευ | ηυ | εὑρίσκω, ηὕρισκον
+t: ι, υ, η, ω | long, or no change | ἥκω, ἧκον
+- A few start with *εἰ-* | Some common verbs once began with a consonant that later vanished. Their augment is *εἰ-*: *ἔχω*, *εἶχον* (I had). The same happens in *ἕπομαι*, *εἱπόμην* (I was following), which you meet in the next unit.
+- Verbs with a preposition in front | The augment stands after the preposition, right before the verb itself: *ἀποκτείνω*, *ἀπέκτεινον*; *παρέχω*, *παρεῖχον*; *διαβαίνω*, *διέβαινον*. *Ἐκ* turns into *ἐξ* before it. *Καθεύδω* is treated as one word and has *ἐκάθευδον*. When you look up a past form, take the augment out from the middle.
+- Was and were | *Εἰμί* has its own imperfect. It is not an enclitic, so it keeps its accent. *Ἦν* is the most useful word for starting a story: *ἦν ποτε βασίλεια* (there once was a queen).
+t: person | was, were
+t: I | ἦ (later ἦν)
+t: you, one | ἦσθα
+t: he, she, it | ἦν
+t: we | ἦμεν
+t: you, several | ἦτε
+t: they | ἦσαν
+- Time words | *Ποτέ* is "once", *πάλαι* "long ago", *τότε* "then, at that time". *Ἐπεί* means "when" or "since" and *ὅτε* "when". *Εἶτα* and *ἔπειτα* are "then, next". A time in the genitive says "during": *ἑσπέρας* (in the evening), *νυκτός* (at night).
+d: ἐγὼ ἐπιστολὴν ___. (γράφω, imperfect) | ἔγραφον | augment ἐ-, ending -ον
+d: σὺ οὐδέποτε ___. (παίζω, imperfect) | ἔπαιζες | -ες
+d: ὁ γεωργὸς ἵππους ___. (τρέφω, imperfect) | ἔτρεφεν / ἔτρεφε | -ε(ν)
+d: ἡμεῖς τότε ___. (μανθάνω, imperfect) | ἐμανθάνομεν | -ομεν
+d: οἱ πολῖται τοῖς θεοῖς ___. (θύω, imperfect) | ἔθυον | they: -ον
+d: τῆς βοῆς οὐκ ___, ὦ φίλοι. (ἀκούω, imperfect) | ἠκούετε | α becomes η
+d: ὁ παιδαγωγὸς τὸν μαθητὴν παρὰ τὸν διδάσκαλον ___. (ἄγω, imperfect) | ἦγεν / ἦγε | α becomes η
+d: οἱ ἔμποροι μακρὰ πλοῖα ___. (ἔχω, imperfect) | εἶχον | εἰ-, not ἠ-
+d: ὁ λύκος τὰ πρόβατα ___. (ἀποκτείνω, imperfect) | ἀπέκτεινεν / ἀπέκτεινε | the augment stands after ἀπο-
+d: αἱ κόραι ἐν τῇ κώμῃ ___. (were) | ἦσαν | -
+d: ὁ κίνδυνος δεινὸς ___. (was) | ἦν | not an enclitic
+d: In the evening we used to play in the woods. (ὕλη) | ἑσπέρας ἐν τῇ ὕλῃ ἐπαίζομεν / ἑσπέρας ἐπαίζομεν ἐν τῇ ὕλῃ / ἐν τῇ ὕλῃ ἑσπέρας ἐπαίζομεν / ἐν τῇ ὕλῃ ἐπαίζομεν ἑσπέρας / ἐπαίζομεν ἑσπέρας ἐν τῇ ὕλῃ / τῆς ἑσπέρας ἐν τῇ ὕλῃ ἐπαίζομεν | habit: imperfect
+d: There once was a wise judge. | ἦν ποτε κριτὴς σοφός / ἦν ποτε σοφὸς κριτής / ἦν ποτε σοφός τις κριτής / ἦν ποτε κριτής τις σοφός | -
+d: The soldiers were guarding the gates. | οἱ στρατιῶται τὰς πύλας ἐφύλαττον / οἱ στρατιῶται ἐφύλαττον τὰς πύλας / τὰς πύλας ἐφύλαττον οἱ στρατιῶται / τὰς πύλας οἱ στρατιῶται ἐφύλαττον | -
+d: The thief had a horse and was fleeing. | ὁ κλέπτης ἵππον εἶχε καὶ ἔφευγεν / ὁ κλέπτης ἵππον εἶχεν καὶ ἔφευγεν / ὁ κλέπτης εἶχεν ἵππον καὶ ἔφευγεν / ὁ κλέπτης ἵππον εἶχε καὶ ἔφευγε / ὁ κλέπτης εἶχε ἵππον καὶ ἔφευγε | -
+d: When I was a slave, I often had no bread. (ὅτε) | ὅτε δοῦλος ἦ, πολλάκις ἄρτον οὐκ εἶχον / ὅτε δοῦλος ἦν, πολλάκις ἄρτον οὐκ εἶχον / ὅτε δοῦλος ἦ, ἄρτον πολλάκις οὐκ εἶχον / ὅτε δοῦλος ἦν, ἄρτον πολλάκις οὐκ εἶχον / ὅτε δοῦλος ἦ, πολλάκις οὐκ εἶχον ἄρτον / ὅτε δοῦλος ἦν, πολλάκις οὐκ εἶχον ἄρτον | -
+f: imperfect : γράφω, ἀκούω, ἔχω, ἄγω
+read: Ὁ νεανίας καὶ ὁ λύκος
+> Πάλαι νεανίας τις τὰ τῆς κώμης πρόβατα ἐν τῇ ὕλῃ ἐφύλαττεν. μόνος ἦν. || Long ago a young man was guarding the village's sheep in the woods. He was alone.
+> πολλάκις οὖν πρὸς τὴν κώμην ἔτρεχε καὶ ἔλεγεν· "λύκος, ὦ γεωργοί! λύκος τὰ πρόβατα ἁρπάζει!" || So he often ran to the village and said: "Wolf, farmers! A wolf is snatching the sheep!"
+> οἱ δὲ γεωργοὶ τῆς βοῆς ἤκουον καὶ εἰς τὴν ὕλην ἔσπευδον. || And the farmers heard the shout and hurried into the woods.
+> λύκος δὲ οὐκ ἦν. ὁ μὲν νεανίας ἔπαιζε καὶ ἔχαιρεν, οἱ δὲ γεωργοὶ οὐκ ἔχαιρον. || But there was no wolf. The young man was playing and enjoying himself, but the farmers were not amused.
+> ἑσπέρας δέ ποτε λύκος ἧκεν. "λύκος!" ἔλεγεν ὁ νεανίας. "νῦν τὴν ἀλήθειαν λέγω!" || But one evening a wolf did come. "Wolf!" said the young man. "Now I'm telling the truth!"
+> ἀλλ’ οὐκέτι ἐπίστευον οἱ γεωργοί, ἀλλ’ ἡσυχίαν ἦγον. || But the farmers no longer believed him, and kept quiet.
+> ὁ μὲν οὖν λύκος τὰ πρόβατα ἤσθιεν, ὁ δὲ νεανίας ἐν δένδρῳ ἦν καὶ ἔβλεπεν. || So the wolf was eating the sheep, while the young man was up in a tree, looking on.
+q: Where did the young man guard the sheep? | In the woods | By the sea / In the village / At a temple
+q: What did he often shout? | That there was a wolf | That he was alone / That there was a fire / That he was hungry
+q: Why did nobody come in the end? | They no longer believed him | They were asleep / They were afraid / They did not hear him
+q: Where was he while the wolf ate? | In a tree | In the village / Behind a door / In a field
+talk: You are an old Athenian telling a child about your youth. Say what you used to do, where you lived with whom, what you had and did not have, and what was going on one evening when a wolf came.

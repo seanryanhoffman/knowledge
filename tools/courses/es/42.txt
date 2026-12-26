@@ -1,0 +1,75 @@
+name: Letters, emails and the right tone
+goal: Write a formal letter or a friendly message and keep the same tone from the first line to the last
+words: dirigir, solicitar, agradecer, multa, préstamo, reglamento, reclamación, disposición, formulario, excusa, permanecer, ejemplar, cortesía, respetuoso, gestión, solicitud, saludo
+- Pick *tú* or *usted*, then stay there | The choice decides much more than the verb. With *usted* everything follows in the third person: *le escribo, su carta, no se preocupe, lo espero*. Mixing (*le mando tu libro*) is the most common mistake in letters by learners. When in doubt, write *usted* and let the other person offer *tú*: *Podemos tutearnos*.
+- The opening | After the greeting Spanish uses a colon, even in a message to a friend, and the text begins with a capital letter on the next line.
+t: situation | greeting
+t: formal, name known | Estimada señora Rivas:
+t: formal, name unknown | A quien corresponda:
+t: semi-formal, colleagues | Buenos días, Laura:
+t: friends | Querida Ana: / Hola, Ana:
+- Say why you are writing | Formal letters go straight to a set phrase: *Me dirijo a usted para solicitar...* (I am writing to request...), *Le escribo en relación con...* (I am writing about...), *En respuesta a su carta del 3 de mayo...*. *Solicitar* is the formal *pedir*, and *adjuntar* is "to attach": *Le adjunto una copia de mi pasaporte*.
+- Ask politely | The more formal the letter, the further the request moves away: *¿Puede enviarme...?*, *¿Podría enviarme...?*, *Le agradecería que me enviara...* (I would be grateful if you would send me...). After *le agradecería que* you need the imperfect subjunctive. *Quisiera* is the polite *quiero*.
+- Good and bad news | *Me complace informarle de que...* (I am pleased to inform you that...), *Lamento comunicarle que...* (I regret to tell you that...), *Le pido disculpas por...* (I apologize for...). Put the reason after it in one sentence. Spanish formal prose accepts longer sentences than English, but not more excuses.
+- The closing | English "Sincerely" has several partners, and each has its level. *Le saluda atentamente* is in the third person because the signature below is its subject.
+t: level | closing
+t: very formal | Le saluda atentamente,
+t: formal | Atentamente, / Cordialmente,
+t: before the closing | Quedo a la espera de su respuesta.
+t: colleagues | Un saludo, / Saludos cordiales,
+t: friends and family | Un abrazo, / Un beso,
+- Among friends | In messages Spanish drops nearly all of this: *¡Hola! ¿Cómo vas? Oye, ¿te late el viernes?* (*te late* is Mexican for "do you feel like it"). You will see *q* for *que*, *xq* for *porque* and *tqm* for *te quiero mucho*, and jokes end in *jajaja*, not "hahaha". Read these freely, but write whole words until you know the person.
+d: Me ___ a usted para solicitar información. (dirigir, present) | dirijo | g > j before o
+d: Le ___ una copia del contrato. (adjuntar, yo, present) | adjunto | -
+d: Le agradecería que me ___ una respuesta. (enviar, usted) | enviara / enviase | after agradecería que: imperfect subjunctive
+d: Quedo a la ___ de su respuesta. (waiting) | espera | a set phrase
+d: Señor Ruiz, ¿ha recibido ___ paquete? (your) | su | usted: su
+d: Le ___ atentamente, Marta Rivas. (saludar) | saluda | the subject is the signature
+d: Lamento ___ que no hay lugar. (comunicar + to you, usted) | comunicarle | le on the infinitive
+d: A quien ___: (corresponder) | corresponda | "to whom it may concern": subjunctive
+d: Dear Mrs. Rivas: (formal) | Estimada señora Rivas: / Estimada Sra. Rivas: | a colon after the greeting
+d: Could you send me the form? (usted, poder, formulario) | ¿Podría enviarme el formulario? / ¿Me podría enviar el formulario? / ¿Podría usted enviarme el formulario? / ¿Podría mandarme el formulario? / ¿Me podría mandar el formulario? | -
+d: I am writing to request a refund. (dirigirse a usted, un reembolso) | Me dirijo a usted para solicitar un reembolso | -
+d: I apologize for the delay. (usted, disculpas, retraso) | Le pido disculpas por el retraso / Yo le pido disculpas por el retraso | -
+d: Thank you for your letter. (usted, gracias) | Gracias por su carta / Muchas gracias por su carta | -
+d: Don't worry, Mrs. Rivas. (preocuparse) | No se preocupe, señora Rivas / No se preocupe, Sra. Rivas | usted command
+d: I would like to make an appointment. (quisiera, hacer una cita) | Quisiera hacer una cita / Yo quisiera hacer una cita | -
+d: A hug, (closing a letter to a friend) | Un abrazo, / Un abrazo | -
+f: present : dirigir, agradecer, permanecer
+f: imperfect subjunctive : enviar, poder, tener, hacer
+read: Catorce mil días de retraso
+> Guanajuato, 4 de marzo || Guanajuato, March 4
+> Estimada directora: || Dear Director:
+> Me dirijo a usted para devolver el libro que le adjunto, «Veinte mil leguas de viaje submarino», que saqué en préstamo de su biblioteca el 12 de octubre de 1984. || I am writing to return the enclosed book, "Twenty Thousand Leagues Under the Sea", which I borrowed from your library on October 12, 1984.
+> Tenía entonces nueve años. El plazo era de dos semanas. || I was nine years old at the time. The loan was for two weeks.
+> No tengo una buena excusa. Al principio lo escondí porque no había terminado de leerlo; después, porque me daba vergüenza; y al final me olvidé de él. || I have no good excuse. At first I hid it because I hadn't finished reading it; later, because I was ashamed; and in the end I forgot about it.
+> Hace un mes, al vaciar la casa de mis padres, apareció dentro de una caja de zapatos. || A month ago, as I was emptying my parents' house, it turned up in a shoe box.
+> Según el sello de la primera página, la multa es de un peso por día. || According to the stamp on the first page, the fine is one peso per day.
+> He hecho la cuenta, y debo algo más de catorce mil pesos. || I have done the math, and I owe a little over fourteen thousand pesos.
+> Le agradecería que me permitiera pagarlos en varias partes. || I would be grateful if you would allow me to pay them in installments.
+> No le pido que me perdone la deuda. Solo quisiera que el libro volviera a su lugar y que otro niño pudiera encontrarlo. || I am not asking you to forgive the debt. I would only like the book to go back to its place, so that another child can find it.
+> Quedo a la espera de su respuesta y le pido disculpas por el retraso. || I look forward to your reply, and I apologize for the delay.
+> Le saluda atentamente, Julián Ortega || Yours sincerely, Julián Ortega
+> Guanajuato, 11 de marzo || Guanajuato, March 11
+> Estimado señor Ortega: || Dear Mr. Ortega:
+> Hemos recibido su carta y el libro, que se encuentra en mejor estado que muchos de los que se devuelven a tiempo. || We have received your letter and the book, which is in better condition than many of those that are returned on time.
+> En cuanto a la multa, lamento comunicarle que no podemos aceptar su dinero. || As for the fine, I regret to inform you that we cannot accept your money.
+> El reglamento actual no contempla retrasos de más de un año, probablemente porque nadie se había atrevido a imaginarlos. || The current rules make no provision for delays of more than a year, probably because no one had dared to imagine them.
+> No obstante, al revisar el ejemplar encontré un papel entre las páginas 112 y 113. || Nevertheless, when I looked through the copy I found a piece of paper between pages 112 and 113.
+> Está escrito con letra de niño y dice: «Voy por aquí. No me lo cuenten». || It is written in a child's hand and says: "I'm up to here. Don't tell me the ending."
+> Es evidente que aquel lector se tomaba el libro muy en serio. || It is clear that that reader took the book very seriously.
+> Deduzco, por lo tanto, que usted nunca llegó al final. || I conclude, therefore, that you never reached the end.
+> En consecuencia, he decidido renovarle el préstamo por dos semanas más. || Consequently, I have decided to renew your loan for two more weeks.
+> Le ruego que esta vez respete el plazo. || I beg you to respect the due date this time.
+> Atentamente, Carmen Rivas, directora || Sincerely, Carmen Rivas, Director
+> Mensaje de Julián a su hermana, 13 de marzo || Message from Julián to his sister, March 13
+> ¡Hola, Lupe! Oye, ¿te acuerdas del libro del capitán Nemo? Pues lo devolví... ¡y me lo volvieron a prestar! || Hi, Lupe! Hey, do you remember the book about Captain Nemo? Well, I returned it... and they lent it to me again!
+> Tengo quince días, así que hoy no me llames: estoy leyendo. || I have two weeks, so don't call me today: I'm reading.
+> Voy en la página 113. No me lo cuentes, ¿eh? Un beso. || I'm on page 113. Don't tell me the ending, OK? Love.
+q: ¿Por qué escondió Julián el libro al principio? | Porque no había terminado de leerlo | Porque lo había roto / Porque quería venderlo / Porque su hermana se lo pidió
+q: ¿Dónde apareció el libro? | En una caja de zapatos | En la escuela / En la biblioteca / En casa de Lupe
+q: ¿Por qué no acepta la directora el dinero? | Porque el reglamento no contempla ese retraso | Porque es muy poco / Porque el libro no es suyo / Porque Julián ya pagó
+q: ¿Qué encontró la directora entre las páginas? | Una nota escrita por un niño | Un billete / Una foto / Una multa
+q: ¿Qué decide la directora? | Prestarle el libro otra vez | Quedarse con el libro / Llamar a la policía / Cambiar el reglamento
+talk: You are the director of a hotel, and a guest wants money back because of the noise. Answer in the formal style with usted: apologize, explain, refuse one thing and offer another. Then tell a colleague the story in two informal sentences.
+ok: Guanajuato, Lupe, Nemo, Julián, Sra, xq, tqm, jajaja, Laura, Rivas

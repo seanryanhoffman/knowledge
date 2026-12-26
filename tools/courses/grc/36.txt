@@ -1,0 +1,55 @@
+name: Thucydides: what we love and how
+goal: Take a hard sentence apart, and read Pericles on Athens
+words: φιλοσοφέω, μαλακία, κόμπος, πένομαι, διαφεύγω, ἔνειμι, ἐπιμέλεια, τρέπω, ἐνδεής, μετέχω, ἀπράγμων, βλάβη, διαφερόντως, τολμάω, ἐπιχειρέω, ἀμαθία, θράσος, λογισμός, ὄκνος, ἀποτρέπω
+- The historian and the speech | Thucydides (about 460 to 400 BC) was an Athenian general who failed to save a city in time, was exiled for twenty years, and used them to write the history of the war between Athens and Sparta. In the winter of 431/430 BC Pericles spoke at the public funeral of the first dead. Thucydides gives the speech in his own dense words. It is the most famous praise of democracy from antiquity, set down by a man who also knew its price.
+- An infinitive is a noun: with the article | *Τὸ λέγειν* is "speaking, to speak". The article shows the case, and the infinitive itself never changes. It keeps the rights of a verb: it can have an object, an adverb, a subject in the accusative, and *μή* for "not".
+t: case | example | English
+t: nominative | τὸ λέγειν ῥᾴδιόν ἐστιν | speaking is easy
+t: genitive | ἀντὶ τοῦ λέγειν | instead of speaking
+t: dative | τῷ λέγειν πείθει | he persuades by speaking
+t: accusative | διὰ τὸ μὴ λέγειν | because of not speaking
+- It must be done: *-τέος* | From a verb you can make an adjective that says what has to be done, on the stem of the aorist passive: *ποιητέος, λεκτέος, γραπτέος*. The person who must do it stands in the dative. Used without a subject, in *-τέον*, it can keep an object in the accusative: *βοηθητέον ἡμῖν ἐστιν* (we must help), *τὴν ἐπιστολὴν γραπτέον* (the letter must be written). From *εἶμι* comes *ἰτέον*, "one must go".
+- How to take a long sentence apart | First find the finite verbs and mark where each clause ends. Then look for the pairs that hold it together: *τε ... καί*, *μέν ... δέ*, *οὐ ... ἀλλά*, *μᾶλλον ἤ*. Then see what belongs to each verb. Thucydides builds in contrasts and drops what can be understood: in *οὐχ ὁμολογεῖν τινὶ αἰσχρόν, ἀλλὰ μὴ διαφεύγειν ἔργῳ αἴσχιον* the missing word is "is", twice.
+- Word and deed | *Λόγῳ* and *ἔργῳ*, in word and in fact, is the favorite contrast of this author. In *πλούτῳ τε ἔργου μᾶλλον καιρῷ ἢ λόγου κόμπῳ χρώμεθα* you first take out the frame *πλούτῳ χρώμεθα* (we use wealth), then the two datives that tell "as what": *καιρῷ* (as an opportunity) and *κόμπῳ* (as a boast), each with its genitive.
+- The article makes nouns out of anything | *Τὰ πολιτικά* are "public affairs". *Ὁ μηδὲν τῶνδε μετέχων* is "the man who takes no part in these things", with a whole phrase between article and participle. *Οἱ αὐτοί* means "the same people". When you meet an article, wait for the word it belongs to, however long that takes.
+- His spelling | Thucydides writes *ἐς* for *εἰς*, *ξύν* for *σύν*, and *θάλασσα, πράσσω* with *σσ*, as older Attic prose did. In this passage *ἔνι* is short for *ἔνεστι* (there is in), and *ἔνι τοῖς αὐτοῖς* is "the same people have".
+d: Τὸ ___ ῥᾴδιόν ἐστιν, τὸ δὲ ποιεῖν χαλεπόν. (λέγω, present) | λέγειν | article and infinitive
+d: Ἀντὶ ___ φεύγειν ἐμάχοντο. (the article) | τοῦ | ἀντί with the genitive
+d: ___ γράφειν μανθάνομεν γράφειν. (the article, "by writing") | Τῷ | dative: by means of
+d: Διὰ τὸ ___ ἔχειν χρήματα οἴκοι μένομεν. ("not") | μὴ / μή | with this infinitive always μή
+d: Τοῦτο ἡμῖν ___ ἐστίν. (ποιέω, "must be done") | ποιητέον | neuter, like τοῦτο
+d: Βοηθητέον ἐστὶ τῇ πόλει ___. (ἡμεῖς, "by us") | ἡμῖν | the doer: dative
+d: Φιλοσοφοῦμεν ___ μαλακίας. ("without") | ἄνευ | with the genitive
+d: Τοὺς φίλους ὠφελοῦντες οὐ λόγῳ ἀλλ’ ___ φιλοῦμεν. (ἔργον, "in deed") | ἔργῳ | -
+d: Κράτιστοί εἰσιν οἱ μὴ ___ ἐκ τῶν κινδύνων. (ἀποτρέπομαι, present participle, "those who do not turn away") | ἀποτρεπόμενοι | -
+d: The letter must be written. (ἐπιστολή, the adjective in -τέος from γράφω) | Ἡ ἐπιστολὴ γραπτέα ἐστίν / Γραπτέα ἐστὶν ἡ ἐπιστολή / Γραπτέον ἐστὶ τὴν ἐπιστολήν / Τὴν ἐπιστολὴν γραπτέον ἐστίν / Τὴν ἐπιστολὴν γραπτέον / Γραπτέον τὴν ἐπιστολήν | agreeing, or in -τέον with an object
+d: To be poor is not shameful. (πένομαι, αἰσχρόν) | Τὸ πένεσθαι οὐκ αἰσχρόν ἐστιν / Οὐκ αἰσχρόν ἐστι τὸ πένεσθαι / Τὸ πένεσθαι οὐκ ἔστιν αἰσχρόν / Οὐκ ἔστιν αἰσχρὸν τὸ πένεσθαι / Οὐκ αἰσχρόν ἐστιν τὸ πένεσθαι | -
+d: They judge correctly. (κρίνω, ὀρθῶς) | Ὀρθῶς κρίνουσιν / Ὀρθῶς κρίνουσι / Κρίνουσιν ὀρθῶς | -
+d: He stays because he loves the city. (μένω, διὰ τό, φιλέω) | Μένει διὰ τὸ φιλεῖν τὴν πόλιν / Διὰ τὸ φιλεῖν τὴν πόλιν μένει / Μένει διὰ τὸ τὴν πόλιν φιλεῖν / Διὰ τὸ τὴν πόλιν φιλεῖν μένει | -
+d: Nobody is useless. (ἀχρεῖος) | Οὐδεὶς ἀχρεῖός ἐστιν / Οὐδείς ἐστιν ἀχρεῖος / Ἀχρεῖος οὐδείς ἐστιν | -
+d: We must go. (the word in -τέον from εἶμι, with "to us") | Ἰτέον ἡμῖν / Ἰτέον ἐστὶν ἡμῖν / Ἰτέον ἡμῖν ἐστιν / Ἡμῖν ἰτέον ἐστίν / Ἡμῖν ἰτέον | one must go: ἰτέον
+f: infinitives : κρίνω, μένω, γράφω
+f: middle present : χράομαι, ἡγέομαι
+f: present : φιλοσοφέω, τολμάω
+read: Φιλοκαλοῦμεν μετ’ εὐτελείας
+src: Thucydides, History of the Peloponnesian War 2.40.1-3
+> φιλοκαλοῦμέν τε γὰρ μετ’ εὐτελείας καὶ φιλοσοφοῦμεν ἄνευ μαλακίας· || For we love beauty without extravagance, and we love wisdom without being soft;
+> πλούτῳ τε ἔργου μᾶλλον καιρῷ ἢ λόγου κόμπῳ χρώμεθα, || we use wealth as an opportunity for action rather than as something to boast about,
+> καὶ τὸ πένεσθαι οὐχ ὁμολογεῖν τινὶ αἰσχρόν, ἀλλὰ μὴ διαφεύγειν ἔργῳ αἴσχιον. || and with us it is no disgrace for anyone to admit that he is poor; the greater disgrace is not to work one's way out of it.
+> ἔνι τε τοῖς αὐτοῖς οἰκείων ἅμα καὶ πολιτικῶν ἐπιμέλεια, || The same people take care of their own affairs and of the city's at the same time,
+> καὶ ἑτέροις πρὸς ἔργα τετραμμένοις τὰ πολιτικὰ μὴ ἐνδεῶς γνῶναι· || and others, who have turned to their work, can still understand public affairs well enough;
+> μόνοι γὰρ τόν τε μηδὲν τῶνδε μετέχοντα οὐκ ἀπράγμονα, ἀλλ’ ἀχρεῖον νομίζομεν, || for we alone think that a man who takes no part in them is not a quiet man but a useless one,
+> καὶ οἱ αὐτοὶ ἤτοι κρίνομέν γε ἢ ἐνθυμούμεθα ὀρθῶς τὰ πράγματα, || and we ourselves either decide on matters or at least think them through correctly,
+> οὐ τοὺς λόγους τοῖς ἔργοις βλάβην ἡγούμενοι, || because we do not believe that words do harm to deeds,
+> ἀλλὰ μὴ προδιδαχθῆναι μᾶλλον λόγῳ πρότερον ἢ ἐπὶ ἃ δεῖ ἔργῳ ἐλθεῖν. || but rather that the harm lies in not being taught first by words before going to do what must be done.
+> διαφερόντως γὰρ δὴ καὶ τόδε ἔχομεν ὥστε τολμᾶν τε οἱ αὐτοὶ μάλιστα καὶ περὶ ὧν ἐπιχειρήσομεν ἐκλογίζεσθαι· || For in this too we are different from others, that the same people are most daring and also reason most about what we are going to undertake;
+> ὃ τοῖς ἄλλοις ἀμαθία μὲν θράσος, λογισμὸς δὲ ὄκνον φέρει. || while to the rest ignorance brings boldness, and reasoning brings hesitation.
+> κράτιστοι δ’ ἂν τὴν ψυχὴν δικαίως κριθεῖεν οἱ τά τε δεινὰ καὶ ἡδέα σαφέστατα γιγνώσκοντες || And those would rightly be judged strongest in spirit who know most clearly what is terrible and what is pleasant,
+> καὶ διὰ ταῦτα μὴ ἀποτρεπόμενοι ἐκ τῶν κινδύνων. || and do not on that account turn away from dangers.
+q: Πῶς φιλοσοφοῦσιν οἱ Ἀθηναῖοι; | Ἄνευ μαλακίας | Ἄνευ λόγων / Ἄνευ λογισμοῦ / Διὰ τὸν πλοῦτον
+q: Τί αἴσχιόν ἐστι τοῦ πένεσθαι; | Μὴ διαφεύγειν ἔργῳ | Τὸ ὁμολογεῖν / Τὸ λέγειν / Τὸ φιλοσοφεῖν
+q: Τί νομίζουσι τὸν τῶν πολιτικῶν μὴ μετέχοντα; | Ἀχρεῖον | Σοφόν / Ἀπράγμονα / Πλούσιον
+q: Τί φέρει τοῖς ἄλλοις ὁ λογισμός; | Ὄκνον | Θράσος / Πλοῦτον / Βλάβην
+q: Τίνες εἰσὶ κράτιστοι τὴν ψυχήν; | Οἱ τὰ δεινὰ γιγνώσκοντες καὶ μὴ φεύγοντες | Οἱ μηδὲν φοβούμενοι διὰ τὴν ἀμαθίαν / Οἱ τὸν πλοῦτον ἔχοντες / Οἱ οἴκοι μένοντες
+ok: λεκτέος, γραπτέος, γραπτέα, γραπτέον, βοηθητέον, ἰτέον, σσ, ὠφελοῦντες, ἀποτρεπόμενοι, φιλοκαλοῦμέν, εὐτελείας, τετραμμένοις, μετέχοντα, προδιδαχθῆναι
+talk: The tutor is a Spartan who thinks that Athenians talk too much and do too little. Defend your city: say what you love, how you use money, what must be done and by whom, and why speaking does no harm to doing.

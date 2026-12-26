@@ -1,0 +1,59 @@
+name: Don't fly too high
+goal: Give orders, call people by name, and say what you can, want and must do
+words: possum, uolo, nolo, malo, debeo, soleo, iubeo, ueto, propero, audeo, desino, disco, seruo, teneo, claudo, tango, ala, cera, medius, tutus, mox, oro, soluo, sol, auis
+- Commands | To one person, give the bare stem of the verb: *amā*, *vidē*, *audī*. The third conjugation ends in a short *-e*: *mitte*, *cape*. To several, add *-te*. That is what you have been saying since the first day: *salvē, salvēte*.
+t: verb | to one | to several | meaning
+t: portāre | portā | portāte | carry!
+t: vidēre | vidē | vidēte | see!
+t: mittere | mitte | mittite | send!
+t: capere | cape | capite | take!
+t: audīre | audī | audīte | listen!
+- Four short ones | Four common verbs lose the *-e* in the command to one person: *dīc* (say), *dūc* (lead), *fac* (do) and *fer* (bring). In the plural the first three are regular: *dīcite*, *dūcite*, *facite*.
+- Don't! | A polite "don't" is *nōlī* to one and *nōlīte* to several, with the infinitive: *Nōlī clāmāre* (Don't shout), *Nōlīte timēre* (Don't be afraid). It means literally "be unwilling to". Do not put *nōn* before a command.
+- Calling someone: the vocative | The vocative is the form for speaking to someone. It is the same as the nominative, except in singular nouns in *-us*: *-us* becomes *-e* (*Mārce*, *serve*) and *-ius* becomes *-ī* (*fīlī*, *Lūcī*). "My son" is *mī fīlī*. The name rarely comes first: *Venī, Mārce!*
+- Can: *possum* | *Possum* is *sum* with *pot-* in front. The *t* turns into *s* before another *s*: *possum* and *possunt*, but *potest*. It takes the infinitive: *Nāvigāre possum* (I can sail). *Dēbeō* (must, ought), *soleō* (am used to) and *audeō* (dare) work the same way.
+- Want and don't want | *Volō* (want), *nōlō* (don't want) and *mālō* (would rather) are irregular, and all take the infinitive: *Manēre volō* (I want to stay). Note *vīs* (you want) and *vult* (he, she wants). *Mālō* goes like *volō*: *māvīs*, *māvult*, *mālumus*.
+t: person | can | want | don't want
+t: I | possum | volō | nōlō
+t: you, one | potes | vīs | nōn vīs
+t: he, she, it | potest | vult | nōn vult
+t: we | possumus | volumus | nōlumus
+t: you, several | potestis | vultis | nōn vultis
+t: they | possunt | volunt | nōlunt
+- Ordering and forbidding | *Iubeō* (order) and *vetō* (forbid) take the person in the accusative and the deed in the infinitive: *Magister puerōs tacēre iubet* (The teacher orders the boys to be quiet). English says it the same way. Watch out for *volō, volāre* (fly), an ordinary verb that shares its "I" form with *volō, velle* (want).
+d: ___, amīce! (properō, a command) | Properā | first conjugation: -ā
+d: Puerī, ___ magistrum! (audiō, a command) | audīte | several: -te
+d: ___ epistulam, serve! (mittō, a command) | Mitte | third conjugation: -e
+d: ___ vēra, puer! (dīcō, a command) | Dīc | one of the four short ones
+d: Venī, ___! (Mārcus) | Mārce | vocative: -us becomes -e
+d: Audī, mī ___! (fīlius) | fīlī | vocative: -ius becomes -ī
+d: Amīcī, ___ timēre! (don't) | nōlīte | several, so nōlīte
+d: Virī volāre nōn ___. (possum) | possunt | -
+d: Tū nāvigāre nōn ___. (possum) | potes | pot- before a vowel
+d: Puella librum legere ___. (volō) | vult | -
+d: Nōs hīc manēre ___. (volō) | volumus | -
+d: Magister discipulōs ___ iubet. (taceō) | tacēre | iubeō takes the infinitive
+d: Don't touch the wings! (to one) | Nōlī ālās tangere / Ālās nōlī tangere / Nōlī tangere ālās | -
+d: Close the door, Marcus! | Claude iānuam, Mārce / Iānuam claude, Mārce / Mārce, claude iānuam / Mārce, iānuam claude | -
+d: I can't sleep. | Dormīre nōn possum / Nōn possum dormīre | -
+d: What do you want to do? (to one) | Quid facere vīs / Quid vīs facere | -
+d: We ought to learn. | Discere dēbēmus / Dēbēmus discere | -
+d: The boy does not dare to fly. | Puer volāre nōn audet / Puer nōn audet volāre | -
+f: present : possum, uolo, debeo
+f: imperatives : porto, uideo, mitto, capio, audio
+read: Daedalus et Īcarus
+> Rēx Daedalum et Īcarum fīlium in īnsulā tenet. Viās et undās servat; nāvigāre nōn possunt. || A king is holding Daedalus and his son Icarus on an island. He guards the roads and the waves; they cannot sail.
+> "Caelum," dīcit Daedalus, "rēx claudere nōn potest." Itaque ālās facit. || "The sky," says Daedalus, "the king cannot close." So he makes wings.
+> Daedalus: Venī, mī fīlī! Volāre disce! || Daedalus: Come, my son! Learn to fly!
+> Īcarus: Volāre volō, pater! Properā! || Icarus: I want to fly, father! Hurry!
+> Daedalus: Audī, Īcare! Media via tūta est. Nōlī undās tangere; nōlī sōlem petere: sōl cēram solvit. || Daedalus: Listen, Icarus! The middle way is safe. Don't touch the waves; don't head for the sun: the sun melts wax.
+> Agricola avēs magnās spectat: "Deī sunt!" || A farmer watches the big birds: "They are gods!"
+> Mox puer altum caelum petere audet. Pater ōrat: "Dēsine, Īcare!" || Soon the boy dares to make for the high sky. His father begs: "Stop, Icarus!"
+> Sed Īcarus audīre nōn vult. Sōl cēram solvit, et puer in undās cadit. || But Icarus doesn't want to listen. The sun melts the wax, and the boy falls into the waves.
+> "Īcare, ubi es?" clāmat pater. In undīs ālās videt. || "Icarus, where are you?" shouts his father. On the waves he sees wings.
+q: Why does Daedalus choose the sky? | The king can't close it | It is quicker / Icarus asks for it / The gods order it
+q: Which way should Icarus take? | The middle one | The highest / Close to the waves / Over the land
+q: What does the farmer think he sees? | Gods | Birds / Clouds / Ships
+q: What melts the wax? | The sun | The waves / The wind / The king
+q: What does Daedalus see at the end? | Wings on the water | His son on a rock / The king's ship / The farmer
+talk: You are teaching a friend to fly with wings of wax. Tell them what to do and what not to do, ask what they can, want and dare to do, and answer their worries.

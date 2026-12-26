@@ -1,0 +1,55 @@
+name: Likes and dislikes
+goal: Say what you and others like, love and don't like, and choose clothes in a store
+words: gustar, encantar, interesar, me, te, le, nos, les, este, ese, aquel, tampoco, ropa, camisa, camiseta, pantalón, falda, vestido, chaqueta, abrigo, suéter, sombrero, calcetín, deporte, fútbol, béisbol, tenis, juego, película, novela, arte, nadar, naturaleza, helado, dulce, picante, postre, pastel, sabor, favorito, aburrido, divertido, tiempo, libre, moda, talla, barato, caro, precio, pintura, teatro, baile, demasiado, bastante, poco
+- Gustar turns the sentence around | *Me gusta el café* means "I like coffee", but word by word it is "Coffee is pleasing to me". The coffee is the subject, and the person is the one who receives the feeling. So never say *yo gusto el café*. Instead of *yo*, *tú*, *él* you need the small words *me*, *te*, *le*.
+t: who likes it | one thing, or an action | several things
+t: I | me gusta | me gustan
+t: you (one friend) | te gusta | te gustan
+t: he, she; you (formal) | le gusta | le gustan
+t: we | nos gusta | nos gustan
+t: you all; they | les gusta | les gustan
+- *Gusta* or *gustan* | Look at what is liked, not at who likes it. One thing: *Nos gusta la película*. Several things: *Me gustan las películas*. For an action use the plain verb and always *gusta*, even with two actions: *Me gusta nadar y leer* (I like swimming and reading).
+- Keep the article | When you like something in general, English drops "the" but Spanish needs it: *Me gusta el chocolate* (I like chocolate), *Le gustan los perros* (She likes dogs).
+- Saying who | To name the person, put *a* in front and keep *le* or *les*: *A Ana le gusta el teatro*, *A mis padres les gusta bailar*. It feels double, but both parts are needed. For contrast use *a mí*, *a ti*, *a él*, *a ella*, *a usted*, *a nosotros*, *a ellos*: *A mí me gusta, pero a él no*.
+- How much | From more to less: *me encanta* (I love it), *me gusta mucho*, *me gusta bastante*, *no me gusta*, *no me gusta nada* (I don't like it at all). *Encantar* works like *gustar* but is already strong, so it takes no *mucho*. *Interesar* works the same way: *Me interesa el arte* (I'm interested in art). For people, *gustar* often means attraction: *Me gusta Pablo* says you have a crush on him.
+- Me too, me neither | Agree with *A mí también* (me too) or, after a sentence with *no*, *A mí tampoco* (me neither). Disagree with *A mí sí* (I do) or *A mí no* (I don't). *Yo también* is wrong here, because the sentence started with *me*, not with *yo*.
+- A polite wish | *Me gustaría* means "I would like" and goes with a noun or a plain verb: *Me gustaría visitar el museo*. It is softer than "I want" and safe in any store or restaurant.
+- This one and that one | *Este* is near me, *ese* is near you or a little away, and *aquel* is far from both. They agree with the noun. Alone, without a noun, they mean "this one", "that one": *Me gusta esta camisa, pero esa no*. Use *esto* and *eso* when you don't name the thing: *¿Qué es eso?*
+t: English | masculine | feminine | plural
+t: this, these | este | esta | estos, estas
+t: that, those | ese | esa | esos, esas
+t: that, those (far) | aquel | aquella | aquellos, aquellas
+d: Me ___ esta canción. (gustar) | gusta | one song
+d: Me ___ los zapatos negros. (gustar) | gustan | several shoes
+d: Nos ___ nadar y bailar. (gustar) | gusta | actions: always gusta
+d: ¿___ gusta el helado, Ana? (you, to a friend) | Te | -
+d: A Pablo ___ gustan los deportes. (him) | le | a Pablo does not replace le
+d: A mis abuelos ___ gusta el teatro. (them) | les | -
+d: ___ mí no me gusta el béisbol. (to) | A | -
+d: A Elena le ___ las novelas. (she loves; encantar) | encantan | several novels
+d: No me gusta el fútbol. —A mí ___. (me neither) | tampoco | after a sentence with no
+d: ¿Te gusta ___ falda? (this) | esta | falda is feminine
+d: ___ pantalones son muy caros. (those, near you) | Esos | -
+d: I like coffee. | Me gusta el café / A mí me gusta el café | Spanish keeps the article
+d: We like dogs. | Nos gustan los perros / A nosotros nos gustan los perros / A nosotras nos gustan los perros | -
+d: Ana doesn't like to cook. | A Ana no le gusta cocinar / No le gusta cocinar a Ana | no goes before le
+d: I love this movie. | Me encanta esta película / A mí me encanta esta película | no mucho with encantar
+d: Do they like art? | ¿Les gusta el arte? / ¿A ellos les gusta el arte? / ¿A ellas les gusta el arte? / ¿Les gusta el arte a ellos? / ¿Les gusta el arte a ellas? | -
+d: I would like to visit the museum. | Me gustaría visitar el museo / A mí me gustaría visitar el museo | -
+read: El suéter amarillo
+> Mañana es el cumpleaños de Inés. Su hermano Tomás está en una tienda de ropa. || Tomorrow is Inés's birthday. Her brother Tomás is in a clothing store.
+> Vendedora: ¿Qué le gusta a su hermana? || Saleswoman: What does your sister like?
+> Tomás: Le gusta la moda y le encantan los colores. || Tomás: She likes fashion and she loves colors.
+> Vendedora: ¿Le gusta este suéter amarillo? || Saleswoman: Do you like this yellow sweater?
+> Tomás: A mí no me gusta nada, pero a ella le va a encantar. || Tomás: I don't like it at all, but she is going to love it.
+> Al otro día Inés abre la caja. || The next day Inés opens the box.
+> Inés: ¡Ay! ¡Qué suéter tan... interesante! || Inés: Oh! What an... interesting sweater!
+> En junio es el cumpleaños de Tomás. Inés tiene una caja para él. Es el suéter amarillo. || In June it is Tomás's birthday. Inés has a box for him. It is the yellow sweater.
+> Inés: ¿Te gusta? || Inés: Do you like it?
+> Tomás: ¡Me encanta! || Tomás: I love it!
+> Desde ese día el suéter viaja cada año de una casa a la otra. || Since that day the sweater travels every year from one house to the other.
+q: What does Tomás really think of the sweater? | He doesn't like it at all | He loves it / He wants one too / He thinks it is too expensive
+q: Why does he buy it? | He thinks Inés will love it | It is cheap / The store has nothing else / Inés asked for it
+q: What does Inés really think of it? | She doesn't like it | She loves it / It is too small / It is her favorite color
+q: What does Inés give Tomás in June? | The same sweater | A new sweater / A cake / A box of chocolates
+talk: You are shopping for clothes with a friend who has very different taste. Say what you like, love and don't like at all, ask about this shirt and those shoes, and choose a present for someone you both know.

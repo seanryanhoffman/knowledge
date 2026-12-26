@@ -1,0 +1,69 @@
+name: The past: irregular verbs
+goal: Tell what happened with the verbs you need most: went, had, did, said, came
+words: accidente, policía, ladrón, robar, conseguir, reír, sonreír, despedir, elegir, mentir, producir, destruir, construir, sorpresa, muerte, boda, invitado, gritar, golpe, daño, nota, error, dirección, extraño, llorar, querido, beso, suceder, planta, final
+- Ser and ir are twins | *Ser* and *ir* have exactly the same preterite. What follows tells them apart: *Fui a Lima* (I went to Lima), *Fui estudiante* (I was a student). None of these forms has an accent.
+t: person | ser, ir | dar | ver
+t: yo | fui | di | vi
+t: tú | fuiste | diste | viste
+t: él, ella, usted | fue | dio | vio
+t: nosotros, nosotras | fuimos | dimos | vimos
+t: ustedes, ellos, ellas | fueron | dieron | vieron
+- A new stem, one set of endings | A group of very common verbs builds the preterite on a new stem. All of them share the same endings, whether they are *-ar*, *-er* or *-ir* verbs. The stress stays on the stem in the *yo* and *él* forms, so they have no written accent: *tuve*, *tuvo*, not *tuvó*.
+t: person | tener | hacer | decir
+t: yo | tuve | hice | dije
+t: tú | tuviste | hiciste | dijiste
+t: él, ella, usted | tuvo | hizo | dijo
+t: nosotros, nosotras | tuvimos | hicimos | dijimos
+t: ustedes, ellos, ellas | tuvieron | hicieron | dijeron
+- The stems to learn | Learn each *yo* form and you have the whole verb. Say them in families: *tuve, estuve*; *pude, puse, supe*; *hice, quise, vine*; *dije, traje, conduje*. *Hizo* has a *z* only to keep its sound.
+t: u | i | j
+t: tener, tuve | hacer, hice | decir, dije
+t: estar, estuve | querer, quise | traer, traje
+t: poder, pude | venir, vine | conducir, conduje
+t: poner, puse | - | producir, produje
+t: saber, supe | - | traducir, traduje
+- After j, no i | Stems in *-j* lose the *i* of the last ending: *dijeron*, *trajeron*, *condujeron*, not "dijieron". Every verb in *-ducir* works like this.
+- There was: hubo | The past of *hay* for an event is *hubo*, again one word for one or many: *Hubo un accidente*, *Hubo tres accidentes*. Don't say *hubieron* for "there were".
+- Verbs that mean something else | The preterite shows the moment something began or came to an end, so a few verbs need a different word in English.
+t: Spanish | English
+t: Conocí a Ana en 2010. | I met Ana in 2010.
+t: Supe la verdad. | I found out the truth.
+t: Pude abrir la puerta. | I managed to open the door.
+t: No pude dormir. | I couldn't sleep.
+t: Quise llamar. | I tried to call.
+t: No quiso comer. | He refused to eat.
+- Laughing, saying goodbye, choosing | Verbs like *reír*, *sonreír*, *despedir*, *elegir* and *mentir* change *e* to *i* in the last two rows, as *pedir* does: *mintió*, *eligieron*. *Reír* gives *rio* and *rieron*. In *construir*, *destruir* and other verbs in *-uir* you write *y*: *construyó*, *destruyeron*.
+d: Ayer yo ___ a la playa. (ir) | fui | -
+d: La fiesta ___ muy divertida. (ser) | fue | same form as ir
+d: ¿Dónde ___ tú anoche? (estar) | estuviste | -
+d: Ayer nosotros no ___ tiempo. (tener) | tuvimos | -
+d: Anoche Luis ___ la cena. (hacer) | hizo | z before o
+d: Ellos no ___ nada ayer. (decir) | dijeron | no i after j
+d: Mis tíos ___ el domingo pasado. (venir) | vinieron | -
+d: Ayer yo ___ las llaves en la mesa. (poner) | puse | no accent
+d: Los invitados ___ el postre anoche. (traer) | trajeron | no i after j
+d: Anoche ___ dos accidentes en esta calle. (there were) | hubo | one word for one or many
+d: Yo ___ a mi esposa en 2010. (met) | conocí | conocer in the preterite
+d: We went to the movies. | Fuimos al cine / Nosotros fuimos al cine / Nosotras fuimos al cine | -
+d: I gave him the money. | Le di el dinero / Yo le di el dinero / Le di el dinero a él / Yo le di el dinero a él | di has no accent
+d: What did you do yesterday? (to a friend) | ¿Qué hiciste ayer? / ¿Qué hiciste tú ayer? / ¿Ayer qué hiciste? | -
+d: I saw Ana at the market. | Vi a Ana en el mercado / Yo vi a Ana en el mercado / En el mercado vi a Ana | personal a
+d: She refused to eat. (querer) | No quiso comer / Ella no quiso comer | -
+d: They found out the truth yesterday. (saber) | Supieron la verdad ayer / Ayer supieron la verdad / Ellos supieron la verdad ayer / Ellas supieron la verdad ayer / Ayer ellos supieron la verdad / Ayer ellas supieron la verdad | -
+f: preterite : ser, tener, hacer, decir, poder, venir, dar
+read: El ladrón que lavó los platos
+> La señora Ortega volvió de un viaje el domingo y vio una ventana rota. Alguien estuvo en su casa. || Mrs. Ortega came back from a trip on Sunday and saw a broken window. Someone had been in her house.
+> Llamó a la policía. Vinieron dos agentes y le hicieron muchas preguntas. || She called the police. Two officers came and asked her a lot of questions.
+> Agente: ¿Qué se llevó el ladrón? || Officer: What did the thief take?
+> Ortega: Nada. ¡Lavó los platos y le dio de comer al gato! || Ortega: Nothing. He washed the dishes and fed the cat!
+> Los agentes no supieron qué decir. Entonces uno vio una nota en la mesa y la leyó: || The officers didn't know what to say. Then one saw a note on the table and read it:
+> "Querida tía: Vine a cuidar tu casa. No pude abrir la puerta con tu llave y tuve que romper una ventana. ¡Perdón! Estuve aquí tres días. Hice una sopa y lavé todo. ¿Desde cuándo tienes un gato? Un beso, Nico". || "Dear Aunt: I came to take care of your house. I couldn't open the door with your key and had to break a window. Sorry! I was here for three days. I made a soup and washed everything. Since when do you have a cat? A kiss, Nico."
+> Ortega: ¡Pero yo no tengo sobrinos! || Ortega: But I don't have any nephews!
+> En ese momento entró Carmen, la vecina de la casa de al lado. || At that moment Carmen came in, the neighbor from the house next door.
+> Carmen: ¡Qué extraño! Le di mi llave a mi sobrino, pero nunca vino. ¡Y mis plantas murieron! || Carmen: How strange! I gave my key to my nephew, but he never came. And my plants died!
+q: What did Mrs. Ortega see first? | A broken window | A note / A stranger / Clean dishes
+q: What did the "thief" do? | He washed the dishes and fed the cat | He took the money / He slept on the sofa and broke a plate / He called the police
+q: Why did he break the window? | The key didn't open the door | He lost the key / He heard a noise / The cat was inside
+q: Who is Nico? | Carmen's nephew | Mrs. Ortega's nephew / A police officer / Carmen's son
+q: What was his mistake? | He went to the wrong house | He came on the wrong day / He forgot the cat / He took the wrong key
+talk: Tell a friend about a day when everything went wrong: where you went, who came, what you had to do, what you couldn't do, and how you found out what happened.

@@ -1,0 +1,62 @@
+name: Dinner under a sword
+goal: Say what is, was and will be done to someone
+words: tyrannus, lectus, beatus, potens, fortuna, laetitia, conuiua, cena, cibus, tenuis, unguentum, pendeo, metuo, terreo, moneo, misceo, fundo, spargo, impleo, ceruix, supra, tempto, rumpo, neco, subito, umquam
+- The passive | In the active the subject does something, in the passive something is done to it: *Dominus servum vocat* (The master calls the slave), *Servus vocātur* (The slave is called). English needs "is" plus "called". Latin changes only the ending, so do not add *est*.
+- The endings | The passive endings are *-r, -ris, -tur, -mur, -minī, -ntur*. They replace *-m, -s, -t, -mus, -tis, -nt*, and *-ō* becomes *-or*. The *r* is the mark of the passive, except in *-minī*. Before *-tur* the vowel is long again: *vocat*, but *vocātur*.
+t: person | call | see | lead | hear
+t: I | vocor | videor | dūcor | audior
+t: you, one | vocāris | vidēris | dūceris | audīris
+t: he, she, it | vocātur | vidētur | dūcitur | audītur
+t: we | vocāmur | vidēmur | dūcimur | audīmur
+t: you, several | vocāminī | vidēminī | dūciminī | audīminī
+t: they | vocantur | videntur | dūcuntur | audiuntur
+- *Dūceris* and *capitur* | In the third conjugation and the mixed verbs the vowel stays short: *dūcitur*, *capitur*. "You" ends in *-eris*, with an *e*: *dūceris* (you are led), *caperis*. The future has a long *ē* in that place: *dūcēris* (you will be led).
+- The imperfect passive | Take *-bā-* and add the passive endings: *vocābar* (I was being called), *vocābātur*, *vocābantur*. It works the same in all conjugations: *vidēbātur*, *dūcēbātur*, *audiēbantur*.
+- The future passive | The two futures stay as they were. With *b*: *vocābor, vocāberis, vocābitur, vocābuntur*. With *e*: *dūcar, dūcēris, dūcētur, dūcentur*. Watch "you" again: *vocāberis* has *-be-*, not *-bi-*.
+t: person | was being called | will be called | will be led
+t: I | vocābar | vocābor | dūcar
+t: you, one | vocābāris | vocāberis | dūcēris
+t: he, she, it | vocābātur | vocābitur | dūcētur
+t: we | vocābāmur | vocābimur | dūcēmur
+t: you, several | vocābāminī | vocābiminī | dūcēminī
+t: they | vocābantur | vocābuntur | dūcentur
+- By what? | The thing by which something is done is a bare ablative, as with *gladiō pugnat*: *Vīnō dēlector* (I am delighted by wine), *Caput corōnā ōrnātur* (The head is adorned with a wreath). When a person does it, Latin needs a preposition, which comes in the next unit.
+- *Videor*: I seem | *Videor* can mean "I am seen", but usually it means "I seem": *Beātus vidētur* (He seems happy), *Mihi stultus vidēris* (You seem foolish to me). The passive infinitive ends in *-rī*, in the third conjugation just *-ī*: *vocārī* (to be called), *vidērī* (to seem), *dūcī* (to be led).
+d: Vīnum ___. (fundō; is poured) | funditur | third conjugation: -itur
+d: Cibī in mēnsā ___. (pōnō; are put) | pōnuntur | -untur
+d: Ego saepe ___. (moneō; am warned) | moneor | -eor
+d: Tū semper ___. (laudō; are praised) | laudāris | -āris
+d: Nōs clāmōre ___. (terreō; are frightened) | terrēmur | long ē
+d: Vōs ad magistrum ___. (vocō; are called) | vocāminī | -minī has no r
+d: Carmina ___. (audiō; were being heard) | audiēbantur | imperfect: -iēbantur
+d: Cēna in hortō ___. (parō; was being prepared) | parābātur | -
+d: Crās rēx ___. (vocō, you, one; will be called) | vocāberis | -beris
+d: Mox pōns ___. (rumpō; will be broken) | rumpētur | third conjugation: -ētur
+d: Crās servī ___. (līberō; will be freed) | līberābuntur | -buntur
+d: Convīva gladiō ___. (terreō; was being frightened) | terrēbātur | the sword is a thing: bare ablative
+d: The gates are being closed. | Portae clauduntur | one word, no est
+d: The fire is seen. | Ignis vidētur | or: the fire seems
+d: You seem happy to me. (to a man) | Beātus mihi vidēris / Mihi beātus vidēris | videor is "seem"
+d: The wine was being mixed with water. | Vīnum aquā miscēbātur / Aquā vīnum miscēbātur | a thing: bare ablative
+d: The house is filled with joy. (use vīlla) | Vīlla laetitiā implētur / Laetitiā vīlla implētur | bare ablative
+f: passive present : uoco, uideo, duco, audio
+f: passive imperfect : laudo, moneo, duco
+f: passive future : uoco, moneo, duco
+read: Dāmoclēs
+> Dionȳsius tyrannus in Siciliā rēgnābat. Metuēbātur, sed nōn amābātur. || The tyrant Dionysius ruled in Sicily. He was feared but not loved.
+> Dāmoclēs, convīva eius, saepe dīcēbat: "Omnia habēs! Nēmō umquam tam beātus fuit!" || Damocles, a guest of his, often said: "You have everything! Nobody was ever so happy!"
+> Tyrannus rīsit et respondit: "Vīsne ipse vītam meam temptāre? Hodiē tū rēx vocāberis." || The tyrant laughed and answered: "Do you want to try my life yourself? Today you will be called king."
+> Dāmoclēs in lectō aureō pōnitur. Caput corōnā ōrnātur, unguenta sparguntur. || Damocles is placed on a golden couch. His head is adorned with a wreath, perfumes are sprinkled.
+> Cibī dulcēs ministrantur, vīnum funditur, carmina audiuntur. || Sweet dishes are served, wine is poured, songs are heard.
+> "Quam potēns videor!" clāmat Dāmoclēs. "Quam beātus sum!" || "How powerful I seem!" cries Damocles. "How happy I am!"
+> Subitō oculōs tollit: suprā cervīcem gladius ingēns pendet! || Suddenly he raises his eyes: above his neck hangs a huge sword!
+> Gladius saetā tenuī tenētur. || The sword is held by a thin horsehair.
+> Iam cibus nōn tangitur, vīnum nōn bibitur. Convīva timōre movētur. || Now the food is not touched, the wine is not drunk. The guest is shaken by fear.
+> "Mox saeta rumpētur," clāmat, "et necābor! Hanc fortūnam nōlō!" || "Soon the hair will break," he cries, "and I shall be killed! I don't want this fortune!"
+> "Haec est vīta mea," respondet tyrannus. "Cotīdiē ita terreor. Beātusne tibi iam videor?" || "This is my life," answers the tyrant. "Every day I am frightened like this. Do I seem happy to you now?"
+q: How did people feel about Dionysius? | They feared him | They loved him / They laughed at him / They didn't know him
+q: What does Damocles get for a day? | The life of a king | A sword / A field / Freedom
+q: What holds the sword? | A horsehair | An iron chain / A slave / A golden thread
+q: What happens to the food then? | Nobody touches it | It is given to slaves / It falls to the floor / Damocles eats faster
+q: What does the tyrant want to show? | That power means constant fear | That he is stronger / That wine is dangerous / That Damocles is a thief
+talk: You are a guest at a tyrant's banquet. Describe what is being served, poured and sung around you, what was being prepared when you came, and what will be done to you if you say the wrong thing.

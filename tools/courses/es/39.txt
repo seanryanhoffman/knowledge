@@ -1,0 +1,82 @@
+name: Spanish around the world
+goal: Follow people from Madrid, Buenos Aires or Mexico City, and know which words to change when you travel
+words: acento, celular, habitación, coche, chaval, pibe, plata, distinto, costa, andino, patata, pronunciar, variante, dialecto, expresión, continente, región, caribe, significar, equivaler, chileno, argentino
+- One language, many accents | About 500 million people speak Spanish as their first language, in some twenty countries. The grammar in this course works in all of them, and an educated speaker from Lima has no trouble with a newspaper from Seville. What changes is the word for "you", part of the everyday vocabulary, and the sound. Keep your own variety and learn to understand the rest.
+- *Vosotros*: several friends in Spain | In most of Spain, *ustedes* is only for people you treat with respect. For friends, children and family the plural is *vosotros*, with its own endings. The marks are *-áis, -éis, -ís*. In Latin America nobody uses it in conversation.
+t: verb | vosotros, present | preterite | command
+t: hablar | habláis | hablasteis | hablad
+t: comer | coméis | comisteis | comed
+t: vivir | vivís | vivisteis | vivid
+t: ser | sois | fuisteis | sed
+t: ir | vais | fuisteis | id
+t: tener | tenéis | tuvisteis | tened
+- *Os* and *vuestro* | The object and reflexive pronoun of *vosotros* is *os*, and "your" is *vuestro*: *¿Os gusta vuestra habitación?* (Do you like your room?). The command drops its *-d* before *os*: *sentad* + *os* gives *sentaos*. "Don't" uses the subjunctive as always: *No habléis tan alto*.
+- *Vos*: one friend in Buenos Aires | Argentina, Uruguay, Paraguay and most of Central America say *vos* instead of *tú*. The present stresses the ending and never changes the stem: *vos tenés, vos podés, vos querés*. The command is the infinitive without *-r*, with an accent: *hablá, comé, vení*. The object pronoun is still *te*, and after a preposition it is *vos*: *Te llamo y voy con vos*.
+t: verb | tú | vos | command with vos
+t: hablar | hablas | hablás | hablá
+t: tener | tienes | tenés | tené
+t: poder | puedes | podés | -
+t: decir | dices | decís | decí
+t: ser | eres | sos | sé
+t: ir | vas | vas | andá
+- What you will hear | In most of Spain *z* and soft *c* sound like the "th" in "think", so *casa* and *caza* are different; in Latin America both have an *s*. In Buenos Aires *ll* and *y* sound like "sh": *calle* is close to "cah-sheh". On the Caribbean coasts and in southern Spain the *s* at the end of a syllable fades to a breath, so *los amigos* may sound like "loh amigoh". Your ear needs a few hours with each, not a new course.
+- The same thing, another word | Most differences are in food, clothes, transport and technology. If you use the wrong one you will still be understood.
+t: English | Mexico | Spain | Argentina
+t: bus | camión | autobús | colectivo
+t: car | carro, coche | coche | auto
+t: apartment | departamento | piso | departamento
+t: cell phone | celular | móvil | celular
+t: computer | computadora | ordenador | computadora
+t: juice | jugo | zumo | jugo
+t: potato | papa | patata | papa
+t: glasses | lentes | gafas | anteojos
+- Handle with care | *Coger* is the everyday verb for "to take" in Spain (*coger el autobús*), but in Mexico, Argentina and other countries it is a crude word for having sex. Say *tomar* there. *Ahorita* sounds like "right now", but in Mexico it can mean in a minute, in an hour or never. *Guagua* is a bus in Cuba, Puerto Rico and the Canary Islands, and a baby in Chile and the Andes.
+- *He comido* or *comí*? | For something that happened today, most of Spain uses the present perfect: *Hoy he comido tarde*. Mexico and most of Latin America prefer the preterite: *Hoy comí tarde*. Both are correct. Use the Latin American way unless you live in Spain.
+d: Chicos, ¿vosotros ___ de Sevilla? (ser) | sois | vosotros of ser
+d: ¿Dónde ___ vosotros? (vivir, present) | vivís | -ir: -ís
+d: Vosotras ___ mucho café. (tomar, present) | tomáis | -ar: -áis
+d: ¿Qué ___ anoche vosotros? (hacer) | hicisteis | preterite: -isteis
+d: ¡Niños, ___ la verdura! (comer, vosotros command) | comed | -r becomes -d
+d: ¿A vosotros ___ gusta el flamenco? (pronoun) | os | -
+d: Vos ___ razón. (tener) | tenés | no stem change: tenés
+d: Che, ¿de dónde ___ vos? (ser) | sos | vos of ser
+d: Vos ___ venir cuando quieras. (poder, present) | podés | no stem change
+d: ___ despacio, por favor. (hablar, vos command) | Hablá | infinitive without -r
+d: Where are you all from? (in Madrid, to friends) | ¿De dónde sois? / ¿De dónde sois vosotros? / ¿De dónde sois vosotras? | -
+d: Where are you all from? (in Mexico) | ¿De dónde son? / ¿De dónde son ustedes? | -
+d: Do you want juice? (in Buenos Aires, to one friend) | ¿Querés jugo? / ¿Vos querés jugo? / ¿Querés un jugo? / ¿Vos querés un jugo? | -
+d: Do you want juice? (in Madrid, to one friend) | ¿Quieres zumo? / ¿Tú quieres zumo? / ¿Quieres un zumo? / ¿Tú quieres un zumo? | -
+d: Is this your car? (in Madrid, to several friends) | ¿Este es vuestro coche? / ¿Es este vuestro coche? / ¿Es vuestro coche este? / ¿Es vuestro este coche? | -
+d: I took the bus. (in Mexico, tomar) | Tomé el camión / Yo tomé el camión | not coger
+d: Sit down! (in Spain, to your friends) | ¡Sentaos! / Sentaos | sentad + os
+read: Ahorita no
+> Tres viajeros coinciden en la cocina de un hostal de Bogotá: Lucía, de Madrid; Martín, de Buenos Aires; e Itzel, de la Ciudad de México. || Three travelers meet in the kitchen of a hostel in Bogotá: Lucía, from Madrid; Martín, from Buenos Aires; and Itzel, from Mexico City.
+> Lucía: ¿Vosotros sabéis dónde se coge el autobús para el museo? || Lucía: Do you two know where you catch the bus for the museum?
+> Martín: ¡Ojo, Lucía! Eso en mi país no lo digas nunca. || Martín: Careful, Lucía! Never say that in my country.
+> Itzel: Ni en el mío. Nosotros tomamos el camión. || Itzel: Nor in mine. We take the camión.
+> Lucía: ¿El camión? ¿Vais al museo con las verduras? || Lucía: The camión? You go to the museum with the vegetables?
+> Itzel: En México el camión lleva personas. Bueno, y a veces también verduras. || Itzel: In Mexico the camión carries people. Well, and sometimes vegetables too.
+> Martín: Vos podés decir «bus», que acá lo entiende todo el mundo. || Martín: You can say "bus"; everybody understands that here.
+> Lucía: Vale. ¿Y venís conmigo? || Lucía: OK. And are you two coming with me?
+> Martín: Yo sí. Esperá que busco los anteojos. || Martín: I am. Wait while I look for my glasses.
+> Lucía: ¿Las gafas? Las tienes en la cabeza. || Lucía: Your gafas? They're on your head.
+> Martín: Gracias. Estoy hecho un viejo. ¿Y vos, Itzel? || Martín: Thanks. I'm turning into an old man. And you, Itzel?
+> Itzel: Ahorita voy. || Itzel: I'll come ahorita.
+> Lucía se puso el abrigo y se sentó a esperar junto a la puerta. || Lucía put on her coat and sat down by the door to wait.
+> Martín preparó un mate. Pasaron veinte minutos, y luego otros veinte. || Martín made a mate. Twenty minutes went by, and then another twenty.
+> Lucía: Oye, ¿no ibas a venir ahora mismo? || Lucía: Hey, weren't you coming right now?
+> Itzel: No, dije «ahorita». Ahorita es un poco después. O mucho. Depende. || Itzel: No, I said ahorita. Ahorita is a little later. Or a lot. It depends.
+> En ese momento entró la dueña del hostal, una señora de Bogotá que trataba de usted hasta a su gato. || At that moment the owner of the hostel came in, a lady from Bogotá who said usted even to her cat.
+> —Perdonen, ¿todavía están aquí? El museo cierra a las cinco. ¿Les provoca un tinto mientras tanto? || "Excuse me, are you still here? The museum closes at five. Would you like a tinto in the meantime?"
+> Lucía miró el reloj: eran las diez de la mañana. || Lucía looked at the clock: it was ten in the morning.
+> Lucía: ¿Vino a estas horas? || Lucía: Wine at this hour?
+> La señora le puso delante una taza de café negro. En Colombia, eso es un tinto. || The lady set a cup of black coffee in front of her. In Colombia, that is a tinto.
+> Lucía: Llevo dos días en América y ya he aprendido tres idiomas. ¡Y todos eran español! || Lucía: I've been in America for two days and I've already learned three languages. And they were all Spanish!
+> Los tres se miraron y se echaron a reír. Fueron al museo al día siguiente. || The three of them looked at each other and burst out laughing. They went to the museum the next day.
+q: ¿Por qué dice Martín «¡Ojo!»? | Porque «coger» es una palabra vulgar en su país | Porque el autobús ya se fue / Porque el museo está cerrado / Porque Lucía habla muy rápido
+q: ¿Qué es un camión para Itzel? | Un autobús | Un coche de lujo / Un tren / Una tienda de verduras
+q: ¿Dónde estaban los anteojos de Martín? | En su cabeza | En la cocina / En el museo / En el abrigo de Lucía
+q: ¿Qué significa «ahorita» para Itzel? | Un poco o mucho después | En este mismo segundo / Nunca en domingo / Hace un momento
+q: ¿Qué es un tinto en Colombia? | Un café negro | Un vino / Un té / Un jugo
+talk: You share an apartment in Madrid with a Spaniard and an Argentine. Plan a dinner: ask both of them with vosotros what they want, and sort out what each of you calls the food and the things in the kitchen.
+ok: Itzel, Bogotá, Martín, Lucía, Sevilla

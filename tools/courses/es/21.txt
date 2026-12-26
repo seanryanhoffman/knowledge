@@ -1,0 +1,63 @@
+name: Right now and up to now
+goal: Say what you are doing at this moment and what you have done so far
+words: burro, alumno, cuento, recorrer, sencillo, periodista, crecer, silencio, chiste, notar, cubrir, sombra, voluntario, donar, juntar, lector, lectura, escritor, educación
+ok: Biblioburro
+- *Estar* + *-ndo*: happening now | For something in progress at this very moment, use *estar* with the gerund, the form in *-ndo*: *Estoy comiendo* (I'm eating). Change *-ar* to *-ando* and *-er*, *-ir* to *-iendo*. The gerund itself never changes: *Ana está comiendo*, *ellos están comiendo*.
+t: verb | gerund | example
+t: hablar | hablando | Estamos hablando.
+t: comer | comiendo | Están comiendo.
+t: escribir | escribiendo | ¿Qué estás escribiendo?
+- Gerunds that shift a little | Verbs in *-ir* with a stem change turn *e* into *i* and *o* into *u*: *pidiendo*, *diciendo*, *durmiendo*, *muriendo*. Between two vowels *-iendo* is written *-yendo*: *leyendo*, *oyendo*, *trayendo*. The gerund of *ir* is *yendo*.
+- Where English "-ing" does not fit | Spanish uses this form less than English does. For plans use the present or *ir a*: "I'm leaving tomorrow" is *Salgo mañana*, never *estoy saliendo mañana*. And when "-ing" is a noun, Spanish uses the infinitive: *Nadar es bueno* (Swimming is good), *Me gusta leer* (I like reading).
+- *Haber* + participle: have done | The present perfect links the past to now: *He leído el libro* (I have read the book). It is *haber* in the present plus the participle: *-ar* gives *-ado*, *-er* and *-ir* give *-ido*. After *a*, *e* or *o* write *-ído*: *leído*, *traído*, *oído*. Never use *tener* here, even though English says "have".
+t: person | haber | + participle
+t: yo | he | hablado
+t: tú | has | comido
+t: él, ella, usted | ha | vivido
+t: nosotros, nosotras | hemos | leído
+t: ustedes, ellos, ellas | han | ido
+- The irregular participles | There are only about a dozen, and you will use them every day. Compounds follow their base: *descubrir*, *descubierto*; *devolver*, *devuelto*.
+t: verb | participle | verb | participle
+t: hacer | hecho | abrir | abierto
+t: decir | dicho | cubrir | cubierto
+t: escribir | escrito | morir | muerto
+t: ver | visto | romper | roto
+t: poner | puesto | volver | vuelto
+- Nothing goes in between | *Haber* and its participle stay together. *No*, *nunca*, *ya* and pronouns go before *haber*: *Nunca lo he visto* (I have never seen it). The participle does not agree with anything: *Ellas han llegado*. With the progressive you have a choice: *Lo estoy leyendo* or *Estoy leyéndolo*, with an accent.
+- When Latin America says it | Use the perfect for experience and for what is still open: *¿Has estado en Perú?* (Have you been to Peru?), *Todavía no han llegado* (They haven't arrived yet). For something finished, even five minutes ago, Mexico and most of Latin America prefer the preterite: *¿Ya comiste?* (Have you eaten yet?). In most of Spain you will hear *¿Ya has comido?* for the same thing. Both are correct.
+d: ¿Qué estás ___? (hacer) | haciendo | -
+d: Los niños están ___. (dormir) | durmiendo | o becomes u
+d: Mi papá está ___ el periódico. (leer) | leyendo | -yendo between vowels
+d: Nosotros ___ abierto la ventana. (haber) | hemos | -
+d: Todavía no he ___ la carta. (escribir) | escrito | irregular
+d: ¿Has ___ mis llaves? (ver) | visto | irregular
+d: Ellas han ___ la verdad. (decir) | dicho | it doesn't agree with ellas
+d: Mis hermanos ya han ___ a casa. (volver) | vuelto | -
+d: Nadie ha ___ ese libro. (leer) | leído | accent after a vowel
+d: ___ es bueno para la salud. (nadar: swimming) | Nadar | "-ing" as a noun: infinitive
+d: I'm looking for my keys. (estar + -ndo) | Estoy buscando mis llaves / Estoy buscando las llaves / Yo estoy buscando mis llaves | -
+d: We are leaving tomorrow. (salir) | Salimos mañana / Mañana salimos / Vamos a salir mañana / Mañana vamos a salir / Nosotros salimos mañana | a plan, so not estar + -ndo
+d: I have never been to Chile. (estar en) | Nunca he estado en Chile / No he estado nunca en Chile / Yo nunca he estado en Chile | nunca before haber
+d: I'm reading it. (el libro) | Lo estoy leyendo / Estoy leyéndolo / Yo lo estoy leyendo / Yo estoy leyéndolo | two places for lo
+d: They haven't arrived yet. (llegar) | Todavía no han llegado / Aún no han llegado / No han llegado todavía / No han llegado aún / Ellos todavía no han llegado / Ellas todavía no han llegado | -
+d: What have you done? (tú) | ¿Qué has hecho? / ¿Tú qué has hecho? | -
+f: participles : hacer, decir, escribir, ver, poner, volver, abrir, dormir, leer
+read: El Biblioburro
+> Es sábado y el sol está saliendo en La Gloria, un pueblo del norte de Colombia. || It is Saturday and the sun is rising in La Gloria, a village in the north of Colombia.
+> Luis Soriano está poniendo libros sobre dos burros. Hoy va a visitar a niños que viven lejos de todo. || Luis Soriano is putting books on two donkeys. Today he is going to visit children who live far from everything.
+> Luis es maestro de primaria. Hace muchos años notó que varios de sus alumnos no hacían la tarea. || Luis is an elementary school teacher. Many years ago he noticed that several of his students were not doing their homework.
+> La razón era sencilla: en sus casas no había ni un solo libro. || The reason was simple: in their homes there was not a single book.
+> Entonces tuvo una idea. Los niños no podían ir a una biblioteca, pero una biblioteca con cuatro patas sí podía ir a ellos. || Then he had an idea. The children could not go to a library, but a library with four legs could go to them.
+> Así nació el Biblioburro. Empezó con unos setenta libros. || That is how the Biblioburro was born. It started with about seventy books.
+> Desde entonces, Luis y sus burros han recorrido caminos muy malos, han cruzado ríos y han llevado cuentos a muchísimos niños. || Since then, Luis and his donkeys have traveled very bad roads, have crossed rivers and have taken stories to a great many children.
+> Una mañana normal es así: los burros llegan despacio y los niños ya los están esperando a la sombra de un árbol. || A normal morning goes like this: the donkeys arrive slowly and the children are already waiting for them in the shade of a tree.
+> El maestro lee en voz alta. Unos están escuchando en silencio, otros están repitiendo las palabras. || The teacher reads aloud. Some are listening in silence, others are repeating the words.
+> Muchos periodistas han escrito sobre él, y gente de varios países le ha mandado libros. || Many journalists have written about him, and people from several countries have sent him books.
+> Los primeros niños del Biblioburro ya han crecido. Los burros siempre se han llamado Alfa y Beto. || The first children of the Biblioburro have grown up by now. The donkeys have always been called Alfa and Beto.
+> ¿Todavía no has entendido el chiste? Di los dos nombres juntos, sin parar. || Haven't you got the joke yet? Say the two names together, without stopping.
+q: ¿Qué está haciendo Luis al principio? | Está poniendo libros sobre los burros | Está leyendo en la escuela / Está comprando dos burros / Está cruzando un río
+q: ¿Por qué no hacían la tarea algunos alumnos? | Porque no tenían libros en casa | Porque trabajaban de noche / Porque no les gustaba Luis / Porque la escuela estaba cerrada
+q: ¿Con cuántos libros empezó? | Con unos setenta | Con dos / Con unos setecientos / Con miles
+q: ¿Dónde esperan los niños? | A la sombra de un árbol | En la biblioteca / En la escuela / En la casa de Luis
+q: ¿Qué palabra forman los nombres de los burros? | Alfabeto | Biblioteca / Colombia / Sábado
+talk: A friend calls you on a Saturday morning. Say what you and the people around you are doing right now, then ask each other what you have done this week and which places in Latin America you have or haven't been to.

@@ -1,0 +1,62 @@
+name: The subjunctive: wanting things from others
+goal: Say what you want, hope and ask other people to do
+words: deseo, desear, uva, campana, ojalá, recomendar, permitir, exigir, insistir, sugerir, rogar, esperanza, felicidad, beca, extranjero, brindar, copa, segundo, celebrar, tragar, orgulloso, aconsejar, obligar, impedir, tradición
+- What it is for | So far your verbs have stated facts: *Ana viene* (Ana is coming). The subjunctive is the form for what is not stated as a fact, for example something you only want: *Quiero que Ana venga* (I want Ana to come). She may or may not come. English does this with "to": "I want her to come". Spanish needs *que* and a new verb form.
+- The forms: swap the vowel | You already know them from the *usted* command. Take *yo* in the present, drop *-o*, and add the opposite vowel: *e* for *-ar* verbs, *a* for *-er* and *-ir* verbs. *Yo* and *ella* are the same.
+t: person | hablar | comer | vivir
+t: yo | hable | coma | viva
+t: tú | hables | comas | vivas
+t: él, ella, usted | hable | coma | viva
+t: nosotros, nosotras | hablemos | comamos | vivamos
+t: ustedes, ellos, ellas | hablen | coman | vivan
+- Odd *yo* forms carry over | Because you start from *yo*, its oddities run through all six persons: *tengo*, *tenga*, *tengamos*; *hago*, *haga*; *digo*, *diga*; *salgo*, *salga*; *conozco*, *conozca*.
+- Stem changes | Verbs in *-ar* and *-er* change where they do in the present, so not with *nosotros*: *pueda* but *podamos*, *piense* but *pensemos*. Verbs in *-ir* that change also shift for *nosotros*: *pida*, *pidamos*; *duerma*, *durmamos*; *sienta*, *sintamos*. Spelling keeps the sound, as in commands: *busque*, *llegue*, *empiece*.
+- Six irregular verbs | These are the verbs whose *yo* form does not end in *-o*. Write *dé* with an accent to tell it from the word *de*.
+t: verb | yo, ella | tú | nosotros | ellos
+t: ser | sea | seas | seamos | sean
+t: estar | esté | estés | estemos | estén
+t: ir | vaya | vayas | vayamos | vayan
+t: haber | haya | hayas | hayamos | hayan
+t: saber | sepa | sepas | sepamos | sepan
+t: dar | dé | des | demos | den
+- One person or two | The subjunctive appears when one person wants something of another. If both verbs have the same subject, use the infinitive: *Quiero ir* (I want to go), but *Quiero que vayas* (I want you to go). *Quiero que yo vaya* is wrong, and so is *Quiero tú ir*, the typical English mistake.
+- Verbs that push | It is not only *querer*. All verbs that try to influence someone work this way: *esperar* (to hope), *preferir*, *necesitar*, *pedir*, *recomendar*, *permitir*, *insistir en*. *Decir* has two lives: *Dice que vienes* reports a fact, *Dice que vengas* passes on an order (She says you should come). *Para que* (so that) works the same way: *Hablo despacio para que me entiendas* (I speak slowly so that you understand me).
+- Wishes with no first verb | A wish can stand alone after *que*: *¡Que te vaya bien!* (Hope it goes well!), *¡Que descanses!* (Rest well!). *Ojalá* (hopefully, I hope) always takes the subjunctive: *Ojalá no llueva* (I hope it doesn't rain).
+d: Quiero que tú ___ conmigo. (venir) | vengas | from vengo
+d: Mi mamá quiere que nosotros ___ temprano. (volver) | volvamos | no stem change with nosotros
+d: Prefiero que ustedes ___ aquí. (esperar) | esperen | -ar takes e
+d: Te recomiendo que ___ el pescado. (pedir) | pidas | from pido
+d: Espero que tus padres ___ bien. (estar) | estén | irregular
+d: Ojalá no ___ mañana. (llover) | llueva | ojalá always takes it
+d: Necesito que alguien me ___. (ayudar) | ayude | -
+d: Quiero ___ español bien. (hablar) | hablar | same person: infinitive
+d: Espero que la fiesta ___ divertida. (ser) | sea | -
+d: El médico me dice que ___ más agua. (tomar: an order) | tome | an order, not a report
+d: Mi papá no permite que nosotros ___ tarde. (llegar) | lleguemos | gu before e
+d: I want you to know the truth. (tú) | Quiero que sepas la verdad / Quiero que tú sepas la verdad / Yo quiero que sepas la verdad | two people: que + subjunctive
+d: She wants me to go with her. | Quiere que vaya con ella / Ella quiere que vaya con ella / Quiere que yo vaya con ella / Ella quiere que yo vaya con ella | -
+d: I hope you have a good trip. (tú, esperar, tener) | Espero que tengas un buen viaje / Espero que tengas buen viaje / Espero que tú tengas un buen viaje | -
+d: We want to go to the beach. | Queremos ir a la playa / Nosotros queremos ir a la playa / Nosotras queremos ir a la playa | same subject
+d: I'm asking you to wait. (tú, pedir) | Te pido que esperes / Te estoy pidiendo que esperes / Yo te pido que esperes | -
+d: Rest well! (tú, with que) | ¡Que descanses! / ¡Que descanses bien! | a wish on its own
+f: present subjunctive : hablar, comer, tener, poder, ser, estar, ir, saber
+read: Las doce uvas
+> En México, como en España y en otros países, mucha gente come doce uvas la última noche del año. || In Mexico, as in Spain and other countries, many people eat twelve grapes on the last night of the year.
+> Suenan las doce campanas y, con cada una, comes una uva y pides un deseo. || The twelve bells ring and, with each one, you eat a grape and make a wish.
+> En la casa de los Ramos, en Guadalajara, la abuela siempre insiste en que todos lo hagan bien. || In the Ramos home, in Guadalajara, the grandmother always insists that everyone do it properly.
+> “Quiero que esta vez sea diferente”, dice este año. “No pidan nada para ustedes. Pidan algo para otra persona.” || "I want it to be different this time," she says this year. "Don't ask for anything for yourselves. Ask for something for another person."
+> Falta un minuto para la medianoche. Sofía mira a su papá. || It is one minute to midnight. Sofía looks at her dad.
+> En marzo ella espera una respuesta: quizás le den una beca para estudiar en el extranjero. || In March she expects an answer: they might give her a scholarship to study abroad.
+> Su papá no habla mucho de eso. Solo dice que Canadá es muy frío y que ojalá Sofía lleve un buen abrigo. || Her dad doesn't talk about it much. He only says that Canada is very cold and that he hopes Sofía takes a good coat.
+> Suenan las campanas. Doce segundos son pocos, y nadie puede hablar con la boca llena de uvas. || The bells ring. Twelve seconds are not many, and nobody can speak with a mouth full of grapes.
+> Después todos brindan y se abrazan. “Papá, ¿qué pediste?”, pregunta Sofía. || Afterwards everyone toasts and hugs. "Dad, what did you wish for?" asks Sofía.
+> “Pedí doce veces lo mismo: que te den la beca. ¿Y tú?” || "I wished for the same thing twelve times: that they give you the scholarship. And you?"
+> Sofía tarda un momento en contestar. “Que no estés triste cuando me vaya.” || Sofía takes a moment to answer. "That you won't be sad when I leave."
+> La abuela los mira y come una uva más, la número trece. || The grandmother looks at them and eats one more grape, number thirteen.
+> “¿Y esa, abuela?” “Esa es para que los aviones sean baratos.” || "And that one, Grandma?" "That one is so that the planes are cheap."
+q: ¿Cuándo comen las uvas? | La última noche del año | El primer domingo de marzo / El día de una boda / Después del desayuno
+q: ¿Qué quiere la abuela que hagan todos? | Que pidan algo para otra persona | Que coman más despacio / Que no hablen de Canadá / Que canten con las campanas
+q: ¿Qué espera Sofía en marzo? | Una respuesta sobre una beca | Un viaje con su abuela / Un trabajo en Guadalajara / Un abrigo nuevo
+q: ¿Qué pidió el papá? | Que le den la beca a su hija | Que Sofía se quede en casa / Que haga menos frío / Que la abuela viva muchos años
+q: ¿Para qué es la uva número trece? | Para que los aviones sean baratos | Para que Sofía vuelva pronto / Para que haya más uvas / Para que todos duerman bien
+talk: It is New Year's Eve. Tell your family what you want each of them to do next year, what you hope will happen, and what you ask them not to do. They have wishes for you too.

@@ -1,0 +1,56 @@
+name: The subjunctive: let us, so that, if ever
+goal: Suggest, warn, fear, and say what you do things for
+words: θηρίον, μέλας, ἐράω, ῥίπτω, ἐκβαίνω, πέλαγος, ἐπιλανθάνομαι, μηκέτι, ἄκρος, φόρος, ἄνεμος, σκότος, πέτρα, κυβερνήτης, εἴσοδος
+- One change: a long vowel | The subjunctive is the form for what is not yet a fact: plans, fears, conditions. You make it by lengthening the linking vowel: *ο* becomes *ω*, *ε* becomes *η*, *ει* becomes *ῃ*. There are no separate endings to learn, and the aorist has no augment and uses the very same endings as the present.
+t: person | λύω, present | ἔλυσα, aorist | ἔλαβον, aorist | εἰμί
+t: I | λύω | λύσω | λάβω | ὦ
+t: you, one | λύῃς | λύσῃς | λάβῃς | ᾖς
+t: he, she, it | λύῃ | λύσῃ | λάβῃ | ᾖ
+t: we | λύωμεν | λύσωμεν | λάβωμεν | ὦμεν
+t: you, several | λύητε | λύσητε | λάβητε | ἦτε
+t: they | λύωσι(ν) | λύσωσι(ν) | λάβωσι(ν) | ὦσι(ν)
+- Middle and passive | The middle endings do the same: *βούλωμαι, βούλῃ, βούληται, βουλώμεθα, βούλησθε, βούλωνται*, and in the aorist *γένωμαι, γένῃ, γένηται*. The aorist passive takes the active endings with a circumflex: *λυθῶ, λυθῇς, λυθῇ, λυθῶμεν, λυθῆτε, λυθῶσι*.
+- Present or aorist? Not a matter of time | Outside statements of fact, the two stems no longer say when, only how you look at the action. The present shows it going on or repeated, the aorist as one whole: *ἵνα μανθάνω* (so as to be learning), *ἵνα μάθω* (so as to find out). When in doubt, the aorist is the usual choice.
+- Let us, don't, what should I | The "we" form makes a proposal: *φεύγωμεν* (let us flee), *μὴ φεύγωμεν* (let us not flee). *Μή* with the aorist subjunctive forbids one particular act: *μὴ ποιήσῃς τοῦτο* (don't do this). A question to yourself also takes it: *τί εἴπω;* (what am I to say?) The word for "not" is always *μή* here, never *οὐ*.
+- So that: *ἵνα* | A purpose is expressed by *ἵνα* or *ὅπως* and the subjunctive, "so that not" by *ἵνα μή*: *σιγῶ ἵνα ἀκούω* (I am silent so that I can hear). English often has just "to". Do not translate that "to" with an infinitive: "I work to eat" is *πονῶ ἵνα ἐσθίω*.
+- I am afraid that: *μή* | After *φοβοῦμαι* the word *μή* means "that", and *μὴ οὐ* means "that not". It feels upside down until you hear the old wish in it: "I am afraid; may he not die!" *Φοβοῦμαι μὴ ἀποθάνῃ* (I am afraid that he may die), *φοβοῦμαι μὴ οὐκ ἔλθῃ* (I am afraid that he may not come).
+- If, when, whoever: with *ἄν* | *Εἰ* and *ἄν* melt into *ἐάν* (if), *ὅτε* and *ἄν* into *ὅταν* (whenever, when), *ἐπειδή* and *ἄν* into *ἐπειδάν* (as soon as). "Whoever" is *ὃς ἄν*. All of them take the subjunctive and speak of the future or of any time at all: *ἐὰν ἔλθῃς, χαιρήσω* (if you come, I will be glad), *ὅταν πίνῃ, γελᾷ* (whenever he drinks, he laughs).
+d: ___ οἴκαδε, ὦ φίλοι! (φεύγω, present, "let us") | Φεύγωμεν | ω instead of ο
+d: Μὴ ___ τοῦτο, ὦ παῖ! (ποιέω, aorist, to one) | ποιήσῃς | one act forbidden
+d: Ἐὰν ὁ ἰατρὸς ___, χαιρήσομεν. (ἔρχομαι, aorist) | ἔλθῃ | ἐάν with the subjunctive
+d: Ὅταν ἡ μήτηρ ___, τὰ παιδία σιγᾷ. (λέγω, present) | λέγῃ | whenever
+d: Φοβοῦμαι μὴ ὁ γέρων ___. (πίπτω, aorist) | πέσῃ | -
+d: Μανθάνομεν ἵνα σοφοὶ ___. (γίγνομαι, aorist) | γενώμεθα | -
+d: Τί ___; Οὐδὲν γὰρ οἶδα. (λέγω, aorist, "what should I say?") | εἴπω | -
+d: Ὃς ἂν ταῦτα ___, σοφός ἐστιν. (μανθάνω, aorist) | μάθῃ | whoever
+d: Σιγᾶτε, ὦ παῖδες, ἵνα ὁ πατὴρ ___. (καθεύδω, present) | καθεύδῃ | -
+d: Φεύγει ὁ ἵππος ἵνα ___ ληφθῇ. ("not") | μὴ / μή | purpose: μή, not οὐ
+d: Let's drink wine! (πίνω, present) | Οἶνον πίνωμεν / Πίνωμεν οἶνον / Πίνωμεν τὸν οἶνον / Τὸν οἶνον πίνωμεν | -
+d: Let's not flee! (φεύγω, present) | Μὴ φεύγωμεν | -
+d: I am afraid that he may die. (φοβέομαι, ἀποθνῄσκω, aorist) | Φοβοῦμαι μὴ ἀποθάνῃ | μή means "that" here
+d: I am writing so that you may learn. (ἵνα, μανθάνω, aorist; to one) | Γράφω ἵνα μάθῃς | -
+d: Don't be afraid, child! (φοβέομαι, aorist) | Μὴ φοβηθῇς, ὦ παῖ / Ὦ παῖ, μὴ φοβηθῇς | aorist passive in form
+d: Whenever I see the sea, I am glad. (ὅταν, ὁράω, aorist; χαίρω) | Ὅταν τὴν θάλατταν ἴδω, χαίρω / Ὅταν ἴδω τὴν θάλατταν, χαίρω / Χαίρω ὅταν τὴν θάλατταν ἴδω / Χαίρω ὅταν ἴδω τὴν θάλατταν | -
+d: If you stay, we will win. (to one; μένω, aorist; νικάω) | Ἐὰν μείνῃς, νικήσομεν / Νικήσομεν ἐὰν μείνῃς | -
+f: present subjunctive : λύω, λέγω, εἰμί
+f: aorist subjunctive : λύω, γράφω, πράττω
+f: middle present subjunctive : λύω, βούλομαι
+read: Τὰ μέλανα ἱστία
+> Μίνως, ὁ τῆς Κρήτης βασιλεύς, παρὰ τῶν Ἀθηναίων φόρον δεινὸν αἰτεῖ, νεανίας ἑπτὰ καὶ παρθένους ἑπτά, ἵνα ὁ Μινώταυρος αὐτοὺς ἐσθίῃ. || Minos, the king of Crete, demands a terrible tribute from the Athenians, seven young men and seven girls, for the Minotaur to eat.
+> "Ἐγὼ πλεύσομαι," ἔφη ὁ Θησεύς, "ἵνα μηκέτι οἱ παῖδες ἡμῶν ἀποθνῄσκωσιν." || "I will sail," said Theseus, "so that our children no longer die."
+> Ὁ δὲ πατὴρ αὐτοῦ Αἰγεὺς εἶπεν· "Φοβοῦμαι μὴ τὸ θηρίον σε ἀποκτείνῃ." || But his father Aegeus said: "I am afraid that the beast may kill you."
+> "Ἐὰν σωθῇς, λευκὰ ἱστία ἔχε· ἐὰν δὲ ἀποθάνῃς, ὁ κυβερνήτης μέλανα ἕξει." || "If you come through safely, have white sails up; but if you die, the helmsman will have black ones."
+> Ἐν δὲ Κρήτῃ Ἀριάδνη, ἡ τοῦ βασιλέως θυγάτηρ, τὸν νεανίαν ἰδοῦσα ἤρα αὐτοῦ. || In Crete Ariadne, the king's daughter, saw the young man and was in love with him.
+> "Μὴ φοβηθῇς," ἔφη. "Λαβὲ τοῦτο τὸ λίνον, ἵνα ἐν τῷ σκότῳ τὴν ὁδὸν εὕρῃς ὅταν τὸ θηρίον ἀποκτείνῃς. Ἐγὼ δὲ πρὸς τῇ εἰσόδῳ μενῶ." || "Don't be afraid," she said. "Take this thread, so that you find the way in the dark when you have killed the beast. I will wait at the entrance."
+> Ὁ δὲ Θησεὺς τὸν Μινώταυρον ἀποκτείνας ἐξέβη. "Φεύγωμεν," εἶπεν, "μὴ ὁ πατήρ σου ἡμᾶς λάβῃ." || Theseus killed the Minotaur and came out. "Let us flee," he said, "so that your father does not catch us."
+> Χαίροντες δὲ καλῷ ἀνέμῳ οἴκαδε ἔπλεον, καὶ πάντες τῶν ἱστίων ἐπελάθοντο. || They sailed home rejoicing with a fair wind, and everyone forgot about the sails.
+> Ὁ δὲ Αἰγεὺς καθ’ ἡμέραν ἐπ’ ἄκρας τῆς πέτρας ἐκάθητο. "Ὅταν τὴν ναῦν ἴδω," ἔλεγεν, "πάντα γνώσομαι." || Aegeus sat on the top of the cliff day after day. "When I see the ship," he said, "I will know everything."
+> Τέλος δὲ μέλανα ἱστία εἶδεν, καὶ ἑαυτὸν εἰς τὴν θάλατταν ἔρριψεν. || At last he saw black sails, and he threw himself into the sea.
+> Διὰ τοῦτο ἐκεῖνο τὸ πέλαγος Αἰγαῖον καλεῖται. || That is why that sea is called the Aegean.
+q: Τί αἰτεῖ ὁ Μίνως παρὰ τῶν Ἀθηναίων; | Νεανίας καὶ παρθένους | Χρυσὸν καὶ ναῦς / Τὸν Αἰγέα / Λευκὰ ἱστία
+q: Τί φοβεῖται ὁ Αἰγεύς; | Μὴ ὁ υἱὸς ἀποθάνῃ | Μὴ ἡ Ἀριάδνη φύγῃ / Μὴ χειμὼν γένηται / Μὴ ὁ Μίνως ἔλθῃ
+q: Τί δίδωσιν ἡ Ἀριάδνη τῷ Θησεῖ; | Λίνον | Ὅπλα / Ναῦν / Ἐπιστολήν
+q: Τίνος ἐπελάθοντο οἱ ναῦται; | Τῶν ἱστίων | Τῆς ὁδοῦ / Τοῦ λίνου / Τῆς Ἀριάδνης
+q: Διὰ τί ὁ Αἰγεὺς ἑαυτὸν εἰς τὴν θάλατταν ἔρριψεν; | Μέλανα ἱστία εἶδεν | Ὁ Μινώταυρος ἧκεν / Λευκὰ ἱστία εἶδεν / Τὴν ναῦν οὐκ εἶδεν
+ok: ει, ἐπειδάν, χαίροντες, ἐπελάθοντο
+talk: You and a friend are lost on a mountain in Crete, and it is getting dark. Propose what to do, warn your friend, say what you are afraid of and what you will do if you find a house; the tutor is the frightened friend.

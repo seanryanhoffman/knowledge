@@ -1,0 +1,54 @@
+name: The man at the plow
+goal: Join sentences with who, which, whose and whom, and ask which one
+words: qui, aliquis, quidam, aratrum, aro, dictator, legatus, toga, castra, copia, libero, obsideo, salus, potestas, proelium, depono, puluis, lauo, pauci, summus, rego, cunctus
+- The relative pronoun | *Quī, quae, quod* means "who, which, that" and ties a clause to a noun: *vir quī arat* (the man who plows). English may drop it ("the man I saw"), Latin never may: *vir quem vīdī*.
+t: case | masculine | feminine | neuter
+t: nominative singular | quī | quae | quod
+t: genitive singular | cuius | cuius | cuius
+t: dative singular | cui | cui | cui
+t: accusative singular | quem | quam | quod
+t: ablative singular | quō | quā | quō
+t: nominative plural | quī | quae | quae
+t: genitive plural | quōrum | quārum | quōrum
+t: dative, ablative plural | quibus | quibus | quibus
+t: accusative plural | quōs | quās | quae
+- Two questions, two answers | Gender and number come from the noun it refers to. The case comes from its job inside its own clause. In *fēmina quam vocō* it is feminine singular because of *fēmina*, but accusative because it is the object of *vocō*. English shows this only in who, whom and whose.
+- Whose, to whom, with whom | *Cuius* and *quōrum* mean "whose": *cōnsul cuius mīlitēs fūgērunt* (the consul whose soldiers fled). Prepositions stand before the relative (*vīlla in quā habitō*, the villa I live in), but *cum* hangs on, as in *mēcum*: *quōcum, quibuscum*. Never leave a preposition at the end of the sentence.
+- He who, that which | *Is quī* is "he who", *eī quī* "those who" and *ea quae* or *id quod* "what": *Ea quae dīcis vēra sunt* (What you say is true). Do not use *quid* here, because "what" is not asking anything.
+- Who? and which? | When the question word stands alone, it is *quis* for a person and *quid* for a thing. Next to a noun it is an adjective and looks like the relative: *Quī vir?* *Quae urbs?* *Quod nōmen?* (Which man, city, name?) Apart from *quis* and *quid* the forms are the same as in the table.
+- Someone, a certain | *Aliquis, aliquid* is "someone, something", and you do not know who. *Quīdam, quaedam, quoddam* is "a certain", and you know but do not say: *quīdam ex mīlitibus* (one of the soldiers). *Quīdam* is the nearest thing Latin has to "a" in the opening of a story.
+d: Vir ___ agrum arat cōnsul fuerat. (who) | quī | subject of arat
+d: Fēmina ___ vocās uxor mea est. (whom) | quam | object of vocās
+d: Oppidum ___ hostēs obsident parvum est. (which) | quod | neuter
+d: Cōnsul ___ mīlitēs fūgērunt trīstis est. (whose) | cuius | -
+d: Lēgātus ___ epistulam dedī nōn vēnit. (to whom) | cui | dative
+d: Mīlitēs ___ vīdistī Rōmānī sunt. (whom) | quōs | plural object
+d: Cīvēs ___ salūs in perīculō est nōs vocant. (whose, plural) | quōrum | -
+d: Vīlla in ___ habitō antīqua est. (which) | quā | in + ablative, feminine
+d: Bella ___ gessimus longa erant. (which) | quae | neuter plural
+d: ___ togam portat? (who?) | Quis | a question without a noun
+d: ___ urbem oppugnant? (which?) | Quam | next to a noun: adjective, accusative feminine
+d: ___ ad portam venit. (someone) | Aliquis | -
+d: The boy I see is my son. | Puer quem videō fīlius meus est / Puer quem videō est fīlius meus | Latin never drops "whom"
+d: What you say is true. (to one; plural "things") | Ea quae dīcis vēra sunt / Quae dīcis vēra sunt | ea quae, not quid
+d: He frees the consul whom the enemy are besieging. | Cōnsulem quem hostēs obsident līberat | -
+d: Which book are you reading? (to one) | Quem librum legis | liber is masculine
+d: the friends with whom I live (use vīvō) | Amīcī quibuscum vīvō | cum hangs on
+f: cases : qui, puluis, potestas
+read: Cincinnātus
+> Cincinnātus, quī ōlim cōnsul fuerat, agrum parvum habēbat, quem ipse arābat. || Cincinnatus, who had once been consul, had a small field, which he plowed himself.
+> Eō tempore hostēs castra Rōmāna, in quibus cōnsul erat, obsidēbant. || At that time the enemy were besieging the Roman camp in which the consul was.
+> Cīvēs, quī magnō in perīculō erant, dictātōrem petīvērunt, cui summam potestātem trādere volēbant. || The citizens, who were in great danger, looked for a dictator, to whom they wanted to hand over supreme power.
+> Lēgātī, quōs Rōmānī mīserant, Cincinnātum in agrō invēnērunt. || The envoys whom the Romans had sent found Cincinnatus in his field.
+> "Togam cape," inquiunt, "et audī ea quae cīvēs nūntiant." || "Take your toga," they said, "and hear what the citizens announce."
+> Uxor eī togam dedit. Vir, cuius corpus pulvere plēnum erat, sē lāvit. || His wife gave him his toga. The man, whose body was covered with dust, washed himself.
+> "Salvē, dictātor! Cūnctī, quōrum salūs in perīculō est, tē vocant." || "Hail, dictator! All those whose safety is in danger are calling you."
+> Ille cum cōpiīs, quās statim parāvit, ūnō proeliō hostēs vīcit et cōnsulem līberāvit. || With troops that he raised at once he defeated the enemy in a single battle and freed the consul.
+> Dictātor sex mēnsēs regere poterat. Cincinnātus potestātem post paucōs diēs dēposuit. || A dictator could rule for six months. Cincinnatus laid down his power after a few days.
+> Deinde ad ea quae relīquerat properāvit: ad uxōrem, ad agrum, ad arātrum. || Then he hurried to what he had left behind: to his wife, his field, his plow.
+q: What is Cincinnatus doing when the envoys come? | Working in his field | Eating / Sleeping / Leading an army
+q: Who is besieged? | The consul in his camp | The city of Rome / Cincinnatus / The envoys
+q: Why does he wash? | He is covered with dust | He is wounded / His wife is angry / It is a holy day
+q: How many battles does he need? | One | Two / Six / None
+q: What is remarkable about him? | He gave up power after a few days | He ruled for six months / He refused to fight / He became king
+talk: You are one of the envoys sent to Cincinnatus. Report to the citizens about the man you found, the field he was plowing, the wife who brought the toga and the enemy he defeated, joining your sentences with who, whom and whose.

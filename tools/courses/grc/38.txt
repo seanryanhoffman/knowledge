@@ -1,0 +1,79 @@
+name: Verse: Antigone answers the king
+goal: Hear the beat of Greek tragedy and read Antigone's defense
+words: μῆκος, σύντομος, κηρύσσω, ἐμφανής, δῆτα, ὑπερβαίνω, κάτω, ὁρίζω, κήρυγμα, ἄγραφος, νόμιμος, θνητός, χθές, φρόνημα, δείδω, πρόσθεν, κέρδος, μόρος, ἄλγος, ἀλγέω, ἀνέχω, νέκυς, σχεδόν
+- The scene | Two brothers have killed each other in the war for Thebes. King Creon buries the one and orders that the other, the attacker, be left to the dogs; whoever buries him must die. Their sister Antigone has thrown earth on the body. She has been caught, and now she stands before the king. Sophocles (about 496 to 406 BC) wrote the play around 441 BC. The question in it is still open: what if the law is wrong?
+- Verse is made of long and short | Greek verse does not count stresses, as English does, but the length of syllables. A syllable is long if its vowel is long (*η, ω*, a diphthong) or if two consonants follow; otherwise it is short. Say the long ones about twice as long. The accent is only a rise of the voice and has nothing to do with the beat.
+- The speaking verse: iambic trimeter | People in tragedy speak in lines of three equal parts, each "x long short long", where x may be either. Aristotle says that it comes closest to ordinary talk. There is usually a small pause after the fifth or the seventh syllable. Tap line 450 on the table:
+t: part | syllables | lengths
+t: first | οὐ γάρ τί μοι | long long short long
+t: second | Ζεὺς ἦν ὁ κη- | long long short long
+t: third | -ρύξας τάδε | long long short short
+- Words of the stage | Poets use older and rarer forms. Most of them you can turn into prose at once.
+t: verse | prose | meaning
+t: πράσσειν | πράττειν | do
+t: ἀνθρώποισιν, θεοῖσι | ἀνθρώποις, θεοῖς | to, among people, gods
+t: κατθανών | ἀποθανών | having died
+t: κεῖνος | ἐκεῖνος | that one
+t: ξύνοικος | σύνοικος | living with
+t: νέκυς | νεκρός | dead body
+- Melted words | To fit the line, words run together even more than in prose. In *ὅτου ’φάνη* it is the second word that loses its beginning.
+t: written | stands for
+t: κἀσφαλῆ | καὶ ἀσφαλῆ
+t: κἀχθές | καὶ ἐχθές
+t: κοὐδείς | καὶ οὐδείς
+t: κεἰ | καὶ εἰ
+t: προὐκήρυξας | προεκήρυξας
+t: ’φάνη | ἐφάνη
+- What poets leave out | The article is often missing where prose would need it, and *τὰ σὰ κηρύγματα* (these decrees of yours) is all the sharper for having one. Prepositions can be missing too, and the order of words is free: *ἀνδρὸς οὐδενὸς φρόνημα δείσασα* is "because I feared the pride of any man". Find the verb first, then collect what agrees.
+- Two grand conditions | *Εἰ θανοῦμαι, κέρδος λέγω* (if I am to die, I call it a gain): a fact she accepts. *Ἂν, εἰ ἠνσχόμην, ἤλγουν* (if I had put up with it, I would be in pain): something that did not happen, aorist and imperfect with *ἄν*. She even repeats the *ἄν* because the sentence has grown so long.
+- Read aloud | Tragedy was heard, not read. Learn lines 456 and 457 by heart: *οὐ γάρ τι νῦν γε κἀχθές, ἀλλ’ ἀεί ποτε ζῇ ταῦτα* (these laws live not just today and yesterday, but always). If you want more, Euripides' *Μήδεια* is the easiest whole tragedy to go on with.
+d: Οὐ γάρ τί μοι Ζεὺς ἦν ὁ ___ τάδε. (κηρύσσω, aorist participle, "the one who proclaimed") | κηρύξας | -
+d: Ἐν τοῖς ___ οἱ νόμοι εἰσίν. (the prose form of ἀνθρώποισιν) | ἀνθρώποις | -
+d: Καὶ ___ οἶδεν ἐξ ὅτου ταῦτα ἐφάνη. (the second half of κοὐδείς) | οὐδεὶς / οὐδείς | καὶ οὐδείς
+d: Οὐδεὶς οἶδεν ἐξ ὅτου οἱ νόμοι ___. (φαίνομαι, aorist, "appeared") | ἐφάνησαν | plural of ἐφάνη
+d: Οὐκ ἔμελλον τὴν δίκην τοῖς θεοῖς ___. (δίδωμι, future infinitive, "pay the penalty") | δώσειν | μέλλω with the future infinitive
+d: Εἰ τοῦ χρόνου πρόσθεν ___, κέρδος λέγω. (θνῄσκω, future, "if I am to die") | θανοῦμαι | the prose form is ἀποθανοῦμαι
+d: Εἰ τὸν νεκρὸν ἄθαπτον ἔλιπον, ___ ἄν. (ἀλγέω, imperfect, "I would be in pain") | ἤλγουν | not so now
+d: Πῶς ___ τούτους τοὺς νόμους ὑπερβαίνειν; (τολμάω, imperfect, you, one) | ἐτόλμας | Creon's question
+d: Οἱ θνητοὶ οὐ δύνανται τοὺς τῶν θεῶν νόμους ___. (ὑπερβαίνω, present) | ὑπερβαίνειν | -
+d: Did you know the law? (to one; οἶδα, past) | ᾔδησθα τὸν νόμον / Ἆρα ᾔδησθα τὸν νόμον / Τὸν νόμον ᾔδησθα / Ἆρ’ ᾔδησθα τὸν νόμον / Ἆρα τὸν νόμον ᾔδησθα | -
+d: The laws of the gods are unwritten. (ἄγραφος) | Οἱ τῶν θεῶν νόμοι ἄγραφοί εἰσιν / Ἄγραφοί εἰσιν οἱ τῶν θεῶν νόμοι / Οἱ νόμοι οἱ τῶν θεῶν ἄγραφοί εἰσιν / Οἱ νόμοι τῶν θεῶν ἄγραφοί εἰσιν / Ἄγραφοί εἰσιν οἱ νόμοι τῶν θεῶν | two endings: no feminine form
+d: To die is a gain. (κέρδος; ἀποθνῄσκω, aorist, with the article) | Τὸ ἀποθανεῖν κέρδος ἐστίν / Κέρδος ἐστὶ τὸ ἀποθανεῖν / Κέρδος ἐστὶν τὸ ἀποθανεῖν / Κέρδος τὸ ἀποθανεῖν | -
+d: Zeus did not proclaim this. (κηρύττω, aorist, ταῦτα) | Ὁ Ζεὺς ταῦτα οὐκ ἐκήρυξεν / Ὁ Ζεὺς οὐκ ἐκήρυξε ταῦτα / Ζεὺς ταῦτα οὐκ ἐκήρυξεν / Ζεὺς οὐκ ἐκήρυξε ταῦτα / Ταῦτα ὁ Ζεὺς οὐκ ἐκήρυξεν / Ὁ Ζεὺς οὐκ ἐκήρυξεν ταῦτα / Οὐκ ἐκήρυξε ταῦτα ὁ Ζεύς | -
+d: If I had not buried my brother, I would be in pain. (θάπτω, aorist; ἀλγέω, imperfect) | Εἰ μὴ τὸν ἀδελφὸν ἔθαψα, ἤλγουν ἄν / Εἰ μὴ ἔθαψα τὸν ἀδελφόν, ἤλγουν ἄν / Εἰ τὸν ἀδελφὸν μὴ ἔθαψα, ἤλγουν ἄν | then: aorist; now: imperfect
+f: imperfect : τολμάω, ἀλγέω
+f: present : τολμάω, ὁρίζω
+read: Ἄγραπτα νόμιμα
+src: Sophocles, Antigone 446-470
+> Κρέων: σὺ δ’ εἰπέ μοι μὴ μῆκος, ἀλλὰ συντόμως, || Creon: But you, tell me, not at length but briefly:
+> ᾔδησθα κηρυχθέντα μὴ πράσσειν τάδε; || did you know it had been proclaimed not to do this?
+> Ἀντιγόνη: ᾔδη· τί δ’ οὐκ ἔμελλον; ἐμφανῆ γὰρ ἦν. || Antigone: I knew. How could I not? It was public.
+> Κρέων: καὶ δῆτ’ ἐτόλμας τούσδ’ ὑπερβαίνειν νόμους; || Creon: And still you dared to break these laws?
+> Ἀντιγόνη: οὐ γάρ τί μοι Ζεὺς ἦν ὁ κηρύξας τάδε, || Antigone: Yes, for it was not Zeus who made me this proclamation,
+> οὐδ’ ἡ ξύνοικος τῶν κάτω θεῶν Δίκη || nor did Justice, who lives with the gods below,
+> τοιούσδ’ ἐν ἀνθρώποισιν ὥρισεν νόμους. || lay down such laws among mankind.
+> οὐδὲ σθένειν τοσοῦτον ᾠόμην τὰ σὰ || Nor did I think that they had so much strength, your
+> κηρύγμαθ’, ὥστ’ ἄγραπτα κἀσφαλῆ θεῶν || decrees, that the gods' unwritten and unfailing
+> νόμιμα δύνασθαι θνητὸν ὄνθ’ ὑπερδραμεῖν. || laws could be overrun by one who is a mortal.
+> οὐ γάρ τι νῦν γε κἀχθές, ἀλλ’ ἀεί ποτε || For not just today and yesterday, but forever
+> ζῇ ταῦτα, κοὐδεὶς οἶδεν ἐξ ὅτου ’φάνη. || these live, and no one knows when they first appeared.
+> τούτων ἐγὼ οὐκ ἔμελλον, ἀνδρὸς οὐδενὸς || I was not going, because I feared any man's
+> φρόνημα δείσασ’, ἐν θεοῖσι τὴν δίκην || proud spirit, to pay before the gods the penalty
+> δώσειν· θανουμένη γὰρ ἐξῄδη, τί δ’ οὔ; || for breaking these. That I must die I knew; how could I not?
+> κεἰ μὴ σὺ προὐκήρυξας. εἰ δὲ τοῦ χρόνου || even without your proclamation. And if before my time
+> πρόσθεν θανοῦμαι, κέρδος αὔτ’ ἐγὼ λέγω. || I am to die, I call that a gain.
+> ὅστις γὰρ ἐν πολλοῖσιν ὡς ἐγὼ κακοῖς || For whoever, among many troubles, as I do,
+> ζῇ, πῶς ὅδ’ οὐχὶ κατθανὼν κέρδος φέρει; || lives, how does he not win a gain by dying?
+> οὕτως ἔμοιγε τοῦδε τοῦ μόρου τυχεῖν || So for me to meet with this fate
+> παρ’ οὐδὲν ἄλγος· ἀλλ’ ἄν, εἰ τὸν ἐξ ἐμῆς || is a pain that counts for nothing; but if I had borne that the son of my own
+> μητρὸς θανόντ’ ἄθαπτον ἠνσχόμην νέκυν, || mother should lie in death an unburied corpse,
+> κείνοις ἂν ἤλγουν· τοῖσδε δ’ οὐκ ἀλγύνομαι. || at that I would be in pain; at this I feel none.
+> σοὶ δ’ εἰ δοκῶ νῦν μῶρα δρῶσα τυγχάνειν, || And if to you I now seem to be acting foolishly,
+> σχεδόν τι μώρῳ μωρίαν ὀφλισκάνω. || perhaps it is a fool who is charging me with folly.
+q: Τί ἐρωτᾷ ὁ Κρέων; | Εἰ ἡ Ἀντιγόνη τὸν νόμον ᾔδει | Ποῦ ἐστιν ὁ νεκρός / Τίς τὸν ἀδελφὸν ἀπέκτεινεν / Διὰ τί δακρύει
+q: Τίς τὸν νόμον τοῦτον οὐκ ἐκήρυξεν; | Ὁ Ζεύς | Ὁ Κρέων / Ὁ βασιλεύς / Οὐδείς
+q: Ποῖοί εἰσιν οἱ τῶν θεῶν νόμοι; | Ἄγραφοι | Νέοι / Μακροί / Μῶροι
+q: Τί νομίζει ἡ Ἀντιγόνη περὶ τοῦ θανάτου; | Κέρδος ἐστίν | Ζημία ἐστίν / Νόμος ἐστίν / Αἰσχρόν ἐστιν
+q: Πότε ἂν ἤλγει ἡ Ἀντιγόνη; | Εἰ ὁ ἀδελφὸς ἄθαπτος ἦν | Εἰ αὐτὴ ἀπέθανεν / Εἰ ὁ Κρέων ὠργίζετο / Εἰ οἱ νόμοι ἄγραφοι ἦσαν
+ok: κηρυχθέντα, ξύνοικος, σύνοικος, κηρύγμαθ’, ἄγραπτα, κἀσφαλῆ, ὑπερδραμεῖν, κἀχθές, κοὐδείς, ἐξῄδη, κεἰ, προὐκήρυξας, ἄθαπτον, κείνοις, ἀλγύνομαι, δρῶσα, μωρίαν, ὀφλισκάνω
+talk: You have broken an order because you believed it was wrong. Answer the ruler (the tutor), who asks whether you knew the order and how you dared; say which laws you follow and what would hurt you more than the punishment.

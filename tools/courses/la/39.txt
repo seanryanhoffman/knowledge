@@ -1,0 +1,66 @@
+name: Ovid: Icarus
+goal: Read a whole story in verse, word order and all
+words: tellus, excipio, aura, aspicio, tener, desero, nudus, regio, uinculum, moneo, iterum, praeceptum, aer, aether, audax, hortor, cupido, infelix, piscis, pastor, umerus, capto, carpo, osculum, tremo, erudio, leuo, instruo, limes
+- Ovid | Publius Ovidius Naso (43 BC to AD 17 or 18) was the wittiest poet of Rome. His *Metamorphōsēs* tell some 250 myths in fifteen books, each ending in a change of shape. In AD 8, with the poem all but finished, Augustus banished him to the Black Sea, for "a poem and a mistake". Schools have read him ever since, because he is fast, clear and never dull.
+- The story so far | King Minos of Crete will not let the inventor Daedalus leave. Land and sea are blocked, so Daedalus tries the air. He lays feathers in order of size and ties them with thread and wax, while his boy Icarus plays with them and gets in the way. Our passage begins when he has tried out the wings himself.
+- Which noun does it want? | Ovid likes to frame a phrase: adjective first, noun last. *Ignōtās umerīs accommodat ālās*: he fits the unfamiliar wings to his shoulders. *Tremulā dum captat harundine piscēs*: while he fishes with a quivering rod. Mark the ending of the adjective, read on, and take the noun that agrees.
+- Participles carry the feeling | Count them in the text. *Nōn iterum repetenda* is a gerundive: "not to be repeated again", and with it we know the end. *Innīxus* takes an ablative: "leaning on". *Clāmantia* is neuter plural, because it goes with *ōra* (mouth, face). Put such a phrase into English as a clause of its own.
+- Commands and warnings | Daedalus speaks like a worried father. *Moneō ut currās* is "I advise you to run your course", *iubeō* takes the infinitive, *mē duce* is "with me as leader", and *carpe viam* "seize your way". *Nē* ... *gravet* ... *adūrat* says what must not happen: *sī dēmissior ībis*, if you go too low.
+t: Latin | meaning | grammar
+t: moneō ut currās | I advise you to run | ut + subjunctive
+t: nec tē spectāre iubeō | and I tell you not to look | infinitive
+t: nē unda gravet | so that the water won't weigh down | nē + subjunctive
+t: mē duce | with me as your leader | ablative absolute
+- Many words for one thing | Verse needs synonyms of different shapes. Learn them together.
+t: idea | words
+t: sea, water | mare, aequor, pontus, unda, pelagus
+t: feathers, wings | penna, plūma, āla
+t: air, sky | āēr, aura, aethēr, caelum
+t: say | dīcit, ait, inquit
+- Help with the text | *Genae maduēre senīlēs*: the old cheeks grew wet. *Tremuēre* is *tremuērunt*. *Āles* is a bird, *prōlēs* the young. *Iūnōnia Samos* is Samos, the island of Juno. The Bear, *Helicē*, the herdsman Boötes and Orion are constellations. *Trāxit ab illō*: the Icarian Sea and the island Icaria are named after the boy.
+ok: Iūnōnia, Boötes, Helicē, Samos, Metamorphōsēs, pelagus
+d: Pater ālās umerīs puerī ___. (accommodō, present) | accommodat | -
+d: Moneō ut mediō līmite ___. (currō, you, one) | currās | what is advised: ut
+d: Nē ignis pennās ___, medius volā! (adūrō) | adūrat | -
+d: Mē ___ carpe viam! (dux) | duce | ablative absolute
+d: Pater nātō ōscula nōn iterum ___ dedit. (repetō, gerundive) | repetenda | agrees with ōscula
+d: Pāstor baculō ___ eōs vīdit. (innītor, perfect participle) | innīxus | leaning on: ablative
+d: Genae patris maduērunt; in verse: genae patris ___. (madeō, perfect, short form) | maduēre | -
+d: Puer, cum volāre ___, ducem dēseruit. (coepī) | coepisset | cum in a story: pluperfect subjunctive
+d: Puer ___ cupīdine tractus altius volāvit. (caelum) | caelī | desire for: genitive
+d: Cēra, sōle vīcīnō ___, nōn iam pennās tenēbat. (molliō, perfect participle) | mollīta | cēra is feminine
+d: Pater "Īcare," dīxit "___ es?" (where) | ubi | -
+d: Tellūs ā nōmine puerī ___ est. (dīcō, perfect) | dicta | tellūs is feminine
+d: Fly between the two! (to one; inter utrumque, volō) | Inter utrumque volā / Volā inter utrumque | -
+d: The boy left his leader. (dēserō, dux) | Puer ducem dēseruit / Puer ducem suum dēseruit / Puer dēseruit ducem | -
+d: The father saw feathers in the waves. (penna, unda) | Pater pennās in undīs vīdit / Pater in undīs pennās vīdit / Pater vīdit pennās in undīs | -
+d: I warn you not to fly too high. (to one; moneō, volō, altius) | Moneō tē nē altius volēs / Tē moneō nē altius volēs / Moneō nē altius volēs | nē with the subjunctive
+d: Where are you, Icarus? | Ubi es, Īcare / Īcare, ubi es | vocative in -e
+d: With me as leader you will fly. (to one; volō, volāre) | Mē duce volābis / Volābis mē duce / Mē duce tū volābis | ablative absolute
+f: present subjunctive : curro, uolo
+f: perfect : do, uideo, desero
+read: Icarus
+src: Ovid, Metamorphoses, 8.203-235
+> instruit et natum 'medioque ut limite curras, / Icare,' ait 'moneo, ne, si demissior ibis, / unda gravet pennas, si celsior, ignis adurat: || He equips his son as well and says: "I warn you, Icarus, to keep to the middle course, so that the water does not weigh down your feathers if you go too low, nor the fire burn them if you go too high.
+> inter utrumque vola. nec te spectare Booten / aut Helicen iubeo strictumque Orionis ensem: || Fly between the two. And I tell you not to look at Boötes or the Bear or the drawn sword of Orion:
+> me duce carpe viam!' pariter praecepta volandi / tradit et ignotas umeris accommodat alas. || take your way with me as leader!" While he teaches him the rules of flying, he fits the unfamiliar wings to his shoulders.
+> inter opus monitusque genae maduere seniles, / et patriae tremuere manus; || Between the work and the warnings the old man's cheeks grew wet, and the father's hands trembled.
+> dedit oscula nato / non iterum repetenda suo pennisque levatus / ante volat comitique timet, || He gave his son kisses that would never be repeated, and lifted on his wings he flies ahead and fears for his companion,
+> velut ales, ab alto / quae teneram prolem produxit in aera nido, || like a bird that has led her tender young from the high nest out into the air,
+> hortaturque sequi damnosasque erudit artes / et movet ipse suas et nati respicit alas. || and he urges him to follow, teaches him the ruinous art, moves his own wings and looks back at his son's.
+> hos aliquis tremula dum captat harundine pisces, / aut pastor baculo stivave innixus arator / vidit et obstipuit, || Someone catching fish with a quivering rod, or a shepherd leaning on his staff or a plowman on his plow handle, saw them and was amazed,
+> quique aethera carpere possent, / credidit esse deos. || and believed that they were gods, since they could make their way through the sky.
+> et iam Iunonia laeva / parte Samos (fuerant Delosque Parosque relictae) / dextra Lebinthos erat fecundaque melle Calymne, || And now Juno's Samos was on the left (Delos and Paros had been left behind), on the right were Lebinthos and Calymne, rich in honey,
+> cum puer audaci coepit gaudere volatu / deseruitque ducem caelique cupidine tractus / altius egit iter. || when the boy began to delight in the daring flight, left his leader and, drawn by a desire for the sky, steered higher.
+> rapidi vicinia solis / mollit odoratas, pennarum vincula, ceras; || The nearness of the fierce sun softens the fragrant wax that held the feathers together.
+> tabuerant cerae: nudos quatit ille lacertos, / remigioque carens non ullas percipit auras, || The wax had melted. He shakes his bare arms, and without his oarage of wings he catches no air,
+> oraque caerulea patrium clamantia nomen / excipiuntur aqua, quae nomen traxit ab illo. || and his mouth, crying his father's name, is swallowed by the blue water, which took its name from him.
+> at pater infelix, nec iam pater, 'Icare,' dixit, / 'Icare,' dixit 'ubi es? qua te regione requiram?' || But the unhappy father, a father no longer, said: "Icarus! Icarus, where are you? In what place am I to look for you?"
+> 'Icare' dicebat: pennas aspexit in undis / devovitque suas artes corpusque sepulcro / condidit, et tellus a nomine dicta sepulti. || "Icarus!" he kept saying. He saw the feathers on the waves and cursed his own art; he laid the body in a tomb, and the land was called by the name of the buried boy.
+ok: Īcare, Lebinthos, Parosque, Calymne, Delosque
+q: Quā viā Īcarus volāre dēbet? | Mediā | Īnfimā / Altissimā / Nūllā
+q: Cūr pater puerum altē volāre vetat? | Quod sōl pennās adūret | Quod aquila eum capiet / Quod ventus frīgidus est / Quod Mīnōs eum vidēbit
+q: Quid arātor dē eīs crēdidit? | Eōs deōs esse | Eōs avēs magnās esse / Eōs hostēs esse / Eōs fūrēs esse
+q: Quid Īcarus fēcit? | Ducem dēseruit | Ad terram rediit / Patrem dūxit / Pennās vēndidit
+q: Quid pater in undīs aspexit? | Pennās | Nāvem / Piscēs / Īnsulam
+talk: You are the shepherd who saw two people fly over. Tell the tutor, who does not believe a word, what you saw, what you thought, what the father seemed to be saying to the boy and what happened to the wings.

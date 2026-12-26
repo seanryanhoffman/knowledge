@@ -1,0 +1,75 @@
+name: Nobody
+goal: Use the short, strong past tenses of the commonest verbs: came, saw, said, took
+words: εἶπον, εἶδον, πάσχω, ἀποθνῄσκω, ἔρομαι, ἀφικνέομαι, ἀπέρχομαι, εἰσέρχομαι, κύκλωψ, ὀφθαλμός, τυφλός, τυρός, γάλα, ἔνδον, μέσος, πῦρ, κλείω, πρόσωπον, ἐξέρχομαι, οὔπω, καταλείπω
+- Like sing and sang | English has two kinds of past tense: "I walked" adds something, "I sang" changes the word itself. Greek is the same. The first aorist of unit 15 adds σα. The second aorist has a stem of its own and the endings of the imperfect. There is no difference in meaning; a verb has one or the other.
+t: person | was leaving (imperfect) | left (aorist)
+t: I | ἔλειπον | ἔλιπον
+t: you, one | ἔλειπες | ἔλιπες
+t: he, she, it | ἔλειπε(ν) | ἔλιπε(ν)
+t: we | ἐλείπομεν | ἐλίπομεν
+t: you, several | ἐλείπετε | ἐλίπετε
+t: they | ἔλειπον | ἔλιπον
+- The ones you need every day | The aorist stem is usually the bare, shorter form of the word, without the extras of the present such as *-αν-* or *-σκ-*. Learn these as you once learned "take, took".
+t: present | aorist | meaning
+t: λαμβάνω | ἔλαβον | took
+t: μανθάνω | ἔμαθον | learned
+t: εὑρίσκω | ηὗρον | found
+t: φεύγω | ἔφυγον | fled
+t: ἔχω | ἔσχον | got
+t: βάλλω | ἔβαλον | threw, hit
+t: ἄγω | ἤγαγον | led
+t: πίπτω | ἔπεσον | fell
+t: πάσχω | ἔπαθον | suffered
+t: πίνω | ἔπιον | drank
+t: ἀποθνῄσκω | ἀπέθανον | died
+- From another stem altogether | As in "go, went", some of the commonest verbs borrow their aorist from a different word. The word list puts several of them on lines of their own.
+t: present | aorist | meaning
+t: ἔρχομαι | ἦλθον | came, went
+t: ὁράω | εἶδον | saw
+t: λέγω | εἶπον | said
+t: ἐσθίω | ἔφαγον | ate
+t: φέρω | ἤνεγκον, ἤνεγκα | brought
+- The middle | Here too the endings are those of the imperfect: *ἐγενόμην, ἐγένου, ἐγένετο, ἐγενόμεθα, ἐγένεσθε, ἐγένοντο* (became, happened). In the same way *ἀφικόμην* (I arrived) and *ἠρόμην* (I asked). *Ἐγίγνετο* was in progress, *ἐγένετο* simply happened.
+- Without the augment | The infinitive and the commands have the endings of the present on the aorist stem. But the infinitive has a circumflex: *λιπεῖν*, *λαβεῖν*, *ἐλθεῖν*, *ἰδεῖν*, *εἰπεῖν*, middle *γενέσθαι*. That accent tells *λαβεῖν* apart at a glance. Five commands to one person have their accent on the end: *εἰπέ* (say!), *ἐλθέ* (come!), *εὑρέ* (find!), *ἰδέ* (see!), *λαβέ* (take!). In *ἰδεῖν* and *ἐλθεῖν* the stem without augment looks strange, so learn it now.
+- Two with a long vowel | *Βαίνω* and *γιγνώσκω* have an aorist that keeps its long vowel and adds the bare endings.
+t: person | went | came to know
+t: I | ἔβην | ἔγνων
+t: you, one | ἔβης | ἔγνως
+t: he, she, it | ἔβη | ἔγνω
+t: we | ἔβημεν | ἔγνωμεν
+t: you, several | ἔβητε | ἔγνωτε
+t: they | ἔβησαν | ἔγνωσαν
+- Reading a strange past form | Take off the augment and any preposition, and look at what is left. *Ἀπέθανε* is ἀπ-έ-θαν-ε: the stem θαν leads to *θνῄσκω*. *Εἰσῆλθον* is *εἰς* and *ἦλθον*. *Κατέλιπον* is *κατά* and *ἔλιπον*. *Παρέσχε* is *παρά* and *ἔσχε* (he provided).
+d: οἱ ξένοι εἰς τὴν νῆσον ___. (ἔρχομαι, aorist) | ἦλθον | from another stem
+d: ὁ παῖς τὸν λέοντα ___. (ὁράω, aorist) | εἶδεν / εἶδε | -
+d: ἡμεῖς ἐκ τῆς μάχης ___. (φεύγω, aorist) | ἐφύγομεν | stem φυγ-, not φευγ-
+d: τί ___, ὦ γέρον; (πάσχω, aorist) | ἔπαθες | -
+d: οἱ ναῦται οἶνον ___. (πίνω, aorist) | ἔπιον | -
+d: ἡ βασίλεια νυκτὸς ___. (ἀποθνῄσκω, aorist) | ἀπέθανεν / ἀπέθανε | the augment stands after ἀπο-
+d: δεινόν τι ἐν τῇ πόλει ___. (γίγνομαι, aorist) | ἐγένετο | -
+d: βούλομαι τὴν μητέρα ___. (ὁράω, aorist infinitive) | ἰδεῖν | no augment, circumflex
+d: ___ μοι τὸ ὄνομα, ὦ ξένε. (λέγω, aorist command) | εἰπέ | accent on the end
+d: ὁ γεωργὸς τὸν ὄνον οὔπω ___. (εὑρίσκω, aorist) | ηὗρεν / ηὗρε | -
+d: νῦν οἱ Ἕλληνες τὸ ψεῦδος ___. (γιγνώσκω, aorist) | ἔγνωσαν | long vowel + bare endings
+d: The soldiers took the gold and left the city. | οἱ στρατιῶται τὸ χρυσίον ἔλαβον καὶ τὴν πόλιν ἔλιπον / οἱ στρατιῶται τὸν χρυσὸν ἔλαβον καὶ τὴν πόλιν ἔλιπον / οἱ στρατιῶται ἔλαβον τὸν χρυσὸν καὶ ἔλιπον τὴν πόλιν / οἱ στρατιῶται ἔλαβον τὸ χρυσίον καὶ ἔλιπον τὴν πόλιν | -
+d: The stone fell on the ship. (εἰς) | ὁ λίθος εἰς τὴν ναῦν ἔπεσεν / ὁ λίθος ἔπεσεν εἰς τὴν ναῦν / ὁ λίθος ἔπεσε εἰς τὴν ναῦν / ὁ λίθος εἰς τὴν ναῦν ἔπεσε / εἰς τὴν ναῦν ἔπεσεν ὁ λίθος | -
+d: "Who are you?" said the old man. | "τίς εἶ;" εἶπεν ὁ γέρων / εἶπεν ὁ γέρων· "τίς εἶ;" / ὁ γέρων εἶπεν· "τίς εἶ;" | -
+d: Come home, child! | ἐλθὲ οἴκαδε, ὦ παῖ / οἴκαδε ἐλθέ, ὦ παῖ / ὦ παῖ, ἐλθὲ οἴκαδε / ὦ παῖ, οἴκαδε ἐλθέ / ἐλθὲ οἴκαδε, ὦ τέκνον / ὦ τέκνον, ἐλθὲ οἴκαδε | accent on the end
+d: When did the ships arrive? (ἀφικνέομαι) | πότε αἱ νῆες ἀφίκοντο / πότε ἀφίκοντο αἱ νῆες | -
+f: aorist : λείπω, λαμβάνω, ἔρχομαι, ὁράω
+f: middle aorist : γίγνομαι, ἀφικνέομαι
+read: Οὖτις
+> Ὀδυσσεὺς μετὰ τῶν ἑταίρων εἰς τὴν τῶν Κυκλώπων νῆσον ἀφίκετο. ἄντρον εἶδον καὶ εἰσῆλθον· ἔνδον δὲ τυρὸν καὶ γάλα ηὗρον. || Odysseus came with his companions to the island of the Cyclopes. They saw a cave and went in; and inside they found cheese and milk.
+> ἑσπέρας ἦλθεν ὁ Κύκλωψ μετὰ τῶν προβάτων καὶ λίθῳ τὴν θύραν ἔκλεισεν. ἐν μέσῳ τῷ προσώπῳ ὀφθαλμὸν εἶχεν. || In the evening the Cyclops came with his sheep and closed the door with a stone. In the middle of his face he had an eye.
+> τοὺς ἀνθρώπους εἶδε, καὶ τῶν ἑταίρων τινὰς ἔλαβε καὶ ἔφαγεν. || He saw the men, and he took some of the companions and ate them.
+> ὁ δὲ Ὀδυσσεὺς οἶνον παρέσχεν. "τί σοι ὄνομά ἐστιν;" εἶπεν ὁ Κύκλωψ. — "Οὖτις ὄνομά μοι." || But Odysseus offered him wine. "What is your name?" said the Cyclops. "My name is Nobody."
+> ὁ μὲν ἔπιεν, ἔπεσε καὶ ἐκάθευδεν, οἱ δὲ ἑταῖροι ξύλον ἐκ τοῦ πυρὸς ἔλαβον καὶ τὸν ὀφθαλμὸν ἔκαυσαν. || He drank, fell down and was asleep, and the companions took a log from the fire and burned out his eye.
+> "ὦ φίλοι!" ἐβόησεν ὁ Κύκλωψ. οἱ δὲ φίλοι ἦλθον καὶ ἤροντο· "τί ἔπαθες; τίς σε ἀδικεῖ;" — "Οὖτίς με ἀδικεῖ!" || "Friends!" shouted the Cyclops. His friends came and asked: "What happened to you? Who is hurting you?" "Nobody is hurting me!"
+> "τί οὖν βοᾷς;" εἶπον καὶ ἀπῆλθον. || "Then why are you shouting?" they said, and went away.
+> ἡμέρας δὲ τὰ πρόβατα ἐξῆλθεν, καὶ ὑπὸ τοῖς προβάτοις οἱ ἄνδρες. ὁ δὲ τυφλὸς οὐκ ἔμαθεν. οὕτως ἔφυγον. || By day the sheep went out, and under the sheep the men. But the blind giant did not notice. That is how they escaped.
+ok: Οὖτις, Οὖτίς
+q: What did they find in the cave? | Cheese and milk | Gold / Wine and bread / Weapons
+q: What name does Odysseus give? | Nobody | Cyclops / Stranger / Friend
+q: Why do the other Cyclopes go away? | They think nobody is hurting him | They are afraid of Odysseus / They are drunk / They hate him
+q: How do the men get out? | Under the sheep | Through a window / By killing the giant / With the help of a god
+talk: You are Odysseus, home at last, and your family (the tutor) asks where you were. Tell where you came, what you saw, found, ate and drank, what you said to the Cyclops, whom you lost and how you got away.

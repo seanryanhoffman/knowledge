@@ -1,0 +1,53 @@
+name: Cicero against Catiline
+goal: Read the opening of the First Catilinarian and hear how a speech works
+words: satis, tandem, furor, publicus, usque, timor, pateo, praesidium, confero, oportet, uito, scientia, superior, immo, ignoro, noto, patientia, audacia, pestis, uigilia, pridem, designo, coniuratio, caedes
+- The day | On November 8, 63 BC, the consul Cicero called the senate together in a guarded temple. Catiline, a bankrupt noble, was planning to murder the leading men and seize the city; Cicero had spies and knew all of it, but had little proof. Then Catiline walked in and sat down. Cicero turned on him with these words. That night Catiline left Rome. Roman schoolboys learned the speech by heart, and so have schoolchildren ever since.
+- Questions that want no answer | A speaker asks to accuse, not to learn. Know what each opening word expects. In our text *nihilne* and five more *nihil* drive one question: has nothing of all this moved you?
+t: opening | expects | example
+t: -ne | yes or no | Vidēsne? (Do you see?)
+t: nōnne | yes | Nōnne vidēs? (Don't you see?)
+t: num | no | Num timēs? (Surely you aren't afraid?)
+t: quō ūsque, quam diū | an end to it | Quam diū dormiēs? (How long will you sleep?)
+- The same word again, and no "and" | Cicero repeats a word at the head of each part (*nihil ... nihil ... nihil*) and often leaves out "and" altogether: *Senātus haec intellegit, cōnsul videt*. The parts tend to come in threes and to grow longer. Read them aloud in one breath each, and the grammar sorts itself out.
+- *Ō tempora, ō mōrēs!* | An outcry stands in the accusative, with or without *ō*: *Ō fortūnam miseram!* (Oh, what wretched luck!), *Mē miserum!* (Poor me!). So "Oh, the times!" is an accusative too, although *tempora* does not show it.
+- You, with *-re* | In the passive and in deponents *-ris* has a twin, *-re*, which Cicero prefers in the future: *abūtēre* is *abūtēris* (you will abuse). The length of the *e* matters: *abūteris* is present. *Abūtor*, like *ūtor*, takes the ablative: *patientiā nostrā*.
+- Ought to have | "You ought to have been led to death" is in Latin a plain past of *oportet* with a present infinitive: *Tē ad mortem dūcī oportēbat*. The duty lay in the past, the infinitive needs no past of its own. With *iam prīdem* or *iam diū* (long since) the imperfect says that it is still undone.
+- Questions inside a question | Near the end of the first paragraph five indirect questions hang on *ignōrāre*: *quid ēgerīs, ubi fuerīs, quōs convocāverīs, quid cōnsiliī cēperīs*. All are perfect subjunctive after a present verb. The frame is *Quem nostrum ignōrāre arbitrāris?* (Which of us do you think does not know?)
+- Help with the text | *Immō vērō* corrects and goes one better: "no, in fact". *Ūnum quemque nostrum* is "each single one of us"; *nostrum* here is the genitive of *nōs*. *Satis facere* with a dative is "to do enough for". *Iste* points at an opponent with contempt. *Bonī* are the loyal citizens.
+d: Patientiā nostrā quam diū ___? (abūtor, you, one, future) | abūtēre / abūtēris | -
+d: ___ vidēs haec omnia? (expecting "yes") | Nōnne | -
+d: ___ senātum timēs, Catilīna? (expecting "no") | Num | -
+d: Ō ___ miseram! (fortūna, an outcry) | fortūnam | accusative
+d: Quis nescit quid proximā nocte ___? (agō, you, one, "you did") | ēgeris / ēgerīs | perfect subjunctive
+d: Omnēs sciunt ubi herī ___. (sum, you, one, "you were") | fueris / fuerīs | -
+d: Tē iam prīdem hinc abīre ___. (oportet, "ought to have") | oportēbat | past here, present infinitive
+d: Quis ___ hoc ignōrat? (nōs, "of us") | nostrum | genitive of nōs, part of a whole
+d: Cōnsilia tua omnium scientiā ___. (teneō, passive present) | tenentur | -
+d: Nōn sentīs cōnsilia tua ___? (pateō, "lie open") | patēre | accusative and infinitive
+d: Fortēs virī reī pūblicae satis ___. (faciō, present) | faciunt | satis facere takes the dative
+d: Oh, the times! Oh, the customs! | Ō tempora, ō mōrēs / Ō tempora! Ō mōrēs | -
+d: The senate understands this, the consul sees it. (haec, once; no "and") | Senātus haec intellegit, cōnsul videt / Haec senātus intellegit, cōnsul videt | -
+d: You ought to have come yesterday. (to one; oportet) | Herī tē venīre oportēbat / Tē herī venīre oportēbat / Herī venīre tē oportēbat | -
+d: Surely you aren't afraid of the people? (to one; timeō, populus) | Num populum timēs / Num timēs populum | num expects "no"
+d: I don't know what plan you have made. (to one; cōnsiliī, capiō) | Nesciō quid cōnsiliī cēperis / Nesciō quid cōnsiliī cēperīs | perfect subjunctive
+d: Poor me! (a man speaking) | Mē miserum / Ō mē miserum | an outcry: accusative
+d: Don't you see that your plans lie open? (to one; nōnne, pateō) | Nōnne vidēs cōnsilia tua patēre / Nōnne vidēs tua cōnsilia patēre / Nōnne cōnsilia tua patēre vidēs | -
+f: future : utor, arbitror
+f: perfect subjunctive : ago, sum, capio
+read: How long, Catiline?
+src: Cicero, Against Catiline, 1.1-2
+> Quo usque tandem abutere, Catilina, patientia nostra? || How far, then, Catiline, will you abuse our patience?
+> Quam diu etiam furor iste tuus nos eludet? quem ad finem sese effrenata iactabit audacia? || How much longer will that madness of yours make fools of us? To what end will your unbridled boldness fling itself about?
+> Nihilne te nocturnum praesidium Palati, nihil urbis vigiliae, nihil timor populi, nihil concursus bonorum omnium, nihil hic munitissimus habendi senatus locus, nihil horum ora voltusque moverunt? || Have the night guard on the Palatine, the watches in the city, the fear of the people, the gathering of all loyal citizens, this strongly fortified place for holding the senate, the faces and looks of these men not moved you at all?
+> Patere tua consilia non sentis, constrictam iam horum omnium scientia teneri coniurationem tuam non vides? || Don't you feel that your plans lie open? Don't you see that your conspiracy is already held in chains by the knowledge of all these men?
+> Quid proxima, quid superiore nocte egeris, ubi fueris, quos convocaveris, quid consilii ceperis, quem nostrum ignorare arbitraris? || What you did last night, what the night before, where you were, whom you called together, what plan you made: which of us do you think does not know it?
+> O tempora, o mores! Senatus haec intellegit. Consul videt; hic tamen vivit. || Oh, the times! Oh, the customs! The senate understands this. The consul sees it; yet this man is alive.
+> Vivit? immo vero etiam in senatum venit, fit publici consilii particeps, notat et designat oculis ad caedem unum quemque nostrum. || Alive? No, he even comes into the senate, he takes part in the public council, he marks and picks out each one of us for slaughter with his eyes.
+> Nos autem fortes viri satis facere rei publicae videmur, si istius furorem ac tela vitemus. || And we, brave men that we are, think we are doing enough for the republic if we dodge this fellow's madness and his weapons.
+> Ad mortem te, Catilina, duci iussu consulis iam pridem oportebat, in te conferri pestem, quam tu in nos omnes iam diu machinaris. || Long ago, Catiline, you should have been led to death on the consul's order; the ruin that you have so long been contriving for all of us should have been brought down on you.
+q: Quis hanc ōrātiōnem habet? | Cicerō | Catilīna / Caesar / Catō
+q: Quid Catilīna nōn sentit? | Cōnsilia sua patēre | Noctem venīre / Senātum abesse / Cōnsulem dormīre
+q: Quid senātōrēs dē proximā nocte sciunt? | Quid Catilīna ēgerit | Quid cōnsul cēnāverit / Quot nāvēs vēnerint / Nihil sciunt
+q: Quid Catilīna oculīs facit? | Senātōrēs ad caedem dēsignat | Auxilium petit / Amīcōs salūtat / Librum legit
+q: Quid iam prīdem fierī oportēbat? | Catilīnam ad mortem dūcī | Senātum dīmittī / Pācem petī / Bellum fīnīrī
+talk: You have caught someone in your house at night with the silver in a bag, and this is not the first time. Make your speech to the culprit, played by the tutor: how long, didn't you see, where were you, what ought to have happened long ago.

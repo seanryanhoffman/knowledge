@@ -1,0 +1,60 @@
+name: Six ways to become
+goal: Say how people and things change: they get nervous, go deaf, turn professional, end up alone
+words: enriquecer, millonario, viudo, sordo, pálido, celoso, enfermar, famoso, monstruo, dibujo, fama, cansar, enfadar, convertir, ambicioso, grave
+- No single verb for "become" | English says "become", "get", "go" and "turn" almost at random. Spanish makes you say what kind of change it is: a passing state, a new character, a goal reached, a loss. Ask two questions: does it last, and did the person choose it?
+t: verb | kind of change | example
+t: ponerse + adjective | passing: mood, health, color | Se puso nervioso.
+t: volverse + adjective or noun | new character, not chosen | Se volvió desconfiado.
+t: hacerse + noun or adjective | chosen or natural development | Se hizo médica.
+t: llegar a ser + noun | reached after a long road | Llegó a ser presidenta.
+t: quedarse + adjective | what is left after a change, often a loss | Se quedó sordo.
+t: convertirse en + noun | turned into something else | Se convirtió en un héroe.
+- *Ponerse*: for a while | Use it with adjectives that go with *estar*: *ponerse triste, contento, rojo, pálido, enfermo*. The state comes on fast and passes: *Me pongo nervioso antes de hablar* (I get nervous before I speak). It never takes a noun, so *se puso médico* is impossible.
+- *Volverse*: a different person | *Volverse* describes a change of character that lasts: *Con los años se volvió muy callado* (Over the years he became very quiet). *Volverse loco* (to go crazy) is the phrase you will hear most. Compare *se puso celoso* (he got jealous that night) with *se volvió celoso* (he became a jealous man).
+- *Hacerse* and *llegar a ser* | *Hacerse* is for professions, beliefs and wealth, things people work or decide for: *hacerse abogado, budista, rico*. It also serves for changes that come by themselves with time: *Se hace tarde* (It's getting late), *Nos hacemos viejos*. *Llegar a ser* looks back at a long climb: *Llegó a ser la mejor pintora del país*.
+- *Quedarse*: the result | *Quedarse* shows how someone ends up, very often after losing something: *quedarse ciego, viudo, solo, sin trabajo, sin dinero*. It is also the verb for falling silent or asleep: *Se quedó callada*, *Me quedé dormido*. Not every result is a loss, though: *quedarse embarazada* is "to get pregnant".
+- *Convertirse en*: a complete change | Something turns into something else, and a noun must follow: *El pueblo se convirtió en una ciudad*. Do not forget *en*. In stories the change can be magical: *La rana se convirtió en príncipe*.
+- One verb is often enough | Many changes have their own verb, and it usually sounds better: *enojarse* (to get angry; in Spain *enfadarse*), *cansarse*, *envejecer* (to grow old), *enriquecerse*, *enfermarse* (in Spain *enfermar*), *engordar*, *adelgazar*. Note how many are built with *en-* + adjective + *-ecer*: *rojo* gives *enrojecer*, *triste* gives *entristecer*.
+d: Ana ___ roja cuando la felicitaron. (se puso or se hizo) | se puso | a passing color
+d: Mi tía estudió mucho y ___ abogada. (se puso or se hizo) | se hizo | a profession, by effort
+d: Después de la guerra mi abuelo ___ sin casa. (se quedó or se volvió) | se quedó | a loss
+d: Con el dinero, Luis ___ egoísta. (se volvió or se quedó) | se volvió | new character
+d: Vámonos, ya se ___ tarde. (hacer, present) | hace | hacerse tarde
+d: El viejo cine se convirtió ___ un supermercado. (little word) | en | convertirse en
+d: Los niños se ___ dormidos en el coche. (quedar, preterite) | quedaron | -
+d: Después de treinta años llegó ___ ser directora. (little word) | a | llegar a ser
+d: Me ___ nervioso cuando hablo en público. (poner, present) | pongo | yo: pongo
+d: He went crazy. | Se volvió loco / Él se volvió loco / Enloqueció / Él enloqueció | -
+d: I fell asleep. | Me quedé dormido / Me quedé dormida / Yo me quedé dormido / Yo me quedé dormida / Me dormí | -
+d: She became a doctor. (hacerse) | Se hizo médica / Ella se hizo médica / Se hizo doctora / Ella se hizo doctora / Se hizo médico / Ella se hizo médico | no article with professions
+d: Beethoven went deaf. | Beethoven se quedó sordo / Se quedó sordo Beethoven | a loss
+d: We got very sad. (ponerse) | Nos pusimos muy tristes / Nosotros nos pusimos muy tristes / Nosotras nos pusimos muy tristes | plural adjective
+d: The town turned into a city. | El pueblo se convirtió en una ciudad / El pueblo se convirtió en ciudad | -
+d: Over the years he became quiet. (con los años, callado) | Con los años se volvió callado / Se volvió callado con los años / Con los años él se volvió callado | -
+d: They all fell silent. (quedarse, callado) | Todos se quedaron callados / Se quedaron todos callados / Todas se quedaron calladas | -
+f: preterite : poner, hacer, convertir, quedar
+f: present subjunctive : volver, hacer, envejecer
+read: La casa del sordo
+> Francisco de Goya nació en 1746 en Fuendetodos, un pueblo tan pobre como pequeño. || Francisco de Goya was born in 1746 in Fuendetodos, a village as poor as it was small.
+> Era un joven ambicioso. Se hizo pintor, se fue a Madrid y, después de muchos años de trabajo, llegó a ser pintor del rey. || He was an ambitious young man. He became a painter, went off to Madrid and, after many years of work, rose to be a painter to the king.
+> Todos los nobles querían un retrato suyo. Goya se había convertido en un hombre famoso y casi rico. || All the nobles wanted a portrait by him. Goya had turned into a famous and almost rich man.
+> Pero en el invierno de 1792, durante un viaje al sur, se puso gravemente enfermo. || But in the winter of 1792, during a journey to the south, he fell gravely ill.
+> Nadie sabe con certeza qué enfermedad tuvo. Durante meses oyó ruidos en la cabeza y no podía caminar derecho. || No one knows for certain what illness he had. For months he heard noises in his head and could not walk straight.
+> Se recuperó poco a poco, pero se quedó completamente sordo. Tenía cuarenta y seis años. || He recovered little by little, but he was left completely deaf. He was forty-six years old.
+> Los amigos que lo visitaban tenían que escribirle lo que querían decirle. || The friends who visited him had to write down what they wanted to tell him.
+> Aprendió a hablar con las manos y siguió pintando. Su pintura, en cambio, se volvió más oscura y más libre. || He learned to speak with his hands and went on painting. His painting, on the other hand, became darker and freer.
+> Llegaron después la guerra y el hambre. En 1812 se quedó viudo. || Then came war and hunger. In 1812 he was left a widower.
+> En 1819, ya viejo, compró una casa en las afueras de Madrid que la gente llamaba la Quinta del Sordo. || In 1819, already old, he bought a house on the outskirts of Madrid that people called the Quinta del Sordo, "the deaf man's villa".
+> Parece lógico, pero no se llamaba así por él: el dueño anterior también se había quedado sordo. || It seems logical, but it was not called that because of him: the previous owner had also gone deaf.
+> En las paredes de aquella casa pintó catorce escenas terribles, llenas de sombras y de monstruos. || On the walls of that house he painted fourteen terrible scenes, full of shadows and monsters.
+> No las pintó por encargo, no les puso título y, que sepamos, no se las explicó a nadie. || He did not paint them on commission, he gave them no titles and, as far as we know, he explained them to no one.
+> Uno podría pensar que Goya se había vuelto loco o que se había hecho enemigo del mundo. || One might think that Goya had gone mad or had become an enemy of the world.
+> Pero hay un dibujo de sus últimos años, hecho en Francia, que cuenta otra cosa. || But there is a drawing from his last years, made in France, that tells a different story.
+> Un anciano de barba blanca camina apoyado en dos bastones. Arriba, el artista escribió solo dos palabras: «Aún aprendo». || An old man with a white beard walks leaning on two canes. Above him, the artist wrote only two words: "I am still learning."
+q: ¿Qué llegó a ser Goya en Madrid? | Pintor del rey | El médico del rey / El dueño de un museo / Un noble
+q: ¿Qué le dejó la enfermedad de 1792? | La sordera | La ceguera / La locura / La pobreza
+q: ¿Por qué se llamaba así la Quinta del Sordo? | Por un dueño anterior | Por Goya / Por el rey / Por una pintura
+q: ¿Dónde pintó Goya las catorce escenas? | En las paredes de su casa | En una iglesia / En el palacio / En Francia
+q: ¿Qué dice el dibujo del anciano? | «Aún aprendo» | «Estoy sordo» / «Soy viejo» / «No veo»
+talk: You run into a classmate you have not seen for twenty years. Tell each other what became of your friends: who got rich, who went crazy, who ended up alone, who turned into someone you would never have expected.
+ok: Goya, Fuendetodos, Beethoven

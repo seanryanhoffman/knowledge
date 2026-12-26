@@ -1,0 +1,61 @@
+name: Participles
+goal: Use a verb as an adjective: the sleeping dog, the captured city, about to speak
+words: frango, tego, forma, cogito, clamor, praeda, dolus, occido, irascor, gladius, turbo, nuntius, sepulcrum, adiuuo, commoueo, columna, neglego, oppugno, puluis, circulus, sepelio, ianua, describo, machina, senex
+- A verb turned adjective | In "the sleeping dog" and "the captured city" a verb does the work of an adjective. That is a participle: *canis dormiēns*, *urbs capta*. Latin has three, and each agrees with its noun in case, number and gender like any adjective. Roman authors use them on almost every line, far more than English does.
+t: verb | present: doing | perfect: done | future: about to do
+t: laudō | laudāns | laudātus, -a, -um | laudātūrus, -a, -um
+t: moneō | monēns | monitus | monitūrus
+t: mittō | mittēns | missus | missūrus
+t: capiō | capiēns | captus | captūrus
+t: audiō | audiēns | audītus | audītūrus
+- Present: *-ns, -ntis* | The present participle is active: *puella cantāns* is a girl who is singing. It declines like *ingēns*, with one form for all genders in the nominative. The ablative singular ends in *-e* when it works as a participle: *ā puellā cantante*. Look for *-nt-* before the ending: *currentem*, *sedentēs*, *dormientium*.
+t: case | singular | plural
+t: nominative | cantāns | cantantēs (n. cantantia)
+t: genitive | cantantis | cantantium
+t: dative | cantantī | cantantibus
+t: accusative | cantantem (n. cantāns) | cantantēs (n. cantantia)
+t: ablative | cantante | cantantibus
+- Perfect: passive | The perfect participle is the fourth principal part, and you know it from the perfect passive: *captus, -a, -um*. It is passive, so *captus* means "captured" or "having been captured", never "having captured". The doer stands with *ab*, as with any passive: *epistula ā patre missa* (a letter sent by father).
+- Future: *-ūrus* | Put *-ūrus* on the stem of the perfect participle: *missus*, *missūrus*. It is active and means "about to" or "going to": *dux pugnātūrus* (a commander about to fight). With *sum* it makes a verb: *scrīptūrus sum* (I'm about to write). A woman says *scrīptūra sum*. Our word "future" is itself one of these: *futūrus* belongs to *sum*.
+- The time is relative | A participle has no time of its own. It is measured against the main verb: present means at the same time, perfect means before, future means after. So *puerum currentem vīdī* is "I saw the boy running", although *vīdī* is past.
+- A phrase in a sandwich | A participle keeps its own object and its own adverbs, and they usually stand between it and its noun: *mīles gladium manū tenēns* (a soldier holding a sword in his hand). When you meet a noun, look for the participle that closes the phrase before you go on. A participle without a noun means the person: *dormientēs* are "people sleeping".
+- Make it a clause in English | A string of "having been" sounds stiff. Try "when", "because", "although", "who", or two verbs with "and". *Mīles vulnerātus pugnābat*: although he was wounded, the soldier kept fighting. *Urbem captam incendit*: he took the city and burned it.
+d: Videō puerum ___. (currō, present participle) | currentem | accusative, like puerum
+d: Canēs ___ nihil audiunt. (dormiō, present participle) | dormientēs | plural, like canēs
+d: Vōcem fēminae ___ audīmus. (clāmō, present participle) | clāmantis | genitive, like fēminae
+d: Urbs ab hostibus ___ ārsit. (capiō, perfect participle) | capta | urbs is feminine
+d: Epistulam ā patre ___ legō. (mittō, perfect participle) | missam | agrees with epistulam
+d: Mīlitēs ___ in castra portāvimus. (vulnerō, perfect participle) | vulnerātōs | accusative plural masculine
+d: Dux epistulam ___ servum vocat. (scrībō, future participle) | scrīptūrus | about to write
+d: Rēgīna dōna ___ rīsit. (dō, future participle) | datūra | rēgīna is feminine
+d: Cum amīcō in hortō ___ cēnāvī. (sedeō, present participle) | sedente | ablative in -e
+d: I see the sleeping boy. | Puerum dormientem videō / Videō puerum dormientem | -
+d: We hear the voices of the singing girls. (cantō) | Vōcēs puellārum cantantium audīmus / Audīmus vōcēs puellārum cantantium | genitive plural -ium
+d: The wounded soldier was fighting. (vulnerō) | Mīles vulnerātus pugnābat | -
+d: They burned the captured city. (capiō, incendō) | Urbem captam incendērunt | the participle agrees with urbem
+d: The woman was sitting in the garden, reading a book. | Fēmina librum legēns in hortō sedēbat / Fēmina in hortō sedēbat librum legēns / Fēmina in hortō sedēbat, librum legēns | legēns keeps its object
+d: I am about to read the letter. (use the future participle) | Epistulam lēctūrus sum / Epistulam lēctūra sum / Lēctūrus sum epistulam / Lēctūra sum epistulam | -
+d: They captured the slave and sent him to Rome. (one verb, one participle) | Servum captum Rōmam mīsērunt | "and" disappears into the participle
+f: participles : laudo, mitto, capio, audio
+read: Archimēdēs et mīles
+> Rōmānī urbem Syrācūsās diū oppugnābant. || For a long time the Romans were attacking the city of Syracuse.
+> Archimēdēs, vir doctissimus, cīvēs suōs adiuvābat: māchinae ab eō factae nāvēs Rōmānās ē marī tollēbant. || Archimedes, a very learned man, was helping his fellow citizens: machines made by him lifted the Roman ships out of the sea.
+> Mīlitēs māchinās timēbant: nāvēs ad mūrōs accēdentēs saepe frāctae sunt. || The soldiers were afraid of the machines: ships coming up to the walls were often wrecked.
+> Tandem tamen Rōmānī urbem dolō cēpērunt. || At last, however, the Romans took the city by a trick.
+> Cīvēs, urbem āmissam dolentēs, per viās currēbant. || The citizens, grieving for their lost city, were running through the streets.
+> Mārcellus dux, mīlitēs ad praedam missūrus, "Nōlīte" inquit "Archimēdem occīdere!" || The commander Marcellus, about to send his soldiers off for plunder, said: "Do not kill Archimedes!"
+> Ille, in pulvere fōrmās dēscrībēns, neque clāmōrēs cīvium fugientium neque mīlitēs currentēs audiēbat. || Archimedes, drawing figures in the dust, heard neither the shouts of the fleeing citizens nor the running soldiers.
+> Mīles quīdam, gladium manū tenēns, iānuam frēgit et senem sedentem vīdit. || A soldier, holding a sword in his hand, broke the door and saw an old man sitting there.
+> "Quis es?" rogāvit. Archimēdēs, dē fōrmīs suīs cōgitāns, nihil dē nōmine respondit. || "Who are you?" he asked. Archimedes, thinking about his figures, gave no answer about his name.
+> Manibus pulverem tegēns "Nōlī" inquit "circulōs meōs turbāre!" || Covering the dust with his hands, he said: "Do not disturb my circles!"
+> Mīles īrātus senem nihil timentem gladiō occīdit. || The angry soldier killed the old man, who feared nothing, with his sword.
+> Mārcellus, hōc nūntiō commōtus, virum etiam ab hostibus laudātum sepelīvit. || Marcellus, shaken by this news, buried the man whom even his enemies had praised.
+> Multīs post annīs Cicerō sepulcrum ā cīvibus neglēctum quaerēbat. || Many years later Cicero was looking for the tomb, which the citizens had neglected.
+> Inter dūmōs columnam parvam latentem vīdit: in eā erant sphaera et cylindrus. || Among the thorn bushes he saw a small column hiding: on it were a sphere and a cylinder.
+ok: Syrācūsās, Archimēdēs, Archimēdem, cylindrus
+q: Quid Archimēdēs in pulvere faciēbat? | Fōrmās dēscrībēbat | Gladium quaerēbat / Epistulam scrībēbat / Dormiēbat
+q: Quōmodo Rōmānī urbem cēpērunt? | Dolō | Māchinīs / Ignī / Pecūniā
+q: Quem mīlitēs occīdere nōn dēbēbant? | Archimēdem | Mārcellum / Cicerōnem / Rēgem
+q: Quid Archimēdēs manibus tegēbat? | Pulverem | Gladium / Caput / Aurum
+q: Quis sepulcrum post multōs annōs invēnit? | Cicerō | Mārcellus / Mīles īrātus / Caesar
+talk: You are a guard at a city gate describing everyone you see: who is running, carrying, sleeping, wounded, sent by whom, and who is about to leave. The tutor keeps asking you to say more about each person with a participle.

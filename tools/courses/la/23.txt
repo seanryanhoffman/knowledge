@@ -1,0 +1,54 @@
+name: Indirect statement
+goal: Report what people say, think, know and see
+words: addo, legatus, arbor, murus, diues, quando, discedo, oratio, recens, ualidus, porto, curia, toga, ficus, senator, nuntio, iaceo, incendo, numquam
+- No word for "that" | English says "I know that the girl is singing". Latin drops "that", puts the subject in the accusative and the verb in the infinitive: *Sciō puellam cantāre*. English has a trace of this in "I know him to be honest". It follows every verb of saying, thinking, knowing, hearing, seeing and feeling: *dīcō*, *putō*, *crēdō*, *sciō*, *audiō*, *videō*, *sentiō*. A *quod* here is late Latin; Cicero never writes it.
+- The subject must be there | A Latin verb can leave out "he" or "I", but an infinitive has no ending to show the person. So the accusative has to be said: *Dīcō mē venīre* (I say that I'm coming), *Putant nōs dormīre* (they think we are asleep). An adjective after *esse* agrees with that accusative: *Sciō Iūliam laetam esse*.
+- Three infinitives | You need an infinitive for each time. The perfect active is the perfect stem with *-isse*. The perfect passive and the future active are a participle with *esse*, and that participle agrees with the accusative: *puellam vocātam esse*, *puellās ventūrās esse*. The *esse* is often left out.
+t: time | active | passive
+t: same time | laudāre | laudārī
+t: earlier | laudāvisse | laudātum esse (-am, -ōs, -ās)
+t: later | laudātūrum esse (-am, -ōs, -ās) | laudātum īrī (rare)
+- The time is relative | As with participles, the infinitive counts from the main verb. The Latin stays the same after *dīcit* and after *dīxit*; only the English changes. The common mistake is to use a perfect infinitive for "he said she was singing": both things happen at the same time, so it is *cantāre*.
+t: Latin | after dīcit: he says ... | after dīxit: he said ...
+t: puellam cantāre | that the girl is singing | that the girl was singing
+t: puellam cantāvisse | that the girl sang | that the girl had sung
+t: puellam cantātūram esse | that the girl will sing | that the girl would sing
+- *Sē* or *eum* | *Sē* points back to the person who is speaking or thinking; *eum* and *eam* are someone else. *Mārcus dīcit sē vēnisse*: Marcus says that he (Marcus) came. *Mārcus dīcit eum vēnisse*: he says that he (another man) came. English cannot show the difference.
+- *Negō*, *spērō*, *prōmittō* | For "say that ... not" Latin uses *negō*: *Negat sē pecūniam habēre* (he says he has no money). Hoping and promising look ahead, so they take the future infinitive, where English uses "to": *Spērō mē tē vīsūrum esse* (I hope to see you).
+- Two accusatives | Subject and object are both accusative here, and usually the subject comes first. This can be a trap. King Pyrrhus asked an oracle about his war and was told, in effect: *Dīcō tē Rōmānōs vincere posse*. He heard "you can beat the Romans". It also means "the Romans can beat you", and in the end they did.
+d: Sciō ___ venīre. (Mārcus) | Mārcum | the subject is accusative
+d: Putō puellās nunc ___. (cantō) | cantāre | same time
+d: Audiō hostēs herī ___. (veniō) | vēnisse | earlier: perfect infinitive
+d: Crēdimus urbem ___ esse. (capiō, perfect passive) | captam | agrees with urbem
+d: Mārcus dīcit ___ aegrum esse. (he himself) | sē / sēsē | the speaker himself
+d: Iūlia spērat amīcās crās ___ esse. (veniō) | ventūrās | later: future infinitive, feminine plural
+d: Vīdī servōs in hortō ___. (labōrō, at that moment) | labōrāre | same time as vīdī
+d: Dīxit sē epistulam iam ___. (scrībō) | scrīpsisse | earlier than dīxit
+d: Nūntiant mīlitēs ā duce ___ esse. (laudō, perfect passive) | laudātōs | masculine plural
+d: I know that the boy is sleeping. | Sciō puerum dormīre | no word for "that"
+d: They say that the king is good. (dīcō) | Dīcunt rēgem bonum esse / Dīcunt rēgem esse bonum / Rēgem bonum esse dīcunt | bonum agrees with rēgem
+d: We think that the enemy has fled. (putō, hostēs) | Putāmus hostēs fūgisse / Hostēs fūgisse putāmus | -
+d: He said that the girl was singing. (cantō) | Dīxit puellam cantāre / Puellam cantāre dīxit | "was" at the same time: present infinitive
+d: I believe that the city has been captured. (crēdō) | Crēdō urbem captam esse / Urbem captam esse crēdō | -
+d: Marcus says that he himself will come. | Mārcus dīcit sē ventūrum esse / Mārcus sē ventūrum esse dīcit | -
+d: The slave says that he does not have the money. (negō) | Servus negat sē pecūniam habēre / Servus sē pecūniam habēre negat | "say not" is negō
+f: infinitives : laudo, dico, mitto, capio, uideo
+read: Fīcus Catōnis
+> Catō, iam senex, crēdēbat Carthāginem maximum perīculum Rōmae esse. || Cato, by now an old man, believed that Carthage was the greatest danger to Rome.
+> Lēgātus in Āfricam missus, vīderat urbem post bellum dīvitem et validam factam esse. || Sent to Africa as an envoy, he had seen that the city had become rich and strong after the war.
+> Senātōrēs autem dīcēbant hostēs iam victōs esse et mare lātum inter duās urbēs iacēre. || The senators, however, said that the enemy had already been beaten and that a wide sea lay between the two cities.
+> Itaque quōdam diē Catō fīcum sub togā in cūriam portāvit. || So one day Cato carried a fig into the senate house under his toga.
+> "Quandō" inquit "putātis hanc fīcum ex arbore dēcerptam esse?" || "When", he said, "do you think this fig was picked from the tree?"
+> Omnēs respondērunt eam recentem esse. || They all answered that it was fresh.
+> "At ego dīcō eam ante tertium diem Carthāgine dēcerptam esse: tam prope ā mūrīs hostem habēmus!" || "And I tell you that it was picked three days ago in Carthage: that is how close to our walls we have an enemy!"
+> Ab eō diē Catō, dē aliā rē rogātus, in fīne ōrātiōnis semper addēbat sē putāre Carthāginem dēlendam esse. || From that day on Cato, when asked about something else, always added at the end of his speech that he thought Carthage had to be destroyed.
+> Scīpiō Nāsīca contrā dīcēbat urbem servandam esse: sine metū hostium Rōmānōs ipsōs peiōrēs futūrōs esse. || Scipio Nasica said, on the contrary, that the city should be spared: without fear of an enemy the Romans themselves would become worse.
+> Vīcit Catō. Post paucōs annōs nūntiātum est Carthāginem captam et incēnsam esse. || Cato won. A few years later it was reported that Carthage had been taken and burned.
+> Sed Catō id numquam audīvit: ante fīnem bellī ē vītā discesserat. || But Cato never heard it: he had departed from life before the end of the war.
+ok: Nāsīca
+q: Quid Catō sub togā portāvit? | Fīcum | Gladium / Epistulam / Aurum
+q: Ubi fīcus dēcerpta erat? | Carthāgine | Rōmae / In Siciliā / In Graeciā
+q: Quid senātōrēs dē hostibus dīcēbant? | Eōs iam victōs esse | Eōs prope mūrōs esse / Eōs pācem petere / Eōs fīcōs vēndere
+q: Quid Scīpiō Nāsīca putābat? | Urbem servandam esse | Urbem dēlendam esse / Catōnem fugere / Mare angustum esse
+q: Cūr Catō fīnem Carthāginis nōn audīvit? | Quod iam ē vītā discesserat | Quod in Āfricā erat / Quod dormiēbat / Quod nūntius nōn vēnit
+talk: You have just come back from the forum with fresh news. Tell the tutor what people say, what you think, what you saw happen and what you hope will happen; the tutor doubts everything, so you must report who said it.

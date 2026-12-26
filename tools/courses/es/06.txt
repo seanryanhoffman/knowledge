@@ -1,0 +1,60 @@
+name: Estar, and where things are
+goal: Say where things are and how people feel, and choose between ser and estar
+words: estar, haber, aquí, allí, ahí, cerca, lejos, en, entre, sobre, debajo, detrás, delante, lado, derecha, izquierda, calle, esquina, plaza, parque, tienda, mercado, banco, iglesia, escuela, museo, biblioteca, farmacia, edificio, centro, barrio, pueblo, puente, semáforo, cansado, contento, triste, enojado, enfermo, preocupado, ocupado, nervioso, listo, abierto, cerrado, limpio, sucio, lleno, vacío, solo, casado, frío, caliente, seguro, perdido
+- A second "to be": estar | Spanish splits "to be" into two verbs. *Ser* tells you what something is. *Estar* tells you where it is or what state it is in. The forms are regular except for *estoy*, but mind the written accents.
+t: person | estar | meaning
+t: yo | estoy | I am
+t: tú | estás | you are (one friend)
+t: él, ella, usted | está | he, she is; you are (formal)
+t: nosotros, nosotras | estamos | we are
+t: ustedes, ellos, ellas | están | you all are; they are
+- Where: always estar | For the place of a person, thing or building use *estar*, even if it will never move: *El museo está en el centro* (The museum is downtown). The one exception is an event. "Takes place" is *ser*: *La fiesta es en el parque* (The party is in the park).
+- How: feelings and states | *Estar* goes with a condition: *Estoy cansada* (I'm tired), *La tienda está cerrada* (The store is closed). The adjective still agrees with its noun. It does not matter how long the state lasts, so forget the rule "ser is permanent, estar is temporary". Think "what it is" against "what state it is in".
+t: ser: what it is | estar: where or in what state
+t: Ana es médica. (job) | Ana está en casa. (place)
+t: Luis es alto. (what he is like) | Luis está enfermo. (his state)
+t: La mesa es de México. (origin) | La mesa está sucia. (its state)
+- Same adjective, other meaning | Some adjectives change with the verb. If you say *Soy aburrido* when you mean that you are bored, you are calling yourself boring.
+t: adjective | with ser | with estar
+t: aburrido | boring | bored
+t: listo | smart | ready
+t: rico | rich | delicious
+t: malo | bad | sick, or gone bad (food)
+t: verde | green | not ripe
+- There is, there are: hay | *Hay* is one word for both "there is" and "there are": *Hay un banco en la esquina*, *Hay dos bancos en la plaza*. After it comes something new: a noun alone, a number, or *un*, *una*, *mucho*. With *el*, *la* or a name you need *estar*: *Hay una farmacia aquí*, but *La farmacia está aquí*.
+- Words for places | Most of them need *de* before the noun: *cerca de* (near), *lejos de* (far from), *al lado de* (next to), *delante de* (in front of), *detrás de* (behind), *debajo de* (under). *A la derecha de* and *a la izquierda de* are "to the right of" and "to the left of". *En* covers "in", "on" and often "at". When *de* meets *el*, they melt into *del*: *cerca del puente* (near the bridge).
+- Here and there | *Aquí* is near me, *ahí* is near you or not far, and *allí* is over there, away from both of us. In many countries people also say *acá* and *allá*.
+d: Yo ___ cansado. (estar) | estoy | -
+d: ¿Dónde ___ los niños? (estar) | están | -
+d: Nosotros ___ en el centro. (estar) | estamos | -
+d: Ana, ¿por qué ___ enojada? (estar, tú) | estás | -
+d: La biblioteca ___ en la plaza. (is) | está | a place: estar
+d: Elena ___ médica. (is) | es | what she is: ser
+d: La sopa ___ fría. (is) | está | the state of the soup: estar
+d: El concierto ___ en la iglesia. (is) | es | an event takes place: ser
+d: ¿___ una farmacia cerca de aquí? (is there) | Hay | -
+d: Las ventanas están ___. (abierto) | abiertas | it still agrees
+d: El banco está al lado ___ museo. (of the) | del | de + el
+d: Where is the church? | ¿Dónde está la iglesia? / ¿En dónde está la iglesia? | -
+d: The store is closed. | La tienda está cerrada / Está cerrada la tienda | a state: estar
+d: We are from Chicago, but we are in Mexico. | Somos de Chicago, pero estamos en México / Nosotros somos de Chicago, pero estamos en México / Nosotras somos de Chicago, pero estamos en México | origin: ser; place: estar
+d: The cat is under the bed. | El gato está debajo de la cama / El gato está bajo la cama | -
+d: There are two parks in the town. | Hay dos parques en el pueblo / En el pueblo hay dos parques | hay for one or many
+d: Luis is ready. | Luis está listo / Está listo Luis | Luis es listo would mean he is smart
+f: present : estar, ser
+ok: Mark, Coyoacán, Kahlo
+read: La Casa Azul
+> Mark está en Coyoacán, un barrio de la Ciudad de México. Está cansado y perdido. || Mark is in Coyoacán, a neighborhood of Mexico City. He is tired and lost.
+> Mark: Perdón, señora. ¿Dónde está la Casa Azul, el museo de Frida Kahlo? || Mark: Excuse me, ma'am. Where is the Blue House, the Frida Kahlo museum?
+> Señora: Está muy cerca. ¿Hay una pared detrás de usted? || Lady: It's very near. Is there a wall behind you?
+> Mark: Sí, hay una pared larga. || Mark: Yes, there is a long wall.
+> Señora: ¿Y de qué color es? || Lady: And what color is it?
+> Mark: Es azul. ¡Ah! || Mark: It's blue. Oh!
+> Señora: Usted está al lado del museo. || Lady: You are right next to the museum.
+> Mark: ¡Muchas gracias! ¿Y dónde está la puerta? || Mark: Thank you very much! And where is the door?
+> Señora: Está a la derecha, pero hoy es lunes. Los lunes el museo está cerrado. || Lady: It's on the right, but today is Monday. On Mondays the museum is closed.
+q: How does Mark feel? | Tired and lost | Sick and sad / Happy / Angry
+q: What is behind Mark? | A blue wall | A church / A park / The lady's house
+q: Where is the door of the museum? | On the right | On the left / Behind the lady / Far away
+q: Why can't Mark visit the museum today? | It is closed on Mondays | It is full / It is in another city / He has no money
+talk: You are lost in the center of a town you don't know. Ask someone where the bank, a pharmacy and your hotel are, understand what they are near, and say how you feel.

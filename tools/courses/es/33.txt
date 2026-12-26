@@ -1,0 +1,71 @@
+name: She said that he said
+goal: Pass on what other people said, asked and ordered
+words: rumor, alcalde, ministro, incendio, multitud, pánico, sacerdote, avisar, negar, jurar, transmitir, bombero, actor, furioso, fingir, invasión, tropa, rodear, asegurar, interrumpir, confesar, rabia, ficción, urgente, versión, habitante
+ok: Cotocollao
+- If the first verb is present, nothing shifts | *“Estoy cansada.”* becomes *Ana dice que está cansada* (Ana says she's tired). Only the person changes. English can drop "that", Spanish needs *que* every time.
+- If it is past, step back one tense | After *dijo* (said) the tenses move back, almost exactly as in English: "I'm tired" becomes "she said she was tired".
+t: she said | tense | Dijo que...
+t: “Trabajo aquí.” | present to imperfect | trabajaba aquí
+t: “Voy a llamar.” | voy a to iba a | iba a llamar
+t: “Comí en casa.” | preterite to había + participle | había comido en casa
+t: “He comido.” | he to había | había comido
+t: “Llamaré.” | future to conditional | llamaría
+t: “Era tarde.” | imperfect stays | era tarde
+- Still true | If the thing is still true, you may keep the present: *Me dijo que es médica* (She told me she's a doctor). *Era* would also be right, and sounds more neutral.
+- Reported questions | A yes or no question gets *si*: *Me preguntó si tenía hermanos* (She asked me if I had brothers or sisters). Other questions keep their question word, with its accent: *Me preguntó dónde vivía*. Spanish often adds *que* in conversation (*Me preguntó que dónde vivía*), but you do not need it.
+- Reported orders | A command turns into *que* + subjunctive: *“Espera.”* becomes *Me dice que espere*, and in the past *Me dijo que esperara* (She told me to wait). Compare *Me dijo que esperaba* (She told me that she was waiting). One letter decides.
+- Words that depend on where you stand | "Today" is no longer today when you tell it later.
+t: she said | you report
+t: hoy | ese día
+t: ayer | el día anterior
+t: mañana | al día siguiente
+t: aquí | allí, ahí
+t: este, esta | ese, esa
+t: venir, traer | often ir, llevar
+- More than *decir* | Good stories vary the verb: *contestar* (to answer), *explicar*, *avisar* (to let know, to warn), *prometer*, *asegurar* (to assure), *jurar* (to swear), *quejarse de que* (to complain that). *Negar que* (to deny that) takes the subjunctive: *Negó que fuera verdad*.
+- The whole system in one table | Which tense goes in the second half depends on the first verb.
+t: first verb | fact | wish or order
+t: dice, ha dicho | que viene | que venga
+t: dijo, decía | que venía | que viniera
+t: diría | que viene | que viniera
+d: Ana dice que ___ cansada. (Ana: “Estoy cansada.”) | está | nothing shifts
+d: Ayer Ana dijo que ___ cansada. (Ana: “Estoy cansada.”) | estaba | one step back
+d: Luis me dijo que me ___ al día siguiente. (Luis: “Te llamaré mañana.”) | llamaría | future to conditional
+d: Los niños dijeron que ya ___. (Los niños: “Ya comimos.”) | habían comido | -
+d: Me preguntó ___ tenía hermanos. (“¿Tienes hermanos?”) | si | a yes or no question
+d: Me preguntó ___ vivía. (“¿Dónde vives?”) | dónde | keeps its accent
+d: El médico me dijo que ___ más. (“Duerma más.”) | durmiera / durmiese | a reported order
+d: Mi mamá me pidió que no ___ tarde. (“No llegues tarde.”) | llegara / llegase | -
+d: Rosa dijo que nunca ___ en Chile. (Rosa: “Nunca he estado en Chile.”) | había estado | -
+d: Pedro contestó que no ___ ir. (Pedro: “No puedo ir.”) | podía | -
+d: Nos avisaron que el tren ___ a salir tarde. (“El tren va a salir tarde.”) | iba | -
+d: Lola says that she knows me. (conocer) | Lola dice que me conoce | -
+d: Pablo told me that he was sick. | Pablo me dijo que estaba enfermo | -
+d: I asked them if they wanted coffee. | Les pregunté si querían café / Yo les pregunté si querían café / Les pregunté si ellos querían café / Les pregunté si ellas querían café | -
+d: They told us not to touch anything. (decir) | Nos dijeron que no tocáramos nada / Nos dijeron que no tocásemos nada / Ellos nos dijeron que no tocáramos nada / Ellas nos dijeron que no tocáramos nada | an order
+d: You said that you would come. (tú) | Dijiste que vendrías / Tú dijiste que vendrías | -
+d: The teacher asked me what I was doing. (la maestra) | La maestra me preguntó qué hacía / La maestra me preguntó qué estaba haciendo / La maestra me preguntó qué hacía yo | qué keeps its accent
+f: conditional : venir, decir, hacer, llamar, poder
+f: imperfect subjunctive : esperar, dormir, llegar, traer, venir
+read: La noche de los marcianos
+> El 12 de febrero de 1949, los habitantes de Quito escuchaban música en la radio cuando una voz la interrumpió. || On February 12, 1949, the people of Quito were listening to music on the radio when a voice interrupted it.
+> El locutor dijo que tenía una noticia urgente: un objeto extraño se acercaba a la ciudad. || The announcer said that he had urgent news: a strange object was approaching the city.
+> Poco después aseguró que los marcianos habían atacado un pueblo cercano, Cotocollao, y que avanzaban hacia la capital. || Shortly afterward he stated that the Martians had attacked a nearby village, Cotocollao, and that they were advancing toward the capital.
+> Luego habló alguien que decía ser un ministro. Pidió a la gente que mantuviera la calma. || Then someone who claimed to be a minister spoke. He asked people to stay calm.
+> Otro, con la voz del alcalde, dijo que las mujeres y los niños debían huir a las montañas y que los hombres tenían que defender la ciudad. || Another, with the voice of the mayor, said that women and children should flee to the mountains and that the men had to defend the city.
+> Todos eran actores. Era una versión de “La guerra de los mundos”, la misma historia que había asustado a parte de los Estados Unidos en 1938. || They were all actors. It was a version of "The War of the Worlds", the same story that had frightened part of the United States in 1938.
+> Pero nadie había avisado al público. Nadie había dicho que era teatro. || But nobody had warned the audience. Nobody had said that it was theater.
+> La gente salió a la calle en pijama. Unos rezaban; otros confesaban en voz alta sus pecados, delante de su esposa o de su esposo. || People went out into the street in their pajamas. Some prayed; others confessed their sins aloud, in front of their wife or husband.
+> Los soldados y la policía salieron hacia Cotocollao, porque les habían ordenado que detuvieran la invasión. || The soldiers and the police set out for Cotocollao, because they had been ordered to stop the invasion.
+> Cuando la emisora entendió lo que pasaba, el locutor confesó que todo era ficción y rogó a los oyentes que volvieran a casa. || When the station understood what was happening, the announcer confessed that it was all fiction and begged the listeners to go back home.
+> Fue peor. El pánico se convirtió en rabia. Una multitud furiosa rodeó el edificio y le prendió fuego. || That made it worse. The panic turned into rage. A furious crowd surrounded the building and set fire to it.
+> En el mismo edificio se hacía el periódico más importante del país, así que había papel y tinta por todas partes. || The country's most important newspaper was made in the same building, so there was paper and ink everywhere.
+> Los que estaban dentro pidieron ayuda, pero los soldados y los policías estaban lejos: habían ido a luchar contra los marcianos. || Those who were inside asked for help, but the soldiers and policemen were far away: they had gone to fight the Martians.
+> Aquella noche murieron varias personas. El edificio se quemó, y la radio tardó años en volver a transmitir. || Several people died that night. The building burned down, and it took the station years to broadcast again.
+> Los marcianos no mataron a nadie. Bastó con que alguien dijera que habían llegado. || The Martians killed nobody. It was enough for someone to say that they had arrived.
+q: ¿Qué dijo el locutor al principio? | Que un objeto extraño se acercaba a la ciudad | Que todo era una obra de teatro / Que el alcalde había muerto / Que el periódico no saldría al día siguiente
+q: ¿Quiénes hablaban en realidad por la radio? | Actores | El ministro y el alcalde / Soldados / Periodistas de los Estados Unidos
+q: ¿Qué error cometió la emisora? | No avisó que era ficción | Puso música demasiado alta / Dio un nombre falso del pueblo / Empezó el programa muy tarde
+q: ¿Qué hizo la gente cuando supo la verdad? | Prendió fuego al edificio | Volvió a casa tranquila / Se rio de los actores / Fue a Cotocollao
+q: ¿Por qué tardó en llegar la ayuda? | Porque las tropas habían ido a buscar a los marcianos | Porque nadie tenía teléfono / Porque llovía mucho / Porque los bomberos estaban dormidos
+talk: You missed a stormy meeting, and so did a friend. You have each talked to different people. Tell your friend what each person said, asked, promised and ordered, and find out where the versions don't match.

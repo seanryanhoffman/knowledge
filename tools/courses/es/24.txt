@@ -1,0 +1,53 @@
+name: Por and para
+goal: Choose between the two Spanish words for "for"
+words: canal, océano, centavo, dólar, obrero, mosquito, selva, enfermedad, fracasar, viajero, comercio, ruta, tamaño, cobrar, atravesar, objetivo, cambiar, intercambio, peso, propósito, motivo, permiso
+ok: Halliburton
+- Two arrows | English "for" is split in two. *Para* is an arrow pointing forward, to a goal: for whom, for what purpose, where to, by when. *Por* looks back or around: because of what, through where, in exchange for what. Ask yourself whether you mean the goal or the reason, and most cases solve themselves.
+- *Para*: the goal | Use it for the person who will get something (*Es para ti*), a purpose (*una taza para café*), a destination (*Salimos para Panamá*), a deadline (*para el lunes*) and an employer (*Trabajo para un banco*). It also introduces a point of view: *Para mí, es fácil* (To me, it's easy).
+- *Para* + infinitive: in order to | English often says just "to", but Spanish needs *para* when you mean "in order to": *Estudio para aprender* (I study to learn). Without it the purpose is lost. After verbs of motion *a* works too: *Vine a verte* or *Vine para verte*.
+- *Por*: the reason | *Por* gives the cause: *No salimos por la lluvia* (We didn't go out because of the rain), *Gracias por todo* (Thanks for everything). With people it means "for the sake of": *Lo hice por mis hijos*. With an infinitive it explains why something happened: *Perdió el tren por dormir tanto* (He missed the train because he slept so much).
+- *Por*: through, along, during, by | Movement within or across a place takes *por*: *Caminamos por la playa*. So do rough times (*por la mañana*, *por un año*) and the means: *por teléfono*, *por correo*, *por avión*.
+- *Por*: exchange and rate | Prices and swaps take *por*: *Pagué diez dólares por el libro* (I paid ten dollars for the book), *Te cambio mi manzana por tu plátano*. It is also the "per" in *dos veces por semana* and *cien kilómetros por hora*.
+- The same sentence, two meanings | Both words are often possible, but they say different things.
+t: with para | meaning | with por | meaning
+t: Lo hice para ti. | I made it to give to you. | Lo hice por ti. | I did it for your sake.
+t: Voy para el parque. | I'm on my way to the park. | Voy por el parque. | I'm going through the park.
+t: Trabajo para Ana. | Ana is my boss. | Trabajo por Ana. | I'm working in Ana's place.
+t: ¿Para qué? | What for? | ¿Por qué? | Why?
+- Fixed phrases, and no word at all | Learn these whole: *por fin* (at last), *por eso* (that's why), *por supuesto* (of course), *por ejemplo* (for example), *por lo menos* (at least), *para siempre* (forever). And remember that *buscar*, *esperar* and *pedir* already contain "for": *Busco trabajo*, *Espero el autobús*, *Pido ayuda*.
+d: Este regalo es ___ ti. (por or para; you will get it) | para | the person who gets it
+d: Gracias ___ la comida. (por or para) | por | the reason for the thanks
+d: Estudio mucho ___ ser enfermera. (por or para) | para | in order to
+d: Necesito el informe ___ el viernes a las tres. (por or para) | para | deadline
+d: Caminamos una hora ___ el centro. (por or para; around) | por | movement within a place
+d: Pagué veinte dólares ___ el libro. (por or para) | por | exchange
+d: No salimos ___ la lluvia. (por or para) | por | cause
+d: ___ mí, la sopa está muy rica. (por or para; in my opinion) | Para | point of view
+d: Mi hermana es abogada y trabaja ___ una empresa grande. (por or para) | para | employer
+d: Voy al mercado dos veces ___ semana. (por or para) | por | rate
+d: I did it for you. (tú, for your sake) | Lo hice por ti / Yo lo hice por ti | -
+d: We need bread for breakfast. (el desayuno) | Necesitamos pan para el desayuno / Nosotros necesitamos pan para el desayuno | purpose
+d: They talk on the phone every day. | Hablan por teléfono todos los días / Ellos hablan por teléfono todos los días / Ellas hablan por teléfono todos los días / Todos los días hablan por teléfono / Hablan todos los días por teléfono | means
+d: I'm looking for my passport. (buscar) | Busco mi pasaporte / Estoy buscando mi pasaporte / Yo busco mi pasaporte | no word for "for"
+d: That's why I don't eat meat. | Por eso no como carne / Por eso yo no como carne | -
+d: I have a letter for your mother. (tú, mamá) | Tengo una carta para tu mamá / Yo tengo una carta para tu mamá | -
+d: She studies in order to be a doctor. (médica) | Estudia para ser médica / Ella estudia para ser médica | -
+read: Treinta y seis centavos
+> Hasta 1914, para ir por mar de Nueva York a California había que pasar por el sur de América. || Until 1914, to go by sea from New York to California you had to pass by the south of the Americas.
+> Era un viaje de meses, largo y peligroso por el frío, el viento y las olas. || It was a trip of months, long and dangerous because of the cold, the wind and the waves.
+> Por eso mucha gente soñaba con abrir un camino para los barcos por Panamá, entre los dos océanos. || That is why many people dreamed of opening a way for ships through Panama, between the two oceans.
+> Los franceses empezaron el canal en 1881, pero fracasaron por falta de dinero y por las enfermedades. || The French began the canal in 1881, but they failed for lack of money and because of diseases.
+> Miles de obreros murieron de fiebre. Nadie sabía todavía que los mosquitos la llevaban de una persona a otra. || Thousands of workers died of fever. Nobody knew yet that mosquitoes carried it from one person to another.
+> Los Estados Unidos terminaron el trabajo en 1914. Desde el último día de 1999, el canal es de Panamá. || The United States finished the job in 1914. Since the last day of 1999, the canal has belonged to Panama.
+> Hoy un barco tarda unas diez horas en cruzarlo y paga según su tamaño. Los más grandes pagan cientos de miles de dólares. || Today a ship takes about ten hours to cross it and pays according to its size. The largest pay hundreds of thousands of dollars.
+> Pero el precio más famoso es otro. En 1928, el viajero estadounidense Richard Halliburton quiso pasar por el canal sin barco. || But the most famous price is another one. In 1928, the American traveler Richard Halliburton wanted to go through the canal without a ship.
+> Quería cruzarlo nadando, y pidió permiso para hacerlo. || He wanted to swim across it, and he asked permission to do it.
+> Los empleados no tenían un precio para nadadores. Al final lo pesaron, como a un barco muy pequeño. || The employees had no price for swimmers. In the end they weighed him, like a very small ship.
+> Halliburton nadó por el canal varios días, por etapas, y salió por el otro lado. || Halliburton swam through the canal for several days, in stages, and came out on the other side.
+> ¿Cuánto pagó por pasar de un océano a otro? Treinta y seis centavos. || How much did he pay to go from one ocean to the other? Thirty-six cents.
+q: ¿Por qué era peligroso el viaje antes de 1914? | Por el frío, el viento y las olas | Por los mosquitos / Por la guerra / Por los animales del mar
+q: ¿Por qué fracasaron los franceses? | Por falta de dinero y por las enfermedades | Por una guerra con Panamá / Por un error en el mapa / Por falta de barcos
+q: ¿De quién es el canal hoy? | De Panamá | De Francia / De los Estados Unidos / De una empresa de barcos
+q: ¿Para qué pidió permiso Halliburton? | Para cruzar el canal nadando | Para trabajar en el canal / Para pasar sin pagar / Para comprar un barco
+q: ¿Cómo decidieron cuánto debía pagar? | Por su peso | Por las horas que nadó / Por su edad / Por la distancia
+talk: You are organizing a surprise trip for someone you love. Explain to a travel agent who it is for, why you are doing it, where you want to pass through, how long for, by when you need the tickets and how much you would pay for them.

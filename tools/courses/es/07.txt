@@ -1,0 +1,65 @@
+name: Family, age and what you have
+goal: Talk about your family, how old people are, what you have and what you have to do
+words: tener, que, mi, tu, su, nuestro, familia, padre, madre, papá, mamá, hijo, hija, hermano, abuelo, abuela, tío, tía, primo, sobrino, nieto, esposo, esposa, novio, bebé, año, edad, mayor, menor, hambre, sed, sueño, miedo, prisa, calor, razón, suerte, cuerpo, cabeza, pelo, cara, ojo, nariz, boca, oreja, diente, brazo, pierna, pie, dedo, espalda, estómago, corazón, largo, corto, animal, tarea
+- To have: tener | *Tener* is irregular in two ways: *yo* ends in *-go*, and in most other forms the "e" breaks into "ie". Only *tenemos* keeps the plain stem. It is one of the most useful verbs in the language, so make it automatic.
+t: person | tener | meaning
+t: yo | tengo | I have
+t: tú | tienes | you have (one friend)
+t: él, ella, usted | tiene | he, she has; you have (formal)
+t: nosotros, nosotras | tenemos | we have
+t: ustedes, ellos, ellas | tienen | you all have; they have
+- Age is something you have | English says "I am twenty"; Spanish says "I have twenty years": *Tengo veinte años*. The question is *¿Cuántos años tienes?* You need *años*, so don't stop after the number. For now use *diez* (10), *veinte* (20) and *treinta* (30); all the numbers come in unit 9.
+- Hunger, thirst and luck | Many English "I am" phrases use *tener* and a noun. Because they are nouns, "very" becomes *mucho* or *mucha*, not *muy*: *Tengo mucha hambre* (I'm very hungry).
+t: Spanish | English
+t: tener hambre | to be hungry
+t: tener sed | to be thirsty
+t: tener sueño | to be sleepy
+t: tener miedo | to be afraid
+t: tener frío, tener calor | to be cold, to be hot
+t: tener prisa | to be in a hurry
+t: tener razón | to be right
+t: tener suerte | to be lucky
+- Have to: tener que | *Tener que* plus the plain verb means "to have to": *Tengo que trabajar* (I have to work). Keep the *que*. It is stronger than *deber*: *Debo estudiar* is good advice to myself, *Tengo que estudiar* means there is no way around it.
+- My, your, his | *Mi*, *tu* and *su* add *-s* before a plural noun: *mi hermano*, *mis hermanos*. They follow the thing you have, not the owner. Only *nuestro* (our) also changes for gender. *Tu* (your) has no accent; *tú* (you) has one.
+t: English | one | several
+t: my | mi hijo, mi hija | mis hijos, mis hijas
+t: your (one friend) | tu hijo, tu hija | tus hijos, tus hijas
+t: his, her, their, your (formal or several) | su hijo, su hija | sus hijos, sus hijas
+t: our | nuestro hijo, nuestra hija | nuestros hijos, nuestras hijas
+- Whose is su? | *Su casa* can be his, her, their or your house. Usually the situation makes it clear. If it does not, say *la casa de él*, *la casa de ella*, *la casa de ellos* or *la casa de usted*.
+- Family words | The masculine plural covers both sexes: *mis padres* are my parents, *mis hermanos* my brothers and sisters, *mis hijos* my children. *Parientes* means "relatives", not "parents". Older is *mayor* and younger is *menor*: *mi hermano mayor*, *mi hermana menor*.
+- What people look like | For parts of the body use *tener* with the article: *Ana tiene los ojos verdes y el pelo largo* (Ana has green eyes and long hair). For "not any", leave the article out: *No tengo hijos* (I don't have any children).
+d: Yo ___ dos hermanas. (tener) | tengo | -
+d: ¿Tú ___ hambre? (tener) | tienes | -
+d: Nosotros ___ un perro. (tener) | tenemos | no ie here
+d: Mis abuelos ___ una casa en Puebla. (tener) | tienen | -
+d: ¿Cuántos ___ tiene tu hijo? (years) | años | you have years in Spanish
+d: Tengo ___ sed. (very) | mucha | sed is a feminine noun, so not muy
+d: Tenemos ___ estudiar. (to) | que | tener que
+d: ___ padres viven aquí. (my) | Mis | two people: -s
+d: ___ casa es pequeña. (our) | Nuestra | it agrees with casa
+d: Ana vive con ___ hermanos. (her) | sus | plural, because of hermanos
+d: How old are you? (to a friend) | ¿Cuántos años tienes? / ¿Cuántos años tienes tú? / ¿Qué edad tienes? | -
+d: My mother is right. | Mi madre tiene razón / Mi mamá tiene razón / Tiene razón mi madre / Tiene razón mi mamá | -
+d: I have to work today. | Tengo que trabajar hoy / Hoy tengo que trabajar / Yo tengo que trabajar hoy / Hoy yo tengo que trabajar | -
+d: Your sister has green eyes. (to a friend) | Tu hermana tiene los ojos verdes / Tu hermana tiene ojos verdes | -
+d: They don't have children. | No tienen hijos / Ellos no tienen hijos / Ellas no tienen hijos | no article
+d: We are not cold. | No tenemos frío / Nosotros no tenemos frío / Nosotras no tenemos frío | tener frío
+d: My older brother is twenty. | Mi hermano mayor tiene veinte años | -
+f: present : tener
+read: La foto de la abuela
+> Hoy toda la familia come en casa de mis abuelos. || Today the whole family is eating at my grandparents' house.
+> Mi abuela tiene una caja llena de fotos viejas. Mi hermana Sofía mira una. || My grandmother has a box full of old photos. My sister Sofía looks at one.
+> En la foto hay una muchacha de veinte años. Tiene el pelo largo y los ojos grandes. A su lado hay un hombre con una guitarra. || In the photo there is a girl of twenty. She has long hair and big eyes. Beside her there is a man with a guitar.
+> Sofía: ¡Abuela, eres tú! ¡Tienes mi nariz! || Sofía: Grandma, it's you! You have my nose!
+> Abuela: No, hija. Tú tienes mi nariz. || Grandma: No, dear. You have my nose.
+> Sofía: ¿Y el hombre de la guitarra es el abuelo? || Sofía: And the man with the guitar is Grandpa?
+> Abuela: No. ¿Tienes hambre? Hay más sopa. || Grandma: No. Are you hungry? There's more soup.
+> Abuelo: Es Ramón, su novio. Yo tomo la foto. || Grandpa: That's Ramón, her boyfriend. I'm the one taking the photo.
+> Abuelo: Tengo mucha suerte. ¡La guitarra de Ramón es muy mala! || Grandpa: I'm very lucky. Ramón's guitar is awful!
+q: What is in the grandmother's box? | Old photos | Letters / Money / Shoes
+q: What do Sofía and her grandmother share? | The nose | The eyes / The guitar / The name
+q: What does the grandmother do when Sofía asks about the man? | She offers more soup | She laughs / She leaves / She closes the box
+q: Who is the man with the guitar? | The grandmother's boyfriend then | The grandfather / Sofía's father / The grandmother's brother
+q: Where was the grandfather? | Behind the camera | In another country / At home, sick / Next to the girl
+talk: Show the tutor a family photo and describe it: who the people are, how old they are, what they look like. Then say what you have to do for your family this week.

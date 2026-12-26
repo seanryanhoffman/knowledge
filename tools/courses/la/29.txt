@@ -1,0 +1,56 @@
+name: If
+goal: Say what happens if, what would happen if, and what would have happened
+words: promitto, praeter, recedo, rideo, diu, habito, dimidius, bis, philosophus, uetus, trado, accipio, regnum, sol, respondeo
+- Two halves | A condition has an "if" half with *sī* and a "then" half. "If not" and "unless" are *nisi*. Everything else is a matter of the verbs: the indicative treats the condition as open, the subjunctive treats it as imagined.
+- Open: the indicative | If the thing is simply true or not true, both halves are indicative, in whatever tense fits: *Sī hoc dīcis, errās* (if you say that, you are wrong), *Sī id fēcit, bene fēcit* (if he did it, he did well).
+- Future: be exact | English says "if you come, I'll be glad", with a present. Latin looks at the time and says *Sī vēneris, gaudēbō*, with the future perfect ("will have come"), because the coming is over before the joy starts. If the two go on together, both are future: *Sī mē amābis, beātus erō*. A present tense here is the typical English mistake.
+- Imagined: the subjunctive | For "should ... would", something only thought of, use the present subjunctive in both halves. For what is contrary to fact now, use the imperfect subjunctive in both. For what was contrary to fact then, use the pluperfect subjunctive in both. English needs "would"; in Latin the subjunctive already says it.
+t: kind | Latin | English
+t: open | Sī id facit, errat. | If he is doing it, he is wrong.
+t: future | Sī id fēcerit, errābit. | If he does it, he will be wrong.
+t: only a thought | Sī id faciat, erret. | If he should do it, he would be wrong.
+t: untrue now | Sī id faceret, errāret. | If he were doing it, he would be wrong.
+t: untrue then | Sī id fēcisset, errāvisset. | If he had done it, he would have been wrong.
+- Mixed | The halves can lie in different times: *Sī medicum vocāvissēs, nunc vīveret* (if you had called a doctor, he would be alive now). Take each half on its own and give it the tense it needs.
+- *Sī quis* | After *sī*, *nisi*, *nē* and *num*, "someone" and "something" lose their *ali-*: *sī quis* (if anyone), *sī quid* (if anything), not "sī aliquis". *Sī quid vīderis, clāmā!* (If you see anything, shout!)
+- *Nisi* or *sī nōn* | *Nisi* cancels the whole half: *Nisi venīs, abeō* (unless you come, I'm leaving). *Sī nōn* denies one word, often with *tamen* or *at* after it: *Sī nōn pulcher, at bonus est* (he may not be handsome, but he is good).
+d: Sī hoc dīcis, ___. (errō, you) | errās | open: indicative
+d: Sī tū crās ___, gaudēbō. (veniō, future perfect) | vēneris / vēnerīs | future perfect, English "come"
+d: Sī mihi epistulam ___, statim respondēbō. (scrībō, you, one, future perfect) | scrīpseris / scrīpserīs | -
+d: Sī dīves ___, hortum magnum emerem. (sum, I) | essem | untrue now
+d: Sī equum habērem, Rōmam ___. (eō, I) | īrem | imperfect subjunctive
+d: Sī herī vēnissēs, rēgem ___. (videō) | vīdissēs | untrue then
+d: ___ tū mē iūvissēs, mortuus essem. (if not) | Nisi | -
+d: Sī ___ vēnerit, vocā mē! (anyone) | quis | sī quis, not aliquis
+d: Sī id faciās, stultus ___. (sum, "would be") | sīs | only a thought: present subjunctive in both
+d: Sī medicum herī vocāvissēmus, puer nunc ___. (vīvō) | vīveret | mixed: untrue now
+d: If they are sailors, they love the sea. (amō) | Sī nautae sunt, mare amant / Mare amant sī nautae sunt | -
+d: If you come, I will be glad. (to one; future perfect, gaudeō) | Sī vēneris, gaudēbō / Sī tū vēneris, gaudēbō / Gaudēbō sī vēneris | future perfect
+d: If I were king, I would have many slaves. (rēx, servus) | Sī rēx essem, multōs servōs habērem / Multōs servōs habērem sī rēx essem | -
+d: If the enemy had come, we would have fled. (hostēs, fugiō) | Sī hostēs vēnissent, fūgissēmus / Fūgissēmus sī hostēs vēnissent | -
+d: If you had asked me, I would have answered. (to one; rogō, respondeō) | Sī mē rogāvissēs, respondissem | -
+d: If you see anything, call me! (to one; future perfect, vocō) | Sī quid vīderis, vocā mē / Sī quid vīderis, mē vocā | future perfect in Latin
+f: future perfect : uenio, facio
+f: imperfect subjunctive : habeo, eo
+f: pluperfect subjunctive : uenio, rogo
+read: Sī Alexander essem
+> Alexander, rēx Macedonum, Corinthum vēnit. Omnēs eum salūtāvērunt praeter ūnum: Diogenem philosophum. || Alexander, king of the Macedonians, came to Corinth. Everyone greeted him except one man: the philosopher Diogenes.
+> Diogenēs in dōliō habitābat nec quicquam habēre volēbat. || Diogenes lived in a big jar and did not want to own anything.
+> "Sī rēx mē vidēre vult," inquit "ipse veniat!" || "If the king wants to see me", he said, "let him come himself!"
+> Itaque Alexander ad eum iit. Philosophus in sōle iacēbat. || So Alexander went to him. The philosopher was lying in the sun.
+> "Sī quid ā mē petīveris," inquit rēx "id tibi dabō." || "If you ask me for anything", said the king, "I will give it to you."
+> Cēterī hominēs, sī rēx eōs ita rogāvisset, magna dōna petīvissent. || Other people, if the king had asked them like that, would have asked for big presents.
+> "Ā sōle" respondit ille "paulum recēde!" || "Step back a little", he answered, "out of the sun!"
+> Comitēs, quī haec audīverant, rīdēbant. Alexander autem mīrātus "Nisi Alexander essem," inquit "Diogenēs esse vellem." || His companions, who had heard this, laughed. But Alexander, full of admiration, said: "If I were not Alexander, I would like to be Diogenes."
+> Posteā Dārēus, rēx Persārum, bis victus, Alexandrō dīmidium rēgnī prōmīsit, sī pācem faceret. || Later Darius, king of the Persians, beaten twice, promised Alexander half of his kingdom if he made peace.
+> Tum Parmeniō, dux vetus, "Ego" inquit "sī Alexander essem, haec acciperem." || Then Parmenio, an old general, said: "If I were Alexander, I would accept this."
+> "Et ego acciperem," respondit rēx "sī Parmeniō essem." || "And so would I", answered the king, "if I were Parmenio."
+> Sī pācem accēpisset, fortāsse diūtius vīxisset; sed sī eam accēpisset, nōn fuisset Alexander. || If he had accepted peace, perhaps he would have lived longer; but if he had accepted it, he would not have been Alexander.
+> Trādunt rēgem et philosophum eōdem diē mortuōs esse. || They say that the king and the philosopher died on the same day.
+ok: Dārēus, Parmeniō, Diogenem
+q: Ubi Diogenēs habitābat? | In dōliō | In templō / In nāve / In casā rēgis
+q: Quid Diogenēs ā rēge petīvit? | Ut ā sōle recēderet | Ut aurum daret / Ut vīnum ferret / Ut pācem faceret
+q: Quis Alexander esse vellet, nisi Alexander esset? | Diogenēs | Dārēus / Parmeniō / Nēmō
+q: Quid Dārēus Alexandrō prōmīsit? | Dīmidium rēgnī | Dōlium aureum / Mīlle nāvēs / Fīlium suum
+q: Quid Alexander fēcisset, sī Parmeniō fuisset? | Pācem accēpisset | Domum rediisset / Diogenem occīdisset / Bellum gessisset
+talk: You and a friend are daydreaming on a long road. Say what you would do if you were rich, a king or a bird, what would have happened if you had stayed at home, and what you will do if you reach Rome; the tutor keeps asking "and if not?"

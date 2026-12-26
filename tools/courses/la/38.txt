@@ -1,0 +1,64 @@
+name: Vergil: arms and the man
+goal: Scan a hexameter and read the opening of the Aeneid
+words: socius, cano, iuuo, illic, ob, numen, tendo, condo, moenia, uarius, maestus, memini, infero, pietas, doleo, cor, aeger, reuoco, caelestis, insignis, discrimen, memoro, ignarus, duro, fas, simulo, impello, penitus, rabies
+- The poem | Vergil (70 to 19 BC) spent his last eleven years on the *Aenēis*: how Aeneas escapes from burning Troy, wanders for seven years, loves and leaves Dido, and fights for a home in Italy, from which Rome will one day grow. Homer is always in the background. The first word, *arma*, stands for the Iliad, the second, *virum*, for the Odyssey.
+- Six feet | Each line has six feet. A foot is long-short-short or long-long; the fifth is nearly always long-short-short, and the sixth has two syllables. Somewhere in the middle, usually in the third foot, a word ends and you take a breath. The opening line has its breath after *canō*.
+t: foot | syllables | pattern
+t: 1 | ar-ma vi- | long short short
+t: 2 | -rum-que ca- | long short short
+t: 3 | -nō Trō- | long long
+t: 4 | -iae quī | long long
+t: 5 | prī-mus ab | long short short
+t: 6 | ō-rīs | long long
+- Partners far apart | Prose keeps adjective and noun together; a poet pulls them apart and lets others in between: *saevae memorem Iūnōnis ob īram* is "because of the unforgetting anger of savage Juno". *Saevae* waits for *Iūnōnis*, *memorem* for *īram*. Hold an adjective in mind until a noun with a fitting ending comes to claim it.
+- Cases without a preposition | Poets drop prepositions that prose needs. *Ītaliam vēnit* is "came to Italy", *terrīs iactātus et altō* "tossed on land and sea", *īnferret deōs Latiō* "bring his gods into Latium". Plurals often stand for one thing, because they fit the line.
+- Short and old forms | They save syllables. You need only a handful.
+t: in verse | in prose | meaning
+t: deum, dīvum, superum | deōrum, superōrum | of the gods
+t: tenuēre | tenuērunt | they held
+t: accēstis | accessistis | you came near
+t: forsan | fortāsse | perhaps
+t: vōsmet | vōs | you yourselves
+- Why such anger? | Right after the first sentence Vergil calls on the Muse and asks for the cause. Juno loves Carthage and hates Troy. *Quō nūmine laesō* means "for what offense to her divine will". The man she hounds is *īnsignis pietāte*: outstanding for *pietās*, his loyalty to gods, father and people. *Tantaene animīs caelestibus īrae?* is the question of the whole poem.
+- The speech | Two hundred lines later a storm has thrown Aeneas onto the coast of Africa, with seven ships left out of twenty. He is sick with worry himself, but he tells his men to take heart. They have survived the dogs of Scylla and the Cyclops. *Dūrāte*: hold out.
+ok: Aenēis, accēstis, Trōiānōs, Laviniaque, Scyllaeam, Cyclopea
+d: Arma ___ canō. (vir, with -que) | virumque | -
+d: Aenēās ___ profugus Ītaliam vēnit. (fātum) | fātō | by fate
+d: Multa bellō ___ est. (patior, perfect; a man) | passus | deponent
+d: Multum errāvit, dum ___ urbem. (condō, "until he could found") | conderet | something aimed at: subjunctive
+d: Iūnō, rēgīna ___, Trōiānōs ōderat. (deus, short genitive plural) | deum / dīvum | the prose form is deōrum
+d: Colōnī urbem ___. (teneō, perfect, short form) | tenuēre | tenuērunt
+d: Ō sociī, deus hīs quoque ___ dabit. (fīnis) | fīnem | -
+d: Forsan et haec ōlim ___ iuvābit. (meminī, infinitive) | meminisse | -
+d: Per tot discrīmina rērum ___ in Latium. (tendō, we) | tendimus | -
+d: Maestum timōrem ___, comitēs! (mittō, order) | mittite | -
+d: ___, amīcī, et vōs rēbus servāte secundīs! (dūrō, order) | Dūrāte | -
+d: Mūsa, mihi causās ___! (memorō, order) | memorā | -
+d: I sing of arms and a man. (canō) | Arma virumque canō | the first words of the poem
+d: We have suffered worse things. (gravior, patior) | Graviōra passī sumus / Passī sumus graviōra / Graviōra passae sumus | neuter plural
+d: God will put an end to these things too. (dō, fīnis, hīs quoque) | Deus hīs quoque fīnem dabit / Dabit deus hīs quoque fīnem / Deus fīnem hīs quoque dabit | dative
+d: Perhaps it will one day be a joy to remember even this. (forsan et haec) | Forsan et haec ōlim meminisse iuvābit | iuvat with the infinitive
+d: He came from Troy to Italy. (as a poet says it, without prepositions) | Trōiā Ītaliam vēnit / Ītaliam Trōiā vēnit / Trōiā vēnit Ītaliam / Vēnit Trōiā Ītaliam | -
+d: Let go of your sad fear! (to several; maestus, mittō) | Maestum timōrem mittite / Mittite maestum timōrem / Timōrem maestum mittite / Mittite timōrem maestum | -
+f: present : cano, patior
+f: perfect : cano, uenio
+read: Arms and the man; Aeneas to his men
+src: Vergil, Aeneid, 1.1-11 and 1.198-209
+> Arma virumque cano, Troiae qui primus ab oris / Italiam, fato profugus, Laviniaque venit / litora, || I sing of arms and of the man who, exiled by fate, first came from the shores of Troy to Italy and the coast of Lavinium,
+> multum ille et terris iactatus et alto / vi superum saevae memorem Iunonis ob iram; || much tossed about on land and sea by the power of the gods, because of the unforgetting anger of savage Juno;
+> multa quoque et bello passus, dum conderet urbem, / inferretque deos Latio, || and he suffered much in war too, until he could found a city and bring his gods into Latium;
+> genus unde Latinum, / Albanique patres, atque altae moenia Romae. || from this come the Latin race, the fathers of Alba, and the walls of high Rome.
+> Musa, mihi causas memora, quo numine laeso, / quidve dolens, regina deum tot volvere casus / insignem pietate virum, tot adire labores / impulerit. || Muse, tell me the reasons: for what offense to her divine will, or grieving at what, did the queen of the gods drive a man outstanding for his devotion to go through so many misfortunes and to face so many labors?
+> Tantaene animis caelestibus irae? || Can there be such great anger in heavenly hearts?
+> 'O socii—neque enim ignari sumus ante malorum— / O passi graviora, dabit deus his quoque finem. || "My friends, we are no strangers to trouble from before; you have suffered worse, and god will put an end to this too.
+> Vos et Scyllaeam rabiem penitusque sonantis / accestis scopulos, vos et Cyclopea saxa / experti: || You came near the raging Scylla and the cliffs that echo deep inside; you have known the rocks of the Cyclops.
+> revocate animos, maestumque timorem / mittite: forsan et haec olim meminisse iuvabit. || Call back your courage and let go of sad fear. Perhaps one day it will be a joy to remember even this.
+> Per varios casus, per tot discrimina rerum / tendimus in Latium; sedes ubi fata quietas / ostendunt; || Through all kinds of chances, through so many dangers, we are making for Latium, where the fates show us a quiet home.
+> illic fas regna resurgere Troiae. / Durate, et vosmet rebus servate secundis.' || There the kingdom of Troy may rise again. Hold out, and save yourselves for better days."
+> Talia voce refert, curisque ingentibus aeger / spem voltu simulat, premit altum corde dolorem. || That is what he says aloud. Sick with enormous cares, he puts on a look of hope and presses the pain deep down in his heart.
+q: Unde vir ille prīmum vēnit? | Trōiā | Rōmā / Ē Latiō / Ex Āfricā
+q: Cuius īra eum per maria iactāvit? | Iūnōnis | Mūsae / Rōmānōrum / Patris suī
+q: Quid Aenēās comitēs mittere iubet? | Timōrem | Arma / Nāvēs / Spem
+q: Quō Trōiānī tendunt? | In Latium | In Graeciam / Ad Scyllam / Trōiam
+q: Quid Aenēās corde premit? | Dolōrem | Gaudium / Spem / Rīsum
+talk: You are the leader of a crew, or of a team, after a disaster. Give a short speech to the tutor, who has lost all hope: what you have already been through together, where you are heading, and why one day you will be glad to remember this.

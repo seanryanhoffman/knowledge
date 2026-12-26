@@ -1,0 +1,62 @@
+name: Sounds and first words
+goal: Read any Spanish word aloud, greet people and say your name
+words: hola, adiós, gracias, favor, perdón, señor, señora, sí, no, y, yo, tú, usted, bien, mal, muy, más, cómo, qué, mucho, gusto, nombre, llamar, español, inglés, día, bueno, hasta, luego, pronto, otro, vez, despacio, entender, repetir, también, claro, amigo, queso, guitarra, perro, zapato, pan, agua, hotel, hospital, chocolate, mapa
+- Five vowels, five sounds | Each Spanish vowel has one sound, and it is short and clean. An English "o" slides toward "oo" at the end; the *o* of *no* does not move. Even an unstressed vowel keeps its full sound: *chocolate* has four syllables, cho-co-la-te, and the last one is a clear "teh".
+t: vowel | like | example
+t: a | the a in "father" | mapa
+t: e | the e in "met" | queso
+t: i | the ee in "see" | sí
+t: o | the o in "more" | hola
+t: u | the oo in "food" | mucho
+- Letters that surprise English speakers | Most consonants are close to English. Learn these few and you can read any word aloud, because Spanish is spelled almost exactly as it sounds. In Latin America *c* before *e* or *i*, *z* and *s* all sound like the s in "sun".
+t: letters | sound | example
+t: h | silent | hola, hotel
+t: j, and g before e or i | a strong h | hijo, gente
+t: ll | the y in "yes" | llamar
+t: ñ | the ny in "canyon" | español
+t: qu | k (the u is silent) | queso
+t: gu before e or i | the g in "go" (the u is silent) | guitarra
+t: v | the same sound as b | vez
+t: r between vowels | the tt in American "better" | pero
+t: rr, and r at the start | rolled with the tongue tip | perro, radio
+- Which syllable is strong | If a word ends in a vowel, *n* or *s*, the next-to-last syllable is strong: *amigo*, *zapato*, *gracias*. If it ends in any other consonant, the last one is: *español*, *hotel*, *usted*. A written accent means that the word breaks this rule, and it shows you the strong syllable: *café*, *perdón*, *teléfono*. So the accent is part of the spelling, not decoration.
+- Upside-down marks | A question starts with *¿* and an exclamation with *¡*, so you know the tone before you begin to read. They stand where the question itself starts, even in the middle of a line: *Hola, ¿cómo estás?* (Hi, how are you?)
+- Greetings | *Hola* works at any hour. *Buenos días* is for the morning, *buenas tardes* for the afternoon and *buenas noches* for the evening and night. Unlike "good night", *buenas noches* is also how you greet someone after dark. To leave, say *adiós*, *hasta luego* (see you later) or *hasta mañana* (see you tomorrow).
+- Two words for "you" | Use *tú* with friends, family and children, and *usted* with strangers, older people and at work. The verb changes with them, so you will see pairs: *¿Cómo estás?* to a friend, *¿Cómo está usted?* to a stranger. A good answer to both is *Bien, gracias. ¿Y tú?* or *¿Y usted?*
+- Saying your name | *Me llamo Ana* means "My name is Ana"; word by word it is "I call myself Ana". So don't add "is": *me llamo es Ana* is a common mistake. Ask *¿Cómo te llamas?* to a friend and *¿Cómo se llama usted?* to a stranger. Then say *Mucho gusto* (Nice to meet you).
+- Phrases that keep a conversation alive | *No entiendo* means "I don't understand", and *Más despacio, por favor* means "More slowly, please". *Otra vez* is "again". Ask for a word with *¿Cómo se dice* and the English word, then *en español?* Use *perdón* for "sorry" and "excuse me", and *muchas gracias* for "thank you very much".
+d: Buenos ___. (good morning) | días | -
+d: Buenas ___, señor. (good afternoon) | tardes | -
+d: Hasta ___. (see you tomorrow) | mañana | -
+d: Me ___ Ana. (my name is) | llamo | no word for "is"
+d: ¿Cómo te ___? (what's your name, to a friend) | llamas | -
+d: ¿Cómo ___ llama usted? (what's your name, to a stranger) | se | te for tú, se for usted
+d: Bien, gracias. ¿Y ___? (you, to an older stranger) | usted | -
+d: Más ___, por favor. (slowly) | despacio / lento | -
+d: ¿Cómo se ___ "cheese" en español? (say) | dice | -
+d: telephone (mind the accent) | teléfono | the third syllable from the end is strong, so it needs an accent
+d: Hi, my name is Ana. | Hola, me llamo Ana / Hola, mi nombre es Ana / Hola, yo me llamo Ana | -
+d: How are you? (to a friend) | ¿Cómo estás? / ¿Cómo estás tú? / ¿Qué tal? | -
+d: Nice to meet you. | Mucho gusto / Encantado / Encantada | -
+d: Good night, ma'am. | Buenas noches, señora | -
+d: I don't understand. | No entiendo / Yo no entiendo | no word for "do"
+d: Thank you very much. | Muchas gracias | -
+d: Again, please. | Otra vez, por favor / Por favor, otra vez | -
+ok: cheese
+read: Dos nombres
+> Señora: Buenas noches. || Lady: Good evening.
+> Daniel: Buenas noches, señora. || Daniel: Good evening, ma'am.
+> Señora: Bienvenido al hotel. ¿Cómo se llama usted? || Lady: Welcome to the hotel. What is your name?
+> Daniel: Me llamo Daniel Flores. || Daniel: My name is Daniel Flores.
+> Señora: Perdón, no entiendo. Más despacio, por favor. || Lady: Sorry, I don't understand. More slowly, please.
+> Daniel: Daniel. Daniel Flores. || Daniel: Daniel. Daniel Flores.
+> Señora: ¡No! Mi hijo también se llama Daniel Flores. || Lady: No! My son's name is Daniel Flores too.
+> Niño: ¡Hola! Me llamo Daniel. ¿Y tú? || Boy: Hi! My name is Daniel. And yours?
+> Daniel: Yo también. ¡Mucho gusto, Daniel! || Daniel: Mine too. Nice to meet you, Daniel!
+> Niño: ¿Cómo estás? || Boy: How are you?
+> Daniel: Muy bien, gracias. Hasta mañana, señora. ¡Hasta mañana, Daniel! || Daniel: Very well, thank you. See you tomorrow, ma'am. See you tomorrow, Daniel!
+q: What time of day is it? | Evening | Early morning / Noon / Afternoon
+q: Why does the lady ask Daniel to repeat his name? | She thinks she heard it wrong | She doesn't like it / She is on the phone / She wants to write to him
+q: What is the surprise? | Her son has the same name | The hotel is full / Daniel is her brother / The boy speaks English
+q: How does Daniel talk to the lady? | Formally, as usted | As tú, like a friend / He doesn't talk to her / In English
+talk: You arrive at a small hotel in Mexico at night. Greet the person at the desk, say your name, ask theirs, and ask them to speak more slowly when you don't understand.

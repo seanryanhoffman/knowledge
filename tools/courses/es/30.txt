@@ -1,0 +1,60 @@
+name: Telling a story
+goal: Tell a longer story in the right order, with what had happened before
+words: fotógrafo, negativo, embajador, heredar, herencia, cartón, huir, ejército, soldado, hallar, embargo, resultar, finalmente, exposición, pareja, pintor, laboratorio, judío, diplomático, salvar, director, ayudante, detener
+ok: Robert, Gerda, Seymour, Csiki, Weisz, Leonora, Carrington
+- The past before the past | When you are already in the past and step back further, use *había* + participle: *Cuando llegué, el tren ya había salido* (When I arrived, the train had already left). It works exactly like English "had left". Only *haber* changes, and the participle stays in *-o*.
+t: person | haber | + participle
+t: yo | había | salido
+t: tú | habías | visto
+t: él, ella, usted | había | dicho
+t: nosotros, nosotras | habíamos | vuelto
+t: ustedes, ellos, ellas | habían | hecho
+- *Ya*, *todavía no*, *nunca* | These three often come with it: *Ya habíamos comido* (We had already eaten), *Todavía no había llegado nadie* (Nobody had arrived yet), *Nunca había visto el mar* (I had never seen the sea). As before, nothing goes between *haber* and the participle, and pronouns go in front: *Se habían ido* (They had left).
+- Four layers | A good story moves between four tenses. Ask what each sentence does.
+t: job | tense | example
+t: the next event | preterite | Abrí la puerta.
+t: the scene, a habit | imperfect | Era de noche y hacía frío.
+t: caught in the act | estaba + gerund | Alguien estaba cantando.
+t: what came before | había + participle | Yo había apagado la radio.
+- Order in time | *Primero* (first), *luego* and *después* (then, afterwards), *mientras tanto* (meanwhile), *al día siguiente* (the next day). *Entonces* is "at that point" or "so". *Por fin* means "at last", with relief, after a wait. *Al final* means "in the end", and only reports how it turned out.
+- Reasons | At the start of a sentence "since" or "because" is *como*: *Como no tenía dinero, volví a pie* (Since I had no money, I walked back). In the middle it is *porque*. For results use *así que* (so) and *por eso* (that's why).
+- Turns | *De repente* and *de pronto* (suddenly) bring a surprise, *sin embargo* (however) turns the thought around, and *resulta que* (it turns out that) brings news in conversation.
+- *Al* + infinitive | *Al abrir la puerta, vi una sombra* means "On opening the door" or "When I opened the door". It is a short and elegant way to link two events.
+- The present in stories | In lively talk Spanish speakers switch to the present, just as in English: *Entonces entra un señor y me dice...* (So this man walks in and says to me...). Do not jump back and forth within one sentence.
+d: Cuando llegamos al cine, la película ya ___. (empezar) | había empezado | before we arrived
+d: Antes de ese viaje, yo nunca ___ el mar. (ver) | había visto | -
+d: Ayer le devolví el libro que me ___ el año pasado. (prestar) | había prestado | -
+d: Nosotros todavía no ___ cuando sonó el teléfono. (cenar) | habíamos cenado | -
+d: Cuando volví a casa, los niños ya se ___. (ir) | habían ido | se before haber
+d: ___ no tenía dinero, volví a pie. (since) | Como | at the start: como
+d: Había mucha nieve, ___ que cerraron la escuela. (so) | así | -
+d: ___ abrir la puerta, vi una sombra. (when I opened) | Al | al + infinitive
+d: ___ las doce y la calle estaba vacía. (ser) | Eran | the scene
+d: Todos dormían y, de pronto, alguien ___. (gritar) | gritó | the next event
+d: I had already eaten. | Ya había comido / Yo ya había comido / Había comido ya | -
+d: Ana had left her keys at home. (dejar) | Ana había dejado sus llaves en casa / Ana había dejado las llaves en casa / Ana había dejado sus llaves en la casa / Ana había dejado las llaves en la casa | -
+d: When I arrived, everyone had left. (irse, todos) | Cuando llegué, todos se habían ido / Todos se habían ido cuando llegué / Cuando yo llegué, todos se habían ido / Al llegar, todos se habían ido | -
+d: We were walking when it started to rain. (estar + -ndo; empezar) | Estábamos caminando cuando empezó a llover / Nosotros estábamos caminando cuando empezó a llover / Cuando empezó a llover, estábamos caminando | scene, then event
+d: That's why I didn't call you. (tú) | Por eso no te llamé / Por eso yo no te llamé | -
+d: In the end, nobody came. | Al final, nadie vino / Al final no vino nadie / Al final, no vino nadie | two ways to say nobody
+f: participles : volver, ver, decir, hacer, poner, escribir, abrir, romper
+read: La maleta mexicana
+> En 1939, el fotógrafo Robert Capa tuvo que huir de París. Europa ya estaba en guerra y él era judío. || In 1939, the photographer Robert Capa had to flee Paris. Europe was already at war and he was Jewish.
+> En su laboratorio se quedaron miles de negativos de la guerra civil española. || Thousands of negatives from the Spanish Civil War stayed behind in his laboratory.
+> Los habían hecho él, su pareja, Gerda Taro, y su amigo David Seymour. Taro había muerto en España en 1937. || They had been made by him, his partner, Gerda Taro, and his friend David Seymour. Taro had died in Spain in 1937.
+> Su ayudante, Csiki Weisz, puso los negativos en una bolsa y salió en bicicleta hacia el sur. || His assistant, Csiki Weisz, put the negatives in a bag and set off by bicycle toward the south.
+> Quería mandarlos a México. En el camino se los entregó a un hombre y, poco después, lo detuvieron. || He wanted to send them to Mexico. On the way he handed them over to a man and, soon after, he was arrested.
+> Desde entonces nadie volvió a verlos. Capa murió en 1954 y siempre había pensado que estaban perdidos. || From then on nobody saw them again. Capa died in 1954, and he had always thought that they were lost.
+> Sin embargo, los negativos habían cruzado el océano. Un general mexicano, que había sido diplomático en Francia, los tenía en su casa. || However, the negatives had crossed the ocean. A Mexican general, who had been a diplomat in France, had them in his house.
+> No sabemos si él entendía lo que guardaba. Cuando murió, las cajas cambiaron de manos. || We don't know whether he understood what he was keeping. When he died, the boxes changed hands.
+> En los años noventa, un director de cine las heredó de una tía. Al abrirlas, vio soldados, calles rotas, gente que huía. || In the nineties, a film director inherited them from an aunt. When he opened them, he saw soldiers, broken streets, people fleeing.
+> Había unos cuatro mil quinientos negativos, y estaban casi perfectos. || There were some four thousand five hundred negatives, and they were almost perfect.
+> Finalmente, en diciembre de 2007, las tres cajas llegaron a un museo de Nueva York. || Finally, in December 2007, the three boxes arrived at a museum in New York.
+> ¿Y Csiki Weisz? Resulta que también había logrado huir. Se casó con la pintora Leonora Carrington y vivió más de sesenta años en la Ciudad de México. || And Csiki Weisz? It turns out that he had managed to flee too. He married the painter Leonora Carrington and lived for more than sixty years in Mexico City.
+> Las fotos que había salvado estaban en su misma ciudad. Murió a principios de 2007, el mismo año en que las cajas llegaron al museo. || The photos he had saved were in his very own city. He died early in 2007, the same year the boxes reached the museum.
+q: ¿Qué había en la bolsa de Weisz? | Negativos de la guerra civil española | Dinero para el viaje / Cartas de Gerda Taro / Pinturas de Leonora Carrington
+q: ¿Qué pensó siempre Capa? | Que los negativos estaban perdidos | Que los tenía el ejército español / Que Weisz los había vendido / Que estaban en Nueva York
+q: ¿Quién los había guardado en México? | Un general que había sido diplomático | Un fotógrafo francés / Un museo / La familia de Capa
+q: ¿Cuándo llegaron al museo? | En diciembre de 2007 | En 1939 / En 1954 / En los años noventa
+q: ¿Qué es lo más triste de la historia de Weisz? | Vivió en la misma ciudad que las fotos sin saberlo | Nunca salió de Francia / Rompió los negativos sin querer / Olvidó el nombre de Capa
+talk: Tell a friend the story of something you lost and found again, or never found. Say what had happened before, where you were, what you were doing, what happened then and how it ended.

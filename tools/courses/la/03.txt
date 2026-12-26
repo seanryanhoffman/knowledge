@@ -1,0 +1,61 @@
+name: Masters, boys and temples
+goal: Use the second declension, say "I am, you are, they are", and make adjectives agree
+words: sum, seruus, dominus, filius, filia, puer, uir, ager, liber, amicus, equus, agnus, hortus, murus, oppidum, templum, donum, bellum, uerbum, paruus, multus, nouus, antiquus, altus, laetus, miser, uerus, stultus, meus, tuus, habeo, curo
+- Nouns in *-us* | The second great family of nouns, the second declension, has mostly masculine nouns in *-us*: *servus* (slave), *dominus* (master), *amīcus* (friend). The object ends in *-um*, and in the plural in *-ōs*. Subject plural is *-ī*: *servī dominum vident* (the slaves see the master), *dominus servōs videt* (the master sees the slaves).
+- *Puer*, *vir*, *ager* | A few nouns have lost the *-us* in the nominative: *puer* (boy), *vir* (man), *ager* (field), *liber* (book). The other endings are the same. Some keep their *e* (*puer*, *puerum*), others drop it (*ager*, *agrum*; *liber*, *librum*), so learn the second form together with the first.
+t: case | slave | boy | field
+t: nominative singular | servus | puer | ager
+t: accusative singular | servum | puerum | agrum
+t: nominative plural | servī | puerī | agrī
+t: accusative plural | servōs | puerōs | agrōs
+- Neuter nouns in *-um* | *Templum* (temple), *dōnum* (gift) and *verbum* (word) are neuter, neither masculine nor feminine. One rule holds for every neuter in Latin: nominative and accusative are the same, and in the plural both end in *-a*. So *dōna* is not a feminine singular but "gifts". Only the verb and the sense show whether it is subject or object.
+t: case | singular | plural
+t: nominative | templum | templa
+t: accusative | templum | templa
+- To be | *Sum* is irregular, as "to be" is in most languages. These six forms are the commonest in Latin, so learn them by heart. What follows them describes the subject and stays nominative: *Mārcus est dominus* (Marcus is a master).
+t: person | form | meaning
+t: I | sum | I am
+t: you, one | es | you are
+t: he, she, it | est | is
+t: we | sumus | we are
+t: you, several | estis | you are
+t: they | sunt | are
+- Adjectives agree | An adjective takes the gender, the number and the case of its noun. The dictionary gives three nominatives, *bonus, bona, bonum*: masculine like *servus*, feminine like *puella*, neuter like *templum*. So: *servus bonus*, *puella bona*, *templum bonum*, and as objects *servum bonum*, *puellam bonam*. *Miser* (unhappy) is *miser, misera, miserum*.
+- Agree does not mean rhyme | *Nauta* is a man, so a good sailor is *nauta bonus*, and a happy boy is *puer laetus*. Match the gender, not the letters. When men and women are described together, the masculine wins: *Iūlia et Mārcus laetī sunt* (Julia and Marcus are happy).
+- My and your | *Meus, mea, meum* (my) and *tuus, tua, tuum* (your, of one person) are ordinary adjectives. They agree with the thing owned, not with the owner: Marcus and Julia both say *fīlius meus* (my son) and *fīlia mea* (my daughter). Adjectives often follow their noun, but those of size and number, such as *magnus* and *multus*, often come first.
+d: Dominus ___ vocat. (servus) | servum | object: -um
+d: ___ equum spectat. (puer) | Puer | subject
+d: Puella ___ spectat. (equus, plural) | equōs | plural object: -ōs
+d: Agricola ___ amat. (ager) | agrum | ager drops its e
+d: ___ aquam portant. (servus, plural) | Servī | plural subject: -ī
+d: Fēmina ___ portat. (dōnum, plural) | dōna | neuter plural: -a
+d: Templa ___ sunt. (antīquus) | antīqua | neuter plural, like templa
+d: Nauta ___ est. (laetus) | laetus | nauta is masculine
+d: Iūlia est fīlia ___. (meus) | mea | agrees with fīlia
+d: Amīcī ___. (we are) | sumus | -
+d: Puer bonus ___. (you are, to one) | es | -
+d: Virī stultī ___. (you are, to several) | estis | -
+d: The boy has many books. | Puer multōs librōs habet / Puer librōs multōs habet | -
+d: The town is small. | Oppidum parvum est / Oppidum est parvum / Parvum est oppidum | neuter
+d: The master praises the good slaves. | Dominus servōs bonōs laudat / Dominus bonōs servōs laudat | noun and adjective both in the accusative
+d: I am happy. (a woman speaks) | Laeta sum / Sum laeta | feminine
+d: The walls are high. | Mūrī altī sunt / Mūrī sunt altī / Altī sunt mūrī | -
+d: Men love the horse. | Virī equum amant | -
+f: cases : seruus, puer, ager, templum, bonus
+f: present : sum
+read: Puer et lupus
+> Dominus est vir bonus. Agrum magnum, hortum novum et multōs equōs habet. || The master is a good man. He has a big field, a new garden and many horses.
+> Lūcius est puer parvus. Agnōs cūrat, sed miser est: amīcōs nōn habet. || Lucius is a small boy. He looks after the lambs, but he is unhappy: he has no friends.
+> "Lupus est! Lupus est!" puer vocat. || "It's a wolf! It's a wolf!" the boy calls.
+> Servī et virī agrum et mūrum altum spectant; lupum nōn vident. || The slaves and the men look at the field and the high wall; they do not see a wolf.
+> "Stultī estis!" vocat puer. "Ubi est lupus?" || "You're fools!" the boy calls. "Where is the wolf?"
+> Sed ecce, vērus lupus! Lupus agnōs spectat. || But look, a real wolf! The wolf is looking at the lambs.
+> "Dominus meus ubi est? Servī ubi sunt? Lupus est!" || "Where is my master? Where are the slaves? It's a wolf!"
+> "Verba tua nōn sunt vēra," vocant virī. || "Your words are not true," the men call.
+> Nunc lupus laetus est. Dominus agrum habet, sed agnōs nōn habet. || Now the wolf is happy. The master has a field, but he has no lambs.
+q: What does Lucius look after? | Lambs | Horses / Books / The garden
+q: What do the men see the first time? | The field and the wall | A wolf / A dead lamb / The master
+q: What does the boy call the men? | Fools | Friends / Slaves / Wolves
+q: Why does nobody help when the wolf really comes? | They don't believe the boy | They are afraid / They are asleep / They are in the town
+q: What does the master have left? | His field | His lambs / Nothing / One lamb
+talk: You show a Roman visitor your family's farm. Say what is big, small, new or old, what you have (fields, horses, books, slaves in the story), and who is happy or unhappy, and answer questions.

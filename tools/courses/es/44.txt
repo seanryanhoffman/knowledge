@@ -1,0 +1,63 @@
+name: Lo que, cuyo, quien: linking ideas with precision
+goal: Build long, clear sentences and talk about ideas, not only things
+words: terreno, trazar, teoría, conservar, hipótesis, investigador, dedicar, admirar, cuyo, arena, historiador, concepto, fenómeno, descubrimiento, origen, gigantesco, preciso, procedimiento
+- *Lo que*: the thing that | *Lo que* stands for an idea or an unnamed thing, where English says "what" or "the thing that": *Lo que dices es verdad* (What you say is true). *Qué* only asks. *No sé qué quieres* is an indirect question; *No es lo que quiero* is not a question at all. *Todo lo que* is "everything that": *Todo lo que tengo*. Never say *todo que*.
+- *Lo* + adjective | *Lo* turns an adjective into an idea: *lo importante* (the important thing), *lo mejor* (the best part), *lo mío* (my thing). The adjective stays masculine singular: *Lo más difícil es empezar*. The noun it might refer to does not exist, so *la cosa importante* sounds translated.
+- *Lo ... que*: how | *Lo* + adjective + *que* means "how", and this time the adjective does agree: *No sabes lo cansada que estoy* (You don't know how tired I am), *Me sorprendió lo altos que son*. It works with adverbs too: *Mira lo bien que canta*.
+- Which *que*? | *Que* covers most cases. After a preposition, Spanish normally wants the article: *la casa en la que vivo*, *el motivo por el que vine*. *El cual, la cual, los cuales, las cuales* say the same more formally and help when *que* might be unclear, above all after long prepositions: *una ventana a través de la cual se veía el mar*.
+t: after a preposition | example
+t: a thing | la mesa sobre la que escribo
+t: a person | la amiga con la que viajo / con quien viajo
+t: a place | el pueblo donde nací / en el que nací
+t: an idea | algo de lo que no hablamos
+- *Quien* | *Quien, quienes* is only for people. It comes after a preposition (*el hombre de quien te hablé*) or between commas (*Mi jefa, quien habla ruso, lo leyó*). After a plain noun with no comma you cannot use it: *la mujer que llamó*, not *la mujer quien llamó*. This is a mistake English speakers make every day. In proverbs *quien* alone is "whoever": *Quien busca, encuentra*.
+- *Cuyo*: whose | *Cuyo* agrees with the thing owned, not with the owner: *una autora cuyos libros me gustan* (an author whose books I like). No article follows it. It belongs to writing; when you speak, *que tiene unos libros que me gustan* is fine. In a question "whose" is *¿de quién?*: *¿De quién es esto?*
+- *Lo cual*: which, about the whole sentence | When "which" sums up everything you just said, use *lo cual* or *lo que* after a comma: *Llegó tarde, lo cual me molestó* (He arrived late, which annoyed me). *Que* alone won't do here.
+d: No entiendo lo ___ dices. (relative) | que | lo que: what, the thing that
+d: ___ mejor de la película es la música. (the ... thing) | Lo | lo + adjective
+d: Es una escritora ___ novelas he leído todas. (whose) | cuyas | agrees with novelas
+d: Conozco a un hombre ___ hija vive en Perú. (whose) | cuya | agrees with hija
+d: El amigo con ___ trabajo es de Quito. (whom; one word) | quien | people, after a preposition
+d: La silla en ___ que te sientas está rota. (article) | la | agrees with la silla
+d: No te imaginas lo ___ que son esas casas. (caro) | caras | here the adjective agrees
+d: No me llamó, lo ___ me preocupa. (which, formal) | cual | the whole sentence: lo cual
+d: ___ busca, encuentra. (whoever; proverb) | Quien | -
+d: What you say is true. (tú, verdad) | Lo que dices es verdad / Lo que dices es cierto / Lo que tú dices es verdad | not qué
+d: The important thing is to learn. (aprender) | Lo importante es aprender | -
+d: That's everything I know. (eso) | Eso es todo lo que sé / Eso es todo lo que yo sé | todo lo que
+d: The woman who called is my aunt. | La mujer que llamó es mi tía | que, not quien, with no comma
+d: You don't know how tired I am. (tú, a woman speaks) | No sabes lo cansada que estoy / Tú no sabes lo cansada que estoy | -
+d: He arrived late, which surprised me. (sorprender) | Llegó tarde, lo cual me sorprendió / Llegó tarde, lo que me sorprendió / Él llegó tarde, lo cual me sorprendió / Él llegó tarde, lo que me sorprendió | -
+d: It's something we don't talk about. (algo) | Es algo de lo que no hablamos / Es algo de lo cual no hablamos | the preposition comes first
+d: Whose is this book? | ¿De quién es este libro? | a question: not cuyo
+f: present : trazar, medir, proteger, conservar
+f: preterite : dedicar, medir, morir
+read: La mujer que barría el desierto
+> Lo más importante que María Reiche llevaba a la llanura de Nazca era una escoba. || The most important thing María Reiche took to the plain of Nazca was a broom.
+> Lo que quería limpiar no era una casa, sino el desierto. || What she wanted to clean was not a house but the desert.
+> Había nacido en Dresde, Alemania, en 1903. Estudió matemáticas, y en 1932 se fue al Perú, donde encontró trabajo como maestra de los hijos de un cónsul. || She had been born in Dresden, Germany, in 1903. She studied mathematics, and in 1932 she left for Peru, where she found work as a teacher for a consul's children.
+> Años después conoció a Paul Kosok, un historiador norteamericano a quien ayudó con sus traducciones. || Years later she met Paul Kosok, an American historian whom she helped with his translations.
+> Kosok le habló de unas líneas que cruzaban el desierto y cuyo sentido nadie conocía. || Kosok told her about some lines that crossed the desert and whose meaning no one knew.
+> Lo que ella vio allí le cambió la vida. || What she saw there changed her life.
+> Desde el suelo apenas se notaba nada: surcos claros entre piedras oscuras. || From the ground you could hardly notice anything: pale furrows among dark stones.
+> Pero al barrerlos, medirlos y dibujarlos en un papel, aparecían un mono, una araña, un colibrí de casi cien metros. || But when she swept them, measured them and drew them on paper, there appeared a monkey, a spider, a hummingbird almost a hundred meters long.
+> Trabajaba casi siempre sola y con lo poco que tenía: una escalera, una cinta de medir, papel. || She worked almost always alone and with the little she had: a ladder, a measuring tape, paper.
+> Los habitantes de la región, para quienes una extranjera que barría la arena solo podía estar loca, se acostumbraron poco a poco a verla. || The people of the region, for whom a foreign woman who swept the sand could only be crazy, got used to seeing her little by little.
+> Se cuenta que compró tantas escobas que hubo quien la tomó por bruja. || The story goes that she bought so many brooms that some people took her for a witch.
+> Vivía en una habitación sin agua ni luz, al borde del desierto, y se alimentaba de lo que hubiera. || She lived in a room without water or electricity, at the edge of the desert, and ate whatever there was.
+> Reiche creía que las líneas eran un calendario gigantesco, con el que los antiguos nazcas seguían el movimiento del sol y de las estrellas. || Reiche believed that the lines were a gigantic calendar, with which the ancient Nazca followed the movement of the sun and the stars.
+> Hoy la mayoría de los investigadores no comparte esa teoría, o al menos no por completo. || Today most researchers do not share that theory, or at least not completely.
+> Muchos piensan que las figuras tenían que ver con el agua, lo cual no sorprende en uno de los lugares más secos del mundo. || Many think that the figures had to do with water, which is not surprising in one of the driest places in the world.
+> Lo curioso es que eso importa menos de lo que parece. || The curious thing is that this matters less than it seems.
+> Lo que nadie discute es que, sin ella, buena parte de los dibujos se habría perdido. || What no one disputes is that, without her, a good part of the drawings would have been lost.
+> Se enfrentó a quienes querían regar la llanura para cultivarla, y con el dinero de sus libros pagó a los guardias que cuidaban las líneas. || She stood up to those who wanted to irrigate the plain to farm it, and with the money from her books she paid the guards who looked after the lines.
+> En 1994 la Unesco declaró el lugar patrimonio de la humanidad. || In 1994 Unesco declared the place a World Heritage site.
+> María Reiche ya casi no veía, pero no necesitaba ver: lo que había medido durante medio siglo se lo sabía de memoria. || María Reiche could hardly see by then, but she did not need to: what she had measured for half a century she knew by heart.
+> Murió en Lima en 1998. Está enterrada cerca de Nazca, no lejos de las líneas a las que dedicó la vida. || She died in Lima in 1998. She is buried near Nazca, not far from the lines to which she devoted her life.
+q: ¿Con qué limpiaba Reiche las líneas? | Con una escoba | Con agua / Con las manos / Con una máquina
+q: ¿Quién era Paul Kosok? | El historiador a quien ayudó con sus traducciones | El cónsul para quien trabajaba / Su marido / Un guardia del desierto
+q: ¿Qué creía Reiche que eran las líneas? | Un calendario | Unos caminos / Unos canales de agua / Un juego
+q: ¿Con qué relacionan hoy muchos investigadores las figuras? | Con el agua | Con la guerra / Con el oro / Con los animales domésticos
+q: ¿Qué es lo que nadie discute? | Que Reiche salvó buena parte de los dibujos | Que su teoría era correcta / Que estaba loca / Que las líneas son modernas
+talk: Describe a person you admire: what they did, what surprised you most, the people with whom they worked, and what matters most about their life. Use lo que, lo más, cuyo and quien.
+ok: Reiche, Nazca, nazcas, Dresde, Kosok, Paul, Quito, Unesco, Lima

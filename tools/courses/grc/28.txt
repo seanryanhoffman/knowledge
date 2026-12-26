@@ -1,0 +1,57 @@
+name: The optative: may it be, it might be
+goal: Wish, say politely what you would like, and tell what might have been so
+words: κῆπος, μεθύω, ξενίζω, ἅπτω, κλάδος, λάμπω, λιμός, λούω, καθαρός, πεινάω, διψάω, χρύσεος, εἴθε, ὁπότε, ἀπολαύω
+- The form for the merely thinkable | Beyond the subjunctive Greek has one more form, the optative. It is for wishes and for what is only imagined, and it replaces the subjunctive when a story is told in the past. Its mark is an *ι* in every ending: *λύοι, λύσαι, εἴη*. English has nothing like it and makes do with "may", "might" and "would".
+- The forms | The present and the second aorist have *-οι-*, the first aorist *-αι-*. In "you" and "he" the first aorist usually has the longer forms *-σειας* and *-σειε*.
+t: person | λύω, present | ἔλυσα, aorist | ἔλαβον, aorist | εἰμί
+t: I | λύοιμι | λύσαιμι | λάβοιμι | εἴην
+t: you, one | λύοις | λύσειας | λάβοις | εἴης
+t: he, she, it | λύοι | λύσειε(ν) | λάβοι | εἴη
+t: we | λύοιμεν | λύσαιμεν | λάβοιμεν | εἶμεν
+t: you, several | λύοιτε | λύσαιτε | λάβοιτε | εἶτε
+t: they | λύοιεν | λύσειαν | λάβοιεν | εἶεν
+- Middle, passive and contract verbs | The middle has *-οίμην, -οιο, -οιτο, -οίμεθα, -οισθε, -οιντο*: *βουλοίμην* (I would like), *γένοιτο* (may it happen). The first aorist middle has *-αίμην*: *λυσαίμην*. The aorist passive goes like *εἴην*: *λυθείην, λυθείης, λυθείη*. Contract verbs and *-μι* verbs too have *-ίην*: *ποιοίην, φιλοίην, διδοίην, δοίην*.
+- Wishes | Alone, the optative is a wish for the future: *νικήσειας!* (May you win!) Often *εἴθε* or *εἰ γάρ* stands in front, which is "if only". "Not" is *μή*: *μὴ γένοιτο!* (May it not happen!) A wish that can no longer come true takes no optative but a past tense: *εἴθε παρῆσθα* (if only you were here).
+- With *ἄν*: would, could, might | The optative with *ἄν* says what would or could happen: *τίς ἂν πιστεύσειεν;* (Who would believe it?) Here "not" is *οὐ*: *οὐκ ἂν δυναίμην* (I would not be able). It is also the polite way to state a wish or an opinion: *βουλοίμην ἂν πιεῖν* (I would like to drink). Without *ἄν* it is a wish, so this little word changes everything.
+- After a past verb | When the main verb is in a past tense, purposes and fears may have the optative in place of the subjunctive: *ἔρχεται ἵνα ἴδῃ* (he is coming to see), but *ἦλθεν ἵνα ἴδοι* (he came to see). *ἐφοβεῖτο μὴ ἀποθάνοι* is "he was afraid that he might die". The subjunctive is allowed too and sounds more lively.
+- What he asked, what he said | In the same way, reported statements and questions may have the optative after a past verb: *ἤρετο τί βουλοίμην* (he asked what I wanted), *εἶπεν ὅτι ὁ ἄγγελος ἥκοι* (he said that the messenger had come). The tense stays the one the speaker used.
+- Whenever, in the past | With *ὁπότε, ὅτε* and *εἴ ποτε* the optative tells what happened again and again: *ὁπότε πίνοι, ἐγέλα* (whenever he drank, he laughed). It is the past partner of *ὅταν* with the subjunctive, and there is no *ἄν*.
+d: Εἴθε ὁ φίλος μου ___! (ἔρχομαι, aorist) | ἔλθοι | a wish
+d: Εὐδαίμων ___, ὦ φίλε! (εἰμί, "may you be") | εἴης | -
+d: Ἡδέως ἂν τοῦτο ___. (μανθάνω, aorist, "I would gladly learn") | μάθοιμι | with ἄν: would
+d: Τίς ἂν ἐκείνῳ ___; (πιστεύω, aorist, "who would trust him?") | πιστεύσειεν / πιστεύσειε / πιστεύσαι | -
+d: Οὐκ ἂν ___ τοῦτο ποιῆσαι. (δύναμαι, "I would not be able") | δυναίμην | ἄν with οὐ
+d: Ἔφυγεν ἵνα μὴ ___. (ἀποθνῄσκω, aorist optative) | ἀποθάνοι | purpose after a past verb
+d: Ἐφοβεῖτο μὴ οἱ πολέμιοι ___. (ἔρχομαι, aorist optative) | ἔλθοιεν | -
+d: Ὁπότε οἶνον ___, ἐγέλα. (πίνω, present, "whenever he drank") | πίνοι | again and again
+d: Ὁ βασιλεὺς ἤρετο τίς ἐγὼ ___. (εἰμί, optative) | εἴην | a reported question
+d: Εἶπεν ὅτι ὁ ἄγγελος ___. (ἥκω, optative) | ἥκοι | -
+d: ___ γένοιτο τοῦτο! ("not") | Μὴ | not in a wish: μή
+d: May you win! (to one; νικάω, aorist) | Νικήσειας / Εἴθε νικήσειας / Νικήσαις / Εἰ γὰρ νικήσειας | -
+d: I would like to drink. (βούλομαι, πίνω, present) | Βουλοίμην ἂν πίνειν / Πίνειν ἂν βουλοίμην / Πίνειν βουλοίμην ἄν | polite: optative and ἄν
+d: Nobody would say this. (λέγω, aorist) | Οὐδεὶς ἂν τοῦτο εἴποι / Οὐδεὶς ἂν εἴποι τοῦτο / Τοῦτο οὐδεὶς ἂν εἴποι | -
+d: May I not be poor! (πένης) | Μὴ πένης εἴην / Μὴ εἴην πένης / Εἴθε μὴ πένης εἴην / Εἴθε μὴ εἴην πένης | -
+d: He came so that he might see the king. (ἵνα, ὁράω, aorist optative) | Ἦλθεν ἵνα τὸν βασιλέα ἴδοι / Ἦλθεν ἵνα ἴδοι τὸν βασιλέα | -
+f: present optative : λύω, λέγω, εἰμί
+f: aorist optative : λύω, γράφω
+f: middle present optative : λύω, βούλομαι
+read: Ὁ Μίδας καὶ ὁ χρυσός
+> Σιληνόν, τὸν τοῦ Διονύσου ἑταῖρον, μεθύοντα ἐν τῷ κήπῳ τοῦ Μίδου οἱ δοῦλοι ηὗρον. || Silenus, the companion of Dionysus, was found drunk in the garden of Midas by the slaves.
+> Ὁ δὲ Μίδας, βασιλεὺς ὤν, τὸν γέροντα δέκα ἡμέρας ἐξένισε καὶ τῷ θεῷ ἀπέδωκεν. || Midas, who was a king, entertained the old man for ten days and gave him back to the god.
+> Χαίρων οὖν ὁ Διόνυσος ἤρετο αὐτὸν τί βούλοιτο. || Dionysus was glad and asked him what he wanted.
+> "Εἴθε πάντα," ἔφη ὁ Μίδας, "ὧν ἂν ἅψωμαι, χρυσὸς γένοιτο!" "Γένοιτο," εἶπεν ὁ θεός. || "If only everything I touch would turn to gold!" said Midas. "So be it," said the god.
+> Κλάδου ἥψατο, καὶ ὁ κλάδος χρυσοῦς ἔλαμπεν· λίθου ἥψατο, καὶ ὁ λίθος χρυσὸς ἦν. || He touched a branch, and the branch shone golden; he touched a stone, and the stone was gold.
+> "Τίς ἂν εὐδαιμονέστερος εἴη ἐμοῦ;" ἔλεγεν. || "Who could be happier than I am?" he said.
+> Τῆς δὲ ἑσπέρας ἐπείνη καὶ ἐδίψη. Ἀλλ’ οὐδενὸς ἀπολαύειν ἐδύνατο· ὁπότε γὰρ ἄρτου ἅψαιτο, ὁ ἄρτος χρυσὸς ἐγίγνετο, καὶ ὁ οἶνος ἐν τῷ στόματι χρυσὸς ἦν. || In the evening he was hungry and thirsty. But he could not enjoy anything, for whenever he touched bread, the bread turned to gold, and the wine was gold in his mouth.
+> Ὁ οὖν Μίδας ἐφοβεῖτο μὴ λιμῷ ἀποθάνοι, πάντων ἀνθρώπων πλουσιώτατος ὤν. || So Midas was afraid that he might die of hunger, although he was the richest man in the world.
+> "Ὦ Διόνυσε, λῦσόν με τοῦ δώρου! Πένης εἴην, ἀλλὰ φάγοιμι!" || "Dionysus, free me from the gift! May I be poor, but let me eat!"
+> Ὁ δὲ θεὸς γελῶν ἐκέλευσεν αὐτὸν ἐν ποταμῷ λούσασθαι, ἵνα τοῦ χρυσοῦ καθαρὸς γένοιτο. || The god laughed and told him to wash in a river, so that he might be clean of the gold.
+> Οὕτως ὁ μὲν Μίδας ἐσώθη, ὁ δὲ ποταμὸς Πακτωλὸς ἐξ ἐκείνου χρυσὸν ἔφερεν. || So Midas was saved, and from then on the river Pactolus carried gold.
+> Ἄρτον δὲ ἐσθίων ὁ βασιλεὺς "Οὐδὲν ἂν ἥδιον" ἔφη "γένοιτο." || And while he was eating bread, the king said: "Nothing could be more delicious."
+q: Ποῦ ηὗρον οἱ δοῦλοι τὸν Σιληνόν; | Ἐν τῷ κήπῳ | Ἐν τῷ ποταμῷ / Ἐν τῇ ἀγορᾷ / Ἐν τῷ ἱερῷ
+q: Τί ἤρετο ὁ Διόνυσος; | Τί ὁ Μίδας βούλοιτο | Ποῦ ὁ χρυσὸς εἴη / Τίς ὁ γέρων εἴη / Πόθεν ὁ Μίδας ἥκοι
+q: Τί ἐγίγνετο ὁπότε ὁ Μίδας ἄρτου ἅψαιτο; | Ὁ ἄρτος χρυσὸς ἐγίγνετο | Ὁ ἄρτος λίθος ἐγίγνετο / Ὁ θεὸς ἐφαίνετο / Ὁ Μίδας ἤσθιεν
+q: Τί ἐφοβεῖτο ὁ Μίδας; | Μὴ λιμῷ ἀποθάνοι | Μὴ πένης γένοιτο / Μὴ ὁ Σιληνὸς φύγοι / Μὴ ὁ θεὸς οὐκ ἔλθοι
+q: Διὰ τί ἐλούσατο ἐν τῷ ποταμῷ; | Ἵνα τοῦ χρυσοῦ καθαρὸς γένοιτο | Ἵνα χρυσὸν εὕροι / Ἵνα πίνοι / Ἵνα τὸν Σιληνὸν σώσειεν
+ok: μεθύοντα
+talk: A god offers you one wish. Say politely what you would like, wish good things for your friends, and tell what the god asked and what you were afraid of; the tutor is the god and finds a danger in every wish.

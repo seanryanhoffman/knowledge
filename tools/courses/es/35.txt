@@ -1,0 +1,63 @@
+name: Just did, still doing, about to do
+goal: Use verb pairs to say that something just happened, happens again, goes on, stops or is about to start
+words: soler, intentar, reparar, abandonar, retomar, hábito, esfuerzo, herramienta, pieza, demorar, suspender, amanecer, mejorar, ajustar, sábana, ocasión, constante, mecanismo, concluir, golpear
+- Two verbs, one idea | Where English uses a small adverb (just, again, still, usually), Spanish often uses a second verb. The first verb is conjugated and carries the person and the tense. The second one stays in the infinitive or the gerund. Learn each pair with its little word, because *acabar de*, *acabar por* and plain *acabar* are three different things.
+t: pair | meaning | example
+t: acabar de + infinitive | to have just done | Acabo de comer.
+t: volver a + infinitive | to do again | Volvió a llamar.
+t: dejar de + infinitive | to stop doing | Dejé de fumar.
+t: ponerse a + infinitive | to start doing (suddenly) | Se puso a llorar.
+t: seguir + gerund | to keep doing, still do | Sigue lloviendo.
+t: soler + infinitive | to usually do | Suelo cenar tarde.
+t: estar a punto de + infinitive | to be about to do | Estoy a punto de salir.
+- *Acabar de*: just | *Acabo de llegar* is "I have just arrived", with the present tense, although English looks to the past. Move it back and you need the imperfect: *Acababa de llegar cuando sonó el teléfono* (I had just arrived when the phone rang). The preterite *acabé de leerlo* means something else: "I finished reading it".
+- *Volver a*: again | You can say *otra vez* or *de nuevo*, but natives reach for *volver a* all the time: *No vuelvas a decir eso* (Don't say that again). It has nothing to do with going back anywhere. *Volví a verla* is "I saw her again".
+- *Dejar de*: to stop | *Dejar* alone is "to leave" or "to let"; *dejar de* + infinitive is "to stop doing". English speakers say *parar* too often: *paré de fumar* is understood, but *dejé de fumar* is the normal phrase. In the negative it has a second life: *No dejes de visitar Puebla* means "Be sure to visit Puebla".
+- *Seguir* + gerund: still, keep on | *Seguir* and *continuar* take the gerund, never the infinitive: *Sigo trabajando aquí* (I still work here). For something that goes on not happening, use *sin* + infinitive: *Sigue sin contestar* (He still hasn't answered). The same works with *llevar*: *Llevo dos días sin dormir* (I haven't slept for two days).
+- Three ways to begin | *Empezar a* and *comenzar a* are neutral. *Ponerse a* means you get down to it, often without warning: *Se puso a gritar*. *Echarse a* goes only with a few outbursts, mostly *reír*, *llorar*, *correr* and *volar*: *Se echó a reír* (He burst out laughing).
+- *Ir*, *andar* and *acabar* + gerund | *Ir* + gerund is slow progress, step by step: *Voy entendiendo* (I'm starting to get it). *Andar* + gerund is going around doing something, often with a hint of criticism: *Anda diciendo mentiras* (He goes around telling lies). *Acabar* or *terminar* + gerund is where things end up: *Acabamos vendiendo la casa* (We ended up selling the house). *Acabar por* + infinitive says the same: *Acabamos por vender la casa*.
+- Where the pronouns go | Pronouns go before the first verb or on the end of the second, never between the two: *La volví a ver* or *Volví a verla*, *Lo sigo buscando* or *Sigo buscándolo*. With *ponerse a* and *echarse a* the reflexive belongs to the first verb and stays with it: *Me puse a leerlo*.
+d: Acabo ___ hablar con ella. (little word) | de | acabar de
+d: Mi hermano volvió ___ perder las llaves. (little word) | a | volver a
+d: Después del accidente dejó ___ manejar. (little word) | de | dejar de
+d: ¿Todavía sigues ___ en el banco? (trabajar) | trabajando | seguir + gerund
+d: De repente el bebé se puso a ___. (llorar) | llorar | ponerse a + infinitive
+d: Yo ___ desayunar a las siete. (soler, present) | suelo | soler: o > ue
+d: Nosotros ___ de cenar cuando llegaron. (acabar, had just) | acabábamos | "had just": imperfect
+d: Poco a poco los niños van ___. (aprender) | aprendiendo | ir + gerund: step by step
+d: Discutieron toda la noche y acabaron ___ un taxi. (pedir, ended up) | pidiendo | acabar + gerund
+d: The train has just left. (salir) | El tren acaba de salir / Acaba de salir el tren | present of acabar
+d: I stopped smoking. (dejar) | Dejé de fumar / Yo dejé de fumar | -
+d: It is still raining. (seguir) | Sigue lloviendo | no "it"
+d: Don't do that again. (to a friend, volver, eso) | No vuelvas a hacer eso / No vuelvas a hacerlo | negative command: subjunctive
+d: She burst out laughing. (echarse) | Se echó a reír / Ella se echó a reír | -
+d: We were about to leave. (salir) | Estábamos a punto de salir / Nosotros estábamos a punto de salir | -
+d: He still hasn't answered. (seguir, contestar) | Sigue sin contestar / Él sigue sin contestar | sin + infinitive
+d: I saw her again yesterday. (volver) | Ayer la volví a ver / Ayer volví a verla / La volví a ver ayer / Volví a verla ayer | -
+f: preterite : dejar, volver, poner, seguir
+f: participles : reír, pedir, leer, dormir
+read: El reloj de la torre
+> Don Anselmo acababa de cumplir setenta años cuando la alcaldesa llamó a su puerta. || Don Anselmo had just turned seventy when the mayor knocked at his door.
+> El reloj de la torre llevaba once años sin funcionar, y él era el único relojero que quedaba en el pueblo. || The tower clock hadn't worked for eleven years, and he was the only clockmaker left in the town.
+> —Dejé de arreglar relojes hace mucho —dijo Anselmo—. Mis manos ya no son las de antes. || "I stopped fixing clocks long ago," said Anselmo. "My hands are not what they used to be."
+> Pero aquella noche no pudo dormir. Seguía pensando en la torre, y al amanecer se puso a buscar sus herramientas. || But that night he couldn't sleep. He kept thinking about the tower, and at dawn he started looking for his tools.
+> Desde entonces subió todas las mañanas los ciento doce escalones. Iba limpiando las piezas una por una y las dejaba en orden sobre una sábana. || From then on he climbed the hundred and twelve steps every morning. Little by little he cleaned the pieces, one by one, and laid them in order on a sheet.
+> Los niños solían sentarse abajo para escuchar los golpes del martillo. || The children used to sit below to listen to the blows of the hammer.
+> —¿Ya? —gritaban. || "Is it ready?" they would shout.
+> —¡Sigue sin funcionar! —contestaba él desde arriba. || "It still doesn't work!" he would answer from above.
+> Un par de veces estuvo a punto de abandonar. Una pieza se rompió, la hizo de nuevo y volvió a romperse. || A couple of times he was about to give up. A piece broke, he made it again, and it broke again.
+> Por fin, un domingo al mediodía, la campana volvió a sonar. || At last, one Sunday at noon, the bell rang again.
+> La gente de la plaza dejó de hablar y se puso a contar: diez, once, doce... y trece. || The people in the square stopped talking and began to count: ten, eleven, twelve... and thirteen.
+> Hubo un silencio largo. Después alguien se echó a reír, y acabó riéndose la plaza entera. || There was a long silence. Then someone burst out laughing, and the whole square ended up laughing.
+> La alcaldesa ya subía por la escalera para hablar con Anselmo, pero una anciana la detuvo. || The mayor was already going up the stairs to talk to Anselmo, but an old woman stopped her.
+> —Déjelo así —le dijo—. Llevábamos once años sin tener ni una sola hora. Ahora nos sobra una. || "Leave it like that," she told her. "For eleven years we didn't have a single hour. Now we have one to spare."
+> Desde aquel día el reloj sigue dando trece campanadas al mediodía, y la gente ha terminado por acostumbrarse. || Since that day the clock has kept striking thirteen at noon, and people have ended up getting used to it.
+> Cuando alguien llega tarde a comer, suele decir que acaban de dar las trece. || When someone arrives late for lunch, they usually say that it has just struck thirteen.
+> Don Anselmo podría corregirlo en cinco minutos. Cada vez que se lo piden, promete hacerlo, y cada vez vuelve a olvidarlo. || Don Anselmo could fix it in five minutes. Every time they ask him, he promises to do it, and every time he forgets again.
+q: ¿Cuánto tiempo llevaba el reloj sin funcionar? | Once años | Setenta años / Doce meses / Tres años
+q: ¿Qué hizo Anselmo al amanecer? | Buscó sus herramientas | Llamó a la alcaldesa / Subió a tocar la campana / Se fue del pueblo
+q: ¿Por qué se rio la gente? | Porque el reloj dio trece campanadas | Porque Anselmo se cayó / Porque la campana no sonó / Porque los niños contaron mal
+q: ¿Qué quería la anciana? | Que dejaran el reloj como estaba | Que lo repararan otra vez / Que Anselmo bajara / Que tocaran más bajo
+q: ¿Qué sabemos de Anselmo al final? | Que podría corregir el reloj, pero no lo hace | Que ya no sabe arreglarlo / Que se niega a subir / Que nadie le pide nada
+talk: An old friend calls after five years. Tell each other what you have just done, what you have stopped doing, what you still do and what you have started again.
+ok: Anselmo

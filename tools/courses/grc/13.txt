@@ -1,0 +1,72 @@
+name: Looking for a human being
+goal: Use verbs in -άω, -έω and -όω, whose vowels melt together
+words: τιμάω, ποιέω, δηλόω, φιλέω, μισέω, ζητέω, ὁράω, ἐρωτάω, νικάω, οἰκέω, ἀδικέω, αἰτέω, γελάω, σιωπάω, βοάω, δοκέω, φοβέω, ζάω, πωλέω, χράομαι, ἡγέομαι, βοηθέω, λύχνος, σκιά
+- Two vowels become one | Many verbs have a stem in *-α*, *-ε* or *-ο*. In Attic this vowel melts with the vowel of the ending, and the result is long. The dictionary still lists the unmelted form: look for *ζητῶ* (I seek) under *ζητέω*. So you learn two forms: the one you look up and the one you say.
+t: melting | result | example
+t: α + e-sounds | long α | τιμάετε becomes τιμᾶτε
+t: α + o-sounds | ω | τιμάομεν becomes τιμῶμεν
+t: ε + ε | ει | ποιέετε becomes ποιεῖτε
+t: ε + ο | ου | ποιέομεν becomes ποιοῦμεν
+t: ο + ε, ο, ου | ου | δηλόετε becomes δηλοῦτε
+t: ο + ει, ῃ | οι | δηλόει becomes δηλοῖ
+- The present | The accent gives them away: a circumflex on the ending. *Ποιέω* is by far the largest group.
+t: person | τιμάω, honor | ποιέω, do, make | δηλόω, show
+t: I | τιμῶ | ποιῶ | δηλῶ
+t: you, one | τιμᾷς | ποιεῖς | δηλοῖς
+t: he, she, it | τιμᾷ | ποιεῖ | δηλοῖ
+t: we | τιμῶμεν | ποιοῦμεν | δηλοῦμεν
+t: you, several | τιμᾶτε | ποιεῖτε | δηλοῦτε
+t: they | τιμῶσι(ν) | ποιοῦσι(ν) | δηλοῦσι(ν)
+- The imperfect | It melts in the same way. The third person singular never takes the extra *ν* here: *ἐποίει*, not with a *ν*.
+t: person | honor | do, make | show
+t: I | ἐτίμων | ἐποίουν | ἐδήλουν
+t: you, one | ἐτίμας | ἐποίεις | ἐδήλους
+t: he, she, it | ἐτίμα | ἐποίει | ἐδήλου
+t: we | ἐτιμῶμεν | ἐποιοῦμεν | ἐδηλοῦμεν
+t: you, several | ἐτιμᾶτε | ἐποιεῖτε | ἐδηλοῦτε
+t: they | ἐτίμων | ἐποίουν | ἐδήλουν
+- Infinitive and commands | Infinitives: *τιμᾶν* (without a small iota), *ποιεῖν*, *δηλοῦν*. Commands to one person: *τίμα*, *ποίει*, *δήλου*; to several: *τιμᾶτε*, *ποιεῖτε*, *δηλοῦτε*. Note the accent: *ποίει* is "do it!", *ποιεῖ* is "he does it".
+- The middle | *Φοβέομαι* (I am afraid of) and *ἡγέομαι* (I lead; I consider) melt like *ποιέω*, and *θεάομαι* (I watch) like *τιμάω*. *Φοβοῦμαι* takes a plain object: *φοβοῦμαι τὸν λέοντα* (I'm afraid of the lion). *Δοκεῖ μοι* is "it seems to me", so "I think" or "I decide".
+t: person | φοβέομαι | θεάομαι
+t: I | φοβοῦμαι | θεῶμαι
+t: you, one | φοβῇ, φοβεῖ | θεᾷ
+t: he, she, it | φοβεῖται | θεᾶται
+t: we | φοβούμεθα | θεώμεθα
+t: you, several | φοβεῖσθε | θεᾶσθε
+t: they | φοβοῦνται | θεῶνται
+- Three exceptions | *Ζάω* (I live) and *χράομαι* (I use, with the dative) have *η* where others have *α*: *ζῶ, ζῇς, ζῇ, ζῆν* and *χρῶμαι, χρῇ, χρῆται*. Short verbs in *-έω*, such as *πλέω* (I sail), melt only when the result is ει: *πλεῖ*, but *πλέομεν*. That is also why *δεῖ* looks as it does. *Ὁράω* (I see) has the imperfect *ἑώρων*.
+d: τί ___, ὦ παῖ; (ποιέω) | ποιεῖς | ε + ει
+d: ἡμεῖς τοὺς θεοὺς ___. (τιμάω) | τιμῶμεν | α + ο = ω
+d: οἱ φιλόσοφοι τὴν ἀλήθειαν ___. (ζητέω) | ζητοῦσιν / ζητοῦσι | -
+d: ἡ μήτηρ τοὺς παῖδας ___. (φιλέω) | φιλεῖ | -
+d: τὸ ἔργον τὸν ἄνδρα ___. (δηλόω) | δηλοῖ | ο + ει = οι
+d: ὁ Σωκράτης τοὺς νεανίας ___. (ἐρωτάω, imperfect) | ἠρώτα | α + ε = long α
+d: οἱ πολῖται ἐν τῷ θεάτρῳ ___. (βοάω, imperfect) | ἐβόων | α + ο = ω
+d: ἐν τῇ νήσῳ πάλαι ___. (we lived: οἰκέω) | ᾠκοῦμεν | οι becomes ῳ
+d: ὁ κλέπτης τοὺς κύνας ___. (φοβέομαι) | φοβεῖται | plain object
+d: οὐ βούλομαι τοὺς φίλους ___. (ἀδικέω) | ἀδικεῖν | infinitive
+d: ___, ὦ παῖδες· ὁ πατὴρ καθεύδει. (σιωπάω, command) | σιωπᾶτε | to several
+d: I see the lamp, but I don't see the door. (use δέ) | τὸν μὲν λύχνον ὁρῶ, τὴν δὲ θύραν οὐχ ὁρῶ / τὸν λύχνον ὁρῶ, τὴν δὲ θύραν οὐχ ὁρῶ / ὁρῶ τὸν λύχνον, τὴν δὲ θύραν οὐχ ὁρῶ / ὁρῶ μὲν τὸν λύχνον, τὴν δὲ θύραν οὐχ ὁρῶ / τὸν μὲν λύχνον ὁρῶ, τὴν δὲ θύραν οὔ | οὐχ before a rough breathing
+d: What are you looking for, friends? | τί ζητεῖτε, ὦ φίλοι / ὦ φίλοι, τί ζητεῖτε | -
+d: The general is victorious, and the soldiers are shouting. (δέ) | ὁ μὲν στρατηγὸς νικᾷ, οἱ δὲ στρατιῶται βοῶσιν / ὁ στρατηγὸς νικᾷ, οἱ δὲ στρατιῶται βοῶσιν / νικᾷ ὁ στρατηγός, οἱ δὲ στρατιῶται βοῶσιν / νικᾷ μὲν ὁ στρατηγός, βοῶσι δὲ οἱ στρατιῶται / νικᾷ ὁ στρατηγός, βοῶσι δὲ οἱ στρατιῶται / νικᾷ ὁ στρατηγός, βοῶσιν δὲ οἱ στρατιῶται / ὁ μὲν στρατηγὸς νικᾷ, οἱ δὲ στρατιῶται βοῶσι | -
+d: It is necessary to help the allies. (δεῖ) | δεῖ τοῖς συμμάχοις βοηθεῖν / δεῖ βοηθεῖν τοῖς συμμάχοις / τοῖς συμμάχοις δεῖ βοηθεῖν / βοηθεῖν δεῖ τοῖς συμμάχοις | βοηθέω takes the dative
+d: The merchant was selling wine and bread. | ὁ ἔμπορος οἶνον καὶ ἄρτον ἐπώλει / ὁ ἔμπορος ἐπώλει οἶνον καὶ ἄρτον / οἶνον καὶ ἄρτον ἐπώλει ὁ ἔμπορος | -
+f: present : τιμάω, ποιέω, δηλόω
+f: imperfect : ποιέω, τιμάω
+f: middle present : φοβέω, ἡγέομαι
+read: Διογένης καὶ Ἀλέξανδρος
+> Διογένης ὁ φιλόσοφος οὐκ ἐν οἰκίᾳ ᾤκει, ἀλλ’ ἐν πίθῳ. || Diogenes the philosopher lived not in a house but in a big jar.
+> ἡμέρας δέ ποτε μετὰ λύχνου διὰ τῆς ἀγορᾶς ἐβάδιζεν. "τί ποιεῖς;" ἠρώτων οἱ πολῖται. "τί ζητεῖς;" || Once he was walking through the marketplace by day with a lamp. "What are you doing?" asked the citizens. "What are you looking for?"
+> "ἄνθρωπον ζητῶ." — "ἀλλ’ οὐχ ὁρᾷς ἡμᾶς;" — "ὁρῶ μὲν δούλους τῆς ἡδονῆς, ἄνθρωπον δ’ οὔ." || "I'm looking for a human being." "But don't you see us?" "I see slaves of pleasure, but no human being."
+> οἱ μὲν οὖν ἐγέλων, οἱ δὲ τὸν φιλόσοφον ἐμίσουν. || So some laughed, and others hated the philosopher.
+> ὁ δὲ βασιλεὺς Ἀλέξανδρος τὸν Διογένη ἐτίμα. ἐν Κορίνθῳ ποτὲ ὁρᾷ τὸν ἄνδρα ἐν τῷ ἡλίῳ. || But King Alexander honored Diogenes. Once, in Corinth, he sees the man in the sun.
+> "χαῖρε, ὦ Διόγενες. Ἀλέξανδρός εἰμι ὁ βασιλεύς. οὐ φοβῇ με;" || "Hello, Diogenes. I am Alexander the king. Aren't you afraid of me?"
+> "ἀγαθὸς εἶ ἢ κακός;" — "ἀγαθός." — "τίς οὖν τὸν ἀγαθὸν φοβεῖται;" || "Are you good or bad?" "Good." "Then who is afraid of what is good?"
+> γελᾷ ὁ βασιλεύς. "τί βούλει; αἴτει με." || The king laughs. "What do you want? Ask me for it."
+> "μικρὸν ἀπὸ τοῦ ἡλίου," ἀποκρίνεται. "σκιὰν γάρ μοι ποιεῖς." || "A little out of the sun," he answers. "You are putting me in the shade."
+> οἱ μὲν στρατιῶται ἐβόων, ὁ δὲ Ἀλέξανδρος ἐσιώπα. ἐδόκει γὰρ αὐτῷ Διογένης μόνος ἐλεύθερος εἶναι. || The soldiers were shouting, but Alexander was silent. For Diogenes seemed to him the only free man.
+q: Where did Diogenes live? | In a big jar | In a palace / In a temple / On a ship
+q: What was he looking for with his lamp? | A human being | His door / A slave / The king
+q: What does Diogenes ask Alexander for? | To get out of his sunlight | Gold / A house / Bread
+q: How did Diogenes seem to Alexander? | Free | Mad / Dangerous / Lazy
+talk: You interview Diogenes (the tutor) in the marketplace. Ask what he is doing, seeking, loving, hating, honoring and afraid of, and tell him what your fellow citizens do.

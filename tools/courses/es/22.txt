@@ -1,0 +1,64 @@
+name: Commands
+goal: Tell people what to do, and what not to do, without being rude
+words: harina, masa, maíz, mezclar, tapar, probar, cortar, hervir, añadir, quemar, apagar, encender, redondo, hueco, paciencia, secar, tirar, empujar, horno, pelar, batir, freír, aceite, calentar
+ok: gu
+- To a friend: the *ella* form | To tell a friend to do something, use the form for he and she: *Habla* (Speak), *Come* (Eat), *Cierra la puerta* (Close the door). It looks like "she speaks", but there is no subject and your voice makes it clear.
+- Eight short ones | Eight very common verbs have a short form of their own for *tú*. Learn them as a block. *Sé* (be) has an accent to keep it apart from *se*.
+t: verb | tú command | verb | tú command
+t: decir | di | salir | sal
+t: hacer | haz | ser | sé
+t: ir | ve | tener | ten
+t: poner | pon | venir | ven
+- To *usted* and *ustedes*: swap the vowel | Take the *yo* form of the present, drop the *-o* and add the opposite vowel: *-ar* verbs take *e*, *-er* and *-ir* verbs take *a*. For more than one person add *-n*. Because you start from *yo*, the odd forms carry over: *tengo* gives *tenga*, *digo* gives *diga*.
+t: verb | yo | usted | ustedes
+t: hablar | hablo | hable | hablen
+t: comer | como | coma | coman
+t: hacer | hago | haga | hagan
+t: cerrar | cierro | cierre | cierren
+t: ir | voy | vaya | vayan
+t: ser | soy | sea | sean
+- Don't: everybody swaps the vowel | With *no*, *tú* swaps the vowel too and keeps its *-s*: *Habla* but *No hables*; *Come* but *No comas*; *Ven* but *No vengas*. For *usted* and *ustedes* you only put *no* in front: *No hable*, *No coman*.
+- Spelling that keeps the sound | Before *e*, the letter *c* becomes *qu*, *g* becomes *gu* and *z* becomes *c*: *buscar*, *busque*; *llegar*, *llegue*; *empezar*, *empiece*. You already know this from the preterite: *busqué*, *llegué*, *empecé*.
+- Where the pronouns go | In a positive command they are glued to the end: *Dime* (Tell me), *Siéntese* (Sit down), *Dámelo* (Give it to me). The stress stays where it was, so you usually need an accent. In a negative command they go before the verb: *No me digas*, *No se siente*, *No me lo des*.
+- Let's | The everyday "let's" is *vamos a* + infinitive: *Vamos a comer* (Let's eat). "Let's go" is just *Vamos*. You will also hear one word with the swapped vowel: *Hablemos* (Let's talk).
+- Softer than a command | A bare command to a stranger can sound sharp. Add *por favor*, or ask in the present: *¿Me pasas la sal?* (Can you pass me the salt?). For general advice use *hay que* + infinitive: *Hay que tener paciencia* (One has to be patient).
+d: ___ más despacio, por favor. (hablar, tú) | Habla | same as the ella form
+d: ___ la ventana. (cerrar, tú) | Cierra | the stem change stays
+d: ___ la verdad. (decir, tú) | Di | one of the eight short ones
+d: ___ aquí. (venir, tú) | Ven | -
+d: No ___ tarde. (llegar, tú) | llegues | swapped vowel, and gu keeps the sound
+d: ___ su nombre aquí. (escribir, usted) | Escriba | -ir takes a
+d: ___ a la derecha en la esquina. (doblar, ustedes) | Doblen | -ar takes e
+d: No ___ nada. (tocar, ustedes) | toquen | c becomes qu before e
+d: ___ paciencia. (tener, usted) | Tenga | from tengo
+d: No ___ al parque de noche. (ir, tú) | vayas | irregular
+d: Put it on the table. (el libro, tú) | Ponlo en la mesa / Ponlo sobre la mesa | glued to the end
+d: Don't do it. (tú) | No lo hagas | with no, the pronoun goes before
+d: Give it to me. (la llave, tú) | Dámela | me before la, with an accent
+d: Don't worry. (usted) | No se preocupe | -
+d: Sit down, please. (usted) | Siéntese, por favor / Por favor, siéntese | -
+d: Wait for me here. (tú, esperar) | Espérame aquí | no word for "for"
+d: Let's eat. (vamos) | Vamos a comer | -
+f: commands : hablar, comer, cerrar, decir, hacer, poner, salir, venir, ir
+read: Las arepas de Caracas
+> Diego vive solo en Caracas desde hace una semana. Tiene hambre y llama a su abuela. || Diego has been living alone in Caracas for a week. He is hungry and calls his grandmother.
+> Diego: Abuela, ayúdame. Quiero hacer arepas y no sé cómo. || Diego: Grandma, help me. I want to make arepas and I don't know how.
+> Abuela: Tranquilo, no es difícil. Lávate las manos y busca la harina de maíz. || Grandmother: Don't worry, it's not hard. Wash your hands and find the corn flour.
+> Diego: Ya. ¿Y ahora? || Diego: Done. And now?
+> Abuela: Pon dos tazas y media de agua en un plato hondo y échale un poco de sal. || Grandmother: Put two and a half cups of water in a deep dish and add a little salt.
+> Abuela: Después añade dos tazas de harina, poco a poco. ¡No la pongas toda junta! || Grandmother: Then add two cups of flour, little by little. Don't put it in all at once!
+> Diego: Demasiado tarde. || Diego: Too late.
+> Abuela: Ay, Diego. Entonces mézclala bien con las manos y no tengas prisa. Tápala y espera cinco minutos. || Grandmother: Oh, Diego. Then mix it well with your hands and don't be in a hurry. Cover it and wait five minutes.
+> Abuela: Ahora haz bolas y dales forma redonda, como un sol pequeño. || Grandmother: Now make balls and give them a round shape, like a little sun.
+> Diego: La primera parece un mapa. || Diego: The first one looks like a map.
+> Abuela: No importa. Ponlas en la sartén caliente y no las toques. Cuando están doradas, dales la vuelta. || Grandmother: It doesn't matter. Put them in the hot pan and don't touch them. When they are golden, turn them over.
+> Diego: ¿Cómo sé si ya están listas? || Diego: How do I know if they are ready?
+> Abuela: Tócalas con el dedo, como una puerta. Si suenan huecas, sácalas. Y ahora escucha. || Grandmother: Tap them with your finger, like a door. If they sound hollow, take them out. And now listen.
+> Diego oye tres golpes, pero no vienen de la sartén. || Diego hears three knocks, but they are not coming from the pan.
+> Abuela: No te quedes ahí, mi amor. Abre la puerta, que traigo el queso. || Grandmother: Don't just stand there, my love. Open the door, I've brought the cheese.
+q: ¿Por qué llama Diego a su abuela? | Quiere hacer arepas y no sabe cómo | Quiere volver a casa / Perdió la llave / Necesita dinero
+q: ¿Qué hizo mal Diego? | Puso toda la harina junta | Olvidó la sal / Quemó las arepas / No se lavó las manos
+q: ¿Cómo sabe uno que las arepas están listas? | Suenan huecas | Parecen un mapa / Están frías / Flotan en el agua
+q: ¿Dónde está la abuela al final? | En la puerta de Diego | En el mercado / En otra ciudad / En su cocina
+q: ¿Qué trae la abuela? | Queso | Harina / Una sartén / Un mapa
+talk: A friend is in your kitchen, cooking your favorite dish while you explain. Tell them step by step what to do and what not to do. Then give a stranger directions from your door to the nearest store.

@@ -1,0 +1,59 @@
+name: Making your case
+goal: Argue, concede a point and answer an objection, with aunque in both moods
+words: argumento, razonable, opinar, convencer, defender, sostener, debate, conclusión, contradictorio, prejuicio, demostrar, objeción, eficiente, conversación, injusto, proponer, lujo
+- The words that hold an argument together | A good argument is mostly connectors. Most of them take a comma after them and can also stand inside the sentence.
+t: to do this | everyday | more formal
+t: add | además, también | asimismo
+t: contrast | pero, en cambio | sin embargo, no obstante
+t: give a reason | porque, como | ya que, puesto que
+t: draw a conclusion | así que, por eso | por lo tanto, por consiguiente
+t: concede | aunque | si bien, a pesar de que
+t: sum up | total, al final | en resumen, en definitiva
+- *Aunque* + indicative: a fact | With the indicative you tell the listener something new, as a fact: *Aunque llueve, voy a salir* (Although it's raining, I'm going out). The rain is news, and it is real. In English this is mostly "although" or "though".
+- *Aunque* + subjunctive: so what? | With the subjunctive the fact does not count, either because you don't know it or because you don't care: *Aunque llueva, voy a salir* (Even if it rains, I'm going out). It is also the mood for granting what the other person has just said: *Aunque sea caro, vale la pena* (It may be expensive, but it's worth it). For the unlikely or unreal, use the imperfect subjunctive: *Aunque me pagaran, no lo haría* (Even if they paid me, I wouldn't do it).
+- *Por más que* and *por mucho que* | "No matter how much" takes the indicative for something you really did (*Por más que lo intenté, no pude*, However hard I tried, I couldn't) and the subjunctive for whatever may come (*Por más que lo intentes, no podrás*). With an adjective: *Por difícil que sea, lo haremos* (However hard it is, we'll do it).
+- *A pesar de* and *pese a* | Before a noun or an infinitive use *a pesar de*: *a pesar del frío, a pesar de ser joven*. Before a whole clause add *que*: *a pesar de que hacía frío*. Do not leave the *de* out.
+- *Pero*, *sino*, *sino que* | After a negative, when you correct instead of adding, "but" is *sino*: *No es caro, sino barato* (It isn't expensive but cheap). If a conjugated verb follows, use *sino que*: *No lo compré, sino que lo alquilé*. Keep *pero* when both halves are true: *No es caro, pero no me gusta*.
+- Agreeing and disagreeing politely | Start with what you accept: *Es cierto que..., Tienes razón en que..., Entiendo que...*. Then turn: *pero, ahora bien, lo que pasa es que*. Remember the moods: *Creo que es justo*, but *No creo que sea justo*. *No es que* also takes the subjunctive: *No es que sea malo, es que es caro* (It's not that it's bad, it's that it's expensive).
+d: Aunque ___ mañana, iremos a la playa. (llover, it may or may not) | llueva | unknown: subjunctive
+d: Aunque ayer ___ mucho, fuimos a la playa. (llover, it did) | llovió | a fact: indicative
+d: Aunque me lo ___, no lo creería. (jurar, tú, imperfect subjunctive) | juraras / jurases | unreal: imperfect subjunctive
+d: No es mi hermano, ___ mi primo. (but) | sino | correcting a negative
+d: No me llamó, sino ___ me escribió. (little word) | que | before a verb: sino que
+d: A pesar ___ que estaba cansada, siguió trabajando. (little word) | de | a pesar de que
+d: Por difícil que ___, lo voy a terminar. (ser) | sea | por + adjective + que + subjunctive
+d: No es que no ___ ir, es que no puedo. (querer, yo) | quiera | no es que + subjunctive
+d: Por más que ___, nunca me va a convencer. (hablar, él; whatever he may say) | hable | the future is open: subjunctive
+d: Ella vive en el campo; su hermano, en ___, vive en la ciudad. (on the other hand) | cambio | en cambio
+d: Even if it is expensive, I'm going to buy it. (aunque, comprar) | Aunque sea caro, lo voy a comprar / Aunque sea caro, voy a comprarlo / Aunque sea cara, la voy a comprar / Aunque sea cara, voy a comprarla | it doesn't matter: subjunctive
+d: Although it is expensive, many people buy it. (a fact; aunque, mucha gente, masculine "it") | Aunque es caro, mucha gente lo compra | fact: indicative
+d: I don't think it's fair. (creer, justo) | No creo que sea justo / Yo no creo que sea justo | -
+d: You are right, but I don't agree. (tú, de acuerdo) | Tienes razón, pero no estoy de acuerdo / Tú tienes razón, pero no estoy de acuerdo / Tienes razón, pero yo no estoy de acuerdo | tener razón
+d: In spite of the cold, we went out. (a pesar, salir) | A pesar del frío, salimos / Salimos a pesar del frío / A pesar del frío, nosotros salimos | -
+d: It's not that it's bad, it's that it's boring. (malo, aburrido) | No es que sea malo, es que es aburrido / No es que sea malo, sino que es aburrido | -
+d: No matter how hard I tried, I couldn't sleep. (por más que, intentar) | Por más que lo intenté, no pude dormir / Por más que intenté, no pude dormir / Por más que lo intentaba, no podía dormir | a real past: indicative
+f: present subjunctive : ser, estar, haber, valer
+f: imperfect subjunctive : pagar, tener, decir
+read: En defensa de la sobremesa
+> El inglés no tiene una palabra para la sobremesa, y eso ya es un argumento a su favor. || English has no word for the sobremesa, and that alone is an argument in its favor.
+> La sobremesa es el rato que uno pasa a la mesa después de comer, cuando ya no queda comida pero nadie se levanta. || The sobremesa is the time you spend at the table after eating, when there is no food left but no one gets up.
+> Puede durar diez minutos o cuatro horas. No tiene programa, ni director, ni conclusión. || It can last ten minutes or four hours. It has no program, no chair and no conclusion.
+> Sus enemigos sostienen que es una pérdida de tiempo. || Its enemies maintain that it is a waste of time.
+> Es cierto que durante la sobremesa no se produce nada. Ahora bien, tampoco se produce nada durante un abrazo, y nadie propone eliminarlos. || It is true that nothing is produced during the sobremesa. But then nothing is produced during a hug either, and no one proposes getting rid of them.
+> Otros dicen que hoy, con tanto trabajo, es un lujo. || Others say that nowadays, with so much work, it is a luxury.
+> Aunque sea un lujo, es el más barato que conozco: cuesta un café. || It may be a luxury, but it is the cheapest one I know: it costs a coffee.
+> Además, conviene fijarse en lo que ocurre allí. Mientras se come, se habla de la comida. || Besides, it is worth noticing what happens there. While people eat, they talk about the food.
+> Solo después, cuando los platos están vacíos, empieza la conversación de verdad. || Only afterwards, when the plates are empty, does the real conversation begin.
+> En mi familia, por ejemplo, todas las noticias importantes se dieron entre el postre y el segundo café: dos bodas, un divorcio y la venta de la casa. || In my family, for example, all the important news was given between dessert and the second coffee: two weddings, a divorce and the sale of the house.
+> Mi padre, que era un hombre callado, solo contaba historias a esa hora. || My father, who was a quiet man, told stories only at that hour.
+> Por más que le preguntáramos durante la semana, no decía nada. || No matter how much we asked him during the week, he said nothing.
+> No niego que haya sobremesas insoportables. Todos hemos tenido un tío que explica la política con ayuda del salero. || I don't deny that there are unbearable ones. We have all had an uncle who explains politics with the help of the salt shaker.
+> Sin embargo, incluso ese tío nos enseñó algo: a escuchar a alguien con quien no estamos de acuerdo sin levantarnos de la mesa. || And yet even that uncle taught us something: to listen to someone we disagree with without getting up from the table.
+> No es que quiera volver al pasado. Lo que propongo es modesto: que un día por semana guardemos el teléfono y nos quedemos sentados media hora más. || It is not that I want to go back to the past. What I propose is modest: that one day a week we put the phone away and stay seated half an hour longer.
+> Si al final no ha pasado nada, mejor. De eso se trataba. || If in the end nothing has happened, so much the better. That was the point.
+q: ¿Qué es la sobremesa? | El rato en la mesa después de comer | El postre / La siesta / Un tipo de mantel
+q: ¿Con qué compara el autor la sobremesa? | Con un abrazo | Con una reunión de trabajo / Con una boda / Con un viaje
+q: ¿Cuándo empieza, según él, la conversación de verdad? | Cuando los platos están vacíos | Antes de sentarse / Mientras se come / Al día siguiente
+q: ¿Qué hacía el padre del autor en la sobremesa? | Contaba historias | Leía el periódico / Hablaba de política / Se dormía
+q: ¿Qué propone el autor? | Quedarse media hora más un día por semana | Comer más rápido / Prohibir los teléfonos / Invitar siempre a la familia
+talk: Your friend says that everybody should work from home and never go to an office again. Disagree politely: grant two of the points, answer them with aunque, and end with your own proposal.

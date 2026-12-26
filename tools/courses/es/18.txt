@@ -1,0 +1,56 @@
+name: The imperfect: how things used to be
+goal: Describe your childhood and what life was like back then
+words: infancia, costumbre, cerro, capitán, saludar, imaginar, juguete, castigo, esconder, antiguo, enorme, pobreza, patio, cuna, juventud, disfraz, marinero, niñez, orilla, ola, faro
+- A second past tense | The preterite tells what happened. The imperfect tells what things were like: habits, descriptions, and whatever was going on in the background. *Mi abuela vivía en Chile* does not report an event, it paints a picture. English has no single form for this. It says "she lived", "she used to live" or "she was living", and Spanish says *vivía* for all three.
+- The regular forms | Verbs in *-ar* take *-aba*. Verbs in *-er* and *-ir* share one set with *-ía*, and every one of those endings has an accent. There are no stem changes at all: *juego* but *jugaba*, *duermo* but *dormía*, *tengo* but *tenía*.
+t: person | hablar | comer | vivir
+t: yo | hablaba | comía | vivía
+t: tú | hablabas | comías | vivías
+t: él, ella, usted | hablaba | comía | vivía
+t: nosotros, nosotras | hablábamos | comíamos | vivíamos
+t: ustedes, ellos, ellas | hablaban | comían | vivían
+- Only three irregular verbs | In the whole language only *ser*, *ir* and *ver* are irregular here, and *ver* merely keeps an extra *e*. Watch the accents on *éramos* and *íbamos*.
+t: person | ser | ir | ver
+t: yo | era | iba | veía
+t: tú | eras | ibas | veías
+t: él, ella, usted | era | iba | veía
+t: nosotros, nosotras | éramos | íbamos | veíamos
+t: ustedes, ellos, ellas | eran | iban | veían
+- *Yo* and *ella* look the same | *Cantaba* can be I, he, she or you (formal). When the sentence does not make it clear, say the pronoun: *Yo cantaba y ella tocaba la guitarra* (I sang and she played the guitar).
+- Habits: used to, and the other "would" | For things you did again and again, use the imperfect: *De niña, jugaba en la calle* (As a girl, I used to play in the street). English also says "we would go to the beach every summer". That "would" is a habit, so Spanish says *Íbamos a la playa todos los veranos*. Words such as *siempre*, *antes*, *todos los días* and *de niño* often come with it.
+- Scenery: age, time, weather, looks | Descriptions in the past take the imperfect: *Tenía ocho años* (I was eight), *Eran las tres* (It was three o'clock), *Hacía frío* (It was cold), *La casa era azul* (The house was blue). "There was" and "there were" are both *había*, never *habían*: *Había muchos barcos*.
+- What was in your head | Wanting, knowing, thinking and feeling are states, not events, so they usually stand in the imperfect: *Quería ser piloto* (I wanted to be a pilot), *Pensaba que era fácil* (I thought it was easy).
+- Two things at once | With *mientras* (while) both actions simply run side by side, so both are imperfect: *Mientras mi papá cocinaba, yo ponía la mesa* (While my dad cooked, I set the table).
+d: De niña, Rosa ___ en la iglesia. (cantar: used to sing) | cantaba | -ar: -aba
+d: Nosotros siempre ___ a las dos. (comer: used to eat) | comíamos | every -ía ending has its accent
+d: Mis abuelos ___ en el campo. (vivir: used to live) | vivían | -
+d: Ustedes ___ fútbol en la calle. (jugar: used to play) | jugaban | no stem change in the imperfect
+d: Antes tú ___ muy tímida. (ser: used to be) | eras | ser is irregular
+d: Los domingos, mi familia y yo ___ al mercado. (ir: used to go) | íbamos | accent on the í
+d: Yo no ___ televisión. (ver: didn't use to watch) | veía | ver keeps its e
+d: ___ las cuatro de la mañana. (ser: it was) | Eran | clock time, plural because of four
+d: En la plaza ___ muchos árboles. (there were) | había | never habían
+d: En esa foto, mi hermano ___ diez años. (was) | tenía | age goes with tener
+d: I used to live in Chile. | Vivía en Chile / Yo vivía en Chile | -
+d: When I was a boy, I wanted to be a doctor. (médico) | Cuando era niño, quería ser médico / Cuando yo era niño, quería ser médico / De niño, quería ser médico / Quería ser médico cuando era niño | a state in your head
+d: It was cold and it was raining. (llover) | Hacía frío y llovía / Hacía frío y estaba lloviendo | scenery
+d: We would go to the beach every summer. (as a habit) | Íbamos a la playa todos los veranos / Todos los veranos íbamos a la playa / Íbamos a la playa cada verano / Cada verano íbamos a la playa / Nosotros íbamos a la playa todos los veranos / Nosotros íbamos a la playa cada verano | habit, not a condition
+d: My mother read while I slept. (mi mamá) | Mi mamá leía mientras yo dormía / Mientras yo dormía, mi mamá leía / Mi mamá leía mientras dormía | side by side
+d: She knew the answer. (la respuesta) | Sabía la respuesta / Ella sabía la respuesta | knowing is a state
+f: imperfect : hablar, comer, vivir, ser, ir, ver
+read: La ventana de mi abuela
+> Cuando era niño, yo pasaba los veranos en Valparaíso, un puerto de Chile. || When I was a boy, I used to spend the summers in Valparaíso, a port in Chile.
+> Mi abuela vivía en un cerro, en una casa azul con una ventana enorme. || My grandmother lived on a hill, in a blue house with an enormous window.
+> Para llegar, subíamos en un ascensor muy viejo. Hacía tanto ruido que me daba miedo. || To get there, we went up in a very old elevator. It made so much noise that it scared me.
+> Todas las tardes, a las seis, mi abuela se sentaba junto a la ventana y saludaba a un barco con la mano. || Every afternoon, at six, my grandmother would sit by the window and wave to a ship.
+> Yo siempre le preguntaba a quién saludaba. Ella sonreía y no contestaba. || I always asked her who she was waving to. She would smile and not answer.
+> Mis primos y yo pensábamos que era un antiguo novio. Imaginábamos a un capitán alto, con barba blanca. || My cousins and I thought it was an old boyfriend. We imagined a tall captain with a white beard.
+> Un verano, mi papá y yo subimos a ese barco. El capitán no tenía barba. ¡Era una mujer joven! || One summer, my dad and I got on that ship. The captain didn't have a beard. It was a young woman!
+> “¿Ustedes viven en la casa azul?”, nos preguntó. “La señora de la ventana fue mi maestra. Ella me enseñó a leer.” || "Do you live in the blue house?" she asked us. "The lady in the window was my teacher. She taught me to read."
+> Eran las seis. Miré hacia el cerro y, por primera vez, saludé a mi abuela desde el mar. || It was six o'clock. I looked toward the hill and, for the first time, I waved to my grandmother from the sea.
+q: Where did the grandmother live? | On a hill in a port city | On a ship / On a farm / In the center of Santiago
+q: What did she do every day at six? | She waved to a ship | She taught children to read / She went down to the harbor / She wrote to a captain
+q: What did the children imagine? | An old boyfriend with a white beard | A lost brother / A famous writer / A captain without a ship
+q: Who was the captain really? | A former student of the grandmother | The boy's father / The grandmother's boyfriend / A cousin
+q: Why was the boy afraid on the way up? | The elevator was old and noisy | The hill was dark / The dog barked / He was alone
+talk: You are looking at old photos with a friend from Chile. Tell each other what your childhood was like: where you lived, what you used to do every summer, what your grandparents were like.

@@ -1,0 +1,66 @@
+name: What would have happened
+goal: Talk about what may have happened, and what would have happened if
+words: piloto, tripulación, expedición, explorador, hundir, fracaso, misión, niebla, orgullo, héroe, intento, polo, culpa, atrapar, lograr, roca, británico, mando, temor, honor, lamentar, cabo, consecuencia, peligroso
+ok: Endurance, Ernest, Shackleton, Yelcho
+- *Haya* + participle | You know the present perfect *ha llegado* (has arrived). Put *haber* in the subjunctive and you get *haya llegado*, for something already done after a trigger you know: *Espero que hayas comido* (I hope you have eaten), *No creo que haya llegado* (I don't think she has arrived).
+t: person | haya + participle | hubiera + participle
+t: yo | haya comido | hubiera comido
+t: tú | hayas comido | hubieras comido
+t: él, ella, usted | haya comido | hubiera comido
+t: nosotros, nosotras | hayamos comido | hubiéramos comido
+t: ustedes, ellos, ellas | hayan comido | hubieran comido
+- Still to come or already done | *Espero que llegue* looks ahead (I hope she arrives). *Espero que haya llegado* looks back (I hope she has arrived). English makes the same difference.
+- *Hubiera* + participle | One more step back. After a past verb it says what had happened before: *Me alegró que hubieran venido* (I was glad that they had come). With *ojalá* it is regret: *Ojalá hubiera estudiado más* (I wish I had studied more). In books you will also see *hubiese*.
+- If it had been different | For a past that did not happen: *si* + *hubiera* + participle, then *habría* + participle: *Si lo hubiera sabido, habría venido* (If I had known, I would have come). Many people say *hubiera* in both halves: *Si lo hubiera sabido, hubiera venido*. That is fine. What is not fine is *si habría*.
+t: person | habría + participle
+t: yo | habría venido
+t: tú | habrías venido
+t: él, ella, usted | habría venido
+t: nosotros, nosotras | habríamos venido
+t: ustedes, ellos, ellas | habrían venido
+- Then and now mixed | The cause may lie in the past and the result in the present. Then the second half is the simple conditional: *Si hubiera dormido más, ahora no estaría cansado* (If I had slept more, I wouldn't be tired now).
+- Should have, could have | Use *debería haber* or *podría haber* + participle: *Deberías haberme llamado* (You should have called me), *Podría haber sido peor* (It could have been worse). Pronouns are glued to *haber*, never to the participle.
+- Must have, will have | *Habrá* + participle is a guess about something finished: *Ya habrá llegado* (She must have arrived by now). It also says what will be done by a certain time: *Para el lunes habré terminado* (By Monday I will have finished).
+d: Espero que ustedes ___ bien. (dormir: have slept) | hayan dormido | already done
+d: No creo que Juan ___ todavía. (llegar: has arrived) | haya llegado | -
+d: Me alegra que tú lo ___. (hacer: have done) | hayas hecho | -
+d: Me sorprendió que nadie me ___. (avisar: had told) | hubiera avisado / hubiese avisado | the first verb is past
+d: Si yo lo hubiera sabido, no ___. (venir) | habría venido / hubiera venido / hubiese venido | -
+d: Si nosotros ___ antes, habríamos visto el principio. (llegar) | hubiéramos llegado / hubiésemos llegado | never si habríamos
+d: Ojalá yo ___ más cuando era joven. (estudiar) | hubiera estudiado / hubiese estudiado | regret
+d: Si hubieras comido, ahora no ___ hambre. (tener) | tendrías | the result is now
+d: Ya son las diez. Ana ya ___ a casa. (llegar: must have arrived) | habrá llegado | a guess
+d: Para el viernes nosotros ya ___ el trabajo. (terminar: will have finished) | habremos terminado | -
+d: Tú ___ haberme llamado. (deber, conditional) | deberías | should have
+d: I hope Ana has found the ring. (encontrar, el anillo) | Espero que Ana haya encontrado el anillo / Yo espero que Ana haya encontrado el anillo | -
+d: If you had called me, I would have gone. (tú, ir) | Si me hubieras llamado, habría ido / Si me hubieras llamado, hubiera ido / Si tú me hubieras llamado, habría ido / Si tú me hubieras llamado, hubiera ido / Si me hubieras llamado, yo habría ido / Si me hubieras llamado, yo hubiera ido / Habría ido si me hubieras llamado / Si me hubieses llamado, habría ido | -
+d: It's a shame that they have left. (una lástima, irse) | Es una lástima que se hayan ido / Es una lástima que ellos se hayan ido / Es una lástima que ellas se hayan ido | -
+d: I would have said no. | Habría dicho que no / Yo habría dicho que no / Hubiera dicho que no / Yo hubiera dicho que no | que before no
+d: If it hadn't rained, we would have arrived on time. (a tiempo) | Si no hubiera llovido, habríamos llegado a tiempo / Si no hubiera llovido, hubiéramos llegado a tiempo / Habríamos llegado a tiempo si no hubiera llovido / Si no hubiese llovido, habríamos llegado a tiempo | -
+d: It could have been worse. | Podría haber sido peor / Pudo haber sido peor / Habría podido ser peor / Podía haber sido peor / Hubiera podido ser peor | -
+f: imperfect subjunctive : haber, ser, poder
+f: participles : hacer, decir, ver, volver, morir, romper
+read: El piloto Pardo
+> En agosto de 1916, veintidós hombres esperaban en la isla Elefante, una roca cubierta de hielo cerca de la Antártida. || In August 1916, twenty-two men were waiting on Elephant Island, a rock covered in ice near Antarctica.
+> Eran parte de la tripulación del “Endurance”, el barco de Ernest Shackleton, que el hielo había atrapado y hundido meses antes. || They were part of the crew of the "Endurance", Ernest Shackleton's ship, which the ice had trapped and sunk months before.
+> Dormían debajo de dos botes y comían focas y pingüinos. || They slept under two boats and ate seals and penguins.
+> Shackleton había salido con cinco compañeros en un bote pequeño para buscar ayuda, y nadie en la isla sabía si había llegado. || Shackleton had left with five companions in a small boat to look for help, and nobody on the island knew whether he had arrived.
+> Había llegado. Pero tres veces intentó volver por sus hombres, con tres barcos distintos, y tres veces lo detuvo el hielo. || He had arrived. But three times he tried to go back for his men, with three different ships, and three times the ice stopped him.
+> Entonces pidió ayuda a Chile. La marina chilena le ofreció el “Yelcho”, un barco pequeño y viejo. || Then he asked Chile for help. The Chilean navy offered him the "Yelcho", a small, old ship.
+> No era un barco para aquellos mares. No tenía radio ni calefacción, y su casco era demasiado delgado para el hielo. || It was not a ship for those seas. It had no radio and no heating, and its hull was too thin for the ice.
+> Al mando iba Luis Pardo, un piloto de la marina. Es difícil que no haya sentido miedo. || In command was Luis Pardo, a pilot in the navy. It is hard to believe that he felt no fear.
+> Si el hielo se hubiera cerrado, el “Yelcho” habría terminado como el “Endurance”. || If the ice had closed, the "Yelcho" would have ended up like the "Endurance".
+> Pero el 30 de agosto la niebla se levantó y el barco encontró un paso libre hasta la isla. || But on August 30 the fog lifted and the ship found a clear passage to the island.
+> Shackleton se acercó en un bote y gritó: “¿Están todos bien?” La respuesta llegó desde la playa: “¡Todos bien!” || Shackleton came closer in a boat and shouted: "Are you all well?" The answer came from the beach: "All well!"
+> En una hora estaban todos a bordo. No había muerto ni uno. || Within an hour they were all on board. Not a single one had died.
+> El rescate dio la vuelta al mundo, y se cuenta que el gobierno británico le ofreció a Pardo una enorme suma de dinero. || The rescue was news around the world, and it is said that the British government offered Pardo an enormous sum of money.
+> Él no la aceptó. Dijo que solo había cumplido con su deber. || He did not accept it. He said that he had only done his duty.
+> Fuera de Chile, casi todos recuerdan a Shackleton y casi nadie recuerda a Pardo. || Outside Chile, almost everyone remembers Shackleton and almost nobody remembers Pardo.
+> Sin él, quizás aquellos hombres habrían pasado otro invierno en la roca. O quizás no lo habrían pasado. || Without him, perhaps those men would have spent another winter on the rock. Or perhaps they would not have survived it.
+> Ojalá alguien le hubiera dicho a Pardo que, algún día, unas montañas de esa misma isla llevarían su nombre. || If only someone had told Pardo that, one day, some mountains on that same island would bear his name.
+q: ¿Por qué estaban los hombres en la isla? | El hielo había hundido su barco | Buscaban oro / Estudiaban a los pingüinos / Se habían perdido en la niebla
+q: ¿Cuántas veces había fracasado Shackleton antes del “Yelcho”? | Tres | Una / Cinco / Ninguna
+q: ¿Por qué era peligroso ir en el “Yelcho”? | No estaba hecho para el hielo | Llevaba demasiados hombres / Su piloto no conocía el mar / Le faltaba comida
+q: ¿Qué habría pasado si el hielo se hubiera cerrado? | El “Yelcho” podría haberse hundido | Los hombres habrían caminado hasta Chile / Pardo habría llegado antes / Shackleton habría vuelto solo
+q: ¿Qué hizo Pardo con el dinero que le ofrecieron, según se cuenta? | No lo aceptó | Se lo dio a la tripulación / Compró otro barco / Lo perdió en el viaje
+talk: You and a friend look back at a trip where everything went wrong. Say what you should have done, what would have happened if you had left earlier, what you hope the others have forgotten, and how it could have been worse.

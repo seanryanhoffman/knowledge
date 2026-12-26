@@ -1,0 +1,55 @@
+name: I write, you play
+goal: Say what I, you, we and they do, and what they do not
+words: ἐγώ, σύ, ἡμεῖς, ὑμεῖς, γράφω, διδάσκω, μανθάνω, παίζω, τρέχω, ἀκούω, πράσσω, κόπτω, μένω, πέμπω, ἥκω, διδάσκαλος, μαθητής, ἑταῖρος, παιδαγωγός, ἐπιστολή, ἀεί, ὅτι, καλῶς, λέγω
+- Six endings | A Greek verb shows its person by its ending. The dictionary lists the "I" form: *γράφω* (GRA-p'aw) is "I write". Take off the *-ω* and add the others. Almost every verb in *-ω* works like this, so one table gives you hundreds of verbs.
+t: person | ending | write | hear
+t: I | -ω | γράφω | ἀκούω
+t: you, one | -εις | γράφεις | ἀκούεις
+t: he, she, it | -ει | γράφει | ἀκούει
+t: we | -ομεν | γράφομεν | ἀκούομεν
+t: you, several | -ετε | γράφετε | ἀκούετε
+t: they | -ουσι(ν) | γράφουσι(ν) | ἀκούουσι(ν)
+- *Ἐγώ* and *σύ* only for stress | Because the ending already says who it is, Greek leaves the pronoun out: *μανθάνω* (man-T'A-naw) is "I'm learning". Put in *ἐγώ* (e-GAW; I), *σύ* (sü; you), *ἡμεῖς* (heh-MAYSS; we) or *ὑμεῖς* (hü-MAYSS; you all) only for contrast: *ἐγὼ γράφω, σὺ δὲ παίζεις* (I am writing, but you are playing, PEYE-zdayss). English speakers put them in far too often.
+- One present for three in English | *Γράφει* is "he writes", "he is writing" and "he does write". There is no helping verb, so do not look for a word for "is" or "does". *Τί γράφεις;* is "What are you writing?" One verb stretches further back than you expect: *ἥκω* (HEH-kaw) means "I have come, I am here".
+- The *ν* that comes and goes | Forms in *-ουσι*, and *ἐστί* and *εἰσί*, may add a *ν*. Writers use it before a vowel and at the end of a sentence, and usually leave it off before a consonant: *τρέχουσι καὶ παίζουσιν* (they run and play). It changes nothing in the meaning. In your answers both are right.
+- *Οὐ*, *οὐκ*, *οὐχ* | The word for "not" adjusts to what follows: *οὐ* before a consonant, *οὐκ* before a vowel with a smooth breathing, *οὐχ* (ook') before a rough one, because the puff spreads back. It stands before the verb, or before the word it denies.
+t: before | form | example
+t: a consonant | οὐ | οὐ γράφω (I'm not writing)
+t: a smooth breathing | οὐκ | οὐκ ἀκούω (I don't hear)
+t: a rough breathing | οὐχ | οὐχ ἥκει (he hasn't come)
+- Speaking to someone | When you address a person the noun may change. This form is the vocative, usually with *ὦ*. Nouns in *-ος* have *-ε*: *ὦ διδάσκαλε* (di-DAS-ka-le; teacher!), *ὦ φίλε*. Nouns in *-της* have *-τα*: *ὦ μαθητά* (ma-t'eh-TAH; pupil!). Nouns in *-ας* have a long *-α*: *ὦ νεανία*. In the plural, and for feminines like *κόρη*, it is the same as the nominative. Learn *ὦ ἄδελφε*, "brother!": its accent jumps back.
+- *Τί* is also "why", *ὅτι* is "that" | *Τί πράττεις;* (PRAHT-tayss) is "What are you doing?" but *τί τρέχεις;* must be "Why are you running?" *Ὅτι* (HO-ti) is "because", and after verbs of saying "that": *λέγει ὅτι καλῶς γράφεις* (he says that you write well, ka-LAWSS). *Πράττω* is another Attic ττ; the word list has it under *πράσσω*.
+d: ἐγὼ ἐπιστολὴν ___. (γράφω) | γράφω | -
+d: σὺ οὐκ ___, ὦ μαθητά. (ἀκούω) | ἀκούεις | you, one: -εις
+d: ἡμεῖς ἀεὶ ___. (μανθάνω) | μανθάνομεν | we: -ομεν
+d: τί ___, ὦ ἑταῖροι; (πράττω) | πράττετε | several people: -ετε
+d: οἱ μαθηταὶ ___ καὶ παίζουσιν. (τρέχω) | τρέχουσι / τρέχουσιν | they: -ουσι
+d: ὁ παιδαγωγὸς ___ μένει. (not) | οὐ | before a consonant
+d: ὁ διδάσκαλος ___ ἥκει. (not) | οὐχ | before a rough breathing
+d: ἡμεῖς ___ ἀκούομεν. (not) | οὐκ | before a smooth breathing
+d: χαῖρε, ὦ ___. (διδάσκαλος) | διδάσκαλε | vocative: -ε
+d: ὦ ___, τὴν θύραν κόπτουσιν. (νεανίας) | νεανία | vocative: -α
+d: λέγει ___ ὑμεῖς παίζετε. (that) | ὅτι | -
+d: I'm teaching, but you're not listening. (one person, with pronouns) | ἐγὼ διδάσκω, σὺ δὲ οὐκ ἀκούεις / ἐγὼ διδάσκω, σὺ δ’ οὐκ ἀκούεις / ἐγὼ διδάσκω, ἀλλὰ σὺ οὐκ ἀκούεις | the pronouns mark the contrast
+d: What are you writing, teacher? | τί γράφεις, ὦ διδάσκαλε / ὦ διδάσκαλε, τί γράφεις | -
+d: We are sending the letter. | τὴν ἐπιστολὴν πέμπομεν / πέμπομεν τὴν ἐπιστολήν | no pronoun needed
+d: The pupils don't write; they're always playing. (use δέ) | οἱ μαθηταὶ οὐ γράφουσιν, ἀεὶ δὲ παίζουσιν / οἱ μαθηταὶ οὐ γράφουσιν· ἀεὶ δὲ παίζουσιν / οἱ μαθηταὶ οὐ γράφουσι, ἀεὶ δὲ παίζουσι / οἱ μαθηταὶ οὐ γράφουσιν, παίζουσι δὲ ἀεί / οἱ μαθηταὶ οὐ γράφουσιν, παίζουσιν δὲ ἀεί | δέ after the first word
+d: You're running, friends! Why aren't you waiting? | τρέχετε, ὦ φίλοι· τί οὐ μένετε / τρέχετε, ὦ φίλοι, τί οὐ μένετε / ὦ φίλοι, τρέχετε· τί οὐ μένετε | τί also means "why"
+f: present : γράφω, μανθάνω, ἀκούω, πράσσω
+read: Τίς μανθάνει;
+> Διδάσκαλος: Τί πράττεις, ὦ Φαῖδρε; || Teacher: What are you doing, Phaedrus?
+> Φαῖδρος: Γράφω ἐπιστολήν, ὦ διδάσκαλε. || Phaedrus: I'm writing a letter, teacher.
+> Διδάσκαλος: Οὐ γράφεις, ἀλλὰ παίζεις! ποῦ εἰσιν οἱ ἑταῖροι; || Teacher: You're not writing, you're playing! Where are your friends?
+> Φαῖδρος: Τρέχουσιν. ὁ γὰρ παιδαγωγὸς καθεύδει. || Phaedrus: They're running around, because the tutor is asleep.
+> Διδάσκαλος: Ἀεὶ παίζετε, ὦ μαθηταί. οὐκ ἀκούετε, οὐ μανθάνετε. || Teacher: You are always playing, pupils. You don't listen, you don't learn.
+> Φαῖδρος: Σὺ δὲ μανθάνεις; || Phaedrus: And do you learn?
+> Διδάσκαλος: Ἐγὼ οὐ μανθάνω· διδάσκω. τίς τὴν θύραν κόπτει; || Teacher: I don't learn, I teach. Who is knocking at the door?
+> Φαῖδρος: Ἰδού, Σωκράτης ἥκει. χαῖρε, ὦ Σώκρατες. || Phaedrus: Look, Socrates has come. Hello, Socrates.
+> Σωκράτης: Χαίρετε. τί πράττετε, ὦ φίλοι; || Socrates: Hello, everyone. What are you doing, friends?
+> Διδάσκαλος: Διδάσκω ἐγώ, οἱ δὲ μαθηταὶ παίζουσιν. || Teacher: I am teaching, but the pupils are playing.
+> Σωκράτης: Καλῶς πράττουσιν. ἐγὼ δὲ οὐ διδάσκω, ἀλλ’ ἀεὶ μανθάνω. || Socrates: They're doing well. As for me, I don't teach; I am always learning.
+q: What does Phaedrus say he is writing? | A letter | A song / A book / Nothing
+q: Why can the pupils run around? | The tutor is asleep | It is a holiday / Socrates allows it / The teacher is away
+q: Who knocks at the door? | Socrates | The tutor / A thief / A pupil
+q: What does Socrates say of himself? | He is always learning | He always teaches / He never plays / He writes well
+talk: You are a pupil in an Athenian school and your teacher (the tutor) finds you playing. Say what you, your friends and the teacher are doing and not doing, and ask the teacher the same.

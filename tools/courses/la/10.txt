@@ -1,0 +1,68 @@
+name: What then, Pyrrhus?
+goal: Say what used to happen and what will happen
+words: quondam, olim, diu, cras, postea, quoque, cotidie, denique, deinde, annus, si, dum, supero, oppugno, expugno, occupo, regno, impero, gaudeo, ago, quiesco, ceno, cogito, socius, otium, inde
+- The imperfect | The imperfect paints the past as going on, repeated or usual: *labōrābam* means "I was working", "I used to work" or "I kept working". Its sign is *-bā-*, and the endings are the ones you know, except that "I" is *-m*. The *a* is short before *-m*, *-t* and *-nt*.
+t: person | carry | see | lead | hear
+t: I | portābam | vidēbam | dūcēbam | audiēbam
+t: you, one | portābās | vidēbās | dūcēbās | audiēbās
+t: he, she, it | portābat | vidēbat | dūcēbat | audiēbat
+t: we | portābāmus | vidēbāmus | dūcēbāmus | audiēbāmus
+t: you, several | portābātis | vidēbātis | dūcēbātis | audiēbātis
+t: they | portābant | vidēbant | dūcēbant | audiēbant
+- Mixed verbs in the imperfect | *Capiō* goes like *audiō*: *capiēbam*, *capiēbās*, *capiēbat*. So every verb of the third, mixed and fourth families has a long *ē* before *-ba-*.
+- The future with *-b-* | The first and second conjugations add *-bō, -bis, -bit*: *portābō* (I will carry), *vidēbit* (he will see). Those endings run like the present of *dūcō*, with *-bunt* for "they".
+- The future with *-e-* | The third and fourth conjugations have no *b*. "I" ends in *-am* and all the rest have *e*: *dūcam, dūcēs, dūcet*. This is why the vowel matters: *dūcit* is "he leads", *dūcet* "he will lead". *Capiō* has *capiam, capiēs*.
+t: person | carry | see | lead | hear
+t: I | portābō | vidēbō | dūcam | audiam
+t: you, one | portābis | vidēbis | dūcēs | audiēs
+t: he, she, it | portābit | vidēbit | dūcet | audiet
+t: we | portābimus | vidēbimus | dūcēmus | audiēmus
+t: you, several | portābitis | vidēbitis | dūcētis | audiētis
+t: they | portābunt | vidēbunt | dūcent | audient
+- Was and will be | *Sum* has *eram* (I was) and *erō* (I will be). *Possum* simply puts *pot-* in front: *poteram* (I could), *poterō* (I will be able to).
+t: person | was | will be
+t: I | eram | erō
+t: you, one | erās | eris
+t: he, she, it | erat | erit
+t: we | erāmus | erimus
+t: you, several | erātis | eritis
+t: they | erant | erunt
+- If and when | After *sī* (if) English uses the present for something still to come: "if you win tomorrow". Latin is stricter and says "if you will win": *Sī crās vincēs, gaudēbō*. *Dum* means "while": *Dum cēnat, cōgitat* (While he dines, he thinks).
+d: Ōlim in vīllā ___. (habitō, I) | habitābam | imperfect: used to live
+d: Puella cotīdiē ___. (cantō; in the past) | cantābat | repeated in the past
+d: Agricolae diū ___. (dormiō; in the past) | dormiēbant | fourth conjugation: -iēbant
+d: Crās amīcum ___. (videō, I) | vidēbō | second conjugation: -bō
+d: Crās epistulam ___. (mittō, I) | mittam | third conjugation: -am
+d: Mox nūntius ___. (veniō) | veniet | third and fourth: -et
+d: Sociī crās oppidum ___. (oppugnō) | oppugnābunt | -bunt
+d: Dominus servum ad vīllam mox ___. (dūcō) | dūcet | dūcet, not dūcit
+d: Quondam rēx ___. (I was) | eram | -
+d: Crās laetī ___. (we will be) | erimus | -
+d: Dormīre nōn ___. (possum; I could) | poteram | -
+d: Sī crās ___, gaudēbō. (vincō, you, one) | vincēs | Latin uses the future after sī
+d: What will you do tomorrow? (to one) | Quid crās faciēs / Quid faciēs crās / Crās quid faciēs / Quid crās agēs / Quid agēs crās | -
+d: We used to dine in the garden. | In hortō cēnābāmus / Cēnābāmus in hortō | "used to" is the imperfect
+d: The allies will not flee. | Sociī nōn fugient | -
+d: I was reading a book for a long time. | Diū librum legēbam / Librum diū legēbam | -
+d: Afterward we will rest. | Posteā quiēscēmus | -
+d: He will conquer Italy. (superō) | Ītaliam superābit | -
+f: imperfect : porto, duco, audio, sum
+f: future : porto, uideo, duco, capio, sum
+read: Quid posteā faciēs?
+> Pyrrhus quondam in Graeciā rēgnābat. Bellum semper amābat; ōtium nōn amābat. || Pyrrhus was once king in Greece. He always loved war; he did not love peace and quiet.
+> Dum Ītaliam oppugnāre parat, Cineās amīcus rogābat: || While he was preparing to attack Italy, his friend Cineas kept asking:
+> Cineās: Sī Ītaliam superābis, quid posteā agēs? || Cineas: If you conquer Italy, what will you do afterward?
+> Pyrrhus: Siciliam occupābō. || Pyrrhus: I'll seize Sicily.
+> Cineās: Et deinde? || Cineas: And then?
+> Pyrrhus: Inde ad Āfricam nāvigābimus et multa oppida expugnābimus. || Pyrrhus: From there we'll sail to Africa and storm many towns.
+> Cineās: Certē Graeciae quoque tōtī imperābis. Quid dēnique faciēmus? || Cineas: Surely you'll rule all of Greece too. What will we do in the end?
+> Pyrrhus: Tum, amīce, quiēscēmus! Cotīdiē bene cēnābimus, vīnum bibēmus, gaudēbimus. || Pyrrhus: Then, my friend, we'll rest! Every day we'll dine well, drink wine and be merry.
+> Cineās: Sed hodiē ōtium, vīnum, amīcōs habēs. Cūr nōn iam quiēscis? || Cineas: But today you have leisure, wine and friends. Why don't you rest now?
+> Pyrrhus diū cōgitābat. Respondēre nōn poterat; bellum tamen parābat. || Pyrrhus thought for a long time. He could not answer; still, he went on preparing for war.
+q: What did Pyrrhus love? | War | Quiet / Sicily / Wine
+q: What will he do after Italy? | Seize Sicily | Sail to Africa / Rest / Go home
+q: What does he want to do in the end? | Rest and enjoy himself | Conquer Rome again / Write a book / Build a town
+q: What is Cineas' point? | He could have all that now | The war will be short / Africa is too far / Wine is dangerous
+q: What does Pyrrhus do about it? | He goes on preparing for war | He stays home / He sends Cineas away / He sails to Africa
+ok: Pyrrhus, Cineās
+talk: You are a restless king with great plans. Tell a friend what you used to do, what you will do next, and what after that, and defend yourself when they ask why you don't rest now.

@@ -1,0 +1,55 @@
+name: Gerund, gerundive, supine
+goal: Say the art of living, by reading, in order to see, and what must be done
+words: copia, cognosco, erro, absum, facilis, cerno, hora, magnitudo, reperio, reliquus, quinquaginta, ambulo, ducenti, mirabilis, cupidus, imus, nauigo, metior, meridies, umbra, quinque
+- The verb as a noun | "Reading is fun" uses a verb as a noun. As the subject Latin takes the infinitive: *Legere iuvat*. In the other cases it takes the gerund, with *-nd-* and the endings of a neuter singular. There is no plural.
+t: case | gerund | meaning
+t: genitive | legendī | of reading
+t: dative | legendō | for reading
+t: accusative | ad legendum | for reading, in order to read
+t: ablative | legendō | by reading
+- What it is used for | The genitive goes with nouns and adjectives: *ars scrībendī* (the art of writing), *cupidus discendī* (eager to learn). The ablative tells how: *Legendō discimus* (we learn by reading). The accusative stands after *ad*. Do not confuse it with the present participle: *legēns* is a person who is reading.
+- The gerundive | With an object Latin prefers another build. Instead of "of reading books" it says, word for word, "of books to-be-read": *librōrum legendōrum*. The gerundive is an adjective in *-ndus, -a, -um* that agrees with its noun: *ad urbem videndam* (to see the city), *in agrō colendō* (in working the field).
+- To, in order to | You now have three good ways to state a purpose, and *causā* with a genitive is as common as *ad*. It stands after its word.
+t: way | Latin | English
+t: ut + subjunctive | Vēnērunt ut pācem peterent. | They came to ask for peace.
+t: ad + gerundive | Vēnērunt ad pācem petendam. | They came to ask for peace.
+t: genitive + causā | Vēnērunt pācis petendae causā. | They came to ask for peace.
+- What must be done | The gerundive with *sum* means "must be done": *Carthāgō dēlenda est* (Carthage must be destroyed). The person who has to do it stands in the dative, not with *ab*: *Hic liber mihi legendus est* (I must read this book). A verb without an object is used in the neuter: *Nōbīs currendum est* (we must run). English has kept several gerundives: an agenda is "things to be done", a memorandum "a thing to be remembered".
+- The supine | It has two forms. The one in *-um* goes with verbs of motion and states a purpose: *Cubitum eō* (I'm going to bed), *Lēgātōs mīsērunt pācem petītum*. The one in *-ū* goes with a few adjectives: *mīrābile dictū* (amazing to tell), *facile factū* (easy to do). The stem is that of the perfect participle.
+d: Ars ___ difficilis est. (scrībō) | scrībendī | gerund, genitive
+d: ___ discimus. (legō, "by reading") | Legendō | gerund, ablative
+d: Mīlitēs ad ___ parātī sunt. (pugnō) | pugnandum | ad with the accusative
+d: Vēnērunt ad urbem ___. (videō) | videndam | gerundive: agrees with urbem
+d: Cupidus sum librōrum ___. (legō) | legendōrum | agrees with librōrum
+d: Lēgātī pācis petendae ___ vēnērunt. (for the sake of) | causā / grātiā | stands after its genitive
+d: Carthāgō ___ est. (dēleō) | dēlenda | must be destroyed
+d: Hic liber ___ legendus est. (ego) | mihi | the person is in the dative
+d: Hostēs veniunt: nōbīs ___ est. (fugiō) | fugiendum | no object: neuter
+d: Lēgātōs mīsērunt pācem ___. (petō, supine) | petītum | after a verb of motion
+d: Hoc facile est ___. (dīcō, supine) | dictū | with an adjective: -ū
+d: The art of living is difficult. (vīvō) | Ars vīvendī difficilis est / Difficilis est ars vīvendī / Ars vīvendī est difficilis | -
+d: She learned by listening. (audiō, discō) | Audiendō didicit / Didicit audiendō | -
+d: He came to see the city. (ad with the gerundive) | Ad urbem videndam vēnit / Vēnit ad urbem videndam | -
+d: The letter must be written. | Epistula scrībenda est / Scrībenda est epistula | -
+d: We must fight. (pugnō) | Nōbīs pugnandum est / Pugnandum nōbīs est / Pugnandum est nōbīs / Pugnandum est | dative for the person
+d: You must read this book. (to one) | Hic liber tibi legendus est / Tibi hic liber legendus est / Hic liber legendus est tibi / Liber hic tibi legendus est | the book is the subject
+d: They came to ask for peace. (gerundive with causā) | Pācis petendae causā vēnērunt / Vēnērunt pācis petendae causā | -
+f: participles : lego, scribo, uideo, deleo
+read: Quanta est terra?
+> Eratosthenēs, vir doctissimus, Alexandrīae vīvēbat, ubi maxima erat cōpia librōrum legendōrum. || Eratosthenes, a very learned man, lived in Alexandria, where there was an enormous supply of books to read.
+> Cupidus erat terrae mētiendae. Quis autem tōtam terram ambulandō mētīrī potest? || He was eager to measure the earth. But who can measure the whole earth by walking?
+> Legendō cognōvit in urbe Syēnē puteum esse altum: ūnō diē annī sōl merīdiē in īmā aquā vidēbātur, nec ūlla erat umbra. || By reading he learned that in the city of Syene there was a deep well: on one day of the year the sun could be seen at noon in the water at the bottom, and there was no shadow.
+> Eōdem diē et eādem hōrā Alexandrīae umbrae cernēbantur. Causa quaerenda erat. || On the same day and at the same hour shadows could be seen in Alexandria. The cause had to be found.
+> "Terra" inquit "rotunda est. Umbrā mētiendā magnitūdinem terrae reperiēmus!" || "The earth", he said, "is round. By measuring a shadow we shall find out the size of the earth!"
+> Itaque eō diē umbram mēnsus est: sōl ā summō caelō quīnquāgēsimam partem circulī aberat. || So on that day he measured a shadow: the sun was a fiftieth part of a circle away from the top of the sky.
+> Deinde sciendum erat quantum Syēnē abesset. Hominēs ad viam mētiendam missī nūntiāvērunt quīnque mīlia stadiōrum esse. || Next he had to know how far away Syene was. Men sent to measure the road reported that it was five thousand stadia.
+> Reliqua facilia erant intellēctū: circulus terrae est ducentōrum quīnquāgintā mīlium stadiōrum. || The rest was easy to understand: the circle of the earth is two hundred and fifty thousand stadia.
+> Mīrābile dictū! Ūnus homō nōn nāvigandō sed cōgitandō terram mēnsus est, nec multum errāvit. || Amazing to tell! One man measured the earth not by sailing but by thinking, and he was not far wrong.
+> Ad magna reperienda nōn semper magnīs māchinīs opus est: oculīs ūtendum est et cōgitandum. || To discover great things we do not always need great machines: we must use our eyes, and think.
+ok: Eratosthenēs, Syēnē, Alexandrīae
+q: Cuius reī Eratosthenēs cupidus erat? | Terrae mētiendae | Librōrum vēndendōrum / Bellī gerendī / Aurī quaerendī
+q: Quid in puteō vidēbātur? | Sōl | Lūna / Piscis / Aurum
+q: Quid Eratosthenēs Alexandrīae mēnsus est? | Umbram | Puteum / Mare / Librum
+q: Cūr hominēs missī sunt? | Ad viam mētiendam | Ad aquam portandam / Ad librōs emendōs / Ad puteum faciendum
+q: Quōmodo ūnus homō terram mēnsus est? | Cōgitandō | Nāvigandō / Ambulandō / Pugnandō
+talk: You are planning a journey to Athens. Say what must be done, by whom and with what purpose, what you are eager to do there, and how you mean to learn Greek; the tutor, who has made the trip, finds things you forgot.

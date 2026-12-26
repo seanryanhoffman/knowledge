@@ -1,0 +1,52 @@
+name: Who does it, and to whom
+goal: Tell the subject from the object with the article and the endings
+words: ὁ, φίλος, ἵππος, ὄνος, λύκος, δοῦλος, ἀδελφός, γεωργός, λίθος, ἄρτος, οἶνος, ποταμός, ἀγρός, ἰατρός, υἱός, φέρω, ἔχω, βλέπω, διώκω, φεύγω, ἐσθίω, θαυμάζω, πίπτω
+- The ending does the work | English shows who does what by the order of the words. Greek shows it by the ending. *Ὁ λύκος τὸν ἵππον βλέπει* and *τὸν ἵππον ὁ λύκος βλέπει* both mean "the wolf (LÜ-koss) sees the horse (HIP-poss)". The order only shows what is stressed. So never guess from the order: look at the article and the ending.
+- The article: *ὁ* and *τόν* | Greek has a word for "the", and it changes with the job of its noun. For a masculine subject it is *ὁ* (ho), for the object *τόν* (ton). In the plural they are *οἱ* (hoy) and *τούς* (tooss). The article is your best friend in reading, because it names the case even when you have never met the noun. *Ὁ* and *οἱ* have no accent of their own.
+- Nominative and accusative | The form for the subject is the nominative; it is what the dictionary lists. The form for the object is the accusative. A large family of nouns, the second declension, has *-ος* and *-ον*, plural *-οι* and *-ους*. *Φίλος* (P'I-loss) is a friend.
+t: case | singular | plural
+t: nominative (subject) | ὁ φίλος | οἱ φίλοι
+t: accusative (object) | τὸν φίλον | τοὺς φίλους
+- "A friend" and "the friend" | Greek has no word for "a": *φίλον ἔχει* (P'I-lon E-k'ay) is "he has a friend". On the other hand it often puts "the" before a name, *ὁ Λυσίας*, and before things in general. Leave that "the" out in English. It also stands where English says "his" or "her", if the owner is clear: *ὁ γεωργὸς τὸν υἱὸν βλέπει*, "the farmer (ge-awr-GOSS) sees his son (hwee-OSS)".
+- The verb: *-ει* and *-ουσι* | For now you need two endings. One person or thing has *-ει*: *φέρει* (P'E-ray; carries). More than one has *-ουσι* or *-ουσιν*: *φέρουσι* (P'E-roo-si). The *ν* is added before a vowel and at the end of a sentence. The verb contains "he", "she", "it" or "they", so *φέρει* alone is a full sentence.
+t: English | singular | plural
+t: carry, bring | φέρει | φέρουσι(ν)
+t: have | ἔχει | ἔχουσι(ν)
+t: see, look at | βλέπει | βλέπουσι(ν)
+t: chase | διώκει | διώκουσι(ν)
+t: flee | φεύγει | φεύγουσι(ν)
+t: is, are | ἐστί(ν) | εἰσί(ν)
+- The accent moves by rule | The accent of a noun stays on the same syllable as long as it can. But if the last syllable is long, the accent may not stand further back than the second to last. So *ἄνθρωπος* has *ἀνθρώπους* (an-T'RAW-pooss). The ending *-οι* counts as short here: *ἄνθρωποι*. And a circumflex on the second to last needs a short last syllable: *δοῦλος* (DOO-loss; slave), but *δούλους*.
+- Is and are | *Ἐστί* (is) and *εἰσί* (ay-SEE; are) have no object. What follows them describes the subject, so it stays nominative and has no article: *ὁ φίλος ἰατρός ἐστιν* (the friend is a doctor, ee-ah-TROSS).
+d: ὁ ὄνος ___ φέρει. (ὁ ἄρτος) | τὸν ἄρτον | object: accusative
+d: ___ τὸν ὄνον βλέπει. (ὁ λύκος) | ὁ λύκος | subject: nominative
+d: ὁ γεωργὸς ___ ἔχει. (ἵππος, plural) | ἵππους | plural object: -ους
+d: ___ τὸν ποταμὸν βλέπουσιν. (ὁ δοῦλος, plural) | οἱ δοῦλοι | plural subject: -οι
+d: τοὺς λίθους ὁ ὄνος ___. (carries) | φέρει | the donkey is the subject: -ει
+d: οἱ ἵπποι τὸν λύκον ___. (flee from) | φεύγουσιν / φεύγουσι | φεύγω takes a plain object
+d: ὁ ἰατρὸς ___ θαυμάζει. (ὁ ἄνθρωπος, plural) | τοὺς ἀνθρώπους | long ending, so the accent moves
+d: τὸν γεωργὸν ὁ ἵππος ___. (sees) | βλέπει | the horse sees the farmer
+d: οἱ ἀδελφοὶ ἰατροί ___. (are) | εἰσιν / εἰσι | -
+d: ὁ Λυσίας ___ ἐστίν. (φίλος) | φίλος | after ἐστίν: nominative
+d: The slave has wine. | ὁ δοῦλος οἶνον ἔχει / ὁ δοῦλος ἔχει οἶνον / οἶνον ἔχει ὁ δοῦλος / οἶνον ὁ δοῦλος ἔχει | no article: some wine
+d: The wolves chase the donkey. | οἱ λύκοι τὸν ὄνον διώκουσιν / οἱ λύκοι τὸν ὄνον διώκουσι / οἱ λύκοι διώκουσι τὸν ὄνον / οἱ λύκοι διώκουσιν τὸν ὄνον / τὸν ὄνον διώκουσιν οἱ λύκοι / τὸν ὄνον οἱ λύκοι διώκουσιν | -
+d: The farmer admires the horses. | ὁ γεωργὸς τοὺς ἵππους θαυμάζει / ὁ γεωργὸς θαυμάζει τοὺς ἵππους / τοὺς ἵππους ὁ γεωργὸς θαυμάζει / τοὺς ἵππους θαυμάζει ὁ γεωργός | -
+d: The friends do not see the field. | οἱ φίλοι τὸν ἀγρὸν οὐ βλέπουσιν / οἱ φίλοι τὸν ἀγρὸν οὐ βλέπουσι / οἱ φίλοι οὐ βλέπουσι τὸν ἀγρόν / οἱ φίλοι οὐ βλέπουσιν τὸν ἀγρόν / τὸν ἀγρὸν οἱ φίλοι οὐ βλέπουσιν | οὐ stands before the verb
+d: The brother is a farmer. | ὁ ἀδελφὸς γεωργός ἐστιν / ὁ ἀδελφός ἐστι γεωργός / ὁ ἀδελφός ἐστιν γεωργός / γεωργός ἐστιν ὁ ἀδελφός | the word without the article is what he is
+d: The horse flees, but the donkey carries the stones. | ὁ ἵππος φεύγει, ἀλλ’ ὁ ὄνος τοὺς λίθους φέρει / ὁ ἵππος φεύγει, ἀλλὰ ὁ ὄνος τοὺς λίθους φέρει / ὁ ἵππος φεύγει, ἀλλ’ ὁ ὄνος φέρει τοὺς λίθους / ὁ ἵππος φεύγει, ἀλλὰ ὁ ὄνος φέρει τοὺς λίθους | ἀλλά drops its last vowel before a vowel
+f: cases : ἵππος, ἄνθρωπος, δοῦλος
+read: Ὁ ἵππος καὶ ὁ ὄνος
+> Ὁ γεωργὸς ἵππον καὶ ὄνον ἔχει. || The farmer has a horse and a donkey.
+> ὁ ἵππος τὸν γεωργὸν φέρει. ὁ ὄνος τοὺς λίθους φέρει. || The horse carries the farmer. The donkey carries the stones.
+> λύκος τὸν ὄνον βλέπει καὶ διώκει. || A wolf sees the donkey and chases it.
+> ὁ ἵππος τὸν λύκον βλέπει καὶ φεύγει. || The horse sees the wolf and runs away.
+> ποῦ ἐστιν ὁ γεωργός; τὸν ἵππον διώκει! || Where is the farmer? He is chasing the horse!
+> ὁ ὄνος τοὺς λίθους ἔχει καὶ οὐ φεύγει. || The donkey has the stones and does not run away.
+> ἀλλ’ οἱ λίθοι πίπτουσιν, καὶ φεύγει ὁ λύκος. || But the stones fall, and it is the wolf that runs away.
+> ὁ γεωργὸς τὸν ὄνον θαυμάζει καὶ ἄρτον φέρει. || The farmer admires the donkey and brings bread.
+> ὁ ὄνος τὸν ἄρτον ἐσθίει. ὁ ἵππος βλέπει. || The donkey eats the bread. The horse looks on.
+q: What does the donkey carry? | Stones | The farmer / Wine / Bread
+q: What does the horse do when it sees the wolf? | It runs away | It chases the wolf / It drops the stones / It eats
+q: Why does the wolf flee? | The stones fall | The farmer comes / The horse chases it / A slave shouts
+q: Who gets bread in the end? | The donkey | The horse / The wolf / The slave
+talk: You stand on a Greek farm with a farmer, a slave, a horse, a donkey and a wolf. Say in short sentences who sees, has, carries, chases and flees from whom, and answer the tutor's questions about it.

@@ -1,0 +1,63 @@
+name: Demosthenes: the night the news came
+goal: Read how a city learned that the enemy was on the road to its gates
+words: πρύτανις, καταλαμβάνω, ἐμπίμπρημι, θόρυβος, πλήρης, ὑστεραία, βουλή, χρηματίζω, ἀπαγγέλλω, παράγω, κῆρυξ, ἀγορεύω, παρέρχομαι, σωτηρία, πρίν
+- The greatest orator | Demosthenes (384 to 322 BC) fought for years, with speeches, against the rising power of Philip of Macedon, and lost. In 330 BC an enemy put him on trial, in effect for his whole career. In his reply, "On the Crown", he takes the Athenians back to an evening in 339 BC when they heard that Philip had occupied Elatea, on the road to Athens. It is perhaps the most admired page of Greek oratory, and it contains hardly a single adjective.
+- Who runs the city | You need the names of the institutions to see the picture.
+t: word | what it was
+t: ὁ δῆμος | the people, the whole body of citizens
+t: ἡ ἐκκλησία | the assembly on the hill, open to every citizen
+t: ἡ βουλή | the council of five hundred, which prepared the business
+t: οἱ πρυτάνεις | the fifty on duty in the council, who dined together at public cost
+t: ὁ κῆρυξ | the herald, who opened the debate with "Who wishes to speak?"
+- Before: *πρίν* | After a positive sentence *πρίν* takes the infinitive, with the subject in the accusative: *πρὶν ἐκείνην χρηματίσαι* (before it had done its business). After "not" it means "until" and has a finite verb: *οὐκ ἀπῆλθον πρὶν εἶδον αὐτόν* (I did not leave until I saw him). The mistake is to use a finite verb both times, as English does.
+- *Ὡς* toward people | With a person in the accusative *ὡς* means "to": *ὡς τοὺς πρυτάνεις* (to the prytaneis), *ὡς βασιλέα* (to the king). To places you go with *εἰς* or *πρός*. The same sentence has a second *ὡς* right after, and that one is "that".
+- What an apostrophe hides | Orators drop short vowels before a vowel. If a rough breathing follows, *τ* becomes *θ* and *π* becomes *φ*, so the word changes its look. Read aloud and fill in the missing vowel.
+t: written | full form
+t: ἧκε δ’ ἀγγέλλων | ἧκε δὲ ἀγγέλλων
+t: μετὰ ταῦθ’ οἱ μὲν | μετὰ ταῦτα οἱ μὲν
+t: τὰ γέρρ’ ἐνεπίμπρασαν | τὰ γέρρα ἐνεπίμπρασαν
+t: ἀνίστατ’ οὐδείς | ἀνίστατο οὐδείς
+t: τὸν ἐροῦνθ’ ὑπὲρ σωτηρίας | τὸν ἐροῦντα ὑπὲρ σωτηρίας
+- The one who will | The article with a future participle means "someone to do it": *ὁ ἐρῶν* (someone to speak), *οἱ σώσοντες* (those who will save us, people to save us). *Καλεῖ τὸν ἐροῦντα* is "she is calling for the man who will speak".
+- How he builds the silence | First short imperfects, and everybody runs: *ἐκάλουν, μετεπέμποντο, ἐπορεύεσθε*. Then come three genitive absolutes that say who was there and could have spoken: *ἁπάντων μὲν τῶν στρατηγῶν παρόντων, ἁπάντων δὲ τῶν ῥητόρων, καλούσης δὲ τῆς πατρίδος*. And still nobody. In the text that follows he steps forward himself. (The words that the edition brackets as added by a later hand are left out here.)
+- The other kind of orator | Isocrates (436 to 338 BC) never spoke in public. He wrote speeches to be read, in long, smooth, balanced sentences, and taught half the leading men of Greece. If Demosthenes is a storm, Isocrates is a calm river, and for learners he is an easy next step.
+d: Ἧκεν ἀγγέλλων τις ___ τοὺς πρυτάνεις. ("to", said of people) | ὡς | -
+d: Πρὶν τὴν βουλὴν ___, ὁ δῆμος ἄνω καθῆτο. (ἔρχομαι, aorist, "before the council came") | ἐλθεῖν | πρίν with the infinitive
+d: Θορύβου ___ ἦν ἡ πόλις. ("full") | πλήρης | with the genitive
+d: Τοῦ κήρυκος πολλάκις ___ οὐδεὶς ἀνέστη. (ἐρωτάω, "although the herald asked") | ἐρωτῶντος | genitive absolute
+d: Ὁ κῆρυξ ἐρωτᾷ τίς ἀγορεύειν ___. (βούλομαι) | βούλεται | -
+d: Ἡ πατρὶς καλεῖ τὸν ___. (ἐρῶ, "the man who will speak") | ἐροῦντα | future participle
+d: Τῇ ___ οἱ πρυτάνεις τὴν βουλὴν ἐκάλουν. ("on the next day") | ὑστεραίᾳ | ἡμέρᾳ is understood
+d: Ἀγγέλλει τις ὡς ἡ πόλις ___. (καταλαμβάνω, perfect passive, "has been taken") | κατείληπται | -
+d: ___ εἶπεν ἃ ἤκουσεν. (καὶ ἐκεῖνος, run together) | Κἀκεῖνος | -
+d: It was evening. (ἑσπέρα) | Ἑσπέρα ἦν / Ἦν ἑσπέρα | -
+d: Who wants to speak? (ἀγορεύω) | Τίς ἀγορεύειν βούλεται / Τίς βούλεται ἀγορεύειν | the herald's question
+d: Nobody stood up. (ἀνίστημι, aorist) | Οὐδεὶς ἀνέστη / Ἀνέστη οὐδείς | -
+d: They were sending for the generals. (μεταπέμπομαι, imperfect) | Τοὺς στρατηγοὺς μετεπέμποντο / Μετεπέμποντο τοὺς στρατηγούς | -
+d: At daybreak you went to the assembly. (ἅμα τῇ ἡμέρᾳ; πορεύομαι, imperfect; several) | Ἅμα τῇ ἡμέρᾳ εἰς τὴν ἐκκλησίαν ἐπορεύεσθε / Ἅμα τῇ ἡμέρᾳ ἐπορεύεσθε εἰς τὴν ἐκκλησίαν / Ἐπορεύεσθε ἅμα τῇ ἡμέρᾳ εἰς τὴν ἐκκλησίαν / Ὑμεῖς ἅμα τῇ ἡμέρᾳ εἰς τὴν ἐκκλησίαν ἐπορεύεσθε | -
+d: Before he spoke, everyone was silent. (πρίν, αὐτός, λέγω, aorist; σιγάω, imperfect) | Πρὶν αὐτὸν εἰπεῖν, πάντες ἐσίγων / Πάντες ἐσίγων πρὶν αὐτὸν εἰπεῖν / Πρὶν εἰπεῖν αὐτόν, πάντες ἐσίγων / Πρὶν αὐτὸν εἰπεῖν, ἐσίγων πάντες / Πάντες ἐσίγων πρὶν εἰπεῖν αὐτόν | accusative and infinitive
+f: imperfect : καλέω, ἐρωτάω
+f: middle imperfect : μάχομαι, πείθω
+f: cases : κῆρυξ, πατρίς
+read: Ἑσπέρα μὲν γὰρ ἦν
+src: Demosthenes, On the Crown (18) 169-170
+> ἑσπέρα μὲν γὰρ ἦν, ἧκε δ’ ἀγγέλλων τις ὡς τοὺς πρυτάνεις ὡς Ἐλάτεια κατείληπται. || It was evening, and someone came to the prytaneis with the news that Elatea had been taken.
+> καὶ μετὰ ταῦθ’ οἱ μὲν εὐθὺς ἐξαναστάντες μεταξὺ δειπνοῦντες || After that some of them got up at once in the middle of their dinner,
+> τούς τ’ ἐκ τῶν σκηνῶν τῶν κατὰ τὴν ἀγορὰν ἐξεῖργον καὶ τὰ γέρρ’ ἐνεπίμπρασαν, || began to clear the people out of the stalls in the marketplace and set fire to the wickerwork;
+> οἱ δὲ τοὺς στρατηγοὺς μετεπέμποντο καὶ τὸν σαλπικτὴν ἐκάλουν· καὶ θορύβου πλήρης ἦν ἡ πόλις. || others sent for the generals and called for the trumpeter; and the city was full of uproar.
+> τῇ δ’ ὑστεραίᾳ, ἅμα τῇ ἡμέρᾳ, οἱ μὲν πρυτάνεις τὴν βουλὴν ἐκάλουν εἰς τὸ βουλευτήριον, || The next day, at daybreak, the prytaneis called the council to the council house,
+> ὑμεῖς δ’ εἰς τὴν ἐκκλησίαν ἐπορεύεσθε, || while you made your way to the assembly,
+> καὶ πρὶν ἐκείνην χρηματίσαι καὶ προβουλεῦσαι πᾶς ὁ δῆμος ἄνω καθῆτο. || and before the council had dealt with the matter and drafted its proposal, the whole people was sitting up there.
+> καὶ μετὰ ταῦτα ὡς ἦλθεν ἡ βουλὴ καὶ ἀπήγγειλαν οἱ πρυτάνεις τὰ προσηγγελμέν’ ἑαυτοῖς || After that, when the council had come and the prytaneis had announced the news brought to them,
+> καὶ τὸν ἥκοντα παρήγαγον κἀκεῖνος εἶπεν, || and had brought forward the man who had come, and he had spoken,
+> ἠρώτα μὲν ὁ κῆρυξ τίς ἀγορεύειν βούλεται παρῄει δ’ οὐδείς. || the herald asked, "Who wishes to speak?" but nobody came forward.
+> πολλάκις δὲ τοῦ κήρυκος ἐρωτῶντος οὐδὲν μᾶλλον ἀνίστατ’ οὐδείς, || The herald asked many times, and still nobody stood up,
+> ἁπάντων μὲν τῶν στρατηγῶν παρόντων, ἁπάντων δὲ τῶν ῥητόρων, || although all the generals were there, and all the public speakers,
+> καλούσης δὲ τῆς πατρίδος τὸν ἐροῦνθ’ ὑπὲρ σωτηρίας· || and although our country was calling for someone to speak for its safety.
+q: Πότε ἦλθεν ὁ ἀγγέλλων; | Ἑσπέρας | Ὄρθρου / Μεσημβρίας / Ἅμα τῇ ἡμέρᾳ
+q: Τί ἐποίουν οἱ πρυτάνεις ὅτε ἐκεῖνος ἧκεν; | Ἐδείπνουν | Ἐκάθευδον / Ἐμάχοντο / Τὴν βουλὴν ἐκάλουν
+q: Ποῦ ἐκάθητο ὁ δῆμος τῇ ὑστεραίᾳ; | Ἐν τῇ ἐκκλησίᾳ | Ἐν τῷ βουλευτηρίῳ / Ἐν ταῖς σκηναῖς / Παρὰ ταῖς ναυσίν
+q: Τί ἠρώτα ὁ κῆρυξ; | Τίς ἀγορεύειν βούλεται | Ποῦ ἐστιν ὁ Φίλιππος / Τίς τὴν Ἐλάτειαν ἔλαβεν / Διὰ τί φεύγετε
+q: Τίς ἀνέστη; | Οὐδείς | Στρατηγός / Ὁ κῆρυξ / Πάντες οἱ ῥήτορες
+ok: σώσοντες, ἐροῦντα, ἐρωτῶντος, κἀκεῖνος, ἐξαναστάντες, δειπνοῦντες, ἐξεῖργον, σαλπικτὴν, βουλευτήριον, προβουλεῦσαι, προσηγγελμέν’
+talk: You are the messenger who has just run into the dining hall of the prytaneis. Tell them what has happened, what you saw on the way, and what the enemy will do before the assembly can meet; the tutor asks for facts, one after the other.

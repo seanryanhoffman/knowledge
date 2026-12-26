@@ -1,0 +1,67 @@
+name: Homer: sing, goddess, of the anger
+goal: Turn epic Greek into Attic in your head and read the first lines of the Iliad
+words: μῆνις, ἀείδω, μυρίος, ἥρως, οἰωνός, τεύχω, τελέω, ἐρίζω, ἄναξ, ἔρις, συνίημι, στρατός, ὄλλυμι, οὕνεκα, θοός, στέμμα, σκῆπτρον, λαός
+- The beginning of everything | The *Ἰλιάς* was composed around 700 BC or a little earlier, out of a long tradition of singers. It does not tell the whole war for Troy, only some weeks in the tenth year: the anger of Achilles, and what it cost. The first word of the poem, and of European literature, is that anger: *μῆνιν*. Every educated Greek for a thousand years knew these lines by heart.
+- An artificial old language | Nobody ever spoke Homer's Greek. It is mostly Ionic, with older pieces from other dialects that fit the verse. You know most of the words already in Attic dress, so learn a handful of correspondences and the rest opens up.
+t: Homer | Attic | what it is
+t: Ἀχιλῆος, βασιλῆϊ | Ἀχιλλέως, βασιλεῖ | nouns in -εύς
+t: Πηληϊάδεω | Πηλείδου | genitive of men in -ης
+t: Πριάμοιο | Πριάμου | genitive in -οιο
+t: οἰωνοῖσι | οἰωνοῖς | dative plural in -οισι
+t: κύνεσσιν | κυσίν | dative plural in -εσσι
+t: νῆας | ναῦς | accusative plural, ships
+t: νοῦσος | νόσος | ου for ο
+t: ἔμμεναι | εἶναι | infinitive in -μεναι
+- The augment is optional | In epic a past tense may go without its augment: *τεῦχε* (Attic *ἔτευχε*, it was making), *λίσσετο* (*ἐλίσσετο*, he was begging), *ὄρσε* (*ὦρσε*, he stirred up), *ὀλέκοντο* (they were perishing). Look at the ending and the sense, not at the front of the word. *Ἔθηκε* in line 2 has its augment, as in Attic.
+- "The" is still "he" | What became the article is in Homer usually a pronoun: *ὁ γὰρ ἦλθε* is "for he came", which this edition prints as *ὃ γὰρ*. Nouns stand without an article: *θεά, βουλή, λαοί*. The same word can also be the relative, "who".
+- Two heroes: the dual | The quarrel is between two men, so the verb and participle are in the dual: *διαστήτην ἐρίσαντε* (the two of them parted after a quarrel). So too *σφωε* (those two), *Ἀτρεΐδα δύω* (the two sons of Atreus) and *κοσμήτορε λαῶν* (the two leaders of the people).
+- The hexameter | Each line has six feet. A foot is "long short short" or "long long"; the fifth is nearly always "long short short", and the sixth has two syllables. The words were chanted to a lyre. In line 1 the last two vowels of *Πηληϊάδεω* are read as one.
+t: foot | syllables of line 1 | lengths
+t: 1 | μῆ-νιν ἄ- | long short short
+t: 2 | -ει-δε θε- | long short short
+t: 3 | -ὰ Πη- | long long
+t: 4 | -λη-ϊ-ά- | long short short
+t: 5 | -δεω Ἀ-χι- | long short short
+t: 6 | -λῆ-ος | long short
+- Phrases that come back | A singer built his lines from ready pieces that fill a certain space: *ἄναξ ἀνδρῶν* (lord of men) is almost always Agamemnon, *δῖος Ἀχιλλεύς* (godlike Achilles), *θοὰς ἐπὶ νῆας Ἀχαιῶν* (to the swift ships of the Achaeans). The ships are swift even when they lie on the beach. When you know a hundred such phrases, you read Homer faster than Plato.
+d: Οἱ ποιηταὶ τὴν τοῦ ___ μῆνιν ᾄδουσιν. (the Attic form of Ἀχιλῆος) | Ἀχιλλέως | -έως like βασιλέως
+d: Τὰ σώματα τοῖς ___ ἔδωκεν. (the Attic form of κύνεσσιν) | κυσίν / κυσὶν / κυσί / κυσὶ | from κύων
+d: Ὁ ἱερεὺς ἦλθεν ἐπὶ τὰς ___. (the Attic form of νῆας) | ναῦς | -
+d: Ὁ θεὸς κακὴν ___ ἔπεμψεν. (the Attic form of νοῦσον) | νόσον | -
+d: Ὁ ἱερεὺς πάντας ___. (λίσσετο with its augment) | ἐλίσσετο | -
+d: Ὁ ἱερεὺς στέμματα ἐν ταῖς ___ ἔχει. (χείρ) | χερσὶν / χερσίν / χερσὶ / χερσί | -
+d: Ὁ Ἀγαμέμνων ἦν ἄναξ ___. (ἀνήρ) | ἀνδρῶν | lord of men
+d: Ὁ ἱερεὺς ἦλθε ___ τὴν θυγατέρα. (λύομαι, future participle, "to ransom") | λυσόμενος | purpose
+d: Τίς τῶν θεῶν αὐτοὺς ἐποίησε ___; (μάχομαι, infinitive) | μάχεσθαι | -
+d: Sing of the anger, goddess! (ἀείδω, μῆνις) | Μῆνιν ἄειδε, θεά / Ἄειδε μῆνιν, θεά / Ἄειδε, θεά, μῆνιν / Μῆνιν ἄειδε, ὦ θεά | sing with the accusative
+d: The will of Zeus was being accomplished. (βουλή; τελέω, imperfect passive, Attic form) | Ἡ τοῦ Διὸς βουλὴ ἐτελεῖτο / Ἡ βουλὴ τοῦ Διὸς ἐτελεῖτο / Ἐτελεῖτο ἡ τοῦ Διὸς βουλή / Ἡ βουλὴ ἡ τοῦ Διὸς ἐτελεῖτο | Homer: ἐτελείετο
+d: Which of the gods sent the disease? (νόσος, πέμπω) | Τίς τῶν θεῶν τὴν νόσον ἔπεμψεν / Τίς τῶν θεῶν ἔπεμψε τὴν νόσον / Τίς τῶν θεῶν ἔπεμψεν τὴν νόσον / Τίς θεῶν τὴν νόσον ἔπεμψεν | -
+d: Agamemnon did not honor the priest. (τιμάω, aorist) | Ὁ Ἀγαμέμνων τὸν ἱερέα οὐκ ἐτίμησεν / Ἀγαμέμνων τὸν ἱερέα οὐκ ἐτίμησεν / Ὁ Ἀγαμέμνων οὐκ ἐτίμησε τὸν ἱερέα / Ἀγαμέμνων οὐκ ἐτίμησε τὸν ἱερέα / Ὁ Ἀγαμέμνων οὐκ ἐτίμησεν τὸν ἱερέα | -
+d: The soldiers were dying of the disease. (ἀποθνῄσκω, imperfect; νόσος, dative) | Οἱ στρατιῶται τῇ νόσῳ ἀπέθνῃσκον / Οἱ στρατιῶται ἀπέθνῃσκον τῇ νόσῳ / Τῇ νόσῳ ἀπέθνῃσκον οἱ στρατιῶται / Ἀπέθνῃσκον οἱ στρατιῶται τῇ νόσῳ | -
+f: cases : κύων, χείρ, ἱερεύς
+f: aorist : τιμάω, πέμπω
+read: Μῆνιν ἄειδε, θεά
+src: Homer, Iliad 1.1-16
+> μῆνιν ἄειδε θεὰ Πηληϊάδεω Ἀχιλῆος || Sing, goddess, of the anger of Achilles, son of Peleus,
+> οὐλομένην, ἣ μυρί’ Ἀχαιοῖς ἄλγε’ ἔθηκε, || the accursed anger that brought the Achaeans countless pains
+> πολλὰς δ’ ἰφθίμους ψυχὰς Ἄϊδι προΐαψεν || and hurled many strong souls down to Hades,
+> ἡρώων, αὐτοὺς δὲ ἑλώρια τεῦχε κύνεσσιν || souls of heroes, and made the men themselves a prey for dogs
+> οἰωνοῖσί τε πᾶσι, Διὸς δ’ ἐτελείετο βουλή, || and for all the birds, and the will of Zeus was being fulfilled,
+> ἐξ οὗ δὴ τὰ πρῶτα διαστήτην ἐρίσαντε || from the time when first the two quarreled and parted,
+> Ἀτρεΐδης τε ἄναξ ἀνδρῶν καὶ δῖος Ἀχιλλεύς. || the son of Atreus, lord of men, and godlike Achilles.
+> τίς τ’ ἄρ σφωε θεῶν ἔριδι ξυνέηκε μάχεσθαι; || Which of the gods, then, brought the two together in strife, to fight?
+> Λητοῦς καὶ Διὸς υἱός· ὃ γὰρ βασιλῆϊ χολωθεὶς || The son of Leto and Zeus. For he, in anger at the king,
+> νοῦσον ἀνὰ στρατὸν ὄρσε κακήν, ὀλέκοντο δὲ λαοί, || stirred up an evil plague through the army, and the people were perishing,
+> οὕνεκα τὸν Χρύσην ἠτίμασεν ἀρητῆρα || because he had dishonored Chryses, the priest,
+> Ἀτρεΐδης· ὃ γὰρ ἦλθε θοὰς ἐπὶ νῆας Ἀχαιῶν || he, the son of Atreus. For Chryses came to the swift ships of the Achaeans
+> λυσόμενός τε θύγατρα φέρων τ’ ἀπερείσι’ ἄποινα, || to ransom his daughter, bringing a boundless ransom
+> στέμματ’ ἔχων ἐν χερσὶν ἑκηβόλου Ἀπόλλωνος || and holding in his hands the wreaths of Apollo who shoots from afar,
+> χρυσέῳ ἀνὰ σκήπτρῳ, καὶ λίσσετο πάντας Ἀχαιούς, || on a golden staff, and he begged all the Achaeans,
+> Ἀτρεΐδα δὲ μάλιστα δύω, κοσμήτορε λαῶν· || but most of all the two sons of Atreus, the leaders of the people:
+q: Τίνος μῆνιν ἀείδει ἡ θεά; | Τοῦ Ἀχιλλέως | Τοῦ Ἕκτορος / Τοῦ Ὀδυσσέως / Τοῦ Πριάμου
+q: Τίνες ἤρισαν; | Ἀχιλλεὺς καὶ Ἀγαμέμνων | Ζεὺς καὶ Ἀπόλλων / Ἕκτωρ καὶ Ἀχιλλεύς / Χρύσης καὶ Λητώ
+q: Τίς τὴν νόσον ἔπεμψεν; | Ὁ Ἀπόλλων | Ὁ Ζεύς / Ὁ Ἅιδης / Ὁ Χρύσης
+q: Διὰ τί ὁ θεὸς ὠργίζετο; | Ὁ Ἀγαμέμνων τὸν ἱερέα ἠτίμασεν | Οἱ Ἀχαιοὶ ἔφυγον / Ὁ ἱερεὺς ἀπέθανεν / Ὁ Ἀχιλλεὺς οὐκ ἐμάχετο
+q: Τί βούλεται ὁ Χρύσης; | Τὴν θυγατέρα λύσασθαι | Τὸν Ἀχιλλέα ἀποκτεῖναι / Χρυσὸν λαβεῖν / Οἴκαδε πλεῦσαι
+ok: οἰωνοῖσί, σφωε, νοῦσον, ἀπερείσι’
+talk: You are a singer at a feast. The host (the tutor) asks you who quarreled, why, and which god was behind it. Tell the beginning of the story in your own simple Attic, and slip in one phrase from Homer.

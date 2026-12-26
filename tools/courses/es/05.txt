@@ -1,0 +1,59 @@
+name: Verbs in -er and -ir, and questions
+goal: Talk about eating, reading and living, and ask who, what, where, when and why
+words: comer, beber, vivir, leer, escribir, aprender, comprender, abrir, vender, correr, deber, recibir, creer, compartir, dónde, cuándo, porque, cuánto, cuál, desayuno, almuerzo, cena, comida, arroz, frijol, carne, pollo, pescado, huevo, sopa, ensalada, fruta, manzana, naranja, plátano, verdura, tomate, papa, cebolla, sal, azúcar, leche, jugo, cerveza, vino, té, restaurante, carta, pregunta, respuesta, periódico, apartamento, algo, nada, junto
+- Two patterns, almost the same | Verbs in *-er* like *comer* (to eat) and verbs in *-ir* like *vivir* (to live) share their endings. They differ only with "we": *comemos*, but *vivimos*. In the other forms, where *hablar* has an *a*, these have an *e*: *hablas*, *comes*, *vives*.
+t: person | comer | vivir
+t: yo | como | vivo
+t: tú | comes | vives
+t: él, ella, usted | come | vive
+t: nosotros, nosotras | comemos | vivimos
+t: ustedes, ellos, ellas | comen | viven
+- Should: *deber* | *Deber* plus the plain form of a verb means "should" or "must": *Debes comer algo* (You should eat something). Only *deber* changes; the second verb stays as it is in the dictionary. There is no "to" between them.
+- Learning to, believing that | *Aprender* needs *a* before another verb: *Aprendo a cocinar* (I'm learning to cook). After *creer* you need *que*, even where English drops "that": *Creo que Ana vive aquí* (I think Ana lives here).
+- Question words | They all carry a written accent, and the verb usually comes right after them: *¿Dónde vive Ana?* There is nothing like "does" or "do". When the subject is named, it goes after the verb.
+t: Spanish | English | example
+t: qué | what | ¿Qué comes?
+t: quién, quiénes | who | ¿Quién vive aquí?
+t: dónde | where | ¿Dónde vives?
+t: cuándo | when | ¿Cuándo llegan?
+t: cómo | how | ¿Cómo estás?
+t: por qué | why | ¿Por qué corres?
+t: cuánto, -a, -os, -as | how much, how many | ¿Cuántas manzanas compras?
+t: cuál, cuáles | which, what | ¿Cuál es tu casa?
+- Why and because | *Por qué* (why) is two words with an accent. *Porque* (because) is one word without one: *¿Por qué no comes?* *Porque no necesito nada.* (Why aren't you eating? Because I don't need anything.) Notice *no* and *nada* together: in Spanish two negatives are right.
+- Small words go first | English lets a preposition hang at the end: "Who do you live with?" Spanish never does. Put it in front of the question word: *¿Con quién vives?*, *¿De qué hablan?* (What are they talking about?)
+- *Qué* or *cuál* | Use *qué* to ask for a definition or before a noun: *¿Qué es esto?*, *¿Qué libro lees?* Use *cuál* when *ser* follows and you want one answer out of several: *¿Cuál es el problema?* (What's the problem?) English says "what" there too, so this takes practice.
+d: Yo ___ en Chicago. (vivir) | vivo | yo: -o
+d: Tú ___ mucho. (leer) | lees | -
+d: Ana ___ una carta. (escribir) | escribe | one person: -e
+d: Nosotros ___ arroz con pollo. (comer) | comemos | -er verbs: -emos
+d: Nosotros ___ en un apartamento. (vivir) | vivimos | -ir verbs: -imos
+d: Ellos ___ fruta en el mercado. (vender) | venden | -
+d: ¿Usted ___ la pregunta? (comprender) | comprende | -
+d: ¿Con ___ vives? (who) | quién / quiénes | the preposition comes first
+d: ¿___ naranjas necesitas? (how many) | Cuántas | it agrees with naranjas
+d: No cocino hoy ___ estoy cansado. (because) | porque | one word, no accent
+d: ¿___ es el problema? (what) | Cuál | one answer out of several
+d: Where do you live? (to a friend) | ¿Dónde vives? / ¿Dónde vives tú? / ¿Tú dónde vives? / ¿En dónde vives? | no word for "do"
+d: What are you eating? (to a friend) | ¿Qué comes? / ¿Qué comes tú? | -
+d: Why doesn't Ana drink milk? | ¿Por qué no bebe leche Ana? / ¿Por qué Ana no bebe leche? / ¿Por qué no bebe Ana leche? / ¿Por qué no toma leche Ana? / ¿Por qué Ana no toma leche? / ¿Por qué no toma Ana leche? | beber and tomar are both "to drink"
+d: I should read more. | Debo leer más / Yo debo leer más / Debería leer más | only the first verb changes
+d: She is learning to cook. | Aprende a cocinar / Ella aprende a cocinar | aprender a
+d: I think they live here. | Creo que viven aquí / Creo que ellos viven aquí / Creo que ellas viven aquí / Yo creo que viven aquí | que cannot be left out
+f: present : comer, vivir, leer, escribir, beber
+read: Las cartas del número tres
+> Teresa vive en un apartamento pequeño en Guadalajara, en el número cinco. || Teresa lives in a small apartment in Guadalajara, at number five.
+> Hoy recibe otra carta, pero la carta no es para ella. Es para Pablo Soto, número tres. || Today she gets another letter, but the letter isn't for her. It is for Pablo Soto, number three.
+> Teresa no abre la carta. Escribe en ella: "Aquí no vive Pablo". || Teresa doesn't open the letter. She writes on it: "Pablo doesn't live here."
+> Por la tarde un hombre llega con unas manzanas. || In the afternoon a man arrives with some apples.
+> Pablo: Buenas tardes. Soy Pablo. || Pablo: Good afternoon. I'm Pablo.
+> Teresa: ¿Por qué recibo yo las cartas de usted? || Teresa: Why do I get your letters?
+> Pablo: Porque el cartero es mi hermano. Cree que debo hablar con mi vecina. || Pablo: Because the mailman is my brother. He thinks I should talk to my neighbor.
+> Teresa: ¿Y usted qué cree? || Teresa: And what do you think?
+> Pablo: Creo que mi hermano comprende todo. || Pablo: I think my brother understands everything.
+q: Where does Teresa live? | At number five | At number three / In a house / In a restaurant
+q: What does Teresa do with the letter? | She writes on it | She opens it / She reads it / She sells it
+q: What does Pablo bring? | Apples | A letter / Wine / A newspaper
+q: Who delivers the letters? | Pablo's brother | Pablo / Teresa's brother / A neighbor
+q: Why does Teresa get Pablo's letters? | The mailman wants the two of them to talk | The numbers look alike / Pablo has moved / Teresa asked for them
+talk: You are at lunch with a new coworker from Guadalajara. Ask where they live and with whom, what they eat and drink, what they read and why, and answer the same questions about yourself.

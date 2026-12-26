@@ -1,0 +1,55 @@
+name: Xenophon: two brothers and a throne
+goal: Read the first page of the Anabasis as Xenophon wrote it
+words: ἀσθενέω, ὑποπτεύω, τελευτή, μεταπέμπω, σατράπης, ἀποδείκνυμι, ἀθροίζω, ὁπλίτης, διαβάλλω, συλλαμβάνω, ἐξαιτέω, ἀποπέμπω, κινδυνεύω, ἀτιμάζω, ἐπιβουλεύω, βασιλεία, ἀναβαίνω, μήποτε
+- Your first real author | Xenophon of Athens (about 430 to 354 BC) knew Socrates and went to war as a guest. In 401 BC the Persian prince Cyrus hired more than ten thousand Greeks to take the throne from his brother. Xenophon marched with them and later wrote down the journey, the *Ἀνάβασις* ("the march up", inland from the sea). For centuries it has been the first real book of people who learn Greek: clear sentences, plain words, a good story. From here on, the readings are not simplified.
+- The present that tells the past | Real Greek slips into the present when the story moves: *γίγνονται παῖδες δύο* is "two sons were born", *Κῦρον μεταπέμπεται* "he sent for Cyrus". Translate it with an English past. The background stays in the imperfect: *ἠσθένει* (he was ill), *ἐβούλετο* (he wanted).
+- Two of a kind: the dual | For things that come in pairs, old Greek has a number of its own beside singular and plural. In Attic you meet it with hands, eyes and pairs of people. It is enough to recognize *-ω* and *-οιν* on nouns like *λόγος*, *-ε* and *-οιν* on the third declension.
+t: case | article | two brothers | two sons
+t: nominative, accusative | τώ | ἀδελφώ | παῖδε
+t: genitive, dative | τοῖν | ἀδελφοῖν | παίδοιν
+- Verbs in *-νυμι* | *Ἀπέδειξε* is the aorist of *ἀποδείκνυμι* (show, appoint). In the present these verbs go like *τίθημι*, with an *υ*: *δείκνυμι, δείκνυς, δείκνυσι, δείκνυμεν, δείκνυτε, δεικνύασι*. All other tenses are ordinary: *δείξω, ἔδειξα*. In the same family are *ζεύγνυμι* (yoke), *ὄμνυμι* (swear) and *ἀπόλλυμι* (destroy).
+- Two objects | "To make someone something" takes two accusatives, as in English: *αὐτὸν σατράπην ἐποίησε* (he made him satrap), *στρατηγὸν αὐτὸν ἀπέδειξε* (he appointed him general). In the text *ἧς* depends on *σατράπην*: "the province of which he had made him satrap".
+- Three jobs for *ὡς* in one page | *Λαβὼν Τισσαφέρνην ὡς φίλον*: "taking Tissaphernes as a friend", or so he thought. *Διαβάλλει ὡς ἐπιβουλεύοι*: he slanders him, saying "that" he was plotting; the optative leaves the claim to the speaker. *Συλλαμβάνει ὡς ἀποκτενῶν*: he arrests him "in order to" kill him, with the future participle. In each case *ὡς* shows what is in somebody's mind.
+- Planning: *ὅπως* and the future | After verbs of planning and taking care, "how to" or "that" is *ὅπως* with the future indicative: *βουλεύεται ὅπως βασιλεύσει* (he makes plans to be king). "Not" is *μή*, here in *μήποτε*. Note also *ἐπὶ τῷ ἀδελφῷ εἶναι*: "to be in his brother's power".
+- Who is "he"? | *Ὁ δέ* at the head of a sentence means "but he" and announces a change: not the person who was the subject before, but the other one. So *ὁ δὲ πείθεται* is the brother, not Tissaphernes. This tiny signal saves you much guessing.
+d: Δαρείου καὶ Παρυσάτιδος ___ παῖδες δύο. (γίγνομαι, "were born", in the present) | γίγνονται | the present that tells the past
+d: Ὁ πρεσβύτερος παρὼν ___. (τυγχάνω, imperfect) | ἐτύγχανεν / ἐτύγχανε | happened to be there
+d: Ὁ βασιλεὺς Κῦρον στρατηγὸν ___. (ἀποδείκνυμι, aorist) | ἀπέδειξεν / ἀπέδειξε | two accusatives
+d: Ὁ πατὴρ ἐφίλει τὼ ___. (παῖς, dual, "both his sons") | παῖδε | -
+d: Κῦρος ἀνέβη λαβὼν Τισσαφέρνην ___ φίλον. ("as") | ὡς | -
+d: Διαβάλλει τὸν Κῦρον ὡς ___ τῷ ἀδελφῷ. (ἐπιβουλεύω, present optative) | ἐπιβουλεύοι | his claim, not a fact
+d: Συλλαμβάνει Κῦρον ὡς ___. (ἀποκτείνω, "in order to kill him") | ἀποκτενῶν | ὡς with the future participle
+d: Κῦρος βουλεύεται ὅπως ___. (βασιλεύω, "how to be king") | βασιλεύσει | ὅπως with the future
+d: Τισσαφέρνης διαβάλλει Κῦρον πρὸς τὸν ἀδελφόν· ___ δὲ πείθεται. ("but he", the brother) | ὁ | a new subject
+d: He happened to be there. (τυγχάνω, imperfect; πάρειμι) | Παρὼν ἐτύγχανεν / Παρὼν ἐτύγχανε / Ἐτύγχανε παρών / Ἐτύγχανεν παρών | -
+d: When the father was ill, Cyrus came. (ἐπεί, ἀσθενέω, imperfect; ἔρχομαι) | Ἐπεὶ ὁ πατὴρ ἠσθένει, Κῦρος ἦλθεν / Ἐπεὶ ὁ πατὴρ ἠσθένει, ὁ Κῦρος ἦλθεν / Ἐπεὶ ἠσθένει ὁ πατήρ, Κῦρος ἦλθεν / Ἐπεὶ ἠσθένει ὁ πατήρ, ὁ Κῦρος ἦλθεν / Ἐπεὶ ὁ πατὴρ ἠσθένει, ἦλθεν ὁ Κῦρος / Ἐπεὶ ἠσθένει ὁ πατήρ, ἦλθεν ὁ Κῦρος | imperfect for the background
+d: He made his brother satrap. (ποιέω, σατράπης) | Τὸν ἀδελφὸν σατράπην ἐποίησεν / Τὸν ἀδελφὸν ἐποίησε σατράπην / Τὸν ἀδελφὸν ἐποίησεν σατράπην / Ἐποίησε τὸν ἀδελφὸν σατράπην / Ἐποίησεν τὸν ἀδελφὸν σατράπην / Σατράπην ἐποίησε τὸν ἀδελφόν / Σατράπην ἐποίησεν τὸν ἀδελφόν | -
+d: The king sends for his son. (μεταπέμπομαι) | Ὁ βασιλεὺς τὸν υἱὸν μεταπέμπεται / Ὁ βασιλεὺς μεταπέμπεται τὸν υἱόν / Μεταπέμπεται ὁ βασιλεὺς τὸν υἱόν / Τὸν υἱὸν μεταπέμπεται ὁ βασιλεύς | middle: he sends for his own ends
+d: The king is persuaded and arrests Cyrus. (πείθομαι, συλλαμβάνω) | Ὁ βασιλεὺς πείθεται καὶ συλλαμβάνει Κῦρον / Ὁ βασιλεὺς πείθεται καὶ συλλαμβάνει τὸν Κῦρον / Ὁ βασιλεὺς πείθεται καὶ Κῦρον συλλαμβάνει / Ὁ βασιλεὺς πείθεται καὶ τὸν Κῦρον συλλαμβάνει / Πείθεται ὁ βασιλεὺς καὶ συλλαμβάνει Κῦρον / Πείθεται ὁ βασιλεὺς καὶ συλλαμβάνει τὸν Κῦρον | -
+d: The mother loves the son more than the king. (φιλέω, μᾶλλον ἤ) | Ἡ μήτηρ τὸν υἱὸν μᾶλλον φιλεῖ ἢ τὸν βασιλέα / Ἡ μήτηρ φιλεῖ τὸν υἱὸν μᾶλλον ἢ τὸν βασιλέα / Ἡ μήτηρ τὸν υἱὸν φιλεῖ μᾶλλον ἢ τὸν βασιλέα / Ἡ μήτηρ μᾶλλον φιλεῖ τὸν υἱὸν ἢ τὸν βασιλέα | after ἤ the same case
+f: present : ἀποδείκνυμι
+f: aorist : ἀποδείκνυμι, συλλαμβάνω
+f: future : βασιλεύω, βουλεύω
+read: Κῦρος καὶ Ἀρταξέρξης
+src: Xenophon, Anabasis 1.1.1-4
+> Δαρείου καὶ Παρυσάτιδος γίγνονται παῖδες δύο, πρεσβύτερος μὲν Ἀρταξέρξης, νεώτερος δὲ Κῦρος· || Darius and Parysatis had two sons, of whom the elder was Artaxerxes and the younger Cyrus.
+> ἐπεὶ δὲ ἠσθένει Δαρεῖος καὶ ὑπώπτευε τελευτὴν τοῦ βίου, ἐβούλετο τὼ παῖδε ἀμφοτέρω παρεῖναι. || When Darius was ill and suspected that the end of his life was near, he wanted both his sons to be with him.
+> ὁ μὲν οὖν πρεσβύτερος παρὼν ἐτύγχανε· || Now the elder happened to be there;
+> Κῦρον δὲ μεταπέμπεται ἀπὸ τῆς ἀρχῆς ἧς αὐτὸν σατράπην ἐποίησε, || but Cyrus he sent for, from the province of which he had made him satrap,
+> καὶ στρατηγὸν δὲ αὐτὸν ἀπέδειξε πάντων ὅσοι ἐς Καστωλοῦ πεδίον ἁθροίζονται. || and he had also appointed him commander of all the troops that muster on the plain of Castolus.
+> ἀναβαίνει οὖν ὁ Κῦρος λαβὼν Τισσαφέρνην ὡς φίλον, || So Cyrus went up, taking Tissaphernes with him as a friend,
+> καὶ τῶν Ἑλλήνων ἔχων ὁπλίτας ἀνέβη τριακοσίους, ἄρχοντα δὲ αὐτῶν Ξενίαν Παρράσιον. || and he went up with three hundred Greek hoplites and their commander, Xenias of Parrhasia.
+> ἐπεὶ δὲ ἐτελεύτησε Δαρεῖος καὶ κατέστη εἰς τὴν βασιλείαν Ἀρταξέρξης, || When Darius had died and Artaxerxes was established as king,
+> Τισσαφέρνης διαβάλλει τὸν Κῦρον πρὸς τὸν ἀδελφὸν ὡς ἐπιβουλεύοι αὐτῷ. || Tissaphernes slandered Cyrus to his brother, saying that he was plotting against him.
+> ὁ δὲ πείθεται καὶ συλλαμβάνει Κῦρον ὡς ἀποκτενῶν· || The brother believed it and arrested Cyrus in order to put him to death;
+> ἡ δὲ μήτηρ ἐξαιτησαμένη αὐτὸν ἀποπέμπει πάλιν ἐπὶ τὴν ἀρχήν. || but his mother begged him off and sent him back again to his province.
+> ὁ δ’ ὡς ἀπῆλθε κινδυνεύσας καὶ ἀτιμασθείς, || When Cyrus had gone away, after being in danger and in disgrace,
+> βουλεύεται ὅπως μήποτε ἔτι ἔσται ἐπὶ τῷ ἀδελφῷ, ἀλλά, ἢν δύνηται, βασιλεύσει ἀντ’ ἐκείνου. || he made plans never again to be in his brother's power but, if he could, to be king in his place.
+> Παρύσατις μὲν δὴ ἡ μήτηρ ὑπῆρχε τῷ Κύρῳ, φιλοῦσα αὐτὸν μᾶλλον ἢ τὸν βασιλεύοντα Ἀρταξέρξην. || His mother Parysatis was on the side of Cyrus, for she loved him more than the reigning king Artaxerxes.
+q: Τίς πρεσβύτερος ἦν; | Ἀρταξέρξης | Κῦρος / Τισσαφέρνης / Ξενίας
+q: Τί ἐβούλετο Δαρεῖος ἀσθενῶν; | Ἀμφοτέρους τοὺς παῖδας παρεῖναι | Τὸν Κῦρον ἀποκτεῖναι / Εἰς τὴν Ἑλλάδα πλεῦσαι / Στρατηγὸς γενέσθαι
+q: Τίνας ἔχων ἀνέβη ὁ Κῦρος; | Ὁπλίτας τριακοσίους | Ἱππέας χιλίους / Οὐδένα / Τὴν μητέρα
+q: Τίς διαβάλλει τὸν Κῦρον; | Τισσαφέρνης | Παρύσατις / Δαρεῖος / Ξενίας
+q: Τίνα μᾶλλον ἐφίλει ἡ μήτηρ; | Τὸν Κῦρον | Τὸν Ἀρταξέρξην / Τὸν Τισσαφέρνην / Τὸν Δαρεῖον
+ok: Καστωλοῦ, ἁθροίζονται, Παρράσιον
+talk: You are Cyrus, back in your province. Tell a friend you trust what happened at your father's deathbed, who slandered you and what you are planning now; the tutor is the friend and asks who else knows about it.

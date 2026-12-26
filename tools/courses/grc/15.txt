@@ -1,0 +1,62 @@
+name: The wooden walls
+goal: Tell what happened, step by step, and choose between "did" and "was doing"
+words: ἐκκλησία, ῥήτωρ, ναυμαχία, ξύλινος, ξύλον, ὀλίγος, στενός, βάρβαρος, βουλεύω, σημαίνω, κομίζω, καίω, φαίνω, ὁρμάω, εὐθύς, θεάομαι, τριήρης, ἐλευθερία, ἀμύνω, θάπτω, νεκρός, πρῶτος, κρίνω, οὕτως, βασιλεύω, ἀκρόπολις, καλέω
+- One point, not a line | The aorist reports an action as one whole: it happened, done. The imperfect of unit 9 shows it going on. *Ἔγραψεν* is "he wrote it", *ἔγραφεν* "he was writing". A story moves forward in aorists, while the imperfects paint the background. This difference in how you look at an action is called aspect. English speakers tend to use the imperfect for everything past; the normal past tense of a story is the aorist.
+- The endings with *-σα* | Most verbs build it like the future: augment, stem, *σ*, and then endings with *α*. The changes before *σ* are the same: *γράψω*, *ἔγραψα*; *πείσω*, *ἔπεισα*; *ποιήσω*, *ἐποίησα*. This type is called the first aorist.
+t: person | loosened | wrote
+t: I | ἔλυσα | ἔγραψα
+t: you, one | ἔλυσας | ἔγραψας
+t: he, she, it | ἔλυσε(ν) | ἔγραψε(ν)
+t: we | ἐλύσαμεν | ἐγράψαμεν
+t: you, several | ἐλύσατε | ἐγράψατε
+t: they | ἔλυσαν | ἔγραψαν
+- After *λ, μ, ν, ρ* | Here the *σ* is lost and the vowel before it grows longer: *μένω*, *ἔμεινα* (I stayed); *ἀγγέλλω*, *ἤγγειλα* (I reported); *ἀποκτείνω*, *ἀπέκτεινα* (I killed); *σημαίνω*, *ἐσήμηνα* (I showed); *φαίνω*, *ἔφηνα*; *κρίνω*, *ἔκρινα*; *ἀμύνω*, *ἤμυνα*.
+- The middle | Its endings have the *α* too. *Ἀπεκρίνατο* (he answered) is one of the commonest words in dialogue.
+t: person | stopped | answered
+t: I | ἐπαυσάμην | ἀπεκρινάμην
+t: you, one | ἐπαύσω | ἀπεκρίνω
+t: he, she, it | ἐπαύσατο | ἀπεκρίνατο
+t: we | ἐπαυσάμεθα | ἀπεκρινάμεθα
+t: you, several | ἐπαύσασθε | ἀπεκρίνασθε
+t: they | ἐπαύσαντο | ἀπεκρίναντο
+- Without the augment | Only a statement about the past has the augment. The infinitive and the commands go without it. *Παῦσαι* is both the active infinitive (to stop someone) and the middle command (stop!).
+t: form | active | middle
+t: infinitive | γράψαι | παύσασθαι
+t: to one | γράψον | παῦσαι
+t: to several | γράψατε | παύσασθε
+- Aspect in commands | Without the augment the aorist says nothing about the past. *Γράψον τὴν ἐπιστολήν* asks for one complete act (write the letter), *γράφε* for a process or habit (keep writing, write regularly). In the same way *βούλομαι γράψαι* is "I want to write it (and finish)". When in doubt about a single act, take the aorist. With *μή*, though, use the present command: *μὴ γράφε*. Forbidding a single act has a form of its own, in unit 27.
+- Entering a state | With verbs for a state the aorist often marks its beginning: *ἐβασίλευσε* (he became king), *ἐδάκρυσε* (he burst into tears), *ἐσιώπησε* (he fell silent). A few first aorists are irregular: *καλέω*, *ἐκάλεσα*; *γελάω*, *ἐγέλασα*; *καίω*, *ἔκαυσα*; *δοκεῖ*, *ἔδοξε* (it was decided).
+d: ὁ ποιητὴς μῦθον ___. (γράφω, aorist) | ἔγραψεν / ἔγραψε | done, one whole act
+d: οἱ Ἀθηναῖοι ἀγγέλους ___. (πέμπω, aorist) | ἔπεμψαν | -
+d: ἡμεῖς τοῦ στρατηγοῦ ___. (ἀκούω, aorist) | ἠκούσαμεν | augment: ἀ becomes ἠ
+d: τί ___, ὦ παῖ; (ποιέω, aorist) | ἐποίησας | ε becomes η before σ
+d: ὁ γέρων ἐν τῇ πόλει ___. (μένω, aorist) | ἔμεινεν / ἔμεινε | no σ after ν, longer vowel
+d: ὁ ἄγγελος τὴν ναυμαχίαν ___. (ἀγγέλλω, aorist) | ἤγγειλεν / ἤγγειλε | -
+d: "οὐκ οἴκοι ἐστίν," ___ ὁ δοῦλος. (ἀποκρίνομαι, aorist) | ἀπεκρίνατο | -
+d: βούλομαι τὴν πόλιν ___. (σῴζω, aorist infinitive) | σῶσαι | no augment
+d: ὦ δοῦλε, τὴν θύραν ___. (κόπτω, aorist command) | κόψον | to one: -σον
+d: ὦ ἄνδρες, τοὺς νεκροὺς ___. (θάπτω, aorist command) | θάψατε | to several: -σατε
+d: ὅτε ἥκομεν, ὁ διδάσκαλος ἐπιστολὴν ___. (was writing) | ἔγραφεν / ἔγραφε | in progress: imperfect
+d: The rhetor persuaded the citizens. | ὁ ῥήτωρ τοὺς πολίτας ἔπεισεν / ὁ ῥήτωρ ἔπεισε τοὺς πολίτας / ὁ ῥήτωρ ἔπεισεν τοὺς πολίτας / τοὺς πολίτας ἔπεισεν ὁ ῥήτωρ / ἔπεισεν ὁ ῥήτωρ τοὺς πολίτας / ὁ ῥήτωρ τοὺς πολίτας ἔπεισε | θ disappears before σ
+d: The barbarians burned the city. | οἱ βάρβαροι τὴν πόλιν ἔκαυσαν / οἱ βάρβαροι ἔκαυσαν τὴν πόλιν / τὴν πόλιν ἔκαυσαν οἱ βάρβαροι / ἔκαυσαν οἱ βάρβαροι τὴν πόλιν | -
+d: The women were weeping, but the old man laughed. (δέ) | αἱ μὲν γυναῖκες ἐδάκρυον, ὁ δὲ γέρων ἐγέλασεν / αἱ γυναῖκες ἐδάκρυον, ὁ δὲ γέρων ἐγέλασεν / αἱ μὲν γυναῖκες ἐδάκρυον, ὁ δὲ γέρων ἐγέλασε | background: imperfect; event: aorist
+d: Write a letter to your father! (one letter, one person) | γράψον ἐπιστολὴν τῷ πατρί / ἐπιστολὴν γράψον τῷ πατρί / γράψον τῷ πατρὶ ἐπιστολήν / τῷ πατρὶ ἐπιστολὴν γράψον / τῷ πατρὶ γράψον ἐπιστολήν / ἐπιστολὴν τῷ πατρὶ γράψον / γράψον ἐπιστολὴν πρὸς τὸν πατέρα | one complete act: aorist
+d: We did not want to burn the ships. (ἐθέλω, imperfect) | οὐκ ἠθέλομεν τὰς ναῦς καῦσαι / οὐκ ἠθέλομεν καῦσαι τὰς ναῦς / τὰς ναῦς οὐκ ἠθέλομεν καῦσαι / τὰς ναῦς καῦσαι οὐκ ἠθέλομεν | -
+f: aorist : γράφω, ποιέω, μένω, πείθω
+f: middle aorist : παύω, ἀποκρίνω
+read: Τὰ ξύλινα τείχη
+> Ξέρξης ὁ τῶν Περσῶν βασιλεὺς ἐπὶ τὴν Ἑλλάδα ἐστράτευσεν. οἱ οὖν Ἀθηναῖοι ἀγγέλους εἰς Δελφοὺς ἔπεμψαν. || Xerxes, king of the Persians, marched against Greece. So the Athenians sent messengers to Delphi.
+> "τὰ ξύλινα τείχη τὴν πόλιν σώσει," ἀπεκρίνατο ἡ Πυθία. || "The wooden walls will save the city," answered the Pythia.
+> ἐν τῇ ἐκκλησίᾳ ἐβουλεύοντο οἱ πολῖται· "τί ἐσήμηνεν ὁ θεός;" || In the assembly the citizens were debating: "What did the god mean?"
+> οἱ μὲν γέροντες τὴν ἀκρόπολιν ἔλεγον· ξύλα γὰρ πάλαι περὶ τὴν ἀκρόπολιν ἦν. || The old men said it meant the Acropolis; for long ago there were timbers around the Acropolis.
+> ὁ δὲ Θεμιστοκλῆς ἐβόησεν· "καὶ αἱ νῆες ξύλιναί εἰσιν! ἐν ταῖς ναυσὶν ἡ ἐλευθερία." || But Themistocles shouted: "Ships are wooden too! Our freedom lies in the ships."
+> καὶ ἔπεισε τοὺς Ἀθηναίους. τὰς γυναῖκας καὶ τοὺς παῖδας εἰς τὰς νήσους ἐκόμισαν, ὀλίγοι δὲ γέροντες ἐν τῇ ἀκροπόλει ἔμειναν. || And he persuaded the Athenians. They brought the women and children to the islands, but a few old men stayed on the Acropolis.
+> οἱ βάρβαροι τὴν ἀκρόπολιν ἔκαυσαν καὶ τοὺς γέροντας ἀπέκτειναν. || The barbarians burned the Acropolis and killed the old men.
+> ἀλλ’ ἐν Σαλαμῖνι, ἐν στενῇ θαλάττῃ, αἱ τῶν Ἑλλήνων τριήρεις εὐθὺς ὥρμησαν. ἡ ναυμαχία δεινὴ ἦν. || But at Salamis, in narrow waters, the Greek triremes attacked at once. The sea battle was terrible.
+> Ξέρξης ἀπὸ τοῦ ὄρους ἐθεᾶτο. πρῶτον μὲν ἐγέλα, ἔπειτα δὲ ἐδάκρυσεν. || Xerxes was watching from the mountain. At first he was laughing, but then he burst into tears.
+> οὕτως τὰ ξύλινα τείχη τὴν πόλιν ἔσωσεν. || In this way the wooden walls saved the city.
+q: What did the old men take the wooden walls to be? | The Acropolis | The ships / The houses / The islands
+q: Where did the women and children go? | To the islands | To Delphi / To the Acropolis / To the ships
+q: Where did the sea battle take place? | In narrow waters | On the open sea / In a river / Near Delphi
+q: What did Xerxes do in the end? | He wept | He laughed / He fought / He burned his ships
+talk: You are a messenger who has just come from a great battle at sea. Report to the assembly step by step what each side did and what was going on meanwhile, answer the citizens' questions, and tell them what to do now.

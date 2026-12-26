@@ -901,3 +901,26 @@ details.info[open]>summary{margin-bottom:10px}
 .lph .nv{font-size:19px;line-height:1.4}.lph .ro{font-size:14px;color:var(--ink2)}.lph .sl{font-size:13.5px;color:var(--mut);letter-spacing:.02em}.lph .note{margin:3px 0 0;font-size:12.5px}
 @media(max-width:560px){.lph{grid-template-columns:minmax(0,1fr)}.lbook{padding:0 10px}}
 .fc .lnat{font-family:var(--serif);font-size:28px;line-height:1.35;color:var(--ink);margin:0 0 10px}
+
+/* ---------- full language courses ---------- */
+.lgs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:10px;margin-bottom:6px}.lnm{font-size:.6em;color:var(--mut);font-weight:400;margin-left:6px}
+.lgn{display:flex;gap:28px;flex-wrap:wrap;margin-bottom:4px}.lgn b{font-family:var(--serif);font-weight:500;font-size:28px;margin-right:7px}.lgn span{color:var(--mut);font-size:14px}
+.lgu{display:grid;grid-template-columns:30px minmax(0,1fr) 90px;gap:10px;align-items:center;padding:10px 0;border-top:1px solid var(--line);color:var(--ink)}.lgu:hover b{text-decoration:underline}.lgu i{font-style:normal;font-size:13px;color:var(--mut);text-align:center}.lgu.done i{color:var(--green)}.lgu b{display:block;font-weight:600;font-size:15px}.lgu small{display:block;color:var(--mut);font-size:13px;line-height:1.45;margin-top:1px}
+.lgsrc{margin-top:26px}.lgsrc a{text-decoration:underline}
+em.lt{font-style:normal;font-family:var(--serif);color:var(--ink);font-size:1.05em}.qx b.lt{all:unset;font-weight:600;color:var(--ink)}
+.ltb{overflow-x:auto;margin:4px 0 6px}.ltb table{border-collapse:collapse;font-size:15px;min-width:min(100%,340px)}.ltb th,.ltb td{text-align:left;padding:6px 16px 6px 0;border-bottom:1px solid var(--line);vertical-align:top}.ltb th{font-weight:500;font-size:12.5px;color:var(--mut)}.ltb td{color:var(--ink2)}
+.lread{margin:12px 0 26px}.lrl{display:grid;grid-template-columns:30px minmax(0,1fr);gap:6px;padding:3px 6px 3px 0;border-radius:8px}.lrl.on{background:var(--bg2)}.lrl p{margin:0;max-width:none;font-family:var(--serif);font-size:20px;line-height:1.75;color:var(--ink)}.lrl p.lre{font-family:inherit;font-size:14.5px;line-height:1.55;color:var(--mut);margin:0 0 8px}
+.lrn{background:none;border:0;color:var(--mut);font:inherit;font-size:12.5px;cursor:pointer;padding:9px 0 0;align-self:start}.lrn:hover{color:var(--ink)}
+.lw{cursor:pointer;border-radius:4px}.lw:hover,.lw.on,.lw:focus-visible{background:var(--bg3);outline:none}
+.lwp{position:sticky;bottom:14px;z-index:5;background:var(--bg3);border:1px solid var(--line2);border-radius:12px;padding:11px 15px;font-size:15px;line-height:1.55;color:var(--ink2);box-shadow:0 6px 24px rgba(0,0,0,.35)}.lwp[hidden]{display:none}.lwp b{color:var(--ink);font-weight:600;margin-right:6px}
+.pmain h2.lrt{text-transform:none;letter-spacing:0;font-family:var(--serif);font-weight:500;font-size:24px;color:var(--ink);margin-bottom:4px}
+.larea small{display:block}.lgs .larea{align-self:stretch;justify-content:flex-start}.lgs .note{margin:0}
+.lrq .card{margin-bottom:10px}.lrq .card p{margin:0 0 10px}
+.ltype{display:flex;gap:8px;max-width:560px;margin:0 auto}.ltype .in{flex:1;font-size:18px;padding:10px 14px}.lkeys{display:flex;flex-wrap:wrap;gap:5px;justify-content:center;margin:10px 0 0}.lkeys .ic{min-width:34px;text-align:center;font-size:15px}.lgk{margin:10px 0 0}
+.lgap{display:inline-block;min-width:74px;border-bottom:2px solid var(--mut2);color:var(--green)}.qq small{font-size:.65em;color:var(--mut);font-family:inherit;margin-left:4px}.qq .note{font-size:15px}
+.lnat2{font-family:var(--serif);font-size:21px;line-height:1.4;color:var(--ink);margin:6px 0}
+.lmean{font-size:21px;line-height:1.4;color:var(--ink);margin:0 0 8px}.lex{margin:10px 0 0;font-size:16px;line-height:1.5;color:var(--ink2)}.lex span{font-family:var(--serif);font-size:18px;color:var(--ink)}.lex small{display:block;color:var(--mut);font-size:13.5px}.lcard .lex{margin-top:5px}.lcard .lex span{font-size:16px}
+@media(max-width:560px){.lgu{grid-template-columns:26px minmax(0,1fr)}.lgu .lbar{grid-column:2}.lsteps:has(a:nth-child(5)) a{font-size:13.5px;padding:9px 2px}.lrl p{font-size:19px}}
+/* Newsreader has no Greek and misplaces some long marks */
+.lnm{font-family:var(--serif)}
+.lgf,[lang=la],[lang=grc]{--serif:'Gentium Book Plus',Newsreader,Georgia,serif}em.lt[lang=la],em.lt[lang=grc],b[lang=la],b[lang=grc]{font-family:var(--serif)}

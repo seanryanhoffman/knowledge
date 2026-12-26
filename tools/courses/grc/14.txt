@@ -1,0 +1,70 @@
+name: What the oracle said
+goal: Say what will happen, what you will do and what you hope
+words: αὔριον, ἐλπίζω, πλοῦτος, χρυσίον, μάχη, εὐδαίμων, διαβαίνω, καταλύω, στρατεύω, στρατιά, ἀγγέλλω, συμβουλεύω, πέρσης, τύχη, εἰ, ἤδη, δεσμός, τέκνον, ψεύδω, λαμπρός
+- A *σ* before the ending | The future is the present with an added *σ*: *λύω* (I loosen), *λύσω* (I will loosen). The endings are those you know, active and middle, and there is no augment. English needs "will" or "shall"; Greek does it in one word.
+t: person | active | middle
+t: I | λύσω | λύσομαι
+t: you, one | λύσεις | λύσῃ, λύσει
+t: he, she, it | λύσει | λύσεται
+t: we | λύσομεν | λυσόμεθα
+t: you, several | λύσετε | λύσεσθε
+t: they | λύσουσι(ν) | λύσονται
+- What the *σ* does to the stem | It melts with a consonant just as in *φύλαξ* and *ἐλπίσι*. Verbs in *-άω*, *-έω* and *-όω* lengthen their vowel instead of melting, so the future has none of the circumflexes of unit 13.
+t: stem ends in | future | example
+t: π, β, φ, πτ | -ψω | γράφω, γράψω; πέμπω, πέμψω
+t: κ, γ, χ, ττ | -ξω | ἄγω, ἄξω; πράττω, πράξω
+t: τ, δ, θ, most in ζ | -σω | πείθω, πείσω; σῴζω, σώσω
+t: α, ε | -ησω | νικάω, νικήσω; ποιέω, ποιήσω
+t: ο | -ωσω | δηλόω, δηλώσω
+- No *σ* after *λ, μ, ν, ρ* | These verbs, and those in *-ίζω* with more than two syllables, have a future that melts like *ποιῶ*: *μένω*, *μενῶ, μενεῖς, μενεῖ* (I will stay); *ἀγγέλλω*, *ἀγγελῶ* (one *λ*); *βάλλω*, *βαλῶ*; *νομίζω*, *νομιῶ*. Compare *μένει* (he stays) with *μενεῖ* (he will stay). One accent makes the difference.
+- Active now, middle later | Many everyday verbs, above all of the senses and the body, have a middle future with an active meaning. There is no rule to tell you which, so learn the future with the verb. The word list gives it as the second form. *Τὴν τύχην οὐδεὶς φεύξεται* is "no one will escape his fate".
+t: present | future | meaning
+t: ἀκούω | ἀκούσομαι | I will hear
+t: λαμβάνω | λήψομαι | I will take
+t: φεύγω | φεύξομαι | I will flee
+t: ὁράω | ὄψομαι | I will see
+t: μανθάνω | μαθήσομαι | I will learn
+t: γιγνώσκω | γνώσομαι | I will know
+t: βαίνω | βήσομαι | I will go
+t: ἀποθνῄσκω | ἀποθανοῦμαι | I will die
+t: γίγνομαι | γενήσομαι | I will become
+- I will be | *Εἰμί* has the future *ἔσομαι*. Its third person singular is short: *ἔσται*, not with an *ε* in the middle.
+t: person | singular | plural
+t: I, we | ἔσομαι | ἐσόμεθα
+t: you | ἔσῃ, ἔσει | ἔσεσθε
+t: he, she, it; they | ἔσται | ἔσονται
+- Futures from another stem | *Λέγω* has *ἐρῶ* (I will say), *ἔχω* has *ἕξω* with a rough breathing, *φέρω* has *οἴσω*, and for *ἔρχομαι* Attic says *εἶμι* (I will go), which looks like a present. *Πείσομαι* belongs to two verbs: *πείθομαι* (I will obey) and *πάσχω* (I will suffer).
+- About to, and hoping | *Μέλλω* with an infinitive, usually a future one, means "be about to, be going to": *μέλλω γράψειν* (I'm about to write). *Ἐλπίζω* (I hope) also takes the future infinitive: *ἐλπίζω νικήσειν* (I hope to win). "If" is *εἰ*, and in threats and warnings it takes the future: *εἰ μὴ φεύξῃ, ἀποθανῇ* (if you don't flee, you will die).
+d: αὔριον ἐπιστολὴν ___. (γράφω, "I will") | γράψω | φ + σ = ψ
+d: ὁ στρατηγὸς τοὺς στρατιώτας διὰ τῆς χώρας ___. (ἄγω, future) | ἄξει | γ + σ = ξ
+d: τί ___, ὦ φίλε; (ποιέω, future) | ποιήσεις | the ε becomes η
+d: οἱ σύμμαχοι τὴν πόλιν ___. (σῴζω, future) | σώσουσιν / σώσουσι | -
+d: ἡμεῖς οἴκοι ___. (μένω, future) | μενοῦμεν | no σ after ν: melts like ποιῶ
+d: τὴν ἀλήθειαν αὔριον ___, ὦ παῖδες. (ἀκούω, future) | ἀκούσεσθε | middle future: -εσθε
+d: ὁ κλέπτης τὸ χρυσίον ___. (λαμβάνω, future) | λήψεται | middle future
+d: ἡ μάχη δεινὴ ___. (εἰμί, future) | ἔσται | -
+d: σύ ποτε βασιλεὺς ___. (γίγνομαι, future) | γενήσῃ / γενήσει | -
+d: ἐλπίζω τοὺς πολεμίους ___. (νικάω, future infinitive) | νικήσειν | hoping looks ahead: future infinitive
+d: ὁ ἄγγελος τὴν νίκην ἤδη ___. (ἀγγέλλω, future) | ἀγγελεῖ | one λ, circumflex
+d: We will not flee. | οὐ φευξόμεθα | middle future
+d: What will you say to the king? (one person) | τί ἐρεῖς τῷ βασιλεῖ / τί τῷ βασιλεῖ ἐρεῖς / τί λέξεις τῷ βασιλεῖ / τί τῷ βασιλεῖ λέξεις | λέγω has the future ἐρῶ
+d: Tomorrow we will be in the city. | αὔριον ἐν τῇ πόλει ἐσόμεθα / αὔριον ἐσόμεθα ἐν τῇ πόλει / ἐν τῇ πόλει αὔριον ἐσόμεθα / ἐσόμεθα αὔριον ἐν τῇ πόλει / ἐν τῇ πόλει ἐσόμεθα αὔριον | -
+d: The general is about to cross the river. (μέλλω, διαβαίνω) | ὁ στρατηγὸς μέλλει τὸν ποταμὸν διαβήσεσθαι / ὁ στρατηγὸς τὸν ποταμὸν διαβήσεσθαι μέλλει / ὁ στρατηγὸς μέλλει διαβήσεσθαι τὸν ποταμόν / ὁ στρατηγὸς μέλλει διαβαίνειν τὸν ποταμόν / ὁ στρατηγὸς μέλλει τὸν ποταμὸν διαβαίνειν / ὁ στρατηγὸς τὸν ποταμὸν μέλλει διαβήσεσθαι / ὁ στρατηγὸς τὸν ποταμὸν μέλλει διαβαίνειν | future infinitive, sometimes the present
+d: The children will have bread and wine. | οἱ παῖδες ἄρτον καὶ οἶνον ἕξουσιν / οἱ παῖδες ἕξουσιν ἄρτον καὶ οἶνον / ἄρτον καὶ οἶνον ἕξουσιν οἱ παῖδες / τὰ παιδία ἄρτον καὶ οἶνον ἕξει / τὰ παιδία ἕξει ἄρτον καὶ οἶνον / τὰ τέκνα ἄρτον καὶ οἶνον ἕξει / τὰ τέκνα ἕξει ἄρτον καὶ οἶνον | ἔχω has the future ἕξω
+f: future : γράφω, πέμπω, ποιέω, μένω
+f: middle future : ἀκούω, λαμβάνω, γίγνομαι
+read: Ὁ Κροῖσος καὶ ὁ χρησμός
+> Κροῖσος ὁ τῶν Λυδῶν βασιλεὺς πλοῦτον καὶ στρατιὰν λαμπρὰν εἶχεν. || Croesus, king of the Lydians, had wealth and a splendid army.
+> "εὐδαίμων εἰμί," ἔλεγεν. "εἰ δὲ ἐπὶ τοὺς Πέρσας στρατεύσω, τί γενήσεται; τὸν θεὸν ἐρωτᾶν βούλομαι." || "I am a happy man," he used to say. "But if I march against the Persians, what will happen? I want to ask the god."
+> ἀγγέλους οὖν μετὰ χρυσίου εἰς Δελφοὺς πέμπει. "νικήσει ὁ Κροῖσος, ὦ Ἄπολλον; ἕξει τὴν τῶν Περσῶν χώραν;" || So he sends messengers with gold to Delphi. "Will Croesus win, Apollo? Will he have the land of the Persians?"
+> ἡ δὲ Πυθία ἀποκρίνεται· "Κροῖσος τὸν Ἅλυν ποταμὸν διαβήσεται καὶ ἀρχὴν λαμπρὰν καταλύσει." || And the Pythia answers: "Croesus will cross the river Halys and will destroy a splendid empire."
+> χαίρει ὁ βασιλεύς. "αὔριον στρατεύσομεν. οἱ Πέρσαι φεύξονται, καὶ ἐγὼ τῆς Ἀσίας ἄρξω." || The king is delighted. "Tomorrow we will march. The Persians will flee, and I will rule Asia."
+> σοφὸς δέ τις συμβουλεύει· "μὴ στράτευε, ὦ βασιλεῦ. οἱ Πέρσαι οὔτε οἶνον πίνουσιν οὔτε χρυσὸν ἔχουσιν. τί οὖν λήψῃ;" || But a wise man advises him: "Do not march, king. The Persians neither drink wine nor have gold. So what will you get?"
+> Κροῖσος δὲ οὐ πείθεται. δεινὴ γίγνεται ἡ μάχη, καὶ οἱ Πέρσαι νικῶσιν. || But Croesus does not listen. The battle is terrible, and the Persians win.
+> ἐν δεσμοῖς ὁ βασιλεὺς ἐρωτᾷ· "τί ἐψεύδου, ὦ Ἄπολλον;" || In chains the king asks: "Why did you lie, Apollo?"
+> ἡ δὲ Πυθία· "ὁ θεὸς τὴν ἀλήθειαν ἔλεγεν. ἡ ἀρχὴ ἡ λαμπρὰ Κροίσου ἦν." || And the Pythia: "The god was telling the truth. The splendid empire was that of Croesus."
+q: What does Croesus want to know from the god? | Whether he will win | Whether he will die / Where the river is / Who the wise man is
+q: What does the oracle say he will destroy? | An empire | A river / A temple / His ships
+q: Why does the wise man advise against war? | The Persians have nothing worth taking | The river is deep / The god is angry / The army is small
+q: Whose empire was meant? | Croesus' own | The Persians' / The Athenians' / Apollo's
+talk: You are the priestess at Delphi and the tutor is a king who wants to know the future. Tell him what will happen to him, his army and his children, what he will see and lose, and warn him what follows if he does not obey.

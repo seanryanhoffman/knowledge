@@ -1,0 +1,71 @@
+name: No one is wiser
+goal: Compare people and things: wiser, better, the most beautiful of all
+words: μείζων, βελτίων, ἀμείνων, κρείσσων, χείρων, ἥσσων, ἐλάσσων, πλείων, πλεῖστος, ἄριστος, μᾶλλον, μάλιστα, μάλα, αἰσχρός, ῥᾴδιος, παλαιός, ἰσχυρός, πολιτικός, τεχνίτης, ποίημα, διαλέγομαι, ἐπίσταμαι, ὅμως, σφόδρα, οὐδέτερος, μέγιστος
+- Wiser, wisest | Most adjectives add *-τερος* for "more" and *-τατος* for "most": *δίκαιος*, *δικαιότερος*, *δικαιότατος*. Both go like *μικρός* and *καλός*. If the syllable before is short, the *ο* becomes *ω*, to avoid a run of short syllables: *σοφός*, *σοφώτερος*, *σοφώτατος*, but *δεινός*, *δεινότερος*. Adjectives like *ἀληθής* have *ἀληθέστερος*, those like *σώφρων* have *σωφρονέστερος*.
+t: plain | more | most
+t: δίκαιος, just | δικαιότερος | δικαιότατος
+t: σοφός, wise | σοφώτερος | σοφώτατος
+t: ἀληθής, true | ἀληθέστερος | ἀληθέστατος
+t: σώφρων, sensible | σωφρονέστερος | σωφρονέστατος
+t: παλαιός, old | παλαίτερος | παλαίτατος
+- "Than" in two ways | Either use *ἤ* and put both things in the same case: *σοφώτερός ἐστιν ἢ σύ* (he is wiser than you). Or leave out *ἤ* and put the second thing in the genitive: *σοφώτερός ἐστί σου*. The genitive is the more elegant way and very common. "Much wiser" is *πολλῷ σοφώτερος*, "wiser by much"; "a little" is *ὀλίγῳ*.
+- Another pair: *-ίων* and *-ιστος* | Some short common adjectives have these endings instead.
+t: plain | more | most
+t: ἡδύς, sweet | ἡδίων | ἥδιστος
+t: καλός, beautiful | καλλίων | κάλλιστος
+t: αἰσχρός, ugly, shameful | αἰσχίων | αἴσχιστος
+t: ἐχθρός, hostile | ἐχθίων | ἔχθιστος
+t: ταχύς, swift | θάττων | τάχιστος
+- Good, better, best | As in English, the commonest ones are irregular. "Good" has three sets: *ἀμείνων* is better in ability or courage, *βελτίων* better in character, *κρείττων* stronger. The word list has *κρείττων*, *ἥττων* and *ἐλάττων* under σσ.
+t: plain | more | most
+t: ἀγαθός, good | ἀμείνων, βελτίων, κρείττων | ἄριστος, βέλτιστος, κράτιστος
+t: κακός, bad | κακίων, χείρων | κάκιστος, χείριστος
+t: μέγας, big | μείζων | μέγιστος
+t: μικρός, small | μικρότερος, ἐλάττων | μικρότατος, ἐλάχιστος
+t: πολύς, much, many | πλείων, πλέων | πλεῖστος
+t: ὀλίγος, little, few | ἐλάττων | ὀλίγιστος
+t: ῥᾴδιος, easy | ῥᾴων | ῥᾷστος
+- How *μείζων* is declined | All the forms in *-ων* go like *σώφρων*. Beside *μείζονα* and *μείζονες* there are shorter forms without *ν*, which are common in Attic. So *μείζω* can be singular or plural.
+t: case | m., f. | n.
+t: nominative singular | μείζων | μεῖζον
+t: genitive singular | μείζονος | μείζονος
+t: dative singular | μείζονι | μείζονι
+t: accusative singular | μείζονα, μείζω | μεῖζον
+t: nominative plural | μείζονες, μείζους | μείζονα, μείζω
+t: genitive plural | μειζόνων | μειζόνων
+t: dative plural | μείζοσι(ν) | μείζοσι(ν)
+t: accusative plural | μείζονας, μείζους | μείζονα, μείζω
+- What the superlative can mean | *Ὁ σοφώτατος πάντων* is "the wisest of all"; without an article *σοφώτατος* is often just "very wise". With *ὡς* it means "as ... as possible": *ὡς τάχιστα* (as quickly as possible).
+- Adverbs | Put *-ως* in place of the *-ων* of the genitive plural: *σοφῶν*, *σοφῶς* (wisely); *ταχέων*, *ταχέως* (quickly). For "more" use the neuter singular, *σοφώτερον*, for "most" the neuter plural, *σοφώτατα*. *Μάλα* (very) has *μᾶλλον* (more, rather) and *μάλιστα* (most, especially). "Well" is *εὖ*, "better" *ἄμεινον*, "best" *ἄριστα*.
+d: ἡ μήτηρ ___ ἐστὶ τοῦ πατρός. (δίκαιος, more) | δικαιοτέρα | feminine, like μικρά
+d: ὁ γέρων ___ ἐστιν ἢ ὁ νεανίας. (σοφός, more) | σοφώτερός | ω after a short syllable; second accent before ἐστιν
+d: Σωκράτης ___ πάντων ἦν. (σοφός, most) | σοφώτατος | -
+d: ὁ λέων ἰσχυρότερός ἐστι ___. (than the wolf: ὁ λύκος, without ἤ) | τοῦ λύκου | genitive of comparison
+d: ὁ ὄνος μείζων ἐστὶν ___ ὁ κύων. (than) | ἢ | same case on both sides
+d: ἡ Ἑλένη ___ τῶν γυναικῶν ἦν. (καλός, most) | καλλίστη | -
+d: τὸ ὕδωρ ___ ἐστι τοῦ οἴνου. (ἀγαθός, more: ἀμείνων) | ἄμεινόν | neuter; second accent before ἐστι
+d: οἱ Πέρσαι ___ ναῦς εἶχον ἢ οἱ Ἕλληνες. (more: πλείων) | πλείονας / πλείους | accusative plural
+d: τὸ ἔργον ___ ἐστιν ἢ ὁ λόγος. (χαλεπός, more) | χαλεπώτερόν | neuter
+d: ὁ ἵππος ___ τρέχει τοῦ ὄνου. (more quickly: θάττων) | θᾶττον | adverb: neuter singular
+d: ὁ Δημοσθένης ___ ἔλεγεν. (wisely) | σοφῶς | -
+d: ἐλθὲ ὡς ___. (as quickly as possible) | τάχιστα | ὡς + superlative
+d: The sea is bigger than the river. (use ἤ) | ἡ θάλαττα μείζων ἐστὶν ἢ ὁ ποταμός / μείζων ἐστὶν ἡ θάλαττα ἢ ὁ ποταμός / ἡ θάλαττα μείζων ἢ ὁ ποταμός ἐστιν / ἡ θάλαττά ἐστι μείζων ἢ ὁ ποταμός / ἡ θάλαττά ἐστιν μείζων ἢ ὁ ποταμός | μείζων is masculine and feminine
+d: No one is worse than the thief. (χείρων, genitive) | οὐδεὶς χείρων ἐστὶ τοῦ κλέπτου / οὐδεὶς χείρων ἐστὶν τοῦ κλέπτου / οὐδεὶς τοῦ κλέπτου χείρων ἐστίν / οὐδείς ἐστι χείρων τοῦ κλέπτου / οὐδείς ἐστιν χείρων τοῦ κλέπτου / τοῦ κλέπτου οὐδεὶς χείρων ἐστίν | -
+d: Freedom is the greatest good. (use the article) | ἡ ἐλευθερία τὸ μέγιστον ἀγαθόν ἐστιν / ἡ ἐλευθερία ἐστὶ τὸ μέγιστον ἀγαθόν / τὸ μέγιστον ἀγαθόν ἐστιν ἡ ἐλευθερία / ἡ ἐλευθερία ἐστὶν τὸ μέγιστον ἀγαθόν / ἡ ἐλευθερία μέγιστον ἀγαθόν ἐστιν / τὸ μέγιστον ἀγαθὸν ἡ ἐλευθερία ἐστίν | -
+d: I love my friends more than gold. (μᾶλλον, ἤ) | τοὺς φίλους μᾶλλον φιλῶ ἢ τὸν χρυσόν / φιλῶ τοὺς φίλους μᾶλλον ἢ τὸν χρυσόν / μᾶλλον φιλῶ τοὺς φίλους ἢ τὸν χρυσόν / τοὺς φίλους μᾶλλον ἢ τὸν χρυσὸν φιλῶ / τοὺς φίλους φιλῶ μᾶλλον ἢ τὸν χρυσόν / τοὺς ἐμοὺς φίλους μᾶλλον φιλῶ ἢ τὸν χρυσόν | -
+f: cases : μείζων
+ok: τεχνῖται
+read: Τίς σοφώτατος;
+> Χαιρεφῶν, Σωκράτους ἑταῖρος, εἰς Δελφοὺς ἦλθε καὶ ἤρετο· "ἆρα σοφώτερός τίς ἐστι Σωκράτους;" ἡ δὲ Πυθία ἀπεκρίνατο ὅτι οὐδεὶς σοφώτερός ἐστιν. || Chaerephon, a friend of Socrates, went to Delphi and asked: "Is anyone wiser than Socrates?" And the Pythia answered that no one is wiser.
+> ὁ δὲ Σωκράτης σφόδρα ἐθαύμασεν. "τί λέγει ὁ θεός; ἐγὼ γὰρ οὐ σοφός εἰμι." || Socrates was greatly astonished. "What does the god mean? For I am not wise."
+> ἐπὶ πολιτικόν τινα οὖν ἦλθεν, ὃς πολλοῖς σοφώτατος ἐδόκει, μάλιστα δὲ ἑαυτῷ. || So he went to a politician who seemed very wise to many, and most of all to himself.
+> διελέγετο αὐτῷ καὶ εἶπεν· "ἐγὼ τούτου τοῦ ἀνδρὸς ὀλίγῳ σοφώτερός εἰμι. οὐδέτερος γὰρ ἡμῶν καλόν τι ἐπίσταται· ἀλλ’ οὗτος μὲν νομίζει ἐπίστασθαι, ἐγὼ δ’ οὐ νομίζω." || He talked with him and said: "I am a little wiser than this man. For neither of us knows anything fine; but he thinks he knows, and I don't think so."
+> ἔπειτα ἐπὶ τοὺς ποιητὰς ἦλθεν. οὗτοι κάλλιστα μὲν ποιήματα ἐποίουν, περὶ δὲ αὐτῶν χεῖρον ἔλεγον ἢ οἱ ἄλλοι. || Then he went to the poets. They made very beautiful poems, but they spoke about them worse than other people did.
+> οἱ δὲ τεχνῖται πλείω Σωκράτους ἠπίσταντο· ὅμως δὲ καὶ τὰ μέγιστα ἐνόμιζον ἐπίστασθαι. || The craftsmen knew more than Socrates; but still they thought they knew the greatest things as well.
+> οὕτως ἔμαθεν ὃ λέγει ὁ θεός· "σοφώτατός ἐστιν ὅστις γιγνώσκει ὅτι οὐδὲν ἐπίσταται." || So he learned what the god means: "The wisest is whoever realizes that he knows nothing."
+> φίλους μὲν οὖν ὀλίγους ἐποιεῖτο, ἐχθροὺς δὲ πολλῷ πλείους. || So he made few friends, and many more enemies.
+q: What did Chaerephon ask at Delphi? | Whether anyone is wiser than Socrates | Who will win the war / Where Socrates is / Who the best poet is
+q: Why is Socrates a little wiser than the politician? | He does not think he knows what he doesn't | He has read more / He is older / He knows more poems
+q: Who knew more than Socrates in some things? | The craftsmen | The poets / The politicians / Nobody
+q: What did his questions bring him? | Many enemies | Gold / A high office / Many pupils
+talk: You and an Athenian friend argue about who is wisest, bravest and best, which city is bigger and more beautiful, and what is easier or worse. Give reasons and use both ways of saying "than".

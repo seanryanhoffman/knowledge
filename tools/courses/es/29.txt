@@ -1,0 +1,54 @@
+name: How long, since when, and until
+goal: Say how long something has been going on and what will happen when
+words: arquitecto, obra, torre, construcción, columna, plazo, época, década, etapa, temporada, reconocer, retirar, tardar, santo, durar, elegante, techo, modelo, diseñar, catedral, dios, proyecto
+ok: Antoni, Gaudí
+- *Hace* + time + *que* | For something that began in the past and still goes on, English says "have been doing". Spanish uses the plain present: *Hace tres años que estudio español* (I've been studying Spanish for three years). You are still studying, so present it is. *He estudiado* copies the English, but the present is the natural choice.
+- *Desde* and *desde hace* | *Desde* names the starting point: *Vivo aquí desde 2019* (I've lived here since 2019). *Desde hace* gives the length: *Vivo aquí desde hace cinco años* (for five years). Never say *vivo aquí por cinco años* for something that still goes on.
+- *Llevar* + gerund | This is what people say most in conversation: *Llevo una hora esperando* (I've been waiting for an hour). The time stands where English has "for an hour", with no extra word. For what you have not been doing, use *sin* + infinitive: *Llevo un mes sin fumar* (I haven't smoked for a month).
+t: pattern | example
+t: hace + time + que + present | Hace dos años que vivo aquí.
+t: present + desde hace + time | Vivo aquí desde hace dos años.
+t: llevar + time + gerund | Llevo dos años viviendo aquí.
+- *Hace* with the preterite: ago | With a finished event the same *hace* means "ago": *Llegué hace dos horas* (I arrived two hours ago). The verb tells you which one it is: *Hace dos horas que espero* (I've been waiting for two hours), *Llegué hace dos horas*.
+- Going on back then | Move the whole pattern into the past with the imperfect: *Llevaba dos años viviendo en Lima cuando la conocí* (I had been living in Lima for two years when I met her). *Hacía dos años que vivía en Lima* says the same.
+- *Cuando* looking ahead | If the moment has not come yet, the verb after *cuando* is subjunctive: *Te llamo cuando llegue* (I'll call you when I arrive). English uses the present, and so English speakers say *cuando llego* here by mistake. For habits and for the past keep the indicative: *Siempre te llamo cuando llego*, *Te llamé cuando llegué*.
+- Until, as soon as, after | The same rule holds for *hasta que* (until), *en cuanto* (as soon as), *después de que* (after) and *mientras* (as long as): *Espera hasta que vuelva* (Wait until I come back), *En cuanto termine, salimos* (As soon as I finish, we leave).
+- *Antes de que*: always subjunctive | What comes before is still open when the other thing happens, so *antes de que* always takes the subjunctive: *Vámonos antes de que llueva* (Let's go before it rains). With the same subject, use the infinitive: *antes de salir* (before leaving).
+d: ___ tres años que estudio español. (for) | Hace | -
+d: Vivo aquí ___ 2019. (since) | desde | a starting point
+d: Ana lleva una hora ___. (esperar) | esperando | llevar + gerund
+d: Nosotros ___ diez años viviendo en Barcelona. (we have been: llevar) | llevamos | still going on: present
+d: Llegué ___ dos horas. (ago) | hace | a finished event
+d: Te llamo mañana cuando ___ a casa. (llegar, yo) | llegue | still to come
+d: Todos los días me quito los zapatos cuando ___ a casa. (llegar, yo) | llego | a habit
+d: Cuando Marta ___ anoche, todos dormían. (llegar) | llegó | the past is a fact
+d: Vamos a salir antes de que ___. (llover) | llueva | always subjunctive
+d: Apaga la luz antes de ___. (salir) | salir | same person, no que
+d: No me voy hasta que tú me ___ la verdad. (decir) | digas | still to come
+d: Mi papá lleva un año sin ___. (fumar) | fumar | sin + infinitive
+d: I've been living here for five years. (llevar) | Llevo cinco años viviendo aquí / Llevo viviendo aquí cinco años / Yo llevo cinco años viviendo aquí / Llevo cinco años viviendo acá | -
+d: We've known each other since 2010. (conocerse) | Nos conocemos desde 2010 / Nos conocemos desde el 2010 / Nosotros nos conocemos desde 2010 | present, because you still do
+d: Marta left an hour ago. (irse) | Marta se fue hace una hora / Hace una hora que Marta se fue / Hace una hora que se fue Marta | -
+d: Call me when you finish. (tú, terminar) | Llámame cuando termines / Cuando termines, llámame | still to come
+d: Eat before it gets cold. (tú; enfriarse) | Come antes de que se enfríe / Come antes que se enfríe | accent on the í
+f: present subjunctive : llegar, terminar, volver, salir, ver, decir
+read: Un cliente sin prisa
+> Hay una iglesia en Barcelona que lleva más de ciento cuarenta años en construcción. || There is a church in Barcelona that has been under construction for more than a hundred and forty years.
+> La Sagrada Familia empezó en 1882. Un año después, un joven arquitecto se hizo cargo de la obra: Antoni Gaudí. || The Sagrada Familia was begun in 1882. A year later, a young architect took charge of the work: Antoni Gaudí.
+> Trabajó en ella durante más de cuarenta años, hasta su muerte. Los últimos los dedicó solo a la iglesia. || He worked on it for more than forty years, until his death. He devoted the last ones to the church alone.
+> Cuando alguien le preguntaba por el retraso, decía que su cliente no tenía prisa. Hablaba de Dios. || When someone asked him about the delay, he used to say that his client was in no hurry. He was talking about God.
+> Con los años, el hombre elegante de antes dejó de pensar en la ropa y llegó a parecer un mendigo. || Over the years, the once elegant man stopped thinking about clothes and came to look like a beggar.
+> El 7 de junio de 1926 iba caminando a una iglesia del centro, como cada tarde, cuando lo golpeó un tranvía. || On June 7, 1926 he was walking to a church downtown, as he did every afternoon, when a streetcar hit him.
+> No llevaba papeles y nadie lo reconoció. Lo llevaron a un hospital para pobres. || He was not carrying any papers and nobody recognized him. They took him to a hospital for the poor.
+> Cuando por fin lo encontraron sus amigos, ya era tarde. Murió tres días después del accidente. || When his friends finally found him, it was already late. He died three days after the accident.
+> Miles de personas salieron a la calle para despedirse de él. || Thousands of people went out into the street to say goodbye to him.
+> Gaudí sabía que no vería su iglesia terminada. Por eso hizo modelos para los arquitectos que vendrían después. || Gaudí knew that he would not see his church finished. That is why he made models for the architects who would come later.
+> Desde entonces han pasado una guerra, varios arquitectos y millones de turistas, que pagan la obra con sus entradas. || Since then there have been a war, several architects and millions of tourists, who pay for the work with their tickets.
+> Está enterrado en la cripta. Así que el arquitecto lleva un siglo dentro de su propia obra. || He is buried in the crypt. So the architect has been inside his own work for a century.
+> Cuando la visites, mira hacia arriba y tómate tu tiempo. Allí nadie tiene prisa. || When you visit it, look up and take your time. Nobody is in a hurry there.
+q: ¿Cuándo empezó la construcción? | En 1882 | En 1926 / En 1840 / En 1914
+q: ¿Quién era el cliente sin prisa? | Dios | El alcalde de Barcelona / Un turista rico / El primer arquitecto
+q: ¿Por qué nadie reconoció a Gaudí después del accidente? | Parecía un mendigo y no llevaba papeles | Era de otro país / Llevaba una máscara / Hacía años que no salía
+q: ¿Para quién hizo modelos? | Para los arquitectos que vendrían después | Para los turistas de su época / Para los niños de una escuela / Para los médicos del hospital
+q: ¿Quién paga la obra? | Los turistas, con sus entradas | El hospital / La familia de Gaudí / Los arquitectos
+talk: You meet someone in line at an office where you have both been waiting for hours. Say how long you have been living, working and studying where you are, what you did years ago, and what you will do as soon as you get out of here.

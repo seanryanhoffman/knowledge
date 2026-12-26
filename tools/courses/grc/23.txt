@@ -1,0 +1,66 @@
+name: The passive: it was done
+goal: Say what was done or will be done, and by whom
+words: μηχανή, κοῖλος, γαστήρ, σκηνή, ἕλκω, ἀνοίγω, καθαιρέω, πολιορκέω, δόλος, φυλακή, πύργος, ὕπνος, φόνος, πορθέω, φλόξ
+- Two tenses have their own passive | In the present, imperfect and perfect the middle and the passive look the same: *λύεται* is "he frees for himself" or "he is being freed". Only the aorist and the future have separate passive forms. They are easy to spot, because they usually contain *-θη-*.
+- The aorist passive: *ἐλύθην* | Augment, stem, *-θη-*, and then the endings of an active past tense. "I was freed" has nothing passive in its endings; the *-θη-* does all the work.
+t: person | was freed | was sent
+t: I | ἐλύθην | ἐπέμφθην
+t: you, one | ἐλύθης | ἐπέμφθης
+t: he, she, it | ἐλύθη | ἐπέμφθη
+t: we | ἐλύθημεν | ἐπέμφθημεν
+t: you, several | ἐλύθητε | ἐπέμφθητε
+t: they | ἐλύθησαν | ἐπέμφθησαν
+- The future passive: *λυθήσομαι* | Drop the augment, keep *-θη-* and add *-σομαι*: *λυθήσομαι, λυθήσῃ, λυθήσεται, λυθησόμεθα, λυθήσεσθε, λυθήσονται* (I will be freed, and so on). *Ἡ πόλις ληφθήσεται* is "the city will be taken".
+- What happens before the theta | The last sound of the stem adapts to the breathy *θ*. Verbs in *-εω*, *-αω* and *-οω* lengthen their vowel, as they do in the future.
+t: sound | verb | aorist passive | meaning
+t: κ, γ become χ | ἄγω, πράττω | ἤχθην, ἐπράχθην | was led, was done
+t: π, β become φ | πέμπω, λείπω | ἐπέμφθην, ἐλείφθην | was sent, was left
+t: τ, δ, θ become σ | πείθω, σῴζω | ἐπείσθην, ἐσώθην | was persuaded, was saved
+t: long vowel | ποιέω, τιμάω | ἐποιήθην, ἐτιμήθην | was made, was honored
+- Some have no theta, some hide their verb | A few use *-η-* alone, the second aorist passive: *ἐγράφην* (was written), *ἐτάφην* (was buried), *διεφθάρην* (was destroyed). Others are built on a different stem, and these you simply learn.
+t: verb | aorist passive | meaning
+t: λαμβάνω | ἐλήφθην | was taken
+t: ὁράω | ὤφθην | was seen
+t: εὑρίσκω | ηὑρέθην | was found
+t: φέρω | ἠνέχθην | was carried
+t: λέγω | ἐλέχθην, ἐρρήθην | was said
+- By whom, with what | The person who does it stands in the genitive after *ὑπό*: *ὑπὸ τοῦ βασιλέως ἐπέμφθη* (he was sent by the king). A thing stands in the dative without a preposition: *λίθῳ ἐβλήθη* (he was hit by a stone). English has "by" for both, so ask whether a person is meant.
+- Infinitive and participle | The infinitive is *λυθῆναι* (to be freed), the participle *λυθείς, λυθεῖσα, λυθέν* (freed, having been freed), genitive *λυθέντος, λυθείσης*: *ὑπὸ τοῦ πατρὸς πεισθεὶς ἔμεινεν* (persuaded by his father, he stayed).
+- Passive in form only | Several everyday verbs use *-θην* with an active meaning: *ἐβουλήθην* (I wanted), *ἐδυνήθην* (I was able), *ἐφοβήθην* (I took fright), *ἐπορεύθην* (I traveled), *διελέχθην* (I talked with). And the other way around, "was killed" is normally *ἀπέθανεν* with *ὑπό*: *ὑπὸ τοῦ ἐχθροῦ ἀπέθανεν* (he was killed by his enemy).
+d: Ἡ πόλις ὑπὸ τῶν πολεμίων ___. (λαμβάνω, aorist) | ἐλήφθη | -
+d: Οἱ ἵπποι ὑπὸ τοῦ δούλου ___. (λύω, aorist) | ἐλύθησαν | they: -θησαν
+d: Ἡ ἐπιστολὴ ὑπὸ τῆς μητρὸς ___. (γράφω, aorist) | ἐγράφη | no theta
+d: Αὔριον οἱ δοῦλοι ___. (λύω, future) | λυθήσονται | -θη- and -σομαι
+d: Ἡμεῖς ὑπὸ τοῦ στρατηγοῦ ___. (πέμπω, aorist) | ἐπέμφθημεν | π becomes φ
+d: Ὁ στρατιώτης ___ ἐβλήθη. (λίθος, "by a stone") | λίθῳ | a thing: dative, no ὑπό
+d: Ταῦτα ___ τοῦ Σωκράτους ἐλέχθη. ("by") | ὑπὸ / ὑπό | a person: ὑπό and the genitive
+d: Ὁ παῖς ὑπὸ τοῦ κυνὸς ___ ἔφυγεν. (φοβέω, "frightened") | φοβηθεὶς / φοβηθείς | aorist passive participle
+d: Ἐγὼ ἐλθεῖν οὐκ ___. (δύναμαι, aorist) | ἐδυνήθην / ἠδυνήθην | passive form, active meaning
+d: Ἐξαίφνης ναῦς ἀπὸ τῆς γῆς ___. (ὁράω, aorist) | ὤφθη | -
+d: We were persuaded by Socrates. (πείθω) | Ὑπὸ Σωκράτους ἐπείσθημεν / Ὑπὸ τοῦ Σωκράτους ἐπείσθημεν / Ἐπείσθημεν ὑπὸ Σωκράτους / Ἐπείσθημεν ὑπὸ τοῦ Σωκράτους | -
+d: The letter will be sent tomorrow. (ἐπιστολή, πέμπω) | Ἡ ἐπιστολὴ αὔριον πεμφθήσεται / Αὔριον ἡ ἐπιστολὴ πεμφθήσεται / Ἡ ἐπιστολὴ πεμφθήσεται αὔριον / Αὔριον πεμφθήσεται ἡ ἐπιστολή | -
+d: The child was saved by the dog. (παιδίον, κύων, σῴζω) | Τὸ παιδίον ὑπὸ τοῦ κυνὸς ἐσώθη / Τὸ παιδίον ἐσώθη ὑπὸ τοῦ κυνός / Ὑπὸ τοῦ κυνὸς ἐσώθη τὸ παιδίον / Ὑπὸ τοῦ κυνὸς τὸ παιδίον ἐσώθη | -
+d: Many were killed by the king. (ἀποθνῄσκω) | Πολλοὶ ὑπὸ τοῦ βασιλέως ἀπέθανον / Πολλοὶ ἀπέθανον ὑπὸ τοῦ βασιλέως / Ὑπὸ τοῦ βασιλέως πολλοὶ ἀπέθανον | "die by" for "be killed by"
+d: They want to be saved. (βούλομαι, σῴζω, aorist) | Βούλονται σωθῆναι / Σωθῆναι βούλονται | aorist passive infinitive
+d: The gates were opened by the priest. (πύλη, ἀνοίγω, ἱερεύς) | Αἱ πύλαι ὑπὸ τοῦ ἱερέως ἀνεῴχθησαν / Αἱ πύλαι ἀνεῴχθησαν ὑπὸ τοῦ ἱερέως / Ὑπὸ τοῦ ἱερέως αἱ πύλαι ἀνεῴχθησαν / Ὑπὸ τοῦ ἱερέως ἀνεῴχθησαν αἱ πύλαι | ἀνεῴχθην has a double augment
+f: passive aorist : λύω, πέμπω, πείθω, ποιέω
+f: passive future : λύω, πείθω
+read: Ὁ ξύλινος ἵππος
+> Δέκα ἔτη ἡ Τροία ὑπὸ τῶν Ἑλλήνων ἐπολιορκεῖτο, ἀλλ’ οὐκ ἐλήφθη. || For ten years Troy was besieged by the Greeks, but it was not taken.
+> Τέλος δὲ ὑπ’ Ὀδυσσέως μηχανὴ σοφὴ ηὑρέθη· ἵππος ξύλινος ἐποιήθη, κοῖλος καὶ μέγας ὥσπερ ὄρος. || At last a clever device was found by Odysseus: a wooden horse was made, hollow and as big as a mountain.
+> Ἐν τῇ γαστρὶ αὐτοῦ οἱ ἄριστοι ἐκρύφθησαν· οἱ δὲ ἄλλοι τὰς σκηνὰς καύσαντες ἀπέπλευσαν. || In its belly the best men were hidden; the others burned the tents and sailed away.
+> Ἅμα τῇ ἡμέρᾳ ὁ ἵππος ὑπὸ τῶν Τρώων ὤφθη. "Ἐσώθημεν," ἔλεγον· "οἱ ἐχθροὶ ἔφυγον." || At daybreak the horse was seen by the Trojans. "We are saved," they said, "our enemies have fled."
+> Λαοκόων δὲ ὁ ἱερεὺς "Ὑπὸ τῶν Ἑλλήνων" ἔφη "καὶ δῶρα φερόντων ἀδικηθήσεσθε. Ἡ πόλις ληφθήσεται." || But Laocoon the priest said: "You will be wronged by the Greeks even when they bring gifts. The city will be taken."
+> Ἀλλ’ οὐδεὶς ἐπείσθη. Μέρος τοῦ τείχους ὑπ’ αὐτῶν τῶν πολιτῶν καθῃρέθη, καὶ ὁ ἵππος εἰς τὴν πόλιν εἱλκύσθη. || But nobody was persuaded. Part of the wall was torn down by the citizens themselves, and the horse was dragged into the city.
+> Ἑορτῆς δὲ γενομένης πάντες, πολὺν οἶνον πιόντες, ὕπνον βαθὺν ἐκάθευδον, καὶ οὐδεμία φυλακὴ ἐπὶ τῶν πύργων ἦν. || A festival was held, and everyone drank a lot of wine and slept a deep sleep, and there was no guard on the towers.
+> Τῆς νυκτὸς οἱ ἐν τῷ ἵππῳ ἐξελθόντες τὰς πύλας ἀνέῳξαν, καὶ οἱ ἄλλοι ἀπὸ τῆς θαλάττης ἧκον. || In the night the men in the horse got out and opened the gates, and the others were there from the sea.
+> Οὕτως ἡ Τροία οὐ μάχῃ ἐλήφθη, ἀλλὰ δόλῳ καὶ δώρῳ. Φόνος ἦν πανταχοῦ, καὶ ἡ πόλις ἐπορθήθη καὶ ταῖς φλοξὶν ἐκαύθη. || So Troy was taken not by a battle but by a trick and a gift. There was bloodshed everywhere, and the city was plundered and burned by the flames.
+> Πολλοὶ μὲν ὑπὸ τῶν Ἑλλήνων ἀπέθανον, ὀλίγοι δὲ φυγόντες ἐσώθησαν. || Many were killed by the Greeks, and a few fled and were saved.
+> Καὶ ἔτι νῦν τὰ τῶν ἐχθρῶν δῶρα φοβούμεθα. || And to this day we are afraid of the gifts of enemies.
+ok: εἱλκύσθη, λυθέντος, λυθείσης, ηὑρέθη, καύσαντες, καθῃρέθη, ἐξελθόντες, φυγόντες, ηὑρέθην
+q: Ὑπὸ τίνος ἡ μηχανὴ ηὑρέθη; | Ὑπὸ τοῦ Ὀδυσσέως | Ὑπὸ τοῦ ἱερέως / Ὑπὸ τῶν Τρώων / Ὑπὸ τῶν θεῶν
+q: Ποῦ οἱ ἄριστοι ἐκρύφθησαν; | Ἐν τῷ ἵππῳ | Ἐν ταῖς ναυσίν / Ἐν ταῖς σκηναῖς / Ἐν τῷ ὄρει
+q: Τίνες τῷ Λαοκόωντι ἐπείσθησαν; | Οὐδένες | Πάντες / Οἱ Ἕλληνες / Οἱ γέροντες
+q: Τίνες τὸ τεῖχος καθεῖλον; | Οἱ Τρῶες αὐτοί | Οἱ Ἕλληνες / Οἱ ἵπποι / Οἱ ἐν τῷ ἵππῳ
+q: Πῶς ἡ Τροία ἐλήφθη; | Δόλῳ | Μάχῃ / Λιμῷ / Χρυσῷ
+talk: You are a messenger from Troy. Report to a king far away what was found, seen, dragged, opened and burned, and by whom, and what will be done to those who are left; the tutor plays the king and does not believe half of it.

@@ -1,0 +1,61 @@
+name: Captured by pirates
+goal: Say what has been done, by whom and with what
+words: pirata, occido, laedo, dimitto, recito, crux, comes, talentum, barbarus, litus, carcer, punio, supplicium, quinquaginta, uiginti, iocus, adulescens, cogo, interim, promitto, recipio, sicut
+- The perfect passive | "Was called" or "has been called" is made of two words: the fourth principal part and *sum*. *Vocō, vocāre, vocāvī, vocātum* gives *vocātus sum* (I was called, I have been called). Here English and Latin are built alike.
+t: person | a man or men | a woman or women
+t: I | vocātus sum | vocāta sum
+t: you, one | vocātus es | vocāta es
+t: he, she | vocātus est | vocāta est
+t: we | vocātī sumus | vocātae sumus
+t: you, several | vocātī estis | vocātae estis
+t: they | vocātī sunt | vocātae sunt
+- The participle agrees | *Vocātus, -a, -um* is an adjective like *bonus*, so it follows the subject: *Puella vocāta est*, *Templum aedificātum est* (The temple was built), *Nāvēs captae sunt* (The ships were captured). Forgetting this is the commonest slip here.
+- *Vocātus est* is not "is called" | *Est* pulls English speakers toward the present, but *vocātus est* is past: he was called. "He is called" is *vocātur*. Compare *Porta clauditur* (The gate is being closed) with *Porta clausa est* (The gate was closed, has been closed).
+- Had been, will have been | Change only the form of *sum*. With *eram* you get the pluperfect: *vocātus eram* (I had been called). With *erō* you get the future perfect: *vocātus erō* (I will have been called). After *sī* English simply says "am called": *Sī līberātus erō, gaudēbō* (If I am freed, I'll be glad).
+- By whom? | The person by whom something is done takes *ab* (or *ā*) with the ablative: *ā pīrātīs captus est* (he was captured by pirates). The thing by which it is done has no preposition: *gladiō occīsus est* (he was killed with a sword). Persons with *ab*, things without.
+- Fourth principal parts to know | Many are irregular, and English often keeps them: capture, mission, script, dictate, visible. Learn them together with the perfect.
+t: present | perfect | fourth part | English relative
+t: capiō | cēpī | captum | capture
+t: mittō | mīsī | missum | mission
+t: scrībō | scrīpsī | scrīptum | script
+t: dūcō | dūxī | ductum | duct
+t: videō | vīdī | vīsum | vision
+t: iubeō | iussī | iussum | jussive
+t: faciō | fēcī | factum | fact
+t: relinquō | relīquī | relictum | relic
+d: Caesar ā pīrātīs ___ est. (capiō) | captus | agrees with Caesar
+d: Epistula herī ___ est. (scrībō) | scrīpta | agrees with epistula
+d: Oppidum ab hostibus ___ est. (relinquō) | relictum | neuter
+d: Lēgātī ad cōnsulem ___ sunt. (mittō) | missī | masculine plural
+d: Nāvēs ā Caesare ___ sunt. (videō) | vīsae | nāvis is feminine
+d: Dōna ā rēge ___ sunt. (dō) | data | neuter plural
+d: Fīlia mea ā magistrō laudāta ___. (has been) | est | -
+d: Nōs servī ā dominō līberātī ___. (have been) | sumus | -
+d: Pecūnia iam missa ___. (had been) | erat | pluperfect: eram, erās, erat
+d: Mīles ___ hoste occīsus est. (by) | ab | a person: ab; before h not ā
+d: Leō ___ necātus est. (gladius) | gladiō | a thing: bare ablative
+d: Sī ___ erō, gaudēbō. (līberō; a man speaks) | līberātus | future perfect after sī
+d: The pirates were punished by Caesar. | Pīrātae ā Caesare pūnītī sunt / Ā Caesare pīrātae pūnītī sunt | pīrāta is masculine
+d: The city has been captured. | Urbs capta est | urbs is feminine
+d: The songs were written by a poet. | Carmina ā poētā scrīpta sunt / Ā poētā carmina scrīpta sunt | neuter plural
+d: He was wounded by a stone. (use laedō) | Saxō laesus est / Laesus est saxō | a thing: no ab
+d: The money had been given to the pirates. | Pecūnia pīrātīs data erat / Pīrātīs pecūnia data erat | -
+d: I was called by my father. (a woman speaks) | Ā patre vocāta sum / Ā patre meō vocāta sum | feminine
+f: participles : capio, mitto, scribo, laudo, moneo
+read: Caesar et pīrātae
+> Caesar adulēscēns ad īnsulam Rhodum nāvigābat. In marī ā pīrātīs captus est. || As a young man Caesar was sailing to the island of Rhodes. At sea he was captured by pirates.
+> "Vīgintī talenta postulāmus," inquiunt. Caesar rīsit: "Nōn satis est: quīnquāgintā dabō!" || "We demand twenty talents," they said. Caesar laughed: "That's not enough: I'll give fifty!"
+> Comitēs, quī ā Caesare missī erant, pecūniam in urbibus quaerēbant. || His companions, who had been sent out by Caesar, were looking for the money in the cities.
+> Interim carmina ab eō scrīpta et pīrātīs recitāta sunt. || Meanwhile poems were written by him and recited to the pirates.
+> Sī carmina laudāta nōn erant, Caesar illōs barbarōs vocābat. || If the poems had not been praised, Caesar called them barbarians.
+> Saepe pīrātae ab eō tacēre iussī sunt, nam dormīre volēbat. || Often the pirates were ordered by him to be quiet, for he wanted to sleep.
+> "Sī līberātus erō," dīcēbat, "in crucibus pendēbitis." Iocus vidēbātur. || "If I am freed," he used to say, "you will hang on crosses." It seemed a joke.
+> Tandem pecūnia missa est, et Caesar in lītore dīmissus est. || At last the money was sent, and Caesar was set free on the shore.
+> Statim nāvēs ab eō coāctae sunt. Pīrātae captī et in carcerem ductī sunt; pecūnia quoque recepta est. || At once ships were gathered by him. The pirates were captured and led to prison; the money was recovered too.
+> Et omnēs, sīcut prōmīserat, suppliciō crucis pūnītī sunt. || And all of them, just as he had promised, were punished with death on the cross.
+q: How much does Caesar offer the pirates? | Fifty talents | Twenty talents / Nothing / Five talents
+q: What does he do while he waits? | He writes poems | He plans an escape / He builds a ship / He learns to sail
+q: What does he call the pirates when they don't praise him? | Barbarians | Poets / Friends / Slaves
+q: Why must the pirates be quiet? | Caesar wants to sleep | A ship is near / He is reciting / He is ill
+q: What did the pirates take for a joke? | His threat to crucify them | The fifty talents / His poems / His name
+talk: You are one of Caesar's companions, home again. Tell the governor what was done to Caesar and by whom, what had been demanded, sent and written, and what has now been done to the pirates.

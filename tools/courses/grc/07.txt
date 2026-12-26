@@ -1,0 +1,63 @@
+name: From the sea to the marketplace
+goal: Say where things are, where they come from and where they go
+words: εἰς, ἐκ, ἐν, ἀπό, διά, πρός, παρά, μετά, ἐπί, ὑπό, περί, κατά, πρό, σύν, ἄνευ, ὑπέρ, ἀντί, ἕνεκα, οἴκαδε, οἴκοι, ἐνταῦθα, ἐκεῖ, βαίνω, ἱερός, ἔμπορος, τράπεζα, ἔπειτα, σπεύδω, βαδίζω
+- From, at, to | The three cases other than the nominative each have a feeling of their own. The genitive is where something comes from, the dative where it is, the accusative where it is going. The three commonest prepositions follow this exactly: *ἐκ* (out of) with the genitive, *ἐν* (in) with the dative, *εἰς* (into) with the accusative. A frequent mistake is *ἐν* for movement: "he goes in the house" is *εἰς τὴν οἰκίαν βαίνει*.
+t: question | preposition | example
+t: πόθεν; from where? | ἐκ + genitive | ἐκ τοῦ ἀγροῦ (out of the field)
+t: ποῦ; where? | ἐν + dative | ἐν τῷ ἀγρῷ (in the field)
+t: ποῖ; to where? | εἰς + accusative | εἰς τὸν ἀγρόν (into the field)
+- Prepositions with one case | Most of these take the genitive. *Ἕνεκα* is odd because it stands after its noun: *τιμῆς ἕνεκα* (for the sake of honor). Attic prose usually says *μετά* for "with"; *σύν* is rarer, except in Xenophon.
+t: preposition | meaning | case
+t: ἐκ, ἀπό | out of; away from | genitive
+t: πρό | before, in front of | genitive
+t: ἀντί | instead of | genitive
+t: ἄνευ | without | genitive
+t: ἕνεκα | for the sake of (after its noun) | genitive
+t: ἐν, σύν | in; with | dative
+t: εἰς | into, to | accusative
+- Prepositions with two cases | Here the case changes the meaning, so read the preposition and the case as one unit.
+t: preposition | genitive | accusative
+t: διά | through: διὰ τῆς χώρας | because of: διὰ τὸν πόλεμον
+t: μετά | with: μετὰ τῶν φίλων | after: μετὰ τὴν ἑορτήν
+t: περί | about, concerning: περὶ τῆς εἰρήνης | around: περὶ τὰ δένδρα
+t: κατά | down from; against | along, according to: κατὰ τὴν ὁδόν
+t: ὑπέρ | over; on behalf of | beyond
+- Prepositions with three cases | Again genitive, dative and accusative mean from, at and to. *Παρά* is mostly used with people: *παρὰ τὸν ἰατρόν* is "to the doctor's". *Ἐπί* with the genitive is the ordinary "on": *ἐπὶ τοῦ ὄνου* (on the donkey).
+t: preposition | genitive | dative | accusative
+t: παρά | from (a person) | beside, at the house of | to (a person)
+t: πρός | from the side of | near, besides | to, toward
+t: ἐπί | on | on, at | onto, against
+t: ὑπό | from under; by (a person) | under (lying) | under (moving)
+- Spelling before a vowel | Like *ἀλλά*, a preposition that ends in a vowel drops it before another vowel: *ἀπ’ ἀγροῦ*, *μετ’ ἐμοῦ* (with me). Before a rough breathing the last letter gets its puff: *μεθ’ ἡμῶν* (with us), *ἀφ’ ἵππου* (from a horse). *Περί* and *πρό* never drop anything. *Ἐκ* becomes *ἐξ* before a vowel: *ἐξ οἰκίας*. The little words *ἐν*, *εἰς* and *ἐκ* have no accent.
+- People in the island | As with adjectives, you can put a phrase between article and noun, or even drop the noun: *οἱ ἐν τῇ νήσῳ ἄνθρωποι* or just *οἱ ἐν τῇ νήσῳ* (the people on the island), *τὰ ἐν τῇ ἀγορᾷ* (what is in the marketplace).
+- Home, here, there | A few common places are single words without a preposition: *οἴκοι* (at home), *οἴκαδε* (home, homeward), *ἐνταῦθα* (here), *ἐκεῖ* (there). *Ἐν Ἀθήναις* is "in Athens"; the city's name is plural.
+d: οἱ ναῦται ἐκ ___ ἥκουσιν. (ἡ νῆσος) | τῆς νήσου | from: genitive
+d: ἡ κόρη ἐν ___ ἐστιν. (ὁ ἀγρός) | τῷ ἀγρῷ | place where: dative
+d: ὁ ἔμπορος εἰς ___ βαίνει. (ἡ ἀγορά) | τὴν ἀγορὰν | place to which: accusative
+d: διὰ ___ βαδίζομεν. (through: ἡ πύλη, plural) | τῶν πυλῶν | through: genitive
+d: διὰ ___ οἴκοι μένομεν. (because of: ὁ πόλεμος) | τὸν πόλεμον | because of: accusative
+d: ὁ νεανίας μετὰ ___ παίζει. (with: ὁ φίλος, plural) | τῶν φίλων | with: genitive
+d: τὸν ἄρτον ἐπὶ ___ βλέπω. (on: ἡ τράπεζα) | τῆς τραπέζης / τῇ τραπέζῃ | on: genitive or dative
+d: ὁ δοῦλος παρὰ ___ σπεύδει. (to: ὁ ἰατρός) | τὸν ἰατρὸν | to a person: παρά + accusative
+d: ὁ στρατιώτης ___ ἵππου πίπτει. (from: ἀπό) | ἀφ’ | before a rough breathing
+d: ἔμποροι ___ Ἀθηνῶν ἥκουσιν. (out of) | ἐξ | ἐκ before a vowel
+d: ἄνευ ___ οὐ βαδίζω. (ὁ ὄνος) | τοῦ ὄνου | ἄνευ takes the genitive
+d: The merchant is on the donkey. | ὁ ἔμπορος ἐπὶ τοῦ ὄνου ἐστίν / ὁ ἔμπορός ἐστιν ἐπὶ τοῦ ὄνου / ἐπὶ τοῦ ὄνου ἐστὶν ὁ ἔμπορος / ὁ ἔμπορος ἐπὶ τῷ ὄνῳ ἐστίν | on: ἐπί + genitive
+d: They are running home from the sea. (ἀπό) | ἀπὸ τῆς θαλάττης οἴκαδε τρέχουσιν / οἴκαδε ἀπὸ τῆς θαλάττης τρέχουσιν / οἴκαδε τρέχουσιν ἀπὸ τῆς θαλάττης / τρέχουσιν οἴκαδε ἀπὸ τῆς θαλάττης / ἀπὸ τῆς θαλάττης τρέχουσιν οἴκαδε | οἴκαδε needs no preposition
+d: The people on the island have boats. | οἱ ἐν τῇ νήσῳ πλοῖα ἔχουσιν / οἱ ἐν τῇ νήσῳ ἄνθρωποι πλοῖα ἔχουσιν / οἱ ἐν τῇ νήσῳ ἔχουσι πλοῖα / οἱ ἐν τῇ νήσῳ ἔχουσιν πλοῖα / οἱ ἄνθρωποι οἱ ἐν τῇ νήσῳ πλοῖα ἔχουσιν / οἱ ἐν τῇ νήσῳ ἄνθρωποι ἔχουσι πλοῖα | -
+d: After the festival we write about the war. | μετὰ τὴν ἑορτὴν περὶ τοῦ πολέμου γράφομεν / μετὰ τὴν ἑορτὴν γράφομεν περὶ τοῦ πολέμου | after: accusative; about: genitive
+d: The slaves are sleeping under the trees. | οἱ δοῦλοι ὑπὸ τοῖς δένδροις καθεύδουσιν / οἱ δοῦλοι καθεύδουσιν ὑπὸ τοῖς δένδροις / ὑπὸ τοῖς δένδροις καθεύδουσιν οἱ δοῦλοι / οἱ δοῦλοι ὑπὸ τοῖς δένδροις καθεύδουσι | under, at rest: dative
+read: Ποῦ ἐστιν ὁ ὄνος;
+> Ἔμπορός τις ἐπὶ τοῦ ὄνου ἀπὸ τῆς θαλάττης διὰ τῶν πυλῶν εἰς τὴν ἀγορὰν ἥκει. || A merchant has come on his donkey from the sea through the gates into the marketplace.
+> μακρά ἐστιν ἡ ὁδός, καὶ καθεύδει ὁ ἔμπορος. || The road is long, and the merchant is asleep.
+> ἔπειτα λέγει· "οἴμοι, ποῦ ἐστιν ὁ ὄνος;" || Then he says: "Oh no, where is the donkey?"
+> ὑπὸ τὰς τραπέζας βλέπει καὶ περὶ τὰ δένδρα καὶ πρὸ τῶν θυρῶν. || He looks under the tables and around the trees and in front of the doors.
+> παρὰ τὸν ἰατρὸν βαίνει· ἀλλ’ οὐκ ἔστιν ἐκεῖ ὁ ὄνος. || He goes to the doctor's; but the donkey isn't there.
+> κατὰ τὴν ὁδὸν πρὸς τὸ ἱερὸν βαίνει, ἔπειτα οἴκαδε. || He goes along the road to the temple, then home.
+> "ὦ δοῦλε, ἄνευ τοῦ ὄνου ἥκω. ἐνταῦθά ἐστιν;" || "Slave, I have come without the donkey. Is he here?"
+> "ναί, ὦ δέσποτα· ὑπὸ σοί ἐστιν!" || "Yes, master: he is under you!"
+q: Where does the merchant come from? | The sea | The fields / The temple / Athens
+q: Why doesn't he notice the donkey at first? | He has been asleep | It is night / The doctor has it / It is very small
+q: Where does he go after the temple? | Home | To the sea / To the doctor's / To the gates
+q: Where is the donkey? | Under him | At the doctor's / Under a table / In the temple
+talk: You have lost your donkey in Athens and ask people for it. Say where you come from, through what, along what road and with whom you walked, where you are going, and answer where you have already looked.

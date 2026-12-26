@@ -1,0 +1,66 @@
+name: The news
+goal: Read a newspaper and follow the radio news: headlines, politics, the economy, rumors
+words: titular, gobierno, elección, votar, encuesta, presupuesto, inflación, desempleo, huelga, sindicato, ley, juez, fuente, portavoz, ciudadano, manifestación, acuerdo, crisis, medida, oposición, aprobar, tránsito, ayuntamiento
+- Headlines | A Spanish headline drops fewer words than an English one, but it likes three things: the present for what happened yesterday (*Muere el actor...*), the verb first with the subject after it (*Sube el desempleo*), and participles without *ser* (*Detenidos tres hombres*, Three men arrested). Unlike in English, only the first word and names take a capital letter.
+- Politics in a few words | False friends hide here. *Un político* is a politician, and *la política* is both politics and policy. *El gobierno* is the ruling team, what Americans call the administration.
+t: Spanish | English
+t: el alcalde, la alcaldesa | mayor
+t: el ayuntamiento | city hall, city council
+t: la ley, el proyecto de ley | law, bill
+t: las elecciones | election (usually plural, even for one)
+t: el portavoz, la portavoz | spokesperson
+t: la huelga | strike
+t: la encuesta | poll
+- The economy | Prices and rates go up with *subir* or *aumentar*, down with *bajar* or *caer*. Use *en* or nothing for the change and *a* for the new level: *Los precios subieron un 4 por ciento* (rose by 4 percent), *El desempleo bajó al 5 por ciento* (fell to 5 percent). Percentages take an article, *el* or *un*. And *un billón* is a million millions, an English trillion; an English billion is *mil millones*.
+- Rumor: the conditional | Newspapers use the conditional for what they have been told but cannot confirm: *El ministro estaría dispuesto a renunciar* (The minister is said to be willing to resign), *Habrían llegado a un acuerdo* (They have reportedly reached an agreement). Language guides frown on it, but you will meet it every day, and it changes the meaning completely.
+- Who says so | *Según* (according to) names the source: *según fuentes del gobierno*. The verbs of saying are chosen with care: *afirmar* (state), *asegurar* (assure), *señalar* (point out), *negar* (deny), *advertir* (warn), *anunciar*. After *negar* comes the subjunctive: *Negó que hubiera un acuerdo*.
+- Nobody did it | News hides or skips the doer. The *se* passive is the everyday tool: *Se aprobó la ley*, *Se esperan lluvias*. The *ser* passive is more solemn: *La ley fue aprobada por el Congreso*. Watch the agreement, since what comes after the verb is its subject: *se esperan lluvias*, not *se espera lluvias*.
+- Opinion dressed as fact | Look at the small words. *Tan solo un 20 por ciento* and *nada menos que un 20 por ciento* are the same number. *Admitió* suggests guilt where *dijo* does not. *El llamado acuerdo* (the so-called agreement) already takes sides. Read the same story in two newspapers and compare only the verbs.
+d: Se ___ nuevas medidas. (anunciar, preterite) | anunciaron | plural subject: medidas
+d: La ley fue ___ ayer por el Congreso. (aprobar) | aprobada | agrees with la ley
+d: El desempleo bajó ___ 5 por ciento. (to; one word) | al | a + el: the new level
+d: ___ el portavoz, no habrá elecciones este año. (according to) | Según | -
+d: Según rumores sin confirmar, el juez ___ dispuesto a renunciar. (estar, rumor) | estaría | conditional for rumor
+d: El ministro ___ aceptado dinero, según un diario. (haber, rumor) | habría | conditional for rumor
+d: Negó que ___ problemas. (haber, imperfect subjunctive) | hubiera / hubiese | negar que + subjunctive
+d: Sube el precio ___ la gasolina. (little word) | de | headline: verb first
+d: ___ tres hombres tras el robo del banco. (detener, participle, headline) | Detenidos | participle without ser
+d: Prices rose by 4 percent. (subir, un) | Los precios subieron un 4 por ciento / Los precios subieron un 4 % / Los precios subieron un 4% / Los precios subieron un cuatro por ciento | -
+d: Rain is expected tomorrow. (se, lluvias) | Se esperan lluvias mañana / Mañana se esperan lluvias / Se esperan lluvias para mañana / Para mañana se esperan lluvias | -
+d: The mayor denied that there was an agreement. (alcaldesa, haber, preterite first) | La alcaldesa negó que hubiera un acuerdo / La alcaldesa negó que hubiese un acuerdo / La alcaldesa negó que hubiera acuerdo | -
+d: The workers are on strike. (trabajadores) | Los trabajadores están en huelga / Los trabajadores están de huelga | -
+d: According to the poll, most people will vote. (la mayoría, one verb, future) | Según la encuesta, la mayoría votará / Según la encuesta, la mayoría de la gente votará / La mayoría votará, según la encuesta | -
+d: They have reportedly signed an agreement. (rumor, firmar) | Habrían firmado un acuerdo / Ellos habrían firmado un acuerdo | conditional perfect
+d: The government will raise taxes. (subir, impuestos) | El gobierno subirá los impuestos / El gobierno va a subir los impuestos / El gobierno subirá impuestos | -
+f: conditional : haber, estar, renunciar
+f: preterite : anunciar, negar, caer, advertir
+read: Un pueblo sin semáforos
+> San Jacinto del Valle apaga sus semáforos || San Jacinto del Valle Turns Off Its Traffic Lights
+> El ayuntamiento asegura que los accidentes han bajado un 40 por ciento; la oposición habla de «un milagro estadístico» || City hall claims that accidents have fallen by 40 percent; the opposition speaks of "a statistical miracle"
+> Lo que empezó como una avería podría convertirse en ley. || What began as a breakdown could become law.
+> El pasado mes de marzo, una tormenta dejó sin luz los once semáforos de San Jacinto del Valle, un municipio de treinta mil habitantes. || Last March, a storm knocked out the eleven traffic lights of San Jacinto del Valle, a town of thirty thousand.
+> El presupuesto no alcanzaba para repararlos antes del verano, y se temía lo peor. || The budget was not enough to repair them before the summer, and the worst was feared.
+> Sin embargo, según datos del propio ayuntamiento, en tres meses se registraron nueve choques, frente a los quince del mismo periodo del año anterior. || However, according to city hall's own figures, nine collisions were recorded in three months, compared with fifteen in the same period the year before.
+> «Antes la gente miraba la luz. Ahora mira a los demás», afirmó la alcaldesa, Pilar Ochoa, quien esta semana propondrá que los aparatos no vuelvan a encenderse. || "People used to look at the light. Now they look at one another," said the mayor, Pilar Ochoa, who will propose this week that the lights not be switched on again.
+> No todos comparten su entusiasmo. || Not everyone shares her enthusiasm.
+> El portavoz de la oposición, Ramiro Luna, señaló que en esos meses también cerró por obras la carretera principal, lo que redujo el tránsito. || The opposition's spokesman, Ramiro Luna, pointed out that during those months the main road was also closed for construction, which reduced traffic.
+> «Con la mitad de los coches, hasta yo tengo menos accidentes», ironizó. || "With half the cars, even I have fewer accidents," he quipped.
+> Luna negó, además, que se hubiera consultado a los vecinos. || Luna also denied that the residents had been consulted.
+> Fuentes cercanas al ayuntamiento reconocen que el dinero de los semáforos ya se habría gastado en reparar el techo del mercado. || Sources close to city hall admit that the money for the traffic lights has reportedly already been spent on repairing the market roof.
+> La alcaldesa no ha querido comentar esa información. || The mayor has declined to comment on that report.
+> En la calle, las opiniones están divididas. || On the street, opinions are divided.
+> «Tardo lo mismo que antes, pero llego más despierto», cuenta Eusebio Mora, que reparte pan desde hace veinte años. || "It takes me as long as before, but I arrive more awake," says Eusebio Mora, who has been delivering bread for twenty years.
+> Una vecina de la calle Mayor opina lo contrario: «Mi madre tiene ochenta y seis años y ya no se atreve a cruzar». || A resident of Calle Mayor thinks the opposite: "My mother is eighty-six and no longer dares to cross."
+> El sindicato de taxistas amenaza con una huelga si no se devuelve el orden a la avenida central. || The taxi drivers' union is threatening to strike if order is not restored to the main avenue.
+> Las madres de la escuela Juárez, en cambio, han organizado por su cuenta un servicio de voluntarios que ayuda a cruzar a los niños. || The mothers of the Juárez school, on the other hand, have organized a service of volunteers on their own to help the children cross.
+> Los expertos piden prudencia. «Tres meses no bastan para sacar conclusiones», advierte Inés Robledo, ingeniera de caminos. || The experts call for caution. "Three months are not enough to draw conclusions," warns Inés Robledo, a highway engineer.
+> «Lo interesante no es si los semáforos sobran, sino por qué conducimos mejor cuando tenemos un poco de miedo». || "The interesting question is not whether the lights are unnecessary, but why we drive better when we are a little afraid."
+> El pleno votará la propuesta el jueves. Se espera la asistencia de unos doscientos vecinos. || The council will vote on the proposal on Thursday. Some two hundred residents are expected to attend.
+> Para ordenar la entrada, el ayuntamiento ha pedido prestado un semáforo. || To keep order at the entrance, city hall has borrowed a traffic light.
+q: ¿Por qué dejaron de funcionar los semáforos? | Por una tormenta | Por una huelga / Por una ley / Por un choque
+q: ¿Qué explicación da la oposición? | Que había menos coches porque la carretera estaba cerrada | Que los datos son falsos / Que la gente conduce mejor / Que llovió menos
+q: ¿Qué se dice, sin confirmar, sobre el dinero? | Que se gastó en el techo del mercado | Que lo robó la alcaldesa / Que lo tiene el sindicato / Que nunca existió
+q: ¿Qué piensa la ingeniera? | Que todavía es pronto para sacar conclusiones | Que los semáforos son inútiles / Que hay que castigar a los taxistas / Que la alcaldesa miente
+q: ¿Cuál es la ironía del final? | Que usan un semáforo para la reunión | Que nadie asiste al pleno / Que vuelve la tormenta / Que la alcaldesa choca
+talk: You are a radio reporter and the tutor is the mayor of a town that wants to ban cars from its center. Ask what was decided, by whom, with what money, and about a rumor you have heard; then give a short summary of the news on the air.
+ok: Eusebio, Ochoa, Pilar, Ramiro, Robledo, Inés, Juárez, Jacinto

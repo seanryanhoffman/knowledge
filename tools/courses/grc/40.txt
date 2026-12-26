@@ -1,0 +1,63 @@
+name: Speak, write, read on
+goal: Say a few things in Attic, know what to read next, and hear Socrates say goodbye
+words: εὔελπις, διανοέομαι, ἀμελέω, αὐτόματος, ἀπαλλάσσω, οὐδαμοῦ, κατηγορέω, χαλεπαίνω, διάνοια, μέμφομαι, τοσόσδε, ἡβάω, τιμωρέω, λυπέω, ἐπιμελέομαι, βιόω, ὁπότερος, ἄδηλος
+- Attic in the mouth | Say things aloud every day, even to yourself; what you can say, you read twice as fast. All of these are phrases the Athenians used.
+t: Attic | English
+t: χαῖρε, ὦ φίλε | hello, my friend
+t: πῶς ἔχεις; | how are you?
+t: πάνυ καλῶς, σὺ δέ; | very well, and you?
+t: ἐπαινῶ | thank you (I praise you)
+t: συγγνώμην ἔχε | forgive me
+t: τί καινόν; | what's new?
+t: ὥρα ἐστὶν ἀπιέναι | it is time to go
+t: ἔρρωσο, ἔρρωσθε | goodbye (be well), to one, to several
+- Writing a Greek sentence | Start from a Greek model, not from English. Ask yourself five things. Who or what is the subject, and does the ending agree? Which stem fits, the ongoing present or the complete aorist? Can a participle replace one of two verbs? Which particle ties this sentence to the last? And are the breathings and accents there? Then rewrite a paragraph of Xenophon from memory and compare it with the original. That is how the ancients themselves learned.
+- Being somebody | *Τὶ εἶναι* is "to be something, to amount to something", and *μηδὲν εἶναι* "to be nothing": *ἐὰν δοκῶσί τι εἶναι μηδὲν ὄντες* (if they think they are something when they are nothing). *Οὐδενὸς ἄξιος* is "worth nothing". Greek uses *μηδέν* here because the clause depends on an "if".
+- About to: future participles | *Ἀποθανουμένῳ* and *βιωσομένοις* in the last sentence are the datives of "about to die" and "about to live on". They agree with *ἐμοί* and *ὑμῖν* after *ὥρα*: "it is time to go, for me to die, for you to live." You will hardly find a shorter pair of opposites.
+- Where you are in the speech | The verdict is death. Socrates speaks once more to those who voted for him, tells them what he hopes from death, and asks them for one favor. These are his last words in court. Plato lets the *Ἀπολογία* end here, with a question that only the god can answer.
+- What to read next | Go on with whole works, and with a translation beside them. After Xenophon's *Ἀνάβασις* come Plato's *Κρίτων* and *Ἴων*, Lysias 1 and 24, and Lucian's funny "True Story", written in fine Attic five hundred years later. Herodotus is easy once you know a few Ionic forms. The New Testament, in the simpler common Greek, will now read almost by itself. For verse take Euripides or a whole book of the Odyssey.
+- Tools and a habit | Free online are the Perseus library, with every word linked to its form, and Logeion, which has the great dictionary of Liddell and Scott. For grammar the standard book is Smyth. But the habit matters most: fifteen minutes a day, one page read three times, the third time aloud. *Χαλεπὰ τὰ καλά*, says the proverb: what is beautiful is hard.
+d: Ὥρα ἐστὶν ___. (ἄπειμι, infinitive, "to go away") | ἀπιέναι | -
+d: Ἐγὼ μὲν ἀποθανοῦμαι, ὑμεῖς δὲ ___. (βιόω, future middle, "will live on") | βιώσεσθε | -
+d: Τοῦτο ἄδηλον παντὶ πλὴν ἢ τῷ ___. (θεός) | θεῷ | dative, like παντί
+d: Οὐκ ἔστιν ἀνδρὶ ___ κακὸν οὐδέν. (ἀγαθός) | ἀγαθῷ | -
+d: Οἴονταί τι εἶναι ___ οὐδενὸς ἄξιοι. (εἰμί, participle, "although they are") | ὄντες | -
+d: Χρὴ ὑμᾶς εὐέλπιδας ___ πρὸς τὸν θάνατον. (εἰμί) | εἶναι | χρή with accusative and infinitive
+d: Ἐὰν ταῦτα ___, δίκαια ποιήσετε. (ποιέω, present, you, several) | ποιῆτε | subjunctive after ἐάν
+d: Οὐκ ἐπιμελοῦνται τῆς ___. (ἀρετή) | ἀρετῆς | ἐπιμελοῦμαι with the genitive
+d: Πάνυ καλῶς ___, σὺ δέ; ("I am", in the answer to "how are you") | ἔχω | not εἰμί
+d: Τοῖς κατηγόροις μου οὐ πάνυ ___. (χαλεπαίνω, I) | χαλεπαίνω | with the dative
+d: How are you, friend? (φίλος) | Πῶς ἔχεις, ὦ φίλε / Ὦ φίλε, πῶς ἔχεις | -
+d: It is time to go home. (οἴκαδε, ἄπειμι) | Ὥρα ἐστὶν οἴκαδε ἀπιέναι / Ὥρα ἐστὶν ἀπιέναι οἴκαδε / Ὥρα οἴκαδε ἀπιέναι / Ὥρα ἀπιέναι οἴκαδε | -
+d: Take care of your children! (to several; ἐπιμελέομαι, παῖδες) | Ἐπιμελεῖσθε τῶν παίδων / Τῶν παίδων ἐπιμελεῖσθε / Ἐπιμελεῖσθε τῶν ὑμετέρων παίδων | -
+d: Nobody knows except the god. (οἶδα, πλήν with genitive) | Οὐδεὶς οἶδε πλὴν τοῦ θεοῦ / Οὐδεὶς οἶδεν πλὴν τοῦ θεοῦ / Οὐδεὶς πλὴν τοῦ θεοῦ οἶδεν / Πλὴν τοῦ θεοῦ οὐδεὶς οἶδεν | -
+d: No evil can befall a good man, either living or dead. (Start: οὐκ ἔστιν ἀνδρὶ ἀγαθῷ κακὸν οὐδέν; ζάω, present; τελευτάω, aorist participle) | Οὐκ ἔστιν ἀνδρὶ ἀγαθῷ κακὸν οὐδὲν οὔτε ζῶντι οὔτε τελευτήσαντι | the words of Socrates, worth keeping
+f: middle present : ἐπιμελέομαι, οἴομαι
+f: present subjunctive : ποιέω, λυπέω
+read: Ὥρα ἀπιέναι
+src: Plato, Apology 41c-42a
+> ἀλλὰ καὶ ὑμᾶς χρή, ὦ ἄνδρες δικασταί, εὐέλπιδας εἶναι πρὸς τὸν θάνατον, || But you too, judges, must be of good hope toward death,
+> καὶ ἕν τι τοῦτο διανοεῖσθαι ἀληθές, || and keep in mind this one thing as true:
+> ὅτι οὐκ ἔστιν ἀνδρὶ ἀγαθῷ κακὸν οὐδὲν οὔτε ζῶντι οὔτε τελευτήσαντι, || that for a good man there is no evil, either while he lives or after he has died,
+> οὐδὲ ἀμελεῖται ὑπὸ θεῶν τὰ τούτου πράγματα· || and that the gods do not neglect his affairs.
+> οὐδὲ τὰ ἐμὰ νῦν ἀπὸ τοῦ αὐτομάτου γέγονεν, || Nor has what has happened to me now come about by chance;
+> ἀλλά μοι δῆλόν ἐστι τοῦτο, ὅτι ἤδη τεθνάναι καὶ ἀπηλλάχθαι πραγμάτων βέλτιον ἦν μοι. || no, it is clear to me that to be dead by now and freed from troubles was better for me.
+> διὰ τοῦτο καὶ ἐμὲ οὐδαμοῦ ἀπέτρεψεν τὸ σημεῖον, || That is why the sign never turned me back,
+> καὶ ἔγωγε τοῖς καταψηφισαμένοις μου καὶ τοῖς κατηγόροις οὐ πάνυ χαλεπαίνω. || and I for my part am not at all angry with those who voted against me or with my accusers.
+> καίτοι οὐ ταύτῃ τῇ διανοίᾳ κατεψηφίζοντό μου καὶ κατηγόρουν, ἀλλ’ οἰόμενοι βλάπτειν· || And yet it was not with this in mind that they voted against me and accused me, but because they thought they were harming me;
+> τοῦτο αὐτοῖς ἄξιον μέμφεσθαι. || for this they deserve blame.
+> τοσόνδε μέντοι αὐτῶν δέομαι· τοὺς ὑεῖς μου, ἐπειδὰν ἡβήσωσι, τιμωρήσασθε, ὦ ἄνδρες, || This much, however, I ask of them: when my sons grow up, take your revenge on them, gentlemen,
+> ταὐτὰ ταῦτα λυποῦντες ἅπερ ἐγὼ ὑμᾶς ἐλύπουν, || by troubling them in just the way I troubled you,
+> ἐὰν ὑμῖν δοκῶσιν ἢ χρημάτων ἢ ἄλλου του πρότερον ἐπιμελεῖσθαι ἢ ἀρετῆς, || if they seem to you to care for money or anything else more than for virtue;
+> καὶ ἐὰν δοκῶσί τι εἶναι μηδὲν ὄντες, ὀνειδίζετε αὐτοῖς ὥσπερ ἐγὼ ὑμῖν, || and if they think they are something when they are nothing, reproach them as I reproached you,
+> ὅτι οὐκ ἐπιμελοῦνται ὧν δεῖ, καὶ οἴονταί τι εἶναι ὄντες οὐδενὸς ἄξιοι. || because they do not care for what they should, and think they are something when they are worth nothing.
+> καὶ ἐὰν ταῦτα ποιῆτε, δίκαια πεπονθὼς ἐγὼ ἔσομαι ὑφ’ ὑμῶν αὐτός τε καὶ οἱ ὑεῖς. || And if you do this, I myself will have been treated justly by you, and so will my sons.
+> ἀλλὰ γὰρ ἤδη ὥρα ἀπιέναι, ἐμοὶ μὲν ἀποθανουμένῳ, ὑμῖν δὲ βιωσομένοις· || But now it is time to go, for me to die and for you to live;
+> ὁπότεροι δὲ ἡμῶν ἔρχονται ἐπὶ ἄμεινον πρᾶγμα, ἄδηλον παντὶ πλὴν ἢ τῷ θεῷ. || which of us goes to the better thing is unclear to everyone except the god.
+q: Τί κακόν ἐστιν ἀνδρὶ ἀγαθῷ; | Οὐδέν | Ὁ θάνατος / Ἡ πενία / Τὸ δικαστήριον
+q: Τίσιν οὐ χαλεπαίνει ὁ Σωκράτης; | Τοῖς κατηγόροις | Τοῖς υἱέσιν / Τοῖς θεοῖς / Τοῖς φίλοις
+q: Τί ποιεῖν δεῖ τοὺς ἄνδρας, ἐὰν οἱ ὑεῖς χρημάτων ἐπιμελῶνται; | Λυπεῖν αὐτούς | Χρήματα αὐτοῖς διδόναι / Οὐδὲν ποιεῖν / Τοὺς υἱεῖς ἐπαινεῖν
+q: Τίνος μάλιστα δεῖ ἐπιμελεῖσθαι; | Τῆς ἀρετῆς | Τῶν χρημάτων / Τῆς τιμῆς / Τοῦ σώματος
+q: Τίς οἶδεν ὁπότεροι ἐπὶ ἄμεινον πρᾶγμα ἔρχονται; | Ὁ θεός | Ὁ Σωκράτης / Οἱ δικασταί / Οἱ κατήγοροι
+ok: ζῶντι, τελευτήσαντι, τεθνάναι, καταψηφισαμένοις, κατεψηφίζοντό, ἐπειδὰν, λυποῦντες, ἐλύπουν, ἀποθανουμένῳ, βιωσομένοις
+talk: You meet Socrates (the tutor) in the marketplace. Greet him, tell him how you are and what you care about, defend yourself when he asks whether you care about the right things, and take your leave when it is time to go.

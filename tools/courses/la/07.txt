@@ -1,0 +1,61 @@
+name: Is anybody home?
+goal: Ask any question, answer yes and no, and use adjectives and adverbs in every case
+words: quis, cur, quando, quomodo, quo, unde, nonne, num, an, ita, certe, bene, male, tam, statim, tandem, intus, ianua, pulso, probo, malus, pulcher, aeger, clarus, plenus, nullus, falsus, caecus, surdus, impudens
+- Yes or no: *-ne* | English turns the words around to ask: "he is", "is he?" Latin adds *-ne* to the first word instead, and that word is the point of the question. *Estne Mārcus intus?* (Is Marcus inside?) *Mārcusne intus est?* (Is it Marcus who is inside?) Do not look for a word like "do": *Labōratne?* is "Does he work?"
+- Questions that expect an answer | *Nōnne* expects yes: *Nōnne labōrās?* (You're working, aren't you?). *Num* expects no: *Num labōrās?* (Surely you're not working?). They show what the speaker hopes, not what is true. For "or" in a question use *an*: *Tūne labōrās an ego?* (Are you working, or am I?)
+- Question words | These open the question, as in English. Latin keeps apart three ideas that English calls "where": *ubi* (in what place), *quō* (to what place) and *unde* (from what place).
+t: Latin | English | example | meaning
+t: quis, quid | who, what | Quid portās? | What are you carrying?
+t: cūr | why | Cūr rīdēs? | Why are you laughing?
+t: quandō | when | Quandō cantat? | When does she sing?
+t: quōmodo | how | Quōmodo labōrant? | How do they work?
+t: ubi | where | Ubi manēs? | Where are you staying?
+t: quō | where to | Quō ambulās? | Where are you walking?
+t: unde | where from | Unde nāvigant? | Where are they sailing from?
+- Yes and no | Classical Latin has no plain word for "yes". People repeat the verb: *Estne intus?* *Est.* (Is he inside? He is.) They also say *ita* or *ita est* (it is so) and *certē* (certainly). For "no" they say *nōn est*, *nōn ita* or *minimē* (not at all).
+- Adjectives in every case | You know all the endings already, because *bonus* borrows them: masculine and neuter from *servus* and *templum*, feminine from *puella*. *Pulcher* (beautiful) and *aeger* (sick) drop the *e*: *pulchra*, *aegrum*. *Miser* keeps it: *misera*.
+t: case | masculine | feminine | neuter
+t: nominative singular | bonus | bona | bonum
+t: genitive singular | bonī | bonae | bonī
+t: dative singular | bonō | bonae | bonō
+t: accusative singular | bonum | bonam | bonum
+t: ablative singular | bonō | bonā | bonō
+t: nominative plural | bonī | bonae | bona
+t: genitive plural | bonōrum | bonārum | bonōrum
+t: dative, ablative plural | bonīs | bonīs | bonīs
+t: accusative plural | bonōs | bonās | bona
+- *Nūllus* and its friends | A few common adjectives, among them *nūllus* (no, not any), *sōlus* (alone), *tōtus* (whole) and *ūnus* (one), have the genitive in *-īus* and the dative in *-ī* for all genders: *nūllīus puellae* (of no girl), *nūllī puellae* (to no girl). Everything else is regular.
+- Adverbs | From an adjective such as *lātus* (wide) you make the adverb with a long *-ē*: *lātē* (widely), *miserē* (wretchedly), *pulchrē* (beautifully). Adverbs never change. Two are irregular and very common: *bene* (well) and *male* (badly), both with a short *e*.
+d: ___ Ennius intus? (est + the ending of a question) | Estne | -ne on the first word
+d: ___ est in hortō? — Ancilla. (who) | Quis | -
+d: ___ ambulās? — Ad oppidum. (where to) | Quō | to what place: quō, not ubi
+d: ___ nāvigās? — Ex Ītaliā. (where from) | Unde | -
+d: ___ medicum vocās? — Aeger sum. (why) | Cūr | -
+d: ___ caecus es? — Nōn sum! (surely not) | Num | num expects no
+d: ___ Rōma pulchra est? — Certē! (surely it is) | Nōnne | nōnne expects yes
+d: Medicus cum amīcō ___ ambulat. (malus) | malō | ablative, like amīcō
+d: Verba virōrum ___ nōn probō. (falsus) | falsōrum | genitive plural, like virōrum
+d: Magister puellae ___ librum dat. (aeger) | aegrae | dative; aeger drops its e
+d: Poēta ___ cantat. (bonus: how he sings) | bene | bonus has the adverb bene
+d: Ancilla ___ labōrat. (pulcher: how she works) | pulchrē | adverb: -ē
+d: Why are you laughing? (to one) | Cūr rīdēs | -
+d: Is the door new? | Estne iānua nova / Iānuane nova est / Novane est iānua / Novane iānua est | -ne goes on the first word
+d: You see the wolf, don't you? (to one) | Nōnne lupum vidēs / Nōnne vidēs lupum | nōnne expects yes
+d: Surely you are not deaf? (to a man) | Num surdus es / Num es surdus | num expects no
+d: The beautiful villas are full of water. | Vīllae pulchrae plēnae aquae sunt / Vīllae pulchrae aquae plēnae sunt / Vīllae pulchrae sunt plēnae aquae / Pulchrae vīllae plēnae aquae sunt / Pulchrae vīllae aquae plēnae sunt | plēnus often takes the genitive
+f: cases : pulcher, aeger, clarus
+read: Nāsīca et Ennius
+> Nāsīca ad Ennium, poētam clārum, ambulat et iānuam pulsat. || Nasica walks to Ennius, a famous poet, and knocks at the door.
+> Nāsīca: Ubi est Ennius? Estne intus? || Nasica: Where is Ennius? Is he inside?
+> Ancilla: Nōn est. In forō ambulat. || Slave girl: He is not. He is walking in the forum.
+> Sed Nāsīca nōn est caecus: Ennium per iānuam bene videt! Tacet tamen. || But Nasica is not blind: he sees Ennius clearly through the door! Still, he says nothing.
+> Tandem Ennius ad Nāsīcam ambulat et iānuam pulsat. || At length Ennius walks to Nasica's and knocks at the door.
+> Ennius: Quis est intus? Nōnne Nāsīca? || Ennius: Who is inside? It's Nasica, isn't it?
+> Nāsīca: Nāsīca nōn est intus! || Nasica: Nasica is not inside!
+> Ennius: Quid? Num surdus sum? Certē Nāsīca es! || Ennius: What? Surely I'm not deaf? You're certainly Nasica!
+> Nāsīca: Tam impudēns es? Ego verba ancillae tuae statim probō. Cūr tū verba mea nōn probās? An falsa sunt? || Nasica: Are you so shameless? I accept your slave girl's word at once. Why don't you accept mine? Or is it false?
+q: Where is Ennius when Nasica knocks? | Inside | In the garden / In the inn / At sea
+q: How does Nasica know this? | He sees him through the door | The slave girl says so / He hears him sing / A friend tells him
+q: What does Nasica do later? | He says himself that he is out | He opens the door / He calls a slave / He breaks the door
+q: What is the point of Nasica's joke? | He believed the slave girl, so Ennius should believe him | Ennius is deaf / The girl never lies / Poets are blind
+talk: You knock at a friend's door in Rome and a slave says nobody is home, but you doubt it. Ask who is inside, where your friend is, why, when and how, and react to the answers.

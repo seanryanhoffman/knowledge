@@ -1,0 +1,65 @@
+name: Verbs with an odd yo, and the weather
+goal: Talk about what you do and know, and about the weather
+words: hacer, poner, salir, traer, decir, venir, oír, ver, saber, conocer, dar, caer, conducir, traducir, ofrecer, sol, lluvia, viento, nieve, nube, cielo, llover, nevar, clima, tormenta, luna, estrella, aire, ruido, verdad, mentira, fuego, todo, cada
+- Only yo is odd | In a group of very common verbs just one form breaks the pattern, the one for "I", and it often ends in *-go*. The rest behaves: *hago*, but *haces, hace, hacemos, hacen*. You already know this *-go* from *tengo*.
+t: verb | yo | tú | meaning
+t: hacer | hago | haces | do, make
+t: poner | pongo | pones | put
+t: salir | salgo | sales | go out, leave
+t: traer | traigo | traes | bring
+t: caer | caigo | caes | fall
+t: ver | veo | ves | see
+t: dar | doy | das | give
+t: saber | sé | sabes | know
+- Odd yo and more | *Decir*, *venir* and *oír* have the *-go* and also change in other forms. "We" stays plain again: *decimos*, *venimos*, *oímos*.
+t: person | decir | venir | oír
+t: yo | digo | vengo | oigo
+t: tú | dices | vienes | oyes
+t: él, ella, usted | dice | viene | oye
+t: nosotros, nosotras | decimos | venimos | oímos
+t: ustedes, ellos, ellas | dicen | vienen | oyen
+- Verbs in -cer and -cir | Most verbs in *-cer* or *-cir* after a vowel put a *z* before the *c* in the *yo* form: *conocer, conozco*; *ofrecer, ofrezco*; *conducir, conduzco*; *traducir, traduzco*. *Hacer* and *decir* do not follow this.
+- Two verbs for "know" | *Saber* is for facts and answers: *Sé dónde vive Ana* (I know where Ana lives). *Conocer* is to be familiar with a person, a place or a thing: *Conozco a Ana*, *Conozco Lima*. If "know" is followed by that, what, where or when, it is always *saber*.
+- Know how to: just saber | *Saber* plus the plain verb means "to know how to": *Sé nadar* (I can swim). There is no word for "how". *Poder* is different: *Sé nadar, pero hoy no puedo* means "I can swim, but today I'm not able to".
+- The weather makes | For most weather Spanish uses *hace* and a noun: *Hace calor* (It's hot), *Hace mucho frío* (It's very cold). It is *mucho*, not *muy*, because *frío* is a noun here. Ask *¿Qué tiempo hace?* or *¿Cómo está el clima?* For rain and snow there are verbs: *Llueve*, *Nieva*.
+t: Spanish | English
+t: Hace sol. | It's sunny.
+t: Hace viento. | It's windy.
+t: Hace buen tiempo. | The weather is nice.
+t: Hace mal tiempo. | The weather is bad.
+t: Está nublado. | It's cloudy.
+- Three ways to be cold | A person "has" cold: *Tengo frío*. The weather "makes" cold: *Hace frío*. A thing "is" cold: *La sopa está fría*. English says "is" all three times, so stop and ask who or what is cold.
+d: Yo ___ la cena todos los días. (hacer) | hago | -
+d: Yo ___ de casa a las siete. (salir) | salgo | -
+d: ¿Dónde ___ yo las llaves? (poner) | pongo | -
+d: Ana ___ la verdad. (decir) | dice | e > i
+d: Mis primos ___ el domingo. (venir) | vienen | e > ie
+d: Yo no ___ nada. ¡Hay mucho ruido! (oír) | oigo | -
+d: Nosotros ___ que no. (decir) | decimos | "we" does not change
+d: Yo ___ un poco de inglés al español. (traducir) | traduzco | -
+d: ¿Tú ___ a mi hermana? (saber or conocer) | conoces | a person
+d: Yo no ___ qué hora es. (saber or conocer) | sé | a fact
+d: Hoy ___ mucho viento. (hacer) | hace | weather: hacer
+d: I know Mexico City well. (la Ciudad de México) | Conozco bien la Ciudad de México / Yo conozco bien la Ciudad de México / Conozco la Ciudad de México muy bien / Conozco la Ciudad de México bien | a place: conocer
+d: I know how to cook. | Sé cocinar / Yo sé cocinar | no word for "how"
+d: It's very cold today. (the weather) | Hoy hace mucho frío / Hace mucho frío hoy | mucho, not muy
+d: I bring the wine and Luis brings the bread. | Yo traigo el vino y Luis trae el pan / Traigo el vino y Luis trae el pan | yo, because the two are contrasted
+d: Is it raining? | ¿Llueve? / ¿Está lloviendo? | -
+d: I see the moon every night. | Veo la luna cada noche / Veo la luna todas las noches / Cada noche veo la luna / Todas las noches veo la luna / Yo veo la luna cada noche / Yo veo la luna todas las noches | -
+f: present : hacer, salir, decir, venir, conocer, saber
+ok: Catatumbo
+read: La luz del lago
+> Me llamo Rubén y soy pescador. Vivo en una casa sobre el agua, en el lago de Maracaibo, en Venezuela. || My name is Rubén and I'm a fisherman. I live in a house above the water, on Lake Maracaibo, in Venezuela.
+> Conozco el lago muy bien. Sé dónde hay peces y sé cuándo va a llover. || I know the lake very well. I know where there are fish and I know when it is going to rain.
+> Durante el día hace mucho calor. Por eso salgo por la tarde. Pongo la red en el barco, traigo agua y café, y digo adiós a mis hijos. || During the day it is very hot. That's why I go out in the afternoon. I put the net in the boat, bring water and coffee, and say goodbye to my children.
+> Por la noche veo algo increíble. Hay relámpagos en el cielo, uno después de otro, durante horas. Muchas veces no oigo nada, porque la tormenta está lejos. || At night I see something incredible. There is lightning in the sky, one flash after another, for hours. Often I hear nothing, because the storm is far away.
+> Son los relámpagos del Catatumbo. Hay tormentas más de cien noches cada año. Los científicos dicen que no hay otro lugar en el mundo con tantos relámpagos. || It is the Catatumbo lightning. There are storms more than a hundred nights each year. Scientists say there is no other place in the world with so much lightning.
+> A veces vienen turistas y hago de guía. || Sometimes tourists come and I act as a guide.
+> Turista: ¿No tiene miedo? || Tourist: Aren't you afraid?
+> Rubén: Un poco, cuando hace viento. Pero con esta luz siempre sé dónde está mi casa. || Rubén: A little, when it's windy. But with this light I always know where my house is.
+q: When does Rubén go out on the lake? | In the afternoon | At noon / At dawn / At midnight
+q: What does Rubén know about the lake? | Where the fish are and when it will rain | How deep it is / Who lives on every shore / Where the storms are born
+q: Why is there often no sound? | The storm is far away | The wind is too loud / Rubén doesn't hear well / It is raining hard
+q: What is special about the place? | It has more lightning than anywhere else | It never rains there / It is always cold / It has no fish
+q: Why does Rubén like the light? | It shows him where his house is | It brings him money / It scares the fish / It keeps him awake
+talk: A friend from another country wants to visit you. Describe the weather where you live in each season, what you do when it is hot or it rains, and which people and places you know there.

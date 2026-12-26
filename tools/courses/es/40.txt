@@ -1,0 +1,80 @@
+name: Verbs and the little words they need
+goal: Use the right preposition after a verb, where English teaches you the wrong one
+words: depender, confiar, consistir, renunciar, fijar, asistir, oler, ajedrez, tablero, rival, rendir, torpe, adaptar, disfrutar, carecer, sustituir, influir, participar
+- Learn the pair, not the verb | "Depend on" is *depender de*, "dream about" is *soñar con*, "fall in love with" is *enamorarse de*. The preposition cannot be worked out from English, or even from its usual meaning. So write each verb on your card with its partner. The preposition stays in every tense, and before a verb it takes the infinitive: *Sueño con vivir junto al mar*.
+- Verbs with *de* | This is the largest group, and many of its verbs are reflexive. *Me acuerdo de ella* (I remember her) has a twin without *de*: *La recuerdo*.
+t: verb | meaning
+t: depender de | to depend on
+t: acordarse de, olvidarse de | to remember, to forget
+t: enamorarse de | to fall in love with
+t: darse cuenta de | to realize
+t: quejarse de | to complain about
+t: arrepentirse de | to regret
+t: reírse de, burlarse de | to laugh at, to make fun of
+t: despedirse de | to say goodbye to
+- Verbs with *a* | *A* suggests moving toward something, so it follows verbs of motion, beginning, learning, helping and daring: *Aprendí a nadar*, *Te ayudo a cocinar*.
+t: verb | meaning
+t: atreverse a | to dare to
+t: negarse a | to refuse to
+t: acostumbrarse a | to get used to
+t: renunciar a | to give up
+t: parecerse a | to look like
+t: asistir a | to attend
+t: oler a, saber a | to smell of, to taste of
+- Verbs with *en* | Many of them are about where your mind or your effort rests.
+t: verb | meaning
+t: pensar en | to think about
+t: confiar en | to trust
+t: fijarse en | to notice
+t: insistir en | to insist on
+t: consistir en | to consist of
+t: tardar en | to take (time) to
+t: quedar en | to agree to
+- Verbs with *con* | The group is small, but it holds four verbs you need every day: *soñar con* (to dream of), *contar con* (to count on), *casarse con* (to marry), *encontrarse con* (to run into). "She married a doctor" needs the preposition in Spanish: *Se casó con un médico*.
+- *Pensar* three ways | *Pensar en* is to have someone or something on your mind: *Pienso en ti*. *Pensar de* asks for an opinion, almost only in questions: *¿Qué piensas de mi idea?* *Pensar* + infinitive, with nothing between, is to plan: *Pienso ir mañana*.
+- None at all | Some verbs need a preposition in English and none in Spanish: *buscar* (look for), *esperar* (wait for), *pedir* (ask for), *pagar* (pay for), *mirar* (look at), *escuchar* (listen to). *Pagué la cena* is "I paid for dinner". A person still takes the personal *a*: *Espero a mi hermana*.
+- The preposition never comes last, and it survives *que* | English says "What are you thinking about?" Spanish puts the preposition first: *¿En qué piensas?*, *la mujer con la que sueña*. Before a clause it stays too: *Me di cuenta de que era tarde*, *Insistió en que fuéramos* (He insisted that we go). Leaving it out is a common slip, even among native speakers.
+d: Todo depende ___ tiempo. (little word + el) | del | de + el = del
+d: Anoche soñé ___ mi abuela. (little word) | con | soñar con
+d: ¿Puedo confiar ___ ti? (little word) | en | confiar en
+d: Mi hija se parece ___ su padre. (little word) | a | parecerse a
+d: Se enamoró ___ una actriz. (little word) | de | enamorarse de
+d: No te olvides ___ cerrar la puerta. (little word) | de | olvidarse de
+d: El tren tardó dos horas ___ llegar. (little word) | en | tardar en
+d: Aquí huele ___ pescado. (little word) | a | oler a
+d: No me atrevo a ___ con él. (hablar) | hablar | infinitive after a preposition
+d: What are you thinking about? (tú) | ¿En qué piensas? / ¿En qué estás pensando? | the preposition goes first
+d: She married a doctor. (médico) | Se casó con un médico / Ella se casó con un médico | casarse con
+d: I realized that it was late. (darse cuenta) | Me di cuenta de que era tarde / Yo me di cuenta de que era tarde | de stays before que
+d: What do you think of my idea? (tú, pensar) | ¿Qué piensas de mi idea? / ¿Tú qué piensas de mi idea? | an opinion: pensar de
+d: I'm waiting for the bus. (esperar, autobús) | Espero el autobús / Estoy esperando el autobús / Yo espero el autobús / Yo estoy esperando el autobús | no word for "for"
+d: They refused to pay. (negarse) | Se negaron a pagar / Ellos se negaron a pagar / Ellas se negaron a pagar | negarse a
+d: We can count on her. | Podemos contar con ella / Nosotros podemos contar con ella / Nosotras podemos contar con ella | contar con
+d: He insisted that we eat. (insistir, preterite; comer) | Insistió en que comiéramos / Él insistió en que comiéramos / Insistió en que comiésemos / Insistió en que nosotros comiéramos | en stays, and the subjunctive follows
+f: preterite : soñar, insistir, despedir, reír
+f: present : contar, negar, oler, confiar
+read: Una partida por correo
+> Ernesto y Matilde nunca se vieron en persona. Se conocieron en 1961 por un anuncio de una revista de ajedrez: «Busco rival por correo. Escribir a Montevideo». || Ernesto and Matilde never met in person. They got to know each other in 1961 through an ad in a chess magazine: "Seeking opponent by mail. Write to Montevideo."
+> Él vivía en Oaxaca y soñaba con ser campeón. Ella daba clases de matemáticas y se burlaba un poco de los campeones. || He lived in Oaxaca and dreamed of being a champion. She taught mathematics and made a little fun of champions.
+> Cada carta tardaba más de un mes en llegar. En cada una había una sola jugada y, debajo, unas líneas. || Each letter took more than a month to arrive. In each one there was a single move and, below it, a few lines.
+> Al principio hablaban solo del tiempo y de la partida. || At first they talked only about the weather and the game.
+> Luego él se atrevió a contarle que se había arrepentido de dejar los estudios. || Then he dared to tell her that he had regretted leaving school.
+> Ella le contó que se había enamorado de un marinero, y más tarde que ya no pensaba en él. || She told him that she had fallen in love with a sailor, and later that she no longer thought about him.
+> Una partida de ajedrez suele durar unas horas. La suya duró veintinueve años. || A game of chess usually lasts a few hours. Theirs lasted twenty-nine years.
+> Los dos se dieron cuenta de que ninguno tenía prisa por ganar. || They both realized that neither was in a hurry to win.
+> Cuando uno podía rematar, movía un peón cualquiera y se quejaba de su mala memoria. || When one of them could finish it off, that one would move some pawn or other and complain about a bad memory.
+> Una vez quedaron en encontrarse en Lima, a medio camino. Ninguno de los dos se atrevió a comprar el boleto, y nunca volvieron a hablar de ello. || Once they agreed to meet in Lima, halfway. Neither of them dared to buy the ticket, and they never spoke of it again.
+> En 1990 las cartas de Montevideo dejaron de llegar. || In 1990 the letters from Montevideo stopped coming.
+> Ernesto se negó a guardar el tablero. Durante meses se fijó cada mañana en el buzón vacío. || Ernesto refused to put the board away. For months he looked at the empty mailbox every morning.
+> Por fin llegó un sobre con una letra que no conocía. || At last an envelope came in a handwriting he did not know.
+> «Señor: soy la nieta de Matilde. Mi abuela murió en abril. Hasta el último día insistió en que le contestáramos. || "Dear Sir: I am Matilde's granddaughter. My grandmother died in April. Until the last day she insisted that we answer you.
+> Me dijo que usted siempre deja libre la torre, y que no me fíe de su mala memoria. || She told me that you always leave your rook exposed, and that I shouldn't trust your bad memory.
+> Tengo once años y juego bastante mal, pero cuento con su paciencia. || I am eleven years old and I play rather badly, but I am counting on your patience.
+> Alfil por torre. Le toca a usted». || Bishop takes rook. Your move."
+q: ¿Cómo se conocieron Ernesto y Matilde? | Por un anuncio en una revista | En un torneo / En una escuela / En un viaje a Montevideo
+q: ¿Con qué soñaba Ernesto? | Con ser campeón | Con ser marinero / Con dar clases / Con vivir en Montevideo
+q: ¿Por qué duró tanto la partida? | Porque ninguno quería terminarla | Porque perdían las cartas / Porque no conocían las reglas / Porque discutían mucho
+q: ¿Quién escribe la última carta? | La nieta de Matilde | Matilde / Una vecina / La dueña de la revista
+q: ¿Qué pide la niña? | Seguir la partida con paciencia | Que le devuelvan las cartas / Que Ernesto viaje a verla / Dinero para un tablero
+talk: A friend is about to marry someone after three weeks. Ask what they have in common, what your friend dreams of, relies on and complains about, and what they refuse to give up.
+ok: Matilde, Montevideo, Oaxaca, Ernesto

@@ -1,0 +1,75 @@
+name: These are my jewels
+goal: Point things out: this one, that one, he himself, the same
+words: hic, ille, iste, is, ipse, idem, ornamentum, orno, matrona, uestis, diues, pauper, thesaurus, alter, digitus, anulus, gero, simplex, color, purpureus, nobilis, hospes, decet, diuitiae
+- *Hic*: this one here | *Hic, haec, hoc* points to what is near the speaker. The *-c* is an old "look here!" stuck to the end. In *hī, hōrum, hōs* it has worn off.
+t: case | masculine | feminine | neuter
+t: nominative singular | hic | haec | hoc
+t: genitive singular | huius | huius | huius
+t: dative singular | huic | huic | huic
+t: accusative singular | hunc | hanc | hoc
+t: ablative singular | hōc | hāc | hōc
+t: nominative plural | hī | hae | haec
+t: genitive plural | hōrum | hārum | hōrum
+t: dative, ablative plural | hīs | hīs | hīs
+t: accusative plural | hōs | hās | haec
+- *Ille*: that one there | *Ille, illa, illud* points to what is far off, and it can also mean "that famous". Its genitive in *-īus* and dative in *-ī* are the pattern of *nūllus*. When two people have been named, *hic* is often "the latter" (nearer in the text) and *ille* "the former". The word for "the" in French, Spanish and Italian (le, el, il) grew out of it.
+t: case | masculine | feminine | neuter
+t: nominative singular | ille | illa | illud
+t: genitive singular | illīus | illīus | illīus
+t: dative singular | illī | illī | illī
+t: accusative singular | illum | illam | illud
+t: ablative singular | illō | illā | illō
+t: nominative plural | illī | illae | illa
+t: genitive plural | illōrum | illārum | illōrum
+t: dative, ablative plural | illīs | illīs | illīs
+t: accusative plural | illōs | illās | illa
+- *Is*: he, she, it, that | *Is, ea, id* does not point; it only refers back to someone already mentioned. It is the usual word for "him, her, it, them" when a noun need not be repeated: *Eum videō* (I see him). In the genitive it gives you *eius* (his, her, its) and *eōrum, eārum* (their).
+t: case | masculine | feminine | neuter
+t: nominative singular | is | ea | id
+t: genitive singular | eius | eius | eius
+t: dative singular | eī | eī | eī
+t: accusative singular | eum | eam | id
+t: ablative singular | eō | eā | eō
+t: nominative plural | eī | eae | ea
+t: genitive plural | eōrum | eārum | eōrum
+t: dative, ablative plural | eīs | eīs | eīs
+t: accusative plural | eōs | eās | ea
+- *Iste*: that one of yours | *Iste, ista, istud* goes like *ille* and points to something near the person you speak to: *ista vestis* (that dress of yours). It easily sounds scornful, and Cicero uses it for his opponents in court.
+- *Ipse*: himself, in person | *Ipse, ipsa, ipsum* stresses a noun: *rēx ipse vēnit* (the king himself came). It also goes like *ille*, apart from the neuter *ipsum*. Do not mix it up with *sē*: *Rēx ipse sē laudat* is "The king himself praises himself". *Ipse* stresses, *sē* points back.
+- *Īdem*: the same | This is *is* with *-dem*: *īdem, eadem, idem*. Only the first part changes, and *m* becomes *n* before *d*: *eundem, eandem*, *eōrundem*. So "on the same day" and "the same book" are *eōdem diē* and *īdem liber*.
+- Without a noun | All these words can stand alone: *hic* (this man), *illa* (that woman), *haec* (these things), *omnia ea* (all those things). The gender tells you what to supply.
+d: ___ vestis mea est. (this) | Haec | vestis is feminine
+d: ___ puerum videō. (this) | Hunc | -
+d: Nōmen ___ mātrōnae clārum est. (this) | huius | genitive for all genders
+d: ___ dōnum pulchrum est. (that, over there) | Illud | neuter in -ud
+d: Rēx ___ mīlitī corōnam dedit. (that, over there) | illī | dative in -ī
+d: Cornēlia in hortō est; ___ videō. (her) | eam | is, ea, id refers back
+d: Hospes vēnit; mātrōna ___ thēsaurum ostendit. (to him) | eī | dative
+d: Fīliī bonī sunt; omnēs ___ laudant. (them) | eōs | -
+d: Dīvitiae ___ mē nōn movent. (those of yours; iste) | istae | near the person addressed, with scorn
+d: Imperātor ___ vēnit. (himself) | ipse | stresses imperātor
+d: Fēmina ___ mihi hoc dedit. (herself) | ipsa | -
+d: Semper ___ vestem geris. (the same) | eandem | m becomes n before d
+d: This book is good, that one is bad. | Hic liber bonus est, ille malus / Hic liber bonus est, ille malus est / Hic liber est bonus, ille malus | no second noun needed
+d: We ourselves saw him. (men speaking) | Ipsī eum vīdimus / Nōs ipsī eum vīdimus / Eum ipsī vīdimus | ipse stresses "we"
+d: I know these things. (use sciō) | Haec sciō | neuter plural without a noun
+d: The same men came. | Īdem virī vēnērunt / Eīdem virī vēnērunt / Iīdem virī vēnērunt | three spellings of the plural
+d: That treasure pleases him. (over there) | Ille thēsaurus eī placet / Thēsaurus ille eī placet / Eī ille thēsaurus placet | placeō takes the dative
+f: cases : hic, ille, is, ipse, nobilis
+read: Haec ōrnāmenta mea sunt
+> Cornēlia, mātrōna nōbilis, vestem simplicem gerēbat. || Cornelia, a noble lady, used to wear a simple dress.
+> Ōlim hospes dīves ad eam vēnit. Haec digitōs aurō ōrnābat, illa nūlla ōrnāmenta habēbat. || One day a rich guest came to her. The guest decked her fingers with gold; Cornelia had no jewelry.
+> "Hoc aurum ex Asiā est," inquit hospes, "illud ex Āfricā. Hanc vestem purpuream rēgīna ipsa mihi dedit." || "This gold is from Asia," said the guest, "that is from Africa. The queen herself gave me this purple dress."
+> "Et tū, Cornēlia? Cūr semper eandem vestem geris? Iste color pauperem decet! Ubi sunt ōrnāmenta tua?" || "And you, Cornelia? Why do you always wear the same dress? That color of yours suits a pauper! Where are your jewels?"
+> Cornēlia nōn statim eī respondit. "Manē," inquit, "et thēsaurum meum vidēbis." || Cornelia did not answer her at once. "Wait," she said, "and you will see my treasure."
+> Mox duo puerī ē scholā vēnērunt: Tiberius et Gāius. Alter librum portābat, alter mātrem vocābat. || Soon two boys came from school: Tiberius and Gaius. One was carrying a book, the other was calling his mother.
+> Cornēlia fīliōs suōs hospitī ostendit: "Haec," inquit, "ōrnāmenta mea sunt." || Cornelia showed her guest her sons. "These," she said, "are my jewels."
+> Illa tacēbat et ānulōs suōs aspiciēbat. || The other woman was silent and looked at her rings.
+> Hospitis nōmen nēmō scit; illōs puerōs, Gracchōs, omnēs cognōvērunt. || Nobody knows the guest's name; those boys, the Gracchi, everyone came to know.
+q: What does Cornelia wear? | A simple dress | A purple dress / Rings / A crown
+q: Who gave the guest her purple dress? | A queen | Cornelia / Her husband / A merchant from Africa
+q: What does Cornelia ask the guest to do? | Wait | Go home / Give her a ring / Close the door
+q: What are Cornelia's jewels? | Her sons | Her books / Her rings / Her old dresses
+q: Whose name was remembered? | The boys' | The guest's / The queen's / Nobody's
+ok: Gracchōs
+talk: You and a rich visitor compare your things in a Roman house. Point out this and that, say who gave you which, call something the same as before, and defend what you yourself think valuable.

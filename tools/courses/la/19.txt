@@ -1,0 +1,59 @@
+name: Beware the Ides of March
+goal: Use *manus* and *diēs*, count, and say when and how long
+words: res, manus, domus, dies, spes, senatus, metus, uultus, impetus, exercitus, cornu, duo, quattuor, quinque, septem, octo, decem, centum, mille, hora, mensis, idus, kalendae, martius, libellus, tego, sinister, somnium, unus, primus, nox
+- The fourth declension | *Manus* (hand) looks like *servus*, but its genitive is *manūs*. The mark of this family is *u*. Most of its nouns are masculine (*senātus*, *exercitus*, *metus*), but *manus*, *domus* (house) and *Īdūs* are feminine. Only the length of the vowel separates *manus* (the hand) from *manūs* (of the hand, the hands). A few are neuter: *cornū, cornūs* (horn, wing of an army), plural *cornua*.
+- The fifth declension | The mark is *ē*: *diēs, diēī* (day), *rēs, reī* (thing). These nouns are feminine, except that *diēs* is usually masculine. *Rēs* is as vague as "thing" and takes its sense from its neighbor: *rēs pūblica* (the state), *rēs mīlitāris* (warfare).
+t: case | hand | hands | day | days
+t: nominative | manus | manūs | diēs | diēs
+t: genitive | manūs | manuum | diēī | diērum
+t: dative | manuī | manibus | diēī | diēbus
+t: accusative | manum | manūs | diem | diēs
+t: ablative | manū | manibus | diē | diēbus
+- One, two, three | *Ūnus, ūna, ūnum* goes like *nūllus* (genitive *ūnīus*). *Duo* and *trēs* are declined too, but from *quattuor* to *centum* the numbers never change: *cum quīnque amīcīs*. *Mīlle* (a thousand) does not change either, but its plural *mīlia* is a noun with a genitive: *duo mīlia mīlitum* (two thousand soldiers).
+t: case | two (m., n.) | two (f.) | three (m., f.) | three (n.)
+t: nominative | duo | duae | trēs | tria
+t: genitive | duōrum | duārum | trium | trium
+t: dative, ablative | duōbus | duābus | tribus | tribus
+t: accusative | duōs (n. duo) | duās | trēs | tria
+- Counting | From one to ten: *ūnus, duo, trēs, quattuor, quīnque, sex, septem, octō, novem, decem*. Twenty is *vīgintī*, twenty-three *vīgintī trēs* or *trēs et vīgintī*. "First, second, third, fourth, fifth" are the adjectives *prīmus, secundus, tertius, quārtus, quīntus*.
+- When and how long | Time when is a bare ablative: *eō diē* (on that day), *prīmā hōrā* (in the first hour), *nocte* (at night). Time how long is a bare accusative: *trēs diēs* (for three days), *multōs annōs* (for many years). So no word for "on" or "for". The Romans divided the daylight into twelve hours, so *prīma hōra* begins at sunrise.
+- The Roman date | Each month has three fixed days: the *Kalendae* (the 1st), the *Nōnae* (the 5th) and the *Īdūs* (the 13th). In March, May, July and October the Nones are the 7th and the Ides the 15th. The names of the months are adjectives: *Kalendīs Mārtiīs* (on March 1), *Īdibus Mārtiīs* (on March 15).
+- Counting back to the next fixed day | Other dates count backward to the next fixed day, and the Romans counted both ends. March 13 is *ante diem tertium Īdūs Mārtiās*, "the third day before the Ides": 13, 14, 15. The day right before is *prīdiē*: *prīdiē Īdūs Mārtiās* (on March 14).
+- At home | *Domus* has an old form for "at home", *domī*. "Home" as a goal is *domum* without *ad*, and "from home" is *domō*. City names do the same: *Rōmae* (in Rome), *Rōmam* (to Rome), *Rōmā* (from Rome).
+d: Puer librum in ___ tenet. (manus) | manū | ablative: long -ū
+d: Vōx ___ audītur. (senātus) | senātūs | genitive: -ūs
+d: Mīlitēs ___ hostium nōn timent. (impetus, singular) | impetum | accusative: -um
+d: Multōs ___ in urbe manēbāmus. (diēs) | diēs | how long: accusative
+d: Magna ___ victōriae est. (spēs) | spēs | nominative
+d: Cōnsul dē ___ gravibus dīcit. (rēs, plural) | rēbus | ablative plural: -ēbus
+d: Duās ___ habēmus. (manus) | manūs | accusative plural: -ūs
+d: Cum ___ amīcīs vēnī. (duo) | duōbus | duo is declined
+d: ___ hōrās dormīvit. (three) | Trēs | how long: accusative
+d: ___ hōrā surgimus. (prīmus) | Prīmā | time when: ablative
+d: ___ Mārtiīs Caesar occīsus est. (Īdūs) | Īdibus | time when: ablative
+d: Caesar ___ manēre volēbat. (at home) | domī | an old form, without in
+d: For ten years they fought. | Decem annōs pugnāvērunt / Pugnāvērunt decem annōs | how long: accusative, no word for "for"
+d: On that day the army came. | Eō diē exercitus vēnit / Exercitus eō diē vēnit | time when: ablative
+d: I am walking home. | Domum ambulō | domum without ad
+d: on the Kalends of March | Kalendīs Mārtiīs | that is March 1
+d: He holds the sword in his left hand. | Gladium in manū sinistrā tenet / Gladium manū sinistrā tenet / In manū sinistrā gladium tenet / Manū sinistrā gladium tenet / Gladium sinistrā manū tenet | manus is feminine
+f: cases : manus, dies, res, senatus, domus
+read: Īdūs Mārtiae
+> Spurinna Caesarem monuerat: "Cavē Īdūs Mārtiās!" || Spurinna had warned Caesar: "Beware the Ides of March!"
+> Nocte ante Īdūs Calpurnia uxor malum somnium vīdit. || On the night before the Ides his wife Calpurnia had a bad dream.
+> Prīmā hōrā marītum ōrāvit: "Manē domī! Rēs gravis est; magnō metū teneor." || In the first hour she begged her husband: "Stay at home! It is serious; I am in the grip of a great fear."
+> Caesar multās hōrās dubitāvit. Tandem, quīntā hōrā, domum relīquit. || Caesar hesitated for many hours. At last, in the fifth hour, he left the house.
+> In viā homō quīdam eī libellum dedit. Caesar eum in manū sinistrā tenēbat, sed nōn lēgit. || In the street a certain man gave him a note. Caesar held it in his left hand but did not read it.
+> Tum Spurinnam vīdit et rīsit: "Īdūs Mārtiae vēnērunt!" || Then he saw Spurinna and laughed: "The Ides of March have come!"
+> "Vēnērunt," respondit ille, "sed nōndum discessērunt." || "They have come," the other answered, "but they have not yet gone."
+> Senātus surrēxit. Subitō multī impetum fēcērunt. || The senate rose. Suddenly many men attacked.
+> Caesar inter eōs vultum Brūtī vīdit et caput togā tēxit. || Among them Caesar saw the face of Brutus, and he covered his head with his toga.
+> Vīgintī tribus vulneribus occīsus est. Diū ibi iacēbat; tandem trēs servī corpus domum portāvērunt. || He was killed with twenty-three wounds. For a long time he lay there; at last three slaves carried the body home.
+> In manū libellus adhūc erat. Omnis rēs in eō scrīpta erat. || The note was still in his hand. The whole affair had been written in it.
+q: What had frightened Calpurnia? | A dream | A letter / A slave / The senate
+q: When did Caesar leave the house? | In the fifth hour | In the first hour / At night / The day before
+q: What did Spurinna answer Caesar? | The Ides are not over yet | He was wrong / Go home / The Ides are tomorrow
+q: How many wounds did Caesar receive? | Twenty-three | Three / Twenty / Thirty
+q: What was in the note? | The whole plot | A poem / A request for money / Calpurnia's dream
+ok: ibi
+talk: You were in Rome on the Ides of March. Tell a friend what happened that day, at which hour, how long Caesar waited at home, how many wounds he had, and what was in his hand.

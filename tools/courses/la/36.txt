@@ -1,0 +1,59 @@
+name: Long sentences: Cicero on friendship
+goal: Take a long sentence apart and enjoy it
+words: uix, prosum, uoluptas, aio, praesto, careo, amicitia, denique, secundus, difficilis, aeque, fructus, principium, plurimus, nomino, delecto, mutuus, molestus, prosperus, ualetudo, queo, excludo, fungor, mediocris, expeto, opportunus, beneuolentia, communico
+- What a period is | A Roman writer liked to hold the point back until all its conditions, reasons and comparisons were in place. Such a sentence is called a period. It is not hard because it is long; it is hard if you try to translate it word by word from the front. Read it to the end once, then look for its joints.
+- Three steps | First find the words that open clauses (*quī, cum, ut, sī, nisi, quod*) and the verb that closes each. What opened last closes first, like brackets. Then see what is left outside: the main clause. Then read again in the Latin order, asking at each word what it makes you expect.
+t: step | Dīvitiae, quās omnēs petunt, sī amīcus dēest, nihil valent.
+t: openers and their verbs | quās ... petunt; sī ... dēest
+t: main clause | Dīvitiae ... nihil valent.
+t: result | Riches, which all men seek, are worth nothing if there is no friend.
+- Pairs that call each other | When you meet the first of a pair, wait for the second. This alone unlocks half of Cicero.
+t: first | second | meaning
+t: tantus | quantus | as great as
+t: tālis | quālis | such as
+t: tot | quot | as many as
+t: tam | quam | as ... as
+t: et | et | both ... and
+t: cum | tum | not only ... but especially
+t: nōn modo | sed etiam | not only ... but also
+- The kind of person who | *Quī* with the indicative names a certain person. With the subjunctive it describes a kind: *Nēmō est quī hoc nesciat* (there is nobody who doesn't know this), *Sunt quī putent* (there are people who think). So *quīcum omnia audeās loquī* is "someone with whom you would dare to say anything". *Quīcum* is an old form of *quōcum*.
+- A condition with only one half in sight | *Difficile esset* means "it would be difficult", and the "if" may hide in another phrase: *sine eō quī* (if there were not someone who). When you see an imperfect subjunctive in a main clause, look for the hidden *sī*.
+- Riches, that you may use them | In *dīvitiae, ut ūtāre, opēs, ut colāre* each *ut* tells the purpose. The verbs are the short *-re* form for "you": *ūtāre* is *ūtāris*, *laudēre* is *laudēris*, *fungāre* is *fungāris*. "You" here means anyone. Do not take them for infinitives: the vowel gives them away, since the infinitive of *laudō* is *laudāre*, not *laudēre*.
+- On friendship | Cicero wrote this little book in 44 BC, months after Caesar's murder, for his lifelong friend Atticus. The speaker is Laelius, a statesman who has just lost his own best friend, Scipio, and is asked by his sons-in-law what friendship is. *Rēs secundae* are good times, *rēs adversae* bad times.
+d: Amīcitia tantōs frūctūs habet ___ vix dīcere possum. (quantus) | quantōs | matches tantōs
+d: ___ est amīcus quālis tū es. (such) | Tālis | -
+d: Quot hominēs, ___ sententiae. (so many) | tot | -
+d: ___ pater et māter vēnērunt. (both) | Et | et ... et
+d: Nōn modo puerī ___ etiam senēs rīdēbant. (but) | sed / vērum | -
+d: Cum multae rēs, ___ maximē amīcitia vītam iuvat. (second half of the pair) | tum | cum ... tum
+d: Sunt quī hoc nōn ___. (putō) | putent | a kind of people: subjunctive
+d: Nēmō est quī id nunc ___. (sciō) | sciat | -
+d: Quid dulcius est quam habēre amīcum quīcum omnia loquī ___? (audeō, you, one) | audeās | a kind of friend
+d: Sine amīcō vīta difficilis ___. (sum, "would be") | esset | the "if" hides in sine
+d: Opēs petuntur ut eīs ___. (ūtor, you, one) | ūtāre / ūtāris | purpose, present subjunctive
+d: Nōn saepius aquā ūtimur ___ amīcitiā. (than) | quam | -
+d: There is nobody who doesn't know this. (nēmō, nesciō) | Nēmō est quī hoc nesciat | -
+d: You have as many friends as books. (to one; tot, quot) | Tot amīcōs habēs quot librōs / Tot amīcōs quot librōs habēs / Habēs tot amīcōs quot librōs | -
+d: What is sweeter than a friend? (dulcis, quam) | Quid dulcius est quam amīcus / Quid est dulcius quam amīcus | -
+d: She reads not only letters but also books. (nōn modo) | Nōn modo epistulās sed etiam librōs legit / Nōn modo epistulās, sed etiam librōs legit / Legit nōn modo epistulās sed etiam librōs | -
+d: Without friends life would be hard. (difficilis) | Sine amīcīs vīta difficilis esset / Vīta sine amīcīs difficilis esset / Sine amīcīs vīta esset difficilis | a hidden "if"
+d: There are people who think this. (sunt quī, hoc, putō) | Sunt quī hoc putent | -
+f: present subjunctive : audeo, scio, utor, fungor
+read: What friendship gives
+src: Cicero, On Friendship, 22-23
+> Talis igitur inter viros amicitia tantas opportunitates habet quantas vix queo dicere. || Friendship between men like that, then, has advantages so great that I can hardly tell them.
+> Principio qui potest esse vita 'vitalis', ut ait Ennius, quae non in amici mutua benevolentia conquiescit? || To begin with, how can a life be "livable", as Ennius says, if it does not find rest in the shared good will of a friend?
+> Quid dulcius quam habere quicum omnia audeas sic loqui ut tecum? || What is sweeter than to have someone with whom you dare to speak about everything as you would with yourself?
+> Qui esset tantus fructus in prosperis rebus, nisi haberes, qui illis aeque ac tu ipse gauderet? || How could there be such great enjoyment in good times if you did not have someone to be as glad of them as you are yourself?
+> adversas vero ferre difficile esset sine eo qui illas gravius etiam quam tu ferret. || And bad times would be hard to bear without someone who took them even harder than you do.
+> Denique ceterae res quae expetuntur opportunae sunt singulae rebus fere singulis, divitiae, ut utare, opes, ut colare, honores, ut laudere, voluptates, ut gaudeas, valetudo, ut dolore careas et muneribus fungare corporis; || Finally, the other things people seek are each of them good for about one thing: riches, for you to use; power, for you to be courted; offices, for you to be praised; pleasures, for you to enjoy; health, for you to be free from pain and to do what the body has to do.
+> amicitia res plurimas continet; quoquo te verteris, praesto est, nullo loco excluditur, numquam intempestiva, numquam molesta est; || Friendship holds a great many things. Wherever you turn, it is at hand; it is shut out of no place, it is never untimely, never a burden.
+> itaque non aqua, non igni, ut aiunt, locis pluribus utimur quam amicitia. || And so, as they say, we do not use water or fire on more occasions than friendship.
+> Neque ego nunc de vulgari aut de mediocri, quae tamen ipsa et delectat et prodest, sed de vera et perfecta loquor, qualis eorum qui pauci nominantur fuit. || And I am not speaking now of common or middling friendship, though that too is pleasant and useful, but of the true and perfect kind, such as that of the few who are named for it.
+> Nam et secundas res splendidiores facit amicitia et adversas partiens communicansque leviores. || For friendship makes good times brighter, and bad times lighter by dividing and sharing them.
+q: Quid est dulcissimum? | Amīcum habēre quīcum omnia loquī audeās | Multās dīvitiās habēre / Sōlum vīvere / Ab omnibus laudārī
+q: Ad quid honōrēs petuntur? | Ut laudēris | Ut dolōre careās / Ut ūtāris / Ut dormiās
+q: Quid saepius quam amīcitia adhibētur? | Nihil, nē aqua quidem | Vīnum / Pecūnia / Gladius
+q: Dē quā amīcitiā nunc loquitur? | Dē vērā et perfectā | Dē vulgārī / Dē mediocrī / Dē falsā
+q: Quid amīcitia rēbus adversīs facit? | Leviōrēs eās facit | Graviōrēs eās facit / Eās cēlat / Nihil facit
+talk: The tutor claims that money and health matter more than friends. Argue for friendship as Laelius would, in sentences of two or three clauses: what kind of person a friend is, what life would be like without one, and what other good things are for.

@@ -1,0 +1,3049 @@
+sum | verb | sum, esse, fuī, futūrum | to be; to exist
+in | preposition | in | in, on (+ abl.); into, onto (+ acc.)
+is | pronoun | is, ea, id | he, she, it; this, that
+que | conjunction | -que | and (attached to the second word)
+quis | pronoun | quis, quid | who? what?
+qui | pronoun | quī, quae, quod | who, which, that
+et | conjunction | et | and
+non | adverb | nōn | not
+hic | pronoun | hic, haec, hoc | this
+hic2 | adverb | hīc | here
+ego | pronoun | ego, meī | I, me
+ad | preposition | ad | to, toward, at (+ acc.)
+tu | pronoun | tū, tuī | you (one person)
+si | conjunction | sī | if
+res | noun | rēs, reī f. | thing, matter, affair
+omnis | adjective | omnis, -e | all, every
+atque | conjunction | atque | and also; than (after words for "like")
+autem | conjunction | autem | but, however; moreover
+possum | verb | possum, posse, potuī | to be able, can
+ut | adverb | ut, utī | so that (+ subj.); as, when (+ indic.)
+dico | verb | dīcō, dīcere, dīxī, dictum | to say, tell
+facio | verb | faciō, facere, fēcī, factum | to do, make
+ipse | pronoun | ipse, ipsa, ipsum | himself, herself, itself; the very
+ex | preposition | ex, ē | out of, from (+ abl.)
+quam | adverb | quam | than (comparing); how
+uideo | verb | videō, vidēre, vīdī, vīsum | to see
+cum | preposition | cum | with (+ abl.); when, since, although
+suus | adjective | suus, -a, -um | his, her, its, their (own)
+ille | pronoun | ille, illa, illud | that; he, she, it
+habeo | verb | habeō, habēre, habuī, habitum | to have, hold
+ac | conjunction | ac | and (short form of atque)
+enim | conjunction | enim | for, you see (second in its sentence)
+etiam | adverb | etiam | also, even
+res publica | noun | rēs pūblica, reī pūblicae f. | the state, republic
+neque | conjunction | neque | and not, nor; neither ... nor
+alius | adjective | alius, -a, -ud | other, another
+multus | adjective | multus, -a, -um | much; many (plural)
+quisque | pronoun | quisque, quaeque, quidque | each one, every
+per | preposition | per | through, by means of (+ acc.)
+meus | pronoun | meus, -a, -um | my
+tuus | adjective | tuus, -a, -um | your (one person's)
+tamen | conjunction | tamen | nevertheless, still
+idem | pronoun | īdem, eadem, idem | the same
+uolo | verb | volō, velle, voluī | to want, be willing
+do | verb | dō, dare, dedī, datum | to give
+iam | adverb | iam | already, now
+nos | pronoun | nōs, nostrum/nostrī | we, us
+homo | noun | homō, hominis m. | human being, person
+causa | noun | causa, -ae f. | cause, reason; legal case
+modus | noun | modus, -ī m. | way, manner; limit
+animus | noun | animus, -ī m. | mind, spirit, courage
+pater | noun | pater, patris m. | father
+pars | noun | pars, partis f. | part
+sui | pronoun | suī, sibi, sē | himself, herself, itself, themselves
+magnus | adjective | magnus, -a, -um | big, great
+tantus | adjective | tantus, -a, -um | so great, so big
+noster | adjective | noster, nostra, nostrum | our
+uenio | verb | veniō, venīre, vēnī, ventum | to come
+primus | adjective | prīmus, -a, -um | first
+tum | adverb | tum | then, at that time
+mille | adjective | mīlle; (pl.) mīlia | thousand
+bonus | adjective | bonus, -a, -um | good
+dies | noun | diēs, diēī m./f. | day
+nam | conjunction | nam | for (explaining; first in its sentence)
+tempus | noun | tempus, -oris n. | time
+publicus | adjective | pūblicus, -a, -um | public, of the state
+fero | verb | ferō, ferre, tulī, lātum | to carry, bring; to endure
+urbs | noun | urbs, urbis f. | city
+hostis | noun | hostis, -is m./f. | enemy (in war)
+at | conjunction | at | but, but yet
+populus | noun | populus, -ī m. | a people, nation
+de | preposition | dē | about; down from (+ abl.)
+deus | noun | deus, -ī m. | god
+iste | pronoun | iste, ista, istud | that (of yours)
+romanus | adj | Rōmānus, -a, -um | Roman
+consul | noun | cōnsul, -ulis m. | consul (highest Roman official)
+nunc | adverb | nunc | now
+ago | verb | agō, agere, ēgī, āctum | to do, drive, lead
+puto | verb | putō, -āre | to think, suppose
+sino | verb | sinō, sinere, sīvī, situm | to allow, let go
+antequam | conjunction | antequam | before (+ a clause)
+inter | preposition | inter | between, among (+ acc.)
+aliquis | pronoun | aliquis, aliquid | someone, something
+uir | noun | vir, virī m. | man (male), husband
+tam | adverb | tam | so (to such a degree)
+sic | adverb | sīc | in this way, like this
+uerus | adjective | vērus, -a, -um | true
+uis | noun | vīs, vim f. | force, power; (pl. vīrēs) strength
+uos | pronoun | vōs, vestrum/vestrī | you (plural)
+rex | noun | rēx, rēgis m. | king
+nemo | pronoun | nēmō, nēminem | no one, nobody
+genus | noun | genus, generis n. | kind, sort; birth, family line
+totus | adjective | tōtus, -a, -um | whole, entire
+magnopere | adv | magnopere | greatly, very much
+nomen | noun | nōmen, -inis n. | name
+nihil | noun | nihil, nīl | nothing
+corpus | noun | corpus, corporis n. | body
+maximus | adj | maximus, -a, -um | biggest, greatest
+an | conjunction | an | or (in questions)
+inquam | verb | inquam, inquit | to say (with direct speech)
+bellus | adj | bellus, -a, -um | pretty, fine, charming
+mitto | verb | mittō, mittere, mīsī, missum | to send; to let go
+scribo | verb | scrībō, scrībere, scrīpsī, scrīptum | to write
+locus | noun | locus, -ī m. | place, position
+summus | adj | summus, -a, -um | highest, top (of)
+ceterus | adjective | cēterus, -a, -um | the other, the rest of
+iubeo | verb | iubeō, iubēre, iussī, iussum | to order, tell to
+uerbum | noun | verbum, -ī n. | word
+alter | adjective | alter, altera, alterum | the other (of two)
+miles | noun | mīles, -itis m. | soldier
+quia | conjunction | quia | because
+ratio | noun | ratiō, -ōnis f. | reason, method, account
+unus | adjective | ūnus, -a, -um | one
+consilium | noun | cōnsilium, -ī n. | plan, advice, purpose
+deinde | adverb | deinde | then, next
+manus | noun | manus, -ūs f. | hand; band of men
+annus | noun | annus, -ī m. | year
+quantus | pronoun | quantus, -a, -um | how great, how much; as great as
+natura | noun | nātūra, -ae f. | nature
+igitur | conjunction | igitur | therefore, then (second in its sentence)
+terra | noun | terra, -ae f. | land
+lego | verb | legō, legere, lēgī, lēctum | to read; to gather, choose
+audio | verb | audiō, audīre, audīvī, audītum | to hear, listen to
+uirtus | noun | virtūs, -ūtis f. | courage, excellence, virtue
+duo | adjective | duo, duae, duo | two
+domus | noun | domus, -ūs f. | house, home
+quidem | adverb | quidem | indeed, at least
+solus | adjective | sōlus, -a, -um | alone, only
+quaero | verb | quaerō, quaerere, quaesīvī, quaesītum | to look for; to ask
+scio | verb | sciō, scīre, scīvī, scītum | to know (a fact)
+peto | verb | petō, petere, petīvī, petītum | to seek, ask for; to head for
+malus | adjective | malus, -a, -um | bad, evil
+teneo | verb | teneō, tenēre, tenuī, tentum | to hold, keep
+debeo | verb | dēbeō, dēbēre, dēbuī, dēbitum | to owe; ought to
+ius | noun | iūs, iūris n. | right, law, justice
+quinquaginta | num | quīnquāgintā (indecl.) | fifty
+littera | noun | littera, -ae f. | letter (of the alphabet); (pl.) letter, writings
+fio | verb | fīō, fierī, factus sum | to become, happen, be done
+itaque | conjunction | itaque | and so, therefore
+apud | preposition | apud | at the house of, near, among (+ acc.)
+uita | noun | vīta, -ae f. | life
+eo | verb | eō, īre, iī, itum | to go
+eo2 | adverb | eō | to there, to that point
+bellum | noun | bellum, -ī n. | war
+moueo | verb | moveō, -ēre, mōvī, mōtum | to move
+duco | verb | dūcō, dūcere, dūxī, ductum | to lead; to consider
+credo | verb | crēdō, crēdere, crēdidī, crēditum | to believe, trust (+ dat.)
+certus | adjective | certus, -a, -um | certain, sure, fixed
+opus | noun | opus, operis n. | work, task
+arma | noun | arma, -ōrum n. pl. | arms, weapons
+accipio | verb | accipiō, accipere, accēpī, acceptum | to receive, accept
+iudicium | noun | iūdicium, -ī n. | judgment, trial
+quidam | pronoun | quīdam, quaedam, quoddam | a certain (one)
+parum | adverb | parum | too little, not enough
+utor | verb | ūtor, ūtī, ūsus sum | to use, enjoy (+ abl.)
+ager | noun | ager, agrī m. | field, farmland
+capio | verb | capiō, capere, cēpī, captum | to take, capture
+filius | noun | fīlius, -iī m. | son
+semper | adverb | semper | always
+ullus | adjective | ūllus, -a, -um | any (at all)
+lex | noun | lēx, lēgis f. | law
+soleo | verb | soleō, solēre, solitus sum | to be accustomed, do usually
+sentio | verb | sentiō, sentīre, sēnsī, sēnsum | to feel, notice, realize
+saepe | adverb | saepe | often
+oratio | noun | ōrātiō, -ōnis f. | speech
+iudico | verb | iūdicō, -āre | to judge, decide
+eques | noun | eques, equitis m. | horseman, cavalryman; knight
+spes | noun | spēs, speī f. | hope
+nouus | adjective | novus, -a, -um | new; strange
+imperium | noun | imperium, -ī n. | command, power, empire
+senatus | noun | senātus, -ūs m. | senate
+ciuis | noun | cīvis, -is m./f. | citizen
+fortuna | noun | fortūna, -ae f. | fortune, luck
+nullus | adjective | nūllus, -a, -um | no, not any
+mors | noun | mors, mortis f. | death
+uoco | verb | vocō, -āre | to call
+refero | verb | referō, referre, rettulī, relātum | to bring back; to report
+prouincia | noun | prōvincia, -ae f. | province; official duty
+sententia | noun | sententia, -ae f. | opinion, judgment; sentence
+pro | preposition | prō | for, on behalf of; in front of (+ abl.)
+quisquis | pronoun | quisquis, quidquid | whoever, whatever
+quisquam | pronoun | quisquam, quidquam | anyone, anything (after a negative)
+siue | conjunction | sīve | or if; whether ... or
+iter | noun | iter, itineris n. | journey, route, march
+plus | adj | plūs, plūris; (pl.) plūrēs, plūra | more (in number or amount)
+maior | adj | maior, maius | bigger, greater; older
+exercitus | noun | exercitus, -ūs m. | army
+longus | adjective | longus, -a, -um | long, far
+uterque | conjunction | uterque, utraque, utrumque | each (of two), both
+uiuo | verb | vīvō, vīvere, vīxī, vīctum | to live
+exerceo | verb | exerceō, exercēre, exercuī, exercitum | to train, practice, keep busy
+relinquo | verb | relinquō, relinquere, relīquī, relictum | to leave behind, abandon
+nisi | conjunction | nisi | if not, unless, except
+pecunia | noun | pecūnia, -ae f. | money
+uester | adjective | vester, vestra, vestrum | your (several people's)
+simul | adverb | simul | at the same time, together
+nauis | noun | nāvis, -is f. | ship
+tantum | adverb | tantum, tantummodo | only, just (so much)
+gero | verb | gerō, gerere, gessī, gestum | to carry on, wage; to wear
+signum | noun | signum, -ī n. | sign, signal; military standard
+nox | noun | nox, noctis f. | night
+copia | noun | cōpia, -ae f. | plenty, supply; (pl.) troops
+sequor | verb | sequor, sequī, secūtus sum | to follow
+praetor | noun | praetor, -ōris m. | praetor (judge, high Roman official)
+intellego | verb | intellegō, intellegere, intellēxī, intellēctum | to understand
+primo | adv | prīmō | at first, in the beginning
+medius | adjective | medius, -a, -um | middle, central
+legio | noun | legiō, -ōnis f. | legion
+honor | noun | honor, -ōris m. | honor; public office
+tribunus | noun | tribūnus, -ī m. | tribune (people's or army officer)
+frater | noun | frāter, frātris m. | brother
+plebs | noun | plēbs, plēbis f. | the common people
+periculum | noun | perīculum, -ī n. | danger
+mens | noun | mēns, mentis f. | mind, intention
+pono | verb | pōnō, pōnere, posuī, positum | to put, place
+mos | noun | mōs, mōris m. | custom, habit; (pl.) character
+quoniam | conjunction | quoniam | since, seeing that
+sub | preposition | sub | under, at the foot of (+ abl. or acc.)
+quinque | num | quīnque (indecl.) | five
+ualeo | verb | valeō, valēre, valuī | to be strong, be well; valē, goodbye
+quasi | adverb | quasi | as if, as it were
+dolor | noun | dolor, -ōris m. | pain, grief
+liber | noun | liber, librī m. | book
+adeo | adverb | adeō | so much, to such an extent
+adeo2 | verb | adeō, adīre, adiī, aditum | to go to, approach
+superus | adjective | superus, -a, -um | upper, higher; of the world above
+gens | noun | gēns, gentis f. | clan; tribe, nation
+os | noun | ōs, ōris n. | mouth; face
+os2 | noun | os, ossis n. | bone
+nego | verb | negō, -āre | to deny, say no
+studium | noun | studium, -ī n. | enthusiasm, study, pursuit
+uinco | verb | vincō, vincere, vīcī, victum | to defeat, conquer
+ars | noun | ars, artis f. | skill, art
+primum | adverb | prīmum | first, for the first time
+edo | verb | ēdō, ēdere, ēdidī, ēditum | to give out, publish, produce
+haud | adverb | haud | not at all, by no means
+praesidium | noun | praesidium, -ī n. | protection; garrison
+fortis | adjective | fortis, -e | brave
+liber2 | adjective | līber, lībera, līberum | free
+uel | conjunction | vel | or (if you like); even
+ordo | noun | ōrdō, ōrdinis m. | order, row; social class
+placeo | verb | placeō, placēre, placuī, placitum | to please (+ dat.)
+cur | adverb | cūr | why?
+oculus | noun | oculus, -ī m. | eye
+gratia | noun | grātia, -ae f. | favor, thanks; charm
+loquor | verb | loquor, loquī, locūtus sum | to speak, talk
+redeo | verb | redeō, -īre, -iī, -itum | to go back, come back
+ubi | adverb | ubi | where, when
+patior | verb | patior, patī, passus sum | to suffer, endure, allow
+uox | noun | vōx, vōcis f. | voice; word
+talis | adjective | tālis, tāle | such, of such a kind
+grauis | adjective | gravis, -e | heavy; serious
+minor | adj | minor, minus | smaller, lesser; younger
+castra | noun | castra, -ōrum n. pl. | (military) camp
+acies | noun | aciēs, -ēī f. | battle line; sharp edge
+patrius | adj | patrius, -a, -um | of a father, ancestral
+metus | noun | metus, -ūs m. | fear, dread
+satis | adverb | satis | enough
+ciuitas | noun | cīvitās, -ātis f. | citizenship; state, community
+reliquus | adjective | reliquus, -a, -um | remaining, left over
+finis | noun | fīnis, -is m. | end; boundary, (pl.) territory
+tres | adjective | trēs, tria | three
+aqua | noun | aqua, -ae f. | water
+amo | verb | amō, -āre | to love
+uia | noun | via, -ae f. | road, street, way
+cognosco | verb | cognōscō, cognōscere, cognōvī, cognitum | to get to know, find out
+aetas | noun | aetās, -tātis f. | age, time of life
+prior | adjective | prior, prius | earlier, former
+proelium | noun | proelium, -ī n. | battle
+amicus | adjective | amīcus, -a, -um; amīcus, -ī m. | friendly; (as a noun) friend
+auctoritas | noun | auctōritās, -ātis f. | authority, influence
+aio | verb | aiō, ait | to say, say yes
+caput | noun | caput, capitis n. | head
+sed | conjunction | sed | but
+ignis | noun | ignis, -is m. | fire
+potestas | noun | potestās, -ātis f. | power, authority, chance
+ingenium | noun | ingenium, -ī n. | talent, natural ability; character
+similis | adjective | similis, -e | like, similar
+numerus | noun | numerus, -ī m. | number
+respondeo | verb | respondeō, respondēre, respondī, respōnsum | to answer, reply
+caelum | noun | caelum, -ī n. | sky, heaven
+paro | verb | parō, -āre | to prepare, get ready; to acquire
+par | adjective | pār, paris | equal, a match for
+mater | noun | māter, mātris f. | mother
+quo | adverb | quō | to where; for what purpose
+auctor | noun | auctor, -ōris m. | author, originator, authority
+sto | verb | stō, stāre, stetī, statum | to stand
+adsum | verb | adsum, adesse, adfuī | to be present, be there to help
+ue | conjunction | -ve | or (attached to the second word)
+appello | verb | appellō, appellāre, appellāvī, appellātum | to call, name; to speak to
+consulo | verb | cōnsulō, cōnsulere, cōnsuluī, cōnsultum | to consult; to look after (+ dat.)
+officium | noun | officium, -ī n. | duty, service
+oportet | verb | oportet, oportēre, oportuit | it is right, one ought (+ acc. + infin.)
+equus | noun | equus, -ī m. | horse
+dux | noun | dux, ducis m./f. | leader, general
+ops | noun | ops, opis f. | help; (pl.) wealth, resources
+bene | adverb | bene | well
+fama | noun | fāma, -ae f. | rumor, reputation, fame
+ferus | adjective | ferus, -a, -um | wild, savage
+regnum | noun | rēgnum, -ī n. | kingdom, royal power
+cura | noun | cūra, -ae f. | care, concern
+puer | noun | puer, puerī m. | boy, child
+aequus | adjective | aequus, -a, -um | level, equal; fair
+efficio | verb | efficiō, efficere, effēcī, effectum | to bring about, accomplish
+existimo | verb | exīstimō, -āre | to think, judge
+uetus | adjective | vetus, veteris | old, long-standing
+oppidum | noun | oppidum, -ī n. | town
+conuenio | verb | conveniō, convenīre, convēnī, conventum | to come together, meet; to agree
+trado | verb | trādō, trādere, trādidī, trāditum | to hand over, hand down
+cado | verb | cadō, cadere, cecidī, cāsum | to fall; to die in battle
+salus | noun | salūs, -ūtis f. | safety, health, welfare
+crimen | noun | crīmen, -inis n. | charge, accusation; crime
+labor | noun | labor, -ōris m. | work, effort, hardship
+defendo | verb | dēfendō, dēfendere, dēfendī, dēfēnsum | to defend, protect
+cogo | verb | cōgō, cōgere, coēgī, coāctum | to force, compel; to gather
+fides | noun | fidēs, -eī f. | trust, faith, loyalty
+scelus | noun | scelus, -eris n. | crime, wicked deed
+qua | pronoun | quā | where, by which way
+diu | adverb | diū | for a long time
+uoluptas | noun | voluptās, -ātis f. | pleasure
+socius | adjective | socius, -a, -um; socius, -ī m. | allied; (as a noun) ally, companion
+gloria | noun | glōria, -ae f. | glory, fame
+ingens | adjective | ingēns, ingentis | huge, enormous
+uerum | noun | vērum, -ī n. | the truth, what is true
+reddo | verb | reddō, reddere, reddidī, redditum | to give back, return
+seu | conjunction | seu | or if (short form of sīve)
+sermo | noun | sermō, -ōnis m. | conversation, talk; language
+communis | adjective | commūnis, -e | common, shared, general
+timeo | verb | timeō, -ēre, -uī | to fear, be afraid
+audeo | verb | audeō, audēre, ausus sum | to dare
+tollo | verb | tollō, tollere, sustulī, sublātum | to lift, raise; to remove
+curo | verb | cūrō, -āre | to take care of, see to
+natus | noun | nātus, -ī m. | son (poetic)
+umquam | adverb | umquam | ever
+post | preposition | post | after, behind (+ acc.)
+rogo | verb | rogō, -āre | to ask, ask for
+dignitas | noun | dignitās, -ātis f. | worth, rank, dignity
+pugno | verb | pugnō, -āre | to fight
+absum | verb | absum, abesse, āfuī | to be away, be absent
+occido | verb | occīdō, occīdere, occīdī, occīsum | to kill, cut down
+classis | noun | classis, -is f. | fleet; class
+sol | noun | sōl, sōlis m. | sun
+censeo | verb | cēnseō, cēnsēre, cēnsuī, cēnsum | to be of the opinion, vote; to assess
+praeter | preposition | praeter | except, beyond, past (+ acc.)
+dum | conjunction | dum | while (+ indic.); until (+ subj.)
+denique | adverb | dēnique | finally, in short
+ira | noun | īra, -ae f. | anger
+nolo | verb | nōlō, nōlle, nōluī | to not want, refuse
+laudo | verb | laudō, -āre | to praise
+poena | noun | poena, -ae f. | penalty, punishment
+licet | verb | licet, licēre, licuit | it is allowed (+ dat. + infin.)
+licet2 | conjunction | licet | although, even though (+ subj.)
+ita | adverb | ita | so, in such a way
+probo | verb | probō, -āre | to approve; to prove
+tot | adverb | tot | so many
+imperator | noun | imperātor, -ōris m. | commander, general; emperor
+dignus | adjective | dignus, -a, -um | worthy (+ abl.)
+proficiscor | verb | proficīscor, proficīscī, profectus sum | to set out, depart
+inuenio | verb | inveniō, invenīre, invēnī, inventum | to find, discover
+multitudo | noun | multitūdō, -inis f. | large number, crowd
+uix | adverb | vix | hardly, scarcely
+iudex | noun | iūdex, iūdicis m. | judge, juror
+facile | adv | facile | easily
+qualis | pronoun | quālis, -e | what kind of; such as
+recipio | verb | recipiō, recipere, recēpī, receptum | to take back, receive
+accedo | verb | accēdō, accēdere, accessī, accessum | to approach, come near
+doceo | verb | doceō, docēre, docuī, doctum | to teach
+unde | adverb | unde | from where
+auxilium | noun | auxilium, -ī n. | help, support; (pl.) reinforcements
+alienus | adjective | aliēnus, -a, -um | someone else's, foreign
+munus | noun | mūnus, mūneris n. | duty; gift; public show
+malo | verb | mālō, mālle, māluī | to prefer, want rather
+mons | noun | mōns, montis m. | mountain
+pax | noun | pāx, pācis f. | peace
+uoluntas | noun | voluntās, -ātis f. | will, wish
+maneo | verb | maneō, manēre, mānsī, mānsum | to stay, remain
+tamquam | adverb | tamquam | as if, just as
+uitium | noun | vitium, -ī n. | fault, flaw, vice
+mora | noun | mora, -ae f. | delay, hindrance
+potior | adj | potior, potius | better, preferable
+super | adverb | super | above, over (+ acc. or abl.)
+amicitia | noun | amīcitia, -ae f. | friendship
+peruenio | verb | perveniō, pervenīre, pervēnī, perventum | to arrive, reach
+exeo | verb | exeō, exīre, exiī, exitum | to go out, leave
+uelut | adverb | velut | just as, for example
+honestus | adjective | honestus, -a, -um | honorable, respectable
+fugio | verb | fugiō, fugere, fūgī, fugitum | to flee, run away
+ostendo | verb | ostendō, ostendere, ostendī, ostentum | to show
+orator | noun | ōrātor, -ōris m. | speaker, orator
+postquam | conjunction | postquam | after (+ a clause)
+colo | verb | colō, colere, coluī, cultum | to cultivate; to inhabit; to worship
+flumen | noun | flūmen, -inis n. | river, stream
+leuis | adjective | levis, -e | light (not heavy), slight
+plurimus | adj | plūrimus, -a, -um | most, very many
+beneficium | noun | beneficium, -ī n. | kindness, favor, benefit
+laus | noun | laus, laudis f. | praise, credit
+ne | adverb | -ne | turns a sentence into a yes-or-no question
+ne2 | conjunction | nē | so that not, lest (+ subj.)
+sanguis | noun | sanguis, -inis m. | blood
+nosco | verb | nōscō, nōscere, nōvī, nōtum | to get to know; (perfect) to know
+consto | verb | cōnstō, cōnstāre, cōnstitī | to stand firm; to consist; cōnstat, it is known
+agmen | noun | agmen, agminis n. | army on the march, column
+proximus | adj | proximus, -a, -um | nearest, next, last
+miser | adjective | miser, misera, miserum | wretched, unhappy, poor
+sacer | adjective | sacer, sacra, sacrum | sacred, holy
+paruus | adjective | parvus, -a, -um | small, little
+fuga | noun | fuga, -ae f. | flight, escape
+magistratus | noun | magistrātus, -ūs m. | magistrate, public office
+exemplum | noun | exemplum, -ī n. | example, model
+regius | adjective | rēgius, -a, -um | royal, of a king
+pectus | noun | pectus, -oris n. | chest, breast; heart
+hinc | adv | hinc | from here; for this reason
+sumo | verb | sūmō, sūmere, sūmpsī, sūmptum | to take up, take on
+nescio | verb | nesciō, nescīre, nescīvī | to not know
+adhuc | adverb | adhūc | still, up to now
+impetus | noun | impetus, -ūs m. | attack, rush
+addo | verb | addō, addere, addidī, additum | to add
+latinus | adj | Latīnus, -a, -um | Latin, of Latium
+dubito | verb | dubitō, -āre | to doubt, hesitate
+praesto | verb | praestō, praestāre, praestitī | to be better, excel; to provide
+telum | noun | tēlum, -ī n. | spear, weapon (thrown)
+dubius | adjective | dubius, -a, -um | doubtful, uncertain
+contineo | verb | contineō, continēre, continuī, contentum | to hold together, contain
+mas | adj | mās, maris | male
+certamen | noun | certāmen, -inis n. | contest, struggle, battle
+concedo | verb | concēdō, concēdere, concessī, concessum | to yield, grant; to withdraw
+praeda | noun | praeda, -ae f. | loot, prey
+sapiens | adjective | sapiēns, -ntis | wise; (as a noun) philosopher
+accido | verb | accidō, accidere, accidī | to happen; to fall upon
+templum | noun | templum, -ī n. | temple
+uictor | noun | victor, -ōris m. | winner, conqueror
+cogito | verb | cōgitō, -āre | to think over, reflect
+memoria | noun | memoria, -ae f. | memory
+tertius | adjective | tertius, -a, -um | third
+humanus | adjective | hūmānus, -a, -um | human
+rectus | adjective | rēctus, -a, -um | straight, right, correct
+curro | verb | currō, currere, cucurrī, cursum | to run
+uerto | verb | vertō, vertere, vertī, versum | to turn
+breuis | adjective | brevis, -e | short, brief
+pugna | noun | pugna, -ae f. | fight, battle
+praeterea | adverb | praetereā | besides, moreover
+seruo | verb | servō, -āre | to save, keep, guard
+plerusque | adjective | plērusque, plēraque, plērumque | most, the majority of
+omnino | adv | omnīnō | altogether, entirely, at all
+caedo | verb | caedō, caedere, cecīdī, caesum | to cut down, kill, beat
+carmen | noun | carmen, -inis n. | song, poem
+intro | verb | intrō, -āre | to enter
+desum | verb | dēsum, dēesse, dēfuī | to be missing, fail (+ dat.)
+subeo | verb | subeō, -īre, -iī, -itum | to go under; to undergo
+cupio | verb | cupiō, cupere, cupīvī, cupītum | to want, desire
+transeo | verb | trānseō, -īre, -iī, -itum | to cross, go across
+muto | verb | mūtō, -āre | to change
+extremus | adjective | extrēmus, -a, -um | farthest, last, extreme
+statuo | verb | statuō, statuere, statuī, statūtum | to set up; to decide
+praesens | adjective | praesēns, -ntis | present, at hand
+testis | noun | testis, -is m. | witness
+uentus | noun | ventus, -ī m. | wind
+species | noun | speciēs, -ēī f. | appearance, look; kind
+priuatus | adjective | prīvātus, -a, -um | private, personal
+armo | verb | armō, armāre, armāvī, armātum | to arm, equip
+ferrum | noun | ferrum, -ī n. | iron; sword
+pertineo | verb | pertineō, pertinēre, pertinuī | to reach to; to concern, belong to
+quamuis | adverb | quamvīs | although (+ subj.); however much
+graecus | adj | Graecus, -a, -um | Greek
+cerno | verb | cernō, cernere, crēvī, crētum | to see clearly, make out; to decide
+postea | adverb | posteā | afterwards
+uter | pron | uter, utra, utrum | which (of two)
+negotium | noun | negōtium, -ī n. | business, task, trouble
+pereo | verb | pereō, -īre, -iī, -itum | to perish, die, be lost
+quare | adverb | quārē | why; for this reason
+legatus | noun | lēgātus, -ī m. | envoy; lieutenant general
+oro | verb | ōrō, -āre | to beg, pray; to plead
+religio | noun | religiō, -ōnis f. | religious awe, scruple; worship
+facilis | adjective | facilis, -e | easy
+tandem | adverb | tandem | at last
+discedo | verb | discēdō, discēdere, discessī, discessum | to go away, leave
+diligo | verb | dīligō, dīligere, dīlēxī, dīlēctum | to love, value highly
+lux | noun | lūx, lūcis f. | light, daylight
+postulo | verb | postulō, postulāre, postulāvī, postulātum | to demand, request
+pes | noun | pēs, pedis m. | foot
+singuli | adjective | singulī, -ae, -a | one each, one by one
+procul | adverb | procul | far off, at a distance
+decerno | verb | dēcernō, dēcernere, dēcrēvī, dēcrētum | to decide, decree
+murus | noun | mūrus, -ī m. | wall
+confero | verb | cōnferō, cōnferre, contulī, collātum | to bring together, compare; (with sē) to go
+spero | verb | spērō, -āre | to hope
+exspecto | verb | exspectō, -āre | to wait for, expect
+gratus | adjective | grātus, -a, -um | pleasing, welcome; grateful
+cano | verb | canō, canere, cecinī, cantum | to sing
+uerso | verb | versō, versāre, versāvī, versātum | to turn over and over; to handle
+impero | verb | imperō, -āre | to command, give orders (+ dat.)
+constituo | verb | cōnstituō, cōnstituere, cōnstituī, cōnstitūtum | to set up, establish; to decide
+cedo | verb | cēdō, cēdere, cessī, cessum | to yield, withdraw, go
+traho | verb | trahō, trahere, trāxī, tractum | to drag, pull
+posterus | adjective | posterus, -a, -um | next, following; (pl.) descendants
+dexter | adjective | dexter, dextra, dextrum | right, on the right-hand side
+necessarius | adj | necessārius, -a, -um | necessary; (as a noun) close friend
+uultus | noun | vultus, -ūs m. | face, expression, look
+paco | verb | pācō, pācāre, pācāvī, pācātum | to pacify, subdue
+auris | noun | auris, -is f. | ear
+superior | adj | superior, superius | higher, upper; earlier
+unda | noun | unda, -ae f. | wave
+etsi | conj | etsī | even if, although
+porta | noun | porta, -ae f. | gate
+forma | noun | fōrma, -ae f. | shape, form; beauty
+turpis | adjective | turpis, -e | ugly; shameful
+cunctus | adjective | cūnctus, -a, -um | all together, the whole
+sal | noun | sāl, salis m. | salt; wit
+fallo | verb | fallō, fallere, fefellī, falsum | to deceive, trick
+sanus | adjective | sānus, -a, -um | healthy, sane
+uniuersus | adj | ūniversus, -a, -um | whole, all together
+contio | noun | cōntiō, -ōnis f. | public meeting; speech to it
+miror | verb | mīror, mīrārī, mīrātus sum | to wonder at, admire
+coniunx | noun | coniūnx, coniugis m./f. | husband or wife
+princeps | adjective | prīnceps, -cipis | first, chief; (as a noun) leader, emperor
+uarius | adjective | varius, -a, -um | varied, different, changeable
+parens | noun | parēns, -ntis m./f. | parent
+plenus | adjective | plēnus, -a, -um | full (+ gen. or abl.)
+tutus | adjective | tūtus, -a, -um | safe
+intersum | verb | intersum, interesse, interfuī | to be among, take part in; interest, it matters
+contra | preposition | contrā | against, opposite (+ acc.)
+sustineo | verb | sustineō, sustinēre, sustinuī, sustentum | to hold up, endure
+quantum | adverb | quantum | how much, as much as
+moenia | noun | moenia, -ium n. pl. | city walls, fortifications
+puella | noun | puella, -ae f. | girl
+lumen | noun | lūmen, lūminis n. | light, lamp; (pl.) eyes
+inimicus | adjective | inimīcus, -a, -um; inimīcus, -ī m. | hostile; (as a noun) personal enemy
+aliqui | det | aliquī, aliqua, aliquod | some, any (with a noun)
+specto | verb | spectō, -āre | to watch, look at
+orior | verb | orior, orīrī, ortus sum | to rise, arise, be born
+dominus | noun | dominus, -ī m. | master, owner, lord
+potens | adjective | potēns, -ntis | powerful
+aliter | adverb | aliter | otherwise, differently
+uxor | noun | uxor, uxōris f. | wife
+inuidia | noun | invidia, -ae f. | envy, ill will
+proprius | adjective | proprius, -a, -um | one's own, special
+opinio | noun | opīniō, -ōnis f. | opinion, belief; reputation
+queror | verb | queror, querī, questus sum | to complain
+campus | noun | campus, -ī m. | plain, open field
+altus | adjective | altus, -a, -um | high, lofty; deep
+spatium | noun | spatium, -ī n. | space, distance; period of time
+ob | preposition | ob | because of; in front of (+ acc.)
+uulnus | noun | vulnus, -eris n. | wound
+forte | adverb | forte | by chance
+litus | noun | lītus, -oris n. | shore, beach
+accuso | verb | accūsō, accūsāre, accūsāvī, accūsātum | to accuse, blame
+opera | noun | opera, -ae f. | effort, work, attention
+amor | noun | amor, -ōris m. | love
+nuntio | verb | nūntiō, nūntiāre, nūntiāvī, nūntiātum | to announce, report
+nimius | adjective | nimius, -a, -um | too much, excessive
+ultimus | adjective | ultimus, -a, -um | farthest; last
+consulatus | noun | cōnsulātus, -ūs m. | consulship
+tectum | noun | tēctum, -ī n. | roof; house
+supra | preposition | suprā | above, beyond (+ acc.)
+uictoria | noun | victōria, -ae f. | victory
+quaestio | noun | quaestiō, -ōnis f. | investigation, inquiry; court
+memini | verb | meminī, meminisse | to remember (+ gen. or acc.)
+silua | noun | silva, -ae f. | forest, woods
+praemium | noun | praemium, -ī n. | reward, prize
+orbis | noun | orbis, -is m. | circle; orbis terrārum, the world
+rursus | adverb | rūrsus | again, back
+aliquando | adverb | aliquandō | at some time, sometimes; at last
+euenio | verb | ēveniō, ēvenīre, ēvēnī, ēventum | to turn out, happen
+mare | noun | mare, -is n. | sea
+ultra | preposition | ultrā | beyond, farther (+ acc.)
+paene | adverb | paene | nearly, almost
+nascor | verb | nāscor, nāscī, nātus sum | to be born
+disco | verb | discō, discere, didicī | to learn
+cupiditas | noun | cupiditās, -ātis f. | desire, greed
+saxum | noun | saxum, -ī n. | rock, boulder
+meritum | noun | meritum, -ī n. | merit, service
+lacrima | noun | lacrima, -ae f. | tear
+tristis | adjective | trīstis, -e | sad, gloomy
+morior | verb | morior, morī, mortuus sum | to die
+iustus | adjective | iūstus, -a, -um | just, fair
+affero | verb | afferō, afferre, attulī, allātum | to bring (to)
+antea | adv | anteā | previously, before that
+integer | adjective | integer, integra, integrum | whole, untouched, fresh
+magnitudo | noun | magnitūdō, -inis f. | size, greatness
+societas | noun | societās, -ātis f. | partnership, alliance, fellowship
+falsus | adjective | falsus, -a, -um | false, deceptive
+regio | noun | regiō, -ōnis f. | region, district; direction
+pagus | noun | pāgus, -ī m. | district, village
+minus | adverb | minus | less, not very
+clamor | noun | clāmor, -ōris m. | shout, shouting
+frumentum | noun | frūmentum, -ī n. | grain
+clarus | adjective | clārus, -a, -um | bright, clear; famous
+condicio | noun | condiciō, -ōnis f. | condition, terms, agreement
+aduerto | verb | advertō, advertere, advertī, adversum | to turn toward
+timor | noun | timor, -ōris m. | fear, alarm
+retineo | verb | retineō, retinēre, retinuī, retentum | to hold back, keep
+iuuo | verb | iuvō, iuvāre, iūvī, iūtum | to help; to please
+fruor | verb | fruor, fruī, frūctus sum | to enjoy (+ abl.)
+amitto | verb | āmittō, āmittere, āmīsī, āmissum | to lose; to let go
+coepi | verb | coepī, coepisse, coeptum | to have begun, began
+mensis | noun | mēnsis, -is m. | month
+nobilis | adjective | nōbilis, -e | noble, famous
+augeo | verb | augeō, augēre, auxī, auctum | to increase, enlarge
+consuetudo | noun | cōnsuētūdō, -inis f. | habit, usage, custom
+iaceo | verb | iaceō, iacēre, iacuī | to lie (down)
+tergum | noun | tergum, -ī n. | back (of the body), rear
+optimus | adj | optimus, -a, -um | best, excellent
+diuinus | adj | dīvīnus, -a, -um | divine, of the gods
+occupo | verb | occupō, -āre | to seize, occupy
+secum | adv | sēcum | with himself, with herself, with them
+scriptum | noun | scrīptum, -ī n. | something written, text
+perdo | verb | perdō, perdere, perdidī, perditum | to destroy, ruin, lose
+turbo | verb | turbō, -āre | to disturb, confuse
+praesertim | adv | praesertim | especially
+secundus | adjective | secundus, -a, -um | second, following; favorable
+durus | adjective | dūrus, -a, -um | hard, harsh
+quiuis | pron | quīvīs, quaevīs, quodvīs | anyone you like, any at all
+contendo | verb | contendō, contendere, contendī, contentum | to strive, compete; to hurry
+cohors | noun | cohors, cohortis f. | cohort (a tenth of a legion)
+casus | noun | cāsus, -ūs m. | fall; chance, accident
+pedes | noun | pedes, peditis m. | foot soldier
+fortasse | adverb | fortāsse | perhaps, maybe
+sin | conj | sīn | but if
+quattuor | adjective | quattuor | four
+abeo | verb | abeō, abīre, abiī, abitum | to go away
+iniuria | noun | iniūria, -ae f. | wrong, injustice
+nondum | adverb | nōndum | not yet
+mox | adverb | mox | soon, then
+soror | noun | soror, -ōris f. | sister
+uereor | verb | vereor, verērī, veritus sum | to respect, be afraid of
+flamma | noun | flamma, -ae f. | flame, blaze
+suscipio | verb | suscipiō, suscipere, suscēpī, susceptum | to undertake, take on
+fateor | verb | fateor, fatērī, fassus sum | to admit, confess
+membrum | noun | membrum, -ī n. | limb, part of the body
+creo | verb | creō, -āre | to create; to elect
+prosum | verb | prōsum, prōdesse, prōfuī | to be useful, benefit (+ dat.)
+careo | verb | careō, -ēre, -uī | to lack, be without (+ abl.)
+otium | noun | ōtium, -ī n. | leisure, free time, peace
+amnis | noun | amnis, -is m. | river (large, strong)
+interim | adverb | interim | meanwhile
+undique | adverb | undique | from all sides, everywhere
+sex | num | sex (indecl.) | six
+incido | verb | incidō, incidere, incidī | to fall into, come upon
+defero | verb | dēferō, dēferre, dētulī, dēlātum | to carry down; to report, offer
+aufero | verb | auferō, auferre, abstulī, ablātum | to take away, carry off
+consequor | verb | cōnsequor, cōnsequī, cōnsecūtus sum | to follow, catch up with, achieve
+mecum | adv | mēcum | with me
+premo | verb | premō, premere, pressī, pressum | to press, press hard on
+alo | verb | alō, alere, aluī, altum | to feed, nourish
+cornu | noun | cornū, -ūs n. | horn; wing of an army
+delecto | verb | dēlectō, dēlectāre, dēlectāvī, dēlectātum | to delight, please
+initium | noun | initium, -ī n. | beginning, start
+incertus | adj | incertus, -a, -um | uncertain, doubtful
+imago | noun | imāgō, -inis f. | image, likeness, picture
+equidem | adv | equidem | indeed, for my part
+arbitror | verb | arbitror, arbitrārī, arbitrātus sum | to think, consider
+orno | verb | ōrnō, ōrnāre, ōrnāvī, ōrnātum | to decorate, equip, honor
+conspicio | verb | cōnspiciō, cōnspicere, cōnspexī, cōnspectum | to catch sight of, notice
+conficio | verb | cōnficiō, cōnficere, cōnfēcī, cōnfectum | to finish, complete; to wear out
+praesum | verb | praesum, praeesse, praefuī | to be in charge of (+ dat.)
+fors | noun | fors, fortis f. | chance, luck
+melior | adj | melior, melius | better
+reperio | verb | reperiō, reperīre, repperī, repertum | to find, find out
+intra | preposition | intrā | within, inside (+ acc.)
+terror | noun | terror, -ōris m. | terror, great fear
+excipio | verb | excipiō, excipere, excēpī, exceptum | to take out; to receive, catch
+diligenter | adv | dīligenter | carefully
+nuntius | noun | nūntius, -ī m. | messenger; message
+rego | verb | regō, regere, rēxī, rēctum | to rule, guide
+odium | noun | odium, -ī n. | hatred
+tyrannus | noun | tyrannus, -ī m. | tyrant, absolute ruler
+insignis | adj | īnsignis, -e | distinguished, remarkable
+postremus | adj | postrēmus, -a, -um | last, hindmost
+diuersus | adjective | dīversus, -a, -um | different, opposite
+antiquus | adjective | antīquus, -a, -um | ancient, old
+superi | noun | superī, -ōrum m. pl. | the gods above
+libertas | noun | lībertās, -ātis f. | freedom
+frons | noun | frōns, frontis f. | forehead, front
+immortalis | adj | immortālis, -e | immortal
+appareo | verb | appāreō, appārēre, appāruī | to appear, be visible
+libido | noun | libīdō, -inis f. | desire, lust
+familiaris | adj | familiāris, -e | of the family; intimate, well known
+longe | adverb | longē | far, by far
+collega | noun | collēga, -ae m. | colleague
+culpa | noun | culpa, -ae f. | blame, fault
+tumultus | noun | tumultus, -ūs m. | uproar, commotion
+committo | verb | committō, committere, commīsī, commissum | to entrust; to commit; to join (battle)
+praebeo | verb | praebeō, praebēre, praebuī, praebitum | to offer, provide, show
+gaudeo | verb | gaudeō, gaudēre, gāvīsus sum | to be glad, rejoice
+numen | noun | nūmen, -inis n. | divine power, god
+deduco | verb | dēdūcō, dēdūcere, dēdūxī, dēductum | to lead away, bring down; to launch
+dictator | noun | dictātor, -ōris m. | dictator (emergency ruler)
+utilitas | noun | ūtilitās, -ātis f. | usefulness, advantage
+eripio | verb | ēripiō, ēripere, ēripuī, ēreptum | to snatch away, rescue
+caueo | verb | caveō, cavēre, cāvī, cautum | to beware, watch out for
+huc | adverb | hūc | to here, to this place
+pario | verb | pariō, parere, peperī, partum | to give birth to, bring forth
+quondam | adverb | quondam | once, formerly
+contingo | verb | contingō, contingere, contigī, contāctum | to touch; to happen (luckily)
+somnus | noun | somnus, -ī m. | sleep
+frequens | adjective | frequēns, -ntis | crowded, frequent
+infero | verb | īnferō, īnferre, intulī, illātum | to bring in; to inflict, wage
+felix | adjective | fēlīx, -īcis | lucky, happy; fruitful
+opto | verb | optō, -āre | to wish for, choose
+illic | adverb | illīc | there, in that place
+arx | noun | arx, arcis f. | citadel, fortress; height
+morbus | noun | morbus, -ī m. | illness, disease
+dimitto | verb | dīmittō, dīmittere, dīmīsī, dīmissum | to send away, dismiss
+conor | verb | cōnor, cōnārī, cōnātus sum | to try, attempt
+tabula | noun | tabula, -ae f. | board, writing tablet; (pl.) records
+pudor | noun | pudor, pudōris m. | modesty, sense of shame
+metuo | verb | metuō, metuere, metuī | to fear, dread
+rapio | verb | rapiō, rapere, rapuī, raptum | to seize, snatch
+prohibeo | verb | prohibeō, prohibēre, prohibuī, prohibitum | to prevent, keep away
+laetus | adjective | laetus, -a, -um | happy, glad
+iterum | adverb | iterum | again, a second time
+contemno | verb | contemnō, contemnere, contempsī, contemptum | to despise, look down on
+quicumque | pronoun | quīcumque, quaecumque, quodcumque | whoever, whichever
+aspicio | verb | aspiciō, aspicere, aspexī, aspectum | to look at, catch sight of
+maiores | noun | maiōrēs, -um m. pl. | ancestors
+ciuilis | adj | cīvīlis, -e | civil, of citizens
+desidero | verb | dēsīderō, -āre | to long for, miss
+profecto | adv | profectō | actually, surely
+utilis | adjective | ūtilis, -e | useful
+lingua | noun | lingua, -ae f. | tongue; language
+ludus | noun | lūdus, -ī m. | game, play; school; (pl.) public games
+perpetuus | adjective | perpetuus, -a, -um | continuous, unbroken
+laboro | verb | labōrō, -āre | to work, struggle, suffer
+etenim | conj | etenim | and in fact, for indeed
+actio | noun | āctiō, -ōnis f. | action; lawsuit
+noceo | verb | noceō, nocēre, nocuī, nocitum | to harm, hurt (+ dat.)
+iuro | verb | iūrō, -āre | to swear, take an oath
+sero | verb | serō, serere, sēvī, satum | to sow, plant
+principium | noun | prīncipium, -ī n. | beginning, origin
+decem | adjective | decem | ten
+uirgo | noun | virgō, -inis f. | girl, maiden, virgin
+aptus | adjective | aptus, -a, -um | suitable, fit
+beatus | adjective | beātus, -a, -um | blessed, happy, wealthy
+diuido | verb | dīvidō, dīvidere, dīvīsī, dīvīsum | to divide, separate
+propter | preposition | propter | because of, on account of (+ acc.)
+mulier | noun | mulier, -eris f. | woman, wife
+lateo | verb | lateō, latēre, latuī | to lie hidden
+indico | verb | indicō, -āre | to point out, reveal
+aeger | adjective | aeger, aegra, aegrum | sick, ill
+clades | noun | clādēs, -is f. | disaster, defeat
+prex | noun | precēs, -um f. pl. | prayers, pleas
+aer | noun | āēr, āeris m. | air
+sedeo | verb | sedeō, sedēre, sēdī, sessum | to sit
+triumphus | noun | triumphus, -ī m. | triumph, victory parade
+adicio | verb | adiciō, adicere, adiēcī, adiectum | to throw to; to add
+uestis | noun | vestis, -is f. | clothes, garment
+odi | verb | ōdī, ōdisse | to hate
+notus | adjective | nōtus, -a, -um | known, familiar
+tempestas | noun | tempestās, -ātis f. | storm, weather; season
+erro | verb | errō, -āre | to wander; to be mistaken
+propinquus | adj | propinquus, -a, -um | near; (as a noun) relative
+sidus | noun | sīdus, -eris n. | star, constellation
+mortalis | adjective | mortālis, -e | mortal
+uito | verb | vītō, -āre | to avoid, shun
+caedes | noun | caedēs, -is f. | murder, slaughter
+tempto | verb | temptō, -āre | to try, test, attack
+familia | noun | familia, -ae f. | household, family
+nomino | verb | nōminō, nōmināre, nōmināvī, nōminātum | to name, call by name
+dono | verb | dōnō, -āre | to give as a present
+filia | noun | fīlia, -ae f. | daughter
+memor | adj | memor, memoris | mindful, remembering (+ gen.)
+neue | conj | nēve | and that not, and not (+ subj.)
+magister | noun | magister, magistrī m. | teacher, master
+arbor | noun | arbor, arboris f. | tree
+ibi | adverb | ibi | there
+insula | noun | īnsula, -ae f. | island
+tango | verb | tangō, tangere, tetigī, tāctum | to touch
+quippe | adverb | quippe | of course, since indeed
+fundo | verb | fundō, fundere, fūdī, fūsum | to pour; to rout
+pretium | noun | pretium, -ī n. | price, value; reward
+argumentum | noun | argūmentum, -ī n. | proof, argument; subject, plot
+eloquentia | noun | ēloquentia, -ae f. | eloquence
+numero | verb | numerō, numerāre, numerāvī, numerātum | to count
+occurro | verb | occurrō, occurrere, occurrī, occursum | to run to meet (+ dat.); to occur to
+ignosco | verb | ignōscō, ignōscere, ignōvī, ignōtum | to forgive, pardon (+ dat.)
+incipio | verb | incipiō, incipere, incēpī, inceptum | to begin
+decretum | noun | dēcrētum, -ī n. | decree, decision
+procedo | verb | prōcēdō, prōcēdere, prōcessī, prōcessum | to go forward, advance
+sors | noun | sors, sortis f. | lot, fate; oracle
+praecipuus | adj | praecipuus, -a, -um | special, outstanding
+fingo | verb | fingō, fingere, fīnxī, fīctum | to shape, form; to make up
+quintus | num | quīntus, -a, -um | fifth
+facinus | noun | facinus, facinoris n. | deed, crime
+praeclarus | adj | praeclārus, -a, -um | splendid, very famous
+moneo | verb | moneō, monēre, monuī, monitum | to warn, advise
+supero | verb | superō, -āre | to overcome, surpass
+pateo | verb | pateō, patēre, patuī | to be open, stand open; to be clear
+hora | noun | hōra, -ae f. | hour
+sinus | noun | sinus, -ūs m. | fold, lap; bay
+permitto | verb | permittō, permittere, permīsī, permissum | to allow; to entrust
+subito | adverb | subitō | suddenly
+scilicet | adverb | scīlicet | of course, evidently
+inuitus | adj | invītus, -a, -um | unwilling
+pecus | noun | pecus, -oris n. | cattle, herd, flock
+concurro | verb | concurrō, concurrere, concurrī, concursum | to run together, clash
+ueto | verb | vetō, vetāre, vetuī, vetitum | to forbid
+mollis | adjective | mollis, -e | soft, gentle
+adduco | verb | addūcō, addūcere, addūxī, adductum | to lead to; to induce
+decet | verb | decet, decēre, decuit | it is fitting, it suits (+ acc.)
+difficilis | adjective | difficilis, -e | difficult, hard to do
+comparo | verb | comparō, -āre | to get ready, obtain; to compare
+recens | adjective | recēns, -ntis | fresh, recent
+praeceptum | noun | praeceptum, -ī n. | rule, instruction
+precor | verb | precor, precārī, precātus sum | to pray, beg
+confirmo | verb | cōnfirmō, cōnfirmāre, cōnfirmāvī, cōnfirmātum | to strengthen, encourage; to affirm
+materia | noun | māteria, -ae f. | material, timber; subject
+desino | verb | dēsinō, dēsinere, dēsiī, dēsitum | to stop, cease
+pello | verb | pellō, pellere, pepulī, pulsum | to push, drive, beat back
+pondus | noun | pondus, ponderis n. | weight
+extemplo | adv | extemplō | immediately, on the spot
+nuper | adv | nūper | recently
+damno | verb | damnō, -āre | to condemn, find guilty
+facultas | noun | facultās, -ātis f. | ability, opportunity; (pl.) means
+acer | adjective | ācer, ācris, ācre | sharp, fierce, keen
+instituo | verb | īnstituō, īnstituere, īnstituī, īnstitūtum | to set up, begin; to train
+contrarius | adj | contrārius, -a, -um | opposite, contrary
+egregius | adjective | ēgregius, -a, -um | outstanding, excellent
+testimonium | noun | testimōnium, -ī n. | testimony, evidence
+commodus | adj | commodus, -a, -um | convenient, suitable, obliging
+suspicio | noun | suspīciō, -ōnis f. | suspicion
+restituo | verb | restituō, restituere, restituī, restitūtum | to restore, give back
+poeta | noun | poēta, -ae m. | poet
+ualde | adv | valdē | very, strongly
+disciplina | noun | disciplīna, -ae f. | training, instruction, discipline
+tego | verb | tegō, tegere, tēxī, tēctum | to cover, hide
+reuoco | verb | revocō, -āre | to call back
+supersum | verb | supersum, superesse, superfuī | to be left over, survive
+pareo | verb | pāreō, pārēre, pāruī | to obey (+ dat.)
+femina | noun | fēmina, -ae f. | woman, female
+impedio | verb | impediō, impedīre, impedīvī, impedītum | to hinder, prevent
+tribuo | verb | tribuō, tribuere, tribuī, tribūtum | to assign, grant, give
+ludo | verb | lūdō, lūdere, lūsī, lūsum | to play; to tease, make fun of
+remitto | verb | remittō, remittere, remīsī, remissum | to send back; to relax, let off
+improbus | adj | improbus, -a, -um | wicked, shameless
+mereo | verb | mereō, merēre, meruī, meritum | to earn, deserve
+libero | verb | līberō, līberāre, līberāvī, līberātum | to free, set free
+doleo | verb | doleō, -ēre, doluī | to be in pain, grieve
+uendo | verb | vēndō, vēndere, vēndidī, vēnditum | to sell
+obuius | adj | obvius, -a, -um | in the way, meeting (+ dat.)
+inanis | adj | inānis, -e | empty, useless
+obicio | verb | obiciō, obicere, obiēcī, obiectum | to throw in the way; to reproach with
+colonia | noun | colōnia, -ae f. | colony, settlement
+interficio | verb | interficiō, interficere, interfēcī, interfectum | to kill
+opprimo | verb | opprimō, opprimere, oppressī, oppressum | to crush, overwhelm, surprise
+fere | adverb | ferē | almost, generally
+ergo | conjunction | ergō | therefore, so then
+saeuus | adjective | saevus, -a, -um | savage, cruel, fierce
+rideo | verb | rīdeō, rīdēre, rīsī, rīsum | to laugh, laugh at
+hospes | noun | hospes, hospitis m. | guest; host; stranger
+usque | adverb | ūsque | all the way, continuously, up to
+moror | verb | moror, morārī, morātus sum | to delay, linger
+numquam | adverb | numquam | never
+excito | verb | excitō, excitāre, excitāvī, excitātum | to wake, stir up, rouse
+sono | verb | sonō, sonāre, sonuī, sonitum | to sound, make a noise
+legatio | noun | lēgātiō, -ōnis f. | embassy, delegation
+num | adverb | num | surely not? (expects "no"); whether
+fraus | noun | fraus, fraudis f. | fraud, deception
+fleo | verb | fleō, flēre, flēvī, flētum | to weep, cry
+quin | adverb | quīn | but that, that not (+ subj.); why not?
+uinum | noun | vīnum, -ī n. | wine
+aes | noun | aes, aeris n. | copper, bronze
+anima | noun | anima, -ae f. | breath, life, soul
+item | adverb | item | likewise, also
+persequor | verb | persequor, persequī, persecūtus sum | to pursue, follow to the end
+fons | noun | fōns, fontis m. | spring, source
+crassus | adj | crassus, -a, -um | thick, fat, dense
+furor | noun | furor, -ōris m. | madness, fury
+turba | noun | turba, -ae f. | crowd, commotion
+mehercule | intj | meherculē | by Hercules! good heavens!
+noto | verb | notō, notāre, notāvī, notātum | to mark, note, observe
+controuersia | noun | contrōversia, -ae f. | dispute, debate
+frustra | adverb | frūstrā | in vain, for nothing
+sapio | verb | sapiō, sapere, sapīvī | to be wise, have sense; to taste
+deficio | verb | dēficiō, dēficere, dēfēcī, dēfectum | to fail, run out; to revolt
+desero | verb | dēserō, dēserere, dēseruī, dēsertum | to desert, abandon
+decus | noun | decus, decoris n. | honor, glory; beauty
+emo | verb | emō, emere, ēmī, ēmptum | to buy
+color | noun | color, -ōris m. | color
+parco | verb | parcō, parcere, pepercī, parsum | to spare (+ dat.)
+uestigium | noun | vestīgium, -ī n. | footprint, track, trace
+epistula | noun | epistula, -ae f. | letter (sent to someone)
+donec | conjunction | dōnec | until
+proficio | verb | prōficiō, prōficere, prōfēcī, prōfectum | to make progress, accomplish
+bis | adv | bis | twice
+centum | adjective | centum | one hundred
+illuc | adverb | illūc | to there, to that place
+habito | verb | habitō, habitāre, habitāvī, habitātum | to live in, reside
+aurum | noun | aurum, -ī n. | gold
+pietas | noun | pietās, -tātis f. | sense of duty, devotion
+forum | noun | forum, -ī n. | marketplace, forum
+hortor | verb | hortor, hortārī, hortātus sum | to urge, encourage
+repeto | verb | repetō, repetere, repetīvī, repetītum | to demand back; to repeat
+posco | verb | poscō, poscere, poposcī | to demand, call for
+quartus | num | quārtus, -a, -um | fourth
+factum | noun | factum, -ī n. | deed, act
+exigo | verb | exigō, exigere, exēgī, exāctum | to drive out; to demand, collect
+aedes | noun | aedēs, -is f. | temple; (pl.) house
+adhibeo | verb | adhibeō, adhibēre, adhibuī, adhibitum | to apply, use, call in
+consentio | verb | cōnsentiō, cōnsentīre, cōnsēnsī, cōnsēnsum | to agree
+mirus | adj | mīrus, -a, -um | amazing, strange, wonderful
+propono | verb | prōpōnō, prōpōnere, prōposuī, prōpositum | to put forward, propose
+nimis | adverb | nimis | too, too much
+seruio | verb | serviō, -īre | to serve, be a slave (+ dat.)
+tracto | verb | tractō, tractāre, tractāvī, tractātum | to handle, treat, manage
+saluus | adj | salvus, -a, -um | safe, unharmed
+contentio | noun | contentiō, -ōnis f. | effort, dispute, rivalry
+iuuenis | noun | iuvenis, -is m. | young man, youth
+obtineo | verb | obtineō, obtinēre, obtinuī, obtentum | to hold, occupy; to obtain
+iacto | verb | iactō, iactāre, iactāvī, iactātum | to toss, throw about; to boast
+supplicium | noun | supplicium, -ī n. | punishment, death penalty
+aureus | adjective | aureus, -a, -um | golden; splendid
+quemadmodum | adverb | quemadmodum | how, just as
+inde | adverb | inde | from there, then
+profero | verb | prōferō, prōferre, prōtulī, prōlātum | to bring out, produce; to extend
+taceo | verb | taceō, tacēre, tacuī, tacitum | to be silent
+fore | verb | fore | to be about to be (future infinitive of sum)
+urbanus | adj | urbānus, -a, -um | of the city; polite, witty
+oppugno | verb | oppugnō, oppugnāre, oppugnāvī, oppugnātum | to attack (a town), assault
+spiritus | noun | spīritus, -ūs m. | breath, spirit
+iniquus | adj | inīquus, -a, -um | unfair, unjust; uneven
+for | verb | for, fārī, fātus sum | to speak, say (poetic)
+quotiens | adverb | quotiēns | how often, as often as
+error | noun | error, -ōris m. | mistake; wandering
+planus | adj | plānus, -a, -um | flat, level; clear
+ineo | verb | ineō, inīre, iniī, initum | to enter; to begin
+reuerto | verb | revertō, revertere, revertī | to turn back, return
+accusator | noun | accūsātor, -ōris m. | accuser, prosecutor
+silentium | noun | silentium, -ī n. | silence
+passim | adv | passim | here and there, everywhere
+reuertor | verb | revertor, revertī, reversus sum | to come back, turn back
+mando | verb | mandō, mandāre, mandāvī, mandātum | to entrust; to order
+pecco | verb | peccō, -āre | to do wrong, sin, make a mistake
+immo | adv | immō | no, on the contrary; yes indeed
+diligentia | noun | dīligentia, -ae f. | carefulness, diligence
+expono | verb | expōnō, expōnere, exposuī, expositum | to set out; to explain; to abandon
+sicut | adverb | sīcut | just as, like
+uehementer | adv | vehementer | strongly, violently
+reprehendo | verb | reprehendō, reprehendere, reprehendī, reprehēnsum | to hold back; to criticize, blame
+dulcis | adjective | dulcis, -e | sweet, pleasant
+insto | verb | īnstō, īnstāre, īnstitī | to press on, threaten, be close
+loco | verb | locō, locāre, locāvī, locātum | to place; to rent out, contract for
+censor | noun | cēnsor, -ōris m. | censor (keeper of the citizen rolls)
+prudens | adj | prūdēns, prūdentis | sensible, experienced, wise
+celer | adjective | celer, celeris, celere | swift, fast
+gladius | noun | gladius, -ī m. | sword
+humus | noun | humus, -ī f. | ground, soil
+aequor | noun | aequor, aequoris n. | level surface; the sea
+expedio | verb | expediō, expedīre, expedīvī, expedītum | to set free, get ready, settle
+traicio | verb | trāiciō, trāicere, trāiēcī, trāiectum | to throw across; to cross; to pierce
+herba | noun | herba, -ae f. | grass, plant
+gaudium | noun | gaudium, -ī n. | joy, delight
+aduenio | verb | adveniō, advenīre, advēnī, adventum | to come to, arrive at
+ferme | adv | fermē | almost, about
+custos | noun | custōs, custōdis m. | guard, guardian
+polliceor | verb | polliceor, pollicērī, pollicitus sum | to promise (freely), offer
+differo | verb | differō, differre, distulī, dīlātum | to put off, delay; to differ
+necessitas | noun | necessitās, -tātis f. | necessity, need
+insum | verb | īnsum, inesse, īnfuī | to be in, belong to
+lugeo | verb | lūgeō, lūgēre, lūxī, lūctum | to mourn
+fretus | adj | frētus, -a, -um | relying on (+ abl.)
+tendo | verb | tendō, tendere, tetendī, tentum | to stretch; to aim, head for
+funus | noun | fūnus, fūneris n. | funeral; death
+idus | noun | īdūs, īduum f. pl. | the Ides (13th or 15th of the month)
+resisto | verb | resistō, resistere, restitī | to stand still; to resist (+ dat.)
+molestus | adj | molestus, -a, -um | annoying, troublesome
+seditio | noun | sēditiō, -ōnis f. | rebellion, mutiny
+iungo | verb | iungō, iungere, iūnxī, iūnctum | to join, connect
+consisto | verb | cōnsistō, cōnsistere, cōnstitī | to stop, take a position; to consist of
+libenter | adv | libenter | gladly, willingly
+infestus | adj | īnfestus, -a, -um | hostile, dangerous
+aduentus | noun | adventus, -ūs m. | arrival
+significo | verb | significō, significāre, significāvī, significātum | to show, signal, mean
+scientia | noun | scientia, -ae f. | knowledge, skill
+poenus | noun | Poenus, -ī m. | a Carthaginian
+circus | noun | circus, -ī m. | circle; racetrack
+portus | noun | portus, -ūs m. | harbor, port
+narro | verb | narrō, -āre | to tell, relate
+rarus | adjective | rārus, -a, -um | rare, thinly spread
+condo | verb | condō, condere, condidī, conditum | to found; to store, hide
+uenenum | noun | venēnum, -ī n. | poison; potion
+nepos | noun | nepōs, nepōtis m. | grandson; descendant
+pius | adjective | pius, -a, -um | dutiful, devoted, good
+animal | noun | animal, -ālis n. | animal, living being
+effero | verb | efferō, efferre, extulī, ēlātum | to carry out; to raise up, exalt
+cogitatio | noun | cōgitātiō, -ōnis f. | thought, reflection
+praefectus | noun | praefectus, -ī m. | commander, prefect
+iucundus | adj | iūcundus, -a, -um | pleasant, delightful
+decedo | verb | dēcēdō, dēcēdere, dēcessī, dēcessum | to go away, withdraw; to die
+consularis | adj | cōnsulāris, -e | of a consul; (as a noun) ex-consul
+carus | adjective | cārus, -a, -um | dear; expensive
+cotidie | adv | cotīdiē | every day
+supplex | adj | supplex, supplicis | begging, humbly pleading
+uulgus | noun | vulgus, -ī n. | the crowd, the masses
+quot | adjective | quot (indecl.) | how many, as many as
+perspicio | verb | perspiciō, perspicere, perspexī, perspectum | to see through, understand clearly
+taurus | noun | taurus, -ī m. | bull
+laedo | verb | laedō, laedere, laesī, laesum | to hurt, injure, offend
+sestertius | noun | sēstertius, -ī m. | sesterce (Roman coin)
+auspicium | noun | auspicium, -ī n. | sign from the birds, omen; command
+figura | noun | figūra, -ae f. | shape, figure, form
+mundus | adjective | mundus, -a, -um | clean, neat, elegant
+intereo | verb | intereō, interīre, interiī, interitum | to perish, be ruined
+discrimen | noun | discrīmen, -inis n. | distinction; crisis, danger
+statio | noun | statiō, -ōnis f. | guard post, position
+adiuuo | verb | adiuvō, adiuvāre, adiūvī, adiūtum | to help, support
+uacuus | adjective | vacuus, -a, -um | empty
+institutum | noun | īnstitūtum, -ī n. | custom, institution, plan
+persuadeo | verb | persuādeō, persuādēre, persuāsī, persuāsum | to persuade, convince (+ dat.)
+externus | adj | externus, -a, -um | external, foreign
+utinam | adv | utinam | if only! (+ subj.)
+audax | adjective | audāx, audācis | bold, daring
+disputo | verb | disputō, disputāre, disputāvī, disputātum | to discuss, debate
+senator | noun | senātor, -ōris m. | senator
+animaduerto | verb | animadvertō, animadvertere, animadvertī, animadversum | to notice; to punish
+consido | verb | cōnsīdō, cōnsīdere, cōnsēdī, cōnsessum | to sit down, settle, take a position
+collum | noun | collum, -ī n. | neck
+ara | noun | āra, -ae f. | altar
+olim | adverb | ōlim | once, long ago; someday
+quaestor | noun | quaestor, -ōris m. | quaestor (treasury official)
+militia | noun | mīlitia, -ae f. | military service
+gradus | noun | gradus, -ūs m. | step; rank
+grauitas | noun | gravitās, -ātis f. | weight; seriousness, dignity
+obscurus | adj | obscūrus, -a, -um | dark, dim; unclear, unknown
+impono | verb | impōnō, impōnere, imposuī, impositum | to put on, impose
+philosophia | noun | philosophia, -ae f. | philosophy
+effugio | verb | effugiō, effugere, effūgī | to escape
+curia | noun | cūria, -ae f. | senate house
+perfero | verb | perferō, perferre, pertulī, perlātum | to carry through; to endure
+cibus | noun | cibus, -ī m. | food
+praetereo | verb | praetereō, praeterīre, praeteriī, praeteritum | to pass by, go past; to skip
+persona | noun | persōna, -ae f. | mask; role, character
+experior | verb | experior, experīrī, expertus sum | to try, test, experience
+transfero | verb | trānsferō, trānsferre, trānstulī, trānslātum | to carry across, transfer; to translate
+siculus | adj | Siculus, -a, -um | Sicilian
+ideo | adverb | ideō | for this reason
+onus | noun | onus, oneris n. | load, burden
+succedo | verb | succēdō, succēdere, successī, successum | to come up to; to follow, succeed
+commoueo | verb | commoveō, commovēre, commōvī, commōtum | to move deeply, shake, upset
+pontifex | noun | pontifex, pontificis m. | high priest
+iuuentus | noun | iuventūs, -ūtis f. | youth; young people
+exiguus | adj | exiguus, -a, -um | small, scanty
+praecipio | verb | praecipiō, praecipere, praecēpī, praeceptum | to instruct, advise; to anticipate
+gallus | noun | Gallus, -ī m. | a Gaul
+aeternus | adjective | aeternus, -a, -um | eternal, everlasting
+obsideo | verb | obsideō, obsidēre, obsēdī, obsessum | to besiege, blockade
+ripa | noun | rīpa, -ae f. | riverbank
+admoneo | verb | admoneō, admonēre, admonuī, admonitum | to remind, warn
+aliquot | det | aliquot (indecl.) | several, a few
+potius | adv | potius | rather, instead
+erga | prep | ergā | toward (of feelings; + acc.)
+interea | adv | intereā | meanwhile, in the meantime
+domesticus | adj | domesticus, -a, -um | of the home, domestic, private
+populo | verb | populor, populārī, populātus sum | to ravage, plunder
+agito | verb | agitō, -āre | to drive on, stir up; to think over
+cresco | verb | crēscō, crēscere, crēvī, crētum | to grow, increase
+certo | verb | certō, -āre | to compete, struggle
+incredibilis | adj | incrēdibilis, -e | unbelievable
+soluo | verb | solvō, solvere, solvī, solūtum | to loosen, release; to pay
+augustus | adj | augustus, -a, -um | sacred, majestic; (as a name) Augustus
+fatum | noun | fātum, -ī n. | fate; death
+fulmen | noun | fulmen, -inis n. | lightning bolt
+donum | noun | dōnum, -ī n. | gift, present
+superbus | adjective | superbus, -a, -um | proud, arrogant
+ignarus | adj | ignārus, -a, -um | ignorant, unaware (+ gen.)
+auerto | verb | āvertō, āvertere, āvertī, āversum | to turn away, avert
+uehemens | adj | vehemēns, -ntis | violent, forceful
+ambo | det | ambō, ambae, ambō | both (together)
+heres | noun | hērēs, hērēdis m./f. | heir
+requiro | verb | requīrō, requīrere, requīsīvī, requīsītum | to look for, ask about; to miss
+offendo | verb | offendō, offendere, offendī, offēnsum | to hit against; to offend
+explico | verb | explicō, explicāre, explicāvī, explicātum | to unfold; to explain
+defensio | noun | dēfēnsiō, -ōnis f. | defense
+coniungo | verb | coniungō, coniungere, coniūnxī, coniūnctum | to join together, unite
+descendo | verb | dēscendō, dēscendere, dēscendī, dēscēnsum | to go down, climb down
+asper | adj | asper, aspera, asperum | rough, harsh
+necesse | adjective | necesse | necessary, unavoidable
+singularis | adj | singulāris, -e | single; remarkable, unique
+interdum | adv | interdum | sometimes, now and then
+uiginti | num | vīgintī (indecl.) | twenty
+seruus | noun | servus, -ī m. | slave
+prosperus | adj | prosperus, -a, -um | successful, favorable
+frango | verb | frangō, frangere, frēgī, frāctum | to break, shatter
+custodia | noun | custōdia, -ae f. | guarding, custody, guard post
+dedo | verb | dēdō, dēdere, dēdidī, dēditum | to surrender, give up, devote
+uanus | adjective | vānus, -a, -um | empty, pointless, false
+edictum | noun | ēdictum, -ī n. | edict, proclamation
+indignus | adj | indignus, -a, -um | unworthy, undeserved
+subitus | adj | subitus, -a, -um | sudden
+nudus | adjective | nūdus, -a, -um | naked, bare
+prodo | verb | prōdō, prōdere, prōdidī, prōditum | to betray, reveal; to hand down
+sacerdos | noun | sacerdōs, -dōtis m./f. | priest, priestess
+incolumis | adj | incolumis, -e | unharmed, safe and sound
+quies | noun | quiēs, quiētis f. | rest, quiet, sleep
+robur | noun | rōbur, rōboris n. | oak wood; strength
+nouo | verb | novō, novāre, novāvī, novātum | to make new, change
+calamitas | noun | calamitās, -ātis f. | disaster, misfortune
+sabinus | adj | Sabīnus, -a, -um | Sabine
+crudelis | adj | crūdēlis, -e | cruel
+recedo | verb | recēdō, recēdere, recessī, recessum | to go back, withdraw
+pergo | verb | pergō, pergere, perrēxī, perrēctum | to go on, continue
+hiems | noun | hiems, hiemis f. | winter
+opinor | verb | opīnor, opīnārī, opīnātus sum | to suppose, be of the opinion
+confiteor | verb | cōnfiteor, cōnfitērī, cōnfessus sum | to confess, acknowledge
+temere | adv | temerē | at random, rashly
+latus | adjective | lātus, -a, -um | wide, broad
+nubes | noun | nūbēs, -is f. | cloud
+protinus | adverb | prōtinus | immediately, straight on
+haereo | verb | haereō, haerēre, haesī, haesum | to stick, cling, be stuck
+incendium | noun | incendium, -ī n. | fire, blaze (destructive)
+omitto | verb | omittō, omittere, omīsī, omissum | to let go, leave out, disregard
+irascor | verb | īrāscor, īrāscī, īrātus sum | to get angry (+ dat.)
+manumitto | verb | manūmittō, manūmittere, manūmīsī, manūmissum | to set free (a slave)
+sedes | noun | sēdēs, -is f. | seat, home, dwelling
+porto | verb | portō, -āre | to carry (a load)
+currus | noun | currus, -ūs m. | chariot
+africanus | adj | Āfricānus, -a, -um | African
+excedo | verb | excēdō, excēdere, excessī, excessum | to go out, go beyond, exceed
+quaeso | verb | quaesō, quaesere | to beg; (as an aside) please
+leuo | verb | levō, levāre, levāvī, levātum | to lighten, relieve; to lift
+creber | adj | crēber, crēbra, crēbrum | frequent, numerous, dense
+ora | noun | ōra, -ae f. | coast, edge, region
+priusquam | conj | priusquam | before, sooner than (+ a clause)
+cupidus | adj | cupidus, -a, -um | eager, greedy (+ gen.)
+modicus | adj | modicus, -a, -um | moderate, modest
+bos | noun | bōs, bovis m. | ox, cow
+reus | noun | reus, -ī m. | defendant, accused person
+monumentum | noun | monumentum, -ī n. | monument, memorial
+corona | noun | corōna, -ae f. | crown, wreath
+ter | adv | ter | three times
+centurio | noun | centuriō, -ōnis m. | centurion (commander of about 80)
+complector | verb | complector, complectī, complexus sum | to embrace, hug
+conuerto | verb | convertō, convertere, convertī, conversum | to turn around, change
+infelix | adj | īnfēlīx, -īcis | unhappy, unlucky
+finio | verb | fīniō, fīnīre, fīnīvī, fīnītum | to limit; to finish, end
+aperio | verb | aperiō, aperīre, aperuī, apertum | to open
+detraho | verb | dētrahō, dētrahere, dētrāxī, dētractum | to pull off, take away
+demonstro | verb | dēmōnstrō, dēmōnstrāre, dēmōnstrāvī, dēmōnstrātum | to point out, show, prove
+fugo | verb | fugō, -āre | to put to flight
+fessus | adjective | fessus, -a, -um | tired, weary
+concilium | noun | concilium, -ī n. | meeting, assembly
+semen | noun | sēmen, -inis n. | seed; offspring
+uiuus | adj | vīvus, -a, -um | alive, living
+propositum | noun | prōpositum, -ī n. | plan, intention
+maiestas | noun | maiestās, -ātis f. | majesty, dignity
+conuiuium | noun | convīvium, -iī n. | banquet, dinner party
+educo | verb | ēdūcō, ēdūcere, ēdūxī, ēductum | to lead out
+lentus | adj | lentus, -a, -um | slow, lazy; tough, flexible
+uicis | noun | vicem, vicis f. | turn, change; one's lot
+capillus | noun | capillus, -ī m. | hair, a hair
+atheniensis | adj | Athēniēnsis, -e | Athenian
+utique | adv | utique | certainly, by all means
+senectus | noun | senectūs, -ūtis f. | old age
+occasio | noun | occāsiō, -ōnis f. | opportunity, chance
+ecce | adverb | ecce | look! behold!
+dea | noun | dea, -ae f. | goddess
+perficio | verb | perficiō, perficere, perfēcī, perfectum | to finish, carry through
+saluto | verb | salūtō, salūtāre, salūtāvī, salūtātum | to greet
+ornamentum | noun | ōrnāmentum, -ī n. | decoration, equipment, honor
+indicium | noun | indicium, -ī n. | information, evidence, sign
+regno | verb | rēgnō, rēgnāre, rēgnāvī, rēgnātum | to be king, reign
+attingo | verb | attingō, attingere, attigī, attāctum | to touch, reach; to concern
+ignotus | adj | ignōtus, -a, -um | unknown
+commendo | verb | commendō, commendāre, commendāvī, commendātum | to recommend, entrust
+lapis | noun | lapis, lapidis m. | stone
+induco | verb | indūcō, indūcere, indūxī, inductum | to lead in; to persuade, mislead
+resto | verb | restō, restāre, restitī | to be left, remain; to resist
+promitto | verb | prōmittō, prōmittere, prōmīsī, prōmissum | to promise
+patronus | noun | patrōnus, -ī m. | patron, protector; advocate
+ualidus | adjective | validus, -a, -um | strong, healthy
+ignoro | verb | ignōrō, ignōrāre, ignōrāvī, ignōrātum | to not know, be ignorant of
+fluo | verb | fluō, fluere, flūxī, flūxum | to flow
+hasta | noun | hasta, -ae f. | spear, lance
+respicio | verb | respiciō, respicere, respexī, respectum | to look back at, consider
+pudeo | verb | pudet, pudēre, puduit | it makes (one) ashamed (+ acc.)
+ferox | adj | ferōx, ferōcis | fierce, defiant, warlike
+terreo | verb | terreō, terrēre, terruī, territum | to terrify, frighten
+nocturnus | adj | nocturnus, -a, -um | of the night, by night
+crudelitas | noun | crūdēlitās, -ātis f. | cruelty
+recuso | verb | recūsō, recūsāre, recūsāvī, recūsātum | to refuse, object
+mandatum | noun | mandātum, -ī n. | order, instruction, commission
+adiungo | verb | adiungō, adiungere, adiūnxī, adiūnctum | to attach, add to
+limen | noun | līmen, līminis n. | threshold, doorway
+domina | noun | domina, -ae f. | lady of the house, mistress
+aequo | verb | aequō, aequāre, aequāvī, aequātum | to make equal, match
+recito | verb | recitō, recitāre, recitāvī, recitātum | to read aloud
+uaco | verb | vacō, vacāre | to be empty, be free of (+ abl.)
+impetro | verb | impetrō, impetrāre, impetrāvī, impetrātum | to obtain by asking, get
+possessio | noun | possessiō, -ōnis f. | possession, property
+triginta | num | trīgintā (indecl.) | thirty
+tener | adjective | tener, tenera, tenerum | tender, delicate, young
+compono | verb | compōnō, compōnere, composuī, compositum | to put together, arrange
+humanitas | noun | hūmānitās, -ātis f. | human nature; kindness, culture
+interuallum | noun | intervallum, -ī n. | interval, distance between
+seruitus | noun | servitūs, -ūtis f. | slavery
+fluctus | noun | flūctus, -ūs m. | wave (of the sea)
+pasco | verb | pāscō, pāscere, pāvī, pāstum | to feed, graze
+tenebrae | noun | tenebrae, -ārum f. pl. | darkness
+auis | noun | avis, -is f. | bird
+tumulus | noun | tumulus, -ī m. | mound, burial mound
+auaritia | noun | avāritia, -ae f. | greed
+laeuus | adj | laevus, -a, -um | left (poetic); clumsy; unlucky
+securus | adjective | sēcūrus, -a, -um | carefree, safe
+minime | adv | minimē | least of all; by no means, no
+prouideo | verb | prōvideō, prōvidēre, prōvīdī, prōvīsum | to foresee; to provide for
+reor | verb | reor, rērī, ratus sum | to think, reckon
+uates | noun | vātēs, -is m. | prophet, seer; poet
+uindico | verb | vindicō, vindicāre, vindicāvī, vindicātum | to claim; to avenge, punish
+etiamsi | conj | etiamsī | even though, even if
+urgeo | verb | urgeō, urgēre, ursī | to press, push; to insist
+uiolo | verb | violō, violāre, violāvī, violātum | to injure, violate, dishonor
+gemo | verb | gemō, gemere, gemuī, gemitum | to groan, sigh
+gesto | verb | gestō, gestāre, gestāvī, gestātum | to carry about, wear
+ardeo | verb | ārdeō, ārdēre, ārsī, ārsum | to burn, be on fire
+ruo | verb | ruō, ruere, ruī | to rush; to collapse
+inops | adj | inops, inopis | poor, helpless
+fames | noun | famēs, -is f. | hunger, famine
+confido | verb | cōnfīdō, cōnfīdere, cōnfīsus sum | to trust, be confident in (+ dat. or abl.)
+suspicor | verb | suspicor, suspicārī, suspicātus sum | to suspect, guess
+latus2 | noun | latus, -eris n. | side, flank
+misceo | verb | misceō, miscēre, miscuī, mixtum | to mix
+comes | noun | comes, comitis m./f. | companion
+natio | noun | nātiō, -ōnis f. | people, tribe; birth
+suadeo | verb | suādeō, suādēre, suāsī, suāsum | to advise, recommend (+ dat.)
+uinculum | noun | vinculum, -ī n. | chain, bond
+prae | prep | prae | in front of; compared with (+ abl.)
+merces | noun | mercēs, mercēdis f. | pay, wages; reward
+ueritas | noun | vēritās, -ātis f. | truth
+stipendium | noun | stīpendium, -ī n. | soldier's pay; military service; tribute
+colligo | verb | colligō, colligere, collēgī, collēctum | to gather, collect
+stultus | adj | stultus, -a, -um | foolish, stupid
+paternus | adj | paternus, -a, -um | fatherly, of one's father
+binus | num | bīnī, -ae, -a | two each, two at a time
+frigus | noun | frīgus, frīgoris n. | cold, chill
+inuado | verb | invādō, invādere, invāsī, invāsum | to attack, invade, seize
+possideo | verb | possideō, possidēre, possēdī, possessum | to own, possess
+solutus | adj | solūtus, -a, -um | loose, free, unrestrained
+apparo | verb | apparō, apparāre, apparāvī, apparātum | to prepare, make ready for
+tecum | adv | tēcum | with you
+consumo | verb | cōnsūmō, cōnsūmere, cōnsūmpsī, cōnsūmptum | to use up, spend
+reduco | verb | redūcō, redūcere, redūxī, reductum | to lead back, bring back
+caecus | adjective | caecus, -a, -um | blind; dark, hidden
+quomodo | conjunction | quōmodo | how, in what way
+lacus | noun | lacus, -ūs m. | lake
+audacia | noun | audācia, -ae f. | boldness, recklessness
+lectus | noun | lectus, -ī m. | bed, couch
+nefarius | adj | nefārius, -a, -um | wicked, abominable
+pulcher | adjective | pulcher, -chra, -chrum | beautiful
+saltus | noun | saltus, -ūs m. | leap; wooded pass, glade
+captiuus | adj | captīvus, -a, -um | captured, captive
+tenuis | adj | tenuis, -e | thin, fine, slight
+hodie | adverb | hodiē | today
+dissero | verb | disserō, disserere, disseruī, dissertum | to discuss, speak about
+libertus | noun | lībertus, -ī m. | freedman (a former slave)
+flecto | verb | flectō, flectere, flexī, flexum | to bend, turn
+punicus | adj | Pūnicus, -a, -um | Punic, Carthaginian
+albus | adjective | albus, -a, -um | white (matte)
+equitatus | noun | equitātus, -ūs m. | cavalry
+libo | verb | lībō, lībāre, lībāvī, lībātum | to taste; to pour as an offering
+contumelia | noun | contumēlia, -ae f. | insult
+condemno | verb | condemnō, condemnāre, condemnāvī, condemnātum | to convict, sentence
+geminus | adj | geminus, -a, -um | twin, double
+auus | noun | avus, -ī m. | grandfather
+passus | noun | passus, -ūs m. | step; mīlle passūs, a mile
+ualetudo | noun | valētūdō, -inis f. | state of health, good or bad
+libellus | noun | libellus, -ī m. | little book, notebook, petition
+imber | noun | imber, imbris m. | rain, rain shower
+similitudo | noun | similitūdō, -inis f. | likeness, resemblance
+latro | noun | latrō, -ōnis m. | robber, bandit
+concito | verb | concitō, concitāre, concitāvī, concitātum | to stir up, spur on
+frux | noun | frūgēs, -um f. pl. | crops, produce
+septem | num | septem (indecl.) | seven
+faueo | verb | faveō, favēre, fāvī, fautum | to favor, support (+ dat.)
+nobilitas | noun | nōbilitās, -ātis f. | nobility, the nobles; fame
+militaris | adj | mīlitāris, -e | military, of a soldier
+spolio | verb | spoliō, spoliāre, spoliāvī, spoliātum | to rob, strip
+instruo | verb | īnstruō, īnstruere, īnstrūxī, īnstrūctum | to draw up, equip; to instruct
+subsidium | noun | subsidium, -ī n. | reserve troops, help
+mediocris | adj | mediocris, -e | ordinary, moderate
+inuideo | verb | invideō, invidēre, invīdī, invīsum | to envy, begrudge (+ dat.)
+uilla | noun | vīlla, -ae f. | country house, estate
+deditio | noun | dēditiō, -ōnis f. | surrender
+sonus | noun | sonus, -ī m. | sound
+surgo | verb | surgō, surgere, surrēxī, surrēctum | to rise, get up
+uulgo | adverb | vulgō | commonly, publicly
+arbitrium | noun | arbitrium, -ī n. | judgment, decision, free choice
+uicinus | adjective | vīcīnus, -a, -um; vīcīnus, -ī m. | neighboring; (as a noun) neighbor
+corrumpo | verb | corrumpō, corrumpere, corrūpī, corruptum | to ruin, spoil, bribe
+spectaculum | noun | spectāculum, -ī n. | show, sight, spectacle
+deligo | verb | dēligō, dēligere, dēlēgī, dēlēctum | to choose, select
+extra | adv | extrā | outside (+ acc.)
+acerbus | adj | acerbus, -a, -um | bitter, harsh; unripe
+simulacrum | noun | simulācrum, -ī n. | likeness, statue, phantom
+furtum | noun | fūrtum, -ī n. | theft
+claudo | verb | claudō, claudere, clausī, clausum | to close, shut
+utrimque | adv | utrimque | on both sides
+testamentum | noun | testāmentum, -ī n. | will (legal document)
+innocens | adj | innocēns, -ntis | innocent, harmless
+repente | adv | repente | suddenly, all of a sudden
+queo | verb | queō, quīre, quīvī | to be able (mostly with a negative)
+fabula | noun | fābula, -ae f. | story, tale, play
+potissimum | adv | potissimum | especially, above all
+naualis | adj | nāvālis, -e | naval, of ships
+sanctus | adjective | sānctus, -a, -um | holy, sacred, upright
+foedus | adjective | foedus, -a, -um | foul, ugly, disgusting
+iustitia | noun | iūstitia, -ae f. | justice, fairness
+ingratus | adjective | ingrātus, -a, -um | ungrateful; unpleasant
+fas | noun | fās n. indecl. | what is right by divine law
+atqui | conj | atquī | and yet, but in fact
+capitolium | noun | Capitōlium, -iī n. | the Capitol (hill and temple in Rome)
+mundus2 | noun | mundus, -ī m. | world, universe
+uotum | noun | vōtum, -ī n. | vow, prayer, wish
+grandis | adj | grandis, -e | large, grown-up; grand
+collis | noun | collis, -is m. | hill
+deicio | verb | dēiciō, dēicere, dēiēcī, dēiectum | to throw down
+facies | noun | faciēs, -ēī f. | face, appearance
+infinitus | adj | īnfīnītus, -a, -um | endless, unlimited
+torus | noun | torus, -ī m. | couch, bed, cushion
+saepes | noun | saepēs, -is f. | hedge, fence
+ruina | noun | ruīna, -ae f. | collapse, ruin
+umerus | noun | umerus, -ī m. | shoulder
+nummus | noun | nummus, -ī m. | coin, money
+impius | adj | impius, -a, -um | wicked, godless, undutiful
+quietus | adj | quiētus, -a, -um | calm, at rest, peaceful
+aequitas | noun | aequitās, -ātis f. | fairness; evenness
+conicio | verb | coniciō, conicere, coniēcī, coniectum | to throw together, hurl; to guess
+studeo | verb | studeō, studēre, studuī | to be eager for, devote oneself to (+ dat.)
+aestimo | verb | aestimō, aestimāre, aestimāvī, aestimātum | to value, estimate, judge
+suffragium | noun | suffrāgium, -ī n. | vote
+declaro | verb | dēclārō, dēclārāre, dēclārāvī, dēclārātum | to make clear, declare
+totiens | adv | totiēns | so often, so many times
+simplex | adj | simplex, simplicis | simple, single, frank
+adimo | verb | adimō, adimere, adēmī, adēmptum | to take away, deprive of
+maritimus | adj | maritimus, -a, -um | of the sea, by the sea
+purus | adj | pūrus, -a, -um | pure, clean, clear
+clamo | verb | clāmō, clāmāre, clāmāvī, clāmātum | to shout, cry out
+salue | intj | salvē; (to several) salvēte | hello
+ecquis | pron | ecquis, ecquid | is there anyone who?
+offero | verb | offerō, offerre, obtulī, oblātum | to offer, present
+fax | noun | fax, facis f. | torch
+ictus | noun | ictus, -ūs m. | blow, stroke
+laetor | verb | laetor, laetārī, laetātus sum | to be happy, rejoice (at)
+timidus | adj | timidus, -a, -um | timid, fearful
+aestus | noun | aestus, -ūs m. | heat; tide, surge
+constans | adj | cōnstāns, -ntis | steady, firm, consistent
+prudentia | noun | prūdentia, -ae f. | good sense, practical wisdom
+aut | conjunction | aut | or
+coma | noun | coma, -ae f. | hair (of the head)
+spargo | verb | spargō, spargere, sparsī, sparsum | to scatter, sprinkle
+neglego | verb | neglegō, neglegere, neglēxī, neglēctum | to neglect, not care about
+nitor | verb | nītor, nītī, nīxus sum | to lean on; to strive
+idcirco | adv | idcircō | therefore, for that very reason
+mentio | noun | mentiō, -ōnis f. | mention
+inferus | adjective | īnferus, -a, -um | lower, below; of the underworld
+niger | adjective | niger, nigra, nigrum | black
+nequeo | verb | nequeō, nequīre, nequīvī | to be unable
+licentia | noun | licentia, -ae f. | freedom to do as one likes, license
+finitimus | adj | fīnitimus, -a, -um | neighboring, bordering
+ceruix | noun | cervīx, cervīcis f. | neck, back of the neck
+propterea | adv | proptereā | for that reason, therefore
+obsidio | noun | obsidiō, -ōnis f. | siege
+ingredior | verb | ingredior, ingredī, ingressus sum | to step in, enter
+aduersarius | adj | adversārius, -a, -um; adversārius, -iī m. | opposed; (as a noun) opponent
+aro | verb | arō, arāre, arāvī, arātum | to plow
+rumor | noun | rūmor, -ōris m. | rumor, common talk
+turris | noun | turris, -is f. | tower
+digitus | noun | digitus, -ī m. | finger, toe
+aeuum | noun | aevum, -ī n. | lifetime, age, eternity
+castellum | noun | castellum, -ī n. | fort, stronghold
+intueor | verb | intueor, intuērī, intuitus sum | to look at, gaze on, consider
+torqueo | verb | torqueō, torquēre, torsī, tortum | to twist; to torture
+pauor | noun | pavor, -ōris m. | panic, trembling fear
+carthaginiensis | adj | Carthāginiēnsis, -e | Carthaginian (of the city)
+insidiae | noun | īnsidiae, -ārum f. pl. | ambush, plot, trap
+quoad | adv | quoad | as long as, until, as far as
+doctrina | noun | doctrīna, -ae f. | teaching, learning
+commemoro | verb | commemorō, commemorāre, commemorāvī, commemorātum | to mention, recall
+eligo | verb | ēligō, ēligere, ēlēgī, ēlēctum | to choose, pick out
+tormentum | noun | tormentum, -ī n. | torture; (pl.) artillery
+arator | noun | arātor, -ōris m. | plowman, farmer
+idoneus | adj | idōneus, -a, -um | suitable, qualified
+egredior | verb | ēgredior, ēgredī, ēgressus sum | to step out, disembark
+paeniteo | verb | paenitet, paenitēre, paenituit | it makes (one) regret (+ acc.)
+simulac | conj | simulac, simulatque | as soon as
+caelestis | adjective | caelestis, -e | heavenly
+usus | noun | ūsus, -ūs m. | use, experience, practice
+auidus | adj | avidus, -a, -um | greedy, eager for (+ gen.)
+edico | verb | ēdīcō, ēdīcere, ēdīxī, ēdictum | to declare, decree
+naturalis | adj | nātūrālis, -e | natural, by nature
+stella | noun | stēlla, -ae f. | star (single)
+diues | adjective | dīves, dīvitis | rich
+flagitium | noun | flāgitium, -ī n. | disgraceful act, outrage
+candidus | adjective | candidus, -a, -um | bright white, fair
+minuo | verb | minuō, minuere, minuī, minūtum | to make smaller, reduce
+aestas | noun | aestās, -ātis f. | summer
+impello | verb | impellō, impellere, impulī, impulsum | to push, drive on, urge
+peior | adj | peior, peius | worse (in quality)
+placidus | adj | placidus, -a, -um | calm, peaceful
+exsisto | verb | exsistō, exsistere, exstitī | to come forth, appear, arise
+ducenti | num | ducentī, -ae, -a | two hundred
+sedo | verb | sēdō, sēdāre, sēdāvī, sēdātum | to calm, settle
+expello | verb | expellō, expellere, expulī, expulsum | to drive out, banish
+cognitio | noun | cognitiō, -ōnis f. | getting to know, investigation
+firmus | adj | firmus, -a, -um | strong, firm, steady
+hibernus | adj | hībernus, -a, -um | of winter, wintry
+iugum | noun | iugum, -ī n. | yoke; mountain ridge
+sollicitus | adj | sollicitus, -a, -um | worried, anxious, disturbed
+praeceps | adj | praeceps, praecipitis | headlong, steep; rash
+uro | verb | ūrō, ūrere, ussī, ustum | to burn, scorch
+memoro | verb | memorō, memorāre, memorāvī, memorātum | to mention, tell of
+duplex | adj | duplex, duplicis | double, twofold
+conscius | adj | cōnscius, -a, -um | aware, sharing a secret; guilty
+ignominia | noun | ignōminia, -ae f. | disgrace, dishonor
+sapientia | noun | sapientia, -ae f. | wisdom
+firmo | verb | firmō, firmāre, firmāvī, firmātum | to make firm, support
+ratis | noun | ratis, -is f. | raft; ship (poetic)
+conseruo | verb | cōnservō, cōnservāre, cōnservāvī, cōnservātum | to keep safe, preserve
+lucus | noun | lūcus, -ī m. | sacred grove
+celeritas | noun | celeritās, -ātis f. | speed
+bibo | verb | bibō, bibere, bibī, bibitum | to drink
+catulus | noun | catulus, -ī m. | young animal, puppy, cub
+summum | noun | summum, -ī n. | the top, highest point
+sinister | adj | sinister, sinistra, sinistrum | left; unlucky
+dictum | noun | dictum, -ī n. | something said, saying, witty remark
+praetorius | adj | praetōrius, -a, -um | of a praetor, of the general
+absoluo | verb | absolvō, absolvere, absolvī, absolūtum | to acquit, release; to complete
+diuus | adjective | dīvus, -a, -um | divine, deified
+necessitudo | noun | necessitūdō, -inis f. | necessity; close relationship
+semel | adverb | semel | once, a single time
+manifestus | adj | manifestus, -a, -um | obvious, caught in the act
+fiducia | noun | fīdūcia, -ae f. | confidence, trust
+stirps | noun | stirps, stirpis f. | stem, root; family stock
+euado | verb | ēvādō, ēvādere, ēvāsī, ēvāsum | to escape; to turn out to be
+colonus | noun | colōnus, -ī m. | farmer, tenant farmer, settler
+uagus | adjective | vagus, -a, -um | wandering, roaming
+egeo | verb | egeō, egēre, eguī | to need, be without (+ abl. or gen.)
+celebro | verb | celebrō, -āre | to crowd, visit often; to celebrate
+consulto | verb | cōnsultō, cōnsultāre, cōnsultāvī, cōnsultātum | to deliberate; to ask for advice
+martius | adj | Mārtius, -a, -um | of Mars; of March
+arguo | verb | arguō, arguere, arguī, argūtum | to prove, accuse, expose
+placo | verb | plācō, plācāre, plācāvī, plācātum | to calm, appease
+forsitan | adverb | fortāsse, forsitan | perhaps
+admodum | adv | admodum | very, quite, fully
+mensa | noun | mēnsa, -ae f. | table
+promissum | noun | prōmissum, -ī n. | promise
+ceterum | adverb | cēterum | but, for the rest
+ferio | verb | feriō, ferīre | to strike, hit
+uertex | noun | vertex, verticis m. | top of the head, summit; whirlpool
+misericordia | noun | misericordia, -ae f. | pity, mercy
+obsto | verb | obstō, obstāre, obstitī | to stand in the way, block (+ dat.)
+beneuolentia | noun | benevolentia, -ae f. | goodwill
+pontus | noun | pontus, -ī m. | the sea, the deep
+nequiquam | adv | nēquīquam | in vain, to no purpose
+nefas | noun | nefās n. indecl. | a sin, something forbidden by the gods
+progredior | verb | prōgredior, prōgredī, prōgressus sum | to go forward, make progress
+ante | preposition | ante | before, in front of (+ acc.)
+praedico | verb | praedicō, praedicāre, praedicāvī, praedicātum | to proclaim, declare; to praise
+iacio | verb | iaciō, iacere, iēcī, iactum | to throw
+achaeus | adj | Achaeus, -a, -um | Achaean, Greek (in Homer)
+propero | verb | properō, -āre | to hurry
+angustus | adj | angustus, -a, -um | narrow, tight
+commeatus | noun | commeātus, -ūs m. | supplies, provisions; leave of absence
+disputatio | noun | disputātiō, -ōnis f. | discussion, debate
+hereditas | noun | hērēditās, -ātis f. | inheritance
+aequalis | adj | aequālis, -e | equal, of the same age
+pons | noun | pōns, pontis m. | bridge
+lis | noun | līs, lītis f. | lawsuit, dispute
+admiror | verb | admīror, admīrārī, admīrātus sum | to admire, be surprised at
+considero | verb | cōnsīderō, cōnsīderāre, cōnsīderāvī, cōnsīderātum | to look at closely, consider
+bracchium | noun | bracchium, -ī n. | arm, forearm
+interrogo | verb | interrogō, -āre | to ask, question
+ardor | noun | ārdor, -ōris m. | heat, burning; passion
+obliuiscor | verb | oblīvīscor, oblīvīscī, oblītus sum | to forget (+ gen.)
+concilio | verb | conciliō, conciliāre, conciliāvī, conciliātum | to win over, bring together
+occulto | verb | occultō, occultāre, occultāvī, occultātum | to hide, conceal
+dissimilis | adj | dissimilis, -e | unlike, different
+dens | noun | dēns, dentis m. | tooth
+aether | noun | aethēr, aetheris m. | upper air, heaven
+incendo | verb | incendō, incendere, incendī, incēnsum | to set on fire, inflame
+uarietas | noun | varietās, -ātis f. | variety, difference
+intendo | verb | intendō, intendere, intendī, intentum | to stretch, aim, direct
+rusticus | adj | rūsticus, -a, -um | of the country, rustic, simple
+ater | adj | āter, ātra, ātrum | black (dull), dark, gloomy
+uelo | verb | vēlō, vēlāre, vēlāvī, vēlātum | to cover, veil
+coniectura | noun | coniectūra, -ae f. | guess, inference
+exsilium | noun | exsilium, -ī n. | exile
+nonus | num | nōnus, -a, -um | ninth
+contentus | adj | contentus, -a, -um | satisfied (+ abl.)
+uallum | noun | vallum, -ī n. | rampart, palisaded wall
+momentum | noun | mōmentum, -ī n. | movement, influence; moment
+tardus | adjective | tardus, -a, -um | slow, late
+inuentum | noun | inventum, -ī n. | invention, discovery
+omen | noun | ōmen, -inis n. | omen, sign
+incedo | verb | incēdō, incēdere, incessī, incessum | to walk, march, advance
+molestia | noun | molestia, -ae f. | annoyance, trouble
+exercitatio | noun | exercitātiō, -ōnis f. | practice, training, exercise
+tellus | noun | tellūs, tellūris f. | the earth, ground
+simulo | verb | simulō, simulāre, simulāvī, simulātum | to pretend, imitate
+uigilia | noun | vigilia, -ae f. | wakefulness; night watch, guard
+arceo | verb | arceō, arcēre, arcuī | to keep off, keep away
+quilibet | pron | quīlibet, quaelibet, quodlibet | anyone at all, any you please
+temeritas | noun | temeritās, -ātis f. | rashness, thoughtlessness
+acriter | adv | ācriter | sharply, fiercely, keenly
+remotus | adj | remōtus, -a, -um | distant, removed
+origo | noun | orīgō, -inis f. | origin, source, birth
+ensis | noun | ēnsis, -is m. | sword (poetic)
+popularis | adj | populāris, -e | of the people, popular
+ramus | noun | rāmus, -ī m. | branch
+dimico | verb | dīmicō, dīmicāre, dīmicāvī, dīmicātum | to fight (it out)
+carcer | noun | carcer, carceris m. | prison
+gallicus | adj | Gallicus, -a, -um | Gallic, of Gaul
+coeo | verb | coeō, coīre, coiī, coitum | to come together, unite
+saeculum | noun | saeculum, -ī n. | age, generation, century
+arcus | noun | arcus, -ūs m. | bow; arch, rainbow
+libet | verb | libet, libēre, libuit | it pleases (+ dat. + infin.)
+cesso | verb | cessō, cessāre, cessāvī, cessātum | to be idle, stop, hold back
+defectio | noun | dēfectiō, -ōnis f. | desertion, revolt; failure
+historia | noun | historia, -ae f. | history, story, inquiry
+maestus | adjective | maestus, -a, -um | sorrowful, mournful
+formosus | adj | fōrmōsus, -a, -um | beautiful, shapely
+peregrinus | adj | peregrīnus, -a, -um | foreign; (as a noun) foreigner
+aegritudo | noun | aegritūdō, -inis f. | grief, distress; sickness
+impedimentum | noun | impedīmentum, -ī n. | hindrance; (pl.) baggage
+nusquam | adv | nusquam | nowhere
+munio | verb | mūniō, mūnīre, mūnīvī, mūnītum | to fortify, protect; to build (a road)
+continuus | adj | continuus, -a, -um | continuous, in a row
+angustia | noun | angustiae, -ārum f. pl. | narrow place, tight spot, shortage
+pronuntio | verb | prōnūntiō, prōnūntiāre, prōnūntiāvī, prōnūntiātum | to announce publicly; to recite
+depono | verb | dēpōnō, dēpōnere, dēposuī, dēpositum | to put down, lay aside
+amans | noun | amāns, amantis m./f. | lover
+abstineo | verb | abstineō, abstinēre, abstinuī, abstentum | to hold back, abstain (from)
+agrestis | adj | agrestis, -e | rural; rough, uncultivated
+quingenti | num | quīngentī, -ae, -a | five hundred
+quod | conjunction | quod | because; the fact that
+profiteor | verb | profiteor, profitērī, professus sum | to declare publicly, claim as one's field
+secretum | noun | sēcrētum, -ī n. | secret; solitude
+amplector | verb | amplector, amplectī, amplexus sum | to put one's arms around, cling to
+incito | verb | incitō, incitāre, incitāvī, incitātum | to spur on, urge on
+aperte | adv | apertē | openly
+fremo | verb | fremō, fremere, fremuī, fremitum | to roar, growl, mutter
+philosophus | noun | philosophus, -ī m. | philosopher
+floreo | verb | flōreō, flōrēre, flōruī | to bloom, flourish
+expeto | verb | expetō, expetere, expetīvī, expetītum | to desire, seek after
+inermis | adj | inermis, -e | unarmed
+pestis | noun | pestis, -is f. | plague; ruin, curse
+nouem | num | novem (indecl.) | nine
+penates | noun | Penātēs, -ium m. pl. | household gods; home
+aedilis | noun | aedīlis, -is m. | aedile (official for buildings and games)
+desiderium | noun | dēsīderium, -ī n. | longing, desire for something missed
+augur | noun | augur, auguris m./f. | augur (priest who reads the birds)
+flos | noun | flōs, flōris m. | flower
+pulso | verb | pulsō, pulsāre, pulsāvī, pulsātum | to beat, knock at
+uetustas | noun | vetustās, -ātis f. | old age (of things), long duration
+neco | verb | necō, necāre, necāvī, necātum | to kill, put to death
+ueho | verb | vehō, vehere, vēxī, vectum | to carry; (passive) to ride, sail
+coniuratio | noun | coniūrātiō, -ōnis f. | conspiracy, plot
+nauigo | verb | nāvigō, nāvigāre, nāvigāvī, nāvigātum | to sail
+umor | noun | ūmor, -ōris m. | moisture, liquid
+exitium | noun | exitium, -ī n. | destruction, ruin
+pauper | adjective | pauper, -eris | poor (not rich)
+sextus | num | sextus, -a, -um | sixth
+imus | adj | īmus, -a, -um | lowest, the bottom of
+municipium | noun | mūnicipium, -ī n. | self-governing town
+harena | noun | harēna, -ae f. | sand; arena
+hostilis | adj | hostīlis, -e | of the enemy, hostile
+rumpo | verb | rumpō, rumpere, rūpī, ruptum | to break, burst
+nympha | noun | nympha, -ae f. | nymph; young woman
+toga | noun | toga, -ae f. | toga
+tribunicius | adj | tribūnicius, -a, -um | of a tribune
+intentus | adj | intentus, -a, -um | attentive, intent on
+uectigal | noun | vectīgal, vectīgālis n. | tax, state income
+prospicio | verb | prōspiciō, prōspicere, prōspexī, prōspectum | to look out, look ahead, provide for
+gigno | verb | gignō, gignere, genuī, genitum | to beget, produce
+expers | adj | expers, -rtis | having no share in, without (+ gen.)
+sollicito | verb | sollicitō, sollicitāre, sollicitāvī, sollicitātum | to disturb, stir up, tempt
+complures | det | complūrēs, complūra | several, quite a few
+solitudo | noun | sōlitūdō, -inis f. | loneliness; wilderness
+triumpho | verb | triumphō, triumphāre, triumphāvī, triumphātum | to celebrate a triumph, exult
+prodigium | noun | prōdigium, -ī n. | omen, unnatural event; monster
+fidus | adj | fīdus, -a, -um | loyal, trustworthy
+affectus | noun | affectus, -ūs m. | state of mind, emotion
+praetermitto | verb | praetermittō, praetermittere, praetermīsī, praetermissum | to let pass, leave out
+kalendae | noun | Kalendae, -ārum f. pl. | the Kalends, first day of the month
+priscus | adj | prīscus, -a, -um | of long ago, old-fashioned
+ambio | verb | ambiō, ambīre, ambīvī, ambītum | to go around; to ask for votes
+moles | noun | mōlēs, -is f. | huge mass, bulk; massive structure
+retro | adv | retrō | backward, behind
+rogatio | noun | rogātiō, -ōnis f. | proposed law, bill
+demo | verb | dēmō, dēmere, dēmpsī, dēmptum | to take away, take off
+rus | noun | rūs, rūris n. | the country, farm
+accendo | verb | accendō, accendere, accendī, accēnsum | to light, set fire to; to excite
+propior | adj | propior, propius | nearer
+attineo | verb | attineō, attinēre, attinuī, attentum | to concern, relate to (ad + acc.)
+paulatim | adv | paulātim | gradually, little by little
+fauces | noun | faucēs, -ium f. pl. | throat; narrow pass
+coeptum | noun | coeptum, -ī n. | undertaking, project
+hospitium | noun | hospitium, -ī n. | hospitality, guest friendship; lodging
+obses | noun | obses, obsidis m./f. | hostage
+trecenti | num | trecentī, -ae, -a | three hundred
+lepidus | adj | lepidus, -a, -um | charming, witty
+totidem | adj | totidem (indecl.) | just as many
+miseria | noun | miseria, -ae f. | misery, distress
+uenus | noun | Venus, Veneris f. | Venus; (as a noun) love, charm
+leo | noun | leō, -ōnis m. | lion
+grex | noun | grex, gregis m. | flock, herd; crowd
+uado | verb | vādō, vādere | to go, rush
+discordia | noun | discordia, -ae f. | disagreement, strife
+figo | verb | fīgō, fīgere, fīxī, fīxum | to fix, fasten; to pierce
+nouissimus | adj | novissimus, -a, -um | latest, last, rear
+orbus | adj | orbus, -a, -um | orphaned, bereaved, deprived of
+dirus | adj | dīrus, -a, -um | dreadful, ominous
+perturbatio | noun | perturbātiō, -ōnis f. | disturbance, confusion; strong emotion
+cognomen | noun | cognōmen, -inis n. | family name (third name), surname
+praeficio | verb | praeficiō, praeficere, praefēcī, praefectum | to put in command of (+ acc. and dat.)
+fanum | noun | fānum, -ī n. | shrine, sanctuary
+munitio | noun | mūnītiō, -ōnis f. | fortification, building of defenses
+emitto | verb | ēmittō, ēmittere, ēmīsī, ēmissum | to send out, let loose
+uersus | noun | versus, -ūs m. | line of verse; row
+trepidus | adj | trepidus, -a, -um | trembling, alarmed, agitated
+supplicatio | noun | supplicātiō, -ōnis f. | public thanksgiving or prayer
+humilis | adj | humilis, -e | low, humble
+palus | noun | palūs, palūdis f. | swamp, marsh
+dedecus | noun | dēdecus, dēdecoris n. | shame, dishonor, shameful act
+liberalitas | noun | līberālitās, -ātis f. | generosity
+accusatio | noun | accūsātiō, -ōnis f. | accusation, prosecution
+proinde | adv | proinde | so then, accordingly
+hortus | noun | hortus, -ī m. | garden
+liberalis | adj | līberālis, -e | generous; worthy of a free man
+solum | adverb | sōlum | only, merely
+patria | noun | patria, -ae f. | native country, homeland
+festus | adj | fēstus, -a, -um | festive, of a holiday
+genu | noun | genū, -ūs n. | knee
+erumpo | verb | ērumpō, ērumpere, ērūpī, ēruptum | to break out, burst out
+sepulcrum | noun | sepulcrum, -ī n. | tomb, grave
+quodsi | conj | quodsī | but if, and if
+nix | noun | nix, nivis f. | snow
+innumerabilis | adj | innumerābilis, -e | countless
+repentinus | adj | repentīnus, -a, -um | unexpected, sudden
+existimatio | noun | exīstimātiō, -ōnis f. | reputation, good name; judgment
+somnium | noun | somnium, -ī n. | dream
+carpo | verb | carpō, carpere, carpsī, carptum | to pick, pluck; to enjoy
+crinis | noun | crīnis, -is m. | hair, lock of hair
+letum | noun | lētum, -ī n. | death, ruin (poetic)
+uiscus | noun | vīscera, -um n. pl. | internal organs, flesh
+insequor | verb | īnsequor, īnsequī, īnsecūtus sum | to pursue, come after
+superbia | noun | superbia, -ae f. | pride, arrogance
+sagitta | noun | sagitta, -ae f. | arrow
+constantia | noun | cōnstantia, -ae f. | firmness, consistency
+blandus | adj | blandus, -a, -um | flattering, charming
+puppis | noun | puppis, -is f. | stern (back of a ship); ship
+rostrum | noun | rōstrum, -ī n. | beak; ship's prow; (pl.) speaker's platform
+concipio | verb | concipiō, concipere, concēpī, conceptum | to take in, conceive, imagine
+comitia | noun | comitia, -ōrum n. pl. | elections, voting assembly
+modo | adverb | modo | just now, only
+inimicitia | noun | inimīcitia, -ae f. | hostility, personal feud
+heu | intj | heu | alas! oh! (pain or grief)
+inutilis | adj | inūtilis, -e | useless
+nescius | adj | nescius, -a, -um | not knowing, unaware
+equester | adj | equester, equestris, equestre | of the cavalry, of the knights
+sine | preposition | sine | without (+ abl.)
+admoueo | verb | admoveō, admovēre, admōvī, admōtum | to move near, bring up to
+disertus | adj | disertus, -a, -um | eloquent, good at speaking
+uastus | adj | vāstus, -a, -um | huge, desolate, waste
+socer | noun | socer, socerī m. | father-in-law
+ambitio | noun | ambitiō, -ōnis f. | canvassing for votes; ambition
+confugio | verb | cōnfugiō, cōnfugere, cōnfūgī | to flee for safety, take refuge
+gelidus | adj | gelidus, -a, -um | icy, ice-cold
+exprimo | verb | exprimō, exprimere, expressī, expressum | to squeeze out; to express, portray
+compleo | verb | compleō, complēre, complēvī, complētum | to fill up; to complete
+fauor | noun | favor, -ōris m. | favor, goodwill, support
+uasto | verb | vāstō, vāstāre, vāstāvī, vāstātum | to lay waste, devastate
+seueritas | noun | sevēritās, -ātis f. | strictness, seriousness
+nonne | adv | nōnne | surely? (expects "yes")
+plaga | noun | plāga, -ae f. | blow, wound
+agnosco | verb | agnōscō, agnōscere, agnōvī, agnitum | to recognize, acknowledge
+includo | verb | inclūdō, inclūdere, inclūsī, inclūsum | to shut in, enclose
+obeo | verb | obeō, obīre, obiī, obitum | to go to meet, take on; to die
+impleo | verb | impleō, implēre, implēvī, implētum | to fill
+cruor | noun | cruor, -ōris m. | blood (from a wound), gore
+perspicuus | adj | perspicuus, -a, -um | clear, transparent, evident
+cor | noun | cor, cordis n. | heart
+remedium | noun | remedium, -ī n. | remedy, cure
+expugno | verb | expugnō, expugnāre, expugnāvī, expugnātum | to take by storm, capture
+uiso | verb | vīsō, vīsere, vīsī, vīsum | to go to see, visit, view
+concido | verb | concidō, concidere, concidī | to fall down, collapse
+conscientia | noun | cōnscientia, -ae f. | awareness, conscience
+recte | adv | rēctē | rightly, correctly, well
+arduus | adj | arduus, -a, -um | steep, high; difficult
+mitis | adj | mītis, -e | mild, gentle; ripe
+sufficio | verb | sufficiō, sufficere, suffēcī, suffectum | to be enough; to supply
+traduco | verb | trādūcō, trādūcere, trādūxī, trāductum | to lead across; to spend (time)
+elephantus | noun | elephantus, -ī m. | elephant
+quiesco | verb | quiēscō, quiēscere, quiēvī, quiētum | to rest, keep quiet
+frigidus | adj | frīgidus, -a, -um | cold
+troius | adj | Trōius, -a, -um | Trojan
+subicio | verb | subiciō, subicere, subiēcī, subiectum | to place under, subject, expose to
+produco | verb | prōdūcō, prōdūcere, prōdūxī, prōductum | to lead forward; to prolong
+mano | verb | mānō, mānāre, mānāvī, mānātum | to flow, drip, spread
+fossa | noun | fossa, -ae f. | ditch, trench
+contraho | verb | contrahō, contrahere, contrāxī, contractum | to draw together; to bring about
+excutio | verb | excutiō, excutere, excussī, excussum | to shake out, knock off
+mutuus | adj | mūtuus, -a, -um | mutual; borrowed, lent
+decemuir | noun | decemvir, decemvirī m. | member of a board of ten
+sensus | noun | sēnsus, -ūs m. | feeling, sense
+iocus | noun | iocus, -ī m. | joke
+tempero | verb | temperō, temperāre, temperāvī, temperātum | to control, restrain oneself; to mix
+admitto | verb | admittō, admittere, admīsī, admissum | to let in, admit; to commit (a crime)
+anceps | adj | anceps, ancipitis | two-headed; doubtful, dangerous
+caritas | noun | cāritās, -ātis f. | high price; affection
+pernicies | noun | perniciēs, -ēī f. | ruin, destruction
+neruus | noun | nervus, -ī m. | sinew, muscle; string; strength
+magnificus | adj | magnificus, -a, -um | splendid, grand
+lupus | noun | lupus, -ī m. | wolf
+opportunus | adj | opportūnus, -a, -um | convenient, timely, suitable
+inicio | verb | iniciō, inicere, iniēcī, iniectum | to throw in, throw on; to inspire
+immanis | adj | immānis, -e | monstrous, savage, enormous
+oppono | verb | oppōnō, oppōnere, opposuī, oppositum | to put in the way, set against
+continens | adj | continēns, -ntis | continuous, adjoining; self-controlled
+luxuria | noun | lūxuria, -ae f. | luxury, extravagance
+cingo | verb | cingō, cingere, cīnxī, cīnctum | to surround, encircle
+inferior | adj | īnferior, īnferius | lower; weaker, less important
+pridie | adv | prīdiē | the day before
+laetitia | noun | laetitia, -ae f. | joy, happiness
+decipio | verb | dēcipiō, dēcipere, dēcēpī, dēceptum | to cheat, mislead
+celo | verb | cēlō, cēlāre, cēlāvī, cēlātum | to keep secret, hide
+lictor | noun | līctor, -ōris m. | lictor (official's attendant)
+percutio | verb | percutiō, percutere, percussī, percussum | to strike hard, pierce
+titulus | noun | titulus, -ī m. | inscription, title, notice
+dissimulo | verb | dissimulō, dissimulāre, dissimulāvī, dissimulātum | to hide (feelings), pretend not to
+mane | adv | māne | in the morning
+signo | verb | signō, signāre, signāvī, signātum | to mark, seal
+epulum | noun | epulae, -ārum f. pl. | feast, food and drink
+poculum | noun | pōculum, -ī n. | cup, drinking cup
+paulo | adverb | paulō, paulum | a little, slightly
+ueneo | verb | vēneō, vēnīre, vēniī | to be sold, go on sale
+altitudo | noun | altitūdō, -inis f. | height, depth
+lenis | adj | lēnis, -e | gentle, smooth, mild
+aliquantum | adverb | aliquantum | a good deal, somewhat
+sponte | adv | sponte | of one's own accord, spontaneously
+obseruo | verb | observō, observāre, observāvī, observātum | to watch, observe, respect
+spolium | noun | spolium, -ī n. | (mostly pl.) spoils, arms taken from an enemy
+scriptor | noun | scrīptor, -ōris m. | writer, author
+atrox | adj | atrōx, atrōcis | terrible, savage, fierce
+theatrum | noun | theātrum, -ī n. | theater
+nempe | adv | nempe | surely, to be sure
+albanus | adj | Albānus, -a, -um | of Alba Longa, Alban
+iners | adj | iners, inertis | lazy, inactive; unskilled
+exploro | verb | explōrō, explōrāre, explōrāvī, explōrātum | to search out, investigate, scout
+sollicitudo | noun | sollicitūdō, -inis f. | worry, anxiety
+praefero | verb | praeferō, praeferre, praetulī, praelātum | to carry in front; to prefer
+prodeo | verb | prōdeō, prōdīre, prōdiī, prōditum | to come forward, appear in public
+castus | adjective | castus, -a, -um | pure, chaste
+exspectatio | noun | exspectātiō, -ōnis f. | expectation, suspense
+intus | adv | intus | inside, within
+perduco | verb | perdūcō, perdūcere, perdūxī, perductum | to lead through, bring to
+perturbo | verb | perturbō, perturbāre, perturbāvī, perturbātum | to throw into confusion, upset
+fidelis | adjective | fidēlis, -e | faithful
+effundo | verb | effundō, effundere, effūdī, effūsum | to pour out
+pridem | adv | prīdem | long ago, for a long time now
+studiosus | adj | studiōsus, -a, -um | eager, devoted to (+ gen.)
+desisto | verb | dēsistō, dēsistere, dēstitī, dēstitum | to stop, give up (doing)
+furo | verb | furō, furere | to rage, be mad
+difficultas | noun | difficultās, -ātis f. | difficulty, trouble
+nata | noun | nāta, -ae f. | daughter (poetic)
+quaestus | noun | quaestus, -ūs m. | profit, way of making money
+uidelicet | adv | vidēlicet | clearly, of course (often ironic)
+palma | noun | palma, -ae f. | palm (of the hand); palm tree; prize
+imitor | verb | imitor, imitārī, imitātus sum | to imitate, copy
+minister | noun | minister, ministrī m. | servant, helper
+plebeius | adj | plēbēius, -a, -um | plebeian, of the common people
+cruentus | adj | cruentus, -a, -um | bloody, bloodstained
+noctu | adv | noctū | at night
+statua | noun | statua, -ae f. | statue
+scutum | noun | scūtum, -ī n. | shield (large, oblong)
+seuerus | adj | sevērus, -a, -um | strict, stern, serious
+abduco | verb | abdūcō, abdūcere, abdūxī, abductum | to lead away, carry off
+locuples | adj | locuplēs, locuplētis | wealthy, rich in land
+adipiscor | verb | adipīscor, adipīscī, adeptus sum | to get, obtain, achieve
+tribunatus | noun | tribūnātus, -ūs m. | office of tribune
+inuisus | adj | invīsus, -a, -um | hated, hateful
+cauus | adj | cavus, -a, -um | hollow
+quisnam | pron | quisnam, quidnam | who on earth? what on earth?
+commendatio | noun | commendātiō, -ōnis f. | recommendation
+pristinus | adj | prīstinus, -a, -um | former, old, original
+ambiguus | adj | ambiguus, -a, -um | doubtful, wavering, two-sided
+incurro | verb | incurrō, incurrere, incurrī, incursum | to run into, attack
+solacium | noun | sōlācium, -ī n. | comfort, consolation
+astrum | noun | astrum, -ī n. | star, heavenly body
+sordidus | adj | sordidus, -a, -um | dirty, shabby; mean
+mirabilis | adj | mīrābilis, -e | wonderful, extraordinary
+uerro | verb | verrō, verrere, verrī, versum | to sweep
+pendeo | verb | pendeō, pendēre, pependī | to hang; to depend on
+patientia | noun | patientia, -ae f. | patience, endurance
+erigo | verb | ērigō, ērigere, ērēxī, ērēctum | to raise, set up, encourage
+focus | noun | focus, -ī m. | hearth, fireplace; home
+obruo | verb | obruō, obruere, obruī, obrutum | to cover over, bury, crush
+neuter | adj | neuter, neutra, neutrum | neither (of two)
+percipio | verb | percipiō, percipere, percēpī, perceptum | to take in, perceive, learn
+luna | noun | lūna, -ae f. | moon
+capto | verb | captō, captāre, captāvī, captātum | to grab at, try to win
+repello | verb | repellō, repellere, reppulī, repulsum | to drive back, reject
+trans | prep | trāns | across, on the other side of (+ acc.)
+admiratio | noun | admīrātiō, -ōnis f. | admiration, wonder
+densus | adj | dēnsus, -a, -um | thick, close-packed
+tametsi | conj | tametsī | although, and yet (tametsī)
+cena | noun | cēna, -ae f. | dinner
+nonnullus | adj | nōnnūllus, -a, -um | some, several
+praeteritus | adj | praeteritus, -a, -um | past, gone by
+dominor | verb | dominor, dominārī, dominātus sum | to be master, rule over
+remoueo | verb | removeō, removēre, remōvī, remōtum | to move back, remove
+defensor | noun | dēfēnsor, -ōris m. | defender
+eximius | adj | eximius, -a, -um | exceptional, choice
+radix | noun | rādīx, rādīcis f. | root
+excido | verb | excidō, excidere, excidī | to fall out, slip from; to be forgotten
+stoicus | adj | Stōicus, -a, -um | Stoic
+intercedo | verb | intercēdō, intercēdere, intercessī, intercessum | to come between; to veto
+citra | prep | citrā | on this side of (+ acc.)
+inopia | noun | inopia, -ae f. | lack, shortage; poverty
+infra | prep | īnfrā | below, beneath (+ acc.)
+praedo | noun | praedō, -ōnis m. | pirate, robber
+uexo | verb | vexō, vexāre, vexāvī, vexātum | to harass, trouble
+diuitiae | noun | dīvitiae, -ārum f. pl. | riches, wealth
+liquidus | adj | liquidus, -a, -um | flowing, clear, liquid
+praeditus | adj | praeditus, -a, -um | endowed with, having (+ abl.)
+adulter | noun | adulter, adulterī m. | adulterer
+consuesco | verb | cōnsuēscō, cōnsuēscere, cōnsuēvī, cōnsuētum | to get used to; (perfect) to be used to
+pertimesco | verb | pertimēscō, pertimēscere, pertimuī | to become very afraid of
+nex | noun | nex, necis f. | violent death, killing
+imperitus | adj | imperītus, -a, -um | inexperienced, ignorant of (+ gen.)
+dolus | noun | dolus, -ī m. | trick, deceit
+inuito | verb | invītō, invītāre, invītāvī, invītātum | to invite
+aduersor | verb | adversor, adversārī, adversātus sum | to oppose, resist (+ dat.)
+cotidianus | adj | cotīdiānus, -a, -um | daily, everyday
+nupta | noun | nūpta, -ae f. | bride, married woman
+hostia | noun | hostia, -ae f. | sacrificial animal, victim
+turpitudo | noun | turpitūdō, -inis f. | ugliness; disgrace, baseness
+benignus | adj | benignus, -a, -um | kind, generous
+impune | adv | impūnē | without punishment, safely
+testor | verb | testor, testārī, testātus sum | to call to witness, testify
+gladiator | noun | gladiātor, -ōris m. | gladiator
+amplius | adv | amplius | more, further, longer
+auersus | adj | āversus, -a, -um | turned away; hostile
+eicio | verb | ēiciō, ēicere, ēiēcī, ēiectum | to throw out, expel
+patricius | adj | patricius, -a, -um | patrician, of the old nobility
+uincio | verb | vinciō, vincīre, vīnxī, vīnctum | to tie up, bind, chain
+pendo | verb | pendō, pendere, pependī, pēnsum | to weigh; to pay
+canis | noun | canis, -is m./f. | dog
+rupes | noun | rūpēs, -is f. | cliff, crag
+custodio | verb | custōdiō, custōdīre, custōdīvī, custōdītum | to guard, watch over
+seruitium | noun | servitium, -ī n. | slavery; the slaves (as a group)
+diuinatio | noun | dīvīnātiō, -ōnis f. | foretelling the future, divination
+ubique | adv | ubīque | everywhere, anywhere
+nudo | verb | nūdō, nūdāre, nūdāvī, nūdātum | to strip, lay bare
+excello | verb | excellō, excellere | to be outstanding, surpass
+deleo | verb | dēleō, dēlēre, dēlēvī, dēlētum | to destroy, wipe out
+usquam | adv | usquam | anywhere (after a negative)
+stuprum | noun | stuprum, -ī n. | sexual disgrace, rape
+praeterquam | adv | praeterquam | except, besides, beyond
+diuturnus | adj | diūturnus, -a, -um | long-lasting
+bestia | noun | bēstia, -ae f. | beast, wild animal
+remaneo | verb | remaneō, remanēre, remānsī, remānsum | to stay behind, remain
+cinis | noun | cinis, cineris m. | ash, ashes
+uoluntarius | adj | voluntārius, -a, -um | voluntary, of one's own will
+senex | noun | senex, senis m. | old man; (as an adjective) old
+siccus | adj | siccus, -a, -um | dry; thirsty; sober
+haurio | verb | hauriō, haurīre, hausī, haustum | to draw (water), drain, drink up
+iracundia | noun | īrācundia, -ae f. | hot temper, rage
+tabella | noun | tabella, -ae f. | small tablet, letter; voting ballot
+muliebris | adj | muliebris, -e | of a woman, feminine
+maturus | adj | mātūrus, -a, -um | ripe, mature; early
+colloquium | noun | colloquium, -ī n. | talk, conference
+syrius | adj | Syrius, -a, -um | Syrian
+expleo | verb | expleō, explēre, explēvī, explētum | to fill up, satisfy
+tiro | noun | tīrō, -ōnis m. | new recruit, beginner
+ueteranus | adj | veterānus, -a, -um | veteran, long experienced
+pignus | noun | pignus, pignoris n. | pledge, security; proof
+gener | noun | gener, generī m. | son-in-law
+uilis | adj | vīlis, -e | cheap, worthless
+thalamus | noun | thalamus, -ī m. | bedroom, marriage bed (poetic)
+munimentum | noun | mūnīmentum, -ī n. | defense, fortification
+saeuio | verb | saeviō, saevīre, saeviī, saevītum | to rage, be savage
+fundus | noun | fundus, -ī m. | farm, estate
+proles | noun | prōlēs, -is f. | offspring, children, descendant
+uerecundia | noun | verēcundia, -ae f. | modesty, respect, shyness
+formido | noun | formīdō, -inis f. | terror, dread
+refugio | verb | refugiō, refugere, refūgī | to flee back, shrink from
+honestas | noun | honestās, -ātis f. | honor, respectability
+permaneo | verb | permaneō, permanēre, permānsī, permānsum | to last, continue, stay on
+lacertus | noun | lacertus, -ī m. | upper arm
+nanciscor | verb | nancīscor, nancīscī, nactus sum | to get, come upon by chance
+unicus | adj | ūnicus, -a, -um | only, sole; unique
+profugio | verb | profugiō, profugere, profūgī | to run away, escape
+bello | verb | bellō, bellāre, bellāvī, bellātum | to wage war, fight
+quiris | noun | Quirītēs, -ium m. pl. | citizens of Rome (as addressed)
+triduum | noun | trīduum, -ī n. | three days
+quadraginta | num | quadrāgintā (indecl.) | forty
+aura | noun | aura, -ae f. | breeze, air
+piscis | noun | piscis, -is m. | fish
+querela | noun | querēla, -ae f. | complaint
+inuictus | adj | invictus, -a, -um | unconquered, unbeatable
+reliquiae | noun | reliquiae, -ārum f. pl. | what is left, remains, remnants
+duro | verb | dūrō, dūrāre, dūrāvī, dūrātum | to harden; to last, hold out
+amplus | adjective | amplus, -a, -um | large, spacious, splendid
+lacedaemonius | adj | Lacedaemonius, -a, -um | Spartan
+exinde | adv | exinde | from there; after that
+nauta | noun | nauta, -ae m. | sailor
+confestim | adv | cōnfestim | without delay, at once
+euentus | noun | ēventus, -ūs m. | outcome, result
+segnis | adj | sēgnis, -e | slow, sluggish, lazy
+coniunctio | noun | coniūnctiō, -ōnis f. | union, connection, friendship
+familiaritas | noun | familiāritās, -ātis f. | close friendship, intimacy
+uolucer | adjective | volucer, volucris, volucre | winged, flying
+serius | adj | sērius, -a, -um | serious (of things)
+nemus | noun | nemus, nemoris n. | grove, woodland
+lacesso | verb | lacessō, lacessere, lacessīvī, lacessītum | to provoke, challenge
+uirga | noun | virga, -ae f. | twig, rod
+uiridis | adj | viridis, -e | green; fresh, young
+immineo | verb | immineō, imminēre | to hang over, threaten (+ dat.)
+calor | noun | calor, -ōris m. | warmth, heat
+plerumque | adverb | plērumque | mostly, usually
+duodecim | num | duodecim (indecl.) | twelve
+puluis | noun | pulvis, pulveris m. | dust
+leuitas | noun | levitās, -ātis f. | lightness; fickleness
+ulterior | adj | ulterior, ulterius | farther, on the far side
+monstro | verb | mōnstrō, mōnstrāre, mōnstrāvī, mōnstrātum | to show, point out
+clementia | noun | clēmentia, -ae f. | mercy, mildness
+paupertas | noun | paupertās, -ātis f. | poverty
+iniustus | adj | iniūstus, -a, -um | unjust
+callidus | adj | callidus, -a, -um | clever, cunning
+administro | verb | administrō, administrāre, administrāvī, administrātum | to manage, carry out
+minimus | adj | minimus, -a, -um | smallest, least
+sublimis | adj | sublīmis, -e | high up, lofty, raised
+praetura | noun | praetūra, -ae f. | praetorship
+rescribo | verb | rescrībō, rescrībere, rescrīpsī, rescrīptum | to write back
+amens | adj | āmēns, -ntis | out of one's mind, frantic
+priuatim | adv | prīvātim | privately, as a private person
+octo | num | octō (indecl.) | eight
+haruspex | noun | haruspex, haruspicis m. | soothsayer (who reads entrails)
+demitto | verb | dēmittō, dēmittere, dēmīsī, dēmissum | to let down, lower, send down
+mars | noun | Mārs, Mārtis m. | Mars; (as a noun) war, battle
+solitus | adj | solitus, -a, -um | usual, customary
+fido | verb | fīdō, fīdere, fīsus sum | to trust, rely on (+ dat. or abl.)
+fluuius | noun | fluvius, -ī m. | river, running water
+splendor | noun | splendor, -ōris m. | brightness, splendor
+exsul | noun | exsul, exsulis m./f. | exile (a person)
+persa | noun | Persa, -ae m. | a Persian
+odor | noun | odor, -ōris m. | smell, scent
+matrona | noun | mātrōna, -ae f. | married woman, lady
+pastor | noun | pāstor, -ōris m. | shepherd
+argentum | noun | argentum, -ī n. | silver; money
+horridus | adj | horridus, -a, -um | rough, bristling, wild
+oppugnatio | noun | oppugnātiō, -ōnis f. | assault, siege
+definio | verb | dēfīniō, dēfīnīre, dēfīnīvī, dēfīnītum | to mark limits; to define, fix
+solidus | adj | solidus, -a, -um | solid, firm, whole
+trepido | verb | trepidō, trepidāre, trepidāvī, trepidātum | to panic, hurry in alarm
+horreo | verb | horreō, horrēre, horruī | to bristle; to shudder at
+forensis | adj | forēnsis, -e | of the forum, of the courts
+praedium | noun | praedium, -ī n. | farm, estate (land)
+recordor | verb | recordor, recordārī, recordātus sum | to call to mind, remember
+cliens | noun | cliēns, -ntis m. | client, dependent
+renouo | verb | renovō, renovāre, renovāvī, renovātum | to renew, repeat, refresh
+pauidus | adj | pavidus, -a, -um | frightened, trembling
+stultitia | noun | stultitia, -ae f. | foolishness, stupidity
+misereor | verb | misereor, miserērī, miseritus sum | to pity, feel sorry for (+ gen.)
+dicio | noun | diciō, -ōnis f. | power over someone, rule
+modestia | noun | modestia, -ae f. | moderation, restraint
+uicus | noun | vīcus, -ī m. | village; street, district
+plane | adv | plānē | clearly, plainly
+rapidus | adj | rapidus, -a, -um | rushing, swift
+insanus | adj | īnsānus, -a, -um | mad, insane
+arcesso | verb | arcessō, arcessere, arcessīvī, arcessītum | to send for, summon
+salto | verb | saltō, saltāre, saltāvī, saltātum | to dance
+nubo | verb | nūbō, nūbere, nūpsī, nūptum | to marry (of a woman; + dat.)
+permultus | adj | permultus, -a, -um | very many, very much
+tero | verb | terō, terere, trīvī, trītum | to rub, wear out; to spend (time)
+redimo | verb | redimō, redimere, redēmī, redēmptum | to buy back, ransom
+exsto | verb | exstō, exstāre | to stand out, exist, be on record
+supremus | adj | suprēmus, -a, -um | highest; last, final
+destino | verb | dēstinō, dēstināre, dēstināvī, dēstinātum | to fasten; to intend, mark out for
+immensus | adj | immēnsus, -a, -um | immense, boundless
+fortuitus | adj | fortuītus, -a, -um | accidental, happening by chance
+osculum | noun | ōsculum, -ī n. | kiss
+sterno | verb | sternō, sternere, strāvī, strātum | to spread out; to knock flat
+annuus | adj | annuus, -a, -um | yearly, lasting a year
+periculosus | adj | perīculōsus, -a, -um | dangerous
+excludo | verb | exclūdō, exclūdere, exclūsī, exclūsum | to shut out
+abicio | verb | abiciō, abicere, abiēcī, abiectum | to throw away, throw down
+oriens | noun | oriēns, -ntis m. | the east; sunrise
+ostento | verb | ostentō, ostentāre, ostentāvī, ostentātum | to show off, display
+perago | verb | peragō, peragere, perēgī, perāctum | to finish, carry out; to go through
+potentia | noun | potentia, -ae f. | power (personal), influence
+comperio | verb | comperiō, comperīre, comperī, compertum | to find out for certain
+parricidium | noun | parricīdium, -ī n. | murder of a parent or relative; treason
+aper | noun | aper, aprī m. | wild boar
+sisto | verb | sistō, sistere, stitī, statum | to make stand, set up; to stop
+ingenuus | adj | ingenuus, -a, -um | freeborn; noble, frank
+turma | noun | turma, -ae f. | squadron of cavalry
+reficio | verb | reficiō, reficere, refēcī, refectum | to repair, restore, refresh
+moderatio | noun | moderātiō, -ōnis f. | moderation, control
+merus | adj | merus, -a, -um | pure, unmixed; mere
+perscribo | verb | perscrībō, perscrībere, perscrīpsī, perscrīptum | to write out in full, record
+designo | verb | dēsignō, dēsignāre, dēsignāvī, dēsignātum | to mark out, indicate, appoint
+redigo | verb | redigō, redigere, redēgī, redāctum | to drive back; to reduce to
+peritus | adj | perītus, -a, -um | experienced, skilled in (+ gen.)
+infamis | adj | īnfāmis, -e | notorious, of bad reputation
+adulescens | noun | adulēscēns, -ntis m./f. | young man, young woman
+animans | noun | animāns, -ntis m./f. | living being
+interpretor | verb | interpretor, interpretārī, interpretātus sum | to explain, interpret
+denuntio | verb | dēnūntiō, dēnūntiāre, dēnūntiāvī, dēnūntiātum | to give notice, threaten
+eiusmodi | adj | eiusmodī (indecl.) | of that kind
+mentior | verb | mentior, mentīrī, mentītus sum | to lie, tell lies
+ulciscor | verb | ulcīscor, ulcīscī, ultus sum | to avenge, take revenge on
+uagor | verb | vagor, vagārī, vagātus sum | to wander, roam
+sollemnis | adj | sollemnis, -e | solemn, ceremonial, customary
+infimus | adj | īnfimus, -a, -um | lowest, humblest
+hispanus | adj | Hispānus, -a, -um | Spanish
+renuntio | verb | renūntiō, renūntiāre, renūntiāvī, renūntiātum | to report back; to give up, renounce
+paries | noun | pariēs, parietis m. | wall (of a house)
+uirilis | adj | virīlis, -e | manly, of a man
+uoueo | verb | voveō, vovēre, vōvī, vōtum | to vow, promise to a god
+strepo | verb | strepō, strepere, strepuī, strepitum | to make a noise, clatter
+germanicus | adj | Germānicus, -a, -um | Germanic, German
+interpres | noun | interpres, interpretis m./f. | interpreter, go-between
+deterreo | verb | dēterreō, dēterrēre, dēterruī, dēterritum | to frighten off, discourage
+celeriter | adverb | celeriter | quickly
+increpo | verb | increpō, increpāre, increpuī, increpitum | to clatter; to scold, rebuke
+largitio | noun | largītiō, -ōnis f. | handing out gifts, bribery
+nouerca | noun | noverca, -ae f. | stepmother
+uas | noun | vās, vāsis n. | container, dish, vessel
+saucius | adj | saucius, -a, -um | wounded
+aruum | noun | arvum, -ī n. | plowed field
+purpureus | adj | purpureus, -a, -um | purple, crimson
+glorior | verb | glōrior, glōriārī, glōriātus sum | to boast, take pride in
+prauus | adj | prāvus, -a, -um | crooked; wrong, corrupt
+ridiculus | adj | rīdiculus, -a, -um | funny, laughable
+appeto | verb | appetō, appetere, appetīvī, appetītum | to reach for, strive after; to attack
+consultum | noun | cōnsultum, -ī n. | decree (of the senate), resolution
+reicio | verb | reiciō, reicere, reiēcī, reiectum | to throw back, reject
+uer | noun | vēr, vēris n. | spring (season)
+inclino | verb | inclīnō, inclīnāre, inclīnāvī, inclīnātum | to bend, lean; to give way
+circumuenio | verb | circumveniō, circumvenīre, circumvēnī, circumventum | to surround, trap; to cheat
+depello | verb | dēpellō, dēpellere, dēpulī, dēpulsum | to drive away, dislodge
+nonnumquam | adv | nōnnumquam | sometimes, several times
+alte | adv | altē | high up; deeply
+fatigo | verb | fatīgō, fatīgāre, fatīgāvī, fatīgātum | to tire out, wear out
+inueho | verb | invehō, invehere, invēxī, invectum | to carry in; (passive) to ride in, attack
+tutela | noun | tūtēla, -ae f. | protection, guardianship
+nequaquam | adv | nēquāquam | by no means
+decimus | num | decimus, -a, -um | tenth
+indutiae | noun | indūtiae, -ārum f. pl. | truce
+lucrum | noun | lucrum, -ī n. | profit, gain
+decurro | verb | dēcurrō, dēcurrere, dēcurrī, dēcursum | to run down, hurry down
+ceno | verb | cēnō, cēnāre, cēnāvī, cēnātum | to dine, eat dinner
+lenio | verb | lēniō, lēnīre, lēnīvī, lēnītum | to soothe, soften
+crus | noun | crūs, crūris n. | leg (lower leg)
+coetus | noun | coetus, -ūs m. | gathering, crowd, meeting
+coerceo | verb | coërceō, coërcēre, coërcuī, coërcitum | to restrain, confine, punish
+anguis | noun | anguis, -is m./f. | snake (poetic)
+proditio | noun | prōditiō, -ōnis f. | betrayal, treason
+tremo | verb | tremō, tremere, tremuī | to tremble, shake
+probabilis | adj | probābilis, -e | likely, plausible; acceptable
+commissum | noun | commissum, -ī n. | offense; something entrusted
+peccatum | noun | peccātum, -ī n. | mistake, offense
+fallax | adj | fallāx, fallācis | deceitful, treacherous
+impudens | adj | impudēns, -ntis | shameless
+reditus | noun | reditus, -ūs m. | return, way back; income
+monstrum | noun | mōnstrum, -ī n. | evil omen; monster
+dissoluo | verb | dissolvō, dissolvere, dissolvī, dissolūtum | to take apart, dissolve, pay off
+fortitudo | noun | fortitūdō, -inis f. | bravery, endurance
+ianua | noun | iānua, -ae f. | door
+nobiscum | adv | nōbīscum | with us
+sileo | verb | sileō, silēre, siluī | to be silent, be still
+rogus | noun | rogus, -ī m. | funeral pyre
+congredior | verb | congredior, congredī, congressus sum | to meet, come together; to fight
+moderatus | adj | moderātus, -a, -um | moderate, controlled
+ascendo | verb | ascendō, ascendere, ascendī, ascēnsum | to climb, go up
+uena | noun | vēna, -ae f. | vein
+antepono | verb | antepōnō, antepōnere, anteposuī, antepositum | to prefer, put before
+probus | adj | probus, -a, -um | honest, upright, good
+seges | noun | seges, segetis f. | field of grain, crop
+euerto | verb | ēvertō, ēvertere, ēvertī, ēversum | to overturn, ruin
+pomum | noun | pōmum, -ī n. | fruit; fruit tree
+tribunal | noun | tribūnal, tribūnālis n. | platform for judges or generals
+prosequor | verb | prōsequor, prōsequī, prōsecūtus sum | to escort; to honor with
+petitio | noun | petītiō, -ōnis f. | candidacy, claim; attack
+postridie | adv | postrīdiē | on the next day
+pelagus | noun | pelagus, -ī n. | the open sea (poetic)
+assentior | verb | assentior, assentīrī, assēnsus sum | to agree with (+ dat.)
+formo | verb | fōrmō, fōrmāre, fōrmāvī, fōrmātum | to shape, mold
+constitutio | noun | cōnstitūtiō, -ōnis f. | arrangement, condition; regulation
+factio | noun | factiō, -ōnis f. | political party, faction
+agger | noun | agger, aggeris m. | mound, siege ramp
+damnum | noun | damnum, -ī n. | damage, loss
+alioqui | adv | aliōquī | otherwise, in other respects
+narratio | noun | nārrātiō, -ōnis f. | story, account, narration
+maeror | noun | maeror, -ōris m. | mourning, deep grief
+perfidia | noun | perfidia, -ae f. | treachery, broken faith
+nauigium | noun | nāvigium, -ī n. | boat, ship (small)
+occulte | adv | occultē | in secret, secretly
+fungor | verb | fungor, fungī, fūnctus sum | to perform, carry out (+ abl.)
+obsum | verb | obsum, obesse, obfuī | to be harmful to, hinder (+ dat.)
+circumdo | verb | circumdō, circumdare, circumdedī, circumdatum | to surround, put around
+sempiternus | adj | sempiternus, -a, -um | everlasting, perpetual
+primoris | adj | prīmōrēs, -um m. pl. | leading men; front ranks
+incolo | verb | incolō, incolere, incoluī | to inhabit, live in
+despicio | verb | dēspiciō, dēspicere, dēspexī, dēspectum | to look down on, despise
+septimus | num | septimus, -a, -um | seventh
+promunturium | noun | prōmunturium, -ī n. | headland, cape
+induo | verb | induō, induere, induī, indūtum | to put on (clothes)
+exta | noun | exta, -ōrum n. pl. | entrails (of a sacrifice)
+legitimus | adj | lēgitimus, -a, -um | lawful, proper
+fortiter | adv | fortiter | bravely
+dissensio | noun | dissēnsiō, -ōnis f. | disagreement, quarrel
+dubitatio | noun | dubitātiō, -ōnis f. | doubt, hesitation
+mutatio | noun | mūtātiō, -ōnis f. | change
+palam | adv | palam | openly, in public
+compello | verb | compellō, compellere, compulī, compulsum | to drive together, force
+remus | noun | rēmus, -ī m. | oar
+concordia | noun | concordia, -ae f. | harmony, agreement
+pronus | adj | prōnus, -a, -um | leaning forward; inclined to
+cubiculum | noun | cubiculum, -ī n. | bedroom
+deprecor | verb | dēprecor, dēprecārī, dēprecātus sum | to beg off, plead against
+pauci | adjective | paucī, -ae, -a | few, a few
+accio | verb | acciō, accīre, accīvī, accītum | to send for, invite
+dominatio | noun | dominātiō, -ōnis f. | rule, tyranny
+promo | verb | prōmō, prōmere, prōmpsī, prōmptum | to bring out, reveal
+tunica | noun | tunica, -ae f. | tunic
+uestio | verb | vestiō, vestīre, vestīvī, vestītum | to clothe, dress, cover
+hactenus | adv | hāctenus | so far, up to this point
+alternus | adj | alternus, -a, -um | alternate, by turns
+no | verb | nō, nāre, nāvī | to swim, float
+neglegentia | noun | neglegēntia, -ae f. | carelessness, neglect
+otiosus | adj | ōtiōsus, -a, -um | at leisure, idle, peaceful
+curulis | adj | curūlis, -e | of a high magistrate (sella curūlis)
+fascis | noun | fascēs, -ium m. pl. | rods of office (carried before a magistrate)
+gratulor | verb | grātulor, grātulārī, grātulātus sum | to congratulate (+ dat.)
+porticus | noun | porticus, -ūs f. | covered walk, colonnade
+penetro | verb | penetrō, penetrāre, penetrāvī, penetrātum | to go deep into, penetrate
+sapienter | adv | sapienter | wisely
+pondo | adv | pondō | by weight, in pounds
+serus | adj | sērus, -a, -um | late, too late
+pinguis | adj | pinguis, -e | fat; rich, fertile
+infirmus | adj | īnfirmus, -a, -um | weak, feeble
+speculum | noun | speculum, -ī n. | mirror
+ianuarius | adj | Iānuārius, -a, -um | of January
+uulnero | verb | vulnerō, vulnerāre, vulnerāvī, vulnerātum | to wound
+exorior | verb | exorior, exorīrī, exortus sum | to spring up, appear, begin
+latrocinium | noun | latrōcinium, -ī n. | robbery, banditry
+procurator | noun | prōcūrātor, -ōris m. | manager, agent
+detrimentum | noun | dētrīmentum, -ī n. | loss, damage, defeat
+simulatio | noun | simulātiō, -ōnis f. | pretense, false show
+ostium | noun | ōstium, -ī n. | door, entrance; river mouth
+umbra | noun | umbra, -ae f. | shade, shadow; ghost
+uitiosus | adj | vitiōsus, -a, -um | faulty, full of vices
+maleficium | noun | maleficium, -ī n. | crime, wrongdoing
+demissus | adj | dēmissus, -a, -um | low, downcast, humble
+iumentum | noun | iūmentum, -ī n. | pack animal, mule
+concupisco | verb | concupīscō, concupīscere, concupīvī, concupītum | to long for, covet
+dissentio | verb | dissentiō, dissentīre, dissēnsī, dissēnsum | to disagree
+uigeo | verb | vigeō, vigēre, viguī | to thrive, be vigorous
+nitidus | adj | nitidus, -a, -um | shining, sleek, elegant
+praeco | noun | praecō, -ōnis m. | herald, crier, auctioneer
+clipeus | noun | clipeus, -ī m. | round shield
+pompeianus | adj | Pompeiānus, -a, -um | of Pompey; of Pompeii
+deterior | adj | dēterior, dēterius | worse, inferior
+lar | noun | Lār, Laris m. | household god; home, hearth
+antrum | noun | antrum, -ī n. | cave (poetic)
+talentum | noun | talentum, -ī n. | talent (weight or sum of money)
+patrimonium | noun | patrimōnium, -ī n. | inheritance from a father, property
+patens | adj | patēns, patentis | open, wide, accessible
+adulterium | noun | adulterium, -ī n. | adultery
+canus | adj | cānus, -a, -um | white, gray (of hair)
+lignum | noun | lignum, -ī n. | wood, firewood
+graius | adj | Grāius, -a, -um | Greek (poetic)
+sancio | verb | sanciō, sancīre, sānxī, sānctum | to make sacred, ratify, confirm
+chorus | noun | chorus, -ī m. | chorus, band of dancers
+ango | verb | angō, angere | to choke; to distress
+uenia | noun | venia, -ae f. | pardon, forgiveness; favor
+rudis | adj | rudis, -e | rough, raw, untrained
+tribus | noun | tribus, -ūs f. | tribe (voting group of citizens)
+quatio | verb | quatiō, quatere | to shake, batter
+calidus | adj | calidus, -a, -um | warm, hot
+abhorreo | verb | abhorreō, abhorrēre, abhorruī | to shrink from, be inconsistent with
+unguis | noun | unguis, -is m. | fingernail, claw
+lustro | verb | lūstrō, lūstrāre, lūstrāvī, lūstrātum | to purify; to review; to travel over
+penitus | adv | penitus | deep inside, thoroughly
+attendo | verb | attendō, attendere, attendī, attentum | to pay attention to
+diripio | verb | dīripiō, dīripere, dīripuī, dīreptum | to tear apart; to loot
+abdo | verb | abdō, abdere, abdidī, abditum | to put away, hide
+delibero | verb | dēlīberō, dēlīberāre, dēlīberāvī, dēlīberātum | to consider carefully, weigh
+securis | noun | secūris, -is f. | ax
+praecipito | verb | praecipitō, praecipitāre, praecipitāvī, praecipitātum | to throw headlong; to rush down
+murmur | noun | murmur, murmuris n. | murmur, muttering, roar
+corripio | verb | corripiō, corripere, corripuī, correptum | to grab, snatch up; to rebuke
+laudatio | noun | laudātiō, -ōnis f. | praise, eulogy
+assiduus | adj | assiduus, -a, -um | constant, unceasing
+flamen | noun | flāmen, -inis m. | priest (of one particular god)
+uae | intj | vae | woe to! alas! (+ dat.)
+uetustus | adj | vetustus, -a, -um | old, aged, time-honored
+repudio | verb | repudiō, repudiāre, repudiāvī, repudiātum | to reject, refuse with scorn
+pactum | noun | pactum, -ī n. | agreement, pact
+erudio | verb | ērudiō, ērudīre, ērudīvī, ērudītum | to instruct, educate
+dimidius | adj | dīmidius, -a, -um | half
+radius | noun | radius, -ī m. | ray; rod, spoke
+proconsul | noun | prōcōnsul, prōcōnsulis m. | proconsul (governor of a province)
+agricola | noun | agricola, -ae m. | farmer (anyone who works the land)
+fastigium | noun | fastīgium, -ī n. | gable, top; slope; high rank
+armatura | noun | armātūra, -ae f. | armor; armed soldiers
+anxius | adj | ānxius, -a, -um | worried, uneasy
+uerber | noun | verbera, -um n. pl. | whip, lashes, beating
+nominatim | adv | nōminātim | by name
+maternus | adj | māternus, -a, -um | motherly, of one's mother
+porrigo | verb | porrigō, porrigere, porrēxī, porrēctum | to stretch out, hold out, offer
+sacrificium | noun | sacrificium, -ī n. | sacrifice
+male | adverb | male | badly
+obsecro | verb | obsecrō, obsecrāre, obsecrāvī, obsecrātum | to beg, implore
+repono | verb | repōnō, repōnere, reposuī, repositum | to put back, store away
+argumentatio | noun | argūmentātiō, -ōnis f. | presentation of proofs
+uenter | noun | venter, ventris m. | belly, stomach
+delubrum | noun | dēlūbrum, -ī n. | shrine, temple (poetic)
+illinc | adv | illinc | from there, from that side
+fatalis | adj | fātālis, -e | fated; deadly
+frumentarius | adj | frūmentārius, -a, -um | of grain, of the grain supply
+aquila | noun | aquila, -ae f. | eagle; legion's standard
+mancipium | noun | mancipium, -ī n. | ownership by purchase; slave
+niueus | adj | niveus, -a, -um | snowy, snow-white
+delectatio | noun | dēlectātiō, -ōnis f. | enjoyment, amusement
+ala | noun | āla, -ae f. | wing; squadron of allied cavalry
+eruptio | noun | ēruptiō, -ōnis f. | sally, sudden attack; outbreak
+sceleratus | adj | scelerātus, -a, -um | criminal, accursed
+bellicus | adj | bellicus, -a, -um | of war, military
+linquo | verb | linquō, linquere, līquī | to leave (poetic)
+oceanus | noun | Ōceanus, -ī m. | the ocean
+canto | verb | cantō, cantāre, cantāvī, cantātum | to sing (often), chant
+iuxta | prep | iūxtā | next to, close to (+ acc.)
+auarus | adj | avārus, -a, -um | greedy for money, miserly
+describo | verb | dēscrībō, dēscrībere, dēscrīpsī, dēscrīptum | to describe, sketch, copy out
+taedium | noun | taedium, -ī n. | weariness, disgust
+miserabilis | adj | miserābilis, -e | pitiable, sad
+despero | verb | dēspērō, dēspērāre, dēspērāvī, dēspērātum | to give up hope, despair
+imprudens | adj | imprūdēns, -ntis | not expecting, unaware; careless
+funditus | adv | funditus | completely, from the bottom
+suauitas | noun | suāvitās, -ātis f. | pleasantness, charm
+gurges | noun | gurges, gurgitis m. | whirlpool, deep water
+pudicitia | noun | pudīcitia, -ae f. | chastity, sexual modesty
+matrimonium | noun | mātrimōnium, -ī n. | marriage
+anus | noun | anus, -ūs f. | old woman
+columna | noun | columna, -ae f. | column, pillar
+adiutor | noun | adiūtor, -ōris m. | helper, assistant
+saeuitia | noun | saevitia, -ae f. | cruelty, savagery
+pirata | noun | pīrāta, -ae m. | pirate (at sea)
+festino | verb | festīnō, festīnāre, festīnāvī, festīnātum | to hurry, rush
+decido | verb | dēcidō, dēcidere, dēcidī | to fall down, drop
+offensio | noun | offēnsiō, -ōnis f. | offense, dislike; stumbling
+uoluo | verb | volvō, volvere, volvī, volūtum | to roll; to ponder
+rhetor | noun | rhētor, rhētoris m. | teacher of public speaking
+succurro | verb | succurrō, succurrere, succurrī, succursum | to run to help (+ dat.); to come to mind
+iugerum | noun | iūgerum, -ī n. | iugerum (two thirds of an acre)
+aedificium | noun | aedificium, -ī n. | building
+ritus | noun | rītus, -ūs m. | rite, custom, ceremony
+breuitas | noun | brevitās, -ātis f. | shortness, briefness
+posteaquam | adv | posteāquam | after, once (+ a clause)
+confligo | verb | cōnflīgō, cōnflīgere, cōnflīxī, cōnflīctum | to clash, fight
+troianus | adj | Troiānus, -a, -um | of Troy, Trojan
+pertinax | adj | pertināx, pertinācis | stubborn, persistent
+sacrum | noun | sacrum, -ī n. | holy thing; (pl.) religious rites
+largus | adj | largus, -a, -um | plentiful, generous
+circumeo | verb | circumeō, circumīre, circumiī, circumitum | to go around, visit in turn
+dedico | verb | dēdicō, dēdicāre, dēdicāvī, dēdicātum | to dedicate
+perinde | adv | perinde | in the same way, just as
+gloriosus | adj | glōriōsus, -a, -um | glorious; boastful
+suauis | adj | suāvis, -e | sweet, agreeable
+iuuenta | noun | iuventa, -ae f. | time of youth (poetic)
+copiosus | adj | cōpiōsus, -a, -um | well supplied; eloquent
+perniciosus | adj | perniciōsus, -a, -um | ruinous, destructive
+subinde | adv | subinde | immediately after; repeatedly
+superuacuus | adj | supervacuus, -a, -um | unnecessary, superfluous
+subsum | verb | subsum, subesse | to be under, be near, lie behind
+absens | adj | absēns, -ntis | absent, away
+procella | noun | procella, -ae f. | gale, squall
+tranquillus | adj | tranquillus, -a, -um | calm, still
+asinus | noun | asinus, -ī m. | donkey
+fulgeo | verb | fulgeō, fulgēre, fulsī | to flash, gleam
+luceo | verb | lūceō, lūcēre, lūxī | to shine, be light
+terminus | noun | terminus, -ī m. | boundary, limit
+posthac | adv | posthāc | from now on, in the future
+celsus | adj | celsus, -a, -um | high, towering
+flauus | adj | flāvus, -a, -um | golden yellow, blond
+euoco | verb | ēvocō, ēvocāre, ēvocāvī, ēvocātum | to call out, summon
+lacero | verb | lacerō, lacerāre, lacerāvī, lacerātum | to tear to pieces
+interior | adj | interior, interius | inner, farther inland
+onero | verb | onerō, onerāre, onerāvī, onerātum | to load, burden
+gemma | noun | gemma, -ae f. | jewel; bud
+reseruo | verb | reservō, reservāre, reservāvī, reservātum | to keep back, save up
+cunctor | verb | cūnctor, cūnctārī, cūnctātus sum | to hesitate, delay
+quispiam | pron | quispiam, quaepiam, quodpiam | some person, someone
+tarde | adv | tardē | slowly, late
+pando | verb | pandō, pandere, pandī, passum | to spread out, open
+commentarius | noun | commentārius, -ī m. | notebook; (pl.) notes, memoirs
+dispono | verb | dispōnō, dispōnere, disposuī, dispositum | to arrange, station
+rite | adv | rīte | with the proper rites, duly
+nutrix | noun | nūtrīx, nūtrīcis f. | nurse (for a baby)
+emineo | verb | ēmineō, ēminēre, ēminuī | to stand out, project
+commode | adv | commodē | conveniently, properly
+pilum | noun | pīlum, -ī n. | javelin (of a legionary)
+dispar | adj | dispār, disparis | unequal, unlike
+catena | noun | catēna, -ae f. | chain
+obsequium | noun | obsequium, -ī n. | compliance, obedience, indulgence
+priuo | verb | prīvō, prīvāre, prīvāvī, prīvātum | to rob of, deprive; to free from (+ abl.)
+repugno | verb | repugnō, repugnāre, repugnāvī, repugnātum | to resist, be opposed (+ dat.)
+definitio | noun | dēfīnītiō, -ōnis f. | definition
+intactus | adj | intāctus, -a, -um | untouched, unharmed
+alibi | adv | alibī | elsewhere, in another place
+crux | noun | crux, crucis f. | cross (for execution); torment
+sacro | verb | sacrō, sacrāre, sacrāvī, sacrātum | to make holy, consecrate
+incautus | adj | incautus, -a, -um | incautious, off guard
+genitor | noun | genitor, -ōris m. | father (poetic)
+certe | adverb | certē | certainly, at least
+elegans | adj | ēlegāns, -ntis | tasteful, refined, choice
+sperno | verb | spernō, spernere, sprēvī, sprētum | to reject, scorn
+tuscus | adj | Tuscus, -a, -um | Etruscan
+cieo | verb | cieō, ciēre, cīvī, citum | to set in motion, rouse
+abundo | verb | abundō, abundāre, abundāvī, abundātum | to overflow, have plenty of (+ abl.)
+uua | noun | ūva, -ae f. | grape, bunch of grapes
+oraculum | noun | ōrāculum, -ī n. | oracle, prophecy
+mel | noun | mel, mellis n. | honey
+honeste | adv | honestē | honorably, decently
+acuo | verb | acuō, acuere, acuī | to sharpen, spur on
+displiceo | verb | displiceō, displicēre, displicuī, displicitum | to displease (+ dat.)
+aeneus | adj | aēneus, -a, -um | of bronze
+magis | adverb | magis | more (to a greater degree)
+splendidus | adj | splendidus, -a, -um | shining, brilliant, magnificent
+conuicium | noun | convīcium, -ī n. | loud abuse, insult
+fundamentum | noun | fundāmentum, -ī n. | foundation
+auster | noun | auster, austrī m. | south wind
+meditor | verb | meditor, meditārī, meditātus sum | to think over, practice, plan
+naufragium | noun | naufragium, -ī n. | shipwreck
+exuo | verb | exuō, exuere, exuī, exūtum | to take off, strip away
+actor | noun | āctor, -ōris m. | actor; prosecutor, plaintiff
+indulgeo | verb | indulgeō, indulgēre, indulsī | to be kind to, give in to (+ dat.)
+pactio | noun | pactiō, -ōnis f. | agreement, contract, deal
+rota | noun | rota, -ae f. | wheel
+colloco | verb | collocō, collocāre, collocāvī, collocātum | to place, station; to give in marriage
+benignitas | noun | benignitās, -ātis f. | kindness, generosity
+subuenio | verb | subveniō, subvenīre, subvēnī, subventum | to come to help, assist (+ dat.)
+excusatio | noun | excūsātiō, -ōnis f. | excuse
+paulisper | adv | paulisper | for a little while
+insuper | adv | īnsuper | besides, on top of that
+nimirum | adv | nīmīrum | no doubt, doubtless
+turpiter | adv | turpiter | shamefully, in an ugly way
+uere | adverb | vērē | truly, really
+crucio | verb | cruciō, cruciāre, cruciāvī, cruciātum | to torture, torment
+sodalis | noun | sodālis, -is m./f. | comrade, club member
+uallis | noun | vallis, -is f. | valley
+curuus | adj | curvus, -a, -um | curved, bent
+ineptus | adj | ineptus, -a, -um | silly, tactless
+egestas | noun | egestās, -ātis f. | extreme poverty, need
+parcus | adj | parcus, -a, -um | sparing, thrifty
+concludo | verb | conclūdō, conclūdere, conclūsī, conclūsum | to shut in; to conclude
+terrestris | adj | terrestris, -e | of the land, on land
+instrumentum | noun | īnstrūmentum, -ī n. | equipment, tool
+elicio | verb | ēliciō, ēlicere, ēlicuī, ēlicitum | to draw out, coax out
+mollio | verb | molliō, mollīre, mollīvī, mollītum | to soften, make gentle
+frenum | noun | frēnī, -ōrum m. pl. | bridle, reins
+anulus | noun | ānulus, -ī m. | ring (for the finger)
+inuidiosus | adj | invidiōsus, -a, -um | hateful, causing envy; envious
+dos | noun | dōs, dōtis f. | dowry; gift
+folium | noun | folium, -ī n. | leaf
+distinguo | verb | distinguō, distinguere, distīnxī, distīnctum | to tell apart, separate, mark off
+profectio | noun | profectiō, -ōnis f. | departure
+pabulum | noun | pābulum, -ī n. | fodder, animal feed
+biennium | noun | biennium, -ī n. | two years
+promptus | adj | prōmptus, -a, -um | ready, quick, resolute
+palla | noun | palla, -ae f. | long cloak (of a woman)
+delictum | noun | dēlictum, -ī n. | offense, misdeed
+disceptatio | noun | disceptātiō, -ōnis f. | debate, discussion of a dispute
+ferreus | adj | ferreus, -a, -um | made of iron; hard-hearted
+nouitas | noun | novitās, -ātis f. | newness, strangeness
+modestus | adj | modestus, -a, -um | modest, well-behaved, moderate
+maledico | verb | maledīcō, maledīcere, maledīxī, maledictum | to insult, speak ill of (+ dat.)
+obsisto | verb | obsistō, obsistere, obstitī | to oppose, make a stand against (+ dat.)
+aspernor | verb | āspernor, āspernārī, āspernātus sum | to spurn, push away
+aestimatio | noun | aestimātiō, -ōnis f. | valuation, appraisal
+ignauia | noun | ignāvia, -ae f. | laziness, cowardice
+consolatio | noun | cōnsōlātiō, -ōnis f. | comforting, consolation
+triennium | noun | triennium, -ī n. | three years
+rector | noun | rēctor, -ōris m. | guide, steersman, ruler
+maereo | verb | maereō, maerēre | to grieve, mourn
+fructus | noun | frūctus, -ūs m. | fruit, crop, profit
+ternus | num | ternī, -ae, -a | three each, three at a time
+aratrum | noun | arātrum, -ī n. | plow
+stabilis | adj | stabilis, -e | firm, lasting, stable
+rapina | noun | rapīna, -ae f. | robbery, plundering
+deprehendo | verb | dēprehendō, dēprehendere, dēprehendī, dēprehēnsum | to catch, catch in the act, discover
+infamia | noun | īnfāmia, -ae f. | bad reputation, disgrace
+lauo | verb | lavō, lavāre, lāvī, lautum | to wash, bathe
+longinquus | adj | longinquus, -a, -um | far away; long-lasting
+collegium | noun | collēgium, -ī n. | association, board (of officials)
+intimus | adj | intimus, -a, -um | innermost; closest (friend)
+parricida | noun | parricīda, -ae m./f. | murderer of a parent; traitor
+satisfacio | verb | satisfaciō, satisfacere, satisfēcī, satisfactum | to satisfy, do enough for (+ dat.)
+fraternus | adj | frāternus, -a, -um | brotherly, of a brother
+tolero | verb | tolerō, tolerāre, tolerāvī, tolerātum | to bear, put up with
+medium | noun | medium, -ī n. | the middle; the public eye
+purgo | verb | pūrgō, pūrgāre, pūrgāvī, pūrgātum | to clean, clear; to justify
+utrum | conjunction | utrum | whether (utrum ... an, whether ... or)
+praepono | verb | praepōnō, praepōnere, praeposuī, praepositum | to put in front, put in charge of
+perseuero | verb | persevērō, persevērāre, persevērāvī, persevērātum | to persist, keep on
+proicio | verb | prōiciō, prōicere, prōiēcī, prōiectum | to throw forward, throw away
+subsisto | verb | subsistō, subsistere, substitī | to stop, halt; to hold out
+strages | noun | strāgēs, -is f. | slaughter, heap of bodies
+galea | noun | galea, -ae f. | helmet
+spondeo | verb | spondeō, spondēre, spopondī, spōnsum | to pledge, promise solemnly
+circuitus | noun | circuitus, -ūs m. | going around, circuit
+meretrix | noun | meretrīx, meretrīcis f. | prostitute
+interuenio | verb | interveniō, intervenīre, intervēnī, interventum | to come in on, interrupt
+marmor | noun | marmor, marmoris n. | marble
+riuus | noun | rīvus, -ī m. | stream, brook
+luo | verb | luō, luere, luī | to pay for, atone for (a crime)
+a | preposition | ā, ab | from, by (+ abl.)
+disto | verb | distō, distāre | to be distant, differ
+responsum | noun | respōnsum, -ī n. | answer, reply
+domo | verb | domō, domāre, domuī, domitum | to tame, conquer
+lustrum | noun | lūstrum, -ī n. | period of five years; purification
+nequitia | noun | nēquitia, -ae f. | wickedness, worthlessness
+scaena | noun | scaena, -ae f. | stage, theater scene
+truncus | adj | truncus, -a, -um | maimed, cut short
+moderor | verb | moderor, moderārī, moderātus sum | to govern, limit
+statim | adverb | statim | immediately, at once
+uigilo | verb | vigilō, vigilāre, vigilāvī, vigilātum | to stay awake, keep watch
+patefacio | verb | patefaciō, patefacere, patefēcī, patefactum | to open up, reveal
+iactura | noun | iactūra, -ae f. | loss, throwing overboard
+necto | verb | nectō, nectere, nexuī, nexum | to tie, weave, link
+insero | verb | īnserō, īnserere, īnseruī, īnsertum | to put in, insert
+uictima | noun | victima, -ae f. | victim, animal for sacrifice
+maritus | noun | marītus, -ī m. | husband
+excellens | adj | excellēns, -ntis | outstanding, superior
+armentum | noun | armentum, -ī n. | cattle, herd
+lac | noun | lac, lactis n. | milk
+magistra | noun | magistra, -ae f. | teacher (woman)
+miraculum | noun | mīrāculum, -ī n. | marvel, wonder, amazing thing
+tyrius | adj | Tyrius, -a, -um | of Tyre; Carthaginian
+cubile | noun | cubīle, -is n. | bed, lair
+ordior | verb | ōrdior, ōrdīrī, ōrsus sum | to begin (a speech, a web)
+schola | noun | schola, -ae f. | school; lecture
+uidua | noun | vidua, -ae f. | widow, unmarried woman
+impiger | adj | impiger, impigra, impigrum | energetic, tireless
+religiosus | adj | religiōsus, -a, -um | careful about the gods; sacred
+aduoco | verb | advocō, advocāre, advocāvī, advocātum | to call in, summon (as adviser)
+turbidus | adj | turbidus, -a, -um | stirred up, muddy, stormy
+seco | verb | secō, secāre, secuī, sectum | to cut, carve
+sucus | noun | sūcus, -ī m. | juice, sap
+puerilis | adj | puerīlis, -e | childish, of a boy
+noxius | adj | noxius, -a, -um | harmful; guilty
+uario | verb | variō, variāre, variāvī, variātum | to vary, change
+foris | noun | foris, -is f. | door; (pl.) double doors
+attollo | verb | attollō, attollere | to lift up, raise (poetic)
+pulchritudo | noun | pulchritūdō, -inis f. | beauty
+corrigo | verb | corrigō, corrigere, corrēxī, corrēctum | to correct, set right
+fuscus | adj | fuscus, -a, -um | dark, dusky
+grauiter | adv | graviter | seriously, heavily, severely
+trabs | noun | trabs, trabis f. | beam, timber; ship (poetic)
+terribilis | adj | terribilis, -e | terrible, frightening
+daps | noun | dapēs, -um f. pl. | feast, banquet (poetic)
+latebra | noun | latebra, -ae f. | hiding place
+primordium | noun | prīmōrdium, -ī n. | first beginnings, origin
+misericors | adj | misericors, misericordis | merciful, compassionate
+rigidus | adj | rigidus, -a, -um | stiff, rigid; stern
+memorabilis | adj | memorābilis, -e | memorable, remarkable
+sella | noun | sella, -ae f. | chair, seat
+remex | noun | rēmex, rēmigis m. | rower
+index | noun | index, indicis m./f. | informer, sign; forefinger
+ignauus | adj | ignāvus, -a, -um | lazy, cowardly
+cupido | noun | cupīdō, -inis f. | desire, longing
+uapor | noun | vapor, -ōris m. | steam, vapor
+foedo | verb | foedō, foedāre, foedāvī, foedātum | to make dirty, disgrace
+ministerium | noun | ministerium, -ī n. | service, employment
+temerarius | adj | temerārius, -a, -um | reckless, thoughtless
+labo | verb | labō, labāre, labāvī, labātum | to totter, waver
+uelox | adj | vēlōx, vēlōcis | fast, rapid
+molior | verb | mōlior, mōlīrī, mōlītus sum | to undertake with effort, build, plot
+quadringenti | num | quadringentī, -ae, -a | four hundred
+excuso | verb | excūsō, excūsāre, excūsāvī, excūsātum | to excuse, plead as an excuse
+lyra | noun | lyra, -ae f. | lyre
+occulo | verb | occulō, occulere, occuluī, occultum | to hide, cover up
+impar | adj | impār, imparis | unequal, odd, no match for
+subigo | verb | subigō, subigere, subēgī, subāctum | to subdue, force
+infensus | adj | īnfēnsus, -a, -um | hostile, bitter against (+ dat.)
+foueo | verb | foveō, fovēre, fōvī, fōtum | to keep warm, cherish, support
+insolens | adj | īnsolēns, -ntis | arrogant; unusual
+mordeo | verb | mordeō, mordēre, momordī, morsum | to bite
+gramen | noun | grāmen, -inis n. | grass, turf
+exclamo | verb | exclāmō, exclāmāre, exclāmāvī, exclāmātum | to exclaim, cry out
+excogito | verb | excōgitō, excōgitāre, excōgitāvī, excōgitātum | to think up, devise
+praemitto | verb | praemittō, praemittere, praemīsī, praemissum | to send ahead
+conscendo | verb | cōnscendō, cōnscendere, cōnscendī, cōnscēnsum | to climb up, go on board
+indignor | verb | indignor, indignārī, indignātus sum | to be indignant, resent
+tumidus | adj | tumidus, -a, -um | swollen; puffed up
+credibilis | adj | crēdibilis, -e | believable
+sceptrum | noun | scēptrum, -ī n. | scepter; royal power
+scriba | noun | scrība, -ae m. | clerk, secretary
+clam | adv | clam | secretly, without the knowledge of
+multiplex | adj | multiplex, multiplicis | manifold, many-sided
+desperatio | noun | dēspērātiō, -ōnis f. | hopelessness, despair
+discipulus | noun | discipulus, -ī m. | student, pupil
+strenuus | adj | strēnuus, -a, -um | energetic, vigorous
+mergo | verb | mergō, mergere, mersī, mersum | to sink, plunge, dip
+censura | noun | cēnsūra, -ae f. | office of censor; severe judgment
+iniquitas | noun | inīquitās, -ātis f. | unfairness; unevenness
+felicitas | noun | fēlīcitās, -ātis f. | good luck, happiness, success
+plaudo | verb | plaudō, plaudere, plausī, plausum | to clap, applaud
+serpens | noun | serpēns, serpentis m./f. | snake
+salio | verb | saliō, salīre, saluī | to jump
+imploro | verb | implōrō, implōrāre, implōrāvī, implōrātum | to call on for help, plead for
+iuuencus | noun | iuvencus, -ī m. | young bull, bullock
+arbiter | noun | arbiter, arbitrī m. | judge, umpire; witness
+procumbo | verb | prōcumbō, prōcumbere, prōcubuī, prōcubitum | to fall forward, bow down
+sescenti | num | sescentī, -ae, -a | six hundred; countless
+comparatio | noun | comparātiō, -ōnis f. | comparison; preparation
+laudabilis | adj | laudābilis, -e | praiseworthy
+exilis | adj | exīlis, -e | thin, meager, poor
+subtilis | adj | subtīlis, -e | fine, precise, exact
+insanio | verb | īnsāniō, īnsānīre, īnsānīvī, īnsānītum | to be insane, be crazy
+quominus | conj | quōminus | so that not (after verbs of preventing)
+admirabilis | adj | admīrābilis, -e | admirable, astonishing
+perfidus | adj | perfidus, -a, -um | treacherous, faithless
+cella | noun | cella, -ae f. | small room, storeroom
+confessio | noun | cōnfessiō, -ōnis f. | confession, admission
+sarcina | noun | sarcina, -ae f. | pack; (pl.) baggage
+pueritia | noun | pueritia, -ae f. | childhood, boyhood
+adulescentulus | noun | adulēscentulus, -ī m. | very young man
+citus | adjective | citus, -a, -um | quick, swift
+aridus | adj | āridus, -a, -um | dry, parched
+sacerdotium | noun | sacerdōtium, -ī n. | priesthood
+parthus | adj | Parthus, -a, -um | Parthian
+mobilis | adj | mōbilis, -e | easily moved; changeable
+artifex | noun | artifex, artificis m./f. | craftsman, artist, maker
+tibia | noun | tībia, -ae f. | pipe, flute; shinbone
+uocabulum | noun | vocābulum, -ī n. | word, name for a thing
+nefandus | adj | nefandus, -a, -um | unspeakable, wicked
+deinceps | adv | deinceps | one after another, next
+rabies | noun | rabiēs, -ēī f. | madness, rage
+incumbo | verb | incumbō, incumbere, incubuī | to lean on; to devote oneself to
+ouis | noun | ovis, -is f. | sheep
+heri | adv | herī | yesterday
+innocentia | noun | innocentia, -ae f. | innocence, integrity
+conuiua | noun | convīva, -ae m./f. | dinner guest
+sortior | verb | sortior, sortīrī, sortītus sum | to draw lots, get by lot
+gremium | noun | gremium, -ī n. | lap, bosom
+obnoxius | adj | obnoxius, -a, -um | liable, exposed to; submissive (+ dat.)
+axis | noun | axis, -is m. | axle; pole; the heavens
+ouo | verb | ovō, ovāre | to rejoice, celebrate a victory
+montanus | adj | montānus, -a, -um | of the mountains
+auditor | noun | audītor, -ōris m. | listener, student
+conduco | verb | condūcō, condūcere, condūxī, conductum | to bring together; to hire, rent; to be useful
+comminus | adv | comminus | hand to hand, at close quarters
+inspicio | verb | īnspiciō, īnspicere, īnspexī, īnspectum | to look into, inspect
+comprobo | verb | comprobō, comprobāre, comprobāvī, comprobātum | to approve fully, confirm
+commuto | verb | commūtō, commūtāre, commūtāvī, commūtātum | to change completely, exchange
+quapropter | adv | quāpropter | for which reason, wherefore
+quindecim | num | quīndecim (indecl.) | fifteen
+introeo | verb | introeō, introīre, introiī, introitum | to go in, come in
+cursus | noun | cursus, -ūs m. | running, course, voyage
+profundo | verb | profundō, profundere, profūdī, profūsum | to pour out freely, squander
+illustris | adj | illūstris, -e | bright; famous, distinguished
+deformis | adj | dēfōrmis, -e | ugly, misshapen
+discurro | verb | discurrō, discurrere, discurrī, discursum | to run in different directions
+exaudio | verb | exaudiō, exaudīre, exaudīvī, exaudītum | to hear clearly, hear from afar
+antecedo | verb | antecēdō, antecēdere, antecessī, antecessum | to go ahead of, surpass
+satelles | noun | satelles, satellitis m./f. | attendant, bodyguard, accomplice
+subduco | verb | subdūcō, subdūcere, subdūxī, subductum | to pull up; to withdraw secretly
+artificium | noun | artificium, -ī n. | craft, skill; trick
+separatim | adv | sēparātim | separately
+bonitas | noun | bonitās, -ātis f. | goodness, kindness
+triplex | adj | triplex, triplicis | triple, threefold
+conscribo | verb | cōnscrībō, cōnscrībere, cōnscrīpsī, cōnscrīptum | to enlist, enroll; to write up
+adulescentia | noun | adulēscentia, -ae f. | young manhood, youth
+ius iurandum | noun | iūs iūrandum, iūris iūrandī n. | oath
+temperantia | noun | temperantia, -ae f. | self-control
+indignatio | noun | indignātiō, -ōnis f. | indignation
+trux | adj | trux, trucis | grim, savage
+integritas | noun | integritās, -ātis f. | soundness, honesty
+paucitas | noun | paucitās, -ātis f. | small number
+triticum | noun | trīticum, -ī n. | wheat
+occupatio | noun | occupātiō, -ōnis f. | being busy, employment; seizure
+domicilium | noun | domicilium, -ī n. | home, dwelling place
+exsequor | verb | exsequor, exsequī, exsecūtus sum | to follow through, carry out
+octauus | num | octāvus, -a, -um | eighth
+uerbero | verb | verberō, verberāre, verberāvī, verberātum | to beat, whip
+maturo | verb | mātūrō, mātūrāre, mātūrāvī, mātūrātum | to ripen; to hurry, speed up
+ludibrium | noun | lūdibrium, -ī n. | laughingstock, mockery
+area | noun | ārea, -ae f. | open space, courtyard; threshing floor
+nimbus | noun | nimbus, -ī m. | rain cloud, downpour
+comprehendo | verb | comprehendō, comprehendere, comprehendī, comprehēnsum | to seize, grasp; to understand
+tabernaculum | noun | tabernāculum, -ī n. | tent
+fuluus | adj | fulvus, -a, -um | tawny, yellowish brown
+lassus | adj | lassus, -a, -um | tired, worn out (poetic)
+proditor | noun | prōditor, -ōris m. | traitor
+minutus | adj | minūtus, -a, -um | tiny, very small
+posterior | adj | posterior, posterius | later, next
+flo | verb | flō, flāre, flāvī, flātum | to blow, breathe
+haudquaquam | adv | haudquāquam | not by any means
+requies | noun | requiēs, requiētis f. | rest (after work), relief
+macedo | noun | Macedō, Macedonis m. | a Macedonian
+obliuio | noun | oblīviō, -ōnis f. | forgetfulness, oblivion
+pedester | adj | pedester, pedestris, pedestre | on foot, of the infantry; on land
+uobiscum | adv | vōbīscum | with you (several people)
+portentum | noun | portentum, -ī n. | portent, sign; monstrosity
+expeditio | noun | expedītiō, -ōnis f. | campaign, expedition
+lana | noun | lāna, -ae f. | wool
+charta | noun | charta, -ae f. | papyrus, paper
+diffido | verb | diffīdō, diffīdere, diffīsus sum | to distrust, have no faith in (+ dat.)
+uiolentus | adj | violentus, -a, -um | violent, impetuous
+funestus | adj | fūnestus, -a, -um | deadly, mournful
+meridies | noun | merīdiēs, -ēī m. | noon; the south
+serenus | adj | serēnus, -a, -um | clear (of weather), bright, cheerful
+tuba | noun | tuba, -ae f. | trumpet (straight, for war)
+flagito | verb | flāgitō, flāgitāre, flāgitāvī, flāgitātum | to demand urgently
+togatus | adj | togātus, -a, -um | wearing a toga, Roman
+metior | verb | mētior, mētīrī, mēnsus sum | to measure
+impudentia | noun | impudentia, -ae f. | shamelessness
+opulentus | adj | opulentus, -a, -um | rich, powerful, splendid
+postis | noun | postis, -is m. | doorpost; (pl.) door
+augurium | noun | augurium, -ī n. | augury, prophecy
+malum | noun | malum, -ī n. | evil, misfortune, harm
+apis | noun | apis, -is f. | bee
+ancilla | noun | ancilla, -ae f. | slave woman, maid
+inultus | adj | inultus, -a, -um | unavenged, unpunished
+uestibulum | noun | vestibulum, -ī n. | entrance court, forecourt
+laurus | noun | laurus, -ī f. | laurel, bay tree
+tranquillitas | noun | tranquillitās, -ātis f. | calmness, calm weather
+cuspis | noun | cuspis, cuspidis f. | point, spear tip
+regina | noun | rēgīna, -ae f. | queen
+mus | noun | mūs, mūris m./f. | mouse
+senatorius | adj | senātōrius, -a, -um | of a senator
+intercludo | verb | interclūdō, interclūdere, interclūsī, interclūsum | to cut off, block
+blanditia | noun | blanditiae, -ārum f. pl. | flattery, sweet talk
+prorsus | adv | prōrsus | absolutely, straight ahead
+infectus | adj | īnfectus, -a, -um | not done, unfinished
+praeceptor | noun | praeceptor, -ōris m. | teacher, instructor
+caseus | noun | cāseus, -ī m. | cheese
+fumus | noun | fūmus, -ī m. | smoke
+seruilis | adj | servīlis, -e | of a slave, slavish
+famulus | noun | famulus, -ī m. | servant, attendant (poetic)
+caligo | noun | cālīgō, -inis f. | fog, darkness
+nec | conjunction | nec | and not, nor (short form of neque)
+motus | noun | mōtus, -ūs m. | movement, motion; uprising
+consero | verb | cōnserō, cōnserere, cōnseruī, cōnsertum | to join; manum cōnserere, to fight hand to hand
+tristitia | noun | trīstitia, -ae f. | sadness
+pudicus | adj | pudīcus, -a, -um | chaste, modest
+italicus | adj | Italicus, -a, -um | Italian
+ultor | noun | ultor, -ōris m. | avenger
+porro | adv | porrō | further, next; far off
+aedifico | verb | aedificō, aedificāre, aedificāvī, aedificātum | to build
+obscenus | adj | obscēnus, -a, -um | foul, indecent; ill-omened
+taeter | adj | taeter, taetra, taetrum | foul, hideous
+tepidus | adj | tepidus, -a, -um | lukewarm
+guberno | verb | gubernō, gubernāre, gubernāvī, gubernātum | to steer (a ship), govern
+mendacium | noun | mendācium, -ī n. | lie, falsehood
+uber | adj | ūber, ūberis | fertile, rich, plentiful
+stomachus | noun | stomachus, -ī m. | stomach; annoyance
+antiquitas | noun | antīquitās, -ātis f. | ancient times, antiquity
+satietas | noun | satietās, -ātis f. | having enough, more than enough
+longitudo | noun | longitūdō, -inis f. | length
+medeor | verb | medeor, medērī | to heal, remedy (+ dat.)
+demens | adj | dēmēns, -ntis | crazy, foolish
+resido | verb | resīdō, resīdere, resēdī | to sit down, calm down, sink
+saluber | adj | salūbris, -e | healthy, wholesome
+aestiuus | adj | aestīvus, -a, -um | of summer
+pinus | noun | pīnus, -ūs f. | pine tree; ship (poetic)
+incultus | adj | incultus, -a, -um | untilled; rough, unpolished
+facilitas | noun | facilitās, -ātis f. | ease; friendliness
+cacumen | noun | cacūmen, -inis n. | peak, tip, treetop
+afficio | verb | afficiō, afficere, affēcī, affectum | to affect, treat (+ abl.)
+transfuga | noun | trānsfuga, -ae m. | deserter
+incola | noun | incola, -ae m./f. | inhabitant
+doctor | noun | doctor, -ōris m. | teacher, trainer
+extinguo | verb | extinguō, extinguere, extīnxī, extīnctum | to put out, extinguish, destroy
+aerarium | noun | aerārium, -iī n. | treasury (of the state)
+minae | noun | minae, -ārum f. pl. | threats
+clemens | adj | clēmēns, -ntis | merciful, mild
+tutor | noun | tūtor, -ōris m. | guardian, protector
+uolucris | noun | volucris, -is f./m. | bird (flying creature)
+scindo | verb | scindō, scindere, scidī, scissum | to cut, split, tear
+uolumen | noun | volūmen, -inis n. | scroll, book; coil
+centuria | noun | centuria, -ae f. | century (company of a legion; voting unit)
+adnuo | verb | adnuō, adnuere, adnuī | to nod, agree to
+superstitio | noun | superstitiō, -ōnis f. | superstition
+pratum | noun | prātum, -ī n. | meadow
+exterus | adj | exterus, -a, -um | foreign, outside
+laqueus | noun | laqueus, -ī m. | noose, snare
+punio | verb | pūniō, pūnīre, pūnīvī, pūnītum | to punish
+caeruleus | adj | caeruleus, -a, -um | blue, sky blue, sea blue
+malitia | noun | malitia, -ae f. | malice, ill nature
+habena | noun | habēna, -ae f. | rein, strap
+utcumque | adv | utcumque | however, one way or another
+messis | noun | messis, -is f. | harvest
+quinus | num | quīnī, -ae, -a | five each, five at a time
+communico | verb | commūnicō, commūnicāre, commūnicāvī, commūnicātum | to share, consult with
+iocor | verb | iocor, iocārī, iocātus sum | to joke
+aliquamdiu | adv | aliquamdiū | for some time
+sano | verb | sānō, sānāre, sānāvī, sānātum | to heal, cure
+sitis | noun | sitis, -is f. | thirst
+ueneror | verb | veneror, venerārī, venerātus sum | to worship, honor
+nato | verb | natō, natāre, natāvī, natātum | to swim
+cras | adv | crās | tomorrow
+conclamo | verb | conclāmō, conclāmāre, conclāmāvī, conclāmātum | to shout together
+emendo | verb | ēmendō, ēmendāre, ēmendāvī, ēmendātum | to correct, improve
+multo | verb | multō, multāre, multāvī, multātum | to punish, fine
+debitum | noun | dēbitum, -ī n. | debt
+concutio | verb | concutiō, concutere, concussī, concussum | to shake violently, alarm
+taeda | noun | taeda, -ae f. | pine torch, wedding torch
+syllaba | noun | syllaba, -ae f. | syllable
+aceruus | noun | acervus, -ī m. | heap, pile
+sacramentum | noun | sacrāmentum, -ī n. | oath (of a soldier)
+futurum | noun | futūrum, -ī n. | the future
+uenor | verb | vēnor, vēnārī, vēnātus sum | to hunt
+largior | verb | largior, largīrī, largītus sum | to give generously, bribe
+nauigatio | noun | nāvigātiō, -ōnis f. | voyage, sailing
+circumspicio | verb | circumspiciō, circumspicere, circumspexī, circumspectum | to look around, consider
+separo | verb | sēparō, sēparāre, sēparāvī, sēparātum | to separate
+erubesco | verb | ērubēscō, ērubēscere, ērubuī | to blush, be ashamed
+mico | verb | micō, micāre, micuī | to flicker, flash, twinkle
+barba | noun | barba, -ae f. | beard
+profundus | adj | profundus, -a, -um | deep, bottomless
+incommodum | noun | incommodum, -ī n. | disadvantage, trouble, setback
+abnuo | verb | abnuō, abnuere, abnuī | to refuse (by a shake of the head)
+quercus | noun | quercus, -ūs f. | oak tree
+posteritas | noun | posteritās, -ātis f. | future generations, the future
+mensura | noun | mēnsūra, -ae f. | measure, measurement
+sordes | noun | sordēs, -is f. | dirt; meanness, stinginess
+serpo | verb | serpō, serpere, serpsī | to crawl, creep
+notitia | noun | nōtitia, -ae f. | acquaintance, knowledge
+percello | verb | percellō, percellere, perculī, perculsum | to knock over, strike with fear
+flagro | verb | flagrō, flagrāre, flagrāvī, flagrātum | to blaze, burn (with passion)
+ceruus | noun | cervus, -ī m. | deer, stag
+aquilo | noun | aquilō, -ōnis m. | north wind
+uellus | noun | vellus, velleris n. | fleece
+adorior | verb | adorior, adorīrī, adortus sum | to attack, assail
+consolor | verb | cōnsōlor, cōnsōlārī, cōnsōlātus sum | to comfort, console
+pluuia | noun | pluvia, -ae f. | rain (from the sky)
+exanimo | verb | exanimō, exanimāre, exanimāvī, exanimātum | to take the breath away, kill
+naris | noun | nāris, -is f. | nostril; (pl.) nose
+demum | adv | dēmum | at last, not until, precisely
+argenteus | adj | argenteus, -a, -um | of silver, silvery
+introduco | verb | intrōdūcō, intrōdūcere, intrōdūxī, intrōductum | to lead in, bring in
+impensa | noun | impēnsa, -ae f. | expense, cost
+medicina | noun | medicīna, -ae f. | medicine, art of healing
+instar | noun | īnstar n. indecl. | the equal of, as big as (+ gen.)
+pompa | noun | pompa, -ae f. | procession, parade
+fur | noun | fūr, fūris m./f. | thief
+uitupero | verb | vituperō, vituperāre, vituperāvī, vituperātum | to find fault with
+dirimo | verb | dirimō, dirimere, dirēmī, dirēmptum | to break up, separate, end
+fulgor | noun | fulgor, -ōris m. | flash, gleam
+latitudo | noun | lātitūdō, -inis f. | width
+subsequor | verb | subsequor, subsequī, subsecūtus sum | to follow close behind
+ubicumque | adv | ubicumque | wherever
+ebrius | adj | ēbrius, -a, -um | drunk
+dementia | noun | dēmentia, -ae f. | madness, folly
+cautus | adj | cautus, -a, -um | careful, cautious
+breuiter | adverb | breviter | briefly
+medicus | noun | medicus, -ī m. | doctor
+insolitus | adj | īnsolitus, -a, -um | unaccustomed, unusual
+furtim | adv | fūrtim | stealthily, like a thief
+aries | noun | ariēs, arietis m. | ram; battering ram
+gubernator | noun | gubernātor, -ōris m. | helmsman
+conubium | noun | cōnūbium, -ī n. | right of marriage, marriage
+documentum | noun | documentum, -ī n. | lesson, example, warning
+simultas | noun | simultās, -ātis f. | feud, quarrel, grudge
+minax | adj | mināx, minācis | threatening; jutting out
+nuptiae | noun | nūptiae, -ārum f. pl. | wedding
+pinna | noun | pinna, -ae f. | feather, wing; battlement
+uergo | verb | vergō, vergere | to slope, lie toward
+purpura | noun | purpura, -ae f. | purple dye, purple cloth
+prope | preposition | prope | near (+ acc.); almost
+dictatura | noun | dictātūra, -ae f. | dictatorship
+caterua | noun | caterva, -ae f. | crowd, band, troop
+almus | adj | almus, -a, -um | nourishing, kindly (poetic)
+lacrimo | verb | lacrimō, lacrimāre, lacrimāvī, lacrimātum | to shed tears
+fecundus | adj | fēcundus, -a, -um | fertile, fruitful
+profugus | adj | profugus, -a, -um | fleeing, exiled
+opacus | adj | opācus, -a, -um | shady, dark
+ignobilis | adj | ignōbilis, -e | unknown, of low birth
+indoles | noun | indolēs, -is f. | natural character, inborn quality
+arripio | verb | arripiō, arripere, arripuī, arreptum | to grab, take hold of
+quater | adv | quater | four times
+tenus | prep | tenus | as far as (after its noun; + abl.)
+circa | preposition | circā | around, near (+ acc.)
+ultio | noun | ultiō, -ōnis f. | revenge
+consecro | verb | cōnsecrō, cōnsecrāre, cōnsecrāvī, cōnsecrātum | to dedicate to a god, consecrate
+interimo | verb | interimō, interimere, interēmī, interēmptum | to do away with, kill
+auunculus | noun | avunculus, -ī m. | uncle (mother's brother)
+inscribo | verb | īnscrībō, īnscrībere, īnscrīpsī, īnscrīptum | to write on, inscribe
+indomitus | adj | indomitus, -a, -um | untamed, wild
+elementum | noun | elementum, -ī n. | element, first principle
+assequor | verb | assequor, assequī, assecūtus sum | to catch up with, attain; to grasp
+ingeniosus | adj | ingeniōsus, -a, -um | talented, clever
+labrum | noun | labrum, -ī n. | lip, rim
+grauidus | adj | gravidus, -a, -um | pregnant; full, laden
+rosa | noun | rosa, -ae f. | rose
+odiosus | adj | odiōsus, -a, -um | hateful, annoying
+hodiernus | adj | hodiernus, -a, -um | of today, today's
+declino | verb | dēclīnō, dēclīnāre, dēclīnāvī, dēclīnātum | to turn aside, avoid
+inflammo | verb | īnflammō, īnflammāre, īnflammāvī, īnflammātum | to set ablaze, excite
+harundo | noun | harundō, -inis f. | reed, cane; arrow
+recipero | verb | reciperō, reciperāre, reciperāvī, reciperātum | to get back, recover
+appropinquo | verb | appropinquō, appropinquāre, appropinquāvī, appropinquātum | to come near, draw close (+ dat.)
+aegyptius | adj | Aegyptius, -a, -um | Egyptian
+permoueo | verb | permoveō, permovēre, permōvī, permōtum | to move strongly, influence
+prout | conj | prout | according as, in proportion as
+nodus | noun | nōdus, -ī m. | knot; difficulty
+piger | adj | piger, pigra, pigrum | lazy, slow
+tigris | noun | tigris, tigridis f. | tiger
+mutus | adj | mūtus, -a, -um | silent, speechless
+cortex | noun | cortex, corticis m. | bark; cork
+decor | noun | decor, -ōris m. | grace, beauty, charm
+late | adv | lātē | widely, far and wide
+panis | noun | pānis, -is m. | bread, loaf
+securitas | noun | sēcūritās, -ātis f. | freedom from care, safety
+prouoco | verb | prōvocō, prōvocāre, prōvocāvī, prōvocātum | to call out, challenge; to appeal
+denus | num | dēnī, -ae, -a | ten each, ten at a time
+infirmitas | noun | īnfirmitās, -ātis f. | weakness
+coniugium | noun | coniugium, -ī n. | marriage, union (poetic)
+exhaurio | verb | exhauriō, exhaurīre, exhausī, exhaustum | to drain, use up, exhaust
+suspendo | verb | suspendō, suspendere, suspendī, suspēnsum | to hang up; to keep in suspense
+ambulo | verb | ambulō, ambulāre, ambulāvī, ambulātum | to walk, take a walk
+ebur | noun | ebur, eboris n. | ivory
+immemor | adj | immemor, immemoris | forgetful, unmindful (+ gen.)
+inuicem | adv | invicem | in turn, mutually
+nutus | noun | nūtus, -ūs m. | nod, will, command
+agnus | noun | agnus, -ī m. | lamb
+regalis | adj | rēgālis, -e | kingly, fit for a king
+sexaginta | num | sexāgintā (indecl.) | sixty
+uolito | verb | volitō, volitāre, volitāvī, volitātum | to fly about, flutter
+sensim | adv | sēnsim | little by little, hardly noticed
+paueo | verb | paveō, pavēre, pāvī | to be terrified, tremble at
+balneum | noun | balneum, -ī n. | bath, bathhouse
+uterus | noun | uterus, -ī m. | womb, belly
+fraudo | verb | fraudō, fraudāre, fraudāvī, fraudātum | to cheat, defraud
+uesper | noun | vesper, vesperī m. | evening; evening star
+opimus | adj | opīmus, -a, -um | rich, fat, splendid
+infernus | adj | īnfernus, -a, -um | lower, of the underworld
+tueor | verb | tueor, tuērī, tūtus sum | to watch over, protect
+fastidium | noun | fastīdium, -ī n. | disgust, disdain, snobbishness
+marinus | adj | marīnus, -a, -um | of the sea, marine
+nebula | noun | nebula, -ae f. | mist, haze
+coruus | noun | corvus, -ī m. | raven
+sterilis | adj | sterilis, -e | barren, unfruitful
+thesaurus | noun | thēsaurus, -ī m. | treasure, treasury
+aggredior | verb | aggredior, aggredī, aggressus sum | to approach, attack, begin
+sus | noun | sūs, suis m./f. | pig
+publico | verb | pūblicō, pūblicāre, pūblicāvī, pūblicātum | to confiscate, make public
+sudor | noun | sūdor, -ōris m. | sweat
+funis | noun | fūnis, -is m. | rope
+adopto | verb | adoptō, adoptāre, adoptāvī, adoptātum | to choose; to adopt
+feruidus | adj | fervidus, -a, -um | boiling, glowing, hot-headed
+falx | noun | falx, falcis f. | sickle, pruning hook
+stabulum | noun | stabulum, -ī n. | stable, stall
+perennis | adj | perennis, -e | lasting through the years
+sumptus | noun | sūmptus, -ūs m. | expense, cost, lavish spending
+cera | noun | cēra, -ae f. | wax; writing tablet
+insania | noun | īnsānia, -ae f. | insanity, frenzy
+fetus | noun | fētus, -ūs m. | birth, young, offspring; fruit
+polus | noun | polus, -ī m. | pole (of the earth), sky
+rubor | noun | rubor, -ōris m. | redness, blush, shame
+extraho | verb | extrahō, extrahere, extrāxī, extractum | to pull out; to drag on
+struo | verb | struō, struere, strūxī, strūctum | to pile up, build; to contrive
+sepelio | verb | sepeliō, sepelīre, sepelīvī, sepultum | to bury
+iugulo | verb | iugulō, iugulāre, iugulāvī, iugulātum | to cut the throat of, murder
+fortunatus | adj | fortūnātus, -a, -um | fortunate, well-off
+rescindo | verb | rescindō, rescindere, rescidī, rescissum | to cut down; to cancel, repeal
+paenitentia | noun | paenitentia, -ae f. | regret, change of mind
+requiesco | verb | requiēscō, requiēscere, requiēvī, requiētum | to rest, take a rest
+defessus | adj | dēfessus, -a, -um | worn out, exhausted
+alacer | adj | alacer, alacris, alacre | lively, eager
+columba | noun | columba, -ae f. | dove, pigeon
+deliciae | noun | dēliciae, -ārum f. pl. | delight, darling, luxury
+draco | noun | dracō, -ōnis m. | large snake, dragon
+amarus | adj | amārus, -a, -um | bitter
+mercator | noun | mercātor, -ōris m. | merchant, trader
+patruus | noun | patruus, -ī m. | uncle (father's brother)
+absurdus | adj | absurdus, -a, -um | out of tune; senseless, absurd
+igneus | adj | igneus, -a, -um | fiery
+taberna | noun | taberna, -ae f. | shop, inn
+poto | verb | pōtō, pōtāre, pōtāvī, pōtum | to drink (heavily)
+atrium | noun | ātrium, -ī n. | main hall of a house
+interdiu | adv | interdiū | by day, in the daytime
+testudo | noun | testūdō, -inis f. | tortoise; roof of shields; lyre
+fragor | noun | fragor, -ōris m. | crash, loud noise
+pessimus | adj | pessimus, -a, -um | worst
+quotannis | adv | quotannīs | every year
+identidem | adv | identidem | again and again
+acumen | noun | acūmen, -inis n. | point; sharpness of mind
+falsum | noun | falsum, -ī n. | falsehood, untruth
+oleo | verb | oleō, olēre, oluī | to smell (of)
+octoginta | num | octōgintā (indecl.) | eighty
+silex | noun | silex, silicis m. | flint, hard stone
+fugitiuus | adj | fugitīvus, -a, -um | runaway; (as a noun) runaway slave
+casa | noun | casa, -ae f. | hut, cottage
+castigo | verb | castīgō, castīgāre, castīgāvī, castīgātum | to scold, punish, correct
+stupeo | verb | stupeō, stupēre, stupuī | to be stunned, be amazed
+circulus | noun | circulus, -ī m. | circle, ring; social group
+census | noun | cēnsus, -ūs m. | census; property rating
+lepus | noun | lepus, leporis m. | hare
+annalis | adj | annālēs, -ium m. pl. | yearly records, history
+effigies | noun | effigiēs, -ēī f. | copy, image, portrait
+angulus | noun | angulus, -ī m. | corner, angle
+cohortor | verb | cohortor, cohortārī, cohortātus sum | to encourage (troops), urge on
+reprimo | verb | reprimō, reprimere, repressī, repressum | to hold in check
+globus | noun | globus, -ī m. | ball, sphere; dense crowd
+pharetra | noun | pharetra, -ae f. | quiver (for arrows)
+dormio | verb | dormiō, -īre | to sleep
+tingo | verb | tingō, tingere, tīnxī, tīnctum | to dip, wet, dye
+pingo | verb | pingō, pingere, pīnxī, pictum | to paint, embroider
+cadauer | noun | cadāver, cadāveris n. | dead body, corpse
+mucro | noun | mūcrō, -ōnis m. | sword point, edge
+carnifex | noun | carnifex, carnificis m. | executioner; scoundrel
+occidens | noun | occidēns, -ntis m. | the west; sunset
+limes | noun | līmes, līmitis m. | path; boundary line
+quinquennium | noun | quīnquennium, -ī n. | five years
+stimulus | noun | stimulus, -ī m. | goad, spur, sting
+lectica | noun | lectīca, -ae f. | litter (for carrying a person)
+pictura | noun | pictūra, -ae f. | painting, picture
+acetum | noun | acētum, -ī n. | vinegar
+coram | adv | cōram | face to face, in the presence of (+ abl.)
+sapor | noun | sapor, -ōris m. | taste, flavor
+audacter | adv | audācter | boldly
+sanitas | noun | sānitās, -ātis f. | health, good sense
+unguentum | noun | unguentum, -ī n. | perfume, ointment
+tela | noun | tēla, -ae f. | web, loom
+mendax | adj | mendāx, mendācis | lying; (as a noun) liar
+lector | noun | lēctor, -ōris m. | reader
+immolo | verb | immolō, immolāre, immolāvī, immolātum | to sacrifice (an animal)
+uestimentum | noun | vestīmentum, -ī n. | clothing, blanket
+commercium | noun | commercium, -ī n. | trade, dealings
+machina | noun | māchina, -ae f. | machine, siege engine
+emptor | noun | ēmptor, -ōris m. | buyer
+supellex | noun | supellēx, supellēctilis f. | furniture, household goods
+plaustrum | noun | plaustrum, -ī n. | wagon, cart
+pretiosus | adj | pretiōsus, -a, -um | precious, expensive
+ceu | conj | ceu | just as if, like (poetic)
+potio | noun | pōtiō, -ōnis f. | drink; potion
+stilus | noun | stilus, -ī m. | stylus, pen; writing practice
+gradior | verb | gradior, gradī, gressus sum | to step, walk
+praecedo | verb | praecēdō, praecēdere, praecessī, praecessum | to go before, surpass
+specus | noun | specus, -ūs m./f. | cave, ditch
+septentrio | noun | septentriōnēs, -um m. pl. | the north; the Big Dipper
+ruber | adj | ruber, rubra, rubrum | red
+annona | noun | annōna, -ae f. | grain supply, price of grain
+aluus | noun | alvus, -ī f. | belly, womb; hold (of a ship)
+uescor | verb | vēscor, vēscī | to feed on, eat (+ abl.)
+uelum | noun | vēlum, -ī n. | sail; curtain
+intellegentia | noun | intellegentia, -ae f. | understanding, intelligence
+calumnia | noun | calumnia, -ae f. | false charge, trickery
+cauda | noun | cauda, -ae f. | tail (of an animal)
+calamus | noun | calamus, -ī m. | reed, reed pen, reed pipe
+alumnus | noun | alumnus, -ī m. | foster child, one raised by
+rete | noun | rēte, -is n. | net
+pellis | noun | pellis, -is f. | hide, animal skin
+uinea | noun | vīnea, -ae f. | vineyard; movable siege shelter
+usura | noun | ūsūra, -ae f. | use; interest (on a loan)
+barbarus | noun | barbarus, -ī m. | barbarian, foreigner
+septuaginta | num | septuāgintā (indecl.) | seventy
+aeque | adverb | aequē | equally, just as much
+solium | noun | solium, -ī n. | throne
+conualesco | verb | convalēscō, convalēscere, convaluī | to get well, grow strong
+principatus | noun | prīncipātus, -ūs m. | first place, leadership
+ros | noun | rōs, rōris m. | dew
+industria | noun | industria, -ae f. | hard work, diligence
+cicatrix | noun | cicātrīx, cicātrīcis f. | scar
+uexillum | noun | vēxillum, -ī n. | banner, military flag
+creditor | noun | crēditor, -ōris m. | creditor, lender
+arca | noun | arca, -ae f. | chest, money box
+lucerna | noun | lucerna, -ae f. | oil lamp
+uitulus | noun | vitulus, -ī m. | calf, young bull
+sepultura | noun | sepultūra, -ae f. | burial
+surdus | adj | surdus, -a, -um | deaf
+nutrio | verb | nūtriō, nūtrīre, nūtrīvī, nūtrītum | to nurse, bring up
+sitio | verb | sitiō, sitīre, sitīvī | to be thirsty
+oliua | noun | olīva, -ae f. | olive, olive tree
+dummodo | conj | dummodo | provided that, as long as (+ subj.)
+oleum | noun | oleum, -ī n. | olive oil
+macula | noun | macula, -ae f. | spot, stain
+matutinus | adj | mātūtīnus, -a, -um | of the morning
+foramen | noun | forāmen, -inis n. | hole, opening
+prius | adverb | prius | before, sooner
+discerno | verb | discernō, discernere, discrēvī, discrētum | to separate, distinguish
+uitis | noun | vītis, -is f. | grapevine; centurion's staff
+as | noun | as, assis m. | as (copper coin), penny
+senior | noun | senior, seniōris m. | elderly man; (as an adjective) older
+lectio | noun | lēctiō, -ōnis f. | reading; picking out
+fenestra | noun | fenestra, -ae f. | window
+iaculum | noun | iaculum, -ī n. | javelin, dart
+feliciter | adverb | fēlīciter | luckily, successfully
+uilicus | noun | vīlicus, -ī m. | farm manager
+paruulus | adj | parvulus, -a, -um | very small, tiny
+prouidentia | noun | prōvidentia, -ae f. | foresight; care taken in advance
+alea | noun | ālea, -ae f. | dice, gambling
+spina | noun | spīna, -ae f. | thorn; backbone
+porcus | noun | porcus, -ī m. | pig, hog
+leno | noun | lēnō, -ōnis m. | pimp
+semita | noun | sēmita, -ae f. | path, side path
+denarius | noun | dēnārius, -iī m. | denarius (Roman silver coin)
+codex | noun | cōdex, cōdicis m. | book, account book
+metallum | noun | metallum, -ī n. | metal; mine
+pallium | noun | pallium, -ī n. | cloak (Greek style)
+merx | noun | merx, mercis f. | goods, merchandise
+sulcus | noun | sulcus, -ī m. | furrow
+conditor | noun | conditor, -ōris m. | founder
+aegre | adverb | aegrē | with difficulty, hardly
+omnipotens | adj | omnipotēns, omnipotentis | all-powerful
+sexus | noun | sexus, -ūs m. | sex (male or female)
+flagellum | noun | flagellum, -ī n. | whip
+sursum | adv | sūrsum | upward, up
+lutum | noun | lutum, -ī n. | mud
+penes | prep | penes | in the power of, with (+ acc.)
+ouum | noun | ōvum, -ī n. | egg
+medicamentum | noun | medicāmentum, -ī n. | drug, remedy
+bonum | noun | bonum, -ī n. | good, benefit; (pl.) goods, property
+fodio | verb | fodiō, fodere, fōdī, fossum | to dig
+autumnus | noun | autumnus, -ī m. | fall, autumn
+cognatus | noun | cognātus, -ī m. | blood relative
+libra | noun | lībra, -ae f. | pound (Roman weight); scales
+deorsum | adv | deorsum | downward, down
+erus | noun | erus, -ī m. | master (in comedy)
+comedo | verb | comedō, comedere, comēdī, comēsum | to eat up, devour
+quando | adverb | quandō | when; since; ever
+capra | noun | capra, -ae f. | goat (female)
+quamquam | conjunction | quamquam | although, and yet
+abundantia | noun | abundantia, -ae f. | abundance
+liberi | noun | līberī, -ōrum m. pl. | children (of a family)
+aduersus | adverb | adversus | against, facing, toward (+ acc.)
+aduersus2 | adjective | adversus, -a, -um | opposite, facing; unfavorable
+caro | noun | carō, carnis f. | flesh, meat
+dolium | noun | dōlium, -iī n. | big storage jar
+puteus | noun | puteus, -ī m. | well (for water)
+irritus | adj | irritus, -a, -um | of no effect, useless, invalid
+ficus | noun | fīcus, -ī f. | fig, fig tree
+uero | adverb | vērō | in truth, certainly; but
+multum | adverb | multum | much, a lot
+libertinus | noun | lībertīnus, -ī m. | freedman (as a class)
+coquo | verb | coquō, coquere, coxī, coctum | to cook; to ripen
+heus | intj | heus | hey there!
+undecim | num | ūndecim (indecl.) | eleven
+infans | noun | īnfāns, -ntis m./f. | baby, small child
+prandium | noun | prandium, -ī n. | lunch
+saltem | adv | saltem | at least, anyway
+quoque | conjunction | quoque | also, too
+ursus | noun | ursus, -ī m. | bear
+nasus | noun | nāsus, -ī m. | nose

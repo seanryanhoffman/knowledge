@@ -1,0 +1,56 @@
+name: Preterite and imperfect together
+goal: Tell what happened and set the scene around it
+words: mina, minero, desierto, rescatar, turno, máquina, estrecho, abrazar, sonar, asustar, escapar, repente, mientras, tierra, herido, aparecer, testigo, túnel, casco, grito, temblar, víctima
+- Film and photo | Every Spanish story uses both past tenses. The preterite is the film: each verb moves the story one step on. The imperfect is the photo behind it: what the place was like and what was going on. *Llovía y la calle estaba vacía. Un hombre abrió la puerta* (It was raining and the street was empty. A man opened the door). Two verbs of scenery, then one event.
+- Ask two questions | For each verb, ask which question it answers. "And then what happened?" takes the preterite. "What was it like at that moment?" takes the imperfect.
+t: question | tense | example
+t: What happened next? | preterite | Sonó el teléfono.
+t: What was going on? | imperfect | Yo dormía.
+t: What was it like? | imperfect | La casa era vieja.
+t: What used to happen? | imperfect | Comíamos a las dos.
+t: How did it all turn out? | preterite | Fue un buen año.
+- The interrupted action | One thing was in progress when another cut in. The long one is imperfect, the short one preterite: *Dormía cuando sonó el teléfono* (I was sleeping when the phone rang). You can turn it around: *Cuando sonó el teléfono, dormía*.
+- Long is not the same as imperfect | English speakers often think that anything that lasted a long time needs the imperfect. What counts is whether you look at it as finished. *Viví tres años en Lima* (I lived in Lima for three years) is a closed box, so it is preterite. *Vivía en Lima cuando conocí a Ana* (I was living in Lima when I met Ana) shows you in the middle of it. If you say how long the whole thing lasted, use the preterite.
+- Verbs whose English changes | With a few verbs the preterite marks the moment when a state begins or is put to the test, and English uses another word for it.
+t: verb | imperfect | preterite
+t: conocer | conocía, I knew | conocí, I met
+t: saber | sabía, I knew | supe, I found out
+t: querer | quería, I wanted to | quise, I tried to
+t: no querer | no quería, I didn't want to | no quise, I refused to
+t: poder | podía, I was able to | pude, I managed to
+- Signal words help, but do not decide | *De repente* (suddenly), *ayer*, *un día* and *entonces* usually bring an event. *Mientras*, *siempre* and *todos los días* usually bring the background. But the meaning decides, not the word: *Ayer hacía frío* describes the day, *Ayer fuimos al cine* reports what we did.
+- *Era* or *fue* | *Era* describes, *fue* sums up. *Era una noche oscura* opens a story. *Fue una noche terrible* looks back on the whole night and gives the verdict.
+d: Yo ___ cuando sonó el teléfono. (dormir) | dormía | in progress
+d: Ana cocinaba y, de repente, alguien ___ a la puerta. (tocar) | tocó | the event that cuts in
+d: ___ las once cuando llegamos al hotel. (ser) | Eran | the clock is scenery
+d: Ayer yo ___ a Marta por primera vez. (conocer) | conocí | met
+d: Cuando llegué a Lima, yo no ___ a nadie. (conocer) | conocía | knew: a state
+d: Mis padres ___ cinco años en Madrid y después volvieron a México. (vivir) | vivieron | a closed period
+d: Busqué por toda la casa y por fin ___ abrir la caja. (poder, yo: managed to) | pude | -
+d: Ayer yo ___ la verdad. (saber: found out) | supe | -
+d: Le ofrecí dinero, pero ella no ___ tomarlo. (querer: refused) | quiso | -
+d: Hacía sol, así que ayer nosotros ___ a la playa. (ir) | fuimos | one trip
+d: I was sleeping when you arrived. (tú; dormir) | Dormía cuando llegaste / Yo dormía cuando llegaste / Cuando llegaste, dormía / Cuando llegaste, yo dormía / Estaba durmiendo cuando llegaste / Cuando llegaste, estaba durmiendo / Yo estaba durmiendo cuando llegaste | background, then event
+d: The door was open, so I went in. (así que, entrar) | La puerta estaba abierta, así que entré / La puerta estaba abierta, así que yo entré | -
+d: It was three o'clock and I was hungry. | Eran las tres y tenía hambre / Eran las tres y yo tenía hambre | both are scenery
+d: We met in 2015. (conocerse) | Nos conocimos en 2015 / Nos conocimos en el 2015 / Nosotros nos conocimos en 2015 | -
+d: When I was ten, my family moved to Bogotá. (mudarse) | Cuando tenía diez años, mi familia se mudó a Bogotá / Cuando yo tenía diez años, mi familia se mudó a Bogotá / Mi familia se mudó a Bogotá cuando tenía diez años / Mi familia se mudó a Bogotá cuando yo tenía diez años | -
+d: She wanted to sleep, but the dog barked all night. (ladrar) | Quería dormir, pero el perro ladró toda la noche / Ella quería dormir, pero el perro ladró toda la noche | "all night" closes the period
+f: preterite : conocer, saber, querer, poder
+f: imperfect : dormir, estar, ser
+read: Los treinta y tres
+> El 5 de agosto de 2010, treinta y tres hombres trabajaban en una mina del norte de Chile. || On August 5, 2010, thirty-three men were working in a mine in the north of Chile.
+> De repente, oyeron un ruido terrible. La montaña se movió y cerró el único camino de salida. || Suddenly they heard a terrible noise. The mountain moved and closed the only way out.
+> Los hombres estaban vivos, pero nadie lo sabía. Estaban a casi setecientos metros bajo tierra. || The men were alive, but nobody knew it. They were almost seven hundred meters underground.
+> En el refugio había muy poca comida. Cada dos días, cada hombre comía un poco de atún y tomaba un poco de leche. || In the shelter there was very little food. Every two days, each man ate a little tuna and drank a little milk.
+> Arriba, en el desierto, las familias esperaban. Dormían cerca de la mina y no querían irse. || Above, in the desert, the families were waiting. They slept near the mine and did not want to leave.
+> Pasaron diecisiete días. Entonces una máquina llegó hasta el refugio. || Seventeen days went by. Then a machine reached the shelter.
+> Cuando la máquina volvió arriba, traía un papel. Decía: “Estamos bien en el refugio los 33.” || When the machine came back up, it was carrying a piece of paper. It said: "We are fine in the shelter, the 33 of us."
+> Todos lloraban y se abrazaban, pero los hombres tuvieron que esperar casi dos meses más. || Everyone was crying and hugging, but the men had to wait almost two more months.
+> El 13 de octubre salieron en una cápsula muy estrecha, uno por uno. El último minero en salir fue el jefe del turno. || On October 13 they came out in a very narrow capsule, one by one. The last miner to come out was the head of the shift.
+q: What were the men doing when the mountain moved? | Working in a mine | Sleeping in a shelter / Crossing the desert / Building a road
+q: How did people learn that the men were alive? | From a note that came up with a machine | From a phone call / From one man who escaped / From a noise in the ground
+q: How often did each man eat in the first days? | Every two days | Twice a day / Every morning / Once a week
+q: What did the families do? | They waited near the mine | They went back to the city / They went down into the mine / They sent food every day
+q: Which miner came out last? | The head of the shift | The youngest one / The oldest one / The one who wrote the note
+talk: Something surprising happened to you once. Tell a friend where you were, what the day was like and what you were doing, and then what suddenly happened. Your friend asks for details.

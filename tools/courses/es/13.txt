@@ -1,0 +1,57 @@
+name: It, him, her, them
+goal: Stop repeating nouns: say "I see it", "I know her", "I'm going to buy them"
+words: lo, los, las, alguien, nadie, llevar, invitar, olvidar, dejar, pagar, guardar, limpiar, lavar, cuidar, amar, dinero, tarjeta, regalo, paquete, anillo, correo, basura, cajón, bolsillo, carpeta, cartera, revista, noticia, propio, mismo, preparar
+- What a direct object is | The direct object is whoever or whatever the action lands on: in "I buy the bread", it is the bread. Once it is clear what you mean, a small word takes its place: *Compro el pan*, then *Lo compro* (I buy it).
+t: English | pronoun | example
+t: me | me | Ana me ve.
+t: you (one friend) | te | Te invito.
+t: him, it (masculine), you (formal, a man) | lo | Lo conozco.
+t: her, it (feminine), you (formal, a woman) | la | La conozco.
+t: us | nos | Nos ayudan.
+t: them, you all | los | Los veo.
+t: them, you all (all feminine) | las | Las veo.
+- It goes before the verb | English puts "it" after the verb, Spanish in front: *Lo veo* is word by word "it I see". *No* stands before both: *No lo veo*. The pronoun must match the noun you have in mind: *¿La llave? No la tengo. ¿Los boletos? No los tengo.*
+- With two verbs you have a choice | After *querer*, *poder*, *tener que* or *ir a*, put the pronoun before the first verb or attach it to the end of the second: *Lo quiero comprar* or *Quiero comprarlo*. Both mean the same. Never put it between the two verbs as a separate word.
+- The personal a | When the direct object is a definite person, put *a* before it: *Veo a Ana*, *Conozco a tu hermano*. There is nothing like it in English, so it is easy to forget. Things don't get it: *Veo la casa*. A loved pet does: *Busco a mi perro*. With *el* it becomes *al*: *Espero al médico*.
+- Where the a stays or goes | Use it also with *alguien*, *nadie* and *quién*: *No conozco a nadie*, *¿A quién buscas?* Leave it out after *hay* and usually after *tener*: *Hay un médico aquí*, *Tengo dos hermanos*. If you need just any doctor, not one in particular, say *Busco un médico*.
+- Lo for a whole idea | *Lo* can stand for something said or known, not just a noun: *Lo sé* (I know), *No lo creo* (I don't believe it). English often leaves this "it" out. *Lo siento* is "I'm sorry", word by word "I feel it".
+- When the object comes first | You can move the object to the front to stress it, but then you need the pronoun as well: *El pan lo compro yo, y la leche la traes tú* (I'll buy the bread, and you bring the milk). The order alone would not show who does what.
+d: ¿El café? ___ tomo sin azúcar. (it) | Lo | el café
+d: ¿Las llaves? No ___ encuentro. (them) | las | las llaves
+d: ¿La carta? ___ leo ahora. (it) | La | la carta
+d: ¿Tus tíos? ___ vemos cada domingo. (them) | Los | a mixed group is masculine
+d: Mis abuelos ___ invitan a comer. (us) | nos | -
+d: Espero ___ mi hermana. (the word that is missing) | a | personal a
+d: Todas las tardes visito ___ abuelo de Ana. (the) | al | a + el
+d: ¿A ___ buscas? (whom) | quién | the a goes first
+d: ¿El regalo? Voy a ___ mañana. (comprar + it) | comprarlo | attached to the plain verb
+d: El pan ___ compro yo. (the pronoun you need) | lo | the object stands first, so repeat it
+d: I know Ana. | Conozco a Ana / Yo conozco a Ana | personal a
+d: I don't have it. (la tarjeta) | No la tengo / Yo no la tengo | -
+d: I love you. (to one person) | Te amo / Te quiero / Yo te amo / Yo te quiero | querer to a person is "to love"
+d: Can you help me? (to a friend) | ¿Me puedes ayudar? / ¿Puedes ayudarme? / ¿Me ayudas? | two places for me
+d: We have to clean it. (la cocina) | Tenemos que limpiarla / La tenemos que limpiar / Nosotros tenemos que limpiarla / Nosotras tenemos que limpiarla | -
+d: I don't see anyone. | No veo a nadie / Yo no veo a nadie | a before nadie
+d: I know. (the fact) | Lo sé / Yo lo sé / Ya lo sé | lo cannot be left out
+f: present : cerrar, traer, ver
+read: La cartera
+> Marina toma el autobús cada mañana. Hoy ve una cartera negra en el piso. La toma y la abre. || Marina takes the bus every morning. Today she sees a black wallet on the floor. She picks it up and opens it.
+> Hay dinero, pero no hay teléfono ni dirección. Solo hay una tarjeta de la biblioteca con un nombre, Óscar Peña, y un papel. || There is money, but there is no phone number or address. There is only a library card with a name, Óscar Peña, and a piece of paper.
+> El papel es una lista de libros. Marina la lee dos veces y la guarda en el bolsillo. || The paper is a list of books. Marina reads it twice and puts it in her pocket.
+> Por la tarde va a la biblioteca. || In the afternoon she goes to the library.
+> Marina: Busco a Óscar Peña. ¿Lo conoce? || Marina: I'm looking for Óscar Peña. Do you know him?
+> Bibliotecaria: Claro que lo conozco. Viene todos los viernes. Puede esperarlo aquí. || Librarian: Of course I know him. He comes every Friday. You can wait for him here.
+> A las cinco llega un hombre joven. Está muy preocupado. || At five a young man arrives. He is very worried.
+> Marina: ¿Es su cartera? La tengo desde esta mañana. || Marina: Is this your wallet? I've had it since this morning.
+> Óscar la abre y la mira bien. || Óscar opens it and looks at it carefully.
+> Óscar: Muchas gracias. Pero falta algo. || Óscar: Thank you very much. But something is missing.
+> Marina: ¡El dinero está todo ahí! || Marina: The money is all there!
+> Óscar: El dinero no me importa. Busco una lista. || Óscar: I don't care about the money. I'm looking for a list.
+> Marina: ¡Ay, perdón! La tengo yo. Quiero leer los mismos libros. || Marina: Oh, sorry! I have it. I want to read the same books.
+> Óscar: Entonces, ¿por qué no los leemos juntos? || Óscar: Then why don't we read them together?
+q: Where does Marina find the wallet? | On the floor of the bus | In the library / In the street / In a café
+q: How does she know where to look for the owner? | There is a library card in it | There is an address in it / Óscar calls her / The driver knows him
+q: What is missing from the wallet? | A list of books | The money / A photo / The library card
+q: Why does Marina have the list? | She wants to read those books | She forgot to look at it / She thinks it is hers / The librarian gave it to her
+q: What does Óscar suggest? | Reading the books together | Going to the police / Having dinner / Buying a new wallet
+talk: You and your roommate are getting ready for a party. Say who buys, brings, cleans and prepares each thing without repeating the nouns, and decide whom you are going to invite.

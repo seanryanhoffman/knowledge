@@ -1,0 +1,59 @@
+name: King, city and wall
+goal: Use nouns like πόλις, βασιλεύς and γένος
+words: πόλις, βασιλεύς, γένος, φύσις, δύναμις, ὕβρις, πρᾶξις, ἱππεύς, ἱερεύς, ὄρος, ἔτος, τεῖχος, τέλος, πλῆθος, ἄστυ, ξίφος, ναῦς, βοῦς, ψεῦδος, χρησμός, στρατόπεδον, ἐσθής, ἀθηναῖος, πολέμιος, φόβος
+- Three small families | These nouns belong to the third declension, but their stems end in a vowel or in a *σ* that has vanished, so the endings have melted together. The three families are small, but you meet them on every page: *πόλις* (city), *βασιλεύς* (king) and *γένος* (family, kind).
+t: case | ἡ πόλις | ὁ βασιλεύς | τὸ γένος
+t: nominative singular | πόλις | βασιλεύς | γένος
+t: genitive singular | πόλεως | βασιλέως | γένους
+t: dative singular | πόλει | βασιλεῖ | γένει
+t: accusative singular | πόλιν | βασιλέα | γένος
+t: nominative plural | πόλεις | βασιλεῖς | γένη
+t: genitive plural | πόλεων | βασιλέων | γενῶν
+t: dative plural | πόλεσι(ν) | βασιλεῦσι(ν) | γένεσι(ν)
+t: accusative plural | πόλεις | βασιλέας | γένη
+- Like *πόλις* | They are nearly all feminine, and many are names of actions in *-σις*: *πρᾶξις* (action), *φύσις* (nature), *δύναμις* (power), *ὕβρις* (arrogance). English took over many of them: analysis, crisis. Nominative and accusative plural are the same. The accent in *πόλεως* and *πόλεων* breaks the rule about long last syllables; learn it by ear. *Ἄστυ* (town, as against the countryside) is their neuter cousin: *τοῦ ἄστεως*, *τὰ ἄστη*.
+- Like *βασιλεύς* | These are all men with a job or an origin: *ἱππεύς* (horseman), *ἱερεύς* (priest), *Δωριεύς* (Dorian). They have the vocative *ὦ βασιλεῦ*. In Plato's time you also find *βασιλῆς* for the nominative plural.
+- Like *γένος*: the great trap | *Γένος* looks like *λόγος* but is neuter, and the *-ος* belongs to the stem. So *τὸ τεῖχος* (wall), *τοῦ τείχους*, *τὰ τείχη*. Only the article tells you: *ὁ* with *-ος* is second declension, *τό* with *-ος* is this family. And *τείχη* is a plural, though it looks like a feminine singular in *-η*. Before you translate a word in *-η*, ask whether it could be "walls", "years" (*ἔτη*) or "mountains" (*ὄρη*).
+- Socrates belongs here | Many names in *-ης* have the same vanished *σ*: *Σωκράτης*, *τοῦ Σωκράτους*, *τῷ Σωκράτει*, *τὸν Σωκράτη*, *ὦ Σώκρατες*. So do *Διογένης* and *Δημοσθένης*. In the accusative you also find *Σωκράτην*.
+- The ship, the ox and Zeus | These go their own way and are worth learning by heart. The plural of *ναῦς* (warship, ship) turns up in every historian.
+t: case | ἡ ναῦς, ship | ὁ, ἡ βοῦς, ox, cow | ὁ Ζεύς
+t: nominative singular | ναῦς | βοῦς | Ζεύς
+t: genitive singular | νεώς | βοός | Διός
+t: dative singular | νηί | βοΐ | Διί
+t: accusative singular | ναῦν | βοῦν | Δία
+t: nominative plural | νῆες | βόες | -
+t: genitive plural | νεῶν | βοῶν | -
+t: dative plural | ναυσί(ν) | βουσί(ν) | -
+t: accusative plural | ναῦς | βοῦς | -
+- Peoples and enemies | The Greeks name a state by its people: *οἱ Ἀθηναῖοι* (the Athenians) make war, not "Athens". *Οἱ πολέμιοι* are the enemy in war, *ὁ ἐχθρός* a personal enemy.
+d: ὁ βασιλεὺς ἐν τῇ ___ μένει. (πόλις) | πόλει | place where: dative
+d: τὰ τῆς ___ τείχη μακρά ἐστιν. (πόλις) | πόλεως | genitive: -εως
+d: οἱ πολῖται τῷ ___ οὐ πείθονται. (βασιλεύς) | βασιλεῖ | πείθομαι + dative
+d: ὁ γέρων τὸν ___ θαυμάζει. (βασιλεύς) | βασιλέα | accusative: -έα
+d: οἱ ___ ἵππους τρέφουσιν. (ἱππεύς) | ἱππεῖς / ἱππῆς | nominative plural
+d: οἱ στρατιῶται ἐπὶ τοῦ ___ μένουσιν. (τεῖχος) | τείχους | neuter in -ος
+d: τὰ ___ τῆς χώρας λευκά ἐστιν. (ὄρος) | ὄρη | plural, though it ends in -η
+d: τὸ τεῖχος ἔργον πολλῶν ___ ἐστιν. (of many years: ἔτος) | ἐτῶν | genitive plural: -ῶν
+d: τῇ ___ τοῦ ποταμοῦ οὐ πιστεύω. (φύσις) | φύσει | -
+d: αἱ ___ τῶν πολεμίων μακραί εἰσιν. (ναῦς) | νῆες | -
+d: οἱ μαθηταὶ τοῦ ___ ἤκουον. (Σωκράτης) | Σωκράτους | ἀκούω + genitive of the person
+d: The priest takes the king's sword. | ὁ ἱερεὺς τὸ τοῦ βασιλέως ξίφος λαμβάνει / ὁ ἱερεὺς τὸ ξίφος τοῦ βασιλέως λαμβάνει / ὁ ἱερεὺς λαμβάνει τὸ τοῦ βασιλέως ξίφος / ὁ ἱερεὺς λαμβάνει τὸ ξίφος τοῦ βασιλέως | -
+d: The cities have walls. (ἔχω) | αἱ πόλεις τείχη ἔχουσιν / αἱ πόλεις ἔχουσι τείχη / αἱ πόλεις ἔχουσιν τείχη / τείχη ἔχουσιν αἱ πόλεις / αἱ πόλεις τείχη ἔχουσι | -
+d: The Athenians were guarding the ships. | οἱ Ἀθηναῖοι τὰς ναῦς ἐφύλαττον / οἱ Ἀθηναῖοι ἐφύλαττον τὰς ναῦς / τὰς ναῦς ἐφύλαττον οἱ Ἀθηναῖοι / τὰς ναῦς οἱ Ἀθηναῖοι ἐφύλαττον | accusative plural: ναῦς
+d: We don't know the end of the war. (γιγνώσκω) | τὸ τέλος τοῦ πολέμου οὐ γιγνώσκομεν / οὐ γιγνώσκομεν τὸ τέλος τοῦ πολέμου / τὸ τοῦ πολέμου τέλος οὐ γιγνώσκομεν / οὐ γιγνώσκομεν τὸ τοῦ πολέμου τέλος | -
+d: Arrogance destroys cities. (λύω) | ἡ ὕβρις πόλεις λύει / ἡ ὕβρις τὰς πόλεις λύει / ὕβρις πόλεις λύει / ἡ ὕβρις λύει τὰς πόλεις / τὰς πόλεις λύει ἡ ὕβρις / ἡ ὕβρις λύει πόλεις | -
+f: cases : πόλις, βασιλεύς, γένος, τεῖχος
+read: Κόδρος ὁ βασιλεύς
+> Κόδρος ἦν τῶν Ἀθηναίων βασιλεύς. τότε δὲ οἱ Δωριεῖς ἐπὶ τὴν πόλιν ἤρχοντο, καὶ πλῆθος ἱππέων πρὸς τοῖς τείχεσιν ἦν. || Codrus was king of the Athenians. At that time the Dorians were marching against the city, and a crowd of horsemen was by the walls.
+> χρησμὸς δ’ ἦν τοῖς Δωριεῦσιν· "τὴν μὲν πόλιν λαμβάνετε, τὸν δὲ βασιλέα μὴ ἀποκτείνετε." || Now the Dorians had an oracle: "Take the city, but do not kill the king."
+> ὁ Κόδρος τὸν χρησμὸν ἀκούει. "τὴν πόλιν," λέγει τοῖς ἱερεῦσιν, "οὐ τὰ τείχη σῴζει οὐδ’ αἱ νῆες, ἀλλ’ ἡ τῶν ἀνδρῶν ἀρετή." || Codrus hears of the oracle. "It is not the walls that save the city," he tells the priests, "nor the ships, but the courage of its men."
+> νυκτὸς οὖν ἐσθῆτα γεωργοῦ λαμβάνει καὶ ἐκ τοῦ ἄστεως εἰς τὸ τῶν πολεμίων στρατόπεδον ἔρχεται. || So at night he takes a farmer's clothes and goes out of the town into the enemy's camp.
+> ἐκεῖ τοῖς φύλαξι μάχεται, καὶ οἱ φύλακες τὸν "γεωργὸν" τοῖς ξίφεσιν ἀποκτείνουσιν. || There he fights with the guards, and the guards kill the "farmer" with their swords.
+> ὕστερον δὲ οἱ ἱερεῖς τῶν Ἀθηναίων ἥκουσι καὶ τὸ τοῦ βασιλέως σῶμα λαμβάνειν βούλονται. || Later the priests of the Athenians come and want to take the king's body.
+> οἱ Δωριεῖς τὸ ψεῦδος γιγνώσκουσι καὶ φόβῳ οἴκαδε φεύγουσιν. || The Dorians understand the deception and flee home in fear.
+> μετὰ δὲ Κόδρον οὐκ ἦν βασιλεὺς ἐν τῇ πόλει· τίς γὰρ ἄξιος ἦν; || And after Codrus there was no king in the city; for who was worthy?
+q: What does the oracle tell the Dorians not to do? | Kill the king | Burn the ships / Enter the temple / Fight at night
+q: What saves a city, according to Codrus? | The courage of its men | Its walls / Its ships / Its gods
+q: How does Codrus leave the town? | Dressed as a farmer | On a horse / With his priests / By ship
+q: Why was there no king after him? | No one was worthy | The Dorians forbade it / He had no city / The oracle said so
+talk: You guide a visitor through an ancient city. Name the king, the priests, the horsemen, the walls, the mountains and the ships, say whose they are, and what the city's strength is.

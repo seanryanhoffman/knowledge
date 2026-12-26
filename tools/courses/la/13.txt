@@ -1,0 +1,69 @@
+name: Three books at the price of nine
+goal: Say what happened, what had happened, and what will have happened
+words: emo, uendo, trado, reddo, perdo, cognosco, incendo, uerto, discedo, condo, contineo, postulo, muto, inquam, sacerdos, flamma, pretium, tres, sex, nemo, totus, nimis, iterum, ostendo, nihil
+- The perfect | The perfect tells what happened, one completed act after another: *vēnit, vīdit, vīcit* (he came, saw, conquered). It covers both "I called" and "I have called". The imperfect paints the background, the perfect moves the story: *Dormiēbam; nūntius intrāvit* (I was sleeping; a messenger came in).
+- One set of endings | All verbs, without exception, share these endings in the perfect, added to the perfect stem. Listen for *-istī* and *-istis*, and for the long *ē* in *-ērunt*.
+t: person | call | see | say
+t: I | vocāvī | vīdī | dīxī
+t: you, one | vocāvistī | vīdistī | dīxistī
+t: he, she, it | vocāvit | vīdit | dīxit
+t: we | vocāvimus | vīdimus | dīximus
+t: you, several | vocāvistis | vīdistis | dīxistis
+t: they | vocāvērunt | vīdērunt | dīxērunt
+- Principal parts | You cannot always guess the perfect stem, so a dictionary gives four forms: *mittō, mittere, mīsī, missum*. The third is the perfect "I". The fourth is needed for the passive, from unit 18 on. From now on, learn all four.
+t: way of making the perfect | present | perfect
+t: -āvī, -īvī (most of first and fourth) | vocō, audiō | vocāvī, audīvī
+t: -uī (most of second) | timeō, habeō | timuī, habuī
+t: -sī, -xī | mittō, dūcō, rīdeō | mīsī, dūxī, rīsī
+t: longer vowel | veniō, legō, emō | vēnī, lēgī, ēmī
+t: first sound doubled | currō, dō, perdō | cucurrī, dedī, perdidī
+t: new stem, or none | sum, vertō | fuī, vertī
+- *Venit* and *vēnit* | In a few verbs only the length of the vowel separates the present from the perfect: *venit* (he comes) and *vēnit* (he came), *legit* and *lēgit*, *emit* and *ēmit*. A few have the very same form in both, such as *ostendit* and *vertit*. In a real book, which prints no macrons, only the context tells you.
+- The pluperfect: had | Perfect stem plus the imperfect of *sum*: *vocāveram* (I had called), *vīderat* (he had seen). Use it for what was already over when something else happened: *Rēx discesserat; nūntius vēnit*.
+- The future perfect: will have | Perfect stem plus the future of *sum*, except that "they" is *-erint*: *vocāverō* (I will have called), *vīderint* (they will have seen). Latin uses it after *sī* where English has a plain present: *Sī librum ēmeris, gaudēbis* (If you buy the book, you'll be glad), because the buying must come first.
+t: person | had called | will have called
+t: I | vocāveram | vocāverō
+t: you, one | vocāverās | vocāveris
+t: he, she, it | vocāverat | vocāverit
+t: we | vocāverāmus | vocāverimus
+t: you, several | vocāverātis | vocāveritis
+t: they | vocāverant | vocāverint
+d: Rēx sacerdōtēs ___. (vocō; perfect) | vocāvit | -āvit
+d: Ego librum ___. (emō; perfect) | ēmī | ē is long in the perfect
+d: Hostēs urbem ___. (incendō; perfect) | incendērunt | they: -ērunt
+d: Cūr puerōs nōn ___, amīce? (audiō; perfect) | audīvistī | you, one: -istī
+d: Nōs nihil ___. (dīcō; perfect) | dīximus | dīxī, dīximus
+d: Mīlitēs ad flūmen ___. (currō; perfect) | cucurrērunt | first sound doubled: cucurrī
+d: Vōs bene ___, puerī. (labōrō; perfect) | labōrāvistis | several: -istis
+d: Nūntius herī ___. (veniō; yesterday) | vēnit | long ē: he came
+d: Omnēs iam ___. (discēdō; had left) | discesserant | discessī + -erant
+d: Cōnsul lēgem cognōscere volēbat, sed nēmō librum ___. (inveniō; had found) | invēnerat | pluperfect
+d: Sī pecūniam ___, laetus eris. (reddō, you, one; future perfect) | reddideris | the giving back comes first
+d: I came, I saw, I conquered. | Vēnī, vīdī, vīcī | Caesar's own words
+d: Nobody bought the books. | Nēmō librōs ēmit / Librōs nēmō ēmit | -
+d: The priests showed the temple to the king. | Sacerdōtēs rēgī templum ostendērunt / Sacerdōtēs templum rēgī ostendērunt | -
+d: What have you done? (to one) | Quid fēcistī / Quid ēgistī | the perfect also means "have done"
+d: The king had laughed. | Rēx rīserat | rīsī + -erat
+d: We were staying in the city; the enemy came. | In urbe manēbāmus; hostēs vēnērunt | background: imperfect; event: perfect
+f: perfect : uoco, uideo, mitto, uenio, do
+f: pluperfect : uoco, dico
+f: future perfect : uoco, facio
+read: Librī Sibyllae
+> Tarquinius Superbus Rōmae rēgnābat. Ōlim fēmina ignōta ad rēgem vēnit et novem librōs ostendit. || Tarquin the Proud was king at Rome. One day an unknown woman came to the king and showed him nine books.
+> "Verba deōrum continent," inquit. "Librōs tibi vēndere volō." Pretium ingēns postulāvit. || "They contain the words of the gods," she said. "I want to sell you the books." She asked an enormous price.
+> "Nimis postulās!" inquit rēx et rīsit. || "You ask too much!" said the king, and laughed.
+> Fēmina trēs librōs in flammam iēcit. "Sex librōs habeō," inquit. "Pretium nōn mūtāvī." || The woman threw three books into the flames. "I have six books," she said. "I have not changed the price."
+> Rēx iterum rīsit. Fēmina trēs aliōs librōs incendit. || The king laughed again. The woman burned three more books.
+> "Trēs manent. Pretium nōn mūtāvī." || "Three remain. I have not changed the price."
+> Iam nēmō rīdēbat. Rēx sacerdōtēs vocāvit. || Now nobody was laughing. The king called the priests.
+> "Male fēcistī!" dīxērunt. "Sī librōs nōn ēmeris, omnia perdēs." || "You have done badly!" they said. "If you do not buy the books, you will lose everything."
+> Itaque rēx pretium tōtum trādidit et trēs librōs accēpit. || So the king handed over the whole price and received three books.
+> Fēmina discessit, et nēmō posteā fēminam vīdit. || The woman left, and nobody saw her afterward.
+> Rōmānī librōs in templō Iovis condidērunt. || The Romans stored the books in the temple of Jupiter.
+> Tarquinius novem librōs emere potuerat; trēs ēmit. || Tarquin could have bought nine books; he bought three.
+q: What do the books contain? | The words of the gods | The laws of Rome / Songs of kings / Names of citizens
+q: What does the woman do when the king laughs? | She burns three books | She lowers the price / She leaves / She calls the priests
+q: How does the price change? | It stays the same | It doubles / It falls by a third / She gives the last ones away
+q: Who makes the king change his mind? | The priests | His wife / The woman / The people
+q: Where did the Romans keep the books? | In the temple of Jupiter | In the king's house / In the forum / In a cave
+talk: You were a servant at King Tarquin's court and saw the woman with the nine books. Tell what happened step by step, what had happened before the priests came, and what the king should have done.

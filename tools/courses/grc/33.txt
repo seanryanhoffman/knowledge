@@ -1,0 +1,59 @@
+name: Lysias: a story told in court
+goal: Follow an Athenian telling the jury what happened in his house
+words: ἀπροσδόκητος, κλαίω, πυνθάνομαι, ἄσμενος, πειράω, προστίθημι, προσποιέω, ἐφέλκω, ἐνθυμέομαι, ὑπονοέω, νύκτωρ, γείτων, φάσκω, πρόειμι, ἄπειμι, ἀνίστημι, δεῖπνον
+- The case | Lysias (about 445 to 380 BC) wrote speeches for others to deliver, since every Athenian had to speak for himself in court. Here a plain man named Euphiletus is on trial for his life. He has killed Eratosthenes, whom he caught in bed with his wife, and claims that the law allowed it. Lysias gives him the voice of an honest, slightly slow husband. In this part he tells how he was fooled in his own house.
+- The house | At the start of the marriage the women lived upstairs, as was usual. After the baby came, the wife moved down so that she would not have to use the stairs at night, and the husband slept above. So she could go "to the baby" whenever she wished, and nobody thought anything of it.
+- Setting the scene with the genitive | Lysias strings short genitive absolutes in front of the main verb: *προϊόντος τοῦ χρόνου* (as time went on), *ἐρομένου μου* (when I asked). *Προϊόντος* comes from *πρόειμι*, a compound of *εἶμι* (go). Its cousins fill this page: *ἀπιέναι* (to go away), *ἀπιοῦσα* (going away).
+- The tense that paints | The imperfects show the scene lasting or repeated: *ἐβόα* (it kept crying), *ἐκέλευον* (I kept telling her), *ἐγέλων* (I was laughing), *ἐσιώπων* (I kept quiet). The aorists move on to the next thing: *τὴν θύραν ἀνέῳξεν* (she opened the door). For the most dramatic moment he slips into the present: *τὴν κλεῖν ἐφέλκεται* (she pulls out the key).
+- In a lively story the subjunctive stays | After a past verb a purpose may have the optative, but Lysias keeps the subjunctive, which brings the plan before your eyes: *ἵνα ταῦτα ποιῇ, ἵνα παύσηται κλᾶον* (so that it would stop crying; *παύομαι* takes a participle, and *κλᾶον* is the Attic form of *κλαῖον*). In the reported question he does use the optative: *ἠρόμην τί ψοφοῖεν* (I asked why they were making a noise).
+- Words that run together | When a word ending in a vowel meets one that begins with a vowel, Attic often melts them. A small hook like a breathing marks the place. The first word is nearly always *καί* or the article.
+t: written | stands for | meaning
+t: κἀγώ | καὶ ἐγώ | and I
+t: κἀκεῖνος | καὶ ἐκεῖνος | and he
+t: τἀληθῆ | τὰ ἀληθῆ | the truth
+t: τἆλλα | τὰ ἄλλα | the rest
+t: ἁνήρ | ὁ ἀνήρ | the man
+- To be in a state: *ἔχω* | With an adverb *ἔχω* means "be": *οὕτως ἔχει* (that is how it is), *καλῶς ἔχω* (I am well), *κακῶς εἶχεν* (he was in a bad way). So *ταῦτα οὕτως ἔχειν ἡγούμην* is "I supposed that this was so". English "have" leads you astray here.
+- As if: *ὡς ἄν* | With a participle *ὡς ἄν* means "as someone would who": *ὡς ἂν ἀσμένη με ἑωρακυῖα* is "as if she were glad to have seen me". The husband only sees the trick now, while he is telling it.
+d: ___ τοῦ χρόνου ἧκον ἐξ ἀγροῦ. (πρόειμι, "as time went on") | Προϊόντος | genitive absolute
+d: Τὸ παιδίον ἐβόα ___ ἡ μήτηρ ἀπίῃ. ("so that") | ἵνα | -
+d: Ἐκέλευον αὐτὴν ἀπιέναι, ἵνα τὸ παιδίον ___. (παύομαι, aorist subjunctive) | παύσηται | -
+d: Τὸ παιδίον οὐκ ἐπαύσατο ___. (κλαίω, present participle) | κλαῖον / κλᾶον | neuter, after παύομαι
+d: ___ μὲν ἐγέλων, ἐκείνη δὲ ἀπῄει. (καὶ ἐγώ, run together) | Κἀγὼ | -
+d: Ἠρόμην τί αἱ θύραι νύκτωρ ___. (ψοφέω, present optative, "were making a noise") | ψοφοῖεν | reported question
+d: Ἔφασκεν οὐδὲν ___. (ἀκούω, aorist infinitive, "that she had heard nothing") | ἀκοῦσαι | φάσκω like φημί
+d: Ταῦτα οὕτως ___ ἡγούμην. (ἔχω, "that this was so") | ἔχειν | ἔχω with an adverb: be
+d: ___ μου τί γένοιτο, οὐδὲν ἀπεκρίνατο. (ἠρόμην, participle, "when I asked") | Ἐρομένου | genitive absolute
+d: Ἐγὼ ταῦτα ἀκούσας ___. (σιωπάω, imperfect, "kept quiet") | ἐσιώπων | -
+d: The child was crying. (παιδίον, βοάω, imperfect) | Τὸ παιδίον ἐβόα / Ἐβόα τὸ παιδίον | -
+d: The man was inside. (ἄνθρωπος, ἔνδον) | Ὁ ἄνθρωπος ἔνδον ἦν / Ἔνδον ἦν ὁ ἄνθρωπος / Ὁ ἄνθρωπος ἦν ἔνδον | -
+d: I kept telling my wife to go away. (κελεύω, imperfect; ἄπειμι) | Τὴν γυναῖκα ἐκέλευον ἀπιέναι / Ἐκέλευον τὴν γυναῖκα ἀπιέναι / Τὴν γυναῖκα ἀπιέναι ἐκέλευον / Ἐγὼ τὴν γυναῖκα ἐκέλευον ἀπιέναι | accusative and infinitive
+d: At first she did not want to. (τὸ μὲν πρῶτον, ἐθέλω, imperfect) | Τὸ μὲν πρῶτον οὐκ ἤθελεν / Τὸ μὲν πρῶτον οὐκ ἤθελε | -
+d: That is how it is. (ταῦτα, οὕτως, ἔχω) | Ταῦτα οὕτως ἔχει / Οὕτως ἔχει ταῦτα / Ταῦτα ἔχει οὕτως | -
+d: I am well. (καλῶς, ἔχω) | Καλῶς ἔχω / Ἔχω καλῶς / Ἐγὼ καλῶς ἔχω | not εἰμί
+f: imperfect : κελεύω, σιωπάω, γελάω
+f: middle imperfect : ἡγέομαι, ὀργίζω
+f: present optative : ποιέω, λέγω
+read: Ἡ θύρα τῆς νυκτός
+src: Lysias, On the Murder of Eratosthenes (1) 11-14
+> προϊόντος δὲ τοῦ χρόνου, ὦ ἄνδρες, ἧκον μὲν ἀπροσδοκήτως ἐξ ἀγροῦ, || As time went on, gentlemen, I came home unexpectedly from the country,
+> μετὰ δὲ τὸ δεῖπνον τὸ παιδίον ἐβόα καὶ ἐδυσκόλαινεν ὑπὸ τῆς θεραπαίνης ἐπίτηδες λυπούμενον, ἵνα ταῦτα ποιῇ· || and after dinner the baby cried and fussed, because the servant girl was hurting it on purpose, to make it do so;
+> ὁ γὰρ ἄνθρωπος ἔνδον ἦν· ὕστερον γὰρ ἅπαντα ἐπυθόμην. || for the man was in the house; I found it all out later.
+> καὶ ἐγὼ τὴν γυναῖκα ἀπιέναι ἐκέλευον καὶ δοῦναι τῷ παιδίῳ τὸν τιτθόν, ἵνα παύσηται κλᾶον. || And I told my wife to go and give the baby the breast, so that it would stop crying.
+> ἡ δὲ τὸ μὲν πρῶτον οὐκ ἤθελεν, ὡς ἂν ἀσμένη με ἑωρακυῖα ἥκοντα διὰ χρόνου· || At first she would not go, as if she were glad to see me home after so long;
+> ἐπειδὴ δὲ ἐγὼ ὠργιζόμην καὶ ἐκέλευον αὐτὴν ἀπιέναι, "ἵνα σύ γε" ἔφη "πειρᾷς ἐνταῦθα τὴν παιδίσκην· || but when I grew angry and told her to leave, "Yes, so that you", she said, "can have a try at the maid here;
+> καὶ πρότερον δὲ μεθύων εἷλκες αὐτήν." || once before, too, when you were drunk, you pulled her about."
+> κἀγὼ μὲν ἐγέλων, ἐκείνη δὲ ἀναστᾶσα καὶ ἀπιοῦσα προστίθησι τὴν θύραν, || I laughed, and she got up and, as she left, closed the door,
+> προσποιουμένη παίζειν, καὶ τὴν κλεῖν ἐφέλκεται. || pretending that it was a joke, and pulled out the key.
+> κἀγὼ τούτων οὐδὲν ἐνθυμούμενος οὐδ’ ὑπονοῶν ἐκάθευδον ἄσμενος, ἥκων ἐξ ἀγροῦ. || And I thought nothing of it and suspected nothing, but slept gladly, having come in from the country.
+> ἐπειδὴ δὲ ἦν πρὸς ἡμέραν, ἧκεν ἐκείνη καὶ τὴν θύραν ἀνέῳξεν. || When it was nearly day, she came and opened the door.
+> ἐρομένου δέ μου τί αἱ θύραι νύκτωρ ψοφοῖεν, || When I asked why the doors had made a noise in the night,
+> ἔφασκε τὸν λύχνον ἀποσβεσθῆναι τὸν παρὰ τῷ παιδίῳ, εἶτα ἐκ τῶν γειτόνων ἐνάψασθαι. || she said that the lamp beside the baby had gone out, and that she had then got a light from the neighbors.
+> ἐσιώπων ἐγὼ καὶ ταῦτα οὕτως ἔχειν ἡγούμην. || I said nothing and believed that this was so.
+q: Πόθεν ἧκεν ὁ ἀνήρ; | Ἐξ ἀγροῦ | Ἐξ ἀγορᾶς / Ἐκ τοῦ δικαστηρίου / Ἐκ τῆς νεώς
+q: Διὰ τί τὸ παιδίον ἐβόα; | Ἡ θεράπαινα αὐτὸ ἐλύπει | Ὁ λύχνος ἀπεσβέσθη / Ὁ πατὴρ ὠργίζετο / Ἡ θύρα ἐψόφει
+q: Τί ἐποίησεν ἡ γυνὴ ἀπιοῦσα; | Τὴν θύραν προσέθηκεν | Τὸν λύχνον ἔλαβεν / Τὸ παιδίον ἔλιπεν / Τοὺς γείτονας ἐκάλεσεν
+q: Τί ἤκουσεν ὁ ἀνὴρ τῆς νυκτός; | Τὰς θύρας | Τοὺς κύνας / Τοὺς γείτονας / Ἀδελφὸν λέγοντα
+q: Τί ἐποίει ὁ ἀνὴρ ταῦτα ἀκούσας; | Ἐσιώπα | Ἐβόα / Ἐδάκρυεν / Τοὺς δικαστὰς ἐκάλει
+ok: ψοφοῖεν, ἐδυσκόλαινεν, ἐπίτηδες, παιδίσκην, ἀποσβεσθῆναι, ἐνάψασθαι
+talk: You are the husband before the jury. Tell in short, honest sentences how you came home, what the child, the maid and your wife did, and what you asked in the morning; the tutor is a juror who cannot believe you noticed nothing.

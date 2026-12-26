@@ -1,0 +1,57 @@
+name: Se: when nobody in particular does it
+goal: Say how things are done, read signs, and explain accidents without blaming yourself
+words: semilla, moneda, falso, olla, chile, leyenda, convento, bandeja, grano, derramar, moler, emperador, mercancía, valer, cultivar, cultivo, capital, antepasado, azteca, lejano
+ok: book
+- One, you, people | *Se* + the *ella* form speaks of people in general: *Aquí se come bien* (You eat well here), *¿Cómo se dice?* (How do you say it?), *Se trabaja mucho* (People work a lot). English uses "you", "they", "people" or "one". Spanish does not need any of them.
+- Things: the verb agrees | When a thing is involved, the verb agrees with it: *Se vende una casa* (A house is for sale), *Se venden casas* (Houses for sale). Think of it as "houses are sold". This is how Spanish says most of what English puts in the passive: *El chocolate se hace con cacao* (Chocolate is made from cacao).
+- People: *se* + singular + *a* | With people the verb stays singular and they get the personal *a*: *Se busca a los testigos* (The witnesses are being sought), *Aquí se ayuda a todos* (Everyone is helped here). *Se buscan los testigos* could mean that they are looking for each other.
+- Reading signs | You will see it on every street: *Se vende* (For sale), *Se alquila* (For rent), *Se prohíbe fumar* (No smoking), *Se habla inglés* (English spoken).
+- It happened to me: *se me cayó* | For accidents Spanish lets the thing do it and makes you the one it happens to. *Se me cayó el vaso* is word for word "the glass fell on me", in English "I dropped the glass". It sounds natural, not like an excuse. The order is *se*, then the person, then the verb.
+t: who | I, you, she lost the keys
+t: a mí | Se me perdieron las llaves.
+t: a ti | Se te perdieron las llaves.
+t: a Ana, a él, a usted | Se le perdieron las llaves.
+t: a nosotros | Se nos perdieron las llaves.
+t: a ellos, a ustedes | Se les perdieron las llaves.
+- The verb follows the thing | In that pattern the thing is the subject, so it decides: *Se me olvidó el libro*, but *Se me olvidaron los libros*. The most common verbs here are *caer*, *olvidar*, *perder*, *romper*, *acabar* and *quemar*. Do not add "my": *Se me rompió el celular*, not *mi celular*.
+- Other ways to say "they" | *Dicen que va a llover* means "They say it's going to rain", with no *ellos*. *Uno* is "one": *Uno nunca sabe*. You need *uno* when the verb already has a *se* of its own: *Uno se acostumbra a todo* (You get used to everything).
+d: Aquí ___ español. (hablar, with se) | se habla | -
+d: En esta tienda ___ zapatos. (vender, with se) | se venden | agrees with zapatos
+d: ¿Cómo ___ “book” en español? (decir, with se) | se dice | -
+d: Se ___ a dos secretarias. (buscar) | busca | with a person and a: singular
+d: Anoche se me ___ las llaves. (olvidar) | olvidaron | agrees with las llaves
+d: A Juan se ___ rompió el vaso. (to him) | le | -
+d: Compramos demasiado y se ___ acabó el dinero. (to us) | nos | -
+d: Ana, ¿se ___ perdió el pasaporte? (to you, tú) | te | -
+d: Aquí ___ fumar. (prohibir, with se) | se prohíbe | accent on the í
+d: El chocolate ___ con cacao. (hacer, with se) | se hace | is made
+d: ___ que esa casa tiene fantasmas. (decir: they say) | Dicen | no ellos
+d: You eat well here. (with se) | Aquí se come bien / Se come bien aquí | people in general
+d: Bicycles are rented here. (alquilar, with se) | Aquí se alquilan bicicletas / Se alquilan bicicletas aquí / Se alquilan bicicletas | -
+d: I dropped the plate. (caer) | Se me cayó el plato / El plato se me cayó / A mí se me cayó el plato | the plate is the subject
+d: We forgot the tickets. (olvidar, with se; boletos) | Se nos olvidaron los boletos / A nosotros se nos olvidaron los boletos / Los boletos se nos olvidaron | -
+d: How do you open this box? (with se) | ¿Cómo se abre esta caja? | -
+d: One never knows. (with uno) | Uno nunca sabe / Uno no sabe nunca | -
+f: preterite : caer, olvidar, romper, perder
+f: present : hacer, vender, decir, abrir
+read: Dinero que se comía
+> Hoy se dice que el dinero no crece en los árboles. En el México antiguo, sí crecía. || Today they say that money doesn't grow on trees. In ancient Mexico, it did.
+> En los mercados de los mexicas se pagaba con granos de cacao. || In the markets of the Mexica, people paid with cacao beans.
+> El cacao no se podía cultivar en la capital, porque necesita calor y lluvia. || Cacao could not be grown in the capital, because it needs heat and rain.
+> Se traía de tierras lejanas, y muchos pueblos lo entregaban como impuesto al emperador. || It was brought from distant lands, and many peoples handed it over as a tax to the emperor.
+> Se conserva una lista de precios de 1545, de Tlaxcala. Un tamal se vendía por un grano; un pavo costaba unos cien. || A price list from 1545, from Tlaxcala, has been preserved. A tamale was sold for one bean; a turkey cost about a hundred.
+> Con los mismos granos se preparaba el chocolate, pero no se parecía al nuestro. || Chocolate was made with the same beans, but it was not like ours.
+> Se molía el cacao, se mezclaba con agua y especias, a veces con chile, y se tomaba amargo y con mucha espuma. || The cacao was ground, it was mixed with water and spices, sometimes with chile, and it was drunk bitter and with a lot of foam.
+> Era la bebida de los ricos. Tomarla era, de verdad, beberse el dinero. || It was the drink of the rich. To have it was, truly, to drink your money.
+> Y donde hay dinero, hay dinero falso. || And where there is money, there is fake money.
+> Algunos vendedores abrían la cáscara con cuidado, sacaban el cacao y la llenaban de barro. || Some sellers would open the shell carefully, take out the cacao and fill it with mud.
+> Por eso se tocaba cada grano antes de aceptarlo. || That is why each bean was felt before it was accepted.
+> El chocolate también tiene sus leyendas. Se cuenta que en un convento de Puebla, a un cocinero nervioso se le cayó una bandeja en la olla del pavo. || Chocolate has its legends too. The story goes that in a convent in Puebla, a nervous cook dropped a tray into the turkey pot.
+> Llevaba chiles, especias y chocolate. Así, dicen, nació el mole. || It was carrying chiles, spices and chocolate. That, they say, is how mole was born.
+> Seguramente no es cierto. Pero es la mejor excusa del mundo cuando a uno se le cae algo en la cocina. || It is surely not true. But it is the best excuse in the world when you drop something in the kitchen.
+q: ¿Para qué se usaban los granos de cacao en los mercados? | Para pagar | Para pesar la mercancía / Para adornar las calles / Para dar de comer a los animales
+q: ¿Por qué no se cultivaba cacao en la capital? | Porque necesita calor y lluvia | Porque estaba prohibido / Porque nadie lo quería / Porque no había espacio
+q: ¿Cómo se tomaba el chocolate? | Amargo y con espuma | Con leche y azúcar / Muy dulce / Solo con pan
+q: ¿Cómo se hacía el dinero falso? | Se llenaba la cáscara de barro | Se pintaban piedras / Se molía el cacao con agua / Se usaban granos de maíz
+q: Según la leyenda, ¿qué le pasó al cocinero? | Se le cayó una bandeja en la olla | Se le quemó el pavo / Se le olvidó el chile / Se le perdió el dinero
+talk: You borrowed a friend's apartment for a week and several things went wrong. Explain what got lost, broken, burned or forgotten, and then ask how things are done in this building: garbage, doors, noise, hot water.

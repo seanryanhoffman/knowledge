@@ -1,0 +1,21 @@
+# The Spanish course: header for tools/build_courses.py (format: HOW.txt). level: code | what you can do | first unit | last unit | words per unit
+name: Spanish
+native: Español
+lang: es
+speech: es-MX
+english first: 30
+goal: From your first word to full fluency: follow any conversation, read a novel, argue your point.
+time: About 5,000 words in 50 units. The US State Department's language school counts 24 to 30 weeks of full-time classes, 600 to 750 hours plus homework, to reach working fluency. An hour a day gets you there in two to three years; two hours, in about half that.
+level: A1 | Get by with simple sentences | 1 | 10 | 60
+level: A2 | Handle everyday life, talk about the past | 11 | 20 | 80
+level: B1 | Hold a real conversation, say what you want and hope | 21 | 30 | 100
+level: B2 | Follow native speakers, argue and explain | 31 | 40 | 120
+level: C1 | Speak easily about anything, read literature | 41 | 50 | 140
+about: Which Spanish | Latin American Spanish as in Mexico, which every Spanish speaker understands. Vosotros, vos and the words of Spain and other countries are taught in unit 39.
+about: What makes you fluent | The units give you the words, the grammar and the reading. Speaking comes only from speaking: do the Talk step of every unit out loud, and from unit 20 on add people. Listen to real Spanish every day, even ten minutes.
+more: Dreaming Spanish | https://www.dreaming.com/spanish | Hundreds of hours of videos you can follow from the first week, sorted by level. Hours of listening are what the course cannot give you.
+more: Language Transfer: Complete Spanish | https://www.languagetransfer.org/complete-spanish | Free audio lessons that make you build sentences aloud. Good beside units 1 to 20.
+more: BBC News Mundo | https://www.bbc.com/mundo | News and long reads in Latin American Spanish, from about unit 25.
+more: Radio Ambulante | https://radioambulante.org | True stories from all over Latin America, with transcripts, from about unit 30.
+more: italki | https://www.italki.com | Paid lessons and conversation with teachers by video. Two half-hours a week from unit 10 on do more for your speaking than anything else.
+more: SpanishDict | https://www.spanishdict.com | Dictionary with every verb form.

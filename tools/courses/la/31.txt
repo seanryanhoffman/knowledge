@@ -1,0 +1,69 @@
+name: Go, carry, become; Nepos
+goal: Handle the irregular verbs, say what is allowed and feared, and read your first real author
+words: casus, alienus, huc, usus, sumo, aduersus, existimo, undique, multitudo, accido, defero, appareo, posterus, scilicet, consuetudo, postulo, arbitrium, uenenum, aedificium, prospicio, recuso, pristinus, castellum, renuntio, insidiae, comprehendo, hospitium, ceno, foris, circumeo
+- *Eō* (go) | The stem is a bare *i*, which becomes *e* before *a, o, u*. It is short but everywhere, mostly in compounds: *abeō* (go away), *redeō* (come back), *trānseō* (cross), *circumeō* (go round), *pereō* (perish). The future is *ībō*, not a form in *-am*.
+t: tense | I | he, she, it | they
+t: present | eō | it | eunt
+t: imperfect | ībam | ībat | ībant
+t: future | ībō | ībit | ībunt
+t: perfect | iī | iit | iērunt
+t: present subjunctive | eam | eat | eant
+t: imperfect subjunctive | īrem | īret | īrent
+- *Ferō* (carry, bear) | A normal *mittō* verb that has lost a vowel in a few forms, with two borrowed stems: *ferō, ferre, tulī, lātum*. Its compounds change the prefix: *afferō, attulī, allātum* (bring to), *dēferō* (report), *referō* (bring back). *Fertur* means "it is said".
+- *Fīō* (become, be done) | It is the passive of *faciō* in the present tenses: *Quid fit?* (What is happening?). The infinitive is *fierī*, the perfect is *factus sum*. *Fierī potest ut* means "it is possible that". The *ī* stays long even before a vowel, except in *fierī* and *fierem*.
+t: person | eō | ferō | fīō
+t: I | eō | ferō | fīō
+t: you, one | īs | fers | fīs
+t: he, she, it | it | fert | fit
+t: we | īmus | ferimus | fīmus
+t: you, several | ītis | fertis | fītis
+t: they | eunt | ferunt | fīunt
+- Verbs without a person | Some verbs have only an "it" form. Look at the case of the person: English makes that person the subject, so "I am allowed" is *mihi licet*. With *paenitet* and *pudet* (be ashamed) the person is accusative and the cause is genitive.
+t: verb | person | example
+t: licet (may) | dative | Tibi abīre licet. (You may go.)
+t: placet (it pleases) | dative | Mihi manēre placet. (I like to stay.)
+t: oportet (ought to) | accusative | Mē labōrāre oportet. (I ought to work.)
+t: paenitet (regret) | accusative | Mē factī paenitet. (I regret the deed.)
+t: accidit (it happens) | ut + subjunctive | Accidit ut abessem. (It happened that I was away.)
+- Afraid that | Fearing grows out of a wish. *Timeō. Nē veniat!* (I'm afraid. May he not come!) runs together as *Timeō nē veniat*: I'm afraid that he will come. So *nē* here means "that", and "that ... not" is *nē nōn* or *ut*. This is the most misread construction in Latin.
+- Nepos and Hannibal | Cornelius Nepos, a friend of Cicero and Catullus, wrote short, plain lives of famous men. Here it is 183 BC. Hannibal, the great enemy of Rome, is an old man in exile, a guest of King Prusias of Bithynia, in what is now Turkey. The Romans hear of it. From this unit on there are no macrons in the readings, as in real books.
+- Help with the text | *Quī* at the start of a sentence just means "and he": *Quī imperāvit eī*. *Patrēs cōnscrīptī* are the senators. *Aedificārat* and *cōnsuērat* are short for *aedificāverat* and *cōnsuēverat*. *Mūnerī* is "as a gift", *ūsū venīre* is "to happen". The long middle sentence after *recūsāvit* reports what Prusias said: let them arrest him themselves, if they could.
+d: Mīlitēs domum ___. (eō, present) | eunt | -
+d: Puer aedificium celeriter ___. (circumeō, perfect) | circumiit / circumīvit | -
+d: Lēgātī haec ad senātum ___. (dēferō, perfect) | dētulērunt / dētulēre | the perfect of ferō is tulī
+d: Hoc onus ___ nōn possum. (ferō) | ferre | -
+d: Omnia celeriter ___. (fīō, "are being done") | fīunt | -
+d: Hoc sine tē ___ nōn potest. (fīō, "be done") | fierī | infinitive
+d: Hostēs adsunt: vereor ___ urbs capiātur. (that) | nē | after fearing, nē is "that"
+d: Hannibal timēbat nē ā Rōmānīs ___. (capiō) | caperētur | past main verb, passive
+d: ___ hīc manēre nōn licet. (tū) | Tibi | licet takes the dative
+d: ___ verbōrum meōrum paenitet. (ego) | Mē | the person is accusative
+d: Eō diē accidit ut rēx in urbe ___. (sum) | esset | accidit is past here
+d: Quid mē facere ___? ("ought I", present) | oportet | -
+d: We are going home. (eō) | Domum īmus / Īmus domum / Nōs domum īmus | -
+d: I'm afraid that he will come. (timeō) | Timeō nē veniat | -
+d: I'm afraid that he will not come. (timeō) | Timeō nē nōn veniat / Timeō ut veniat | -
+d: The slaves brought water. (ferō) | Servī aquam tulērunt / Servī tulērunt aquam | -
+d: You may go away. (to one; licet, abeō) | Tibi abīre licet / Licet tibi abīre / Abīre tibi licet / Tibi licet abīre | -
+d: What is happening? (fīō) | Quid fit | -
+f: present : eo, fero, fio
+f: present subjunctive : eo, fero, fio
+f: future : eo, fero
+read: Hannibal's last day
+src: Cornelius Nepos, Hannibal, 12
+> Quae dum in Asia geruntur, accidit casu, ut legati Prusiae Romae apud T. Quintium Flamininum consularem cenarent atque ibi de Hannibale mentione facta ex his unus diceret eum in Prusiae regno esse. || While this was going on in Asia, it happened by chance that envoys of Prusias were dining in Rome with the former consul Titus Quinctius Flamininus, and that, when Hannibal was mentioned there, one of them said that he was in the kingdom of Prusias.
+> Id postero die Flamininus senatui detulit. || The next day Flamininus reported this to the senate.
+> Patres conscripti, qui Hannibale vivo numquam se sine insidiis futuros existimarent, legatos in Bithyniam miserunt, in his Flamininum, qui ab rege peterent, ne inimicissimum suum secum haberet sibique dederet. || The senators, since they thought that they would never be free of plots while Hannibal was alive, sent envoys to Bithynia, among them Flamininus, to ask the king not to keep their worst enemy with him but to hand him over to them.
+> His Prusia negare ausus non est: illud recusavit, ne id a se fieri postularent, quod adversus ius hospitii esset: ipsi, si possent, comprehenderent; locum ubi esset, facile inventuros. || Prusias did not dare to say no to them; one thing he refused: they should not demand that he do something that was against the law of hospitality. Let them arrest him themselves, if they could; they would easily find the place where he was.
+> Hannibal enim uno loco se tenebat, in castello, quod ei a rege datum erat muneri, idque sic aedificarat, ut in omnibus partibus aedificii exitus haberet, scilicet verens, ne usu veniret, quod accidit. || For Hannibal kept to one place, a fortress that the king had given him as a present, and he had built it so that it had exits in every part of the building, evidently fearing that what did happen would happen.
+> Huc cum legati Romanorum venissent ac multitudine domum eius circumdedissent, puer ab ianua prospiciens Hannibali dixit plures praeter consuetudinem armatos apparere. || When the envoys of the Romans had come here and surrounded his house with a crowd of men, a slave looking out from the door told Hannibal that more armed men than usual were to be seen.
+> Qui imperavit ei, ut omnes fores aedificii circumiret ac propere sibi nuntiaret, num eodem modo undique obsideretur. || He ordered him to go round all the doors of the building and quickly report to him whether it was surrounded in the same way on every side.
+> Puer cum celeriter, quid esset, renuntiasset omnisque exitus occupatos ostendisset, sensit id non fortuito factum, sed se peti neque sibi diutius vitam esse retinendam. || When the slave had quickly reported how things stood and had shown that all the exits were held, he understood that this had not happened by accident, but that they were after him and that he must not hold on to life any longer.
+> Quam ne alieno arbitrio dimitteret, memor pristinarum virtutum venenum, quod semper secum habere consuerat, sumpsit. || So as not to lose it at another man's will, he remembered his old courage and took the poison that he had always been in the habit of carrying with him.
+ok: cōnsuērat, Flamininum, Flamininus, Prūsiae
+q: Ubi lēgātī Prūsiae cēnābant? | Rōmae | In Asiā / In castellō / In nāve
+q: Quid senātus ā rēge petīvit? | Ut Hannibalem dēderet | Ut pecūniam mitteret / Ut bellum gereret / Ut Rōmam venīret
+q: Cūr castellum multōs exitūs habēbat? | Quod Hannibal īnsidiās verēbātur | Quod rēx id iusserat / Quod multī servī illīc habitābant / Quod aedificium vetus erat
+q: Quid puer nūntiāvit? | Omnēs exitūs occupātōs esse | Rēgem mortuum esse / Rōmānōs discessisse / Nāvem parātam esse
+q: Quid Hannibal postrēmō fēcit? | Venēnum sūmpsit | Per portam fūgit / Cum lēgātīs cēnāvit / Rōmam ductus est
+talk: You are the guard on duty at Hannibal's fortress. Report to the tutor, who is Hannibal, who is coming and going, what is happening at each door, what you are afraid of and what he may or ought to do now.

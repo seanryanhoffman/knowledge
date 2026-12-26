@@ -1,0 +1,54 @@
+name: Dig, my sons
+goal: Give commands, say what must be done and what you want, and use verbs in -ομαι
+words: δεῖ, χρή, ἔξεστι, μή, βούλομαι, ἐθέλω, κελεύω, μέλλω, παύω, πείθω, γίγνομαι, ἔρχομαι, ἐργάζομαι, μάχομαι, πορεύω, ἀποκρίνω, ἥδομαι, ἕπομαι, ἀλλήλων, πόνος, θησαυρός, ἄμπελος, καρπός, ἀργός, δακρύω, μηδέ, κλίνη, ἕτερος, σκάπτω
+- The infinitive | "To write" is *γράφειν*: the ending is *-ειν*. "To be" is *εἶναι*. The infinitive follows verbs such as *ἐθέλω* (I am willing), *μέλλω* (I am about to) and *κελεύω* (I order): *γράφειν ἐθέλω* (I am willing to write). With *κελεύω* the person who gets the order is in the accusative: *κελεύω σε μένειν* (I order you to stay).
+- Must, should, may | *Δεῖ* and *χρή* mean "it is necessary", and so "must, should". The person is in the accusative: *δεῖ σε γράφειν* (you must write). *Ἔξεστι* means "it is allowed, it is possible", and here the person is in the dative: *ἔξεστί σοι γράφειν* (you may write). For several people the words are *ὑμᾶς* and *ὑμῖν*, for "us" *ἡμᾶς* and *ἡμῖν*. English turns these into "you must" and "you can"; in Greek the verb stays "it".
+- Commands | To one person you say *γράφε*, to several *γράφετε*. The second is the same as "you write". To forbid something put *μή* in front, not *οὐ*: *μὴ γράφε* (don't write, stop writing). *Μηδέ* is "and don't". The verb "to be" has *ἴσθι* (be!) and *ἔστε*.
+- *Οὐ* or *μή* | Greek has two words for "not". *Οὐ* denies a fact. *Μή* rejects something you only wish or think of: it goes with commands, and with most infinitives: *κελεύω σε μὴ τρέχειν* (I order you not to run). The same split runs through the whole language: *οὐκέτι* and *μηκέτι*, *οὐδείς* and *μηδείς*.
+- A second set of endings | Many verbs end in *-ομαι* in the dictionary, such as *βούλομαι* (I want). This set is called the middle. Watch "you, one": it ends in *-ῃ* or *-ει*, and both spellings are right.
+t: person | present | imperfect
+t: I | βούλομαι | ἐβουλόμην
+t: you, one | βούλῃ, βούλει | ἐβούλου
+t: he, she, it | βούλεται | ἐβούλετο
+t: we | βουλόμεθα | ἐβουλόμεθα
+t: you, several | βούλεσθε | ἐβούλεσθε
+t: they | βούλονται | ἐβούλοντο
+- What the middle means | It says that the subject is involved in the action itself: *παύω* is "I stop" someone else, *παύομαι* "I stop" myself. *Πείθω* is "I persuade", *πείθομαι* "I let myself be persuaded", so "I obey", with the dative: *πείθομαι τῷ διδασκάλῳ*. *Πορεύομαι* is "I travel", *ἀποκρίνομαι* "I answer". Others have only these endings: *ἔρχομαι* (come, go), *γίγνομαι* (become, happen), *μάχομαι* (fight, with the dative), *ἕπομαι* (follow, with the dative). Just learn them as they are.
+- Middle infinitive and commands | The infinitive ends in *-εσθαι*, the commands in *-ου* and *-εσθε*. For the accent *-αι* counts as short, so it can go far back: *παύεσθαι*.
+t: use | active | middle
+t: infinitive | παύειν | παύεσθαι
+t: to one | παῦε | παύου
+t: to several | παύετε | παύεσθε
+d: βούλομαι τὴν νῆσον ___. (βλέπω) | βλέπειν | infinitive: -ειν
+d: δεῖ ___ μένειν. (you, one) | σε / σὲ | δεῖ + accusative
+d: ἔξεστι ___ παίζειν, ὦ μαθηταί. (you, several) | ὑμῖν | ἔξεστι + dative; ὑμεῖς has ὑμῖν
+d: ὦ δοῦλε, τὴν θύραν ___. (κόπτω, command) | κόπτε | to one: -ε
+d: ὦ φίλοι, ___ δακρύετε. (don't) | μὴ | command: μή, not οὐ
+d: οἱ νεανίαι ἐργάζεσθαι οὐ ___. (βούλομαι) | βούλονται | they: -ονται
+d: ἡμεῖς τοῖς κλέπταις ___. (μάχομαι) | μαχόμεθα | we: -όμεθα
+d: τί οὐκ ___, ὦ Μένων; (ἀποκρίνομαι) | ἀποκρίνῃ / ἀποκρίνει | you, one
+d: ὁ ὄνος τῷ γεωργῷ ___. (ἕπομαι) | ἕπεται | ἕπομαι takes the dative
+d: οἱ στρατιῶται διὰ τῆς χώρας ___. (πορεύομαι, imperfect) | ἐπορεύοντο | they: -οντο
+d: ___, ὦ παιδαγωγέ· καθεύδει τὰ παιδία. (stop! παύομαι) | παύου | stop yourself: middle
+d: You must listen to the teacher. (one person, δεῖ) | δεῖ σε τοῦ διδασκάλου ἀκούειν / δεῖ σε ἀκούειν τοῦ διδασκάλου / τοῦ διδασκάλου δεῖ σε ἀκούειν / ἀκούειν δεῖ σε τοῦ διδασκάλου | ἀκούω + genitive of the person
+d: Friends, don't fight with the citizens! | ὦ φίλοι, μὴ μάχεσθε τοῖς πολίταις / μὴ μάχεσθε, ὦ φίλοι, τοῖς πολίταις / μὴ μάχεσθε τοῖς πολίταις, ὦ φίλοι / ὦ φίλοι, μὴ τοῖς πολίταις μάχεσθε | μάχομαι + dative
+d: The general orders the soldiers to stay. | ὁ στρατηγὸς τοὺς στρατιώτας κελεύει μένειν / ὁ στρατηγὸς κελεύει τοὺς στρατιώτας μένειν / ὁ στρατηγὸς τοὺς στρατιώτας μένειν κελεύει / κελεύει ὁ στρατηγὸς τοὺς στρατιώτας μένειν | accusative + infinitive
+d: The merchants were coming from the sea. (ἔρχομαι, ἐκ) | οἱ ἔμποροι ἐκ τῆς θαλάττης ἤρχοντο / οἱ ἔμποροι ἤρχοντο ἐκ τῆς θαλάττης / ἐκ τῆς θαλάττης ἤρχοντο οἱ ἔμποροι / ἐκ τῆς θαλάττης οἱ ἔμποροι ἤρχοντο | ε becomes η
+d: I want to become a doctor. | βούλομαι ἰατρὸς γίγνεσθαι / ἰατρὸς γίγνεσθαι βούλομαι / βούλομαι γίγνεσθαι ἰατρός / ἰατρὸς βούλομαι γίγνεσθαι | after γίγνομαι: nominative
+f: middle present : βούλομαι, παύω, ἔρχομαι
+f: middle imperfect : βούλομαι, γίγνομαι
+f: infinitives : γράφω, παύω
+read: Ὁ θησαυρός
+> Γεωργός τις τοὺς υἱοὺς παρὰ τὴν κλίνην ἔρχεσθαι ἐκέλευεν. || A farmer told his sons to come to his bed.
+> "ὦ υἱοί, παύεταί μοι ὁ βίος. μὴ δακρύετε μηδὲ μάχεσθε ἀλλήλοις. θησαυρὸς ἐν τῷ ἀγρῷ ἐστιν. χρὴ ὑμᾶς ἐργάζεσθαι." || "Sons, my life is ending. Don't weep, and don't fight each other. There is a treasure in the field. You must work."
+> οἱ δὲ νεανίαι ἀργοὶ ἦσαν· οὐ γὰρ πόνῳ, ἀλλ’ οἴνῳ ἥδοντο. || But the young men were lazy; for they enjoyed not hard work but wine.
+> νῦν δὲ χρυσὸν ἔχειν ἐβούλοντο. || But now they wanted to have gold.
+> πολλάκις οὖν εἰς τὸν ἀγρὸν ἤρχοντο καὶ περὶ τὰς ἀμπέλους ἔσκαπτον. || So they often went into the field and dug around the vines.
+> χρυσὸς δὲ οὐκ ἦν. "παύου," ἔλεγεν ὁ ἕτερος· "οὐ γίγνεται χρυσὸς ἐν ἀγρῷ." || But there was no gold. "Stop," said the other. "Gold doesn't grow in a field."
+> ἀλλ’ αἱ ἄμπελοι καλὸν καρπὸν ἔφερον, καὶ πλούσιοι ἐγίγνοντο οἱ νεανίαι. || But the vines bore fine fruit, and the young men were getting rich.
+> "νῦν μανθάνομεν," ἀπεκρίνοντο τοῖς φίλοις· "ὁ γὰρ θησαυρὸς ὁ πόνος ἦν." || "Now we understand," they would answer their friends: "the treasure was the hard work."
+q: Why does the farmer call his sons? | He is dying | He has found gold / He is going on a journey / They are fighting
+q: What did the sons enjoy? | Wine | Hard work / Horses / Songs
+q: Where did they dig? | Around the vines | Under the bed / By the sea / At the door
+q: What was the treasure? | The work | Gold / A golden cup / The house
+talk: You are a farmer (or a general) in Attica giving orders to the tutor. Say what they must do and must not do, what they may do and what you want, and react when the tutor does not want to obey.

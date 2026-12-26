@@ -1,0 +1,58 @@
+name: Whose it is, and who gets it
+goal: Say "of" and "to" by endings, and read a dictionary entry for a noun
+words: μῆλον, στέφανος, μῦθος, στρατηγός, σύμμαχος, κριτής, δῆμος, βασίλεια, σοφία, τιμή, ἀρχή, τέχνη, πόλεμος, εἰρήνη, δόξα, ἑορτή, ἡδονή, πιστεύω, ἄρχω, βάλλω, φυλάσσω, παρέχω, ἄξιος, ἐχθρός, ὅμοιος, κοινός, χώρα, νίκη
+- Genitive: of | The genitive shows whose something is or what it belongs to: *ὁ ἵππος τοῦ στρατηγοῦ* (the general's horse). Greek also likes to pack the owner between the article and its noun: *ὁ τοῦ στρατηγοῦ ἵππος*. That gives two articles in a row, *ὁ τοῦ*. Don't be alarmed: the first belongs to the last noun, like a pair of brackets.
+- Dative: to or for | The dative is the person who gets something or for whom it is done: *τῇ θεᾷ στέφανον φέρει* (she brings the goddess a wreath). English often drops the "to", so ask who receives. In the singular the dative has the small iota under its vowel: *-ῳ*, *-ῃ*, *-ᾳ*. In the plural it has *-οις* and *-αις*.
+t: case | the friend | the girl | the gift
+t: nominative singular | ὁ φίλος | ἡ κόρη | τὸ δῶρον
+t: genitive singular | τοῦ φίλου | τῆς κόρης | τοῦ δώρου
+t: dative singular | τῷ φίλῳ | τῇ κόρῃ | τῷ δώρῳ
+t: accusative singular | τὸν φίλον | τὴν κόρην | τὸ δῶρον
+t: nominative plural | οἱ φίλοι | αἱ κόραι | τὰ δῶρα
+t: genitive plural | τῶν φίλων | τῶν κορῶν | τῶν δώρων
+t: dative plural | τοῖς φίλοις | ταῖς κόραις | τοῖς δώροις
+t: accusative plural | τοὺς φίλους | τὰς κόρας | τὰ δῶρα
+- The rest of the first declension | Nouns like *οἰκία* keep their long *-α*: *τῆς οἰκίας*, *τῇ οἰκίᾳ*. Those with a short *-α* switch to *-η*: *τῆς θαλάττης*, *τῇ θαλάττῃ*. Men in *-ης* and *-ας* borrow the genitive *-ου*: *τοῦ ναύτου*, *τοῦ νεανίου*. In the plural all of them have *-ῶν* with a circumflex, wherever the accent was before: *τῶν ναυτῶν*, *τῶν ἡμερῶν*.
+- Accent: *θεός*, *θεοῦ*, *θεῷ* | If a noun or adjective has its accent on the last syllable, that accent becomes a circumflex in the genitive and dative, singular and plural: *ὁ θεός*, *τοῦ θεοῦ*, *τῷ θεῷ*, *τῶν θεῶν*, *τοῖς θεοῖς*. The article does the same: *τοῦ*, *τῷ*, *τῶν*, *τοῖς*.
+- To have, with *ἐστί* | "I have" can be turned around: *τῷ στρατηγῷ ἵππος ἐστίν*, literally "to the general there is a horse". The owner is dative, the thing owned is the subject. For persons use *μοι* (to me) and *σοι* (to you), which lean on the word before: *ἵπποι μοί εἰσιν* (I have horses). *Μου* and *σου* are "of me" and "of you": *ὁ ἵππος μου* (my horse). Under stress they are *ἐμοί*, *σοί*, *ἐμοῦ*, *σοῦ*.
+- Words that want a genitive or a dative | Some words take a case where English does not expect it. Learn it together with the word.
+t: word | case | example
+t: ἄρχω, rule | genitive | ὁ δῆμος τῆς χώρας ἄρχει (the people rule the land)
+t: ἀκούω, listen to a person | genitive | ἀκούω τοῦ διδασκάλου (I listen to the teacher)
+t: ἄξιος, worthy | genitive | τιμῆς ἄξιος (worthy of honor)
+t: πιστεύω, trust | dative | πιστεύω τοῖς συμμάχοις (I trust the allies)
+t: φίλος, ἐχθρός, ὅμοιος | dative | ἐχθρὸς τῷ δήμῳ (an enemy to the people)
+- With what? | The dative without any preposition also names the tool: *λίθοις βάλλει* (he pelts them with stones), *τέχνῃ νίκην φέρει* (he wins victory by skill).
+- Reading a dictionary entry | A noun is listed with its nominative, its genitive and its article: *ὁδός, ὁδοῦ, ἡ* (road). The genitive tells you the family and shows the stem to which the endings are added. The article tells you the gender. Learn all three together.
+d: ὁ δοῦλος ___ καθεύδει. (ὁ στρατηγός) | τοῦ στρατηγοῦ | the general's slave: genitive, circumflex
+d: αἱ θύραι ___ λευκαί εἰσιν. (ἡ οἰκία) | τῆς οἰκίας | keeps its α
+d: ἡ κόρη ___ στέφανον φέρει. (ἡ θεά) | τῇ θεᾷ | dative: iota under the α
+d: τοὺς μύθους ___ θαυμάζω. (ὁ ποιητής, plural) | τῶν ποιητῶν | genitive plural: -ῶν
+d: ὁ δῆμος ___ τιμὴν παρέχει. (ὁ σύμμαχος, plural) | τοῖς συμμάχοις | dative plural
+d: τὸ πλοῖον ___ μακρόν ἐστιν. (ὁ ναύτης) | τοῦ ναύτου | men in -της have -ου
+d: ὁ στρατηγὸς ___ ἄρχει. (οἱ στρατιῶται) | τῶν στρατιωτῶν | ἄρχω takes the genitive
+d: οἱ πολῖται ___ πιστεύουσιν. (ὁ κριτής) | τῷ κριτῇ | πιστεύω takes the dative
+d: ὁ νεανίας ___ τὸν λύκον βάλλει. (with stones) | λίθοις | tool: dative
+d: ___ ἵππος ἐστίν. (ὁ γεωργός) | τῷ γεωργῷ | the owner is dative with ἐστίν
+d: ἡ εἰρήνη κοινὸν ἀγαθὸν ___ ἐστίν. (ὁ ἄνθρωπος, plural, with the article) | τοῖς ἀνθρώποις | good for whom: dative
+d: The girl's gift is beautiful. | τὸ τῆς κόρης δῶρον καλόν ἐστιν / τὸ δῶρον τῆς κόρης καλόν ἐστιν / καλόν ἐστι τὸ τῆς κόρης δῶρον / καλόν ἐστι τὸ δῶρον τῆς κόρης | -
+d: The poet is worthy of honor. | ὁ ποιητὴς τιμῆς ἄξιός ἐστιν / ὁ ποιητὴς ἄξιος τιμῆς ἐστιν / ὁ ποιητὴς ἄξιός ἐστι τιμῆς / ὁ ποιητὴς ἄξιός ἐστιν τιμῆς / ἄξιός ἐστι τιμῆς ὁ ποιητής / τιμῆς ἄξιός ἐστιν ὁ ποιητής | ἄξιος takes the genitive
+d: War is hateful to the farmers. (ἐχθρός) | ὁ πόλεμος ἐχθρός ἐστι τοῖς γεωργοῖς / ὁ πόλεμος ἐχθρός ἐστιν τοῖς γεωργοῖς / ὁ πόλεμος τοῖς γεωργοῖς ἐχθρός ἐστιν / ἐχθρός ἐστι τοῖς γεωργοῖς ὁ πόλεμος / ἐχθρὸς τοῖς γεωργοῖς ὁ πόλεμος | -
+d: The slaves guard the general's sheep. (φυλάττω) | οἱ δοῦλοι τὰ τοῦ στρατηγοῦ πρόβατα φυλάττουσιν / οἱ δοῦλοι τὰ πρόβατα τοῦ στρατηγοῦ φυλάττουσιν / οἱ δοῦλοι φυλάττουσι τὰ πρόβατα τοῦ στρατηγοῦ / οἱ δοῦλοι φυλάττουσι τὰ τοῦ στρατηγοῦ πρόβατα / οἱ δοῦλοι φυλάττουσιν τὰ τοῦ στρατηγοῦ πρόβατα | -
+d: I have a brother. (use ἐστί) | ἀδελφός ἐστί μοι / ἀδελφός μοί ἐστιν / ἔστι μοι ἀδελφός / ἐμοὶ ἀδελφός ἐστιν / ἐμοί ἐστιν ἀδελφός / ἔστιν ἐμοὶ ἀδελφός | to me there is a brother
+f: cases : στρατηγός, τιμή, δόξα, κριτής
+read: Τὸ μῆλον
+> Ἑορτή ἐστι τοῖς θεοῖς. ἡ δὲ Ἔρις ἐχθρὰ τοῖς θεοῖς ἐστιν· μῆλον χρυσοῦ βάλλει. || The gods have a feast. But Strife is an enemy to the gods: she throws an apple of gold.
+> "τῇ καλῇ τὸ μῆλον," λέγει. || "The apple is for the beautiful one," she says.
+> "ἐμοὶ τὸ μῆλον!" λέγουσιν ἡ Ἥρα, ἡ Ἀθηνᾶ, ἡ Ἀφροδίτη. || "The apple is for me!" say Hera, Athena and Aphrodite.
+> κριτής ἐστιν ὁ Ἀλέξανδρος· τὰ πρόβατα τοῦ Πριάμου φυλάττει. || The judge is Alexander: he guards the sheep of Priam.
+> Ἥρα: Ἐγώ σοι τὴν ἀρχὴν τῆς χώρας παρέχω. || Hera: I offer you the rule of the land.
+> Ἀθηνᾶ: Ἐγὼ δὲ νίκην καὶ δόξαν καὶ σοφίαν. || Athena: And I, victory and glory and wisdom.
+> Ἀφροδίτη: Ἐγὼ δὲ τὴν καλὴν Ἑλένην, τὴν τῆς Σπάρτης βασίλειαν. || Aphrodite: And I, the beautiful Helen, the queen of Sparta.
+> ὁ νεανίας τῇ ἡδονῇ πιστεύει καὶ τῇ Ἀφροδίτῃ τὸ μῆλον παρέχει. || The young man trusts in pleasure and gives the apple to Aphrodite.
+> νῦν τῷ μὲν Ἀλεξάνδρῳ ἡ Ἑλένη ἐστίν, τοῖς δὲ ἀνθρώποις πόλεμος. || Now Alexander has Helen, and mankind has war.
+q: Who throws the apple? | Strife | Hera / Aphrodite / Alexander
+q: What work does Alexander do? | He guards sheep | He builds ships / He writes poems / He sells apples
+q: What does Athena offer? | Victory, glory and wisdom | Gold / The rule of the land / A queen
+q: What do people get out of it in the end? | War | Peace / A feast / A golden apple
+talk: You bring gifts and wreaths to a festival in Athens. Say whose things these are, to whom you give what, whom you trust, and who is worthy of honor.

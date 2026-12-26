@@ -1,0 +1,52 @@
+How the full language courses (Learn > Languages) are written. tools/build_courses.py reads this folder.
+
+The learner is an American adult who starts from zero and wants real fluency: Spanish to C1 (speak, understand, read, write),
+Latin and Ancient Greek to reading real classical authors and saying things in the language. Plain, friendly, exact English. No filler, no jokes that need explaining.
+
+FILES
+  <lang>.txt           the course: name, levels, how long it takes (header lines; "more:" lines are name | address | why, for material elsewhere)
+  <lang>.words.txt     the word list, most useful first:  word | part of speech | shown as | meaning
+                       A leading "!" on the line's meaning keeps two words with the same meaning apart on cards; write meanings so that no two are identical.
+                       Two Latin words that look the same get a 2 on the second (hic, hic2). Add words at the end of a level's stretch or fix entries,
+                       but don't reorder: the units fill up in this order, so words would move to other units.
+  <lang>.lines.txt     example sentences:  sentence | English | Author  for real ones, or  sentence | English  written for the course;
+                       | for: word  at the end when the script would not see which word it shows
+  <lang>.skip.txt      sentences of Tatoeba that must not be used as examples, one per line, exactly
+  <lang>/NN.txt        one file per unit, in the format below
+  <lang>.data.json     written by the build from the dictionaries (examples, glosses, forms). Never edit it.
+
+A UNIT, in this order. UTF-8, one item per line, # starts a comment line.
+name: Going places                        short title
+goal: Say where you are going and how     one line: what you can do after it
+words: ir, casa, calle                    words from the word list that belong in this unit (dictionary forms, exactly as in the first column). The build fills the rest of the unit from the list by frequency. Leave out if none.
+- Heading | Explanation.                  5 to 8 of these. One idea each, 2 to 6 sentences. Put every word of the language between *stars*: *voy a casa* (I'm going home). Say why, compare with English, name the mistake English speakers make.
+t: yo | voy | I go                        rows of a table that belongs to the heading above it (first row is the head). Use tables for every paradigm. No stars needed inside tables.
+d: Yo ___ a casa. (ir) | voy | note       a drill, typed from memory. 14 to 18 of these, easy to hard. Two kinds, about half each:
+                                            gap:        exactly one ___ and, in brackets, the word to put in the right form or an English cue. The answer is only what fills the gap.
+                                            translate:  an English sentence; the answer is the whole sentence.
+                                          Other right answers go after " / ". The note (after the second |) says why in a few words; use - for none. A drill must have only the answers you list: add a cue when it is open.
+                                          Each drill must be answerable from this unit and earlier ones.
+f: present : hablar, comer                what the forms trainer asks (0 to 3 lines): a form set, then dictionary forms. The sets are listed below.
+read: Un día en Oaxaca                    the reading: title, then lines  > foreign || English. One or two sentences per line. A dialogue line starts with the speaker: > Ana: Hola. || Ana: Hi.
+src: Author, work, place                  only for a real text by someone else (public domain, copied exactly from a source you opened)
+> Hoy Ana va al mercado. || Today Ana goes to the market.
+q: ¿Adónde va Ana? | Al mercado | A la escuela / A la playa / A casa      4 to 6 questions on the reading: question | right | three wrong
+talk: You meet a neighbor ...             the scene for a spoken conversation with an AI tutor, 1 or 2 sentences, from the learner's side, that forces this unit's grammar
+
+Reading length: Spanish A1 60-110 words, A2 120-180, B1 180-260, B2 260-350, C1 350-450. Latin and Greek units 1-10 50-90 words, 11-20 90-140, 21-30 130-190, 31-40 real texts of 100-220 words.
+Readings should be worth reading: a small story with a turn, a real place, a true piece of history. Mostly words and grammar already met. Questions: in English for Spanish A1-A2 and for Latin and Greek up to unit 20, then in the language (simple).
+
+SPANISH: Latin American standard as in Mexico, ustedes for all plurals; vosotros is explained and only then used. tú with friends, usted with strangers. All accents and ¿ ¡ right.
+LATIN: strictly classical, about 100 BC to AD 100; no church, medieval or modern Latin. Classical spelling with v and i (never j). Macrons on every long vowel in explanations, tables, drills, answers and written readings; real texts from unit 31 on have none, as in real books. Classical prose usage; no invented words. The checker compares every macron with the dictionary.
+
+GREEK: Attic, the Greek of Plato, Xenophon and Lysias, in full polytonic spelling: breathings, acute, grave (before another word in running text), circumflex, iota subscript, Attic ττ (θάλαττα, πράττω). No long marks. English in answers and questions as for Latin. The first time a word of units 1-5 appears in an explanation, give its sound in brackets in plain English spelling. The checker knows every form with its accent.
+
+FORM SETS
+  es (verbs): present, preterite, imperfect, future, conditional, present subjunctive, imperfect subjunctive, commands, participles
+  la (verbs): present, imperfect, future, perfect, pluperfect, future perfect, passive present, passive imperfect, passive future, present subjunctive, imperfect subjunctive, perfect subjunctive, pluperfect subjunctive, passive present subjunctive, passive imperfect subjunctive, imperatives, infinitives, participles
+  la (nouns, adjectives, pronouns): cases
+  grc (verbs): present, imperfect, future, aorist, perfect; the same with "middle " in front (present, imperfect and perfect middle are also the passive); passive future, passive aorist; present subjunctive, aorist subjunctive, present optative, aorist optative, and the same with "middle "; imperatives, infinitives, participles
+  grc (nouns, adjectives, pronouns): cases
+
+CHECK: python3 tools/build_courses.py --check es 07     (needs tools/cache, made by tools/course_sources.py)
+It lists every word, accent and macron the dictionary does not know, and every format mistake. Fix all of it; what is right but unknown (names, rare forms) goes in a line  ok: Oaxaca, Iztaccíhuatl  anywhere in the unit.

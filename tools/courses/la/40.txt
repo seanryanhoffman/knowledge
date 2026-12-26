@@ -1,0 +1,64 @@
+name: Speaking, writing, reading for life
+goal: Hold a simple conversation, write a letter, and choose what to read next
+words: lacrima, tamquam, ultimus, fleo, gigno, stella, quasi, etsi, iustitia, equidem, propinquus, auus, carcer, circus, praeclarus, complector, paeniteo, coetus, luceo, flamma, orbis
+- Everyday talk | Speaking a language you mostly read is the quickest way to make it yours, and the Romans of Plautus, Terence and Cicero's letters have left us the phrases.
+t: situation | Latin | English
+t: hello, goodbye | Salvē! Salvēte! Valē! Valēte! | one, several
+t: how are you? | Quid agis? Ut valēs? | How are you?
+t: answers | Bene valeō. Rēctē. Sīc satis. | I'm well. Fine. So-so.
+t: please | Quaesō. Amābō tē. Sī tibi placet. | please (the second is warm)
+t: thanks | Grātiās tibi agō. | thank you
+t: sorry | Ignōsce mihi. | forgive me
+t: what's the news? | Quid novī? | what's new?
+- Yes and no | Classical Latin has no single word for "yes". Repeat the verb (*Venīsne? Veniō.*), or say *ita*, *ita est*, *sānē* or *certē*. For "no" repeat it with *nōn*, or say *minimē*. When you are stuck, ask: *Quōmodo hoc Latīnē dīcitur?* (How do you say this in Latin?), *Quid significat?* (What does it mean?), *Lentius, quaesō!* (More slowly, please!)
+- A letter | A Roman letter opens with the sender in the nominative, the receiver in the dative, and *S. D.* for *salūtem dīcit*: *Cicerō Atticō salūtem dīcit*. Friends might add *S. V. B. E. E. V.*: *Sī valēs, bene est; ego valeō*. It closes with *Valē* or *Cūrā ut valeās* (take care of yourself), then the place and the date.
+- Writing like a Roman | Imitate Cicero and Caesar and leave later habits alone. These four slips give a modern writer away. Beyond them: put the verb last unless you have a reason, link your sentences with *igitur, enim, autem, tamen*, and look up which case a verb takes.
+t: English thought | not this | but this
+t: I know that he is coming. | sciō quod venit | Sciō eum venīre.
+t: He came to see. | vēnit vidēre | Vēnit ut vidēret.
+t: He asked if I was well. | rogāvit sī valēbam | Rogāvit num valērem.
+t: after the city was taken | postquam urbs capta erat | urbe captā
+- What to read next | Go on with whole works, short ones first: Nepos, then Caesar, *dē Bellō Gallicō* 1. For the orator, the other three speeches against Catiline; for history, Sallust's *Catilīna* and Livy 1 and 21; for thought, Cicero *dē Amīcitiā* and *dē Senectūte*; for poetry, Ovid first, then Vergil 1, 2, 4 and 6, then Horace's odes. Read an edition with notes in English.
+- How to keep it alive | Ten minutes a day beat two hours on Sunday. Read a page three times: once for the story, once with a dictionary, once aloud. Keep rereading what you already know well, since that is where speed comes from. Learn a few lines by heart, and write three sentences a day about what you did.
+- Scipio's dream | Cicero ended his work on the state with a dream. Scipio, the later destroyer of Carthage, tells how his dead grandfather Africanus and his father Paulus showed him the heavens. Africanus speaks first; from *Sed sīc, Scīpiō* on it is Paulus. *Hic* is "at this point". *Immō vērō* is "on the contrary". *Quīn tū aspicis?* is a push: "why don't you look?" *Mē paenitet imperiī* is "I am dissatisfied with our empire", with the thing in the genitive.
+ok: Catilīna, Senectūte
+d: Salvē, amīce! Quid ___? (agō, "how are you?") | agis | word for word: what are you doing?
+d: Grātiās ___ agō. (tū, "thank you") | tibi | dative
+d: Quōmodo hoc Latīnē ___? (dīcō, "is it said") | dīcitur | passive
+d: Cicerō ___ salūtem dīcit. (Atticus, who gets the letter) | Atticō | receiver in the dative
+d: Cūrā ut ___! (valeō, to one) | valeās | -
+d: Ignōsce ___! (ego) | mihi | ignōscō takes the dative
+d: Rogāvit num ___. (valeō, I) | valērem | not sī
+d: Crās, sī ___, ad tē veniam. (possum, future) | poterō | -
+d: Hī vīvunt, quī ē corporum vinculīs ___. (ēvolō, perfect) | ēvolāvērunt | -
+d: Vestra quae dīcitur vīta ___ est. (death) | mors | -
+d: Terra mihi tam parva vīsa est ut mē imperiī nostrī ___. (paenitet) | paenitēret | result, past
+d: Iūstitiam ___ et pietātem, Scīpiō! (colō, order) | cole | -
+d: How are you? I'm well. (to one; agō, valeō) | Quid agis? Bene valeō / Quid agis? Valeō bene / Quid agis? Valeō / Quid agis? Ego valeō / Quid agis? Ego bene valeō | -
+d: What's new? | Quid novī / Quid novī est / Quid est novī | genitive after quid
+d: Please say it more slowly! (to one; quaesō, lentē) | Lentius dīc, quaesō / Dīc lentius, quaesō / Quaesō, dīc lentius / Quaesō, lentius dīc | -
+d: I know that he is coming. | Sciō eum venīre | no quod
+d: He came to see me. (ut) | Vēnit ut mē vidēret | no infinitive of purpose
+d: What does this word mean? (verbum) | Quid hoc verbum significat / Quid significat hoc verbum / Hoc verbum quid significat | -
+f: imperatives : dico, uenio, colo, ualeo
+f: imperfect subjunctive : ualeo, uideo
+read: The dream of Scipio
+src: Cicero, On the Republic, 6.14 and 6.16
+> Hic ego, etsi eram perterritus non tam mortis metu quam insidiarum a meis, quaesivi tamen, viveretne ipse et Paulus pater et alii, quos nos exstinctos arbitraremur. || At this point, although I was terrified, not so much by fear of death as of treachery from my own family, I still asked whether he himself was alive, and my father Paulus, and the others whom we thought gone.
+> 'Immo vero', inquit, 'hi vivunt, qui e corporum vinculis tamquam e carcere evolaverunt, vestra vero, quae dicitur, vita mors est. || "On the contrary", he said, "those are alive who have flown out of the chains of the body as out of a prison, but what you call your life is death.
+> Quin tu aspicis ad te venientem Paulum patrem?' || Why don't you look at your father Paulus, who is coming to you?"
+> Quem ut vidi, equidem vim lacrimarum profudi, ille autem me complexus atque osculans flere prohibebat. || When I saw him, I shed a flood of tears, but he put his arms around me, kissed me and would not let me weep.
+> Sed sic, Scipio, ut avus hic tuus, ut ego, qui te genui, iustitiam cole et pietatem, quae cum magna in parentibus et propinquis tum in patria maxima est; || "But, Scipio, like your grandfather here, like me, who gave you life, practice justice and devotion, which is a great thing toward parents and relatives and the greatest of all toward your country.
+> ea vita via est in caelum et in hunc coetum eorum, qui iam vixerunt et corpore laxati illum incolunt locum, quem vides.' || That life is the road to heaven and to this company of those who have finished living and, set free from the body, dwell in the place that you see."
+> Erat autem is splendidissimo candore inter flammas circus elucens. 'Quem vos, ut a Graiis accepistis, orbem lacteum nuncupatis.' || It was a circle shining out among the flames with the most brilliant whiteness. "You call it, as you have learned from the Greeks, the Milky Way."
+> Ex quo omnia mihi contemplanti praeclara cetera et mirabilia videbantur. || As I gazed at everything from there, all the rest seemed splendid and wonderful to me.
+> Erant autem eae stellae, quas numquam ex hoc loco vidimus, et eae magnitudines omnium, quas esse numquam suspicati sumus; || There were stars that we have never seen from this place, and all of them were of a size that we have never suspected.
+> ex quibus erat ea minima, quae ultima a caelo, citima a terris luce lucebat aliena. || The smallest of them was the one that, farthest from heaven and nearest to the earth, shone with a borrowed light.
+> Stellarum autem globi terrae magnitudinem facile vincebant. || And the globes of the stars easily surpassed the size of the earth.
+> Iam ipsa terra ita mihi parva visa est, ut me imperii nostri, quo quasi punctum eius attingimus, paeniteret. || By now the earth itself seemed so small to me that I was sorry about our empire, with which we touch, so to speak, a single point of it.
+q: Quī rē vērā vīvunt, ut Āfricānus dīcit? | Quī ē corpore ēvolāvērunt | Quī in terrā dīvitēs sunt / Quī Rōmae habitant / Quī numquam dormiunt
+q: Quem Scīpiō flēns vīdit? | Patrem suum | Mātrem suam / Rēgem / Hannibalem
+q: Quid Scīpiō colere dēbet? | Iūstitiam et pietātem | Agrōs et hortōs / Dīvitiās / Glōriam sōlam
+q: Quae stēlla aliēnā lūce lūcēbat? | Lūna | Sōl / Terra / Nūlla
+q: Cūr Scīpiōnem imperiī paenituit? | Quod terra tam parva vidēbātur | Quod bellum longum fuerat / Quod Carthāgō vīcerat / Quod pater īrātus erat
+talk: You meet the tutor, a visitor from ancient Rome, for a whole evening. Greet each other, exchange news, explain who you are and what you have learned to read, ask how things are said in Latin, and say goodbye with a promise to write.

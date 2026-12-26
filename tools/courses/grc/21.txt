@@ -1,0 +1,68 @@
+name: Participles: doing and having done
+goal: Say what someone is doing or has done while the main thing happens
+words: πηδάω, νῶτον, ὑγιαίνω, πανταχοῦ, τύραννος, ἀποπλέω, ἀργύριον, κῦμα, λύρα, στολή, ἆθλον, λιμήν, κολάζω, ἄκων, τελευτάω
+- A verb used as an adjective | A participle is a verb dressed as an adjective: "a singing man", "having sung, he left". Greek uses it many times on every page, where English would say "when", "after", "because", "who", or just "and": *ταῦτα ἀκούσας ἀπῆλθεν* is "when he heard this he went away" or "he heard this and went away". Learn to read participles well and real Greek opens up.
+- The present participle: *λύων* | It means "loosing" and describes an action still going on. The masculine and neuter follow the third declension with a stem in *-οντ-*, the feminine goes like *θάλαττα*. Watch the dative plural: *λύουσι* is "to those loosing", but it looks just like "they loose". The article or the rest of the sentence decides.
+t: case | masculine | feminine | neuter
+t: nominative | λύων | λύουσα | λῦον
+t: genitive | λύοντος | λυούσης | λύοντος
+t: dative | λύοντι | λυούσῃ | λύοντι
+t: accusative | λύοντα | λύουσαν | λῦον
+t: nominative plural | λύοντες | λύουσαι | λύοντα
+t: genitive plural | λυόντων | λυουσῶν | λυόντων
+t: dative plural | λύουσι(ν) | λυούσαις | λύουσι(ν)
+t: accusative plural | λύοντας | λυούσας | λύοντα
+- The first aorist participle: *λύσας* | It means "having loosed" and describes an action seen as done, usually before the main verb. The stem ends in *-σαντ-*. There is no augment, because the augment belongs only to statements about the past.
+t: case | masculine | feminine | neuter
+t: nominative | λύσας | λύσασα | λῦσαν
+t: genitive | λύσαντος | λυσάσης | λύσαντος
+t: dative | λύσαντι | λυσάσῃ | λύσαντι
+t: accusative | λύσαντα | λύσασαν | λῦσαν
+t: nominative plural | λύσαντες | λύσασαι | λύσαντα
+t: dative plural | λύσασι(ν) | λυσάσαις | λύσασι(ν)
+- The second aorist participle: *λαβών* | It has the endings of the present, on the aorist stem, and the accent sits on the ending: *λαβών, λαβοῦσα, λαβόν*, genitive *λαβόντος*. You will meet these all the time.
+t: aorist | participle | meaning
+t: εἶδον | ἰδών, ἰδοῦσα, ἰδόν | having seen
+t: ἦλθον | ἐλθών, ἐλθοῦσα, ἐλθόν | having come
+t: εἶπον | εἰπών, εἰποῦσα, εἰπόν | having said
+t: ἔλιπον | λιπών, λιποῦσα, λιπόν | having left
+- Being, and the contract verbs | The participle of *εἰμί* is just the endings with an accent: *ὤν, οὖσα, ὄν*, genitive *ὄντος*. Contract verbs squeeze their vowels together as usual: *ποιῶν, ποιοῦσα, ποιοῦν* (genitive *ποιοῦντος*) and *ὁρῶν, ὁρῶσα, ὁρῶν* (genitive *ὁρῶντος*).
+- It agrees with its noun | Like any adjective, the participle takes the gender, number and case of the person it describes, so the ending tells you who is doing it: *ὁρῶ τὴν γυναῖκα ᾄδουσαν* (I see the woman singing), *ὁρῶ τοὺς παῖδας φεύγοντας* (I see the children fleeing). English cannot do this, so do not trust the word order.
+- With the article: the one who | *ὁ λέγων* is "the man speaking", "the one who speaks", "the speaker"; *οἱ φεύγοντες* is "those who flee". The feminine is *ἡ λέγουσα*, and the neuter *τὰ ὄντα* is "the things that are". This is shorter than a relative clause, and Greek loves it.
+d: Ὁ ναύτης ταῦτα ___ ἀπέπλευσεν. (λέγω, "while saying") | λέγων | going on at the same time: present
+d: Ἡ γυνὴ ταῦτα ___ ἐδάκρυεν. (λέγω, "while saying") | λέγουσα | she: feminine
+d: Τὴν ναῦν ___ οἱ ἄνδρες ἀπέπλευσαν. (λύω, "after untying") | λύσαντες | done first: aorist, plural
+d: Ἡ μήτηρ τὸν παῖδα ___ ἔχαιρεν. (λαμβάνω, "after taking") | λαβοῦσα | second aorist, feminine
+d: Τὸν χρυσὸν ___ οἱ ναῦται ἐγέλων. (ὁράω, "when they saw", aorist) | ἰδόντες | from εἶδον
+d: Ὁρῶ τὸν ἄνδρα ___. (φεύγω, "fleeing") | φεύγοντα | agrees with ἄνδρα: accusative
+d: Ὁ Σωκράτης πένης ___ οὐδὲν ᾔτει. (εἰμί, "being") | ὤν / ὢν | -
+d: Οὐ πιστεύω τοῖς ἀεὶ ___. (γελάω, "those who are always laughing") | γελῶσιν / γελῶσι | dative plural, contracted
+d: Ἡ τῶν ___ φωνὴ καλή ἐστιν. (ᾄδω, "of those who are singing", men) | ᾀδόντων | genitive plural
+d: Those who are fleeing are many. (φεύγω) | Οἱ φεύγοντες πολλοί εἰσιν / Πολλοί εἰσιν οἱ φεύγοντες | article + participle: those who
+d: After writing the letter he went away. (γράφω, ἀπῆλθεν) | Γράψας τὴν ἐπιστολὴν ἀπῆλθεν / Τὴν ἐπιστολὴν γράψας ἀπῆλθεν / Ἀπῆλθεν γράψας τὴν ἐπιστολήν / Ἀπῆλθε γράψας τὴν ἐπιστολήν | aorist: first the one, then the other
+d: The sailors saw the gold and laughed. (participle from εἶδον, then ἐγέλασαν) | Οἱ ναῦται τὸν χρυσὸν ἰδόντες ἐγέλασαν / Οἱ ναῦται ἰδόντες τὸν χρυσὸν ἐγέλασαν / Ἰδόντες τὸν χρυσὸν οἱ ναῦται ἐγέλασαν / Τὸν χρυσὸν ἰδόντες οἱ ναῦται ἐγέλασαν | English "and", Greek participle
+d: I see a man carrying a stone. (ἀνήρ, φέρω, λίθος) | Ὁρῶ ἄνδρα λίθον φέροντα / Ὁρῶ ἄνδρα φέροντα λίθον / Ἄνδρα ὁρῶ λίθον φέροντα / Ἄνδρα λίθον φέροντα ὁρῶ | -
+d: The woman who is teaching is wise. (διδάσκω, σοφή) | Ἡ διδάσκουσα σοφή ἐστιν / Σοφή ἐστιν ἡ διδάσκουσα | feminine article and participle
+d: Take the money and flee! (to one man; participle, then the order φεῦγε) | Λαβὼν τὸ ἀργύριον φεῦγε / Τὸ ἀργύριον λαβὼν φεῦγε / Φεῦγε λαβὼν τὸ ἀργύριον | having taken it, flee
+d: I hear the girl singing. (ἀκούω with genitive, κόρη, ᾄδω) | Ἀκούω τῆς κόρης ᾀδούσης / Τῆς κόρης ἀκούω ᾀδούσης / Τῆς κόρης ᾀδούσης ἀκούω | the participle follows the genitive
+f: participles : λύω, λείπω, ποιέω, πράττω
+read: Ἀρίων καὶ ὁ δελφίς
+> Ἀρίων ὁ Λέσβιος, κάλλιστα ἀνθρώπων ᾄδων, ἐν Κορίνθῳ παρὰ Περιάνδρῳ τῷ τυράννῳ ἔζη. || Arion of Lesbos, who sang more beautifully than anyone in the world, lived in Corinth at the court of the tyrant Periander.
+> Πλεύσας δέ ποτε εἰς Σικελίαν καὶ πανταχοῦ ᾄδων πολλὰ ἆθλα καὶ πολὺ ἀργύριον καὶ χρυσὸν ἔλαβεν. || Once he sailed to Sicily and, singing everywhere, won many prizes and a lot of silver and gold.
+> Ἔπειτα οἴκαδε πλεῖν ἐθέλων ναῦν Κορινθίαν ηὗρεν· τοῖς γὰρ Κορινθίοις μάλιστα ἐπίστευεν. || Then, wanting to sail home, he found a Corinthian ship, for he trusted the Corinthians most of all.
+> Οἱ δὲ ναῦται τὸν χρυσὸν ἰδόντες ἐκέλευσαν αὐτὸν ἄκοντα εἰς τὴν θάλατταν πηδῆσαι. || But when the sailors saw the gold, they ordered him to jump into the sea against his will.
+> Ὁ δὲ Ἀρίων, πολλὰ δακρύσας, οὐκ ἔπεισεν αὐτούς. "Μίαν ᾠδὴν ᾄσας" εἶπεν "ἀποθανοῦμαι." || Arion wept a great deal but did not persuade them. "Once I have sung one song", he said, "I will die."
+> Τὴν στολὴν οὖν ἔχων καὶ τὴν λύραν λαβὼν καλλίστην ᾠδὴν ᾖσεν, καὶ ταύτην τελευτήσας εἰς τὰ κύματα ἐπήδησεν. || So, wearing his robe and taking up his lyre, he sang a most beautiful song, and when he had finished it he jumped into the waves.
+> Οἱ μὲν ναῦται γελῶντες ἀπέπλευσαν, νεκρὸν αὐτὸν εἶναι νομίζοντες. || The sailors sailed away laughing, thinking that he was dead.
+> Δελφὶς δέ, τὴν ᾠδὴν ἀκούσας, τὸν ἄνδρα ἐπὶ τοῦ νώτου ἔφερεν. || But a dolphin that had heard the song carried the man on its back.
+> Οὕτως ὁ Ἀρίων ζῶν καὶ ᾄδων εἰς τὸν τῆς Κορίνθου λιμένα ἦλθεν. || So Arion came into the harbor of Corinth alive and singing.
+> Ὁ δὲ Περίανδρος, τοὺς ναύτας καλέσας, ἠρώτησεν· "Ποῦ κατελίπετε τὸν Ἀρίονα;" || Periander called the sailors and asked: "Where did you leave Arion?"
+> "Ἐν Ἰταλίᾳ" εἶπον οἱ ναῦται "κατελίπομεν αὐτὸν ὑγιαίνοντα καὶ εὖ πράττοντα." || "In Italy", said the sailors, "we left him healthy and doing well."
+> Ταῦτα λέγοντες εἶδον τὸν Ἀρίονα ἥκοντα· καὶ τὸν νεκρὸν ζῶντα βλέποντες οὐδὲν ἔτι εἶπον. Ὁ δὲ τύραννος αὐτοὺς ἐκόλασεν. || While they were saying this, they saw Arion there; and looking at the dead man, alive, they said nothing more. And the tyrant punished them.
+q: Τί εἶδον οἱ ναῦται; | Τὸν χρυσόν | Τὸν Περίανδρον / Τὴν Κόρινθον / Τὸν τάφον
+q: Τίσι μάλιστα ἐπίστευεν ὁ Ἀρίων; | Τοῖς Κορινθίοις | Τοῖς Λεσβίοις / Τοῖς θεοῖς / Οὐδενί
+q: Τί ἐποίησεν ὁ Ἀρίων, ἔπειτα δὲ εἰς τὰ κύματα ἐπήδησεν; | Καλὴν ᾠδὴν ᾖσεν | Τὸν χρυσὸν ἔκρυψεν / Ἐπιστολὴν ἔγραψεν / Οἶνον ἔπιεν
+q: Τίς τὸν Ἀρίονα εἰς τὴν γῆν ἔφερεν; | Δελφίς | Ναύτης / Ἵππος / Ὁ Περίανδρος
+q: Τί εἶπον οἱ ναῦται; | Ὁ Ἀρίων ἐν Ἰταλίᾳ εὖ πράττει | Ὁ Ἀρίων ἀπέθανεν / Ὁ Ἀρίων τὸν χρυσὸν ἔλαβεν / Τὸν Ἀρίονα οὐκ εἴδομεν
+ok: ᾀδούσης, γελῶντες, ὑγιαίνοντα, ζῶντα, βλέποντες
+talk: You are Arion, back in Corinth. Tell the tyrant what you did after taking the money, what you saw the sailors doing, and what you were doing while you rode the dolphin; the tutor asks for every detail.

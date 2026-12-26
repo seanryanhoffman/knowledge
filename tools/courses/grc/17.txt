@@ -1,0 +1,60 @@
+name: The donkey's shadow
+goal: Say this, that, himself, him, my and your without mixing them up
+words: αὐτός, οὗτος, ὅδε, ἐκεῖνος, ἑαυτοῦ, ἐμαυτοῦ, σεαυτοῦ, ἐμός, σός, ἡμέτερος, ὑμέτερος, ἀλλότριος, δικαστής, δικαστήριον, δίκη, μισθόω, θέρος, θερμός, βῆμα, αὖθις
+- *Οὗτος*: this | *Οὗτος* points to what is near or has just been mentioned. Its forms follow the article: where the article begins with *τ-* so does this word, and where the article has *ο* or *ω* it has ου, elsewhere αυ. With a noun it stands outside the article, which must be there: *οὗτος ὁ ἀνήρ* or *ὁ ἀνὴρ οὗτος* (this man). *Ταῦτα* alone is "these things, this".
+t: case | masculine | feminine | neuter
+t: nominative singular | οὗτος | αὕτη | τοῦτο
+t: genitive singular | τούτου | ταύτης | τούτου
+t: dative singular | τούτῳ | ταύτῃ | τούτῳ
+t: accusative singular | τοῦτον | ταύτην | τοῦτο
+t: nominative plural | οὗτοι | αὗται | ταῦτα
+t: genitive plural | τούτων | τούτων | τούτων
+t: dative plural | τούτοις | ταύταις | τούτοις
+t: accusative plural | τούτους | ταύτας | ταῦτα
+- *Ὅδε* and *ἐκεῖνος* | *Ὅδε, ἥδε, τόδε* is the article with *-δε* stuck on: "this one here, the following". So a speaker looks back with *ταῦτα εἶπεν* (that is what he said) and ahead with *τάδε εἶπεν* (he said the following). *Ἐκεῖνος, ἐκείνη, ἐκεῖνο* is "that one over there". Both stand outside the article too: *ἐκείνῃ τῇ ἡμέρᾳ* (on that day).
+- *Αὐτός* does three jobs | It has the endings of *καλός*, but the neuter is *αὐτό*. Everything depends on the article.
+t: where it stands | meaning | example
+t: outside the article | himself, the very | αὐτὸς ὁ βασιλεύς (the king himself)
+t: right after the article | the same | ὁ αὐτὸς βασιλεύς (the same king)
+t: alone, not as the subject | him, her, it, them | ὁρῶ αὐτόν (I see him)
+- "He" and "him" | Greek has no plain word for "he": the verb says it, or *οὗτος*, *ἐκεῖνος* and *ὁ δέ* do. The nominative *αὐτός* by itself means "he himself", never just "he". For "his" and "her" use the genitive *αὐτοῦ*, *αὐτῆς*, after the noun: *ὁ ἵππος αὐτοῦ* (his horse), *τὴν οἰκίαν αὐτῶν* (their house).
+- I, you, we | The short forms lean on the word before; the longer ones stand after prepositions and carry stress.
+t: case | I | you, one | we | you, several
+t: nominative | ἐγώ | σύ | ἡμεῖς | ὑμεῖς
+t: genitive | ἐμοῦ, μου | σοῦ, σου | ἡμῶν | ὑμῶν
+t: dative | ἐμοί, μοι | σοί, σοι | ἡμῖν | ὑμῖν
+t: accusative | ἐμέ, με | σέ, σε | ἡμᾶς | ὑμᾶς
+- Mine and yours | *Ἐμός*, *σός*, *ἡμέτερος* (our) and *ὑμέτερος* (your, of several) are adjectives and stand inside the article: *ὁ ἐμὸς ἵππος* means the same as *ὁ ἵππος μου*. Without the article they make a statement: *ὁ ἵππος ἐμός ἐστιν* (the horse is mine). *Ἀλλότριος* is "someone else's".
+- Back to oneself | When the object is the subject itself, use *ἐμαυτοῦ*, *σεαυτοῦ*, *ἑαυτοῦ*: *ἑαυτὸν φιλεῖ* (he loves himself), but *αὐτὸν φιλεῖ* (he loves him, someone else). Written short, *ἑαυτόν* becomes *αὑτόν*, and then only the breathing tells the two apart. For "his own" say *τὸν ἑαυτοῦ ἵππον*.
+d: ___ ὁ ὄνος ἐμός ἐστιν. (this) | οὗτος | outside the article
+d: διὰ τί ___ ἐποίησας; (these things) | ταῦτα | neuter plural
+d: ἐκ ___ τῆς πόλεως ἔφυγον. (this) | ταύτης | feminine genitive
+d: ἐν ___ τῷ ἔτει ἀπέθανεν ὁ ἄρχων. (that) | ἐκείνῳ | neuter dative
+d: ὁ στρατηγὸς ___ εἶπεν· "ὦ ἄνδρες, μένετε." (the following: ὅδε) | τάδε | looks ahead
+d: ὁ ___ δικαστὴς αὖθις ἦλθεν. (same) | αὐτὸς | after the article
+d: ___ ὁ βασιλεὺς ἐμαχέσατο. (himself) | αὐτὸς | outside the article
+d: τὴν μητέρα φιλῶ καὶ τιμῶ ___. (her) | αὐτήν | alone: her
+d: ὁ ὄνος οὐκ ἔστι σός, ἀλλ’ ___. (mine) | ἐμός | -
+d: ὁ πατὴρ ___ ταῦτα ἐδίδαξεν. (us) | ἡμᾶς | two accusatives: teach someone something
+d: ὁ γέρων ___ ἀπέκτεινεν. (himself: ἑαυτοῦ) | ἑαυτὸν / αὑτὸν | back to the subject
+d: This woman is my mother. | αὕτη ἡ γυνὴ ἡ ἐμὴ μήτηρ ἐστίν / αὕτη ἡ γυνὴ μήτηρ μού ἐστιν / αὕτη ἡ γυνή ἐστιν ἡ ἐμὴ μήτηρ / αὕτη ἡ γυνή ἐστιν ἡ μήτηρ μου / αὕτη ἡ γυνὴ ἐμὴ μήτηρ ἐστίν / ἡ γυνὴ αὕτη ἡ ἐμὴ μήτηρ ἐστίν | αὕτη with a rough breathing
+d: I saw his house. | τὴν οἰκίαν αὐτοῦ εἶδον / εἶδον τὴν οἰκίαν αὐτοῦ / εἶδον αὐτοῦ τὴν οἰκίαν | someone else's: αὐτοῦ, outside the article
+d: Come with me! (one person) | ἐλθὲ μετ’ ἐμοῦ / μετ’ ἐμοῦ ἐλθέ / ἐλθὲ σὺν ἐμοί | stressed form after a preposition
+d: The judges themselves say the same things. | οἱ δικασταὶ αὐτοὶ τὰ αὐτὰ λέγουσιν / αὐτοὶ οἱ δικασταὶ τὰ αὐτὰ λέγουσιν / αὐτοὶ οἱ δικασταὶ ταὐτὰ λέγουσιν / οἱ δικασταὶ αὐτοὶ ταὐτὰ λέγουσιν | τὰ αὐτά: the same things
+d: Your city is beautiful, strangers. (several people) | ἡ ὑμετέρα πόλις καλή ἐστιν, ὦ ξένοι / καλή ἐστιν ἡ ὑμετέρα πόλις, ὦ ξένοι / ἡ πόλις ὑμῶν καλή ἐστιν, ὦ ξένοι / καλὴ ἡ ὑμετέρα πόλις, ὦ ξένοι / ὦ ξένοι, ἡ ὑμετέρα πόλις καλή ἐστιν / ὦ ξένοι, ἡ πόλις ὑμῶν καλή ἐστιν | -
+f: cases : οὗτος, ἐκεῖνος, αὐτός
+ok: μού
+read: Περὶ ὄνου σκιᾶς
+> Δημοσθένης ποτὲ ἐν τῇ ἐκκλησίᾳ περὶ τῆς πόλεως ἔλεγεν, οἱ δὲ πολῖται οὐκ ἤκουον αὐτοῦ. τότε οὖν τάδε εἶπεν· || Demosthenes was once speaking in the assembly about the city, but the citizens were not listening to him. So then he said the following:
+> "νεανίας τις ὄνον ἐμισθώσατο· εἰς γὰρ Μέγαρα ἐπορεύετο. θέρος δ’ ἦν, καὶ ὁ ἥλιος θερμός. || "A young man hired a donkey, for he was traveling to Megara. It was summer, and the sun was hot.
+> οὗτος οὖν ὑπὸ τῇ τοῦ ὄνου σκιᾷ ἐκάθευδεν. ὁ δὲ δεσπότης τοῦ ὄνου εἶπεν· 'αὕτη ἡ σκιὰ ἐμή ἐστιν. τὸν μὲν ὄνον ἐμισθώσω, τὴν δὲ σκιὰν αὐτοῦ οὔ.' || So he was sleeping in the donkey's shadow. But the owner of the donkey said: 'This shadow is mine. You hired the donkey, but not his shadow.'
+> ἐκεῖνος δέ· 'ὁ ὄνος νῦν ἐμός ἐστιν· ἐμὴ οὖν καὶ ἡ σκιά.' || And the other: 'The donkey is mine now; so the shadow is mine too.'
+> καὶ ἐμάχοντο ἀλλήλοις, καὶ εἰς τὸ δικαστήριον ἦλθον." || And they fought with each other and went to court."
+> ταῦτα εἶπεν ὁ Δημοσθένης καὶ ἀπὸ τοῦ βήματος ἀπῆλθεν. || That is what Demosthenes said, and he walked away from the platform.
+> "μένε!" ἐβόησαν οἱ Ἀθηναῖοι. "τί εἶπον οἱ δικασταί; τίς τὴν δίκην ἐνίκησεν;" || "Wait!" shouted the Athenians. "What did the judges say? Who won the case?"
+> ὁ δέ· "περὶ μὲν ὄνου σκιᾶς ἀκούειν βούλεσθε, περὶ δὲ ὑμῶν αὐτῶν καὶ τῆς ὑμετέρας πόλεως οὔ." || And he said: "About a donkey's shadow you want to hear, but about yourselves and your city you do not."
+q: What had the young man hired? | A donkey | A house / A ship / A slave
+q: What did the owner say was his? | The shadow | The road / The sun / The money
+q: What did the citizens want to know? | Who won the case | Where Megara is / Who hired the donkey / How hot it was
+q: What did Demosthenes want to show? | They care about trifles more than their city | Donkeys are useful / Judges are bad / Megara is far away
+talk: You and the tutor quarrel in court over a cloak (or a donkey). Say what is yours, his and someone else's, who did this and that, what he himself said, and call on the judges.

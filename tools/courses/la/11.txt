@@ -1,0 +1,68 @@
+name: The lion's thorn
+goal: Read and use the third declension, the family of *homō*, *rēx* and *corpus*
+words: homo, leo, dux, miles, corpus, caput, nomen, pes, dolor, clamor, timor, amor, labor, flumen, uulnus, sanguis, libertas, imperator, consul, uxor, lex, carmen, tempus, multitudo, spina, traho, uerbero, lateo
+- The third declension | The largest family of nouns has no fixed ending in the nominative: *rēx* (king), *homō* (person), *amor* (love), *corpus* (body). The sign of the family is the genitive in *-is*: *rēgis*, *hominis*, *amōris*, *corporis*. Men, women and things all belong here.
+- Find the stem | The nominative often hides the stem, and the genitive shows it. Take off *-is* and add the other endings: *mīles, mīlitis* gives *mīlitī*, *mīlitem*, *mīlitēs*. So a word like *caput* is only half learned until you know *capitis*. English often keeps the stem: capital, corporal, pedal, military.
+t: nominative | genitive | meaning
+t: rēx | rēgis | king
+t: homō | hominis | person, man
+t: mīles | mīlitis | soldier
+t: pēs | pedis | foot
+t: lībertās | lībertātis | freedom
+t: dolor | dolōris | pain
+t: corpus | corporis | body
+t: caput | capitis | head
+t: nōmen | nōminis | name
+- The endings | Masculine and feminine nouns have the same endings. The dative is *-ī*, the ablative a short *-e*, and the genitive plural plain *-um*. Nominative and accusative plural are both *-ēs*, so here you do need the verb to tell subject from object.
+t: case | singular | plural
+t: nominative | dux | ducēs
+t: genitive | ducis | ducum
+t: dative | ducī | ducibus
+t: accusative | ducem | ducēs
+t: ablative | duce | ducibus
+- Neuters | Neuter nouns follow the old rule: accusative like nominative, plural in *-a*. Typical ones end in *-us, -oris* (*corpus*), *-us, -eris* (*vulnus*, *opus*) and *-men, -minis* (*flūmen*, *carmen*). Do not take *corpus* or *tempus* for a second-declension noun like *servus*.
+t: case | singular | plural
+t: nominative | flūmen | flūmina
+t: genitive | flūminis | flūminum
+t: dative | flūminī | flūminibus
+t: accusative | flūmen | flūmina
+t: ablative | flūmine | flūminibus
+- Gender | A few endings help. Nouns in *-or, -ōris* are nearly always masculine (*dolor*, *timor*), those in *-tās, -tātis* and *-tūdō, -tūdinis* feminine (*lībertās*, *multitūdō*), those in *-men* neuter. For persons the sex decides: *uxor* (wife) is feminine.
+- Adjectives keep their own endings | An adjective agrees in gender, number and case, but it stays in its own family. So you get *dux bonus, ducis bonī*, *magnā vōce* (in a loud voice), *corpus magnum*. Different endings side by side are normal.
+d: Vōx ___ magna est. (leō) | leōnis | genitive: -is
+d: Mīles ___ timet. (dux) | ducem | accusative: -em
+d: Servus ___ aquam dat. (homō) | hominī | dative: -ī
+d: Androclus cum ___ in silvā vīvit. (leō) | leōne | ablative: short -e
+d: Imperātor ___ mittit. (mīles, plural) | mīlitēs | -ēs is also the accusative
+d: Nōmina ___ audiō. (cōnsul, plural) | cōnsulum | genitive plural: -um
+d: Sanguis dē ___ cadit. (vulnus) | vulnere | neuter: vulnus, vulneris
+d: Trāns ___ ambulāmus. (flūmen) | flūmen | neuter: accusative like nominative
+d: Poēta ___ cantat. (carmen, plural) | carmina | neuter plural: -a
+d: Servus ___ amat. (lībertās) | lībertātem | -
+d: Homō ___ timōre fugit. (magnus) | magnō | timor is masculine; ablative
+d: Lēgēs ___ sunt. (bonus) | bonae | lēx is feminine
+d: The king's head is big. | Caput rēgis magnum est / Rēgis caput magnum est / Caput rēgis est magnum | caput is neuter
+d: The soldiers hear the general's voice. | Mīlitēs vōcem ducis audiunt / Mīlitēs ducis vōcem audiunt | -
+d: The man pulls the thorn out of the foot. | Homō spīnam ē pede trahit / Homō spīnam ex pede trahit | -
+d: The consul gives freedom to the slaves. | Cōnsul servīs lībertātem dat / Cōnsul lībertātem servīs dat | -
+d: We love songs. | Carmina amāmus | -
+f: cases : dux, miles, leo, corpus, flumen, libertas
+read: Leō et homō
+> Androclus servus erat. Dominus malus corpus servī cotīdiē verberābat. || Androclus was a slave. His cruel master used to beat the slave's body every day.
+> Itaque Androclus magnō timōre in silvam fugit et sub saxō latet. || So Androclus flees in great fear into the forest and hides under a rock.
+> Ibi vōcem leōnis audit. Leō venit, sed clāmor nōn īrae, sed dolōris est: || There he hears the voice of a lion. The lion comes, but its cry is one not of anger but of pain:
+> spīna in pede est, et sanguis dē vulnere cadit. || there is a thorn in its foot, and blood is falling from the wound.
+> Homō spīnam ē pede trahit et vulnus aquā cūrat. Diū homō et leō in silvā vīvunt. || The man pulls the thorn out of the foot and tends the wound with water. For a long time man and lion live in the forest.
+> Sed mīlitēs hominem inveniunt et ad imperātōrem dūcunt. || But soldiers find the man and bring him to the emperor.
+> In circō multitūdō hominum sedet et leōnem exspectat. || In the circus a crowd of people sits waiting for the lion.
+> Leō intrat, ad Androclum currit, et caput ante pedēs hominis pōnit! || The lion enters, runs to Androclus, and lays its head at the man's feet!
+> "Quod nōmen tibi est?" rogat imperātor. "Cūr leō tē nōn rapit?" || "What is your name?" asks the emperor. "Why doesn't the lion seize you?"
+> "Pedem leōnis cūrābam," respondet; "nunc leō caput meum servat." || "I used to look after the lion's foot," he answers; "now the lion is saving my head."
+> Imperātor et hominī et leōnī lībertātem dat. || The emperor gives freedom to both the man and the lion.
+q: Why does Androclus flee? | His master beats him | He has robbed someone / He hears a lion / Soldiers are after him
+q: Why does the lion cry out? | It is in pain | It is angry / It is hungry / It sees soldiers
+q: What does Androclus use to treat the wound? | Water | Wine / Wax / Leaves
+q: What does the lion do in the circus? | It lays its head at his feet | It attacks him / It runs away / It sleeps
+q: Who gets freedom? | Both of them | Only the man / Only the lion / Nobody
+ok: Androclus, Androclum, ibi, sanguis
+talk: You sat in the Circus and saw the lion meet Androclus. Tell a friend at home about the man, the lion's foot, the soldiers, the emperor and the crowd.

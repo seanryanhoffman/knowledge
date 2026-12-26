@@ -1,0 +1,72 @@
+name: Reading literature 2: Cervantes
+goal: Read the windmills chapter of Don Quixote in the words of Cervantes
+words: molino, batalla, caballo, espada, cobarde, gloria, rodar, servicio, sabio, monje, oración, bondad, robo, clásico, aventura, narrador, personaje, ingenioso, loco, fantasía
+- The man and the book | Miguel de Cervantes (1547-1616) was a soldier, lost the use of his left hand at the battle of Lepanto, and spent five years as a captive in Algiers. He was 57 when the first part of *Don Quijote* came out in 1605, and it was a success at once. A country gentleman has read so many novels of knights that he believes he is one. By chapter 8 he has a thin horse, *Rocinante*, and a neighbor as his squire, *Sancho Panza*. What follows is the most famous page in the Spanish language.
+- Four hundred years is not much | Spanish has changed far less than English since 1605. The spelling here is modernized, as in most editions, and the grammar is mostly yours. A few words have moved.
+t: Cervantes | today
+t: vuestra merced | usted
+t: hallar | encontrar
+t: así como los vio | en cuanto los vio
+t: antes iba diciendo | más bien, iba diciendo
+t: echar de ver | darse cuenta
+t: menearse | moverse
+t: acudir | ir a ayudar
+t: arremeter, embestir | atacar, lanzarse contra
+t: ¡Válame Dios! | ¡Válgame Dios!
+- Where *usted* comes from | Sancho calls his master *vuestra merced* (your grace). Said quickly by generations of people, it wore down to *usted*. Now you see why *usted* takes the third person: *Mire vuestra merced* is literally "Let your grace look". Don Quixote answers with *tú*, and to his enemies he uses *vosotros*, or old *vos*, which is why *os* and *mováis* appear.
+- Pronouns on the end | You put pronouns before a conjugated verb: *se levantó*. In older Spanish they often follow it, above all at the start of a sentence: *Levantóse un poco de viento*. You will still find *érase una vez* (once upon a time) and *dícese* in dictionaries. Do not write this way yourself, but read it without fear: cut off the pronoun and the verb is there.
+- *Haber de*: must, shall | *Me lo habéis de pagar* means "You shall pay me for it". *Haber de* + infinitive lies between obligation and future, and it is still alive in writing and in Mexico: *Ha de ser tarde* (It must be late). It uses the forms of *haber* that you know: *he, has, ha, hemos, han*.
+- Old uses of *-ra* | *Mejor de lo que acertáramos a desear* means "better than we could have managed to wish". Here the *-ra* form does the work of the conditional. This survives in *quisiera, pudiera* and *debiera*, which are polite today for exactly that reason. *Pidiéndole que le socorriese* is the *-se* subjunctive after a request, as in unit 33.
+- How to take a long sentence apart | One sentence of Cervantes can run to seven lines. Find the main verbs first and treat each gerund as a side scene: *encomendándose* (commending himself), *pidiéndole* (asking her), *cubierto* (covered), and only then the action, *arremetió... y embistió* (he charged and struck). *Lo cual visto por don Quijote* is a compact "when Don Quixote saw this".
+- A joke in old clothes | *Non fuyades* was already old in 1605. It is how the knights in his novels talk, for *no huyáis* (do not flee). Cervantes makes his hero sound like a museum. *Briareo* is a giant of Greek myth with a hundred arms. *Tan puesto en que* is "so convinced that", and *simiente* is "seed", so *mala simiente* is "evil breed".
+d: ___ vuestra merced que no son gigantes. (mirar, command) | Mire | vuestra merced works like usted
+d: Me lo ___ de pagar. (haber, vosotros, present) | habéis | haber de: you shall
+d: Le dije que ___ bien lo que hacía. (mirar, imperfect subjunctive) | mirara / mirase | a request in the past
+d: No ___ gigantes, sino molinos. (ser, imperfect) | eran | -
+d: "Levantóse" es hoy "___". (levantarse, two words) | se levantó | the pronoun goes in front today
+d: Iba ___ en voz alta. (decir) | diciendo | ir + gerund
+d: ___ esto, atacó el primer molino. (decir; "saying") | Diciendo | gerund: a side scene
+d: Fue tal el golpe ___ no se podía mover. (that) | que | tal... que
+d: Ha ___ ser muy tarde. (little word) | de | haber de
+d: Tell me the truth, sir. (usted, señor) | Dígame la verdad, señor / Señor, dígame la verdad | -
+d: They are not giants but windmills. | No son gigantes, sino molinos de viento / No son gigantes sino molinos de viento | after a negative: sino
+d: If you are afraid, get away from there. (tú, quitarse de ahí) | Si tienes miedo, quítate de ahí / Quítate de ahí si tienes miedo | -
+d: He didn't hear his friend's voice. (imperfect) | No oía la voz de su amigo / Él no oía la voz de su amigo | -
+d: Didn't I tell you that they were windmills? (usted, decir, preterite) | ¿No le dije que eran molinos de viento? / ¿No le dije yo que eran molinos de viento? | -
+d: The wind broke the spear into pieces. (hacer pedazos, lanza) | El viento hizo pedazos la lanza / El viento hizo la lanza pedazos | -
+d: He asked her to help him. (pedir, ayudar) | Le pidió que lo ayudara / Le pidió que le ayudara / Él le pidió que lo ayudara / Él le pidió que le ayudara / Le pidió que lo ayudase / Le pidió que le ayudase / Le pidió a ella que lo ayudara | pedir que + subjunctive
+f: preterite : ver, decir, caer, romper
+f: imperfect subjunctive : mirar, socorrer, mover
+read: La aventura de los molinos de viento
+src: Miguel de Cervantes, El ingenioso hidalgo don Quijote de la Mancha (1605), part 1, chapter 8 (Project Gutenberg 2000)
+> En esto, descubrieron treinta o cuarenta molinos de viento que hay en aquel campo; y, así como don Quijote los vio, dijo a su escudero: || Just then they came in sight of thirty or forty windmills that there are on that plain; and as soon as Don Quixote saw them, he said to his squire:
+> — La ventura va guiando nuestras cosas mejor de lo que acertáramos a desear, porque ves allí, amigo Sancho Panza, donde se descubren treinta, o pocos más, desaforados gigantes, || "Fortune is guiding our affairs better than we could have wished, for there you see, friend Sancho Panza, where thirty or a few more monstrous giants come into view,
+> con quien pienso hacer batalla y quitarles a todos las vidas, con cuyos despojos comenzaremos a enriquecer; || with whom I intend to do battle and take all their lives, and with their spoils we shall begin to grow rich;
+> que ésta es buena guerra, y es gran servicio de Dios quitar tan mala simiente de sobre la faz de la tierra. || for this is a just war, and it is a great service to God to remove so evil a breed from the face of the earth."
+> — ¿Qué gigantes? —dijo Sancho Panza. || "What giants?" said Sancho Panza.
+> — Aquellos que allí ves —respondió su amo— de los brazos largos, que los suelen tener algunos de casi dos leguas. || "Those you see there," replied his master, "with the long arms; some of them have arms almost two leagues long."
+> — Mire vuestra merced —respondió Sancho— que aquellos que allí se parecen no son gigantes, sino molinos de viento, || "Look, your grace," replied Sancho, "those that appear over there are not giants but windmills,
+> y lo que en ellos parecen brazos son las aspas, que, volteadas del viento, hacen andar la piedra del molino. || and what look like arms on them are the sails, which, turned by the wind, make the millstone go."
+> — Bien parece —respondió don Quijote— que no estás cursado en esto de las aventuras: ellos son gigantes; || "It is quite clear," replied Don Quixote, "that you are not practiced in this business of adventures: they are giants;
+> y si tienes miedo, quítate de ahí, y ponte en oración en el espacio que yo voy a entrar con ellos en fiera y desigual batalla. || and if you are afraid, move away from there and start praying while I go to engage them in fierce and unequal battle."
+> Y, diciendo esto, dio de espuelas a su caballo Rocinante, sin atender a las voces que su escudero Sancho le daba, || And saying this he spurred his horse Rocinante, paying no attention to the shouts of his squire Sancho,
+> advirtiéndole que, sin duda alguna, eran molinos de viento, y no gigantes, aquellos que iba a acometer. || who was warning him that, without any doubt, those he was about to attack were windmills and not giants.
+> Pero él iba tan puesto en que eran gigantes, que ni oía las voces de su escudero Sancho ni echaba de ver, aunque estaba ya bien cerca, lo que eran; antes, iba diciendo en voces altas: || But he was so convinced that they were giants that he neither heard the shouts of his squire Sancho nor noticed, although he was now very near, what they were; instead he went along crying out loud:
+> — Non fuyades, cobardes y viles criaturas, que un solo caballero es el que os acomete. || "Flee not, cowardly and vile creatures, for it is a single knight who attacks you."
+> Levantóse en esto un poco de viento y las grandes aspas comenzaron a moverse, lo cual visto por don Quijote, dijo: || At that moment a little wind rose and the great sails began to move, and when Don Quixote saw this he said:
+> — Pues, aunque mováis más brazos que los del gigante Briareo, me lo habéis de pagar. || "Well, even if you move more arms than those of the giant Briareus, you shall pay me for it."
+> Y, en diciendo esto, y encomendándose de todo corazón a su señora Dulcinea, pidiéndole que en tal trance le socorriese, || And saying this, and commending himself with all his heart to his lady Dulcinea, asking her to help him in such peril,
+> bien cubierto de su rodela, con la lanza en el ristre, arremetió a todo el galope de Rocinante y embistió con el primero molino que estaba delante; || well covered by his shield, with his lance at the ready, he charged at Rocinante's full gallop and rammed the first mill that stood before him;
+> y, dándole una lanzada en el aspa, la volvió el viento con tanta furia que hizo la lanza pedazos, || and as he drove his lance into the sail, the wind turned it with such fury that it broke the lance to pieces,
+> llevándose tras sí al caballo y al caballero, que fue rodando muy maltrecho por el campo. || sweeping horse and rider along behind it, and the knight went rolling over the plain, badly battered.
+> Acudió Sancho Panza a socorrerle, a todo el correr de su asno, y cuando llegó halló que no se podía menear: tal fue el golpe que dio con él Rocinante. || Sancho Panza rushed to help him as fast as his donkey could run, and when he arrived he found that he could not move: such was the fall that Rocinante had taken with him.
+> — ¡Válame Dios! —dijo Sancho—. ¿No le dije yo a vuestra merced que mirase bien lo que hacía, que no eran sino molinos de viento, || "God help me!" said Sancho. "Didn't I tell your grace to look carefully at what you were doing, that they were nothing but windmills,
+> y no lo podía ignorar sino quien llevase otros tales en la cabeza? || and that no one could fail to know it except someone who had others like them in his head?"
+q: ¿Qué cree ver don Quijote en el campo? | Treinta o más gigantes | Un ejército / Un castillo / Unos ladrones
+q: ¿Qué son en realidad los «brazos»? | Las aspas de los molinos | Las ramas de los árboles / Las lanzas de los soldados / Las patas de los caballos
+q: ¿Qué le recomienda don Quijote a Sancho si tiene miedo? | Que se aparte y rece | Que vuelva a su pueblo / Que busque ayuda / Que se suba al asno
+q: ¿A quién se encomienda don Quijote antes de atacar? | A Dulcinea | A Sancho / Al rey / A Briareo
+q: ¿Cómo termina el ataque? | La lanza se rompe y el caballero rueda por el campo | El molino se cae / Los gigantes huyen / Sancho detiene a Rocinante
+q: ¿Qué quiere decir Sancho con su última frase? | Que su amo tiene molinos en la cabeza | Que los molinos son peligrosos / Que él también vio gigantes / Que hay que reparar la lanza
+talk: You are Sancho, and the tutor is Don Quixote, who has just seen a bus and calls it a dragon. Address your master as vuestra merced or usted, warn them, reason with them, and afterwards say that you told them so.
+ok: Quijote, Sancho, Panza, Rocinante, Briareo, Dulcinea, válame, non, fuyades, primero, encomendándose

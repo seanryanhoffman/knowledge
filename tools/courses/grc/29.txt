@@ -1,0 +1,56 @@
+name: If: conditions in full
+goal: Say what happens if, what would happen, and what would have happened
+words: βακτηρία, σκώπτω, κατάκειμαι, χαρίζομαι, μεθίστημι, ὀργίζω, ἀναβλέπω, ἁμαρτάνω, ὑβρίζω, σιγάω, ἐπαινέω, ἀκολουθέω, καταφρονέω, ζηλόω, φθονέω
+- Two halves | A condition has an if-half and a then-half: *εἰ τοῦτο λέγεις, ἁμαρτάνεις* (if you say this, you are wrong). The word is *εἰ*, or *ἐάν* with the subjunctive. "Not" is *μή* in the if-half and *οὐ* in the then-half: *εἰ μὴ βούλῃ, οὐ λέγω* (if you don't want me to, I won't say it). The table is the whole system; the sections below take it apart.
+t: kind | if-half | then-half
+t: plain fact | εἰ + indicative | any
+t: future | ἐάν + subjunctive | future
+t: always true | ἐάν + subjunctive | present
+t: always, in the past | εἰ + optative | imperfect
+t: just supposing | εἰ + optative | optative + ἄν
+t: not so now | εἰ + imperfect | imperfect + ἄν
+t: not so then | εἰ + aorist | aorist + ἄν
+- Future | The normal way to speak of the future is *ἐάν* with the subjunctive, mostly the aorist: *ἐὰν ἔλθῃς, δώσω σοι τὸ βιβλίον* (if you come, I will give you the book). English says "if you come", not "if you will come", and Greek too avoids the future here. Only a threat or a warning takes *εἰ* with the future: *εἰ τοῦτο ποιήσεις, ἀποθανῇ* (if you do this, you will die).
+- Whenever | The same if-half with a present means "every time": *ἐὰν ἐγγὺς ἔλθῃ θάνατος, οὐδεὶς βούλεται θνῄσκειν* (when death comes near, nobody wants to die). This is told of the past with *εἰ* and the optative: *εἴ τις ἔλθοι, ἔχαιρεν* (if anyone came, he was glad).
+- Just supposing | With two optatives and *ἄν* in the then-half you play with an idea: *εἰ ἔλθοις, χαίροιμι ἄν* (if you should come, I would be glad). It may or may not happen; you only imagine it. The *ἄν* belongs to the then-half, never to the if-half.
+- Not so | If the thing is not true, both halves have a past tense of the indicative, and the then-half has *ἄν*. The imperfect speaks of now: *εἰ πλούσιος ἦν, οἰκίαν ἂν εἶχον* (if I were rich, I would have a house). The aorist speaks of then: *εἰ ἦλθες, εἶδες ἂν τὸν βασιλέα* (if you had come, you would have seen the king). You can mix the two: *εἰ ἐπείσθης, νῦν ἂν ἔζης* (if you had listened, you would be alive now).
+- Where *ἄν* stands | *Ἄν* never comes first. It leans toward the front of its half, after *οὐκ*, a question word or the first weighty word, or it follows its verb: *οὐκ ἂν εἶπον, εἶπον ἄν*. Do not confuse it with *ἐάν*, which is sometimes shortened to *ἄν* or *ἤν*. That one can open the sentence and has a subjunctive after it.
+- A famous "if" | The Spartans, whose country was Laconia, were known for short answers, and we still call such answers laconic. Philip of Macedon, the story goes, wrote to them that if he entered Laconia he would destroy them. They wrote back a single word, *αἴκα*, which is "if" in their dialect, Attic *ἐάν*.
+d: Ἐὰν τοῦτο ___, ἁμαρτήσῃ. (ποιέω, aorist, you, one) | ποιήσῃς | ἐάν with the subjunctive
+d: Ἐὰν ὁ χειμὼν ___, πλευσόμεθα. (παύομαι, aorist) | παύσηται | future condition
+d: Εἰ πλούσιος ___, οἰκίαν ἂν εἶχον. (εἰμί, "if I were") | ἦν / ἦ | not so now: imperfect
+d: Εἰ οἱ στρατιῶται ___, ἀπέθανον ἄν. (μένω, aorist, "if they had stayed") | ἔμειναν | not so then: aorist
+d: Εἰ τοῦτο ___, χαίροιμι ἄν. (γίγνομαι, aorist, "if this should happen") | γένοιτο | just supposing
+d: Εἴ τις ταῦτα ___, ὁ Διογένης ἐγέλα. (λέγω, present, "if ever anyone said this") | λέγοι | again and again in the past
+d: Ἐὰν ___ ταχέως τρέχῃς, τὴν ναῦν οὐ λήψῃ. ("not") | μὴ / μή | in the if-half: μή
+d: Εἰ ἐκάλεσας, ἦλθον ___. (the little word for "would") | ἄν | without it: I came
+d: Εἰ ἐμοὶ ἐπείσθης, νῦν οὐκ ἂν ___. (δακρύω, imperfect, you, one) | ἐδάκρυες | would now be
+d: Εἰ ἔλθοις, ἡ μήτηρ ___ ἄν. (χαίρω, present optative) | χαίροι | -
+d: If you find the ring, I will give you money. (to one; δακτύλιος, εὑρίσκω, aorist) | Ἐὰν τὸν δακτύλιον εὕρῃς, ἀργύριόν σοι δώσω / Ἐὰν εὕρῃς τὸν δακτύλιον, ἀργύριόν σοι δώσω / Ἐὰν τὸν δακτύλιον εὕρῃς, δώσω σοι ἀργύριον / Ἐὰν εὕρῃς τὸν δακτύλιον, δώσω σοι ἀργύριον | -
+d: If I were king, I would free the slaves. (λύω) | Εἰ βασιλεὺς ἦν, τοὺς δούλους ἂν ἔλυον / Εἰ βασιλεὺς ἦν, ἔλυον ἂν τοὺς δούλους / Εἰ ἦν βασιλεύς, τοὺς δούλους ἂν ἔλυον / Εἰ ἦν βασιλεύς, ἔλυον ἂν τοὺς δούλους / Εἰ βασιλεὺς ἦ, τοὺς δούλους ἂν ἔλυον / Εἰ βασιλεὺς ἦ, ἔλυον ἂν τοὺς δούλους | two imperfects
+d: If he had come, we would have won. (ἔρχομαι, νικάω) | Εἰ ἦλθεν, ἐνικήσαμεν ἄν | two aorists
+d: If you know, speak! (to one; οἶδα, λέγω, present) | Εἰ οἶσθα, λέγε / Λέγε, εἰ οἶσθα | a plain fact: εἰ
+d: If Zeus wants it, we will win. (βούλομαι, present; νικάω) | Ἐὰν ὁ Ζεὺς βούληται, νικήσομεν / Ἐὰν Ζεὺς βούληται, νικήσομεν / Ἐὰν βούληται ὁ Ζεύς, νικήσομεν / Νικήσομεν, ἐὰν ὁ Ζεὺς βούληται / Νικήσομεν, ἐὰν Ζεὺς βούληται | -
+d: If you should drink this, you would sleep. (to one; πίνω, aorist; καθεύδω, present) | Εἰ τοῦτο πίοις, καθεύδοις ἄν / Εἰ πίοις τοῦτο, καθεύδοις ἄν | two optatives
+f: middle aorist subjunctive : λύω, παύω
+f: middle aorist optative : λύω, παύω
+f: imperfect : λύω, δίδωμι
+read: Διογένης καὶ Ἀλέξανδρος
+> Διογένης ὁ φιλόσοφος, κύων καλούμενος, ἐν πίθῳ ᾤκει, οὐδὲν ἔχων πλὴν ἱματίου καὶ βακτηρίας, καὶ τοῖς πλουσίοις οὐκ ἐφθόνει. || Diogenes the philosopher, who was called the Dog, lived in a storage jar and owned nothing except a cloak and a stick, and he did not envy the rich.
+> Εἴ τις αὐτὸν ἔροιτο πόθεν εἴη, "Πολίτης" ἔλεγεν "τοῦ κόσμου εἰμί." || If anyone asked him where he was from, he would say: "I am a citizen of the world."
+> Εἰ δέ τις λέγοι ὅτι πολλοὶ αὐτὸν σκώπτουσιν, "Καὶ ἐκείνους" ἔλεγεν "ἴσως οἱ ὄνοι· ἀλλ’ ἐκεῖνοι τῶν ὄνων οὐκ ἀκούουσιν, οὐδὲ ἐγὼ ἐκείνων." || And if anyone said that many people were making fun of him, he would say: "And perhaps the donkeys make fun of them; but they don't listen to the donkeys, and I don't listen to them."
+> Ἀλέξανδρος δὲ εἰς Κόρινθον ἀφικόμενος "Ἐὰν Διογένης πρὸς ἐμὲ μὴ ἔλθῃ," ἔφη, "ἐγὼ πρὸς ἐκεῖνον εἶμι." Πάντες γὰρ οἱ ἄλλοι τὸν βασιλέα ἐπῄνουν, ὁ δὲ Διογένης ἐσίγα. || When Alexander arrived in Corinth, he said: "If Diogenes does not come to me, I will go to him." For all the others were praising the king, but Diogenes kept silent.
+> Καὶ ηὗρεν αὐτὸν ἐν τῷ ἡλίῳ κατακείμενον. || And he found him lying in the sun.
+> "Ἐγώ εἰμι Ἀλέξανδρος ὁ βασιλεύς. Ἐάν τι αἰτήσῃς, δώσω σοι." || "I am Alexander the king. If you ask for something, I will give it to you."
+> Ὁ δὲ Διογένης μικρὸν ἀναβλέψας "Χαρίσαιο ἄν μοι," ἔφη, "εἰ ἀπὸ τοῦ ἡλίου μετασταίης." || Diogenes looked up a little and said: "You would do me a favor if you moved out of the sun."
+> "Εἰ γὰρ μὴ ἐνταῦθα εἱστήκεις, ὁ ἥλιος ἂν ἔλαμπεν." || "For if you were not standing there, the sun would be shining."
+> Οἱ μὲν οὖν τῷ βασιλεῖ ἀκολουθοῦντες "Ὑβρίζει σε" ἔλεγον "καὶ καταφρονεῖ σου", ὁ δὲ βασιλεὺς οὐκ ὠργίζετο. || The men who were following the king said, "He is insulting you and looking down on you", but the king was not angry.
+> "Οὐχ ἁμαρτάνει, ἀλλ’ ἐγὼ ζηλῶ αὐτόν," ἔφη. "Εἰ μὴ Ἀλέξανδρος ἦν, Διογένης ἂν ἦν." || "He is not doing wrong; no, I admire him," he said. "If I were not Alexander, I would be Diogenes."
+> Ὁ δὲ Διογένης οὐδὲν ἀπεκρίνατο· πάλιν γὰρ ἔλαμπεν ὁ ἥλιος. || Diogenes did not answer, for the sun was shining again.
+q: Ποῦ ᾤκει ὁ Διογένης; | Ἐν πίθῳ | Ἐν νηί / Ἐν οἰκίᾳ μεγάλῃ / Παρὰ τῷ βασιλεῖ
+q: Τίνος πολίτης ἔλεγεν εἶναι ὁ Διογένης; | Τοῦ κόσμου | Τῶν Ἀθηνῶν / Τῆς Σπάρτης / Οὐδεμιᾶς πόλεως
+q: Τί ἐποίει ὁ Διογένης ὅτε ὁ βασιλεὺς ἦλθεν; | Ἐν τῷ ἡλίῳ κατέκειτο | Τοῖς πολίταις διελέγετο / Ἐδείπνει / Ἐπιστολὴν ἔγραφεν
+q: Τί ᾔτησεν ὁ Διογένης; | Τὸν ἥλιον | Χρυσόν / Οἶνον / Ἱμάτιον
+q: Τίς ἂν ἦν ὁ Ἀλέξανδρος, εἰ μὴ Ἀλέξανδρος ἦν; | Διογένης | Ὅμηρος / Θεός / Οὐδείς
+ok: αἴκα, ἀκολουθοῦντες
+talk: You are planning a sea voyage with a careful merchant. Say what you will do if the wind stops, what you would do if you were rich, and what would have happened last year if you had sailed; the tutor keeps asking "and if not?"

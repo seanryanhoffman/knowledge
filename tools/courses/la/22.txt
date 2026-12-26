@@ -1,0 +1,55 @@
+name: The ablative absolute
+goal: Set the scene in two words: with the city taken, at sunrise, when Cicero was consul
+words: transeo, auctor, prouincia, oppidum, ripa, dimitto, subito, contendo, inuitus, clamo, iacto, ignotus, canto, trans, tuba, tibia, conficio, rapio, ueto
+- Two words that stand apart | *Urbe captā, Caesar discessit*: with the city taken, Caesar left. A noun and a participle, both in the ablative, give the circumstances, and grammatically they hang on nothing in the main sentence. That is why it is called absolute: cut loose. English does it too, only seldom: "weather permitting", "all things considered".
+- Perfect or present | With a perfect participle the action is finished before the main verb. With a present participle it is still going on. The first is by far the more common, and Caesar opens sentence after sentence with it.
+t: kind | Latin | word for word | good English
+t: perfect | urbe captā | with the city captured | after the city was taken
+t: perfect | hīs verbīs dictīs | with these words said | after saying this
+t: present | sōle oriente | with the sun rising | at sunrise
+t: present | mīlitibus dormientibus | with the soldiers sleeping | while the soldiers slept
+- The endings | The perfect participle has the endings of *bonus*: *bellō cōnfectō*, *epistulā lēctā*, *hostibus victīs*. The present participle has *-e* in the singular and *-ibus* in the plural: *patre veniente*, *cīvibus clāmantibus*. In this construction the singular is always *-e*, never *-ī*.
+- Without a participle | Classical Latin has no word for "being", so two nouns, or a noun and an adjective, are enough: *Caesare duce* (under Caesar's command), *mē puerō* (when I was a boy), *tē invītō* (against your will). The Romans dated years this way, by the two consuls: *Cicerōne et Antōniō cōnsulibus* is 63 BC.
+- Pick the right link | The Latin only says "with this being so". You choose the English: when, after, since, although, if. *Hostibus victīs, cīvēs tamen timēbant*: although the enemy had been beaten, the citizens were still afraid. The word *tamen* gives the "although" away.
+- How Latin says "having done" | Latin has no perfect active participle for an ordinary verb, so "having read the letter, he laughed" turns into the passive: *epistulā lēctā, rīsit*. Who did the reading? Unless you are told otherwise, the subject of the main verb.
+- When not to use it | The noun must not come back in the main sentence. In "they took the city and burned it" the city is the object of "burned", so the participle simply agrees with it: *Urbem captam incendērunt*. To write *urbe captā eam incendērunt* is the classic beginner's mistake.
+d: Urbe ___, Rōmānī discessērunt. (capiō, perfect participle) | captā | feminine ablative, like urbe
+d: Hostibus ___, dux pācem fēcit. (vincō, perfect participle) | victīs | plural
+d: Hīs verbīs ___, rēx sēdit. (dīcō, perfect participle) | dictīs | -
+d: ___ lēctā, māter rīsit. (epistula) | Epistulā | both words in the ablative
+d: Sōle ___, nautae nāvigant. (oriēns, "rising") | oriente | -e, not -ī
+d: Mīlitibus ___, dux vigilābat. (dormiō, present participle) | dormientibus | while they slept
+d: Caesare ___, Rōmānī Gallōs vīcērunt. (dux) | duce | no participle needed
+d: Mē ___, avus in hāc casā habitābat. (puer) | puerō | when I was a boy
+d: Bellō ___, mīlitēs domum vēnērunt. (cōnficiō, perfect participle) | cōnfectō | bellum is neuter
+d: Cīvibus ___, senātōrēs nihil audiēbant. (clāmō, present participle) | clāmantibus | the noise goes on
+d: After the city was taken, the citizens fled. (use an ablative absolute) | Urbe captā cīvēs fūgērunt / Urbe captā, cīvēs fūgērunt | -
+d: After reading the letter, he laughed. (use an ablative absolute) | Epistulā lēctā rīsit / Epistulā lēctā, rīsit | turned into the passive
+d: While the girls were singing, the boy was sleeping. (use an ablative absolute; cantō) | Puellīs cantantibus puer dormiēbat / Puellīs cantantibus, puer dormiēbat | present participle: same time
+d: When Cicero was consul, the city was free. (use an ablative absolute) | Cicerōne cōnsule urbs lībera erat / Cicerōne cōnsule, urbs lībera erat / Cicerōne cōnsule urbs erat lībera / Cicerōne cōnsule, urbs erat lībera | no participle for "being"
+d: Although the enemy had been defeated, we were still afraid. (hostēs, vincō; tamen, timeō) | Hostibus victīs tamen timēbāmus / Hostibus victīs, tamen timēbāmus | tamen shows "although"
+d: They took the city and burned it. (one verb, one participle) | Urbem captam incendērunt | no ablative: the city is the object
+f: participles : uinco, dico, conficio
+f: cases : urbs, dux, flumen
+read: Rubicō
+> Gallīs victīs, Caesar clārissimus erat omnium Rōmānōrum. || With the Gauls defeated, Caesar was the most famous of all the Romans.
+> Sed Pompēiō auctōre senātus eum exercitum dīmittere iussit. || But at Pompey's urging the senate ordered him to dismiss his army.
+> Hāc epistulā lēctā, Caesar ad Rubicōnem vēnit. || After reading this letter, Caesar came to the Rubicon.
+> Id flūmen parvum fīnis prōvinciae erat, et lēgibus vetantibus nūllus dux id cum exercitū trānsībat. || That little river was the border of his province, and since the laws forbade it, no commander crossed it with an army.
+> Noctū, mīlitibus dormientibus, Caesar diū in rīpā stetit. || At night, while the soldiers were sleeping, Caesar stood on the bank for a long time.
+> "Etiam nunc" inquit "redīre possumus. Hōc flūmine trānsitō, omnia armīs agentur." || "Even now", he said, "we can go back. Once this river is crossed, everything will be done with weapons."
+> Subitō homō ignōtus, in rīpā sedēns, tībiā cantāre coepit. || Suddenly a stranger, sitting on the bank, began to play the pipe.
+> Multīs mīlitibus accurrentibus, ille tubam ūnīus rapuit, signum dedit, flūmen trānsiit. || As many soldiers came running, he snatched the trumpet of one of them, gave the signal and crossed the river.
+> Hōc vīsō, Caesar clāmāvit: "Iacta ālea est!" || When he saw this, Caesar shouted: "The die is cast!"
+> Mīlitēs, duce praeeunte, in Italiam contendērunt. || With their commander leading the way, the soldiers hurried into Italy.
+> Paucīs diēbus, multīs oppidīs sine pugnā captīs, Caesar prope Rōmam erat. || Within a few days, after many towns had been taken without a fight, Caesar was near Rome.
+> Rōmae, eō nūntiō audītō, omnēs timēbant. || In Rome, when that news was heard, everyone was afraid.
+> Pompēius, multīs senātōribus invītīs, urbem relīquit et trāns mare fūgit. || Pompey, although many senators were unwilling, left the city and fled across the sea.
+> Bellō post multōs annōs cōnfectō, Caesar sōlus imperābat; rēs pūblica lībera iam nōn erat. || When the war was over after many years, Caesar ruled alone; the free republic was no more.
+ok: epistulā, Epistulā, Pompēiō, Pompēius, trānsitō, Italiam
+q: Quid senātus Caesarem facere iussit? | Exercitum dīmittere | Gallōs vincere / Pontem facere / Rōmam venīre
+q: Quid mīlitēs noctū faciēbant? | Dormiēbant | Pugnābant / Cantābant / Flūmen trānsībant
+q: Quid homō ignōtus rapuit? | Tubam | Gladium / Epistulam / Equum
+q: Quid Caesar clāmāvit? | Iacta ālea est | Vēnī, vīdī, vīcī / Vīvat Pompēius / Nōlīte mē occīdere
+q: Quō Pompēius fūgit? | Trāns mare | In Galliam / Ad Rubicōnem / In silvās
+talk: You are a centurion reporting to your commander after a long day: what was done after the river was crossed, the camp built, the letter read, the enemy seen. The tutor asks what happened next, and you begin each answer with an ablative absolute.

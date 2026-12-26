@@ -1,0 +1,60 @@
+name: Indirect questions
+goal: Say that you know who, wonder why, and ask whether
+words: patria, ostendo, doceo, cur, sapiens, ciuis, intellego, nescio, rogo, olim, ardeo, pugno, narro, num, filius, deinde, memor, rogus
+- The perfect subjunctive | Take the perfect *laudāvī* and put *-erim* in place of *-ī*: *laudāverim*. It looks like the future perfect (*laudāverō*) except in the "I" form, and in the long *ī* of *laudāverīs, laudāverīmus, laudāverītis*. The passive is the participle with *sim*: *laudātus sim*.
+- The pluperfect subjunctive | Perfect infinitive plus endings: *laudāvisse*, *laudāvissem*. The passive is the participle with *essem*: *laudātus essem*. That completes the four tenses of the subjunctive; there is no future.
+t: person | perfect | pluperfect
+t: I | laudāverim | laudāvissem
+t: you, one | laudāverīs | laudāvissēs
+t: he, she, it | laudāverit | laudāvisset
+t: we | laudāverīmus | laudāvissēmus
+t: you, several | laudāverītis | laudāvissētis
+t: they | laudāverint | laudāvissent
+- A question inside a sentence | *Quis est?* is a question. In "I know who he is" the question has become the object of "know", and then its verb goes into the subjunctive: *Sciō quis sit*. It happens after asking, knowing, telling, wondering and seeing, with every question word: *quis, quid, ubi, unde, quō, cūr, quālis, quantus, quot*. English changes the word order ("who he is"), Latin changes the verb.
+- Whether | A yes-or-no question starts with *num* or *-ne*: *Rogat num veniās* (he asks whether you are coming). For two choices use *utrum ... an*: *Nesciō utrum dormiat an labōret* (I don't know whether he is asleep or working). English often says "if" here. Latin never uses *sī* for it after *rogō* or *nesciō*.
+- Which tense: the sequence | Two things decide: is the main verb past or not, and is the question about the same time, an earlier time or a later one? The same table serves for all subjunctive clauses. For what is still to come Latin uses the future participle with *sim* or *essem*.
+t: main verb | same time | earlier | later
+t: sciō (I know) | quid faciat | quid fēcerit | quid factūrus sit
+t: in English | what he is doing | what he did | what he is going to do
+t: sciēbam (I knew) | quid faceret | quid fēcisset | quid factūrus esset
+t: in English | what he was doing | what he had done | what he was going to do
+- Question or statement? | "I know what he said" is a question inside: *Sciō quid dīxerit*. "I know that he said it" is a statement inside, with accusative and infinitive: *Sciō eum id dīxisse*. Look for the question word.
+- Don't! | With *nē* the perfect subjunctive forbids: *Nē timuerīs!* (Don't be afraid!) It is a little sharper than *Nōlī timēre*. The time is not past at all.
+d: Sciō quis ___. (sum, he) | sit | indirect question: subjunctive
+d: Rogāvit ubi ___. (habitō, I, at that time) | habitārem | past main verb, same time
+d: Nesciō quid herī ___. (faciō, you, one) | fēcerīs | earlier: perfect subjunctive
+d: Nesciēbam cūr Mārcus iam ___. (discēdō) | discessisset | past main verb, earlier
+d: Quaesīvit num cīvēs clāmōrem anteā ___. (audiō) | audīvissent / audiissent | -
+d: Nēmō scit quid crās ___ sit. (sum, future participle) | futūrum | later than now
+d: Nesciō utrum dormiat ___ labōret. (or) | an | utrum ... an
+d: Dīc mihi quantum pecūniae nunc ___! (habeō, you, one) | habeās | -
+d: Rogāvērunt ā quō urbs capta ___. (sum, "had been") | esset | pluperfect passive
+d: Nē id ___, amīce! (faciō, "don't do it") | fēcerīs | nē with the perfect subjunctive
+d: I know who you are. (to one) | Sciō quis sīs | -
+d: He asked what we were doing. (rogō) | Rogāvit quid facerēmus / Rogāvit quid agerēmus | -
+d: I don't know where the girls are. | Nesciō ubi puellae sint / Nesciō ubi sint puellae | -
+d: We asked why the soldiers had fled. (rogō) | Rogāvimus cūr mīlitēs fūgissent | -
+d: Tell me what you saw! (to one) | Dīc mihi quid vīderīs | present order, earlier event
+d: He asks whether the king is alive. (rogō, num, vīvō) | Rogat num rēx vīvat | -
+f: perfect subjunctive : laudo, facio, uideo
+f: pluperfect subjunctive : laudo, facio, uenio
+read: Croesus et Solōn
+> Croesus, rēx Lȳdōrum, tam dīves erat ut sē omnium beātissimum putāret. || Croesus, king of the Lydians, was so rich that he thought himself the happiest of all.
+> Ōlim Solōn, vir sapiēns, Athēnīs vēnit. Rēx eī ostendit quantum aurī habēret. || One day Solon, a wise man, came from Athens. The king showed him how much gold he had.
+> Deinde rogāvit quis esset omnium hominum beātissimus. || Then he asked who was the happiest of all people.
+> "Tellus" inquit Solōn "cīvis meus." Croesus mīrātus quaesīvit quis ille esset et quid fēcisset. || "Tellus," said Solon, "a fellow citizen of mine." Croesus, surprised, asked who that was and what he had done.
+> "Bonōs fīliōs habuit et prō patriā pugnāns mortuus est." || "He had good sons, and he died fighting for his country."
+> "Num nescīs" clāmāvit rēx "quam beātus ego sim?" || "Surely you know", shouted the king, "how happy I am?"
+> Solōn respondit: "Videō quantum habeās; sed nēmō scit quālis fīnis vītae tuae futūrus sit. Nēminem ante mortem beātum dīcō." || Solon answered: "I see how much you have; but nobody knows what the end of your life will be like. I call no one happy before his death."
+> Rēx īrātus eum dīmīsit, nec intellēxit cūr id dīxisset. || The king sent him away angrily and did not understand why he had said it.
+> Multīs post annīs Croesus, ā Cȳrō, rēge Persārum, victus, in rogō stābat. Iam ignis ārdēbat. || Many years later Croesus, defeated by Cyrus, king of the Persians, stood on a pyre. The fire was already burning.
+> Tum verbōrum memor "Ō Solōn, Solōn!" clāmāvit. || Then he remembered the words and cried: "O Solon, Solon!"
+> Cȳrus rogāvit quem vocāret. Croesus narrāvit quid ille sapiēns ōlim docuisset. || Cyrus asked whom he was calling. Croesus told what that wise man had once taught.
+> Cȳrus, sē quoque hominem esse sentiēns, ignem exstinguī iussit; et Croesus, iam sapientior, amīcus rēgis factus est. || Cyrus, feeling that he too was only a man, ordered the fire to be put out; and Croesus, wiser now, became the king's friend.
+ok: Lȳdōrum, Tellus, Solōn, Cȳrō, Cȳrus, Croesus
+q: Quid Croesus Solōnī ostendit? | Quantum aurī habēret | Quot fīliōs habēret / Ubi dormīret / Quālis equus suus esset
+q: Quem Solōn beātissimum dīxit? | Tellum | Croesum / Cȳrum / Sē ipsum
+q: Cūr Solōn Croesum nōn beātum dīxit? | Quod nēmō fīnem vītae suae scit | Quod pauper erat / Quod fīliōs nōn habēbat / Quod aeger erat
+q: Ubi Croesus nōmen Solōnis clāmāvit? | In rogō | In nāve / Athēnīs / In lectō
+q: Quid Cȳrus fierī iussit? | Ignem exstinguī | Croesum occīdī / Solōnem vocārī / Urbem incendī
+talk: A gold ring has vanished from the house and you are asked about it. Say what you know and don't know: who was there, where everyone was, what they had been doing, and whether anyone has seen it; the tutor is the suspicious owner.

@@ -1,0 +1,62 @@
+name: The cases in full; Caesar's veteran
+goal: Know every common use of each case and read a soldier's last promise
+words: legio, gratia, libertas, iudico, supra, cornu, supersum, falsus, pugna, constituo, cohors, interficio, respicio, imperator, opera, mereo, dignitas, hodie, uiuus, singularis, mentio, uoluntarius, euoco
+- Accusative | Beyond the object, it measures: *trēs diēs* (for three days), *decem pedēs altus* (ten feet high). It is the goal of motion, without a preposition for towns, small islands and *domum*: *Rōmam eō*. Some verbs take two: *Tē cōnsulem facimus* (we make you consul), *Puerōs litterās docet* (he teaches the boys their letters).
+- Genitive | It ties a noun to a noun, and the tie can be of several kinds. The person who loves and the thing loved are both genitive, so *amor patris* is "the father's love" or "love for the father".
+t: use | Latin | English
+t: owner | equus ducis | the general's horse
+t: part of a whole | pars mīlitum, quid cōnsiliī? | part of the soldiers, what plan?
+t: object of a feeling | amor patriae | love of one's country
+t: description | vir magnae virtūtis | a man of great courage
+t: value | magnī aestimō | I value highly
+t: with some verbs | mortis meminī | I remember death
+- Dative | The person who gains, loses or is concerned: *Mihi liber est* (I have a book), *Hoc mihi faciendum est* (I must do this). A thing in the dative can say what something serves as, often beside a person: *Hoc mihi cūrae est* (this is a concern to me), *Equitēs eīs auxiliō mīsit* (he sent them cavalry as a help). And learn which verbs want it: *pāreō, crēdō, noceō, faveō, persuādeō*.
+- Ablative | Three old cases have run together in it: from, with, and in. When you meet one without a preposition, try these in turn.
+t: use | Latin | English
+t: means | gladiō pugnat | with a sword
+t: manner | magnā cum cūrā | with great care
+t: description | vir magnā virtūte | a man of great courage
+t: comparison | frātre altior | taller than his brother
+t: measure of difference | multō altior | much taller (taller by much)
+t: respect | nōmine rēx | king in name
+t: separation | cūrā līber | free from worry
+t: time | prīmā lūce | at dawn
+- At, in: the locative | Names of towns, and *domus, rūs, humus*, keep an old case for "at". It looks like the genitive in the singular of the first two declensions and like the ablative elsewhere: *Rōmae, Corinthī, Carthāgine, Athēnīs, domī* (at home), *rūrī* (in the country), *humī* (on the ground). "From" is the bare ablative: *Rōmā, domō*.
+- Caesar and Crastinus | In 49 BC Caesar crossed the Rubicon, and in 48 BC he met Pompey at Pharsalus in Greece, with far fewer men. In his Civil War, written in the same cool third person as his book on Gaul, he stops at the start of the battle for one veteran. The second half of our text comes from the roll of the dead.
+- Help with the text | *Prīmum pīlum dūcere* means to be the senior centurion of a legion. An *ēvocātus* is a veteran called back to serve. *Vir singulārī virtūte*: ablative of description. *Signō datō*: ablative absolute. *Operam date* takes a dative: "do your duty by your commander". *Aut vīvō mihi aut mortuō* agrees with *mihi*: "to me, alive or dead". *Bene dē mē meritus est* means "he has served me well".
+d: Multōs ___ in Graeciā mānsimus. (annus) | annōs | how long: accusative
+d: Mūrus decem ___ altus est. (pēs) | pedēs | how high: accusative
+d: Quid ___ cēpistī? (cōnsilium) | cōnsiliī | part of a whole
+d: Dux vir magnae ___ erat. (virtūs) | virtūtis | description, like magnae
+d: Amor ___ eum Rōmam redūxit. (patria, "for his country") | patriae | object of a feeling
+d: Caesar suīs equitēs ___ mīsit. (auxilium, "as a help") | auxiliō | what it serves as: dative
+d: ___ multī librī sunt. ("I have") | Mihi | dative of the owner
+d: Hic puer ___ altior est. (frāter, without quam) | frātre | comparison
+d: Hic mōns ___ altior est quam ille. (multus, "much") | multō | measure of difference
+d: Cicerō ___ habitābat. (Rōma) | Rōmae | locative
+d: Hodiē ___ manēre volō. (domus, "at home") | domī | locative
+d: Pater hodiē ___ profectus est. (Athēnae, "from Athens") | Athēnīs | towns: no preposition
+d: I am going to Rome. (eō) | Rōmam eō / Eō Rōmam | no preposition
+d: He is a man of remarkable courage. (singulāris, virtūs; ablative) | Vir singulārī virtūte est / Est vir singulārī virtūte / Vir est singulārī virtūte | -
+d: We fought for five hours. (pugnō) | Quīnque hōrās pugnāvimus / Pugnāvimus quīnque hōrās | -
+d: We make you consul. (one; faciō) | Tē cōnsulem facimus / Cōnsulem tē facimus / Facimus tē cōnsulem | two accusatives
+d: This is a concern to me. (cūra) | Hoc mihi cūrae est / Mihi hoc cūrae est / Hoc cūrae mihi est | two datives
+d: He is much taller than his brother. (altus; use quam) | Multō altior est quam frāter / Multō altior quam frāter est / Multō est altior quam frāter / Multō altior est quam frāter suus / Multō altior est quam frāter eius | taller by much
+f: cases : uir, dies, domus, uirtus
+read: Crastinus at Pharsalus
+src: Caesar, Civil War, 3.91 and 3.99
+> Erat C. Crastinus evocatus in exercitu Caesaris, qui superiore anno apud eum primum pilum in legione X duxerat, vir singulari virtute. || There was in Caesar's army a recalled veteran, Gaius Crastinus, who the year before had been senior centurion of the tenth legion under him, a man of remarkable courage.
+> Hic signo dato, "sequimini me," inquit, "manipulares mei qui fuistis, et vestro imperatori quam constituistis operam date. || When the signal was given, he said: "Follow me, you who were the men of my company, and give your commander the service you have promised.
+> Unum hoc proelium superest; quo confecto et ille suam dignitatem et nos nostram libertatem recuperabimus." || Only this one battle is left; when it is over, he will recover his position and we our freedom."
+> Simul respiciens Caesarem, "faciam," inquit, "hodie, imperator, ut aut vivo mihi aut mortuo gratias agas." || At the same time he looked back at Caesar and said: "Today, commander, I will make sure that you thank me, alive or dead."
+> Haec cum dixisset, primus ex dextro cornu procucurrit, atque eum electi milites circiter CXX voluntarii eiusdem cohortis sunt prosecuti. || When he had said this, he was the first to run forward from the right wing, and about 120 picked men, volunteers of the same cohort, followed him.
+> Interfectus est etiam fortissime pugnans Crastinus, cuius mentionem supra fecimus, gladio in os adversum coniecto. || Crastinus too, whom we mentioned above, was killed while fighting most bravely, by a sword thrust full in the face.
+> Neque id fuit falsum, quod ille in pugnam proficiscens dixerat. || And what he had said as he set out for the fight was not untrue.
+> Sic enim Caesar existimabat, eo proelio excellentissimam virtutem Crastini fuisse, optimeque eum de se meritum iudicabat. || For this was Caesar's opinion: that in that battle the courage of Crastinus had been the most outstanding of all, and he judged that the man had served him extremely well.
+ok: CXX, Crāstinus
+q: Quālis vir Crāstinus erat? | Singulārī virtūte | Magnīs dīvitiīs / Parvō animō / Prīmā aetāte
+q: Quid Crāstinus mīlitēs facere iussit? | Sē sequī | Fugere / Castra pōnere / Caesarem relinquere
+q: Quid nōs recuperābimus, ut Crāstinus dīxit? | Lībertātem nostram | Agrōs nostrōs / Equōs nostrōs / Arma nostra
+q: Unde Crāstinus prōcucurrit? | Ex dextrō cornū | Ex urbe / Ē nāve / Dē monte
+q: Quōmodo Crāstinus mortuus est? | Fortissimē pugnāns | Dormiēns / Fugiēns / In lectō suō
+talk: You are an old soldier telling your grandchildren, played by the tutor, about your campaigns: where you lived and marched from and to, for how long, with what weapons, what kind of men your comrades were and what they valued.

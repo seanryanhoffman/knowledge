@@ -1,0 +1,56 @@
+name: When, while, before, after
+goal: Put events in order: when, since, although, while, until, as soon as
+words: postquam, sacer, desum, curro, ceterus, custos, arx, uinum, orior, canis, intro, aliter, auis, iacio, dormio, ascendo, proximus, deicio, excito, nocturnus, scutum, ala, quatio, saxum
+- *Cum* and the story | In a story about the past, *cum* (when) takes the subjunctive. The imperfect is for what was going on, the pluperfect for what had already happened: *Cum in urbe essem, amīcum vīdī* (when I was in the city, I saw a friend), *Cum hostēs discessissent, portās aperuērunt* (when the enemy had left, they opened the gates).
+- *Cum* can mean more | The same clause can give a reason or an obstacle: "since", "although". *Cum aeger sit, venīre nōn potest* (since he is ill, he can't come). *Cum aeger esset, tamen vēnit* (although he was ill, he came). For "although", look for *tamen* in the main clause.
+- *Cum* with the indicative | When *cum* only fixes the time, it takes the indicative. That is always so for the present and the future: *Cum Rōmam vēnerō, tē vidēbō* (when I get to Rome, I'll see you). It also means "whenever": *Cum tē videō, gaudeō*. And do not mix it up with the preposition: *cum amīcō* has an ablative right after it.
+- *Ubi*, *postquam*, *simul atque* | "When", "after" and "as soon as" take the plain perfect indicative: *Postquam vēnit, omnēs tacuērunt*. English says "after he had come"; Latin is content with "after he came". The pluperfect here is the usual mistake.
+- *Dum* | "While" takes the present indicative, even in a story about the past: *Dum custōdēs dormiunt, hostēs urbem cēpērunt* (while the guards were sleeping, the enemy took the city). For "as long as" the tenses match: *Dum vīvēbat, eum amābam*. For "until", when someone is waiting for something, it takes the subjunctive: *Exspectā dum redeam* (wait until I come back).
+- Before | *Priusquam* and *antequam* take the indicative for a plain fact. They take the subjunctive when the thing was only expected, or was prevented: *Fūgit priusquam eum vidērem* (he fled before I could see him). Authors like to split the word: *prius fūgit quam eum vidērem*.
+- The whole set | Learn each word together with its verb.
+t: word | verb | meaning
+t: cum | subjunctive (in the past) | when, since, although
+t: cum | indicative | when, whenever
+t: ubi, postquam, simul atque | perfect indicative | when, after, as soon as
+t: dum | present indicative | while
+t: dum | subjunctive | until (waiting for it)
+t: priusquam, antequam | indicative or subjunctive | before
+d: Cum in urbe ___, amīcum vīdī. (sum, I) | essem | going on at the time
+d: Cum hostēs ___, cīvēs portās aperuērunt. (discēdō) | discessissent | already done: pluperfect
+d: Cum aeger ___, tamen labōrāvit. (sum) | esset | tamen: although
+d: Postquam Caesar ___, mīlitēs clāmāvērunt. (veniō) | vēnit | perfect indicative, not pluperfect
+d: Ubi signum ___, equitēs cucurrērunt. (audiō) | audīvērunt / audiērunt / audīvēre | perfect indicative
+d: Dum mīlitēs ___, urbs capta est. (dormiō) | dormiunt | dum "while": present indicative
+d: Cum Rōmam ___, tē vidēbō. (veniō, I) | vēnerō | future perfect: English says "come"
+d: Simul ___ mē vīdit, fūgit. (as soon as) | atque / ac | -
+d: Exspectā dum pater ___! (redeō, "until he comes back") | redeat | not yet a fact: subjunctive
+d: Mortuus est ___ medicus venīret. (before) | priusquam / antequam | -
+d: Cum pater hoc ___, omnēs rīsērunt. (dīcō, had said) | dīxisset | -
+d: When Caesar had conquered the Gauls, he returned to Rome. (cum, redeō) | Caesar cum Gallōs vīcisset Rōmam rediit / Caesar, cum Gallōs vīcisset, Rōmam rediit / Cum Caesar Gallōs vīcisset, Rōmam rediit / Cum Gallōs vīcisset, Caesar Rōmam rediit | pluperfect subjunctive
+d: While the girls were singing, I was reading. (dum, cantō) | Dum puellae cantant, legēbam / Dum puellae cantant, ego legēbam / Legēbam dum puellae cantant | present after dum
+d: After he read the letter, he laughed. (postquam) | Postquam epistulam lēgit, rīsit / Postquam epistulam lēgit rīsit / Rīsit postquam epistulam lēgit | -
+d: Since he is my friend, I love him. (cum) | Cum amīcus meus sit, eum amō / Cum meus amīcus sit, eum amō / Eum amō cum amīcus meus sit | present subjunctive
+d: Although he was poor, he was happy. (cum, pauper; tamen, beātus) | Cum pauper esset, tamen beātus erat / Cum pauper esset, beātus tamen erat | -
+d: As soon as I saw you, I laughed. (to one; simul atque, rīdeō) | Simul atque tē vīdī, rīsī / Rīsī simul atque tē vīdī / Simul atque tē vīdī rīsī | perfect indicative
+f: pluperfect subjunctive : dico, uideo, audio
+f: imperfect subjunctive : possum, facio, sequor
+read: Ānserēs Iūnōnis
+> Gallī, cum exercitum Rōmānum vīcissent, urbem intrāvērunt et domōs incendērunt. || When the Gauls had beaten the Roman army, they entered the city and set fire to the houses.
+> Pars cīvium in Capitōlium sē recēpit. || Some of the citizens withdrew to the Capitol.
+> Gallī, cum arcem aliter capere nōn possent, cōnsilium nocturnum cēpērunt. || Since the Gauls could not take the citadel in any other way, they made a plan for the night.
+> Ubi custōdēs dormīre coepērunt, per saxa ascendērunt tantō silentiō ut nē canēs quidem excitārent. || When the guards began to sleep, they climbed up over the rocks in such silence that they did not even wake the dogs.
+> Sed in Capitōliō erant ānserēs, avēs Iūnōnis sacrae. Cum cibus omnibus dēesset, eās tamen Rōmānī nōn occīderant. || But on the Capitol there were geese, the sacred birds of Juno. Although everyone was short of food, the Romans had still not killed them.
+> Simul atque Gallōs audīvērunt, ānserēs clāmāre et ālās quatere coepērunt. || As soon as they heard the Gauls, the geese began to scream and beat their wings.
+> Mārcus Mānlius, postquam hōc clāmōre excitātus est, arma rapuit et ad mūrum cucurrit. || Marcus Manlius, after he was woken by this noise, snatched his weapons and ran to the wall.
+> Priusquam cēterī convenīrent, Gallum in summō saxō stantem scūtō dēiēcit. || Before the others could gather, he knocked down with his shield a Gaul who was standing at the top of the rock.
+> Is, dum cadit, proximōs sēcum trāxit. || As he fell, he dragged the nearest men with him.
+> Iam omnēs Rōmānī tēla iaciēbant, nec fīnem fēcērunt priusquam hostēs dē monte dēiectī sunt. || Now all the Romans were throwing spears, and they did not stop before the enemy had been driven from the hill.
+> Ubi sōl ortus est, mīlitēs Mānliō vīnum cibumque dedērunt, cum ipsī paene nihil habērent. || When the sun rose, the soldiers gave Manlius wine and food, although they themselves had almost nothing.
+> Posteā Rōmānī, cum dē custōdibus arcis loquēbantur, ānserēs laudābant, canēs nōn laudābant. || Afterwards, whenever the Romans spoke of the guards of the citadel, they praised the geese; they did not praise the dogs.
+ok: Mānlius, Mānliō
+q: Quō pars cīvium sē recēpit? | In Capitōlium | In Galliam / Ad mare / In silvam
+q: Quōmodo Gallī ascendērunt? | Magnō silentiō | Magnō clāmōre / Cum equīs / Prīmā lūce
+q: Quī Rōmānōs excitāvērunt? | Ānserēs | Canēs / Custōdēs / Līberī
+q: Quid Mānlius fēcit? | Gallum scūtō dēiēcit | Portam aperuit / Ānserem occīdit / Cum canibus fūgit
+q: Quid mīlitēs Mānliō dedērunt? | Vīnum cibumque | Aurum et argentum / Ānserem / Arma nova
+talk: Something woke the whole house last night. Tell the tutor, a neighbor, the story in order: what was going on when it began, what you did as soon as you heard it, what happened while others slept, and what you managed to do before help came.

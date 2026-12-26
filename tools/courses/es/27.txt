@@ -1,0 +1,54 @@
+name: The one that, someone who
+goal: Join ideas into longer sentences and describe people and things you have yet to find
+words: librería, título, autor, marco, página, dueño, poema, firmar, capítulo, alquilar, valiente, cualquiera, tratar, pertenecer, contener, polvo, requisito, poesía, hoja, renta, borrar, vecindario, ventaja
+- *Que* does most of the work | *Que* means "that", "which" and "who", for people and for things: *la mujer que canta* (the woman who sings), *el libro que compré* (the book I bought). English can leave it out, Spanish never can: *el libro compré* is not a sentence.
+- With a preposition | A preposition cannot be left at the end as in "the house I live in". Move it to the front and add the article that fits: *la casa en la que vivo*, *los amigos con los que viajo*, *el problema del que hablo*. For people you can also use *quien* or *quienes*: *la mujer con quien trabajo* (the woman I work with).
+- Places | For a place, *donde* is the easy choice: *el pueblo donde nací* (the village where I was born). It has no accent, because it asks nothing.
+- *Lo que*: what | When "what" is not a question but means "the thing that", say *lo que*: *No entiendo lo que dices* (I don't understand what you're saying), *Lo que quiero es dormir* (What I want is to sleep). "Everything that" is *todo lo que*.
+- Known or still unknown | If the person or thing is real and known to you, use the indicative. If you are only looking for it and cannot say whether it exists, use the subjunctive. The verb form alone tells the listener which one you mean.
+t: known: indicative | not found yet: subjunctive
+t: Tengo un carro que gasta poco. | Busco un carro que gaste poco.
+t: Conozco a alguien que habla ruso. | Necesito a alguien que hable ruso.
+t: Vivo en una casa que tiene patio. | Quiero una casa que tenga patio.
+- Nobody, nothing, is there anyone | What does not exist takes the subjunctive too: *No hay nadie que lo sepa* (There is nobody who knows it). So does a question about whether it exists: *¿Hay alguien que hable inglés?* (Is there anyone who speaks English?).
+- Whatever, wherever | The same idea gives you "whatever" and "wherever": *Come lo que quieras* (Eat whatever you want), *Vamos a donde digas* (Let's go wherever you say), *cualquier libro que elijas* (any book you choose).
+- The personal *a* | *Alguien* and *nadie* take the personal *a* as objects: *Busco a alguien que cocine*. A person you have not found yet does without it: *Busco un médico que hable español*. One you already know has it: *Busco a un médico que habla español* (I'm looking for a certain doctor).
+d: La película ___ vimos anoche es chilena. (that) | que | never left out
+d: El amigo con ___ viajé es peruano. (whom, one word) | quien | after a preposition, for a person
+d: La silla en ___ te sentaste está rota. (which, with que) | la que | article + que
+d: No entiendo ___ dices. (what) | lo que | the thing that
+d: El pueblo ___ nací tiene un río. (where) | donde | no accent
+d: Busco un apartamento que ___ dos baños. (tener) | tenga | not found yet
+d: Tengo un vecino que ___ la guitarra. (tocar) | toca | a real person
+d: No hay nadie que ___ la respuesta. (saber) | sepa | nobody: subjunctive
+d: ¿Hay alguien aquí que ___ portugués? (hablar) | hable | you don't know if there is
+d: Ayer compré unos zapatos que ___ muy cómodos; los llevo ahora. (ser) | son | you have them already
+d: Come todo lo que ___. (querer, tú: whatever you want) | quieras | open: subjunctive
+d: The book I am reading is long. | El libro que leo es largo / El libro que estoy leyendo es largo / El libro que yo estoy leyendo es largo | que cannot be left out
+d: The woman I work with is from Cuba. | La mujer con quien trabajo es de Cuba / La mujer con la que trabajo es de Cuba | the preposition goes first
+d: I'm looking for someone who cooks well. | Busco a alguien que cocine bien / Estoy buscando a alguien que cocine bien / Yo busco a alguien que cocine bien | a alguien, then subjunctive
+d: What I want is to sleep. | Lo que quiero es dormir / Lo que yo quiero es dormir | -
+d: There is nothing I can do. (poder hacer) | No hay nada que pueda hacer / No hay nada que yo pueda hacer | nothing: subjunctive
+d: I have a friend who lives in Quito. (una amiga) | Tengo una amiga que vive en Quito / Yo tengo una amiga que vive en Quito | she is real
+f: present subjunctive : tener, saber, querer, poder, conocer, ser
+read: La carta de la calle Corrientes
+> En la calle Corrientes, en Buenos Aires, hay librerías de libros viejos que no cierran hasta muy tarde. || On Corrientes Street, in Buenos Aires, there are second-hand bookstores that don't close until very late.
+> En una de ellas trabaja Clara, que conoce de memoria todo lo que hay en los estantes. || In one of them works Clara, who knows by heart everything that is on the shelves.
+> Una noche entra un señor mayor. “Busco un libro que tenga la tapa verde”, dice. || One night an elderly man comes in. "I'm looking for a book that has a green cover," he says.
+> “¿Hay algo más que recuerde? ¿El título, el autor?” || "Is there anything else you remember? The title, the author?"
+> “Son poemas de amor. Lo que me importa no es el libro. Es una carta que dejé dentro, hace cuarenta años.” || "They are love poems. What matters to me isn't the book. It's a letter I left inside, forty years ago."
+> El señor explica que escribió la carta para la mujer con quien quería casarse. || The man explains that he wrote the letter for the woman he wanted to marry.
+> No fue valiente. Escondió la carta entre las páginas y vendió el libro en esta misma calle. || He wasn't brave. He hid the letter between the pages and sold the book on this very street.
+> “Necesito que alguien me ayude a encontrarla. Ya sé que no hay nadie que pueda hacer algo así.” || "I need someone to help me find it. I know there's nobody who can do something like that."
+> Clara no dice nada. Lo lleva al fondo de la tienda, donde está la caja. || Clara says nothing. She takes him to the back of the store, where the cash register is.
+> En la pared, en un marco pequeño, hay una hoja amarilla que tiene la tinta casi borrada. || On the wall, in a small frame, there is a yellow sheet of paper whose ink is almost gone.
+> “La encontró mi mamá, que era la dueña. Los clientes que la leen siempre preguntan quién la escribió.” || "My mother found it, she was the owner. The customers who read it always ask who wrote it."
+> “Algunos vuelven con la persona a la que quieren”, dice Clara, “y se la leen aquí, en voz alta. Llévesela. Es suya.” || "Some come back with the person they love," says Clara, "and read it to them here, aloud. Take it with you. It's yours."
+> El señor lee su propia carta despacio. Luego saca un bolígrafo y, por fin, la firma. || The man reads his own letter slowly. Then he takes out a pen and, at last, signs it.
+> “Déjela donde está”, dice. “Aquí hace lo que yo no pude hacer.” || "Leave it where it is," he says. "Here it does what I couldn't do."
+q: ¿Qué busca de verdad el señor? | Una carta que dejó en un libro | Un libro para su esposa / Un trabajo en la librería / La firma de un autor
+q: ¿Para quién era la carta? | Para la mujer con quien quería casarse | Para la mamá de Clara / Para el autor del libro / Para un cliente
+q: ¿Dónde está la carta ahora? | En un marco, en la pared | Entre las páginas del libro / En la casa de Clara / Nadie lo sabe
+q: ¿Quién la encontró? | La mamá de Clara | Un cliente joven / El autor de los poemas / El señor mayor
+q: ¿Qué hace el señor al final? | Firma la carta y la deja allí | Se lleva la carta a casa / Compra el libro verde / Rompe la carta
+talk: You are moving to a new city. Tell a friend about the apartment you live in now and describe the one you are looking for, the neighborhood you want and the kind of roommate you hope to find.

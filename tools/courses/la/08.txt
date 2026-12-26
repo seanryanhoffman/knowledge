@@ -1,0 +1,58 @@
+name: The wolf and the boys
+goal: Use the present of all the other verbs: *dūcō*, *audiō* and *capiō*
+words: dico, duco, mitto, lego, scribo, curro, cado, peto, bibo, ludo, uinco, credo, relinquo, quaero, pono, surgo, uiuo, audio, uenio, dormio, scio, sentio, inuenio, capio, facio, fugio, cupio, rapio, iacio, accipio, ibi, geminus
+- The third conjugation | The largest family has a short, weak vowel before the ending. It is *-i-* in most forms and *-u-* in "they": *dūcis*, *dūcimus*, *dūcunt*. The infinitive has a short *-ere*: *dūcere* (to lead). Compare *vidēre* with its long *ē*, second conjugation.
+- The fourth conjugation | The fourth family has a long *-ī-*, and its "they" form ends in *-iunt*: *audīs*, *audīmus*, *audiunt*. The infinitive is *-īre*: *audīre* (to hear).
+- The mixed verbs | A small group of very common verbs belongs to the third conjugation (*capere*, short *e*) but has an *i* in *capiō* and *capiunt*, like the fourth. In between, the *i* is short: *capis*, *capimus*. The main ones are *capiō* (take), *faciō* (make, do), *fugiō* (flee), *cupiō* (want), *rapiō* (snatch) and *iaciō* (throw).
+t: person | lead | hear | take
+t: I | dūcō | audiō | capiō
+t: you, one | dūcis | audīs | capis
+t: he, she, it | dūcit | audit | capit
+t: we | dūcimus | audīmus | capimus
+t: you, several | dūcitis | audītis | capitis
+t: they | dūcunt | audiunt | capiunt
+- Which family? Ask the infinitive | The "I" form is not enough: *portō* and *dūcō* look alike, and so do *audiō* and *capiō*. The infinitive decides, so learn two forms for every verb.
+t: conjugation | I | infinitive | they
+t: first | portō | portāre | portant
+t: second | videō | vidēre | vident
+t: third | dūcō | dūcere | dūcunt
+t: mixed | capiō | capere | capiunt
+t: fourth | audiō | audīre | audiunt
+- *-et* and *-it* are not decoration | *Videt* is "he sees", *dūcit* "he leads". An English ear passes over the vowel, but in unit 10 *dūcet* will mean "he will lead". So say *-it* clearly in the third and fourth conjugations, and never write *dūcet* for the present.
+- *Dīcō* and *crēdō* | With *dīcō* (say) the words can simply be quoted: *"Puerōs videō," dīcit*. The person you speak to is dative: *Amīcō verba dīcō*. *Crēdō* (believe) also takes the dative of the person: *Tibi crēdō* (I believe you).
+d: Servus equum ___. (dūcō) | dūcit | third conjugation: -it
+d: Puellae vōcem ___. (audiō) | audiunt | fourth: -iunt
+d: Agricola agnum ___. (capiō) | capit | mixed verb
+d: Discipulī librōs ___. (legō) | legunt | third: -unt
+d: Nōs verba amīcōrum ___. (scrībō) | scrībimus | short -imus
+d: Nōs in vīllā bene ___. (dormiō) | dormīmus | fourth: long -īmus
+d: Cūr tū semper ___? (fugiō) | fugis | mixed verb: short -is
+d: Quid ___, puerī? (faciō) | facitis | several: -itis
+d: Virī saxa ___. (iaciō) | iaciunt | mixed verb: -iunt
+d: Vōs nūntiō nōn ___. (crēdō) | crēditis | vōs is "you, several"
+d: Epistulam ad amīcum ___. (mittō, I) | mittō | -
+d: What are you doing? (to one) | Quid facis | -
+d: The horses run through the field. | Equī per agrum currunt / Per agrum equī currunt | -
+d: We drink water, not wine. | Aquam bibimus, nōn vīnum / Aquam, nōn vīnum, bibimus / Aquam bibimus nōn vīnum | -
+d: I don't know. | Nesciō / Nōn sciō | Romans usually said nesciō
+d: The boy finds a sword and runs to the teacher. | Puer gladium invenit et ad magistrum currit | -
+d: They are coming from the town. | Ex oppidō veniunt / Ab oppidō veniunt | ex: out of it; ab: from its direction
+d: He believes the messenger. | Nūntiō crēdit | crēdō takes the dative
+f: present : duco, audio, capio, facio, uenio
+read: Lupa et geminī
+> Rēx Amūlius geminōs parvōs, Rōmulum et Remum, timet. || King Amulius is afraid of the little twins, Romulus and Remus.
+> "Perīculum sentiō," dīcit. Itaque servōs mittit. || "I sense danger," he says. So he sends slaves.
+> Servī puerōs capiunt, prope fluvium pōnunt, et fugiunt. || The slaves take the boys, put them down near the river, and flee.
+> Lupa ad fluvium venit: aquam quaerit et bibit. Quid audit? || A she-wolf comes to the river: she looks for water and drinks. What does she hear?
+> Currit et geminōs ibi invenit. Quid facit? Puerōs nōn rapit, sed cūrat. || She runs and finds the twins there. What does she do? She does not seize the boys but looks after them.
+> Puerī bibunt, lūdunt, dormiunt. || The boys drink, play, sleep.
+> Tandem Faustulus, vir bonus, lupam videt. Saxum capit, sed nōn iacit. || At last Faustulus, a good man, sees the wolf. He picks up a stone but doesn't throw it.
+> Lupa surgit et geminōs relinquit. Faustulus puerōs ad vīllam portat. || The wolf gets up and leaves the twins. Faustulus carries the boys to his farmhouse.
+> "Fīliōs cupis," dīcit fēminae. "Ecce, geminōs accipis!" || "You want sons," he says to his wife. "Look, you're getting twins!"
+q: Why does Amulius want to get rid of the boys? | He is afraid of them | He hates wolves / They are sick / They steal
+q: What do the slaves do? | Leave them near the river | Throw them into the river / Hide them at home / Give them to Faustulus
+q: Why does the wolf come to the river? | To drink | To hunt the boys / To sleep / To flee from Faustulus
+q: What does Faustulus do with the stone? | He picks it up but does not throw it | He throws it at the wolf / He gives it to a boy / He sits on it
+q: What does Faustulus' wife want? | Sons | A wolf / Water / A horse
+ok: ibi
+talk: You are Faustulus, and a neighbor asks how two baby boys came to your house. Tell it in the present: who comes, what the wolf does, what you hear, find, take and do.

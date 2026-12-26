@@ -1,0 +1,48 @@
+name: Things and their gender
+goal: Name the things around you, one or several, with the right word for "the" and "a"
+words: el, la, un, uno, casa, mesa, silla, puerta, ventana, cama, cocina, baño, cuarto, jardín, piso, pared, sala, escalera, cosa, libro, lápiz, papel, llave, teléfono, computadora, luz, reloj, lámpara, espejo, plato, vaso, taza, cuchara, tenedor, cuchillo, foto, problema, idioma, mano, flor, ciudad, canción, gato, árbol, pluma, bolsa, caja, televisión, refrigerador, sofá, con, de, o, pero
+- Every noun has a gender | In Spanish every noun is masculine or feminine, things included: *el libro* (the book) is masculine, *la mesa* (the table) is feminine. This says nothing about the thing itself. It is a label that decides which words go with the noun, so learn each noun together with *el* or *la*, as if they were one word.
+- Guess from the ending | Most nouns in *-o* are masculine (*el vaso*, *el plato*) and most in *-a* are feminine (*la silla*, *la ventana*). Nouns in *-ción*, *-sión* and *-dad* are feminine: *la canción*, *la televisión*, *la ciudad*. For other endings you have to learn the gender: *el papel*, but *la flor*.
+- The famous exceptions | *La mano* (hand) is feminine, and so is *la foto*, because it is short for *la fotografía*. *El día* and *el mapa* are masculine. So are many words in *-ma* that came from Greek: *el problema*, *el idioma* (language). English speakers often say *la problema*; it is *el problema*.
+- The, a, some | English has one "the"; Spanish has four, one for each gender and number. "A" is *un* or *una*. In the plural *unos* and *unas* mean "some" or "a few".
+t: English | masculine | feminine
+t: the (one) | el libro | la mesa
+t: the (several) | los libros | las mesas
+t: a, an | un libro | una mesa
+t: some | unos libros | unas mesas
+- More than one | After a vowel add *-s*: *casa*, *casas*. After a consonant add *-es*: *papel*, *papeles*; *reloj*, *relojes*. A final *-z* turns into *-c-* before *-es*: *lápiz*, *lápices*; *luz*, *luces*. Words in *-ión* lose their accent, because the strong syllable now follows the rule: *canción*, *canciones*.
+- Ana's book | Spanish has no 's. Say "the book of Ana": *el libro de Ana*. The same little word tells you what kind of thing it is: *la puerta de la cocina* (the kitchen door), *una taza de café* (a cup of coffee).
+- People, and mixed groups | For people the gender follows the person: *el amigo* is a man, *la amiga* a woman. A mixed group takes the masculine plural, so *los amigos* can be all men or men and women together. When you talk about someone with a title, use the article: *el señor Flores*, *la señora Ruiz*.
+d: ___ mesa (the) | la | nouns in -a are mostly feminine
+d: ___ libro (a) | un | -
+d: ___ ciudad (the) | la | -dad is feminine
+d: ___ problema (the) | el | a Greek word in -ma: masculine
+d: ___ mano (a) | una | feminine in spite of the -o
+d: ___ ventanas (the) | las | -
+d: ___ platos (some) | unos | -
+d: dos ___ (lápiz) | lápices | z becomes c before -es
+d: las ___ (canción) | canciones | no accent in the plural
+d: los ___ (reloj) | relojes | after a consonant: -es
+d: the door and the window | la puerta y la ventana | -
+d: a glass and a cup | un vaso y una taza | -
+d: Ana's book | el libro de Ana | there is no 's in Spanish
+d: the kitchen table | la mesa de la cocina / la mesa de cocina | -
+d: the photos | las fotos / las fotografías | la foto is feminine
+d: a house with a garden | una casa con jardín / una casa con un jardín | -
+d: the days | los días | el día is masculine
+read: La llave
+> Luis: ¡Ana! ¿Y la llave de la casa? || Luis: Ana! Where's the house key?
+> Ana: ¿La llave? En la mesa. || Ana: The key? On the table.
+> Luis: No. En la mesa, un libro, un vaso y unos papeles. || Luis: No. On the table, a book, a glass and some papers.
+> Ana: ¿En la bolsa? || Ana: In the bag?
+> Luis: No. En la bolsa, el teléfono, unas fotos y dos lápices. || Luis: No. In the bag, the phone, some photos and two pencils.
+> Ana: ¿En la cama? || Ana: On the bed?
+> Luis: No. En la cama, el gato. || Luis: No. On the bed, the cat.
+> Ana: ¿Y en la puerta? || Ana: And in the door?
+> Luis: ¿En la puerta? ¡Sí! ¡La llave, en la puerta! || Luis: In the door? Yes! The key, in the door!
+> Ana: ¡Toda la noche en la puerta! ¡Ay, Luis! || Ana: In the door all night! Oh, Luis!
+q: What is Luis looking for? | The house key | The phone / The cat / A book
+q: What is in the bag? | A phone, photos and pencils | A book, a glass and papers / The cat / The key
+q: Who is on the bed? | The cat | Ana / Luis / Nobody
+q: Where was the key? | In the door | On the table / In the bag / On the bed
+talk: You and a friend are looking for a lost phone at home. Ask about each place (on the table, in the kitchen, in the bag) and say which things are there instead, one or several.

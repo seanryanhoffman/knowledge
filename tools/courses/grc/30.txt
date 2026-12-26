@@ -1,0 +1,59 @@
+name: He said that: reported speech and results
+goal: Pass on what others say, think and know, and say how it turned out
+words: οἰκέτης, κυκλόω, ἡσσάομαι, θρόνος, ναυτικός, ἐμπίπτω, διαφθείρω, πιστός, πορθμός, αἰσθάνομαι, ναυμαχέω, ἀναγκάζω, προδότης, ἐλευθερόω, στόλος
+- Three ways to say "that" | English has one pattern: he says that, he thinks that, he knows that. Greek has three, and the main verb chooses. Verbs of saying such as *λέγω* and *εἶπον* like *ὅτι*, verbs of thinking and *φημί* take an infinitive, and verbs of knowing and noticing take a participle.
+t: verb | what follows | example
+t: λέγω, εἶπον | ὅτι, ὡς | λέγει ὅτι ὁ βασιλεὺς ἥκει
+t: φημί, νομίζω, οἴομαι | infinitive | φησὶ τὸν βασιλέα ἥκειν
+t: οἶδα, ὁρῶ, αἰσθάνομαι | participle | οἶδε τὸν βασιλέα ἥκοντα
+- With *ὅτι* | This is the easy one. After it stands what the speaker said, in the tense he used. Beware: English shifts the tense, Greek does not. *Εἶπεν ὅτι φεύγουσιν* is "he said that they were fleeing", for his words were "they are fleeing". After a past verb the optative may stand instead: *εἶπεν ὅτι φεύγοιεν*.
+- With the infinitive | The subject of the reported sentence goes into the accusative, the verb into the infinitive: *νομίζω τὸν Σωκράτη σοφὸν εἶναι* (I think that Socrates is wise). If both subjects are the same person, no accusative is needed and what describes the person stays nominative: *ἔφη σοφὸς εἶναι* (he said that he himself was wise). "I say that not" is *οὔ φημι*: *οὔ φασι τοῦτο ἀληθὲς εἶναι* (they say that this is not true).
+- The tense of the infinitive | It copies the tense of the original words. The aorist infinitive means the past only here; elsewhere it has nothing to do with time.
+t: the words | reported
+t: "he is fleeing", φεύγει | φησὶν αὐτὸν φεύγειν
+t: "he fled", ἔφυγεν | φησὶν αὐτὸν φυγεῖν
+t: "he will flee", φεύξεται | φησὶν αὐτὸν φεύξεσθαι
+t: "he has fled", πέφευγεν | φησὶν αὐτὸν πεφευγέναι
+- With the participle | What you know, see, hear or find out is treated as a fact before your eyes: *ὁρῶ σε γράφοντα* (I see that you are writing), *ἔγνω ἁμαρτών* (he realized that he had made a mistake). Same rule: another person in the accusative, the same person in the nominative. Verbs such as *ἀγγέλλω* and *ἀκούω* can take it too.
+- Reported questions and orders | Questions keep their question word, or have *εἰ* for "whether": *ἠρώτησεν εἰ ὁ βασιλεὺς ἥκοι* (he asked whether the king had come). Orders take the plain infinitive: *ἐκέλευσεν ἡμᾶς μένειν* (he told us to stay).
+- So much that: *ὥστε* | With the infinitive *ὥστε* gives the result to be expected, "so as to"; with the indicative it states what really happened. In the first half you often find *οὕτως* (so), *τοσοῦτος* (so great, so many) or *τοιοῦτος* (such). At the head of a new sentence *ὥστε* is simply "and so".
+t: Greek | English
+t: οὕτω δεινός ἐστιν ὥστε πάντας πείθειν | he is so clever that he can persuade anyone
+t: οὕτω δεινὸς ἦν ὥστε πάντας ἔπεισεν | he was so clever that he persuaded everyone
+d: Ὁ ἄγγελος λέγει ὅτι οἱ πολέμιοι ___. (φεύγω, present) | φεύγουσιν / φεύγουσι | -
+d: Νομίζω τὸν Σωκράτη σοφὸν ___. (εἰμί) | εἶναι | νομίζω with the infinitive
+d: Νομίζομεν ___ ἀγαθὸν εἶναι. (ὁ ἀνήρ) | τὸν ἄνδρα | the subject becomes accusative
+d: Ὁ ποιητὴς ἔφη ___ εἶναι. (σοφός, "that he himself was wise") | σοφὸς / σοφός | same person: nominative
+d: Φησὶ τοὺς Πέρσας αὔριον ___. (ἔρχομαι, future infinitive: ἥξω) | ἥξειν | "they will come"
+d: Οἶδα τὸν φίλον μου ἐν Ἀθήναις ___. (εἰμί) | ὄντα | οἶδα with the participle
+d: Ὁρῶμεν τὰς ναῦς ___. (ἀποπλέω, present) | ἀποπλεούσας | feminine plural
+d: Ὁ ἰατρὸς ἠρώτησεν ___ ὁ παῖς καθεύδοι. ("whether") | εἰ | -
+d: Οὕτω δεινὸς ἦν λέγειν ὥστε πάντας ___. (πείθω, aorist: what really happened) | ἔπεισεν / ἔπεισε | a fact: indicative
+d: Ὁ στρατηγὸς ἐκέλευσε τοὺς στρατιώτας ἐν τῇ πόλει ___. (μένω, present) | μένειν | an order: infinitive
+d: I think that the king is coming. (νομίζω, ἔρχομαι) | Νομίζω τὸν βασιλέα ἔρχεσθαι / Τὸν βασιλέα ἔρχεσθαι νομίζω / Νομίζω ἔρχεσθαι τὸν βασιλέα | -
+d: They say that the girl is beautiful. (φημί, κόρη, καλή) | Φασὶ τὴν κόρην καλὴν εἶναι / Φασὶν τὴν κόρην καλὴν εἶναι / Φασὶ τὴν κόρην εἶναι καλήν / Φασὶν τὴν κόρην εἶναι καλήν / Τὴν κόρην καλὴν εἶναί φασιν / Τὴν κόρην φασὶ καλὴν εἶναι | accusative and infinitive
+d: He says that he won. (φημί, νικάω, aorist) | Φησὶ νικῆσαι / Φησὶν νικῆσαι / Νικῆσαί φησιν / Νικῆσαί φησι | same person: nothing to add
+d: I know that you are telling the truth. (to one; οἶδα with participle; λέγω, τὰ ἀληθῆ) | Οἶδά σε τὰ ἀληθῆ λέγοντα / Οἶδά σε λέγοντα τὰ ἀληθῆ | also λέγουσαν to a woman
+d: He is so wise that everyone admires him. (οὕτω, πάντες, θαυμάζω) | Οὕτω σοφός ἐστιν ὥστε πάντες αὐτὸν θαυμάζουσιν / Οὕτω σοφός ἐστιν ὥστε πάντες θαυμάζουσιν αὐτόν / Οὕτως σοφός ἐστιν ὥστε πάντες αὐτὸν θαυμάζουσιν / Οὕτως σοφός ἐστιν ὥστε πάντες θαυμάζουσιν αὐτόν / Οὕτω σοφός ἐστιν ὥστε αὐτὸν πάντες θαυμάζουσιν | a fact: indicative
+d: The messenger said that the enemy were fleeing. (εἶπεν ὅτι, οἱ πολέμιοι, φεύγω) | Ὁ ἄγγελος εἶπεν ὅτι οἱ πολέμιοι φεύγουσιν / Ὁ ἄγγελος εἶπεν ὅτι οἱ πολέμιοι φεύγοιεν / Ὁ ἄγγελος εἶπεν ὅτι φεύγουσιν οἱ πολέμιοι / Ὁ ἄγγελος εἶπεν ὅτι φεύγοιεν οἱ πολέμιοι | the tense he used, or the optative
+f: infinitives : λύω, λείπω, γράφω, ποιέω
+f: participles : ποιέω, γράφω
+read: Ὁ Θεμιστοκλέους οἰκέτης
+> Οἱ Πέρσαι τὰς Ἀθήνας ἔκαυσαν, αἱ δὲ τῶν Ἑλλήνων νῆες ἐν τῷ πορθμῷ τῆς Σαλαμῖνος ἦσαν. || The Persians burned Athens, and the ships of the Greeks were in the strait of Salamis.
+> Οἱ δὲ Πελοποννήσιοι τοσοῦτον ἐφοβοῦντο ὥστε ἀποπλεῖν ἐβούλοντο. || But the Peloponnesians were so afraid that they wanted to sail away.
+> Ὁ δὲ Θεμιστοκλῆς ᾔδει τοὺς Ἕλληνας ἐν μὲν τῷ στενῷ νικήσοντας, ἐν δὲ τῷ πελάγει ἡττησομένους. || But Themistocles knew that the Greeks would win in the narrow water and lose on the open sea.
+> Νυκτὸς οὖν Σίκιννον, πιστὸν οἰκέτην καὶ παιδαγωγὸν τῶν παίδων, πρὸς τοὺς Πέρσας ἔπεμψεν. || So by night he sent Sicinnus, a faithful slave who looked after his children, to the Persians.
+> Ὁ δὲ ὥσπερ προδότης εἶπεν ὅτι ὁ Θεμιστοκλῆς φίλος εἴη βασιλεῖ, τοὺς δὲ Ἕλληνας ἔφη φοβεῖσθαι καὶ τῆς νυκτὸς φεύξεσθαι. || Like a traitor, he said that Themistocles was a friend of the king, and that the Greeks were afraid and would flee during the night.
+> "Ἐὰν αὐτοὺς κυκλώσητε," ἔφη, "πάντας λήψεσθε." || "If you surround them," he said, "you will catch them all."
+> Οἱ δὲ Πέρσαι ἐνόμιζον αὐτὸν ἀληθῆ λέγειν, ὥστε εὐθὺς ναῦς ἔπεμψαν καὶ τὸν πορθμὸν ἔκλεισαν. || The Persians believed that he was telling the truth, and so they sent ships at once and closed the strait.
+> Ἅμα δὲ τῇ ἡμέρᾳ οἱ Ἕλληνες ᾔσθοντο τοὺς πολεμίους πανταχοῦ ὄντας· ἠναγκάσθησαν οὖν ναυμαχεῖν. || At daybreak the Greeks noticed that the enemy were everywhere, so they were forced to fight at sea.
+> Ὁ δὲ τῶν βαρβάρων στόλος τοσοῦτος ἦν ὥστε αἱ νῆες ἀλλήλαις ἐνέπιπτον. || The fleet of the barbarians was so large that the ships ran into each other.
+> Ὁ δὲ Ξέρξης, ἐπὶ θρόνου καθήμενος, εἶδε τὸ ναυτικὸν διαφθειρόμενον. || Xerxes, sitting on a throne, saw his fleet being destroyed.
+> Οὕτως ἑνὸς οἰκέτου λόγος τὴν Ἑλλάδα ἔσωσεν. Ὁ δὲ Θεμιστοκλῆς τὸν Σίκιννον ἠλευθέρωσεν, καί φασιν αὐτὸν ὕστερον πολίτην καὶ πλούσιον γενέσθαι. || In this way the words of one slave saved Greece. Themistocles set Sicinnus free, and they say that he later became a citizen and a rich man.
+q: Τί ἐβούλοντο οἱ Πελοποννήσιοι; | Ἀποπλεῖν | Μάχεσθαι / Τὴν πόλιν καῦσαι / Βασιλεῖ δῶρα δοῦναι
+q: Ποῦ ᾔδει ὁ Θεμιστοκλῆς τοὺς Ἕλληνας νικήσοντας; | Ἐν τῷ στενῷ | Ἐν τῷ πελάγει / Ἐν τῇ πόλει / Ἐν τῷ πεδίῳ
+q: Τίς ἦν ὁ Σίκιννος; | Οἰκέτης τοῦ Θεμιστοκλέους | Στρατηγὸς τῶν Περσῶν / Βασιλεύς / Πολέμιος τῶν Ἑλλήνων
+q: Τί ἔφη ὁ Σίκιννος; | Τοὺς Ἕλληνας φεύξεσθαι | Τοὺς Ἕλληνας νικήσειν / Τοὺς Πέρσας φεύγειν / Τὸν Θεμιστοκλέα τεθνηκέναι
+q: Τί εἶδεν ὁ Ξέρξης ἐπὶ τοῦ θρόνου; | Τὸ ναυτικὸν διαφθειρόμενον | Τὰς Ἀθήνας καιομένας / Τοὺς Ἕλληνας φεύγοντας / Τὸν Σίκιννον ἥκοντα
+ok: γράφοντα, ἀποπλεούσας, νικήσοντας, ἡττησομένους, Σίκιννον, Σίκιννος
+talk: You are a messenger between two generals who do not trust each other. Report what the one said, thinks, knows and asked, and what came of it; the tutor is the other general and sends you back with new orders and questions.

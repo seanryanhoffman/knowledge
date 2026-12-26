@@ -1,0 +1,58 @@
+name: The boy who loved himself
+goal: Use "me, you, us", tell "himself" from "him", and "his own" from "his"
+words: ego, tu, nos, uos, sui, suus, noster, uester, imago, fons, flos, nympha, oculus, lacrima, fleo, contemno, superbus, intellego, aspicio, frustra, umbra, adhuc, ultimus
+- I and you | The personal pronouns have forms of their own. As subjects (*ego*, *tū*, *nōs*, *vōs*) they only add stress, but the other cases you need all the time. *Mē* and *tē* are both accusative and ablative.
+t: case | I | you, one | we | you, several
+t: nominative | ego | tū | nōs | vōs
+t: genitive | meī | tuī | nostrī | vestrī
+t: dative | mihi | tibi | nōbīs | vōbīs
+t: accusative | mē | tē | nōs | vōs
+t: ablative | mē | tē | nōbīs | vōbīs
+- With me | *Cum* is hung onto the end of these pronouns: *mēcum* (with me), *tēcum*, *nōbīscum*, *vōbīscum*, *sēcum*. Never say "cum mē".
+- Of us | The genitives *meī*, *nostrī* mean "of me, of us" as an object: *amor meī* (love for me). When you pick some out of a group, use *nostrum* and *vestrum*: *nēmō nostrum* (none of us). Possession needs neither: "my book" is *liber meus*.
+- Himself, herself, themselves | *Sē* points back to the subject. It is the same for one or many, man or woman, and it has no nominative. *Narcissus sē amat* is "Narcissus loves himself"; *Fēminae sē spectant* is "The women look at themselves". For "myself" and "yourself" use the plain *mē* and *tē*: *Mē amō*.
+t: case | himself, herself, themselves
+t: genitive | suī
+t: dative | sibi
+t: accusative | sē
+t: ablative | sē
+- His own or his? | English "He loves his son" does not say whose son. Latin must choose. *Suus* means the subject's own: *Mārcus fīlium suum amat* (his own son). *Eius* means somebody else's: *Mārcus fīlium eius amat* (that other man's son). For several other people it is *eōrum*, or *eārum* for women.
+- How they agree | *Suus, sua, suum* is an adjective and agrees with the thing owned, whether the owner is one or many: *Puerī mātrem suam vocant* (The boys call their mother). *Eius* and *eōrum* are genitives and never change.
+- Our and your | *Noster, nostra, nostrum* (our) and *vester, vestra, vestrum* (your, of several people) go like *pulcher*. Choose *tuus* when you speak to one owner and *vester* when you speak to several.
+d: Nympha ___ vocat. (ego) | mē | accusative
+d: Dā ___ librum, amīce! (ego) | mihi | dative
+d: Nēmō ___ audit, puerī. (vōs) | vōs | accusative like nominative
+d: Venīte ___! (with us, one word) | nōbīscum | cum is hung on
+d: Manē ___! (with me, one word) | mēcum | -
+d: Superbus homō ___ amat. (himself) | sē | points back to the subject
+d: Puellae ___ in aquā aspiciunt. (themselves) | sē | same form for the plural
+d: Mīles ___ nōmen novum dedit. (to himself) | sibi | dative of sē
+d: Rēx fīliam ___ amat. (his own) | suam | agrees with fīliam
+d: Mārcus clārus est; omnēs nōmen ___ cognōscunt. (his) | eius | not the subject's own name
+d: Rōmānī deōs ___ in templīs colunt. (their own) | suōs | agrees with deōs
+d: Hostēs fūgērunt; nāvēs ___ incendimus. (their) | eōrum | the ships are not ours, the subject's
+d: Cīvēs, urbs ___ in perīculō est. (your, of several) | vestra | several owners
+d: I love you, and you love me. (to one; stress "I" and "you") | Ego tē amō et tū mē amās / Ego tē amō, tū mē amās | -
+d: Our mother is waiting for us. | Māter nostra nōs exspectat / Nostra māter nōs exspectat | -
+d: The nymph looks at her own eyes. | Nympha oculōs suōs aspicit / Nympha suōs oculōs aspicit | agrees with oculōs
+d: Nobody can come with you. (to one) | Nēmō tēcum venīre potest / Nēmō venīre tēcum potest | -
+f: cases : ego, tu, noster, imago, flos
+read: Narcissus et Ēchō
+> Narcissus puer pulcher erat. Multae puellae eum amābant, sed superbus omnēs contemnēbat. || Narcissus was a beautiful boy. Many girls loved him, but he was proud and scorned them all.
+> Ēchō nympha quoque eum amābat; sed misera nihil dīcere poterat nisi verba ultima aliōrum. || The nymph Echo loved him too; but the poor girl could say nothing except the last words of others.
+> Ōlim Narcissus in silvā clāmāvit: "Quis mēcum est?" "Mēcum est!" respondit Ēchō. || One day Narcissus called out in the forest: "Who is with me?" "Is with me!" answered Echo.
+> "Venī ad mē!" "Ad mē!" Et nympha ad puerum cucurrit. || "Come to me!" "To me!" And the nymph ran to the boy.
+> At Narcissus "Fuge!" inquit. "Nōn tē amō!" || But Narcissus said: "Go away! I don't love you!"
+> "Tē amō," respondit nympha, et lacrimae in oculīs eius erant. || "I love you," answered the nymph, and there were tears in her eyes.
+> Posteā puer ad fontem vēnit et in aquā imāginem suam aspexit. || Afterward the boy came to a spring and caught sight of his own reflection in the water.
+> "Quis es?" inquit. "Cūr mē fugis? Ego tibi manum dō, et tū mihi manum dās; fleō, et lacrimās tuās videō." || "Who are you?" he said. "Why do you flee from me? I give you my hand, and you give me your hand; I weep, and I see your tears."
+> Tandem puer intellēxit: "Mē amō! Umbra mea es!" || At last the boy understood: "I love myself! You are my reflection!"
+> Sed sē relinquere nōn poterat; frūstrā flēbat. || But he could not leave himself; he wept in vain.
+> Deī corpus eius in flōrem mūtāvērunt. Nōmen eius flōs adhūc habet. || The gods changed his body into a flower. The flower still has his name.
+q: What can Echo say? | Only the last words of others | Only her own name / Nothing at all / Only the truth
+q: What does Echo answer to "Nōn tē amō"? | "I love you" | "I don't love you" / "Go away" / Nothing
+q: Whom does Narcissus see in the spring? | Himself | Echo / A god / His brother
+q: Why can't he leave? | He is in love with his own image | The gods hold him / Echo calls him / He has hurt his foot
+q: What became of him? | A flower | A spring / A stone / A voice
+ok: sibi
+talk: You are Echo's friend. Tell what Narcissus said to her and she to him, what he saw of himself in the water, and which of them you pity, using "his own" and "her" correctly.

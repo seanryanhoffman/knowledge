@@ -1,0 +1,60 @@
+name: More participles, and the genitive absolute
+goal: Set the scene: with winter coming on, while everyone was asleep
+words: ἄστρον, φρέαρ, θεράπαινα, ὀνειδίζω, πενία, ἀχρεῖος, φιλοσοφία, χειμών, ἐλαία, συλλέγω, σπουδάζω, πένης, καίπερ, καταγελάω, κερδαίνω
+- Middle participles in *-μενος* | Verbs with middle endings make their participle in *-μενος, -μένη, -μενον*, with the same endings as *καλός*. The present has *-όμενος* (*βουλόμενος*, wanting), the first aorist *-σάμενος* (*ἀποκρινάμενος* has lost its sigma: having answered), the second aorist *-όμενος* on the aorist stem (*γενόμενος*, having become). The stem alone tells *γιγνόμενος* from *γενόμενος*.
+t: verb | present participle | aorist participle
+t: λύομαι | λυόμενος | λυσάμενος
+t: ἀποκρίνομαι | ἀποκρινόμενος | ἀποκρινάμενος
+t: γίγνομαι | γιγνόμενος | γενόμενος
+t: ἀφικνέομαι | ἀφικνούμενος | ἀφικόμενος
+t: σκοπέομαι | σκοπούμενος | σκεψάμενος
+- What it means depends on the story | A bare participle can stand for "when", "because", "although", "if" or "by doing". Choose what fits: *σοφὸς ὢν οὐδὲν λέγει* is "because he is wise he says nothing". Little words make it plain: *καίπερ* "although", *ἅμα* "while", *ὡς* "on the ground that, thinking that". After *καίπερ* only a participle can stand: *καίπερ πένης ὤν* (although he is poor).
+- For a purpose: the future participle | With verbs of coming and sending, the future participle says why: *ἦλθεν λύσων τὸν παῖδα* (he came to set the boy free). Often *ὡς* stands before it. English uses "to" with the infinitive here; Greek with *ἔρχομαι* prefers this.
+- The genitive absolute | Sometimes the person in the side remark is not in the main sentence at all: "With the king asleep, we fled." Greek then puts the noun and its participle in the genitive: *τοῦ βασιλέως καθεύδοντος ἐφύγομεν*. It is called absolute, "untied", because it hangs on nothing else in the sentence. Read the noun as the subject and the participle as its verb.
+t: Greek | word by word | English
+t: τοῦ διδασκάλου λέγοντος | the teacher speaking | while the teacher is speaking
+t: τῆς γυναικὸς εἰπούσης | the woman having spoken | after the woman had spoken
+t: νυκτὸς γενομένης | night having come | when night had come
+t: τῶν θεῶν βουλομένων | the gods being willing | if the gods are willing
+- Never leave out "being" | In Latin you can say just "Cicero consul"; Greek needs the participle of *εἰμί*: *Κύρου βασιλέως ὄντος* (when Cyrus was king), *χειμῶνος ὄντος* (as it was winter). English speakers tend to forget *ὄντος*.
+- Verbs that need a participle | *παύομαι* (stop), *τυγχάνω* (happen to) and *λανθάνω* (go unnoticed) are completed by a participle, where English has "-ing", "to" or an adverb. Turn them around when you translate.
+t: Greek | English
+t: οὐ παύεται λέγων | he doesn't stop talking
+t: ἔτυχε παρών | he happened to be there
+t: ἔλαθεν ἡμᾶς φυγών | he fled without our noticing
+- The middle at work | *Μισθόω* in the active is "I rent out", in the middle *μισθοῦμαι* "I rent for myself". Same verb, but in the middle the profit comes back to the subject. The reading turns on exactly that.
+d: Ὁ Θαλῆς τὰ ἄστρα ___ εἰς φρέαρ ἔπεσεν. (σκοπέομαι, "while looking at") | σκοπούμενος | present: at the same time
+d: Εἰς τὴν πόλιν ___ ἡ γυνὴ τὸν ἄνδρα ηὗρεν. (ἀφικνέομαι, "having arrived") | ἀφικομένη | second aorist, feminine
+d: Ταῦτα ___ ὁ παῖς ἀπῆλθεν. (ἀποκρίνομαι, "having answered") | ἀποκρινάμενος | -
+d: Εἰρήνην ___ οἱ πολῖται ἄγγελον ἔπεμψαν. (βούλομαι, "because they wanted") | βουλόμενοι | plural
+d: ___ τοῦ διδασκάλου οἱ παῖδες σιγῶσιν. (λέγω, "while the teacher is speaking") | Λέγοντος | genitive absolute
+d: Τῶν πολεμίων ___ οἱ πολῖται χαίρουσιν. (φεύγω, "because the enemy are fleeing") | φευγόντων | genitive plural
+d: Τῆς γυναικὸς ___ ὁ ἀνὴρ ἐσίγησεν. (εἰσέρχομαι, "when the woman had come in") | εἰσελθούσης | from εἰσῆλθον, feminine
+d: Χειμῶνος ___ οὐ πλέομεν. (εἰμί, "since it is winter") | ὄντος | "being" must not be left out
+d: ___ πλούσιος ὢν οὐκ ἦν εὐδαίμων. ("although") | Καίπερ | -
+d: Ὁ ῥήτωρ οὐ παύεται ___. (λέγω, "talking") | λέγων | παύομαι with a participle
+d: When night came, they stopped. (γίγνομαι, παύομαι; genitive absolute) | Νυκτὸς γενομένης ἐπαύσαντο / Γενομένης νυκτὸς ἐπαύσαντο / Τῆς νυκτὸς γενομένης ἐπαύσαντο / Ἐπαύσαντο νυκτὸς γενομένης | -
+d: Although he is poor, he is happy. (πένης, εὐδαίμων) | Καίπερ πένης ὢν εὐδαίμων ἐστίν / Εὐδαίμων ἐστὶ καίπερ πένης ὤν / Εὐδαίμων ἐστὶν καίπερ πένης ὤν | καίπερ needs ὤν
+d: While the king was sleeping, the slaves fled. (καθεύδω, ἔφυγον) | Τοῦ βασιλέως καθεύδοντος οἱ δοῦλοι ἔφυγον / Καθεύδοντος τοῦ βασιλέως οἱ δοῦλοι ἔφυγον / Οἱ δοῦλοι ἔφυγον τοῦ βασιλέως καθεύδοντος / Οἱ δοῦλοι τοῦ βασιλέως καθεύδοντος ἔφυγον | the king is not in the main sentence
+d: The children don't stop playing. (οἱ παῖδες, παίζω) | Οἱ παῖδες οὐ παύονται παίζοντες / Οὐ παύονται παίζοντες οἱ παῖδες / Οὐ παύονται οἱ παῖδες παίζοντες / Οἱ παῖδες παίζοντες οὐ παύονται | -
+d: He came to set his son free. (ἦλθεν, λύω, future participle) | Ἦλθεν λύσων τὸν υἱόν / Ἦλθε λύσων τὸν υἱόν / Ἦλθεν ὡς λύσων τὸν υἱόν / Ἦλθε τὸν υἱὸν λύσων / Ἦλθεν τὸν υἱὸν λύσων / Τὸν υἱὸν λύσων ἦλθεν | purpose
+f: participles : παύω, πέμπω, φυλάττω
+read: Θαλῆς καὶ αἱ ἐλαῖαι
+> Θαλῆς ὁ Μιλήσιος σοφὸς μὲν ἦν, πένης δέ. || Thales of Miletus was wise, but poor.
+> Νυκτὸς δέ ποτε τὰ ἄστρα σκοπούμενος εἰς φρέαρ ἔπεσεν. || One night, while looking at the stars, he fell into a well.
+> Θεράπαινα δὲ ταῦτα ἰδοῦσα κατεγέλασεν αὐτοῦ· "Τὰ μὲν ἐν οὐρανῷ" ἔφη "ὁρᾷς, τὰ δὲ παρὰ τοῖς ποσὶν οὐχ ὁρᾷς." || A servant girl saw this and laughed at him: "You see what is in the sky", she said, "but you don't see what is at your feet."
+> Καὶ οἱ πολῖται ὠνείδιζον αὐτῷ τὴν πενίαν, ὡς ἀχρείου τῆς φιλοσοφίας οὔσης. || And his fellow citizens reproached him with his poverty, on the ground that philosophy was useless.
+> Ὁ δέ, χειμῶνος ἔτι ὄντος, ἐκ τῶν ἄστρων ἔμαθεν ὅτι πολλὰς ἐλαίας οἱ πολῖται ἕξουσιν. || But he, while it was still winter, learned from the stars that the citizens were going to have a lot of olives.
+> Ὀλίγον οὖν ἀργύριον ἔχων πάντα τὰ ἐλαιουργεῖα ἐμισθώσατο, οὐδενὸς ἄλλου βουλομένου. || So with the little money he had he rented all the olive presses, since nobody else wanted them.
+> Τοῦ δὲ καιροῦ ἥκοντος πολλοὶ ἅμα ἐλαιουργεῖα ἐζήτουν, ἐκεῖνος δὲ μόνος εἶχεν. || When the right time had come, many people were looking for olive presses at once, but he was the only one who had any.
+> Πάντων οὖν αἰτούντων ὁ Θαλῆς ἐμίσθωσεν αὐτὰ ὅσου ἐβούλετο, καὶ πολλὰ χρήματα συνέλεξεν. || As everybody was asking, Thales rented them out at whatever price he liked, and he collected a great deal of money.
+> Τῶν δὲ πολιτῶν θαυμαζόντων "Τοῖς φιλοσόφοις" ἔφη "ῥᾴδιόν ἐστι βουλομένοις κερδαίνειν καὶ πλουσίοις γενέσθαι· ἀλλ’ οὐ τοῦτό ἐστι περὶ οὗ σπουδάζουσιν." || While the citizens marveled he said: "It is easy for philosophers to make a profit and get rich if they want to; but that is not what they care about."
+> Ταῦτα ἀποκρινάμενος ἀπῆλθεν, τὰ ἄστρα πάλιν σκοπούμενος. || With this answer he went away, looking at the stars again.
+> Καὶ οἱ πολῖται, καίπερ τὸ φρέαρ ὁρῶντες, οὐκέτι ἐγέλων. || And the citizens, although they saw the well, no longer laughed.
+ok: ἐλαιουργεῖα, καθεύδοντος, μισθοῦμαι, εἰσελθούσης, παίζοντες, ἐμίσθωσεν
+q: Τί ἐποίει ὁ Θαλῆς εἰς τὸ φρέαρ πίπτων; | Τὰ ἄστρα ἐσκοπεῖτο | Ἐκάθευδεν / Τὰς ἐλαίας ἐζήτει / Τοῖς πολίταις διελέγετο
+q: Τίς ἐγέλασεν; | Θεράπαινα | Φιλόσοφος / Βασιλεύς / Ὁ Θαλῆς
+q: Τί ἔμαθεν ὁ Θαλῆς ἐκ τῶν ἄστρων; | Πολλαὶ ἐλαῖαι ἔσονται | Πόλεμος ἔσται / Οἱ πολῖται φεύξονται / Ὁ χειμὼν μακρὸς ἔσται
+q: Τίς ἄλλος τὰ ἐλαιουργεῖα ἐβούλετο τοῦ χειμῶνος; | Οὐδείς | Ἡ θεράπαινα / Πάντες / Οἱ φιλόσοφοι
+q: Περὶ τίνος σπουδάζουσιν οἱ φιλόσοφοι; | Οὐ περὶ τῶν χρημάτων | Περὶ τῶν ἐλαιῶν / Περὶ τοῦ φρέατος / Περὶ τοῦ ἀργυρίου
+talk: You run an inn and a night full of accidents lies behind you. Tell the owner what happened while the guests were sleeping, after the poet had arrived and although the door was shut; the tutor asks when and why each thing happened.

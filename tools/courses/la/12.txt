@@ -1,0 +1,60 @@
+name: One man on the bridge
+goal: Use nouns like *cīvis* and *mare* and adjectives like *fortis* and *ingēns*
+words: hostis, ciuis, urbs, pons, mons, nauis, mare, pars, gens, mens, ars, ignis, finis, omnis, fortis, acer, celer, grauis, breuis, facilis, difficilis, ingens, audax, felix, tristis, dulcis, arma, telum, frango, solus, tergum
+- The i-stems | Some nouns of the third declension have an extra *i* in the genitive plural: *cīvium* (of the citizens), not "civum". Everything else is as in *dux*. They fall into two kinds that you can recognize.
+- Two kinds | First, nouns in *-is* or *-ēs* that have as many syllables in the nominative as in the genitive: *cīvis, cīvis*; *hostis, hostis*; *nāvis, nāvis*. Second, nouns whose stem ends in two consonants: *urbs, urbis*; *pōns, pontis*; *mōns, montis*; *pars, partis*. The accusative plural is *-ēs*, but good authors often write *-īs*: *hostīs*.
+t: case | singular | plural | singular | plural
+t: nominative | cīvis | cīvēs | urbs | urbēs
+t: genitive | cīvis | cīvium | urbis | urbium
+t: dative | cīvī | cīvibus | urbī | urbibus
+t: accusative | cīvem | cīvēs | urbem | urbēs
+t: ablative | cīve | cīvibus | urbe | urbibus
+- Neuter i-stems: *mare* | Neuters in *-e*, *-al* and *-ar* show the *i* everywhere: ablative in *-ī*, plural in *-ia*, *-ium*. So: *mare, marī, maria* (sea) and *animal, animālī, animālia* (animal).
+- Adjectives of the third declension | *Fortis* (brave) has one form for masculine and feminine and one for neuter: *vir fortis*, *fēmina fortis*, *animal forte*. The endings are the i-stem ones, so the ablative singular is *-ī*: *cum hoste fortī*. That *-ī* is the difference between *cīve* and *fortī*.
+t: case | masculine, feminine | neuter
+t: nominative singular | fortis | forte
+t: genitive singular | fortis | fortis
+t: dative, ablative singular | fortī | fortī
+t: accusative singular | fortem | forte
+t: nominative, accusative plural | fortēs | fortia
+t: genitive plural | fortium | fortium
+t: dative, ablative plural | fortibus | fortibus
+- One form or three | Some have a single nominative for all genders: *ingēns* (huge), *audāx* (bold), *fēlīx* (lucky), so learn the genitive: *ingentis*, *audācis*, *fēlīcis*. A few have three: *ācer, ācris, ācre* (fierce) and *celer, celeris, celere* (fast). Apart from the nominative, all go like *fortis*.
+- *Omnis* | In the singular *omnis* often means "every" or "the whole", in the plural "all": *omnis urbs* (the whole city), *omnēs cīvēs* (all the citizens). Alone, *omnēs* is "everybody" and *omnia* "everything".
+- Adjectives from two families | The ending of an adjective need not look like its noun's. *Puella fortis* and *bonus cīvis* agree perfectly. Ask three questions, gender, number and case, then take the ending from the adjective's own family.
+d: Nāvēs ___ celerēs sunt. (hostis, plural) | hostium | i-stem: -ium
+d: Omnēs ___ urbem amant. (cīvis) | cīvēs | -
+d: Mūrī ___ altī sunt. (urbs, plural) | urbium | two consonants before the ending: -ium
+d: Nautae in ___ nāvigant. (mare) | marī | where: ablative in -ī
+d: Agricola multa ___ habet. (animal) | animālia | neuter i-stem: -ia
+d: Dux cum mīlite ___ venit. (fortis) | fortī | adjectives have -ī
+d: Bellum ___ erat. (brevis) | breve | neuter: -e
+d: Vōx ___ est. (dulcis) | dulcis | feminine is like masculine
+d: Mīlitēs perīcula ___ nōn timent. (gravis) | gravia | neuter plural: -ia
+d: Vōcem ___ audiō. (ingēns) | ingentem | stem ingent-
+d: Amīcīs ___ dōna damus. (omnis) | omnibus | dative plural
+d: Pugna ___ est. (ācer) | ācris | ācer, ācris, ācre
+d: The enemy run toward the bridge. | Hostēs ad pontem currunt / Ad pontem hostēs currunt | "the enemy" in war is plural: hostēs
+d: The work is easy. (labor) | Labor facilis est / Facilis est labor / Labor est facilis | labor is masculine
+d: All the citizens fear the fire. | Omnēs cīvēs ignem timent / Cīvēs omnēs ignem timent | -
+d: The bold soldier stands alone. | Mīles audāx sōlus stat / Audāx mīles sōlus stat | -
+d: He sees part of the city. | Partem urbis videt | -
+f: cases : ciuis, urbs, mare, fortis, ingens, acer
+read: Horātius in ponte
+> Rēx Porsenna cum multīs mīlitibus ad urbem Rōmam venit. Omnēs cīvēs trīstēs sunt. || King Porsenna comes to the city of Rome with many soldiers. All the citizens are gloomy.
+> Inter hostēs et urbem flūmen est, et in flūmine pōns. || Between the enemy and the city there is a river, and over the river a bridge.
+> Hostēs celerēs dē monte currunt. Pars Rōmānōrum arma pōnit et fugit. || The enemy run swiftly down from the hill. Part of the Romans lay down their arms and flee.
+> Sed Horātius, vir ācer et fortis, ante pontem sōlus stat. || But Horatius, a fierce and brave man, stands alone in front of the bridge.
+> "Cīvēs," clāmat ingentī vōce, "ferrō et ignī pontem frangite! Ego hostēs tenēbō." || "Citizens," he shouts in a mighty voice, "break the bridge with iron and fire! I will hold the enemy."
+> Mīles audāx cum omnibus hostibus pugnat. || The bold soldier fights with all the enemy.
+> Post tergum Rōmānī pontem frangunt: labor gravis, tempus breve est. || Behind his back the Romans break the bridge: the work is heavy, the time short.
+> Tandem pōns ingentī clāmōre cadit. || At last the bridge falls with a huge crash.
+> "Pater Tiberīne," ōrat Horātius, "mīlitem fortem accipe!" et cum armīs in flūmen cadit. || "Father Tiber," Horatius prays, "receive a brave soldier!" and he drops into the river with his weapons.
+> Tēla hostium circum caput cadunt, sed Horātius fēlīx ad rīpam venit. || The enemy's missiles fall around his head, but Horatius comes safely to the bank.
+> Cīvēs gaudent et virō fortī magnum agrum dant. || The citizens rejoice and give the brave man a large field.
+q: What lies between the enemy and the city? | A river | A wall / A forest / The sea
+q: What does Horatius order the citizens to do? | Break the bridge | Flee / Fight beside him / Close the gates
+q: Why does he fight? | To gain time for them | To win a field / To kill the king / To reach the hill
+q: Whom does he pray to in the river? | Father Tiber | Jupiter / Porsenna / Mars
+q: What do the citizens give him? | A field | A crown / A ship / A sword
+talk: You are a Roman citizen who helped to break the bridge. Describe the brave man, the huge enemy army, the short time and the heavy work, and say what all the citizens feel.

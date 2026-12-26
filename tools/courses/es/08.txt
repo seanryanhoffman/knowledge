@@ -1,0 +1,50 @@
+name: Going places
+goal: Say where you are going and how, and what you are going to do
+words: ir, a, para, por, lugar, viaje, carro, autobús, tren, avión, metro, taxi, bicicleta, barco, camión, estación, aeropuerto, parada, boleto, maleta, pasaporte, playa, mar, montaña, río, lago, campo, isla, bosque, camino, puerto, norte, sur, oeste, recto, kilómetro, visitar, regresar, entrar, bajar, subir, cruzar, doblar, manejar, esperar, después, antes, cine, concierto, supermercado, gimnasio, vacaciones, mundo, allá
+- To go: ir | *Ir* is short and looks nothing like its own forms, but the endings are those of *estar*: *estoy*, *voy*; *está*, *va*. It answers "I go" and "I'm going" alike: *Voy a la escuela*.
+t: person | ir | meaning
+t: yo | voy | I go
+t: tú | vas | you go (one friend)
+t: él, ella, usted | va | he, she goes; you go (formal)
+t: nosotros, nosotras | vamos | we go
+t: ustedes, ellos, ellas | van | you all go; they go
+- To the: a, al | Movement toward a place needs *a*: *Vamos a la playa*. When *a* meets *el*, they become *al*, just as *de* and *el* become *del*: *Voy al cine*, *Regreso del cine*. These are the only two contractions in Spanish, and they are required. "Home" has no article: *Voy a casa*.
+- Where to? | "Where" with movement is *adónde*, "to where": *¿Adónde vas?* You will also hear *¿A dónde vas?* and simply *¿Dónde vas?* Answer with *a*: *Al mercado*.
+- What you are going to do | *Ir a* plus the plain verb is the everyday future, exactly like English "going to": *Voy a comer* (I'm going to eat). Don't forget the *a*, which English speakers often drop. It does the work of a future tense in most conversations.
+- Let's | *Vamos a* can also mean "let's": *¡Vamos a bailar!* (Let's dance!) Only the situation tells it apart from "we are going to dance". *¡Vamos!* alone is "Let's go!"
+- How you travel | Vehicles take *en*: *en tren*, *en carro*, *en avión*. On foot is *a pie*, or you simply use *caminar*. *Autobús* (bus) is understood everywhere; in Mexico people also say *camión*, which in other countries is only a truck.
+- Giving directions | *Recto* or *derecho* is "straight ahead", and *derecha* is "right": one letter makes a big difference. *Usted camina dos calles, dobla a la izquierda y cruza el puente* means "You walk two blocks, turn left and cross the bridge". Before another verb "after" is *después de* and "before" is *antes de*: *antes de cruzar*.
+- Coming and going | When someone calls you, English says "I'm coming!" Spanish says *¡Ya voy!*, because from where you stand you are going. *Ir de compras* is "to go shopping" and *ir de vacaciones* "to go on vacation".
+d: Yo ___ al mercado. (ir) | voy | -
+d: ¿Adónde ___ tú? (ir) | vas | -
+d: Nosotros ___ a la montaña. (ir) | vamos | -
+d: Mis padres ___ a la playa. (ir) | van | -
+d: Voy ___ banco. (to the) | al | a + el
+d: Los niños regresan ___ parque. (from the) | del | de + el
+d: Vamos ___ tren. (by) | en | vehicles take en
+d: Ana va a la escuela a ___. (on foot) | pie | -
+d: Mañana voy ___ visitar a mi abuela. (to) | a | ir a + verb
+d: ¿___ van ustedes? (where to) | Adónde / A dónde | movement
+d: Usted camina una calle y ___ a la derecha. (doblar) | dobla | -
+d: I'm going home. | Voy a casa / Yo voy a casa / Voy a mi casa / Me voy a casa | no article
+d: We are going to eat. | Vamos a comer / Nosotros vamos a comer / Nosotras vamos a comer | -
+d: Ana goes to the movies by subway. | Ana va al cine en metro / Ana va en metro al cine | -
+d: They are not going to sell the house. | No van a vender la casa / Ellos no van a vender la casa / Ellas no van a vender la casa | -
+d: Are you going to work tomorrow? (to a friend; the verb) | ¿Vas a trabajar mañana? / ¿Mañana vas a trabajar? / ¿Tú vas a trabajar mañana? / ¿Vas a trabajar tú mañana? | -
+d: The station is far from the airport. | La estación está lejos del aeropuerto | estar for places; de + el
+f: present : ir
+read: El autobús de las montañas
+> Carla va a Acapulco, a la playa. No tiene carro y va en autobús. || Carla is going to Acapulco, to the beach. She has no car and is going by bus.
+> Después de dos horas mira por la ventana. No hay mar. Hay montañas. || After two hours she looks out the window. There is no sea. There are mountains.
+> Carla: Perdón, señor. ¿Adónde va el autobús? || Carla: Excuse me, sir. Where is the bus going?
+> Señor: A Taxco, señorita. || Man: To Taxco, miss.
+> Carla: ¡Ay, no! ¡Yo voy a la playa! || Carla: Oh, no! I'm going to the beach!
+> Señor: Hoy va a visitar un pueblo muy bonito. El mar no va a ninguna parte. || Man: Today you are going to visit a very pretty town. The sea isn't going anywhere.
+> Carla baja en Taxco. Las casas son blancas y las calles suben y bajan. Camina a la plaza y toma un café. || Carla gets off in Taxco. The houses are white and the streets go up and down. She walks to the square and has a coffee.
+> Ahora regresa a Taxco cada año. Un día va a ir a Acapulco. || Now she goes back to Taxco every year. One day she is going to go to Acapulco.
+q: Where does Carla want to go? | To the beach | To the mountains / To the airport / To her parents' house
+q: How does she find out about her mistake? | She sees mountains and no sea | The driver tells her / She reads her ticket / A friend calls
+q: What does the man mean about the sea? | It will still be there another day | It is very far / It is dangerous / It is not pretty
+q: What is Taxco like? | White houses and steep streets | A big port / A modern city / A beach town
+q: What does Carla do now? | She returns to Taxco every year | She goes to Acapulco every year / She lives in Acapulco / She never takes a bus
+talk: You are planning a weekend trip with a friend. Say where you are going, how you are going to get there, and three things you are going to do; ask what your friend is going to do.

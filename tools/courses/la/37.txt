@@ -1,0 +1,60 @@
+name: Verse: Catullus and Martial
+goal: Read a Latin poem aloud in its own rhythm and enjoy two poets of love and wit
+words: cupio, odi, pulcher, breuis, dono, niger, centum, quare, semel, perpetuus, aestimo, requiro, nuptiae, libellus, tecum, insto, dens, iucundus, inuideo, rumor, acerbus
+- Long and short, not loud and soft | English verse runs on stress. Latin verse runs on time: a long syllable takes about twice as long as a short one. Which syllable is long is a matter of sound, not of choice, and that is why you learned the macrons.
+t: a syllable is | when | example
+t: long | its vowel is long | vī in vīvō
+t: long | it has a diphthong | sae in saepe
+t: long | two consonants follow the vowel | noc in noctem
+t: short | none of these | me and a in mea
+- Vowels that melt | When a word ends in a vowel, or in a vowel with *m*, and the next begins with a vowel or *h*, the first ending is swallowed. *Mē amat* sounds like "m'amat", *atque amēmus* like "atqu'amēmus". It is called elision. If you read a line and have one syllable too many, look for it.
+- The eleven-syllable line | Catullus wrote his poem 5 in lines of eleven syllables. The pattern hardly varies: long, long, long, short, short, long, short, long, short, long, and a free last one. Say it to *Vīvāmus, mea Lesbia, atque amēmus*: VĪ-VĀ-MUS me-a LES-bi-AT-qu'a-MĒ-mus, where the *-a* of *Lesbia* and the *-e* of *atque* have melted.
+- The couplet | Most of the short poems here are pairs of lines. The first is a hexameter: six feet, each long-short-short or long-long, with the fifth nearly always long-short-short. The second is a pentameter: two halves of two and a half feet, with a break in the middle. The hexameter sets up, the pentameter hits. Martial lives off that.
+- Catullus | Gaius Valerius Catullus (about 84 to 54 BC) came from Verona. "Lesbia" is a married woman of high society, probably Clodia. The poems follow the affair from joy to disgust. *Ūnīus aestimēmus assis* is "let us value at one penny": the price stands in the genitive.
+- Martial | Marcus Valerius Martialis (about AD 40 to 104) came to Rome from Spain and wrote some 1,500 epigrams: short, polished, with a sting in the last word. The names are mostly invented. In *Tussit* a single verb explains a whole love affair: Gemellus is after an inheritance.
+- How to read a poem | Read it aloud three times: once for the sound, once with the grammar in mind, once for the sense. Poets put words far from their partners, so let the endings do the work. In *nox est perpetua ūna dormienda* the gerundive says what must be: "there is one unbroken night to be slept".
+ok: Lesbia, Tussit, Thāis
+d: ___, mea Lesbia, atque amēmus! (vīvō, let us) | Vīvāmus | -
+d: Rūmōrēs senum ūnīus ___ aestimēmus! (as, "a penny", stem ass-) | assis | genitive of price
+d: Sōlēs occidere et ___ possunt. (redeō) | redīre | -
+d: Nox ūna nōbīs ___ est. (dormiō, gerundive) | dormienda | must be slept
+d: Fortāsse requīris ___ id faciam. (why) | quārē / cūr | indirect question
+d: Nesciō, sed ___ sentiō et excrucior. (fīō, "that it happens") | fierī | infinitive after sentiō
+d: Nōn amō tē, nec possum ___ quārē. (dīcō) | dīcere | -
+d: Nec tēcum possum vīvere nec ___ tē. (without) | sine | -
+d: Thāis nigrōs ___ habet. (dēns) | dentēs | -
+d: Librōs meōs tibi nōn mittō, nē tū mihi ___ tuōs. (mittō) | mittās | a purpose that must not happen
+d: Cum mīlia multa bāsiōrum ___, numerum turbābimus. (faciō, we, future perfect) | fēcerimus / fēcerīmus | -
+d: I hate and I love. (amō) | Ōdī et amō | -
+d: Give me a thousand kisses! (to one; bāsium) | Dā mihi bāsia mīlle / Dā mī bāsia mīlle / Dā mihi mīlle bāsia / Dā mī mīlle bāsia | mīlle does not change
+d: I don't love you, and I can't say why. (to one; nec, quārē) | Nōn amō tē, nec possum dīcere quārē / Nōn tē amō, nec possum dīcere quārē / Tē nōn amō, nec possum dīcere quārē / Nōn amō tē nec possum dīcere quārē | -
+d: Is she so beautiful? (adeō, -ne) | Adeōne pulchra est | -
+d: I can live neither with you nor without you. (to one) | Nec tēcum possum vīvere nec sine tē / Nec tēcum vīvere possum nec sine tē / Neque tēcum possum vīvere neque sine tē / Nec tēcum possum vīvere, nec sine tē | -
+d: Suns can set and come back. (occidō, redeō) | Sōlēs occidere et redīre possunt | -
+d: Perhaps you ask why I do it. (to one; id, fortāsse, requīrō, quārē) | Quārē id faciam, fortāsse requīris / Fortāsse requīris quārē id faciam | -
+f: present subjunctive : uiuo, amo, scio
+f: future perfect : facio, mitto
+read: Seven small poems
+src: Catullus, Poems, 5 and 85; Martial, Epigrams, 7.3, 1.32, 5.43, 1.10 and 12.46
+> Vivamus mea Lesbia, atque amemus, || Let us live, my Lesbia, and let us love,
+> rumoresque senum severiorum / omnes unius aestimemus assis! || and let us value all the gossip of stern old men at a single penny!
+> soles occidere et redire possunt: || Suns can set and come back again:
+> nobis cum semel occidit brevis lux, / nox est perpetua una dormienda. || for us, once our brief light has set, there is one unbroken night to be slept.
+> da mi basia mille, deinde centum, / dein mille altera, dein secunda centum, / deinde usque altera mille, deinde centum. || Give me a thousand kisses, then a hundred, then another thousand, then a second hundred, then still another thousand, then a hundred.
+> dein, cum milia multa fecerimus, / conturbabimus illa, ne sciamus, || Then, when we have made many thousands, we will mix them up, so that we do not know,
+> aut ne quis malus invidere possit, / cum tantum sciat esse basiorum. || and so that no nasty person can envy us when he knows that there are so many kisses.
+> Odi et amo. quare id faciam, fortasse requiris. || I hate and I love. Perhaps you ask why I do it.
+> nescio, sed fieri sentio et excrucior. || I don't know, but I feel it happen, and I am in torment.
+> Cur non mitto meos tibi, Pontiliane, libellos? / ne mihi tu mittas, Pontiliane, tuos. || Why don't I send you my little books, Pontilianus? So that you won't send me yours, Pontilianus.
+> Non amo te, Sabidi, nec possum dicere quare: / hoc tantum possum dicere, non amo te. || I don't love you, Sabidius, and I can't say why. I can say only this: I don't love you.
+> Thais habet nigros, niveos Laecania dentes. / Quae ratio est? Emptos haec habet, illa suos. || Thais has black teeth, Laecania snow-white ones. What is the reason? The one has bought teeth, the other her own.
+> Petit Gemellus nuptias Maronillae / et cupit et instat et precatur et donat. || Gemellus wants to marry Maronilla: he longs, he presses, he begs, he gives presents.
+> Adeone pulchra est? Immo foedius nil est. / Quid ergo in illa petitur et placet? Tussit. || Is she so beautiful? No, nothing is uglier. What is it, then, that he is after and likes in her? She coughs.
+> Difficilis facilis, iucundus acerbus es idem: / Nec tecum possum vivere, nec sine te. || Difficult, easy, pleasant, bitter: you are all of them at once. I can live neither with you nor without you.
+ok: Pontiliane, Laecania, Maronillae, Gemellus, Gemellum
+q: Quantī Catullus rūmōrēs senum aestimat? | Ūnīus assis | Magnī / Mīlle bāsiōrum / Centum dentium
+q: Cūr Catullus bāsia turbāre vult? | Nē quis malus numerum sciat | Nē Lesbia fugiat / Ut sōl redeat / Ut senēs gaudeant
+q: Cūr Mārtiālis librōs nōn mittit? | Nē aliōs librōs accipiat | Quod nūllōs habet / Quod pretium magnum est / Quod Pontiliānus legere nescit
+q: Quālēs dentēs Laecānia habet? | Emptōs | Nigrōs / Suōs / Nūllōs
+q: Cūr Maronilla Gemellō placet? | Quod aegra est | Quod pulchra est / Quod docta est / Quod eum amat
+talk: You and the tutor sit at a Roman dinner where each guest must praise or tease someone in two lines. Say whom you love or can't stand and why, propose how the two of you should spend the evening, and explain one of tonight's poems in your own words.

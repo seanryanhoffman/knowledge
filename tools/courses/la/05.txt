@@ -1,0 +1,53 @@
+name: Whose it is, and who gets it
+goal: Say "of" and "to" by endings, and read a dictionary entry for a noun
+words: regina, dea, deus, ancilla, corona, pecunia, fabula, epistula, gladius, nuntius, populus, aurum, signum, medicus, uictoria, periculum, monstro, nuntio, placeo, noceo, pareo, faueo, gratus, carus, nam, tum, tamen
+- Genitive: of | The genitive shows whose something is or what it belongs to. The first declension has *-ae*, the second *-ī*: *corōna rēgīnae* (the queen's crown), *gladius virī* (the man's sword). In the plural both have a long *-rum*: *corōnae rēgīnārum*, *gladiī virōrum*. The genitive may stand before or after its noun.
+- Dative: to or for | The dative is the person who gets something or for whom it is done: *Rēgīnae corōnam dō* (I give the queen a crown). The first declension has *-ae*, the second *-ō*, and both have *-īs* in the plural. English often drops the "to" (I give the queen a crown), so ask who receives.
+t: case | first | second | neuter
+t: nominative singular | rēgīna | servus | signum
+t: genitive singular | rēgīnae | servī | signī
+t: dative singular | rēgīnae | servō | signō
+t: accusative singular | rēgīnam | servum | signum
+t: nominative plural | rēgīnae | servī | signa
+t: genitive plural | rēgīnārum | servōrum | signōrum
+t: dative plural | rēgīnīs | servīs | signīs
+t: accusative plural | rēgīnās | servōs | signa
+- One ending, several cases | *Rēgīnae* can be "of the queen", "to the queen" or "the queens". Let the sentence decide. A verb of giving, showing or telling wants a dative; a noun right beside it wants a genitive; a plural verb wants a nominative plural.
+- Reading a dictionary entry | A noun is listed with its nominative, its genitive and its gender: *ager, agrī* m. (field). The genitive tells you the family (*-ae* first, *-ī* second) and shows the stem, here *agr-*, to which the endings are added. That is why you should always learn both forms.
+- To have, with *est* | "I have" can be turned around: *Puerō equus est*, literally "to the boy there is a horse", means "The boy has a horse". The owner is dative and the thing owned is the subject. *Mihi* is "to me" and *tibi* "to you": *Mihi multī amīcī sunt* (I have many friends).
+- Verbs that want a dative | Some verbs take a dative where English has a plain object, because Latin thinks "to be pleasing to", "to do harm to". The common ones are *placeō* (please), *noceō* (harm), *pāreō* (obey) and *faveō* (favor): *Servus dominō pāret* (The slave obeys the master). The adjectives *cārus* (dear) and *grātus* (welcome) take it too: *Dōnum deae grātum est*.
+- Gods and goddesses | *Deus* (god) is irregular in the plural: the nominative is usually *dī* and the dative *dīs*, though *deī* and *deīs* also occur. *Dea* and *fīlia* have the dative plural *deābus* and *fīliābus*, so that nobody confuses them with *dīs* and *fīliīs*.
+d: Corōna ___ nova est. (rēgīna) | rēgīnae | of the queen: genitive
+d: Gladius ___ antīquus est. (vir) | virī | genitive: -ī
+d: Verba ___ vēra sunt. (nūntius, plural) | nūntiōrum | genitive plural: -ōrum
+d: Pecūnia ___ magna est. (rēgīna, plural) | rēgīnārum | genitive plural: -ārum
+d: Dominus ___ dōnum dat. (servus) | servō | dative: -ō
+d: Medicus ___ fābulam narrat. (puella) | puellae | dative: -ae
+d: Nūntius ___ victōriam nūntiat. (vir, plural) | virīs | dative plural: -īs
+d: Servus ___ pāret. (dominus) | dominō | pāreō takes the dative
+d: Agricola ___ cūrat. (ager, plural) | agrōs | cūrō takes a plain object
+d: ___ multī librī sunt. (magister) | Magistrō | the owner is dative with est
+d: The slave girl's letter is long. | Epistula ancillae longa est / Epistula ancillae est longa / Ancillae epistula longa est | -
+d: The boy shows the sword to the teacher. | Puer magistrō gladium mōnstrat / Puer gladium magistrō mōnstrat | -
+d: The stories please the girls. | Fābulae puellīs placent | placeō takes the dative
+d: War harms the fields. | Bellum agrīs nocet | noceō takes the dative
+d: The gods favor the people. | Dī populō favent / Deī populō favent | -
+d: The crown is dear to the goddess. | Corōna deae cāra est / Corōna cāra est deae / Corōna cāra deae est | cāra agrees with corōna
+d: I have a horse. (use est) | Mihi equus est / Mihi est equus / Equus mihi est / Est mihi equus | to me there is a horse
+f: cases : regina, gladius, signum, carus
+read: Dōnum Graecōrum
+> Graecī et Troiānī pugnant. Sed mūrī Troiānōrum altī sunt, et victōria Graecīs nōn est. || The Greeks and the Trojans are fighting. But the walls of the Trojans are high, and the Greeks have no victory.
+> Itaque Graecī equum magnum parant et Troiānīs dant. || So the Greeks make a big horse and give it to the Trojans.
+> "Dōnum Graecōrum pulchrum est," clāmat populus, "et deae Minervae grātum!" || "The gift of the Greeks is beautiful," shout the people, "and welcome to the goddess Minerva!"
+> Vir bonus populō perīculum mōnstrat: "Graecī nōn sunt amīcī; nam dōna Graecōrum semper nocent!" || A good man shows the people the danger: "The Greeks are not friends; for the gifts of the Greeks always do harm!"
+> Sed verba virī Troiānīs nōn placent. || But the man's words do not please the Trojans.
+> Equus oppidum intrat. "Dī Troiānīs favent!" Fēminae dīs corōnās et aurum dant. || The horse enters the town. "The gods favor the Trojans!" The women give wreaths and gold to the gods.
+> Tum lūna templa et mūrōs Troiānōrum spectat. Populus tacet. || Then the moon looks upon the temples and walls of the Trojans. The people are silent.
+> Equus tamen nōn tacet. Ecce, virī et gladiī! || The horse, however, is not silent. Look, men and swords!
+> Nūntius rēgīnae perīculum nūntiat: "Dōnum Graecōrum gladiōs habet!" || A messenger reports the danger to the queen: "The gift of the Greeks has swords!"
+q: Why can't the Greeks win? | The walls are high | The Trojans have more swords / The gods hate them / They have no horses
+q: To which goddess do the people think the gift is welcome? | Minerva | Venus / Juno / The moon
+q: What does the good man say? | The gifts of the Greeks do harm | He loves horses / He wants a crown / The Greeks are friends
+q: What do the women give the gods? | Wreaths and gold | Swords / Letters / Lambs
+q: What is in the horse? | Men with swords | Gold and silver / Nothing / A goddess
+talk: You bring gifts to a Roman family. Say whose things these are, to whom you give, show and tell what, and which gifts please whom.

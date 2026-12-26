@@ -1,0 +1,68 @@
+name: The ring of Gyges
+goal: Join sentences with who, which, whoever, as much as and where
+words: ὅς, ὅστις, ὅσπερ, ὅσος, οἷος, ὅπου, ὅθεν, ὡς, ὥσπερ, τοσοῦτος, τοιοῦτος, δακτύλιος, ποιμήν, τόπος, σεισμός, χαλκοῦς, φανερός, ἄρτι, πλήν, στρέφω, κάθημαι, πλησίον, ἄδικος, θαυμαστός, ἀναγιγνώσκω, ῥᾳδίως, εἴσω, ὄμβρος, χάσμα, καταβαίνω, πάλιν
+- *Ὅς*: who, which | The relative pronoun looks like the article without its *τ*, and it always has a rough breathing and an accent. Tell apart *ὁ* (the) and *ὅ* (which), *ἡ* and *ἥ*, *οἱ* and *οἵ*. English can leave the word out (the man I saw); Greek cannot.
+t: case | masculine | feminine | neuter
+t: nominative singular | ὅς | ἥ | ὅ
+t: genitive singular | οὗ | ἧς | οὗ
+t: dative singular | ᾧ | ᾗ | ᾧ
+t: accusative singular | ὅν | ἥν | ὅ
+t: nominative plural | οἵ | αἵ | ἅ
+t: genitive plural | ὧν | ὧν | ὧν
+t: dative plural | οἷς | αἷς | οἷς
+t: accusative plural | οὕς | ἅς | ἅ
+- Gender from outside, case from inside | The pronoun takes gender and number from the noun it points to, but its case from the job it does in its own clause. *Ὁ ἀνὴρ ὃν εἶδον* is "the man whom I saw": masculine singular because of *ἀνήρ*, accusative because of *εἶδον*. Ask yourself what the word would be if the clause were a sentence of its own: *αὐτὸν εἶδον*, so *ὃν εἶδον*.
+t: Greek | English | why this case
+t: ὁ παῖς ὃς παίζει | the child who is playing | subject of παίζει
+t: ὁ παῖς ὃν φιλῶ | the child I love | object of φιλῶ
+t: ὁ παῖς οὗ ὁ πατὴρ ἥκει | the child whose father has come | of whom
+t: ὁ παῖς ᾧ πιστεύω | the child I trust | πιστεύω takes the dative
+- With a preposition | The preposition stands in front of the relative and never at the end: *ἡ οἰκία ἐν ᾗ μένω* (the house I'm staying in). English "the man I came with" must become "the man with whom I came": *ὁ ἀνὴρ μεθ’ οὗ ἦλθον*.
+- Without a noun, and with a borrowed case | *Ὃς* can stand alone: *ἃ λέγεις ἀληθῆ ἐστιν* (what you say is true). And if the noun is genitive or dative, a relative that should be accusative often borrows that case: *ἄξιος τῶν λόγων ὧν λέγεις* rather than *οὓς λέγεις*. This is called attraction. You need not imitate it, but you will meet it constantly.
+- *Ὅστις*: whoever | *Ὅς* and *τις* together make "anyone who, whoever, whatever". Both halves are declined: *ὅστις*, *ἥτις*, *ὅ τι*, which is written as two words so as not to look like *ὅτι* (that). It also introduces a question inside another sentence: *οὐκ ἔγνω ὅστις εἶ* (he did not know who you were). *Τίς* itself is possible there too.
+t: case | masculine | feminine | neuter
+t: nominative | ὅστις | ἥτις | ὅ τι
+t: accusative | ὅντινα | ἥντινα | ὅ τι
+t: genitive | ὅτου | ἧστινος | ὅτου
+t: dative | ὅτῳ | ᾗτινι | ὅτῳ
+- Families of small words | Question, answer and relative go in threes. The question begins with *π-*, the pointing word with *τ-* or *ἐκ-*, the relative with a rough breathing. *Τοσοῦτος* and *τοιοῦτος* go like *οὗτος*.
+t: question | answer | relative
+t: ποῦ; where? | ἐκεῖ, there | οὗ, ὅπου, where
+t: πόθεν; from where? | ἐντεῦθεν, from here | ὅθεν, from where
+t: πότε; when? | τότε, then | ὅτε, when
+t: πῶς; how? | οὕτως, so | ὡς, ὥσπερ, as, just as
+t: πόσος; how much? | τοσοῦτος, so much | ὅσος, as much as
+t: ποῖος; what kind? | τοιοῦτος, such | οἷος, such as
+- *Πάντες ὅσοι* | "All who" is not *πάντες οἵ* but usually *πάντες ὅσοι*, literally "all, as many as": *πάντα ὅσα ἔχω* (everything I have). *Ὅσπερ* is a stronger *ὅς*: "the very one who".
+d: ὁ ἀνὴρ ___ ἐν τῇ ἀγορᾷ λέγει φιλόσοφός ἐστιν. (ὅς) | ὃς | subject of λέγει
+d: ἡ κόρη ___ εἶδον ἀδελφὴ τοῦ Λυσίου ἐστίν. (ὅς) | ἣν | feminine; object of εἶδον
+d: τὰ δῶρα ___ ἔπεμψας καλά ἐστιν. (ὅς) | ἃ | neuter plural, object
+d: οἱ φίλοι ___ πιστεύομεν οὐκ ἦλθον. (ὅς) | οἷς | πιστεύω takes the dative
+d: ἡ νῆσος ἐν ___ ἐμείναμεν μικρὰ ἦν. (ὅς) | ᾗ | feminine; ἐν takes the dative
+d: ὁ γέρων ___ ὁ υἱὸς ἀπέθανεν δακρύει. (whose) | οὗ | genitive
+d: ___ ταῦτα ποιεῖ, ἄδικός ἐστιν. (whoever) | ὅστις | -
+d: ποιήσω ___ βούλῃ. (whatever) | ὅ τι | two words
+d: πάντες ___ ἐκεῖ ἦσαν ἔφυγον. (ὅσος) | ὅσοι | all who: πάντες ὅσοι
+d: μενοῦμεν ___ ὁ στρατηγὸς κελεύει. (where) | ὅπου / οὗ | -
+d: ὁ παῖς τρέχει ___ λύκος. (just as) | ὥσπερ / ὡς | -
+d: ___ ἀνὴρ οὐ ψεύδεται. (such a: τοιοῦτος) | τοιοῦτος | goes like οὗτος
+d: The ring that he found was beautiful. | ὁ δακτύλιος ὃν ηὗρε καλὸς ἦν / ὁ δακτύλιος ὃν ηὗρεν καλὸς ἦν / καλὸς ἦν ὁ δακτύλιος ὃν ηὗρεν / ὁ δακτύλιος ὃν ηὗρεν ἦν καλός | object of ηὗρε: accusative
+d: I don't trust the man you came with. (one person) | τῷ ἀνδρὶ μεθ’ οὗ ἦλθες οὐ πιστεύω / οὐ πιστεύω τῷ ἀνδρὶ μεθ’ οὗ ἦλθες | preposition first
+d: What you say is not true. (one person, neuter plural) | ἃ λέγεις οὐκ ἔστιν ἀληθῆ / οὐκ ἀληθῆ ἐστιν ἃ λέγεις / ἃ λέγεις οὐκ ἀληθῆ ἐστιν / οὐκ ἔστιν ἀληθῆ ἃ λέγεις | no noun needed
+d: He sold everything he had. (πωλέω, imperfect) | ἐπώλει πάντα ὅσα εἶχεν / πάντα ὅσα εἶχεν ἐπώλει / πάντα ἐπώλει ὅσα εἶχεν / ἐπώλει πάντα ἃ εἶχεν / πάντα ἃ εἶχεν ἐπώλει | all that: πάντα ὅσα
+f: cases : ὅς, ὅσος
+read: Ὁ δακτύλιος τοῦ Γύγου
+> Γύγης ποιμὴν ἦν, ὃς τὰ τοῦ βασιλέως πρόβατα ἐν τῇ Λυδῶν χώρᾳ ἔτρεφεν. || Gyges was a shepherd who looked after the king's sheep in the land of the Lydians.
+> ὄμβρος δέ ποτε πολὺς καὶ σεισμὸς μέγας ἐγένετο, καὶ χάσμα εἶδεν ἐν τῷ τόπῳ ἐν ᾧ τὰ πρόβατα ἦν. || And once there was heavy rain and a great earthquake, and he saw a chasm in the place where the sheep were.
+> ὁ δὲ ποιμὴν κατέβη καὶ ἵππον χαλκοῦν ηὗρεν, εἴσω δὲ νεκρόν, ὃς οὐδὲν εἶχε πλὴν δακτυλίου. τοῦτον ἔλαβεν. || The shepherd went down and found a horse of bronze, and inside it a dead man who had nothing but a ring. This he took.
+> ὕστερον μετὰ τῶν ἄλλων ποιμένων ἐκάθητο καὶ τὸν δακτύλιον ἔστρεψεν. || Later he was sitting with the other shepherds and turned the ring.
+> "ποῦ ἐστι Γύγης," ἔλεγον, "ὃς ἄρτι πλησίον ἡμῶν ἐκάθητο;" οὐδεὶς γὰρ αὐτὸν ἑώρα. || "Where is Gyges," they were saying, "who was sitting near us just now?" For nobody could see him.
+> πάλιν δ’ ἔστρεψε, καὶ φανερὸς ἐγένετο. "θαυμαστὸς ὁ δακτύλιος! ὅστις αὐτὸν ἔχει, ποιεῖ ὅσα βούλεται." || He turned it back, and he became visible. "What a marvelous ring! Whoever has it does all he wants."
+> εἰς τὴν πόλιν οὖν ἦλθεν, τὸν βασιλέα ῥᾳδίως ἀπέκτεινε καὶ τὴν ἀρχὴν ἔλαβεν. || So he went to the city, easily killed the king and took the throne.
+> ταῦτα Γλαύκων εἶπε τῷ Σωκράτει καὶ ἤρετο· "τίς τοιοῦτον δακτύλιον ἕξει καὶ δίκαιος μενεῖ;" || Glaucon told this to Socrates and asked: "Who will have such a ring and stay just?"
+> καὶ σύ, ὃς ταῦτα ἀναγιγνώσκεις, τί ποιήσεις; || And you who are reading this, what will you do?
+q: What was Gyges at first? | A shepherd | A king / A soldier / A thief
+q: What did the dead man have? | Only a ring | A sword / Gold coins / A horse
+q: What happens when the ring is turned? | Nobody sees him | The earth shakes / He becomes rich / The sheep run away
+q: What does Glaucon want to know? | Whether anyone would stay just with such a ring | Where the ring is / How Gyges died / Who the king was
+talk: You have found the ring of Gyges. Describe to a friend the ring you have, the man you took it from, the place where it was, what everyone who wears it can do, and what kind of person you want to be.

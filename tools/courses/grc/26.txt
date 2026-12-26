@@ -1,0 +1,70 @@
+name: The perfect: it is done, and it shows
+goal: Say what has happened and still counts, and remember a famous word
+words: δρόμος, ὁπλίζω, μεστός, μόλις, ἀναπνέω, τάφος, πεδίον, συνέρχομαι, κόνις, ἱδρώς, ἀποβαίνω, προσέρχομαι, τετρακόσιοι, τρόπαιον, μιμνήσκω
+- A result that is still there | The aorist reports an event: *ἔγραψα* (I wrote). The perfect looks at the state it has left behind: *γέγραφα* (I have written it, there it is). So *ἡ θύρα κέκλειται* means "the door is shut", not "someone shut it". English "I have" is wider, and for most of its uses Greek takes the aorist. Use the perfect when the result matters now.
+- Double the front | The mark of the perfect is the doubled first consonant with *ε*: *λύω, λέλυκα*. Many verbs add *-κ-*. The endings are nearly those of the first aorist. The pluperfect, "had loosed", puts an augment in front and has endings of its own.
+t: person | has loosed (perfect) | had loosed (pluperfect)
+t: I | λέλυκα | ἐλελύκη
+t: you, one | λέλυκας | ἐλελύκης
+t: he, she, it | λέλυκε(ν) | ἐλελύκει(ν)
+t: we | λελύκαμεν | ἐλελύκεμεν
+t: you, several | λελύκατε | ἐλελύκετε
+t: they | λελύκασι(ν) | ἐλελύκεσαν
+- How the front changes | A breathy consonant is doubled with its plain partner: *φιλέω, πεφίληκα*; *θύω, τέθυκα*; *χαίρω, κεχάρηκα*. A verb that starts with a vowel lengthens it, as in the past tenses: *ἀγγέλλω, ἤγγελκα*. And most groups of consonants just take *ε*: *γιγνώσκω, ἔγνωκα* (I have recognized, I know).
+- Perfects without kappa | Some of the most common verbs have an old perfect with no *κ* and often with a new vowel inside. Learn them as words.
+t: verb | perfect | meaning
+t: γράφω | γέγραφα | have written
+t: λείπω | λέλοιπα | have left
+t: πάσχω | πέπονθα | have suffered
+t: γίγνομαι | γέγονα | have become, am
+t: ἔρχομαι | ἐλήλυθα | have come
+t: ἀκούω | ἀκήκοα | have heard
+- Middle and passive | The doubled stem takes the endings straight on: *λέλυμαι* (I have been freed). The pluperfect is *ἐλελύμην* (I had been freed). The one to remember is *γέγραπται*, "it is written". Verbs whose stem ends in a consonant say "they" with a participle: *γεγραμμένοι εἰσίν* (they are written).
+t: person | singular | plural
+t: first | λέλυμαι | λελύμεθα
+t: second | λέλυσαι | λέλυσθε
+t: third | λέλυται | λέλυνται
+- Participles and infinitives | The active participle is *λελυκώς, λελυκυῖα, λελυκός*, genitive *λελυκότος*; the passive is *λελυμένος*, always with the accent on *-μέν-*. The infinitives are *λελυκέναι* and *λελύσθαι*. The passive participle describes a state: *ἀνὴρ ὡπλισμένος* (an armed man), *τεθαμμένος* (buried).
+- Perfects that mean the present | With some verbs the state is all that counts, so the perfect is translated with a present. You already know *οἶδα* and *ἕστηκα*.
+t: perfect | meaning | literally
+t: τέθνηκα | I am dead | I have died
+t: μέμνημαι | I remember (with the genitive) | I have reminded myself
+t: κέκτημαι | I own | I have acquired
+t: δέδοικα | I am afraid | I have taken fright
+d: Ὁ δοῦλος τοὺς ἵππους ___. (λύω, perfect) | λέλυκεν / λέλυκε | λε- in front, -κ- behind
+d: Τί ___, ὦ παῖδες; (ποιέω, perfect) | πεποιήκατε | -
+d: Ταῦτα ἐν τοῖς νόμοις ___. (γράφω, perfect passive) | γέγραπται | it is written
+d: Ὁ φίλος μου εἰς τὴν πόλιν ___. (ἔρχομαι, perfect) | ἐλήλυθεν / ἐλήλυθε | -
+d: Ἡμεῖς πολλὰ καὶ κακὰ ___. (πάσχω, perfect) | πεπόνθαμεν | -
+d: Οἱ φίλοι ἡμᾶς ___. (λείπω, perfect) | λελοίπασιν / λελοίπασι | new vowel: οι
+d: Οἱ δοῦλοι ἤδη ___· οὐδεὶς οὖν ἐν τῇ οἰκίᾳ ἦν. (φεύγω, pluperfect) | ἐπεφεύγεσαν | had fled
+d: Ὁρῶ ἄνδρα ___. (ὁπλίζω, perfect passive participle, "armed") | ὡπλισμένον | -
+d: Οἱ στρατιῶται ἐν τῷ πεδίῳ ___ εἰσίν. (θάπτω, perfect passive participle, "buried") | τεθαμμένοι | they are buried
+d: Οὐκέτι ___ τῆς ὁδοῦ. (μιμνῄσκω, perfect middle, "I remember") | μέμνημαι | with the genitive
+d: We have won! (νικάω) | Νενικήκαμεν | -
+d: I have heard everything. (ἀκούω, πάντα) | Πάντα ἀκήκοα / Ἀκήκοα πάντα | -
+d: I have found the ring! (εὑρίσκω, δακτύλιος) | Ηὕρηκα τὸν δακτύλιον / Τὸν δακτύλιον ηὕρηκα / Εὕρηκα τὸν δακτύλιον / Τὸν δακτύλιον εὕρηκα | the word Archimedes shouted
+d: What has happened? (γίγνομαι) | Τί γέγονεν / Τί γέγονε / Τί γεγένηται | -
+d: Socrates is dead. (θνῄσκω) | Σωκράτης τέθνηκεν / Ὁ Σωκράτης τέθνηκεν / Τέθνηκεν ὁ Σωκράτης / Τέθνηκε Σωκράτης / Τέθνηκε ὁ Σωκράτης | a state: perfect
+d: The old man has written a letter. (γέρων, ἐπιστολή) | Ὁ γέρων ἐπιστολὴν γέγραφεν / Ὁ γέρων γέγραφεν ἐπιστολήν / Γέγραφεν ὁ γέρων ἐπιστολήν / Ὁ γέρων γέγραφε ἐπιστολήν / Ἐπιστολὴν γέγραφεν ὁ γέρων | -
+f: perfect : λύω, γράφω, λείπω, ποιέω
+f: middle perfect : λύω, ποιέω
+read: Νενικήκαμεν
+> Οἱ Πέρσαι εἰς Μαραθῶνα ἀπέβησαν, καὶ πάντες οἱ Ἀθηναῖοι οἱ ὅπλα ἔχοντες ἐξεληλύθεσαν. || The Persians landed at Marathon, and all the Athenians who had weapons had marched out.
+> Ἐν δὲ τῇ πόλει οἱ γέροντες καὶ αἱ γυναῖκες περὶ τὰς πύλας συνεληλύθεσαν· οὐδεὶς γὰρ ἄγγελος ἧκεν. || In the city the old men and the women had gathered around the gates, for no messenger had come.
+> "Τί γέγονεν;" ἔλεγον ἀλλήλοις. "Ἆρα οἱ ἄνδρες ἡμῶν τεθνήκασιν; Ἆρα οἱ θεοὶ λελοίπασιν ἡμᾶς;" || "What has happened?" they said to each other. "Are our men dead? Have the gods left us?"
+> Τέλος δὲ ὁρῶσιν ἄνδρα ὡπλισμένον τρέχοντα. Ἐκ Μαραθῶνος ἐδεδραμήκει δρόμον μακρόν. || At last they see an armed man running. He had run a long way, from Marathon.
+> Τὸ πρόσωπον αὐτοῦ ἱδρῶτος καὶ κόνεως μεστὸν ἦν, καὶ μόλις ἀνέπνει. || His face was covered in sweat and dust, and he could hardly breathe.
+> "Χαίρετε," ἔφη, "νενικήκαμεν." Καὶ τοῦτο εἰπὼν ἔπεσεν. || "Rejoice," he said, "we have won." And when he had said this, he fell.
+> Ἰατρὸς δέ τις προσελθὼν "Τέθνηκεν" εἶπεν. || A doctor went up to him and said: "He is dead."
+> Τῶν μὲν οὖν Περσῶν ἑξακισχίλιοι καὶ τετρακόσιοι ἐτεθνήκεσαν, τῶν δὲ Ἀθηναίων ἑκατὸν ἐνενήκοντα δύο. || Of the Persians six thousand four hundred lay dead, of the Athenians a hundred and ninety-two.
+> Οὗτοι ἐν αὐτῷ τῷ πεδίῳ τεθαμμένοι εἰσίν. Τρόπαιον δὲ ἔστησαν οἱ πολῖται, καὶ ὁ τάφος αὐτῶν ἔτι καὶ νῦν ἕστηκεν. || These are buried in the plain itself. The citizens set up a victory monument, and the tomb is still standing today.
+> Περὶ δὲ τοῦ δρόμου τούτου Ἡρόδοτος οὐδὲν γέγραφεν· πολλοῖς γὰρ ἔτεσιν ὕστερον ὁ λόγος γέγονεν. || But about this run Herodotus has written nothing, for the story arose many years later.
+> Τὴν μέντοι φωνὴν ἐκείνην, "νενικήκαμεν," πάντες ἀκηκόαμεν καὶ μεμνήμεθα. || Still, that cry, "we have won", all of us have heard and remember.
+q: Ποῦ συνεληλύθεσαν οἱ γέροντες; | Περὶ τὰς πύλας | Ἐν τῷ πεδίῳ / Παρὰ τῇ θαλάττῃ / Περὶ τὸν τάφον
+q: Πόθεν ἐδεδραμήκει ὁ ἀνήρ; | Ἐκ Μαραθῶνος | Ἐξ Ἀθηνῶν / Ἐκ Σπάρτης / Ἐκ τῶν νεῶν
+q: Τί εἶπεν ὁ ἰατρός; | Τέθνηκεν | Νενικήκαμεν / Χαίρετε / Ὑγιαίνει
+q: Πόσοι τῶν Ἀθηναίων ἐτεθνήκεσαν; | Ἑκατὸν ἐνενήκοντα δύο | Οὐδείς / Τριακόσιοι / Ἑξακισχίλιοι
+q: Τί γέγραφεν Ἡρόδοτος περὶ τοῦ δρόμου; | Οὐδέν | Πάντα / Ἐπιστολήν / Ὅτι ὁ ἀνὴρ ἐσώθη
+ok: γεγραμμένοι, λελυκότος, ἐπεφεύγεσαν, τεθαμμένοι, ηὕρηκα, συνεληλύθεσαν, τρέχοντα, ἑξακισχίλιοι
+talk: You come home after a long journey. Ask what has happened, who has come, who has left and who is dead, and say what you yourself have seen, heard and suffered; the tutor is the old servant who has stayed at home.

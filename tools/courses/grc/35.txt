@@ -1,0 +1,67 @@
+name: Plato: a visit before sunrise
+goal: Follow a real Greek conversation, with its yes, no and by Zeus
+words: ὄρθρος, βαθύς, δεσμωτήριον, ὑπακούω, συνήθης, δεῦρο, φοιτάω, ἐπιεικής, ἐγείρω, σιγή, λύπη, διάγω, παρίστημι, συμφορά, πρᾶος
+- The scene | Socrates has been condemned and is waiting in prison. He may not be executed until the sacred ship is back from Delos. His old friend Crito has bribed his way in before dawn and sits beside the bed. He has come to talk Socrates into escaping; everything is ready. The dialogue *Κρίτων* is short, moving, and the best first whole book by Plato.
+- How to say yes and no | Greek has no single "yes" that fits everywhere. Most often you repeat the word that matters, or use one of these.
+t: answer | meaning
+t: ναί | yes
+t: πάνυ γε, πάνυ μὲν οὖν | certainly, yes indeed
+t: ἔστι ταῦτα | that is so
+t: οὔ, οὐχί | no
+t: οὐδαμῶς | by no means
+t: οὐ μὰ τὸν Δία | no, by Zeus
+t: πῶς γὰρ οὔ; | of course (how not?)
+- Come and gone: *ἀφῖξαι* and *ἥκεις* | *Ἀφῖξαι* is the perfect of *ἀφικνέομαι*, "you have arrived and are here". *Ἥκω* is a present, but has the same meaning. With *πάλαι* (long since) a present says what has been going on until now: *πάλαι θαυμάζω* is "I have been wondering for a long time". English needs "have been", Greek does not.
+- An infinitive with an article | Put *τό* before an infinitive and you have a noun: *τὸ φοιτᾶν* (coming often, the coming). With a preposition it replaces a whole clause: *διὰ τὸ πολλάκις δεῦρο φοιτᾶν* (because I often come here). The next unit shows it in all its cases.
+- I would not want it either | *Οὐδ’ ἂν αὐτὸς ἤθελον* has *ἄν* and an imperfect, so it is the then-half of a condition: "nor would I myself want to be". The if-half is left out, as in English: "I wouldn't".
+- Admired for something | After verbs of admiring, praising, envying and pitying, the reason stands in the genitive: *εὐδαιμονίζω σε τοῦ τρόπου* (I call you happy for your character), *θαυμάζω σοῦ* with a participle or *ὡς* (I marvel at how you). *Ὡς* before an adverb exclaims: *ὡς ἡδέως καθεύδεις* (how sweetly you sleep). Before a superlative it means "as possible": *ὡς ἥδιστα* (as pleasantly as possible).
+- What time is it? | Greeks without clocks named the parts of the day. *Ὄρθρος βαθύς*, "deep dawn", is the last darkness before the light.
+t: word | meaning
+t: πρῴ | early (in this edition πρῲ)
+t: τηνικάδε | at this hour
+t: πηνίκα; | at what time of day?
+t: ἄρτι | just now
+t: τήμερον, αὔριον | today, tomorrow
+t: χθές | yesterday
+t: ὀψέ | late
+d: Ἄρτι ἥκεις ἢ ___; ("long since") | πάλαι | -
+d: Τί τηνικάδε ___, ὦ Κρίτων; (ἀφικνέομαι, perfect, "have you come") | ἀφῖξαι | -
+d: Συνήθης μοί ἐστι διὰ ___ πολλάκις φοιτᾶν. (the word that makes the infinitive a noun) | τὸ / τό | because I often come
+d: Ὁ φύλαξ ἠθέλησέ μοι ___. (ὑπακούω, aorist infinitive) | ὑπακοῦσαι | -
+d: Οὐ μὰ τὸν ___, ὦ Σώκρατες. (Ζεύς) | Δία | oath: accusative
+d: Οὐκ ἤγειρόν σε ἵνα ὡς ἥδιστα ___. (διάγω, present subjunctive) | διάγῃς | -
+d: Οὐκ ἂν ___ ἐν τοσαύτῃ λύπῃ εἶναι. (ἐθέλω, imperfect, "I would not want") | ἤθελον | ἄν with the imperfect: would
+d: Εὐδαιμονίζω σε τοῦ ___. (τρόπος, "for your character") | τρόπου | genitive of the reason
+d: Σοῦ πάλαι ___ ὡς ἡδέως καθεύδεις. (θαυμάζω, "I have been marveling") | θαυμάζω | πάλαι with the present
+d: How sweetly you sleep! (ὡς, ἡδέως, καθεύδω; to one) | Ὡς ἡδέως καθεύδεις | -
+d: Why did you not wake me? (διὰ τί, ἐγείρω, aorist; to one) | Διὰ τί οὐκ ἤγειράς με / Διὰ τί με οὐκ ἤγειρας / Διὰ τί οὐκ ἐμὲ ἤγειρας | -
+d: It is still early. (ἔτι, πρῴ) | Ἔτι πρῴ ἐστιν / Πρῴ ἐστιν ἔτι / Πρῴ ἔτι ἐστίν / Ἔτι ἐστὶ πρῴ | -
+d: The guard is used to me. (συνήθης, φύλαξ) | Ὁ φύλαξ συνήθης μοί ἐστιν / Συνήθης μοί ἐστιν ὁ φύλαξ / Ὁ φύλαξ μοι συνήθης ἐστίν / Ὁ φύλαξ συνήθης ἐστί μοι | with the dative
+d: You bear your misfortune easily. (συμφορά, ῥᾳδίως, φέρω; to one) | Τὴν συμφορὰν ῥᾳδίως φέρεις / Ῥᾳδίως φέρεις τὴν συμφοράν / Ῥᾳδίως τὴν συμφορὰν φέρεις / Τὴν συμφορὰν φέρεις ῥᾳδίως / Φέρεις ῥᾳδίως τὴν συμφοράν | -
+d: Have you come just now? (ἄρτι, ἥκω; to one) | Ἄρτι ἥκεις / Ἆρα ἄρτι ἥκεις / Ἆρ’ ἄρτι ἥκεις / Ἥκεις ἄρτι | ἥκω: have come
+f: infinitives : ἐγείρω, ὑπακούω, φιλέω
+f: present subjunctive : διάγω, ἐθέλω
+read: Ὄρθρος βαθύς
+src: Plato, Crito 43a-b
+> Σωκράτης: τί τηνικάδε ἀφῖξαι, ὦ Κρίτων; ἢ οὐ πρῲ ἔτι ἐστίν; || Socrates: Why have you come at this hour, Crito? Or isn't it still early?
+> Κρίτων: πάνυ μὲν οὖν. || Crito: Very early indeed.
+> Σωκράτης: πηνίκα μάλιστα; || Socrates: About what time?
+> Κρίτων: ὄρθρος βαθύς. || Crito: Just before dawn.
+> Σωκράτης: θαυμάζω ὅπως ἠθέλησέ σοι ὁ τοῦ δεσμωτηρίου φύλαξ ὑπακοῦσαι. || Socrates: I am surprised that the guard of the prison was willing to answer the door for you.
+> Κρίτων: συνήθης ἤδη μοί ἐστιν, ὦ Σώκρατες, διὰ τὸ πολλάκις δεῦρο φοιτᾶν, καί τι καὶ εὐεργέτηται ὑπ’ ἐμοῦ. || Crito: He is used to me by now, Socrates, because I come here so often, and I have also done him a favor.
+> Σωκράτης: ἄρτι δὲ ἥκεις ἢ πάλαι; || Socrates: Have you just come, or have you been here a while?
+> Κρίτων: ἐπιεικῶς πάλαι. || Crito: Quite a while.
+> Σωκράτης: εἶτα πῶς οὐκ εὐθὺς ἐπήγειράς με, ἀλλὰ σιγῇ παρακάθησαι; || Socrates: Then why didn't you wake me at once, instead of sitting beside me in silence?
+> Κρίτων: οὐ μὰ τὸν Δία, ὦ Σώκρατες, οὐδ’ ἂν αὐτὸς ἤθελον ἐν τοσαύτῃ τε ἀγρυπνίᾳ καὶ λύπῃ εἶναι, || Crito: No, by Zeus, Socrates, nor would I myself want to be so sleepless and in such sorrow.
+> ἀλλὰ καὶ σοῦ πάλαι θαυμάζω αἰσθανόμενος ὡς ἡδέως καθεύδεις· || But I have also been marveling at you for some time, noticing how sweetly you sleep;
+> καὶ ἐπίτηδές σε οὐκ ἤγειρον ἵνα ὡς ἥδιστα διάγῃς. || and I kept from waking you on purpose, so that you might pass the time as pleasantly as possible.
+> καὶ πολλάκις μὲν δή σε καὶ πρότερον ἐν παντὶ τῷ βίῳ ηὐδαιμόνισα τοῦ τρόπου, || Often before now, throughout your life, I have thought you happy in your character,
+> πολὺ δὲ μάλιστα ἐν τῇ νῦν παρεστώσῃ συμφορᾷ, ὡς ῥᾳδίως αὐτὴν καὶ πρᾴως φέρεις. || but most of all in the misfortune that is now upon you: how easily and calmly you bear it.
+> Σωκράτης: καὶ γὰρ ἄν, ὦ Κρίτων, πλημμελὲς εἴη ἀγανακτεῖν τηλικοῦτον ὄντα εἰ δεῖ ἤδη τελευτᾶν. || Socrates: Well, Crito, it would be out of tune for a man of my age to be upset if he must now die.
+q: Πότε ἀφῖκται ὁ Κρίτων; | Ὄρθρου | Μεσημβρίας / Ἑσπέρας / Μέσης νυκτός
+q: Διὰ τί ὁ φύλαξ συνήθης ἐστὶ τῷ Κρίτωνι; | Ὁ Κρίτων πολλάκις φοιτᾷ | Ὁ Κρίτων ἀδελφός ἐστιν / Ὁ Σωκράτης αὐτὸν καλεῖ / Ὁ φύλαξ φιλόσοφός ἐστιν
+q: Τί ἐποίει ὁ Σωκράτης ὅτε ὁ Κρίτων ἧκεν; | Ἐκάθευδεν | Ἔγραφεν / Ἐδάκρυεν / Τῷ φύλακι διελέγετο
+q: Διὰ τί ὁ Κρίτων τὸν Σωκράτη οὐκ ἤγειρεν; | Ἵνα ὡς ἥδιστα διάγῃ | Ἵνα ὁ φύλαξ μὴ ἀκούσῃ / Ἵνα αὐτὸς καθεύδῃ / Ἵνα τὸ πλοῖον ἔλθῃ
+q: Πῶς φέρει τὴν συμφορὰν ὁ Σωκράτης; | Ῥᾳδίως καὶ πρᾴως | Χαλεπῶς / Δακρύων / Ὀργιζόμενος
+ok: εὐδαιμονίζω, ἥδιστα, ἐπήγειράς, παρακάθησαι, ἐπίτηδές, ηὐδαιμόνισα, παρεστώσῃ, πρᾴως, πλημμελὲς
+talk: You visit a friend in prison before sunrise. The tutor is the friend and has just woken up. Explain when you came, how you got in and why you did not wake them, and say how you admire the way they bear their lot.

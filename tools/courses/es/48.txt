@@ -1,0 +1,97 @@
+name: Reading literature 1: Bécquer
+goal: Read five of the best-loved poems in Spanish in the original, and see how a line of verse is built
+words: poeta, verso, balcón, nido, labio, llanto, rodilla, altar, ardiente, alma, humanidad, ala, cristal, tesoro, inmortal, romántico, metáfora, ritmo, emoción
+- The poet | Gustavo Adolfo Bécquer was born in Seville in 1836 and died in Madrid in 1870, at 34, poor and little known as a poet. The manuscript of his poems was lost in the revolution of 1868, and he wrote them out again, partly from memory. His friends published them after his death as *Rimas*. They are short and use plain words, and many Spanish speakers know at least one by heart. Each has a Roman numeral instead of a title.
+- Old spelling | The text below is from a book printed in 1912, copied as it stands. Until 1911 the one-letter words *a* and *o* carried an accent, so you will meet *á sus ojos* and *en el mar ó en el cielo*. Older books also write *fué, dió, vió*. Capital letters open every line of verse, even in the middle of a sentence.
+- Find the verb first | Verse moves words around for rhythm and rhyme. Do not read from left to right as if it were prose. Look for the verb, ask who does it, then collect the rest.
+t: in the poem | in everyday order
+t: Volverán las oscuras golondrinas en tu balcón sus nidos á colgar | Las oscuras golondrinas volverán a colgar sus nidos en tu balcón
+t: Mientras la ciencia á descubrir no alcance las fuentes de la vida | Mientras la ciencia no alcance a descubrir las fuentes de la vida
+t: Mientras sentirse puedan en un beso dos almas confundidas | Mientras dos almas puedan sentirse confundidas en un beso
+t: Volverán del amor en tus oídos las palabras ardientes á sonar | Las palabras ardientes del amor volverán a sonar en tus oídos
+- *Mientras* with two moods | With the indicative *mientras* is "while", two things at the same time: *dices mientras clavas tu pupila*. With the subjunctive it is "as long as", an open future: *Mientras haya un misterio, habrá poesía* (As long as there is a mystery, there will be poetry). Poem IV is built on that one structure. *Vista* there comes from *vestir* (to dress), not from *ver*.
+- The future as prophecy | *Volverán* and *habrá* do not make plans: they declare, as in a prophecy. *Podrá no haber poetas* is another use, granting a point: "there may well be no poets, but...". And note *volver á colgar*, "to hang again", the pair you know from unit 35. Whoever says *¡no volverán!* uses the same verb for "they will not come back".
+- How a line is counted | Spanish verse counts syllables. A final vowel melts into the vowel that begins the next word: *aire, y van* is *ai-rey-van*. If the line ends in a stressed syllable, add one; if its last word is stressed on the third syllable from the end, like *lágrima*, take one away. Read *Los suspiros son aire, y van al aire* aloud: eleven. Now *Las lágrimas son agua, y van al mar*: ten and one, eleven again.
+- Rhyme by vowels only | In much Spanish poetry only the vowels rhyme, from the last stress on: *vida* and *resista*, *lira* and *poesía* all have *i-a*. This is called *rima asonante*. English ears miss it at first. Read a stanza aloud, listen to the last word of every second line, and you will start to hear it.
+- Words for these poems | Most of them are rare in talk, so learn to recognize them.
+t: word | meaning
+t: la pupila | pupil; here, the eyes
+t: enmudecer | to fall silent
+t: el regazo | lap
+t: enjugar | to dry (tears)
+t: refrenar | to rein in, slow down
+t: la golondrina | swallow (the bird)
+t: la madreselva | honeysuckle
+t: la tapia | garden wall
+t: cuajado de rocío | thick with dew
+t: absorto | lost in thought, spellbound
+t: a dó (old) | adónde, where to
+d: Mientras ___ esperanza, seguiremos. (haber) | haya | as long as: subjunctive
+d: Ayer leí mientras tú ___. (dormir, imperfect) | dormías | while: indicative
+d: Mientras el corazón ___, habrá poesía. (sentir) | sienta | as long as: subjunctive
+d: Las golondrinas ___ en primavera. (volver, future) | volverán | -
+d: ___ no haber poetas, pero habrá poesía. (poder, future) | Podrá | granting a point
+d: Nadie sabe adónde ___ el amor. (ir, present) | va | -
+d: Ella me miró sin que nadie se ___ cuenta. (dar, imperfect subjunctive) | diera / diese | sin que + subjunctive
+d: En las noches de invierno me ___ de ella. (acordar, present) | acuerdo | -
+d: As long as there is a mystery, there will be poetry. (mientras, haber) | Mientras haya un misterio, habrá poesía / Habrá poesía mientras haya un misterio | -
+d: The swallows will come back to your balcony. (volver) | Las golondrinas volverán a tu balcón / Volverán las golondrinas a tu balcón / Volverán a tu balcón las golondrinas | -
+d: Why didn't I cry? (preterite) | ¿Por qué no lloré? / ¿Por qué no lloré yo? | -
+d: She goes one way and I another. (one road; ir por, camino) | Ella va por un camino y yo por otro / Va por un camino y yo por otro | -
+d: They kissed without saying a word. (besarse, palabra) | Se besaron sin decir una palabra / Se besaron sin decir palabra / Se besaron sin decir ni una palabra | sin + infinitive
+d: When love is forgotten, where does it go? (el amor, olvidarse) | Cuando el amor se olvida, ¿adónde va? / Cuando se olvida el amor, ¿adónde va? | -
+d: No one will love you like that. (tú, querer) | Nadie te querrá así / Así no te querrá nadie / Nadie te va a querer así | querer: querr-
+f: future : volver, haber, querer, poder, decir
+f: present subjunctive : haber, sentir, reír, vestir
+read: Cinco rimas
+src: Gustavo Adolfo Bécquer, Rimas XXI, IV, XXX, XXXVIII and LIII (Obras escogidas, Madrid 1912; Project Gutenberg 53552)
+> XXI || XXI
+> —¿Qué es poesía?—dices mientras clavas / En mi pupila tu pupila azul;— || "What is poetry?" you say, as you fix / your blue eyes upon my eyes.
+> ¿Qué es poesía? ¿Y tú me lo preguntas? / Poesía... eres tú. || What is poetry? And you ask me that? / Poetry... is you.
+> IV || IV
+> No digáis que agotado su tesoro / De asuntos falta, enmudeció la lira: || Do not say that, its treasure spent, / for want of themes, the lyre fell silent:
+> Podrá no haber poetas; pero siempre / Habrá poesía. || there may be no poets; but always / there will be poetry.
+> Mientras las ondas de la luz al beso / Palpiten encendidas; || As long as the waves of light, at a kiss, / throb and glow;
+> Mientras el sol las desgarradas nubes / De fuego y oro vista; || as long as the sun dresses the torn clouds / in fire and gold;
+> Mientras el aire en su regazo lleve / Perfumes y armonías; || as long as the air carries in its lap / perfumes and harmonies;
+> Mientras haya en el mundo primavera, / ¡Habrá poesía! || as long as there is spring in the world, / there will be poetry!
+> Mientras la ciencia á descubrir no alcance / Las fuentes de la vida, || As long as science does not manage to discover / the springs of life,
+> Y en el mar ó en el cielo haya un abismo / Que al cálculo resista; || and in the sea or in the sky there is an abyss / that resists calculation;
+> Mientras la humanidad siempre avanzando / No sepa á do camina; || as long as humanity, always advancing, / does not know where it is walking;
+> Mientras haya un misterio para el hombre, / ¡Habrá poesía! || as long as there is a mystery for man, / there will be poetry!
+> Mientras sintamos que se alegra el alma, / Sin que los labios rían; || As long as we feel the soul rejoice / without the lips laughing;
+> Mientras se llore sin que el llanto acuda / A nublar la pupila; || as long as we weep without tears coming / to cloud the eyes;
+> Mientras el corazón y la cabeza / Batallando prosigan; || as long as the heart and the head / go on battling;
+> Mientras haya esperanzas y recuerdos, / ¡Habrá poesía! || as long as there are hopes and memories, / there will be poetry!
+> Mientras haya unos ojos que reflejen / Los ojos que los miran; || As long as there are eyes that reflect / the eyes that look at them;
+> Mientras responda el labio suspirando / Al labio que suspira; || as long as lips answer with a sigh / the lips that sigh;
+> Mientras sentirse puedan en un beso / Dos almas confundidas; || as long as two souls can feel themselves / mingled in a kiss;
+> Mientras exista una mujer hermosa, / ¡Habrá poesía! || as long as a beautiful woman exists, / there will be poetry!
+> XXX || XXX
+> Asomaba á sus ojos una lágrima / Y á mi labio una frase de perdón; || A tear was showing in her eyes, / and on my lips a phrase of pardon;
+> Habló el orgullo y se enjugó su llanto, / Y la frase en mis labios expiró. || pride spoke, and her weeping dried, / and the phrase died on my lips.
+> Yo voy por un camino, ella por otro; / Pero al pensar en nuestro mutuo amor, || I go one way, she another; / but when I think of our love for each other,
+> Yo digo aún: «¿Por qué callé aquel día?» / Y ella dirá: «¿Por qué no lloré yo?» || I still say, "Why did I keep silent that day?" / And she must say, "Why did I not weep?"
+> XXXVIII || XXXVIII
+> Los suspiros son aire, y van al aire. / Las lágrimas son agua, y van al mar. || Sighs are air, and go to the air. / Tears are water, and go to the sea.
+> Dime, mujer: cuando el amor se olvida, / ¿Sabes tú adónde va? || Tell me, woman: when love is forgotten, / do you know where it goes?
+> LIII || LIII
+> Volverán las oscuras golondrinas / En tu balcón sus nidos á colgar, || The dark swallows will come back / to hang their nests on your balcony,
+> Y otra vez con el ala á sus cristales / Jugando llamarán; || and once again, playing, with their wings / they will tap at its windowpanes;
+> Pero aquellas que el vuelo refrenaban / Tu hermosura y mi dicha al contemplar, || but those that slowed their flight / to gaze upon your beauty and my happiness,
+> Aquellas que aprendieron nuestros nombres... / Ésas... ¡no volverán! || those that learned our names... / those... will not come back!
+> Volverán las tupidas madreselvas / De tu jardín las tapias á escalar, || The dense honeysuckle will come back / to climb the walls of your garden,
+> Y otra vez á la tarde, aún más hermosas, / Sus flores se abrirán; || and once again in the evening, lovelier still, / its flowers will open;
+> Pero aquellas cuajadas de rocío, / Cuyas gotas mirábamos temblar || but those thick with dew, / whose drops we used to watch tremble
+> Y caer, como lágrimas del día... / Ésas... ¡no volverán! || and fall, like tears of the day... / those... will not come back!
+> Volverán del amor en tus oídos / Las palabras ardientes á sonar; || The burning words of love / will sound again in your ears;
+> Tu corazón de su profundo sueño / Tal vez despertará; || your heart from its deep sleep / will perhaps awaken;
+> Pero mudo y absorto y de rodillas, / Como se adora á Dios ante su altar, || but silent and spellbound and on bended knee, / as God is adored before His altar,
+> Como yo te he querido... desengáñate, / ¡Así no te querrán! || as I have loved you... make no mistake, / they will not love you like that!
+q: En la rima XXI, ¿qué es la poesía? | La mujer que pregunta | Un libro azul / El poeta mismo / Un recuerdo
+q: Según la rima IV, ¿puede acabarse la poesía? | No, mientras quede misterio, amor o belleza en el mundo | Sí, cuando ya no haya poetas / Sí, cuando avance la ciencia / No, porque los libros se conservan
+q: ¿Por qué se separaron los dos de la rima XXX? | Por orgullo: él calló y ella no lloró | Porque ella amaba a otro / Porque él se fue de viaje / Porque nunca se quisieron
+q: ¿Qué golondrinas no volverán? | Las que aprendieron los nombres de los dos | Las que hacen nidos / Las más oscuras / Las que cantan
+q: ¿Qué quiere decir el final de la rima LIII? | Que nadie la querrá como él | Que él volverá en primavera / Que ella no sabe rezar / Que él ya la olvidó
+talk: A friend claims that nobody needs poetry anymore. Say which of the five poems you like best and why, explain in your own words what will never come back in it, and defend poetry with mientras.
+ok: ai, XXI, IV, XXX, XXXVIII, LIII, Gustavo, Adolfo, Bécquer, dó, do, rey, ésas

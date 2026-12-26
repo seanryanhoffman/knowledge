@@ -1,0 +1,56 @@
+name: The subjunctive: feelings, doubt and opinions
+goal: React to news, doubt things and say what matters
+words: dudar, duda, lástima, sorprender, alegrar, probable, evidente, obvio, especie, billete, contaminación, proteger, salvaje, temer, molestar, increíble, raro, justo, peligro, desastre, pez, campesino, vergüenza, pena, extinción, criatura, ambiente
+- Feelings about something | When you react to what someone else does or to how things are, that thing goes in the subjunctive: *Me alegra que estés aquí* (I'm glad you're here). It is a fact, but you are not informing anyone of it, you are reacting. The same goes for *me sorprende que*, *me molesta que*, *me preocupa que*, *me da miedo que* and *es una lástima que*.
+- *Siento que* has two meanings | With the subjunctive it is "I'm sorry that": *Siento que no puedas venir* (I'm sorry you can't come). With the ordinary present it is "I feel that", an opinion: *Siento que no me escuchas* (I feel that you aren't listening to me).
+- Judging: *es importante que* | *Es* + adjective + *que* takes the subjunctive when it judges: *Es importante que duermas* (It's important that you sleep), *Es normal que tengas miedo*. When it simply says "this is true", the verb stays ordinary: *Es verdad que duermes poco*.
+t: judging: subjunctive | stating: indicative
+t: es importante que | es verdad que
+t: es necesario que | es seguro que
+t: es mejor que | es obvio que
+t: es raro que | es evidente que
+t: es posible que, es probable que | está claro que
+- Belief and doubt | In Spanish *creer* and *pensar* state what you hold to be true, so they take the indicative: *Creo que tiene razón* (I think she's right). Deny or doubt it and the subjunctive appears: *No creo que tenga razón*, *Dudo que tenga razón*. The switch also turns around: *No dudo que tiene razón*.
+- Maybe | *Quizás* and *tal vez* go with either form. The subjunctive sounds less certain: *Tal vez venga* (Maybe she'll come). *A lo mejor* also means "maybe" but always takes the indicative: *A lo mejor viene*.
+- *Haya* | The subjunctive of *hay* is *haya*, and like *hay* it stays the same for one or many: *No creo que haya boletos* (I don't think there are any tickets).
+- No new person, no *que* | If nobody new comes in, use the infinitive: *Me alegra verte* (I'm glad to see you), *Es importante dormir* (It's important to sleep), *Me da miedo volar* (I'm afraid of flying).
+d: Me alegra que ___ aquí. (estar, tú) | estés | a feeling
+d: Es importante que los niños ___ bien. (dormir) | duerman | a judgment
+d: Creo que Luis ___ razón. (tener) | tiene | creo que: indicative
+d: No creo que Luis ___ razón. (tener) | tenga | denied: subjunctive
+d: Es verdad que el agua ___ fría. (estar) | está | stating a fact
+d: Dudo que ___ tiempo. (haber) | haya | from hay
+d: Me sorprende que ustedes no ___ a Rosa. (conocer) | conozcan | from conozco
+d: A lo mejor Ana ___ enferma. (estar) | está | a lo mejor takes the indicative
+d: Es mejor ___ ahora. (salir) | salir | no new person: infinitive
+d: Es una lástima que tú no ___ venir. (poder) | puedas | -
+d: Es obvio que ellos ___ la verdad. (saber) | saben | obvious things are facts
+d: I'm glad to see you. (alegrar, tú) | Me alegra verte / Me alegro de verte | no que
+d: I don't think it's true. (creer, ser verdad) | No creo que sea verdad / Yo no creo que sea verdad | -
+d: It's possible that Marta will come tomorrow. | Es posible que Marta venga mañana / Es posible que venga Marta mañana / Es posible que mañana venga Marta | also for the future
+d: I'm afraid that the dog bites. (dar miedo, morder) | Me da miedo que el perro muerda / Me da miedo que muerda el perro | -
+d: It's strange that there aren't any people. (raro, gente) | Es raro que no haya gente | haya, never hayan
+d: I think that you are right. (tú, creer) | Creo que tienes razón / Yo creo que tienes razón / Creo que tú tienes razón | positive creer: indicative
+f: present subjunctive : hacer, venir, dormir, conocer, haber, decir, pedir
+read: El animal que no crece
+> Irene visita Xochimilco, al sur de la Ciudad de México. Va en un bote con un guía por los canales. || Irene is visiting Xochimilco, in the south of Mexico City. She is in a boat with a guide, going along the canals.
+> Guía: Aquí vive el ajolote. No creo que veamos uno hoy, porque quedan muy pocos. || Guide: The axolotl lives here. I don't think we'll see one today, because very few are left.
+> Irene: ¿Un ajolote? ¿Qué es? ¿Un pez? || Irene: An axolotl? What is it? A fish?
+> Guía: Es raro que la gente no lo conozca. Tiene cola y cuatro patas, y vive toda su vida en el agua, como un eterno niño. || Guide: It's strange that people don't know it. It has a tail and four legs, and it lives its whole life in the water, like an eternal child.
+> Guía: Y si pierde una pata, le sale otra nueva. || Guide: And if it loses a leg, it grows a new one.
+> Irene: Dudo que eso sea verdad. || Irene: I doubt that's true.
+> Guía: Es verdad. Científicos de todo el mundo lo estudian. Es increíble que pueda hacerlo tantas veces. || Guide: It's true. Scientists all over the world study it. It's incredible that it can do it so many times.
+> Irene: Entonces, ¿por qué quedan tan pocos? || Irene: So why are there so few left?
+> Guía: Por la contaminación del agua, y porque alguien trajo aquí peces de otros países que se comen sus huevos. || Guide: Because of the water pollution, and because someone brought fish here from other countries that eat its eggs.
+> Guía: Me preocupa que mis nietos solo lo vean en los libros. || Guide: It worries me that my grandchildren may only see it in books.
+> Irene: Es una lástima que nadie haga nada. || Irene: It's a pity that nobody is doing anything.
+> Guía: Bueno, no es cierto que nadie haga nada. Algunos campesinos limpian los canales para protegerlo. || Guide: Well, it isn't true that nobody is doing anything. Some farmers clean the canals to protect it.
+> Al final Irene paga el paseo. “Es una pena que nos vayamos sin ver un ajolote”, dice. || At the end Irene pays for the ride. "It's a shame that we're leaving without seeing an axolotl," she says.
+> El guía sonríe y le muestra el billete de cincuenta pesos que ella le acaba de dar. || The guide smiles and shows her the fifty-peso bill she has just given him.
+> “Tal vez no lo sepa, señora, pero usted llevaba uno en la cartera.” || "Maybe you don't know it, ma'am, but you had one in your wallet."
+q: ¿Por qué no cree el guía que vean un ajolote? | Porque quedan muy pocos | Porque es de noche / Porque hace frío / Porque viven en el mar
+q: ¿Qué duda Irene? | Que le salga una pata nueva | Que viva en el agua / Que el guía sea mexicano / Que haya peces en los canales
+q: ¿Qué le preocupa al guía? | Que sus nietos solo lo vean en los libros | Que Irene no pague / Que los campesinos se vayan / Que el bote sea viejo
+q: ¿Quiénes ayudan al ajolote? | Algunos campesinos que limpian los canales | Los peces de otros países / Los turistas del bote / Los nietos del guía
+q: ¿Dónde había un ajolote? | En el billete de Irene | Debajo del bote / En la mano del guía / En un libro
+talk: A friend tells you three surprising pieces of news about their life. React to each one, say what you doubt, what makes you happy and what worries you, and tell them what is important for them to do now.

@@ -1,0 +1,54 @@
+name: Who you are
+goal: Say who you are, where you are from and what people and things are like
+words: ser, él, ella, nosotros, ellos, ustedes, quién, estudiante, profesor, maestro, médico, enfermero, abogado, ingeniero, artista, cocinero, vecino, muchacho, hombre, mujer, niño, niña, persona, gente, alto, bajo, joven, viejo, nuevo, grande, pequeño, bonito, feo, simpático, amable, inteligente, fácil, difícil, interesante, importante, rojo, azul, verde, amarillo, blanco, negro, gris, mexicano, colombiano, estadounidense, país, color, diferente, feliz, rico, pobre
+- To be: ser | *Ser* is the verb for what someone or something is. It is irregular, like "to be" in English, so learn it by heart. The form already tells you who it is, so the pronoun is often left out: *Soy Ana* (I'm Ana).
+t: person | ser | meaning
+t: yo | soy | I am
+t: tú | eres | you are (one friend)
+t: él, ella, usted | es | he, she is; you are (formal)
+t: nosotros, nosotras | somos | we are
+t: ustedes, ellos, ellas | son | you all are; they are
+- "You" for several people | *Ustedes* is "you" for any group in Latin America, friends or strangers. In Spain a group of friends is *vosotros* instead, with its own verb forms. You will meet them in unit 39; until then *ustedes* is understood everywhere.
+- What you do | With a job Spanish has no word for "a": *Soy médico* (I'm a doctor), *Ana es estudiante* (Ana is a student). The word *un* or *una* comes back only when you describe the person: *Es una profesora muy buena* (She's a very good teacher).
+- Where you are from | Use *ser de*: *Soy de Chicago*. The question is *¿De dónde eres?*, word by word "From where are you?" In English the "from" can wait until the end; in Spanish it has to come first.
+- Adjectives match their noun | A describing word takes the gender and number of its noun. Adjectives in *-o* have four forms. Those in *-e* or a consonant usually have two, one for singular and one for plural: *un libro verde*, *dos libros verdes*. Watch *la gente* (people): it is feminine singular, so *La gente es simpática* (The people are friendly).
+t: noun | alto | grande | azul
+t: one, masculine | alto | grande | azul
+t: one, feminine | alta | grande | azul
+t: several, masculine | altos | grandes | azules
+t: several, feminine | altas | grandes | azules
+- The adjective comes after | English says "a red house", Spanish *una casa roja*. The noun comes first, then the description. A few common words do go in front, such as *mucho* and *otro*: *otra casa* (another house), never *una otra casa*.
+- Nationalities | They are written with a small letter: *mexicano*, *colombiana*. Those that end in a consonant still add *-a* for a woman, and the accent can go: *español*, *española*; *inglés*, *inglesa*. *Estadounidense* (from the United States) is the same for men and women. You can also say *americano*, but to many Latin Americans that means the whole continent.
+- Questions and no | A yes-or-no question has the same words as the statement. Only your voice and the marks change: *¿Eres de México?* For "not", put *no* before the verb: *No soy de aquí* (I'm not from here).
+d: Yo ___ estudiante. (ser) | soy | -
+d: Tú ___ muy amable. (ser) | eres | -
+d: Nosotros ___ de Colombia. (ser) | somos | -
+d: ¿Ustedes ___ amigos? (ser) | son | ustedes goes with the they form
+d: La casa es muy ___. (bonito) | bonita | casa is feminine
+d: Los zapatos son ___. (negro) | negros | masculine plural
+d: Las sillas son ___. (azul) | azules | after a consonant: -es
+d: Emma es ___. (inglés) | inglesa | a woman: add -a, and the accent goes
+d: ¿De ___ es usted? (where) | dónde | -
+d: El problema es ___. (pequeño) | pequeño | problema is masculine
+d: I am a doctor. (a man) | Soy médico / Yo soy médico / Soy doctor / Yo soy doctor | no un with a job
+d: Where are you from? (to a friend) | ¿De dónde eres? / ¿De dónde eres tú? / ¿Tú de dónde eres? | de comes first
+d: We are from the United States. | Somos de Estados Unidos / Somos de los Estados Unidos / Nosotros somos de Estados Unidos / Nosotros somos de los Estados Unidos / Nosotras somos de Estados Unidos / Nosotras somos de los Estados Unidos | -
+d: a red car (el carro) | un carro rojo | the adjective comes after
+d: She is not Mexican. | No es mexicana / Ella no es mexicana | small letter, feminine
+d: The windows are big. | Las ventanas son grandes | -
+d: Ana and Luis are tall. | Ana y Luis son altos | a mixed group is masculine
+ok: Pierre
+read: El primer día
+> Es el primer día de clase en Puebla. Los estudiantes son de países diferentes. || It is the first day of class in Puebla. The students are from different countries.
+> Emma es inglesa. Es alta y muy simpática. || Emma is English. She is tall and very friendly.
+> Pierre es de Francia. Es cocinero. || Pierre is from France. He is a cook.
+> Un hombre viejo llega con un libro grande y rojo. || An old man arrives with a big red book.
+> Emma: Buenos días. ¿Usted es el profesor? || Emma: Good morning. Are you the teacher?
+> Hombre: No, señorita. Yo también soy estudiante. || Man: No, miss. I'm a student too.
+> Pierre: ¿Y quién es el profesor? || Pierre: And who is the teacher?
+> Muchacha: Soy yo. Me llamo Lucía y soy la profesora. ¡Bienvenidos! || Young woman: I am. My name is Lucía and I'm the teacher. Welcome!
+q: Where is Emma from? | England | France / Mexico / The United States
+q: What does Pierre do? | He is a cook | He is a teacher / He is a doctor / He is an engineer
+q: Who does Emma think the old man is? | The teacher | A cook / Lucía's father / A neighbor
+q: What is surprising about the teacher? | She is very young | She is from England / She is late / She speaks no Spanish
+talk: On your first day of Spanish class you meet two classmates. Say who you are, where you are from and what you do, ask them the same, and describe the teacher.

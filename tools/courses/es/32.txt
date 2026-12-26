@@ -1,0 +1,59 @@
+name: If
+goal: Say what happens if, and what would happen if things were different
+words: lotería, premio, sequía, deuda, cámara, azar, acaso, afortunado, participación, condición, aldea, suponer, repartir, celebración, aprovechar, millón, griego, euro, ganador, filmar, asociación, alegría
+ok: Sodeto
+- Two kinds of if | An "if" can be open or imagined. Open: *Si tengo tiempo, voy* (If I have time, I'll go), and maybe I will. Imagined: *Si tuviera tiempo, iría* (If I had time, I would go), but I don't. English makes the same split with "have" and "had".
+t: kind | after si | the other half
+t: open | present: Si llueve, | present: no salimos.
+t: open | present: Si llueve, | future: no saldremos.
+t: open | present: Si llueve, | command: no salgas.
+t: imagined | past subjunctive: Si lloviera, | conditional: no saldríamos.
+- Open: never the future after *si* | Use the plain present after *si*, as in English: *Si viene, se lo diré* (If she comes, I'll tell her). Two mistakes to avoid: *si vendrá* and *si venga*. The present subjunctive never follows this *si*.
+- Imagined: *si* + *-ra*, then *-ría* | *Si yo fuera rico, viajaría por el mundo* (If I were rich, I would travel the world). Keep the two halves apart: the *-ría* form never stands right after *si*. "If I would have time" is as wrong in Spanish as in English.
+- Either order | You can start with either half. Write a comma only when the *si* half comes first: *Iría si tuviera tiempo*.
+- If in the past: every time | For habits *si* works like "whenever", with the imperfect in both halves: *Si llovía, nos quedábamos en casa* (If it rained, we stayed home).
+- *Si* meaning whether | *No sé si está en casa* (I don't know if she's home). This *si* only introduces a question, so any tense may follow, even the future: *No sé si vendrá*. And remember: *sí* with an accent means "yes".
+- Unless, provided that, in case | These all take the subjunctive: *a menos que* (unless), *con tal de que* (provided that), *en caso de que* (in case). *Voy, a menos que llueva* (I'm going unless it rains). The everyday "just in case" is *por si* or *por si acaso*, with the ordinary present: *Lleva un paraguas por si llueve* (Take an umbrella in case it rains).
+- What if | *¿Y si...?* makes a suggestion: *¿Y si vamos al cine?* (What if we go to the movies?). For advice, say *Si yo fuera tú* or *Yo en tu lugar* (in your place) with the conditional.
+d: Si ___ mañana, no salimos. (llover) | llueve | open: present
+d: Si tienes hambre, ___ algo. (comer, tú, command) | come | -
+d: Si yo ___ más tiempo, aprendería francés. (tener) | tuviera / tuviese | imagined
+d: Si fuéramos ricos, ___ por todo el mundo. (viajar) | viajaríamos | the other half: -ría
+d: ¿Qué ___ tú si vieras un fantasma? (hacer) | harías | -
+d: Si yo ___ tú, no lo compraría. (ser) | fuera / fuese | if I were you
+d: De niños, si ___, siempre nos quedábamos en casa. (llover) | llovía | a habit
+d: Lleva un suéter por si ___ frío. (hacer) | hace | por si + present
+d: No voy a ir a menos que tú ___ conmigo. (venir) | vengas | always subjunctive
+d: Te presto el carro con tal de que lo ___ antes de las seis. (devolver, tú) | devuelvas | -
+d: No sé ___ Ana está en casa. (whether) | si | no accent
+d: If I can, I will help you. (tú, one-word future) | Si puedo, te ayudaré / Te ayudaré si puedo | present after si
+d: If I had money, I would buy a house. | Si tuviera dinero, compraría una casa / Si yo tuviera dinero, compraría una casa / Compraría una casa si tuviera dinero / Si tuviese dinero, compraría una casa / Si tuviera dinero, me compraría una casa | -
+d: If it didn't rain so much, I would live here. (tanto) | Si no lloviera tanto, viviría aquí / Viviría aquí si no lloviera tanto / Si no lloviese tanto, viviría aquí / Si no lloviera tanto, yo viviría aquí | -
+d: What would you do if you won the lottery? (tú, ganar) | ¿Qué harías si ganaras la lotería? / ¿Qué harías si ganases la lotería? / ¿Qué harías tú si ganaras la lotería? / ¿Qué harías si te ganaras la lotería? / Si ganaras la lotería, ¿qué harías? | -
+d: What if we eat at home? | ¿Y si comemos en casa? / ¿Y si comemos en la casa? | a suggestion
+d: If she calls, tell her that I'm not here. (tú, estar) | Si llama, dile que no estoy / Si ella llama, dile que no estoy / Si llama, dile que no estoy aquí / Si ella llama, dile que no estoy aquí / Dile que no estoy si llama | present, then a command
+f: imperfect subjunctive : tener, ser, ir, poder, querer, venir
+f: conditional : hacer, decir, comprar, tener
+read: Si no te toca a ti
+> Si visitas España en diciembre, verás largas colas delante de unas tiendas pequeñas. || If you visit Spain in December, you will see long lines in front of some little shops.
+> La gente compra lotería de Navidad. El sorteo es el 22 de diciembre, y el premio más grande se llama el Gordo. || People are buying Christmas lottery tickets. The draw is on December 22, and the biggest prize is called el Gordo, the Fat One.
+> Un número se reparte entre muchos: familias, bares, oficinas, pueblos enteros. || One number is shared among many: families, bars, offices, entire villages.
+> Casi todos compran por miedo. ¿Y si les toca a los demás y a mí no? || Almost everyone buys out of fear. What if the others win and I don't?
+> En 2011 ese miedo tuvo nombre: Sodeto, una aldea de Aragón con unos doscientos cincuenta vecinos. || In 2011 that fear got a name: Sodeto, a village in Aragon with some two hundred and fifty inhabitants.
+> Eran campesinos y no pasaban un buen momento. Había sequía y muchos tenían deudas. || They were farmers, and they were not having an easy time. There was a drought and many had debts.
+> Como cada año, la asociación de mujeres del pueblo vendió participaciones de puerta en puerta. || As every year, the village women's association sold shares from door to door.
+> La mañana del 22, los vecinos oyeron el número en la radio y pensaron: si esto es verdad, nos ha tocado a todos. || On the morning of the 22nd, the villagers heard the number on the radio and thought: if this is true, we have all won.
+> Era verdad. Cada participación, que había costado unos pocos euros, valía ahora por lo menos cien mil. || It was true. Each share, which had cost a few euros, was now worth at least a hundred thousand.
+> La gente salió a la calle a gritar y a abrazarse. Todas las casas tenían premio. Todas, menos una. || People went out into the street to shout and to hug each other. Every house had a prize. Every one, except one.
+> Un tractor nuevo, una deuda menos, un techo arreglado: cada familia tenía ya un plan. || A new tractor, one debt less, a repaired roof: every family already had a plan.
+> En las afueras vivía un director de cine griego. Las vendedoras se habían olvidado de llamar a su puerta. || On the outskirts lived a Greek film director. The women selling the shares had forgotten to knock on his door.
+> Si tú fueras ese hombre, ¿qué harías? ¿Te encerrarías en casa? ¿Dejarías de hablar con los vecinos? || If you were that man, what would you do? Would you shut yourself up at home? Would you stop talking to your neighbors?
+> Él tomó su cámara, salió a la calle y filmó la alegría de los demás. || He took his camera, went out into the street and filmed the joy of the others.
+> Así que, si estás en España en diciembre y alguien te ofrece un número, piensa en Sodeto y cómpralo, por si acaso. || So if you are in Spain in December and someone offers you a number, think of Sodeto and buy it, just in case.
+> Si no toca, pierdes unos euros. Pero ¿y si toca y tú eres el único que no lo tiene? || If it doesn't win, you lose a few euros. But what if it does win, and you are the only one who doesn't have it?
+q: ¿Por qué compra lotería mucha gente, según el texto? | Por miedo a ser los únicos sin premio | Porque necesita pagar deudas / Porque es obligatorio en Navidad / Porque los números son baratos en verano
+q: ¿Cómo estaba Sodeto antes del sorteo? | Había sequía y deudas | Tenía muchos turistas / Era un pueblo muy rico / Casi no quedaban vecinos
+q: ¿Quién vendía las participaciones? | La asociación de mujeres | El director de cine / Un bar de Madrid / La radio
+q: ¿Por qué no ganó el director de cine? | Porque nadie llamó a su puerta | Porque perdió su número / Porque no creía en la suerte / Porque estaba en Grecia
+q: ¿Qué hizo él ese día? | Filmó la fiesta | Se fue del pueblo / Pidió dinero a los vecinos / Se quedó en casa
+talk: A colleague wants you to join the office lottery group. Say what you would do if you won, what would change and what wouldn't, on what condition you will join, and what will happen if everyone wins except you.

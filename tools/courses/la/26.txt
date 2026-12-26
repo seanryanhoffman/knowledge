@@ -1,0 +1,58 @@
+name: Purpose, result, command
+goal: Say what something is for, what it leads to, and what someone was told to do
+words: colo, iugum, pax, campus, uxor, fateor, conuenio, oro, pauper, creo, mensis, sex, saluto, depono, decimus, obsideo, dictator, induo, deligo, circumdo, silentium, postridie
+- The imperfect subjunctive | Take the present infinitive and add the endings: *laudāre-m*, *mittere-m*. It works for every verb, even the odd ones: *esse* gives *essem*, *posse* gives *possem*, *īre* gives *īrem*. The vowel before the ending is long wherever Latin allows it: *laudārēs*, but *laudāret*. The passive adds *-r, -ris, -tur*: *laudārētur*.
+t: person | laudō | mittō | sum | laudō, passive
+t: I | laudārem | mitterem | essem | laudārer
+t: you, one | laudārēs | mitterēs | essēs | laudārēris
+t: he, she, it | laudāret | mitteret | esset | laudārētur
+t: we | laudārēmus | mitterēmus | essēmus | laudārēmur
+t: you, several | laudārētis | mitterētis | essētis | laudārēminī
+t: they | laudārent | mitterent | essent | laudārentur
+- Which of the two | The main verb decides. If it is present or future, the clause has the present subjunctive; if it is past, the imperfect subjunctive. *Veniō ut tē videam* (I'm coming to see you), *Vēnī ut tē vidērem* (I came to see you).
+- Purpose: *ut* and *nē* | English says "to" or "in order to"; Latin prose says *ut* with the subjunctive, and *nē* for "so as not to": *Currit nē sērō veniat* (he runs so as not to be late). The mistake to avoid is the infinitive: "I came to see" is never *vēnī vidēre* in Cicero or Caesar.
+- Purpose with *quī* | When someone is sent or chosen to do a job, *quī* often replaces *ut*: *Lēgātōs mīsērunt quī pācem peterent* (they sent envoys to ask for peace). Word for word it is "who should ask for peace".
+- Asking and ordering | What you ask, advise or order also stands with *ut* or *nē*: *Rogō tē ut veniās* (I ask you to come), *Monuit nōs nē timērēmus* (he advised us not to be afraid). Watch the case of the person: *rogō*, *ōrō*, *moneō* and *hortor* take the accusative, but *imperō* and *persuādeō* take the dative: *Mīlitibus imperat ut maneant*. Two common verbs go another way: *iubeō* and *vetō* take the accusative and an infinitive: *Mīlitēs manēre iubet*.
+- Result: so ... that | A word for "so" in the main clause announces it: *tam*, *ita*, *sīc*, *tantus* (so great), *tālis* (such), *tot* (so many). Then *ut* with the subjunctive tells what came of it: *Tam fessus erat ut dormīret* (he was so tired that he was asleep).
+- Not | Here purpose and result part ways. A purpose that fails to happen is *nē*, a result that fails to happen is *ut ... nōn*.
+t: clause | that | that not | that nobody
+t: purpose, command | ut | nē | nē quis
+t: result | ut | ut nōn | ut nēmō
+d: Veniō ut tē ___. (videō) | videam | main verb present
+d: Vēnī ut tē ___. (videō) | vidērem | main verb past
+d: Magister discipulōs monet ut ___. (taceō) | taceant | -
+d: Dux mīlitibus imperāvit ut pontem ___. (rescindō) | rescinderent | main verb past
+d: Herī cucurrimus nē sērō ___. (veniō) | venīrēmus | -
+d: Tam fessus erat ut statim ___. (dormiō) | dormīret | result
+d: Tot hostēs aderant ut cīvēs ___. (fugiō) | fugerent | -
+d: Ōrō tē ___ discēdās. (not to) | nē | a request: nē
+d: Puer tam parvus erat ut arma portāre ___ posset. (not) | nōn | result: ut ... nōn
+d: Lēgātōs mīsērunt quī pācem ___. (petō) | peterent | purpose with quī
+d: Caesar mīlitēs pontem ___ iussit. (faciō) | facere | iubeō takes the infinitive
+d: He is coming to see the king. (veniō, ut) | Venit ut rēgem videat / Ut rēgem videat venit | -
+d: We were running in order not to be captured. (capiō) | Currēbāmus nē caperēmur | nē, passive
+d: She was so happy that she was singing. (laetus, cantō) | Tam laeta erat ut cantāret / Ita laeta erat ut cantāret | -
+d: I ask you to come. (to one; rogō) | Rogō tē ut veniās / Tē rogō ut veniās / Rogō ut veniās | -
+d: The king ordered the slaves to flee. (imperō) | Rēx servīs imperāvit ut fugerent / Rēx imperāvit servīs ut fugerent | imperō takes the dative
+d: He orders the soldier to stay. (iubeō, maneō) | Mīlitem manēre iubet / Iubet mīlitem manēre / Mīlitem iubet manēre | iubeō: accusative and infinitive
+f: imperfect subjunctive : laudo, mitto, audio, possum
+f: passive imperfect subjunctive : laudo, capio
+read: Cincinnātus
+> Hostēs exercitum Rōmānum in montibus obsidēbant. Tantum erat perīculum ut senātus dictātōrem creāret. || Enemies were besieging a Roman army in the mountains. The danger was so great that the senate appointed a dictator.
+> Omnēs Cincinnātum dēlēgērunt. Is tam pauper erat ut agrum parvum ipse coleret. || They all chose Cincinnatus. He was so poor that he worked his small field himself.
+> Senātus lēgātōs mīsit quī eum vocārent. || The senate sent envoys to call him.
+> Illī senem arantem invēnērunt. "Rogāmus" inquiunt "ut togam induās et verba senātūs audiās." || They found the old man plowing. "We ask you", they said, "to put on your toga and hear the words of the senate."
+> Cincinnātus mīrātus uxōrī imperāvit ut togam ē casā celeriter ferret. || Cincinnatus, surprised, told his wife to bring the toga quickly from the cottage.
+> Tum lēgātī eum dictātōrem salūtāvērunt et ōrāvērunt ut exercitum servāret. || Then the envoys greeted him as dictator and begged him to save the army.
+> Postrīdiē iuvenibus imperāvit ut cum armīs et cibō quīnque diērum in Campum Mārtium convenīrent. || The next day he ordered the young men to gather on the Field of Mars with weapons and food for five days.
+> Noctū profectus est nē hostēs eum vidērent. || He set out at night so that the enemy would not see him.
+> Tantum silentium erat ut custōdēs hostium nihil audīrent. || The silence was so great that the enemy's guards heard nothing.
+> Hostēs tam celeriter circumdedit ut illī prīmā lūce pācem peterent. || He surrounded the enemy so quickly that they asked for peace at dawn.
+> Dictātor eīs vītam dedit, sed eōs sub iugum mīsit ut sē victōs esse fatērentur. || The dictator gave them their lives, but he sent them under the yoke, so that they would admit they were beaten.
+> Sex mēnsēs imperāre eī licēbat; sextō decimō tamen diē imperium dēposuit ut ad agrum redīret. || He was allowed to command for six months; yet on the sixteenth day he laid down his power to go back to his field.
+q: Cūr senātus dictātōrem creāvit? | Quod exercitus obsidēbātur | Quod rēx mortuus erat / Quod cibus dēerat / Quod cōnsulēs fūgerant
+q: Quid Cincinnātus faciēbat cum lēgātī vēnērunt? | Agrum arābat | Dormiēbat / Cēnābat / Epistulam scrībēbat
+q: Quid uxor ferre iussa est? | Togam | Gladium / Vīnum / Equum
+q: Cūr noctū profectus est? | Nē hostēs eum vidērent | Nē uxor timēret / Ut domum redīret / Ut lūnam vidēret
+q: Quid Cincinnātus sextō decimō diē fēcit? | Imperium dēposuit | Rēx factus est / Togam vēndidit / Bellum incēpit
+talk: You run a Roman household on the day of a great dinner. Tell the tutor, your steward, what you ask and order everyone to do, why you want it, and how things went last time: so badly that what happened?

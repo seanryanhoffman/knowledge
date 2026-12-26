@@ -1,0 +1,54 @@
+name: Comparing
+goal: Say what is bigger, better, the best, or just as good
+words: planeta, altura, plano, científico, satélite, distancia, dinosaurio, ancho, profundo, ligero, igual, diferencia, desaparecer, superior, inferior, comparar, comparación, duro, delgado, grueso, grado, cumbre
+ok: Uyuni
+- More than, less than | Put *más* (more) or *menos* (less) before the word and *que* (than) after it: *Lima es más grande que Cusco* (Lima is bigger than Cusco). There is no ending like "-er". After *que* a person stays *yo* or *tú*, never *mí* or *ti*: *Corre más que yo* (She runs more than me). It works the same with nouns and verbs: *más tiempo que tú*, *trabajo menos que ella*.
+- Better, worse, older, younger | Four common words have their own form, so never put *más* before them. *Mayor* and *menor* are for the age of people, above all in a family: *mi hermana mayor* (my older sister). The plural adds *-es*: *mejores*, *peores*, *mayores*, *menores*.
+t: word | compared | meaning
+t: bueno, bien | mejor | better
+t: malo, mal | peor | worse
+t: grande (age) | mayor | older
+t: pequeño (age) | menor | younger
+- The most | Add the article: *el más alto*, *la más alta*. The noun goes in the middle: *la ciudad más grande* (the biggest city). The words for "the best" and "the worst" usually go before it: *el mejor café*, *la peor idea*. For "in" after such a phrase, Spanish says *de*: *el lago más grande del país* (the largest lake in the country).
+- As as | *Tan* goes with adjectives and adverbs, *tanto* with nouns and verbs, and both are followed by *como*. Before a noun *tanto* agrees with it: *tanto dinero*, *tanta sal*, *tantos amigos*, *tantas fotos*.
+t: pattern | example | meaning
+t: tan + adjective + como | Es tan alto como yo. | He is as tall as I am.
+t: tanto, -a, -os, -as + noun + como | Tengo tantos libros como tú. | I have as many books as you.
+t: verb + tanto como | Duermo tanto como un gato. | I sleep as much as a cat.
+- *Más de* with numbers | Before a number or an amount, "than" is *de*: *más de cien personas* (more than a hundred people), *menos de una hora* (less than an hour). Everywhere else in this unit it is *que*.
+- *Muy* or *mucho* | *Muy* means "very" and stands before adjectives and adverbs: *muy frío*, *muy bien*. *Mucho* means "much, many, a lot". It agrees before a noun (*mucha gente*, *muchos años*) and never changes after a verb (*Viajan mucho*). Because hunger, cold and luck are nouns in Spanish, "very hungry" is *mucha hambre*. Comparisons take *mucho* too: *mucho mejor* (much better), *mucho más grande* (much bigger). Never say *muy mucho*: that is *muchísimo*.
+- Extremely, with *-ísimo* | Drop the last vowel and add *-ísimo*: *grande*, *grandísimo*; *fácil*, *facilísimo*. It agrees like any adjective: *una casa carísima*. Some spellings shift to keep the sound: *rico*, *riquísimo*; *largo*, *larguísimo*.
+d: Mi hermana es más alta ___ yo. (than) | que | -
+d: Hay más ___ cien personas en la plaza. (than) | de | before a number: de
+d: Este café es ___ que el otro. (bueno: better) | mejor | never más bueno here
+d: Carlos tiene cuarenta años y Luis treinta. Luis es ___ que Carlos. (younger, one word) | menor | -
+d: La sopa está ___ rica. (very) | muy | before an adjective
+d: Hoy hace ___ calor. (a lot of) | mucho | calor is a noun, el calor
+d: Tengo ___ hambre. (a lot of) | mucha | hambre is feminine
+d: La película es ___ interesante como el libro. (as) | tan | with an adjective
+d: No tengo ___ libros como tú. (as many) | tantos | agrees with libros
+d: Mi gato duerme ___ como yo. (as much) | tanto | after a verb it never changes
+d: Es el edificio más alto ___ la ciudad. (in) | de | after "the most": de
+d: My brother is taller than me. | Mi hermano es más alto que yo | que yo, never que mí
+d: This is the worst restaurant in the city. | Este es el peor restaurante de la ciudad | -
+d: Ana works less than we do. | Ana trabaja menos que nosotros / Ana trabaja menos que nosotras | -
+d: I have more than twenty cousins. (primos) | Tengo más de veinte primos / Yo tengo más de veinte primos | a number, so de
+d: This house is much bigger. | Esta casa es mucho más grande | mucho before más
+d: The coffee is extremely expensive. (one word with -ísimo, ser) | El café es carísimo | caro, carísimo
+read: El espejo más grande del mundo
+> Bolivia tiene uno de los lugares más extraños del planeta: el salar de Uyuni. || Bolivia has one of the strangest places on the planet: the Uyuni salt flat.
+> Es un desierto de sal, el más grande del mundo. Tiene más de diez mil kilómetros cuadrados y es tan blanco como la nieve. || It is a desert of salt, the largest in the world. It has more than ten thousand square kilometers and is as white as snow.
+> Está a más de tres mil seiscientos metros de altura, y de noche hace muchísimo frío. || It is more than three thousand six hundred meters high, and at night it is extremely cold.
+> Hace miles de años había aquí un lago enorme. El agua desapareció, pero la sal se quedó. || Thousands of years ago there was an enormous lake here. The water disappeared, but the salt stayed.
+> Es un lugar tan plano que los científicos lo usan para ajustar sus satélites. || It is such a flat place that scientists use it to adjust their satellites.
+> Cuando llueve, el agua cubre la sal y todo parece un espejo. Nadie sabe dónde termina la tierra y dónde empieza el cielo. || When it rains, the water covers the salt and everything looks like a mirror. Nobody knows where the earth ends and where the sky begins.
+> El año pasado fui con mi hermana mayor. Allí es difícil ver las distancias, así que jugamos con las fotos. || Last year I went with my older sister. It is hard to see distances there, so we played with the photos.
+> En la mejor, un dinosaurio de juguete parece mucho más grande que mi hermana. Ella corre y él tiene la boca abierta. || In the best one, a toy dinosaur looks much bigger than my sister. She is running and it has its mouth open.
+> Le mostré la foto a mi sobrino, que tiene cuatro años. La miró muy serio. || I showed the photo to my nephew, who is four. He looked at it very seriously.
+> Luego me preguntó: “¿Y a ti por qué no te comió?” || Then he asked me: "And why didn't it eat you?"
+q: What is Uyuni? | The largest salt flat in the world | The highest mountain in Bolivia / The deepest lake in the world / The coldest city in the Andes
+q: What was there thousands of years ago? | A huge lake | A forest / A city / A volcano
+q: Why do scientists use it? | It is very flat | It is very cold / It is very white at night / It is close to the sea
+q: What happens when it rains? | The place looks like a mirror | The salt disappears / Nobody can visit / The lake comes back for years
+q: What did the nephew think? | That the dinosaur was real | That the photo was ugly / That the salt was snow / That his aunt was lost
+talk: You and a friend are planning a trip and can only choose one of two places you both know. Compare them (size, price, weather, food) and decide which one is better and why.

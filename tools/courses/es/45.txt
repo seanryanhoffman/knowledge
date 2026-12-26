@@ -1,0 +1,75 @@
+name: Building words
+goal: Guess and make thousands of words from the ones you know, with endings and beginnings
+words: inventar, diccionario, taller, madera, belleza, deshacer, raíz, apellido, traducción, sonido, nombrar, pegar, alargar, derivar, oficio, transformar
+- One root, a whole family | Learn words in families, not one by one. From *pan* come *panadero* (baker), *panadería* (bakery), *panecillo* (roll) and *empanada* (something put in bread). Once you know what the pieces do, a new word in a novel is seldom completely new.
+- Endings that make nouns | Each one also tells you the gender, which saves you half the work.
+t: ending | makes | examples
+t: -ción, -sión (f) | the action | traducción, decisión
+t: -miento (m) | the action or its result | movimiento, nacimiento
+t: -dad, -tad (f) | the quality | bondad, libertad
+t: -eza, -ura, -ez (f) | the quality | belleza, dulzura, vejez
+t: -dor, -dora | who or what does it | trabajador, lavadora
+t: -ero, -era | whose job it is, or the holder | zapatero, salero
+t: -ería (f) | the shop | zapatería, librería
+t: -ista | profession, follower | dentista, pianista
+- Endings that make adjectives | *-oso* is "full of": *ruidoso* (noisy), *lluvioso* (rainy). *-able* and *-ible* are "that can be": *lavable*. *-ado* and *-ido* come from participles: *cansado, dormido*. *-ón* describes a person who does something too much: *llorón* (crybaby), *comilón* (big eater), *preguntón* (one who asks and asks).
+- Small and dear | *-ito, -ita* makes a thing small, but far more often it adds warmth or softens: *un cafecito, un ratito, ahorita, abuelita*. Words that end in *-n*, *-r* or *-e* usually take *-cito*: *cancioncita, mujercita, cochecito*. Very short words take *-ecito*: *pan, panecito*. Spelling follows the sound: *poco, poquito*; *amigo, amiguito*; *lápiz, lapicito*. In some regions the favorite ending is *-ico* or *-illo*.
+- Big, ugly or splendid | *-ote* and *-ón* enlarge: *grandote, cajón*. *-azo* can be size or admiration (*un golazo*, a superb goal), or a blow with something: *un portazo* (a slammed door), *un codazo* (a jab with the elbow). *-ucho* and *-aco* look down on a thing: *una casucha*. Many of these have become words of their own, like *sillón* (armchair) and *bolsillo* (pocket), so check before you invent.
+- Beginnings | *Des-* undoes: *hacer, deshacer; aparecer, desaparecer*. *In-* denies, and becomes *im-* before *p* or *b* and *i-* before *l* or *r*: *útil, inútil; posible, imposible; legal, ilegal*. *Re-* repeats: *releer*. In Mexico and Argentina *re-* also means "very" in casual speech: *Está rebueno*.
+- Verbs out of adjectives | *En-* or *a-* at the front and *-ecer* or *-ar* at the end give "to make" or "to become" something: *rico, enriquecer; viejo, envejecer; largo, alargar; claro, aclarar*. The *-ecer* verbs all have *-zco* in the first person: *envejezco*.
+- *-mente*, and how to avoid it | *-mente* goes on the feminine form: *lenta, lentamente*. With two in a row only the last one keeps it: *lenta y claramente*. Good writers use few of them and prefer *con* + noun: *con cuidado* rather than *cuidadosamente*, *con frecuencia* rather than *frecuentemente*.
+d: El hombre que hace zapatos es un ___. (noun from zapato) | zapatero | -ero: his job
+d: La tienda donde se vende pan es una ___. (noun from pan) | panadería | -ería: the shop
+d: Un niño que llora mucho es un ___. (adjective from llorar) | llorón | -ón: too much
+d: Lo contrario de aparecer es ___. (des-) | desaparecer | -
+d: Lo contrario de posible es ___. (one word) | imposible | in- becomes im- before p
+d: Espérame un ___, ya voy. (rato, small) | ratito | -ito
+d: ¿Quieres un ___? (café, small and friendly) | cafecito | café takes -cito
+d: Los niños ___ muy rápido. (crecer, present) | crecen | -
+d: Me gusta la ___ de este lugar. (noun from bello) | belleza | -eza
+d: Habló lenta y ___. (adverb from claro) | claramente | only the last one takes -mente
+d: She slammed the door. (dar, noun from puerta) | Dio un portazo / Ella dio un portazo | -azo: a blow
+d: It's a noisy street. (adjective from ruido) | Es una calle ruidosa | -oso agrees
+d: Freedom is not free. (noun from libre; gratis) | La libertad no es gratis | -tad is feminine
+d: I'm getting old. (one verb from viejo, simple present) | Envejezco / Yo envejezco | -ecer: -zco
+d: He undid the knot. (deshacer, nudo) | Deshizo el nudo / Él deshizo el nudo | conjugated like hacer
+d: What a superb goal! (noun from gol) | ¡Qué golazo! / Qué golazo | -
+d: My grandmother drinks a little bit of wine. (poco, small; tomar) | Mi abuela toma un poquito de vino / Mi abuelita toma un poquito de vino | poco > poquito
+f: present : envejecer, crecer, deshacer, enriquecer
+f: participles : deshacer, inventar, crecer
+read: Las palabras de mi abuelo
+> Mi abuelo era carpintero, y cuando le faltaba una pieza, la hacía. || My grandfather was a carpenter, and when he was missing a part, he made it.
+> Con las palabras hacía lo mismo. || With words he did the same.
+> Había ido a la escuela tres años, los suficientes para aprender que las palabras se arman y se desarman como una silla. || He had gone to school for three years, enough to learn that words can be put together and taken apart like a chair.
+> A la cuchara grande de la sopa la llamaba «el sopero». El despertador era «el arruinasueños», y el domingo, «el descansadero». || He called the big soup spoon "the souper". The alarm clock was "the dream-wrecker", and Sunday, "the resting place".
+> Cuando un cajón no cerraba, no estaba roto: estaba «malcriado». || When a drawer wouldn't close, it wasn't broken: it was "badly brought up".
+> A mí me decía «preguntona», y tenía razón. || As for me, he called me "little question-asker", and he was right.
+> —Abuelo, ¿existe la palabra «lluviecita»? || "Grandpa, does the word "lluviecita" exist?"
+> —¿Está lloviendo poquito? || "Is it raining a tiny bit?"
+> —Sí. || "Yes."
+> —Entonces existe. || "Then it exists."
+> No lo hacía por gracioso. Decía que una cosa sin nombre estaba sola, y que él no soportaba ver cosas solas. || He didn't do it to be funny. He used to say that a thing without a name was lonely, and that he couldn't bear to see lonely things.
+> Los clientes acababan hablando como él. En el pueblo hubo señoras que pidieron, muy serias, «un descansapiés». || The customers ended up talking like him. In town there were ladies who asked, quite seriously, for "a foot-rester".
+> Mi hermano mayor, que estudiaba para abogado, se desesperaba. Le llevó un diccionario de regalo, uno grandote, de esos que pesan como un niño. || My older brother, who was studying to be a lawyer, was driven to despair. He brought him a dictionary as a present, a great big one, the kind that weigh as much as a child.
+> El abuelo le dio las gracias, lo abrió y leyó en silencio una página entera. || Grandpa thanked him, opened it and read a whole page in silence.
+> —Es muy bueno —dijo al fin—. Pero está incompleto. || "It's very good," he said at last. "But it's incomplete."
+> Desde aquel día usó el diccionario para prensar madera recién pegada. || From that day on he used the dictionary to press freshly glued wood.
+> Con los años el abuelo envejeció, y le empezaron a faltar las palabras de verdad. || Over the years Grandpa grew old, and the real words began to fail him.
+> Primero se le borraron los nombres de los vecinos; después, los de las herramientas. || First the names of the neighbors faded; then those of the tools.
+> Decía «el golpeador» por el martillo y «el muerdemadera» por el serrucho. || He would say "the hitter" for the hammer and "the wood-biter" for the saw.
+> Nosotros las aprendíamos. Había que hacerlo rápido, porque al día siguiente ya usaba otras. || We learned them. You had to be quick, because the next day he was already using others.
+> El médico habló de deterioro. En casa no se notó tanto, porque él siempre había hablado así. || The doctor spoke of deterioration. At home it was not so noticeable, because he had always talked like that.
+> La última tarde que fui a verlo al taller, ya no sabía cómo me llamaba. || The last afternoon I went to see him in the workshop, he no longer knew my name.
+> Me miró un rato largo, con dulzura, buscando la pieza que le faltaba. || He looked at me for a long while, sweetly, searching for the missing part.
+> —Tú eres... —empezó, y se detuvo—. Tú eres mi preguntona. || "You are..." he began, and stopped. "You are my little question-asker."
+> No lo corregí. Le contesté que sí, que esa era yo, y le pregunté cómo se llamaba lo que estaba haciendo. || I didn't correct him. I answered yes, that was me, and I asked him what the thing he was making was called.
+> Hoy trabajo haciendo diccionarios. Soy, como quien dice, palabrera. || Today I work making dictionaries. I am, you might say, a wordwright.
+> En la oficina tengo aquel libro grandote, todavía manchado de pegamento. || In my office I keep that great big book, still stained with glue.
+> En el margen de la primera página, con letra temblorosa, alguien añadió una palabra a mano: «Lluviecita: lluvia chiquita. Sí existe». || In the margin of the first page, in shaky handwriting, someone added a word by hand: "Lluviecita: a tiny rain. It does exist."
+q: ¿Qué hacía el abuelo cuando le faltaba una pieza? | La hacía él mismo | La compraba / La pedía prestada / Dejaba el trabajo
+q: ¿Qué le regaló el hermano? | Un diccionario | Un martillo / Una silla / Un despertador
+q: ¿Para qué usó el abuelo el regalo? | Para prensar madera | Para aprender a leer / Para sentarse / Para encender el fuego
+q: ¿Por qué no se notó tanto su enfermedad en casa? | Porque siempre había inventado palabras | Porque casi no hablaba / Porque vivía solo / Porque el médico no dijo nada
+q: ¿En qué trabaja hoy la narradora? | En hacer diccionarios | En un taller de madera / En una escuela / En una oficina de abogados
+talk: You find an object in your grandparents' house and nobody knows what it is called. Invent names for it with the tutor, describe it with diminutives and big endings, and say what each part is for.
+ok: descansapiés, sopero, arruinasueños, descansadero, malcriado, lluviecita, golpeador, muerdemadera, palabrera, preguntona, preguntón, rebueno, cancioncita, mujercita, cochecito, panecito, lapicito, amiguito, casucha

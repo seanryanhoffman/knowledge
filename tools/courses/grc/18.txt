@@ -1,0 +1,75 @@
+name: Three hundred against all
+goal: Say all, much, big, how many and how long
+words: πᾶς, πολύς, μέγας, ἀληθής, ἀσφαλής, σώφρων, ἡδύς, ταχύς, βραχύς, εἷς, δύο, τρεῖς, τέσσαρες, πέντε, ἕξ, ἑπτά, ὀκτώ, ἐννέα, δέκα, ἑκατόν, τριακόσιοι, χίλιοι, οὐδείς, μηδείς, τρίτος, ὅπλον, βέλος, οὐρανός, δείκνυμι, λακεδαιμόνιος, μεταξύ, ἄλλος, ἔθνος, κρύπτω, μόνον
+- *Πᾶς*: all, every, whole | Its masculine and neuter belong to the third declension, its feminine to the first. The meaning depends on the article: outside it, "all, the whole": *πάντες οἱ πολῖται* (all the citizens), *πᾶσα ἡ πόλις* (the whole city). Without an article it is "every": *πᾶσα πόλις* (every city). Alone, *πάντες* is "everyone" and *πάντα* "everything".
+t: case | masculine | feminine | neuter
+t: nominative singular | πᾶς | πᾶσα | πᾶν
+t: genitive singular | παντός | πάσης | παντός
+t: dative singular | παντί | πάσῃ | παντί
+t: accusative singular | πάντα | πᾶσαν | πᾶν
+t: nominative plural | πάντες | πᾶσαι | πάντα
+t: genitive plural | πάντων | πασῶν | πάντων
+t: dative plural | πᾶσι(ν) | πάσαις | πᾶσι(ν)
+t: accusative plural | πάντας | πάσας | πάντα
+- *Πολύς* and *μέγας* | These two are irregular only in the four short forms of the nominative and accusative singular: *πολύς, πολύν, πολύ* and *μέγας, μέγαν, μέγα*. Everything else goes like *καλός* on the stems *πολλ-* and *μεγαλ-*: *πολλή*, *πολλοί*, *μεγάλη*, *μεγάλοι*. With another adjective Greek puts in an "and": *πολλὰ καὶ καλά* (many fine things). *Οἱ πολλοί* are "most people, the crowd".
+- True and sensible | Adjectives of the third declension often have one form for masculine and feminine. *Ἀληθής* (true) goes like *γένος*, *σώφρων* (sensible) like *δαίμων*. Take care not to read *ἀληθῆ* or *ἀληθεῖς* as a first-declension form.
+t: case | true: m., f. | true: n. | sensible: m., f. | sensible: n.
+t: nominative singular | ἀληθής | ἀληθές | σώφρων | σῶφρον
+t: genitive singular | ἀληθοῦς | ἀληθοῦς | σώφρονος | σώφρονος
+t: dative singular | ἀληθεῖ | ἀληθεῖ | σώφρονι | σώφρονι
+t: accusative singular | ἀληθῆ | ἀληθές | σώφρονα | σῶφρον
+t: nominative plural | ἀληθεῖς | ἀληθῆ | σώφρονες | σώφρονα
+t: genitive plural | ἀληθῶν | ἀληθῶν | σωφρόνων | σωφρόνων
+t: dative plural | ἀληθέσι(ν) | ἀληθέσι(ν) | σώφροσι(ν) | σώφροσι(ν)
+t: accusative plural | ἀληθεῖς | ἀληθῆ | σώφρονας | σώφρονα
+- Sweet, swift, short | *Ἡδύς* (sweet, pleasant), *ταχύς* (swift), *βραχύς* (short), *ὀξύς* (sharp) and *βαρύς* (heavy) have the feminine *-εῖα*: *ἡδύς, ἡδεῖα, ἡδύ*. The genitives are *ἡδέος, ἡδείας, ἡδέος*, the plurals *ἡδεῖς, ἡδεῖαι, ἡδέα*. So *ἡ ὁδὸς βραχεῖα* (the road is short).
+- One to four change, five to a hundred don't | *Εἷς* has a rough breathing, *ἐν* (in) a smooth one; do not mix up *ἕν* and *ἐν*.
+t: case | one (m., f., n.) | two | three (m. f., n.) | four (m. f., n.)
+t: nominative | εἷς, μία, ἕν | δύο | τρεῖς, τρία | τέτταρες, τέτταρα
+t: genitive | ἑνός, μιᾶς, ἑνός | δυοῖν | τριῶν | τεττάρων
+t: dative | ἑνί, μιᾷ, ἑνί | δυοῖν | τρισί(ν) | τέτταρσι(ν)
+t: accusative | ἕνα, μίαν, ἕν | δύο | τρεῖς, τρία | τέτταρας, τέτταρα
+- Counting on | From two hundred on the numbers are adjectives again, in *-οι, -αι, -α*: *τριακόσιαι νῆες* (three hundred ships).
+t: number | word | number | word
+t: 5 | πέντε | 20 | εἴκοσι(ν)
+t: 6 | ἕξ | 50 | πεντήκοντα
+t: 7 | ἑπτά | 100 | ἑκατόν
+t: 8 | ὀκτώ | 200 | διακόσιοι
+t: 9 | ἐννέα | 300 | τριακόσιοι
+t: 10 | δέκα | 1,000 | χίλιοι
+t: 12 | δώδεκα | 10,000 | μύριοι
+- No one | *Οὐδείς, οὐδεμία, οὐδέν* is *οὐδέ* plus *εἷς* and goes like it: *οὐδένα εἶδον* (I saw no one). Where you would use *μή*, say *μηδείς*. Two negatives do not cancel out as in school English if the second one is a compound: *οὐκ εἶδον οὐδένα* also means "I saw no one".
+- How long, and when | How long something lasts stands in the accusative: *τρεῖς ἡμέρας* (for three days). The day on which it happens stands in the dative: *τῇ τρίτῃ ἡμέρᾳ* (on the third day). "During", as you know, is the genitive: *νυκτός*.
+d: ___ οἱ πολῖται εἰς τὴν ἐκκλησίαν ἦλθον. (all) | πάντες | outside the article
+d: ὁ ἄγγελος διὰ ___ τῆς πόλεως ἔτρεχεν. (πᾶς) | πάσης | the whole city: feminine genitive
+d: ὁ Κροῖσος ___ χρυσὸν εἶχεν. (πολύς) | πολὺν | short form: accusative masculine
+d: ἐν τῇ νήσῳ ___ δένδρα ἐστίν. (πολύς) | πολλὰ | stem πολλ-
+d: ἡ ὕβρις ___ κακόν ἐστιν. (μέγας) | μέγα | short form: neuter
+d: οἱ λόγοι οὗτοι οὐκ ___ εἰσιν. (ἀληθής) | ἀληθεῖς | plural like πόλεις
+d: ἡ μήτηρ ___ ἐστίν. (σώφρων) | σώφρων | one form for masculine and feminine
+d: ___ ἡ φωνὴ τῆς κόρης. (ἡδύς) | ἡδεῖα | feminine: -εῖα
+d: ὁ γεωργὸς ___ θυγατέρας ἔχει. (three) | τρεῖς | feminine as masculine
+d: ὁ δὲ Κύκλωψ ___ μόνον ὀφθαλμὸν εἶχεν. (one) | ἕνα | rough breathing
+d: ___ ἐν τῇ ἀγορᾷ ἦν. (no one) | οὐδεὶς | -
+d: ἐν Σαλαμῖνι ___ ἡμέραν ἐμαχέσαντο. (one) | μίαν | feminine; how long: accusative
+d: We stayed there for ten days. | δέκα ἡμέρας ἐκεῖ ἐμείναμεν / ἐκεῖ δέκα ἡμέρας ἐμείναμεν / ἐμείναμεν ἐκεῖ δέκα ἡμέρας / δέκα ἡμέρας ἐμείναμεν ἐκεῖ / ἐκεῖ ἐμείναμεν δέκα ἡμέρας | how long: accusative
+d: The Persians had a big army and many ships. (στρατιά) | οἱ Πέρσαι μεγάλην στρατιὰν καὶ πολλὰς ναῦς εἶχον / οἱ Πέρσαι στρατιὰν μεγάλην καὶ πολλὰς ναῦς εἶχον / οἱ Πέρσαι εἶχον μεγάλην στρατιὰν καὶ πολλὰς ναῦς / οἱ Πέρσαι μεγάλην στρατιὰν εἶχον καὶ πολλὰς ναῦς / οἱ Πέρσαι στρατιὰν μεγάλην καὶ ναῦς πολλὰς εἶχον | -
+d: Everyone wants to be happy. (εὐδαίμων) | πάντες εὐδαίμονες εἶναι βούλονται / πάντες βούλονται εὐδαίμονες εἶναι / πάντες βούλονται εἶναι εὐδαίμονες / εὐδαίμονες εἶναι πάντες βούλονται / εὐδαίμονες εἶναι βούλονται πάντες | εὐδαίμων goes like σώφρων
+d: On the third day the general died. | τῇ τρίτῃ ἡμέρᾳ ὁ στρατηγὸς ἀπέθανεν / τῇ τρίτῃ ἡμέρᾳ ἀπέθανεν ὁ στρατηγός / ὁ στρατηγὸς τῇ τρίτῃ ἡμέρᾳ ἀπέθανεν / ὁ στρατηγὸς ἀπέθανεν τῇ τρίτῃ ἡμέρᾳ / ὁ στρατηγὸς ἀπέθανε τῇ τρίτῃ ἡμέρᾳ | on which day: dative
+f: cases : πᾶς, πολύς, μέγας, ἀληθής
+read: Ἐν Θερμοπύλαις
+> Ξέρξης πολλὰς μὲν ναῦς, μεγάλην δὲ στρατιὰν εἶχεν. πάντα τὰ ἔθνη τῆς Ἀσίας εἵπετο αὐτῷ. || Xerxes had many ships and a big army. All the nations of Asia were following him.
+> ἐν δὲ Θερμοπύλαις μία μόνον ὁδός ἐστιν, στενὴ καὶ βραχεῖα, μεταξὺ τοῦ ὄρους καὶ τῆς θαλάττης. || But at Thermopylae there is only one road, narrow and short, between the mountain and the sea.
+> ἐκεῖ Λεωνίδας μετὰ τριακοσίων Λακεδαιμονίων καὶ ὀλίγων συμμάχων ἔμενεν. || There Leonidas was waiting with three hundred Spartans and a few allies.
+> "πέμψον τὰ ὅπλα," ἔγραψε Ξέρξης. ὁ δὲ ἀπεκρίνατο· "ἐλθὲ καὶ λαβέ." || "Send your weapons," wrote Xerxes. And he answered: "Come and take them."
+> εἶπε δέ τις· "τὰ τῶν βαρβάρων βέλη πάντα τὸν οὐρανὸν κρύπτει." — "ἡδὺς ὁ λόγος," ἔφη Διηνέκης· "ἐν σκιᾷ γὰρ μαχούμεθα." || And someone said: "The arrows of the barbarians hide the whole sky." "Pleasant news," said Dienekes, "for we shall fight in the shade."
+> δύο ἡμέρας οὐδεὶς τῶν βαρβάρων τὴν ὁδὸν ἔλαβεν. || For two days none of the barbarians took the road.
+> τῇ δὲ τρίτῃ ἡμέρᾳ κακός τις ἀνὴρ ἄλλην ὁδὸν τοῖς πολεμίοις ἔδειξεν. || But on the third day a bad man showed the enemy another road.
+> "φεύγειν μὲν ἀσφαλές," εἶπε Λεωνίδας, "μένειν δὲ καλόν." || "To flee is safe," said Leonidas, "but to stay is noble."
+> τρεῖς μὲν οὖν ἡμέρας ἐμαχέσαντο, καὶ πάντες ἀπέθανον· ἡ δὲ δόξα αὐτῶν μένει. || So for three days they fought, and they all died; but their glory remains.
+ok: Διηνέκης
+q: What is the road at Thermopylae like? | Narrow and short | Long and easy / Wide / High in the mountains
+q: How many Spartans were with Leonidas? | Three hundred | Three thousand / Ten / A hundred
+q: Why does Dienekes like the news about the arrows? | They will fight in the shade | The arrows are gone / It will rain / The enemy is running
+q: What does Leonidas call safe? | Fleeing | Staying / The road / The night
+talk: You report to the Spartans what you have seen of the Persian army: how many ships, horses and men of every kind, how big, how swift, for how many days and on which day. Then answer whether what people say is true.

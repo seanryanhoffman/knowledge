@@ -1,0 +1,56 @@
+name: To me, to you, to them
+goal: Say who gets something, and use two pronouns together
+words: regalar, prestar, mandar, enviar, explicar, preguntar, responder, doler, parecer, importar, faltar, quedar, prometer, devolver, entregar, consejo, mensaje, secreto, cliente, vendedor, jefe, ayuda, dolor, medicina, receta, fiebre, garganta, tos, cita, idea, se
+- Who receives it | In "I give Ana the book", the book is the direct object and Ana, who receives it, is the indirect object. The pronouns are the ones you know from *gustar*. Only *le* and *les* differ from the last unit, and they are the same for men and women.
+t: English | pronoun | example
+t: to me | me | Me mandan un paquete.
+t: to you (one friend) | te | Te doy mi número.
+t: to him, to her, to you (formal) | le | Le explico el problema.
+t: to us | nos | Nos traen la cuenta.
+t: to them, to you all | les | Les cuento todo.
+- Le comes even with the name | When you name the receiver, Spanish still puts *le* or *les* before the verb: *Le doy el libro a Ana* (I give the book to Ana). It sounds double to English ears, but without *le* the sentence sounds odd. The receiver always has *a* in front.
+- Two pronouns: person first | When both are pronouns, the person comes before the thing: *Te lo doy* (I give it to you), *Me la mandan* (They send it to me). *No* stands before both: *No te lo doy*.
+- Le lo becomes se lo | *Le* and *les* never stand before *lo*, *la*, *los* or *las*. They turn into *se*: not *le lo doy* but *Se lo doy*. So *se* can mean to him, to her, to them or to you; add *a él*, *a ella* or a name if it is not clear: *Se lo doy a Ana*.
+t: with the noun | with the pronoun | English
+t: Le doy el libro. | Se lo doy. | I give it to him, to her.
+t: Le mando la foto. | Se la mando. | I send it to him, to her.
+t: Les llevo los boletos. | Se los llevo. | I take them to them.
+t: Les pido las llaves. | Se las pido. | I ask them for them.
+- Attached to the verb | With two verbs, the pair stays together, before the first or at the end of the second: *Te lo voy a decir* or *Voy a decírtelo*. The attached form needs a written accent, so that the strong syllable stays where it was: *dar*, *dármelo*; *mandar*, *mandárselo*.
+- My head hurts | *Doler* (to hurt) works like *gustar*, and its *o* becomes "ue": *Me duele la cabeza*, *Me duelen los pies*. What hurts is the subject, and it takes *el* or *la*, not *mi*. You can also say *Tengo dolor de cabeza* (I have a headache).
+- More verbs like gustar | *Parecer* is "to seem": *Me parece fácil* (It seems easy to me). *Importar* is "to matter": *No me importa* (I don't care). *Faltar* is "to be missing" and *quedar* "to be left": *Nos falta una silla* (We're one chair short), *Me quedan diez pesos* (I have ten pesos left).
+d: Yo ___ escribo una carta a mi abuela. (to her) | le | a mi abuela does not replace le
+d: Mi jefe ___ manda mensajes los domingos. (to me) | me | -
+d: ¿Qué ___ regalas a tus padres? (to them) | les | -
+d: ¿La foto? Te ___ mando mañana. (it) | la | person first, then the thing
+d: ¿El libro? ___ lo presto a Ana. (to her) | Se | le before lo becomes se
+d: Me ___ la garganta. (doler) | duele | -
+d: Me ___ las piernas. (doler) | duelen | several things hurt
+d: Nos ___ dos platos. (faltar) | faltan | two plates are missing
+d: ¿Qué te ___ mi idea? (parecer) | parece | -
+d: ¿El secreto? No puedo ___. (decir + to you + it) | decírtelo | attached, with an accent
+d: I give Ana the keys. | Le doy las llaves a Ana / Le doy a Ana las llaves / A Ana le doy las llaves / Yo le doy las llaves a Ana | le and the name
+d: I'm giving it to you. (el libro, to a friend) | Te lo doy / Yo te lo doy | -
+d: I'm giving it to her. (el libro) | Se lo doy / Se lo doy a ella / Yo se lo doy / Yo se lo doy a ella | not le lo
+d: My back hurts. | Me duele la espalda / Tengo dolor de espalda / A mí me duele la espalda | la, not mi
+d: They never tell us the truth. | Nunca nos dicen la verdad / Ellos nunca nos dicen la verdad / Ellas nunca nos dicen la verdad / No nos dicen nunca la verdad / No nos dicen la verdad nunca | -
+d: Can you explain it to me? (el problema, to a friend) | ¿Me lo puedes explicar? / ¿Puedes explicármelo? / ¿Me lo explicas? | both pronouns stay together
+d: I don't care. | No me importa / A mí no me importa | -
+f: present : dar, decir, mostrar, devolver
+read: El secreto de Elena
+> Elena le cuenta un secreto a su amiga Rosa: quiere comprar una bicicleta. "Nadie debe saberlo todavía". || Elena tells her friend Rosa a secret: she wants to buy a bicycle. "Nobody should know yet."
+> Rosa le promete no decir nada. Pero esa noche se lo cuenta a su esposo. || Rosa promises her not to say anything. But that night she tells her husband.
+> Su esposo no oye bien. Al otro día le dice a su jefe: "Elena va a comprar una motocicleta". || Her husband doesn't hear well. The next day he tells his boss: "Elena is going to buy a motorcycle."
+> El jefe le manda un mensaje a una clienta: "¿Conoces a Elena? ¡Va a viajar en motocicleta!" || The boss sends a client a message: "Do you know Elena? She's going to travel by motorcycle!"
+> La clienta es la hermana de Elena. La llama por teléfono el domingo. || The client is Elena's sister. She calls her on Sunday.
+> Hermana: ¿Por qué no me lo cuentas? || Sister: Why don't you tell me about it?
+> Elena: ¿Qué te tengo que contar? || Elena: What do I have to tell you?
+> Hermana: ¡Tu viaje a Argentina en motocicleta! Todos me preguntan por él. ¡Y a mí me duele no saber nada! || Sister: Your trip to Argentina by motorcycle! Everyone asks me about it. And it hurts me not to know anything!
+> Elena no le responde. Mira por la ventana y piensa un momento. || Elena doesn't answer her. She looks out the window and thinks for a moment.
+> Elena: Pues... la idea me parece muy buena. ¿Me prestas tu maleta? || Elena: Well... the idea sounds very good to me. Will you lend me your suitcase?
+q: What is Elena's real secret? | She wants to buy a bicycle | She wants to buy a motorcycle / She is going to Argentina / She is looking for a new job
+q: Who breaks the promise? | Rosa | Elena's sister / The boss / Nobody
+q: Why does the story change? | Rosa's husband doesn't hear well | Rosa tells a lie / The boss makes a joke / Elena changes her mind
+q: How is the client connected with Elena? | She is her sister | She is her neighbor / She is Rosa's boss / She is her teacher
+q: What happens at the end? | Elena likes the idea of the trip | Elena is angry with Rosa / Her sister buys a motorcycle / Elena sells her suitcase
+talk: You go to the doctor in a Spanish-speaking country. Say what hurts and since when, ask them to explain the medicine to you, and say who can bring it to you.

@@ -1,0 +1,60 @@
+name: Verbs that change their stem
+goal: Say what you want, can and prefer, and order in a restaurant
+words: poder, querer, pensar, empezar, dormir, volver, jugar, almorzar, preferir, pedir, servir, encontrar, costar, cerrar, perder, recordar, soñar, contar, mostrar, seguir, comenzar, contestar, mesero, propina, cuenta, equipo, pelota, partido, botella, sentir
+- The vowel breaks where the stress falls | In some verbs the last vowel of the stem changes when the voice falls on it: *e* becomes "ie", *o* becomes "ue", and in some *-ir* verbs *e* becomes *i*. The endings stay perfectly normal. In "we" the stress is on the ending, so nothing changes: *pienso*, but *pensamos*.
+t: person | pensar (e > ie) | poder (o > ue) | pedir (e > i)
+t: yo | pienso | puedo | pido
+t: tú | piensas | puedes | pides
+t: él, ella, usted | piensa | puede | pide
+t: nosotros, nosotras | pensamos | podemos | pedimos
+t: ustedes, ellos, ellas | piensan | pueden | piden
+- Which verbs do it | You cannot see the change in the dictionary form, so learn the *yo* form along with it: *cerrar, cierro*. *Jugar* is the only verb that goes from *u* to "ue": *juego*, *jugamos*. The change from *e* to *i* happens only in *-ir* verbs. *Seguir* also drops its *u* in *sigo*.
+t: e > ie | o > ue | e > i
+t: querer, quiero | volver, vuelvo | servir, sirvo
+t: empezar, empiezo | dormir, duermo | seguir, sigo
+t: preferir, prefiero | encontrar, encuentro | repetir, repito
+t: entender, entiendo | costar, cuesta | -
+t: perder, pierdo | almorzar, almuerzo | -
+- Can, want, prefer, plan | *Poder*, *querer* and *preferir* take the plain verb with nothing between: *¿Puedes ayudar?*, *Quiero comer*. So does *pensar* when it means "to plan to": *Pienso viajar en julio* (I plan to travel in July). *Empezar* needs *a*: *Empiezo a entender* (I'm starting to understand).
+- Think about, think of | *Pensar en* is to have someone on your mind: *Pienso en mis hijos*. *Pensar de* asks for an opinion: *¿Qué piensas de la película?* For "I dream about" Spanish says "with": *Sueño con el mar*. Don't carry the English preposition over.
+- Pedir and preguntar | English "ask" is two verbs. *Pedir* is to ask for something, to request or order: *Pido la cuenta* (I ask for the check). "For" is already inside. *Preguntar* is to ask a question: *Pregunto dónde está el baño*.
+- To play | With sports many speakers say *jugar al fútbol*, others *jugar fútbol*; both are right. For instruments the verb is *tocar*, never *jugar*: *Toco la guitarra*.
+- In a restaurant | *Quiero* is not rude, but *quisiera* (I would like) and *¿Me trae...?* (Will you bring me...?) are softer. Call the waiter *mesero* or *mesera* in Mexico. To pay, say *La cuenta, por favor*. The check seldom comes until you ask, because it would seem like hurrying you out.
+d: Yo ___ dormir ocho horas. (querer) | quiero | e > ie
+d: ¿Tú ___ ayudar mañana? (poder) | puedes | o > ue
+d: Nosotros ___ en un restaurante. (almorzar) | almorzamos | "we" never changes
+d: La tienda ___ a las nueve. (cerrar) | cierra | -
+d: Los niños ___ en el parque. (jugar) | juegan | u > ue, only in jugar
+d: Ana siempre ___ sopa. (pedir) | pide | e > i
+d: El mesero ___ el café. (servir) | sirve | -
+d: ¿Cuánto ___ los zapatos? (costar) | cuestan | the shoes are the subject
+d: Yo ___ recto hasta el puente. (seguir) | sigo | no u before o
+d: Empezamos ___ comer a las dos. (to) | a | empezar a
+d: Sueño ___ una casa en la playa. (about) | con | soñar con
+d: I prefer tea. | Prefiero el té / Prefiero té / Yo prefiero el té / Yo prefiero té | -
+d: We can't sleep. | No podemos dormir / Nosotros no podemos dormir / Nosotras no podemos dormir | -
+d: Ana is asking for the check. | Ana pide la cuenta | pedir already means "ask for"
+d: What time do they come back? | ¿A qué hora vuelven? / ¿A qué hora regresan? / ¿A qué hora vuelven ellos? / ¿A qué hora vuelven ellas? / ¿A qué hora regresan ellos? / ¿A qué hora regresan ellas? | -
+d: I don't remember your name. (to a friend) | No recuerdo tu nombre / Yo no recuerdo tu nombre / No me acuerdo de tu nombre | -
+d: She thinks about her son. | Piensa en su hijo / Ella piensa en su hijo | pensar en
+f: present : poder, querer, pensar, dormir, pedir, jugar
+read: Dos sopas
+> Cada jueves a las dos, don Ernesto almuerza en el mismo restaurante. Siempre quiere la mesa de la ventana. || Every Thursday at two, Don Ernesto has lunch at the same restaurant. He always wants the table by the window.
+> Pide dos sopas, pero come solo una. La otra queda en la mesa. || He orders two soups but eats only one. The other stays on the table.
+> Nora, la mesera nueva, no entiende. Piensa: "Pobre señor. Seguro que recuerda a su esposa". || Nora, the new waitress, doesn't understand. She thinks: "Poor man. He must be remembering his wife."
+> Un día no puede más y pregunta. || One day she can't stand it any longer and asks.
+> Nora: Perdón, don Ernesto. ¿Para quién es la segunda sopa? || Nora: Excuse me, Don Ernesto. Who is the second soup for?
+> Ernesto: Para mi esposa. Los jueves siempre almorzamos juntos. || Ernesto: For my wife. On Thursdays we always have lunch together.
+> Nora no encuentra palabras. Quiere decir algo amable, pero no puede. || Nora can't find words. She wants to say something kind, but she can't.
+> A las tres cierra la cocina. La cocinera cruza la sala y llega a la mesa de la ventana. || At three the kitchen closes. The cook crosses the room and comes to the table by the window.
+> Cocinera: ¿Empiezas sin mí otra vez, Ernesto? || Cook: Are you starting without me again, Ernesto?
+> Ernesto: Prefiero la sopa caliente, mi amor. Pero cuento los minutos. || Ernesto: I prefer my soup hot, my love. But I count the minutes.
+> Nora: ¡Su esposa es la cocinera! || Nora: Your wife is the cook!
+> Cocinera: Claro, hija. ¿Por qué piensas que él vuelve cada jueves? || Cook: Of course, dear. Why do you think he comes back every Thursday?
+> Nora toma la sopa fría y sirve otra. || Nora takes the cold soup and serves another.
+q: What does Nora believe at first? | That Ernesto's wife is dead | That he is very hungry / That he is waiting for a friend / That he doesn't like the soup
+q: Who is the second soup for? | The cook | Nora / Nobody / A neighbor
+q: Why does Ernesto start without his wife? | He likes his soup hot | He is in a hurry / They are angry / She has already eaten
+q: When does the cook sit down with him? | When the kitchen closes at three | At two o'clock / When Nora arrives / After dinner
+q: What does Nora do at the end? | She brings a hot soup | She asks for a tip / She closes the restaurant / She eats the cold soup
+talk: You are in a restaurant in Mexico with a friend. Ask what they want and prefer, find out what things cost, order for both of you, and ask for the check.

@@ -1,0 +1,54 @@
+name: The past: finished actions
+goal: Say what you did yesterday, last night or last year
+words: anoche, ayer, pasado, pasar, nacer, morir, ganar, llamada, gastar, romper, decidir, ocurrir, descubrir, sacar, tocar, cumplir, último, entonces, historia, guerra, siglo, rey, presidente, vida, turista, recuerdo, piedra, luchar
+- The preterite | The preterite is the past tense for actions that are over: *Ayer hablé con Ana* (I talked to Ana yesterday). Verbs in *-ar* have one set of endings; *-er* and *-ir* verbs share another. There is no word for "did", not even in questions: *¿Hablaste con ella?* (Did you talk to her?)
+t: person | hablar | comer | vivir
+t: yo | hablé | comí | viví
+t: tú | hablaste | comiste | viviste
+t: él, ella, usted | habló | comió | vivió
+t: nosotros, nosotras | hablamos | comimos | vivimos
+t: ustedes, ellos, ellas | hablaron | comieron | vivieron
+- The accent carries the meaning | *Hablo* is "I speak", *habló* is "he spoke". The only difference is the strong syllable, so say it clearly: HA-blo, ha-BLÓ. The *yo* and *él* forms of regular verbs always carry the accent. The *tú* form has no *-s* at the end: *hablaste*, although every other tense has one.
+- Same form for "we" | In *-ar* and *-ir* verbs, "we" looks the same in the present and in the preterite: *hablamos* is "we speak" and "we spoke". A time word makes it clear: *Ayer hablamos con él*. In *-er* verbs they differ: *comemos*, *comimos*.
+- Spelling that protects the sound | Before *-é* some consonants must be written differently to keep their sound. This happens only with *yo*: *busqué*, but *buscaste*, *buscó*.
+t: verbs in | change | example
+t: -car | c > qu | buscar, busqué; tocar, toqué
+t: -gar | g > gu | llegar, llegué; pagar, pagué
+t: -zar | z > c | empezar, empecé; almorzar, almorcé
+- Leyó, not leió | When the stem ends in a vowel, the *i* of *-ió* and *-ieron* becomes *y*: *leer, leyó, leyeron*; *creer, creyó*; *oír, oyó*; *caer, cayó*. The other forms take an accent on the *i*: *leí, leíste, leímos*.
+- Stem changes: only a few | Verbs in *-ar* and *-er* that change in the present do not change here: *pienso*, but *pensé*; *vuelvo*, but *volví*. Verbs in *-ir* that change do so only in the last two rows, from *e* to *i* or from *o* to *u*: *pidió, pidieron*; *durmió, durmieron*; *murió, murieron*. The rest is regular: *pedí*, *dormimos*.
+- When it happened | *Ayer* is yesterday and *anoche* last night. "Last" is *pasado* after the noun: *la semana pasada*, *el año pasado*, *el lunes pasado*. "Ago" is *hace*, and it goes before the time: *hace dos días* (two days ago). For how long something lasted, just give the time: *Viví allí tres años* (I lived there for three years).
+d: Ayer yo ___ con Ana. (hablar) | hablé | -
+d: Anoche nosotros ___ en un restaurante. (comer) | comimos | -
+d: Mis padres ___ muy tarde anoche. (llegar) | llegaron | -
+d: ¿Ya ___ la carta, Pablo? (abrir, tú) | abriste | no -s at the end
+d: Luis ___ una bicicleta la semana pasada. (comprar) | compró | the accent matters
+d: Ayer yo ___ las llaves por toda la casa. (buscar) | busqué | c > qu
+d: Yo ___ a trabajar hace un año. (empezar) | empecé | z > c
+d: Ana ___ el libro en dos días. (leer) | leyó | i > y between vowels
+d: Anoche ellos ___ dos sopas. (pedir) | pidieron | e > i in the last two rows
+d: Mi abuela ___ en 1940. (nacer) | nació | -
+d: I paid the check. | Pagué la cuenta / Yo pagué la cuenta | g > gu
+d: What did you buy yesterday? (to a friend) | ¿Qué compraste ayer? / ¿Qué compraste tú ayer? / ¿Ayer qué compraste? | no word for "did"
+d: They didn't understand the question. | No entendieron la pregunta / No comprendieron la pregunta / Ellos no entendieron la pregunta / Ellas no entendieron la pregunta / Ellos no comprendieron la pregunta / Ellas no comprendieron la pregunta | -
+d: The train left an hour ago. (salir) | El tren salió hace una hora / Hace una hora salió el tren / Hace una hora que salió el tren | hace goes before the time
+d: Did you sleep well? (to a friend) | ¿Dormiste bien? / ¿Tú dormiste bien? | regular with tú
+d: We lived in Lima for two years. | Vivimos en Lima dos años / Vivimos dos años en Lima / Vivimos en Lima por dos años / Vivimos en Lima durante dos años / Nosotros vivimos en Lima dos años / Nosotros vivimos dos años en Lima | -
+d: It rained last night. | Llovió anoche / Anoche llovió | -
+f: preterite : hablar, comer, llegar, buscar, leer, pedir, dormir
+ok: Hiram, Bingham, Melchor, Arteaga, Machu, Picchu, Lizárraga
+read: Un nombre en la pared
+> En julio de 1911, el profesor estadounidense Hiram Bingham viajó por Perú. Buscó las ciudades perdidas de los incas. || In July 1911, the American professor Hiram Bingham traveled through Peru. He looked for the lost cities of the Incas.
+> El veinticuatro de julio un campesino, Melchor Arteaga, lo llevó a una montaña. Cruzaron el río y subieron durante más de una hora. || On July 24 a farmer, Melchor Arteaga, took him to a mountain. They crossed the river and climbed for more than an hour.
+> Arriba encontraron a unas familias de campesinos, que les ofrecieron agua fresca. || At the top they found some farming families, who offered them cool water.
+> Un niño acompañó a Bingham y le mostró las escaleras, las plazas y las paredes de una ciudad de piedra: Machu Picchu. || A boy went with Bingham and showed him the stairs, the squares and the walls of a city of stone: Machu Picchu.
+> Bingham sacó fotos y escribió en su cuaderno. Pero en una pared encontró algo extraño: un nombre, Lizárraga, y una fecha, 1902. || Bingham took photos and wrote in his notebook. But on a wall he found something strange: a name, Lizárraga, and a date, 1902.
+> Agustín Lizárraga, un agricultor de la zona, llegó allí nueve años antes. || Agustín Lizárraga, a farmer from the area, got there nine years earlier.
+> Bingham publicó sus fotos y el mundo aprendió su nombre. Pocos recuerdan el nombre de Lizárraga. || Bingham published his photos and the world learned his name. Few remember the name of Lizárraga.
+> ¿Y las familias de la montaña? Ellas no descubrieron nada. Para ellas, la ciudad nunca se perdió. || And the families on the mountain? They didn't discover anything. For them, the city was never lost.
+q: Who took Bingham to the mountain? | A farmer named Arteaga | Lizárraga / A soldier / Another professor
+q: Who showed him the stone city? | A boy | Arteaga / Lizárraga / A tourist
+q: What did he find on a wall? | A name and a date | A map / An old photo / A drawing of the sun
+q: When did Lizárraga reach Machu Picchu? | In 1902 | In 1911 / In 1920 / In 1893
+q: Why does the text say the families discovered nothing? | They already knew the place | They never saw it / They arrived after Bingham / They didn't like it
+talk: A friend asks about your last vacation. Say when you traveled and with whom, what you visited, ate and bought, how much you spent, and what happened on the last day.

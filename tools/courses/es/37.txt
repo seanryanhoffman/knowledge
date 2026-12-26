@@ -1,0 +1,68 @@
+name: Ser and estar in depth
+goal: Choose between ser and estar with confidence, and say what was done and by whom
+words: tallar, templo, diosa, escultura, cable, derribar, tonelada, ruina, cartel, pala, arqueológico, mito, fundar, mural, pirámide, muralla
+- The idea behind the rules | *Ser* says what something is: identity, origin, material, profession, the qualities you would put in a definition. *Estar* says what condition or place it is in, usually compared with how it was or could be. *Ana es alegre* describes her character; *Ana está alegre* describes today. Lasting or not lasting is only a rough guide, as *está muerto* shows: being dead lasts, but it is a state that came after another one.
+- Events are, things stay | Where something is located takes *estar*, but where an event takes place takes *ser*: *El museo está en el centro*, but *La conferencia es en el museo*. Test it with "takes place". If that fits, use *ser*: *¿Dónde es la fiesta?*
+- Adjectives that change their meaning | With some adjectives the two verbs give two different words in English.
+t: adjective | with ser | with estar
+t: listo | smart | ready
+t: aburrido | boring | bored
+t: malo | bad | sick; spoiled (food)
+t: bueno | good | tasty; good-looking (informal)
+t: vivo | sharp, lively | alive
+t: verde | green | unripe
+t: rico | rich | delicious
+t: seguro | safe | sure
+t: despierto | quick, bright | awake
+t: orgulloso | arrogant | proud (of something)
+- *Estar* for your impression | With looks, taste and price, *estar* means "it seems to me now": *¡Qué alto está tu hijo!* (How tall he has grown!), *La sopa está buenísima*, *Los tomates están caros* (this week). With *ser* you state the norm: *Los tomates son caros en este país*.
+- *Ser* + participle: the action | The true passive tells what was done to something: *La casa fue construida en 1920 por mi abuelo*. The participle agrees like an adjective (*construida, construidos*), and *por* names who did it. It belongs to newspapers, history and law. In conversation use *se construyó* or simply an active verb: *La construyó mi abuelo*.
+- *Estar* + participle: the result | *La puerta fue cerrada a las ocho* tells you what happened at eight. *La puerta está cerrada* tells you how you find it. English uses "was closed" for both, so ask yourself whether you mean the action or the state after it. Hence *está roto, está escrito, están casados, está prohibido*.
+- What the passive cannot do | English says "I was given a book". Spanish cannot, because *yo* would be the indirect object. Say *Me dieron un libro*, with a "they" that means nobody in particular. In the same way: *Me dijeron que...* (I was told that...), *Nos invitaron* (We were invited).
+- Small set phrases with *estar* | *Estar de* is a temporary role or mood: *estar de vacaciones, de viaje, de mal humor*; *Está de camarero* (He's working as a waiter for now). *Estar por* + infinitive is "to be about to" in Latin America: *Está por llover*. *Estar para* appears in *No estoy para bromas* (I'm in no mood for jokes).
+d: La reunión ___ en la sala dos. (is) | es | event: ser
+d: La sala dos ___ al fondo. (is) | está | place: estar
+d: No comas ese mango, todavía ___ verde. (is) | está | unripe
+d: Tu hermana es muy ___: sacó la mejor nota. (smart; the word that also means "ready") | lista | ser lista: smart
+d: La película ___ tan aburrida que me dormí. (was) | era / fue | boring: ser
+d: Estoy ___ de que cerré la puerta. (sure; a man speaks) | seguro | estar seguro: sure
+d: El puente fue ___ en 1931. (destruir) | destruido | agrees with el puente
+d: Las cartas fueron ___ por una monja. (escribir) | escritas | agrees with las cartas
+d: Cuando llegamos, la tienda ya ___ cerrada. (was) | estaba | the state you found
+d: La ciudad fue fundada ___ los romanos. (by) | por | -
+d: Dinner is ready. (la cena) | La cena está lista / Ya está lista la cena / Está lista la cena | -
+d: Where is the party? (Where does it take place?) | ¿Dónde es la fiesta? | event: ser
+d: My parents are married. | Mis padres están casados / Mis papás están casados | state: estar
+d: The house was built by my grandfather. (passive) | La casa fue construida por mi abuelo | -
+d: I was given a book. (dar) | Me dieron un libro | no passive with the person who receives
+d: She is proud of her daughter. | Está orgullosa de su hija / Ella está orgullosa de su hija | estar orgulloso de
+d: The window is broken. (la ventana) | La ventana está rota | the result
+d: I was told that he was sick. (decir, enfermo) | Me dijeron que estaba enfermo / Me dijeron que él estaba enfermo | -
+f: participles : descubrir, destruir, escribir, romper, abrir
+f: preterite : ser, estar, construir
+read: La diosa bajo la calle
+> En la madrugada del 21 de febrero de 1978, unos obreros de la compañía de luz estaban cavando en una esquina del centro de la Ciudad de México. || In the early hours of February 21, 1978, some workers from the power company were digging at a corner in the center of Mexico City.
+> El trabajo era aburrido: había que enterrar unos cables. A dos metros de profundidad, una pala chocó con algo duro. || The job was boring: some cables had to be buried. Two meters down, a shovel hit something hard.
+> No era una piedra cualquiera. Estaba tallada, y en ella se veían restos de una cara. || It was not just any stone. It was carved, and on it you could see traces of a face.
+> Los obreros dejaron de cavar y se avisó a los arqueólogos. || The workers stopped digging, and the archaeologists were notified.
+> Días después la piedra estaba limpia, y los expertos estaban asombrados. || Days later the stone was clean, and the experts were amazed.
+> Era un disco de más de tres metros de ancho y unas ocho toneladas de peso. || It was a disk more than three meters wide, with a weight of some eight tons.
+> En él aparece una mujer con la cabeza, los brazos y las piernas separados del cuerpo. || On it appears a woman with her head, arms and legs separated from her body.
+> Es Coyolxauhqui, a quien muchos consideran la diosa de la luna. || She is Coyolxauhqui, whom many consider the goddess of the moon.
+> Según el mito, quiso matar a su madre, pero su hermano Huitzilopochtli nació ya armado y la venció. || According to the myth, she wanted to kill her mother, but her brother Huitzilopochtli was born already armed and defeated her.
+> Su cuerpo fue arrojado desde lo alto de un cerro. || Her body was thrown from the top of a hill.
+> Los expertos comprendieron enseguida dónde estaban. || The experts understood at once where they were.
+> La piedra había sido colocada al pie de la gran pirámide de los mexicas, el Templo Mayor, como si la diosa acabara de caer. || The stone had been placed at the foot of the great pyramid of the Mexica, the Templo Mayor, as if the goddess had just fallen.
+> El templo fue destruido después de la conquista, en el siglo XVI, y con sus piedras se construyeron casas e iglesias. || The temple was destroyed after the conquest, in the sixteenth century, and houses and churches were built with its stones.
+> Durante mucho tiempo se creyó que sus ruinas estaban debajo de la catedral. || For a long time it was believed that its ruins were beneath the cathedral.
+> En realidad estaban al lado, y miles de personas caminaban por encima todos los días sin saberlo. || In fact they were beside it, and thousands of people walked over them every day without knowing it.
+> Para excavarlas fue necesario derribar varios edificios. || To excavate them it was necessary to tear down several buildings.
+> Hoy el templo está abierto al público, y la diosa está en el museo, a pocos pasos del lugar donde fue hallada. || Today the temple is open to the public, and the goddess is in the museum, a few steps from the place where she was found.
+> La esquina sigue siendo ruidosa. La próxima vez que veas a unos obreros cavando en la calle, quédate un momento a mirar. || The corner is still noisy. The next time you see some workers digging in the street, stay a moment and watch.
+q: ¿Qué estaban haciendo los obreros? | Enterrando cables | Buscando ruinas / Construyendo una iglesia / Limpiando la calle
+q: ¿Qué se veía en la piedra? | Una mujer con el cuerpo separado en partes | Un rey con armas / Una pirámide / El sol y la luna
+q: ¿Dónde había sido colocada la piedra? | Al pie del Templo Mayor | Debajo de la catedral / En lo alto de un cerro / En un museo
+q: ¿Dónde se creía que estaban las ruinas? | Debajo de la catedral | Fuera de la ciudad / Al lado de un río / En otra ciudad
+q: ¿Dónde está hoy la diosa? | En el museo, cerca de donde fue hallada | En la catedral / En la misma esquina, bajo la calle / En España
+talk: You guide a visitor through an old building in your town. Explain when it was built, by whom, what was destroyed or changed, and what state it is in today, and answer questions about where events are held.
+ok: Coyolxauhqui, Huitzilopochtli, mexicas, XVI

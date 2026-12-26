@@ -1,0 +1,46 @@
+name: Who does it, and to whom
+goal: Tell the subject from the object by the ending, not by the order
+words: puella, femina, agricola, nauta, poeta, aqua, uia, silua, amo, porto, uideo, uoco, laudo, specto, et, sed, non, bonus, magnus
+- The ending does the work | In English, "the girl sees the poet" and "the poet sees the girl" differ only in order. In Latin the ending says who does what: *puella poētam videt* and *poētam puella videt* both mean "the girl sees the poet". The order shows only what is stressed. So never read a Latin sentence by guessing from the order: look at the endings.
+- Nominative: the subject | The dictionary form of a noun is the nominative, the case of whoever does the action. Many nouns end in *-a*: *puella* (girl), *silva* (forest), *aqua* (water). These are the first declension. A declension is a family of nouns that share their endings.
+- Accusative: the object | Whoever the action is done to stands in the accusative. In this family it ends in *-am*, and in the plural in *-ās*: *fēmina aquam portat* (the woman carries water), *fēmina puellās vocat* (the woman calls the girls).
+t: case | singular | plural
+t: nominative (subject) | puella | puellae
+t: accusative (object) | puellam | puellās
+- No "a" and no "the" | Latin has no articles. *Puella* is "a girl", "the girl" or just "girl"; pick whichever suits the English sentence.
+- The verb: *-t* and *-nt* | For now you need two endings. One person or thing: *-t*, as in *portat* (carries). More than one: *-nt*, as in *portant* (they carry). The verb usually stands last, and it already contains "he", "she" or "it": *portat* alone is a full sentence.
+t: English | singular | plural
+t: carry | portat | portant
+t: love | amat | amant
+t: see | videt | vident
+t: is, are | est | sunt
+- Is and are | *Est* and *sunt* have no object. What follows them describes the subject, so it stays nominative: *Iūlia est puella* (Julia is a girl).
+- Farmers, sailors and poets | *Agricola* (farmer), *nauta* (sailor) and *poēta* (poet) end in *-a* but are masculine, because these were men's jobs in Rome. Their endings are exactly those of *puella*.
+d: Puella ___ portat. (aqua) | aquam | object: accusative
+d: ___ puellam vocat. (fēmina) | fēmina | subject: nominative
+d: Fēmina ___ vocat. (puella, plural) | puellās | plural object: -ās
+d: ___ silvam spectant. (nauta, plural) | nautae | plural subject: -ae
+d: Poēta puellās ___. (laudō) | laudat | one subject: -t
+d: Agricolae aquam ___. (portō) | portant | more than one subject: -nt
+d: Puellae nautam ___. (videō) | vident | -nt
+d: Iūlia ___ puella. (is) | est | -
+d: Agricolam nauta ___. (sees) | videt | the sailor sees the farmer: nauta is the subject
+d: The girl sees the farmer. | Puella agricolam videt | -
+d: The poet praises the women. | Poēta fēminās laudat | -
+d: The women carry water. | Fēminae aquam portant | -
+d: The sailor does not love the forest. | Nauta silvam nōn amat | nōn stands before the verb
+d: The farmers call the sailors. | Agricolae nautās vocant | -
+d: They are poets. | Poētae sunt / Sunt poētae | after sum: nominative
+f: cases : puella, silua, nauta
+read: Puella et nauta
+> Iūlia est puella. Iūlia silvam amat. || Julia is a girl. Julia loves the forest.
+> Fēmina Iūliam vocat: Iūlia aquam portat. || A woman calls Julia: Julia is carrying water.
+> Sed puella viam nōn videt. Nautam videt. || But the girl doesn't see the road. She sees a sailor.
+> Nauta silvam nōn amat. Aquam amat. || The sailor doesn't love the forest. He loves the water.
+> Iūlia nautam spectat. Nauta aquam spectat. || Julia looks at the sailor. The sailor looks at the water.
+> Puella aquam portat, et nauta aquam laudat. || The girl is carrying water, and the sailor praises the water.
+q: What does Julia love? | The forest | The road / The water / The sailor
+q: Who calls Julia? | A woman | A sailor / A farmer / A poet
+q: What does the sailor look at? | The water | The forest / The woman / The road
+q: What is Julia carrying? | Water | Wood / A letter / Nothing
+talk: You stand at a Roman well with a sailor and a farmer. Say in short sentences who sees, calls, loves and carries whom or what, and answer the tutor's questions about it.

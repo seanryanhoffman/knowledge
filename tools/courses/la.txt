@@ -1,0 +1,19 @@
+# The Latin course: header for tools/build_courses.py (format: HOW.txt). level: code | what you can do | first unit | last unit | words per unit
+name: Latin
+native: Latīna
+lang: la
+speech: it-IT
+english first: 0
+goal: From your first word to reading Caesar, Cicero, Vergil and Ovid in their own words, and saying things yourself.
+time: 3,000 words in 40 units. Those words cover about four in five words of the Roman authors. At an hour a day, expect one to two years to the first real texts and three or more to read easily.
+level: I | Endings and simple sentences | 1 | 10 | 50
+level: II | Stories in plain Latin | 11 | 20 | 70
+level: III | The full grammar | 21 | 30 | 80
+level: IV | Real Roman authors | 31 | 40 | 100
+about: What fluent means here | Nobody grows up speaking Latin, so fluent means reading without translating in your head, and being able to write and speak. Reading a lot of easy Latin is what gets you there; the Talk steps make you use it.
+about: How it sounds | The course uses the classical pronunciation of Cicero's time: c is always k, v is w, ae is like eye. Devices have no Latin voice, so 🔊 uses the Italian one with the spelling adjusted. The stress is right; the long vowels are shorter than they should be.
+more: Lingua Latina per se Illustrata | https://hackettpublishing.com/lingua-latina-per-se-illustrata-series | The best Latin reader there is: a whole book in Latin that explains itself as it goes. Start Familia Romana around unit 6.
+more: Latinitium | https://latinitium.com | Spoken Latin, readings and dictionaries. Good for your ear, since devices have no Latin voice.
+more: Dickinson College Commentaries | https://dcc.dickinson.edu | Caesar, Cicero, Vergil, Ovid and others with notes and word lists, for after unit 30.
+more: Logeion | https://logeion.uchicago.edu | The big Latin dictionaries in one place.
+more: The Latin Library | https://www.thelatinlibrary.com | Nearly every Roman author, in Latin.

@@ -339,6 +339,7 @@ def main():
             pass
     errs, decks = [], []
     for f in sorted(glob.glob(os.path.join(DECKS, '*.json'))):
+        if re.match(r'(es|la|grc)-\d\d\.json$|lang-', os.path.basename(f)): continue      # languages, checked by build_courses.py and build_languages.py
         try:
             d = json.load(open(f, encoding='utf-8'))
         except Exception as e:

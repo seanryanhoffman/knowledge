@@ -81,7 +81,7 @@ for s in subs:
     for k, w in (('why', 'how it follows (<)'), ('go', 'where to see it (>)'), ('sum', 'a summary (-)')):
         if not s.get(k) and not (k == 'go' and s['id'].startswith('lang-')): errs.append(f'{s["id"]}: needs {w}')
 have = {f[:-5] for f in os.listdir(os.path.join(OUT, 'decks'))}
-extra = have - {s['id'] for s in subs}
+extra = {d for d in have - {s['id'] for s in subs} if not re.match(r'(es|la|grc)-\d\d$', d)}      # those are the full language courses (build_courses.py)
 if extra: print('decks not in the course:', ', '.join(sorted(extra)))
 if errs: sys.exit('\n'.join(errs))
 json.dump({'levels': stages, 's': subs}, open(os.path.join(OUT, 'course.json'), 'w', encoding='utf-8', newline='\n'), ensure_ascii=False, separators=(',', ':'))

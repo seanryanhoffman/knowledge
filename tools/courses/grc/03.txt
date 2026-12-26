@@ -1,0 +1,62 @@
+name: She, the sea and the sailor
+goal: Use feminine nouns, men's names of trades in -της, and the article in every form
+words: κόρη, ἀδελφή, θεά, θάλασσα, οἰκία, θύρα, πύλη, ἡμέρα, ναύτης, νεανίας, στρατιώτης, πολίτης, κλέπτης, δεσπότης, ὁδός, νῆσος, παρθένος, δέ, λαμβάνω, εὑρίσκω, ἀποκτείνω, καθεύδω, λείπω, νῦν, λίνον
+- The feminine article | A feminine noun has *ἡ* (heh) for the subject and *τήν* (tehn) for the object, in the plural *αἱ* (heye) and *τάς* (tahss). Its own endings follow the same tune: *ἡ κόρη* (KO-reh; the girl), *τὴν κόρην*, *αἱ κόραι*, *τὰς κόρας*. This family is the first declension. Gender belongs to the word, not to the thing: *ἡ θύρα* (T'Ü-rah; door) is feminine for no reason at all, so learn each noun with its article.
+- Three kinds of feminine | Most feminines end in *-η*. After *ε*, *ι* or *ρ* Attic keeps a long *-α* instead: *οἰκία* (oy-KI-ah; house), *ἡμέρα* (heh-ME-rah; day), *θεά* (t'e-AH; goddess). A few have a short *-α*, such as *θάλαττα* (T'A-lat-ta; sea). In the plural all of them are the same.
+t: case | girl | house | sea
+t: nominative singular | ἡ κόρη | ἡ οἰκία | ἡ θάλαττα
+t: accusative singular | τὴν κόρην | τὴν οἰκίαν | τὴν θάλατταν
+t: nominative plural | αἱ κόραι | αἱ οἰκίαι | αἱ θάλατται
+t: accusative plural | τὰς κόρας | τὰς οἰκίας | τὰς θαλάττας
+- *Θάλαττα* and *θάλασσα* | Athenians said ττ in many words where most other Greeks said σσ. This course writes the Attic form, *θάλαττα*. Dictionaries and word lists, this one included, usually list the word under *θάλασσα*. They are the same word.
+- Men in *-ης* and *-ας* | Many trades and roles end in *-της*: *ναύτης* (NOW-tehs; sailor), *στρατιώτης* (stra-ti-AW-tehs; soldier), *πολίτης* (po-LEE-tehs; citizen), *κλέπτης* (KLEP-tehs; thief). A few end in *-ας*: *νεανίας* (ne-ah-NI-ahss; young man). They take the masculine article, and apart from the nominative singular their endings are those of *κόρη* and *οἰκία*.
+t: case | sailor | young man
+t: nominative singular | ὁ ναύτης | ὁ νεανίας
+t: accusative singular | τὸν ναύτην | τὸν νεανίαν
+t: nominative plural | οἱ ναῦται | οἱ νεανίαι
+t: accusative plural | τοὺς ναύτας | τοὺς νεανίας
+- Feminines in *-ος* | The other way round, a few nouns look like *φίλος* but are feminine: *ἡ ὁδός* (ho-DOSS; road), *ἡ νῆσος* (NEH-soss; island), *ἡ παρθένος* (par-T'E-noss; unmarried girl). Only the article tells you: *τὴν νῆσον βλέπει* (he sees the island). A common mistake is to write *τὸν νῆσον* because of the ending. The article follows the gender, not the sound.
+- The article in full | Here is every form at once. You know the nominative and accusative of the first two columns. The neuter comes in unit 5, the genitive (of) and the dative (to, for) in unit 6. Come back to this table often: whoever knows the article knows most noun endings.
+t: case | masculine | feminine | neuter
+t: nominative singular | ὁ | ἡ | τό
+t: genitive singular | τοῦ | τῆς | τοῦ
+t: dative singular | τῷ | τῇ | τῷ
+t: accusative singular | τόν | τήν | τό
+t: nominative plural | οἱ | αἱ | τά
+t: genitive plural | τῶν | τῶν | τῶν
+t: dative plural | τοῖς | ταῖς | τοῖς
+t: accusative plural | τούς | τάς | τά
+- *Δέ* comes second | *Δέ* (de) joins a sentence to the one before it. It means "and" or a mild "but", and often English needs no word for it. It never comes first; it follows the first word, even between article and noun: *ὁ δὲ ναύτης καθεύδει* (and the sailor is asleep, ka-T'E-oo-day). *Ἀλλά* is a strong "but" and does come first.
+d: ὁ ναύτης ___ βλέπει. (ἡ θάλαττα) | τὴν θάλατταν | short -α keeps its α: -αν
+d: ___ τὸν νεανίαν θαυμάζει. (ἡ κόρη) | ἡ κόρη | subject: nominative
+d: ἡ θεὰ ___ ἔχει. (οἰκία) | οἰκίαν | -
+d: οἱ στρατιῶται ___ λείπουσιν. (ἡ πύλη, plural) | τὰς πύλας | they leave the gates: plural object
+d: ___ καθεύδουσιν. (ὁ ναύτης, plural) | οἱ ναῦται | masculine article, plural -αι
+d: ἡ παρθένος ___ διώκει. (ὁ κλέπτης) | τὸν κλέπτην | masculine article
+d: ὁ ναύτης ___ εὑρίσκει. (ἡ νῆσος) | τὴν νῆσον | feminine, though it ends in -ος
+d: ὁ δεσπότης ___ λείπει. (ἡ θύρα, plural) | τὰς θύρας | -
+d: αἱ ἀδελφαὶ ___ ἔχουσιν. (ὁ δοῦλος, plural) | τοὺς δούλους | -
+d: ἡ κόρη βλέπει, ὁ ___ νεανίας καθεύδει. (and, but) | δὲ | δέ takes the second place
+d: The girl finds the road. | ἡ κόρη τὴν ὁδὸν εὑρίσκει / ἡ κόρη εὑρίσκει τὴν ὁδόν / τὴν ὁδὸν εὑρίσκει ἡ κόρη / τὴν ὁδὸν ἡ κόρη εὑρίσκει | ὁδός is feminine
+d: The soldiers chase the thief. | οἱ στρατιῶται τὸν κλέπτην διώκουσιν / οἱ στρατιῶται τὸν κλέπτην διώκουσι / οἱ στρατιῶται διώκουσι τὸν κλέπτην / οἱ στρατιῶται διώκουσιν τὸν κλέπτην / τὸν κλέπτην διώκουσιν οἱ στρατιῶται / τὸν κλέπτην οἱ στρατιῶται διώκουσιν | -
+d: The goddess sees the islands. | ἡ θεὰ τὰς νήσους βλέπει / ἡ θεὰ βλέπει τὰς νήσους / τὰς νήσους βλέπει ἡ θεά / τὰς νήσους ἡ θεὰ βλέπει | -
+d: The young man is a sailor. | ὁ νεανίας ναύτης ἐστίν / ὁ νεανίας ἐστὶ ναύτης / ὁ νεανίας ἐστὶν ναύτης / ναύτης ἐστὶν ὁ νεανίας | no article: that is what he is
+d: The citizens have houses and fields. | οἱ πολῖται οἰκίας καὶ ἀγροὺς ἔχουσιν / οἱ πολῖται οἰκίας καὶ ἀγροὺς ἔχουσι / οἱ πολῖται ἔχουσιν οἰκίας καὶ ἀγρούς / οἰκίας καὶ ἀγροὺς ἔχουσιν οἱ πολῖται | no "the"
+d: The sister does not see the door. | ἡ ἀδελφὴ τὴν θύραν οὐ βλέπει / ἡ ἀδελφὴ οὐ βλέπει τὴν θύραν / οὐ βλέπει ἡ ἀδελφὴ τὴν θύραν / οὐ βλέπει τὴν θύραν ἡ ἀδελφή / τὴν θύραν οὐ βλέπει ἡ ἀδελφή | -
+f: cases : κόρη, ἡμέρα, ναύτης, νῆσος
+read: Ἡ Ἀριάδνη
+> Ἡ Ἀριάδνη τὴν θάλατταν βλέπει. οἱ ναῦται νεανίαν φέρουσιν. || Ariadne is looking at the sea. The sailors are bringing a young man.
+> ἡ κόρη τὸν νεανίαν θαυμάζει· Θησεύς ἐστιν. || The girl admires the young man: it is Theseus.
+> ὁ δὲ Μινώταυρος οἰκίαν ἔχει. ἡ οἰκία ὁδοὺς καὶ θύρας καὶ πύλας ἔχει. || Now the Minotaur has a house. The house has roads and doors and gates.
+> ὁ Θησεὺς λίνον λαμβάνει· ἡ γὰρ κόρη λίνον ἔχει. || Theseus takes a thread, for the girl has a thread.
+> τὸν Μινώταυρον εὑρίσκει καὶ ἀποκτείνει. || He finds the Minotaur and kills him.
+> νῦν οἱ ναῦται τὸν Θησέα καὶ τὴν Ἀριάδνην φέρουσιν. ἰδού, νῆσος! || Now the sailors are carrying Theseus and Ariadne. Look, an island!
+> ἡ μὲν κόρη καθεύδει, ὁ δὲ νεανίας φεύγει. || The girl is asleep, but the young man flees.
+> ἡμέρα ἐστίν. ἡ Ἀριάδνη τὴν θάλατταν βλέπει, τὸν δὲ Θησέα οὐ βλέπει. || It is day. Ariadne sees the sea, but she does not see Theseus.
+> ἀλλὰ θεὸς τὴν κόρην βλέπει· ὁ Διόνυσός ἐστιν. || But a god sees the girl: it is Dionysus.
+ok: Μινώταυρος, Μινώταυρον
+q: Who brings the young man? | The sailors | The Minotaur / The soldiers / A god
+q: What does Theseus take into the house? | A thread | A stone / A horse / Bread
+q: What does Theseus do while the girl sleeps? | He flees | He looks at the sea / He kills a thief / He finds a road
+q: Who sees her at the end? | Dionysus | Theseus / The sailors / Her sister
+talk: You are on an island with a girl, a sailor, a soldier and a thief. Describe for the tutor who sees, finds, takes, leaves and chases whom, and say who is asleep.

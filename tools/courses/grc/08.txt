@@ -1,0 +1,61 @@
+name: Socrates asks
+goal: Ask every kind of question, and follow an argument by its small words
+words: ἆρα, τις, πῶς, πότε, πόθεν, ποῖ, ποτε, μέν, γάρ, οὖν, γε, τε, ἤ, οὐδέ, οὔτε, δή, μέντοι, νή, ἴσως, φιλόσοφος, θάνατος, ἀλήθεια, ἀρετή, νομίζω, γιγνώσκω, δίκαιος, ἀνδρεῖος
+- Yes or no? | A question that can be answered with yes or no often begins with *ἆρα*: *ἆρα καθεύδει;* (Is he asleep?). It has no translation; it only announces the question. Before a vowel it is *ἆρ’*. Without it you have only the question mark: *καθεύδει;* *Ἆρ’ οὐ* expects yes: *ἆρ’ οὐ σοφός ἐστιν;* (Isn't he wise?). For "yes" Greeks often repeat the verb or say *ναί*, *πάνυ γε* (certainly) or *νὴ Δία* (yes, by Zeus). For "no" they say *οὔ*, with an accent when it stands alone, or *μὰ Δία* (no, by Zeus).
+- Question words | They nearly all begin with *π-*, as ours begin with wh-. In each place English says "where", Greek asks more exactly.
+t: question | meaning
+t: τίς; τί; | who? what?
+t: τί; διὰ τί; | why?
+t: πῶς; | how?
+t: πότε; | when?
+t: ποῦ; | where?
+t: ποῖ; | where to?
+t: πόθεν; | where from?
+- *Τίς* and *τις* | One accent separates two words. *Τίς* with an acute that never changes asks "who?" or "which?" *Τις* without an accent is "someone, a certain, a": *ποιητής τις* (a certain poet), *τίς ποιητής;* (which poet?). The neuter is *τί* and *τι* (something). *Τις* leans on the word before it, so it never comes first. The plural is *τινές* (some), object *τινάς*.
+t: case | who? | someone | what? | something
+t: nominative | τίς | τις | τί | τι
+t: accusative | τίνα | τινά | τί | τι
+t: genitive | τίνος | τινός | τίνος | τινός
+t: dative | τίνι | τινί | τίνι | τινί
+- Words that lean | Words such as *τις*, *ποτε*, *γε*, *τε*, *μου*, *σοι*, *εἰμί* and *ἐστί* are called enclitics. They form one unit with the word before, and that word may get a second accent. The rule is simple once you see it: the voice must come up again before a long run of flat syllables.
+t: the word before | what happens | example
+t: accent on the last syllable | the acute stays, no grave | ποιητής τις
+t: accent like λόγος | nothing; a two-syllable enclitic keeps its accent | λόγος τις, λόγοι τινές
+t: accent like ἄνθρωπος | a second accent on the last | ἄνθρωπός τις
+t: accent like δῶρον | a second accent on the last | δῶρόν τι
+- *Μέν* and *δέ* | This pair sets two things side by side, with *μέν* after the first word of the first half and *δέ* after the first word of the second: *ὁ μὲν ἵππος φεύγει, ὁ δὲ ὄνος μένει* (the horse runs off, but the donkey stays). Do not translate *μέν* as "on the one hand" every time; a "but" or "while" in the second half is enough. *Ὁ μέν ... ὁ δέ* without a noun is "the one ... the other", and *οἱ μέν ... οἱ δέ* is "some ... others".
+- *Γάρ* and *οὖν* | These also come second. *Γάρ* gives the reason for what was just said: "for", "because", or just a colon. *Οὖν* draws the conclusion: "so, then". Greek hardly ever begins a sentence without one of these small words, and they are your map through an argument.
+- Small words of feeling | *Γε* underlines the word before it: *ἐγώ γε*, usually written *ἔγωγε* (I for one). *Δή* is "indeed, you see", *μέντοι* "however", *ἴσως* "perhaps". *Τε ... καί* is "both ... and": *σοφός τε καὶ δίκαιος*. *Ἤ* is "or", and *ἤ ... ἤ* "either ... or". *Οὔτε ... οὔτε* is "neither ... nor", *οὐδέ* "and not, not even".
+d: ___ ὁ διδάσκαλος καθεύδει; (yes-or-no question) | ἆρα / ἆρ’ | only announces the question
+d: ___ βαίνεις; — εἰς τὴν ἀγοράν. (where to) | ποῖ | -
+d: ___ ἥκεις; — ἐκ τῆς νήσου. (where from) | πόθεν | -
+d: ___ βαδίζει; — ἐπὶ τοῦ ὄνου. (how) | πῶς | -
+d: στρατηγός ___ ἥκει. (a certain) | τις | no accent; leans on the word before
+d: ___ στρατηγὸν θαυμάζεις; (which) | τίνα | object: τίνα
+d: ὁ μὲν δοῦλος φεύγει, ὁ ___ δεσπότης διώκει. (but) | δὲ | the answer to μέν
+d: ἐνταῦθα μένω· χαλεπὴ ___ ἡ ὁδός. (for, because) | γὰρ | second place
+d: οὐ πιστεύεις μοι; τίνι ___ πιστεύεις; (so, then) | οὖν | second place
+d: ___ ἀγαθὸν οὔτε κακόν ἐστιν. (neither) | οὔτε | οὔτε ... οὔτε
+d: ὁ Σωκράτης σοφός ___ καὶ δίκαιός ἐστιν. (both) | τε | τε ... καί
+d: Isn't Socrates a philosopher? | ἆρ’ οὐ φιλόσοφός ἐστιν ὁ Σωκράτης / ἆρ’ οὐ φιλόσοφός ἐστι Σωκράτης / ἆρ’ οὐχ ὁ Σωκράτης φιλόσοφός ἐστιν / οὐ φιλόσοφός ἐστιν ὁ Σωκράτης / ἆρ’ οὐκ ἔστιν ὁ Σωκράτης φιλόσοφος / ἆρ’ οὐ Σωκράτης φιλόσοφός ἐστιν / ἆρ’ οὐκ ἔστι φιλόσοφος ὁ Σωκράτης | ἆρ’ οὐ expects yes
+d: A certain merchant is asleep. | ἔμπορός τις καθεύδει / καθεύδει τις ἔμπορος / καθεύδει ἔμπορός τις | ἔμπορος gets a second accent
+d: Some are running, others are staying. | οἱ μὲν τρέχουσιν, οἱ δὲ μένουσιν / οἱ μὲν τρέχουσι, οἱ δὲ μένουσι / τρέχουσιν οἱ μέν, οἱ δὲ μένουσιν | -
+d: Do you trust the general or the people? (one person) | πιστεύεις τῷ στρατηγῷ ἢ τῷ δήμῳ / ἆρα τῷ στρατηγῷ πιστεύεις ἢ τῷ δήμῳ / ἆρα πιστεύεις τῷ στρατηγῷ ἢ τῷ δήμῳ / τῷ στρατηγῷ πιστεύεις ἢ τῷ δήμῳ / πότερον τῷ στρατηγῷ πιστεύεις ἢ τῷ δήμῳ | πιστεύω takes the dative
+d: Perhaps you know the truth. (one person, γιγνώσκω) | ἴσως γιγνώσκεις τὴν ἀλήθειαν / ἴσως τὴν ἀλήθειαν γιγνώσκεις / τὴν ἀλήθειαν ἴσως γιγνώσκεις / γιγνώσκεις ἴσως τὴν ἀλήθειαν | -
+f: cases : τίς, τις
+read: Τί ἐστιν ὁ θάνατος;
+> Μένων: Πόθεν ἥκεις, ὦ Σώκρατες, καὶ ποῖ βαίνεις; || Meno: Where have you come from, Socrates, and where are you going?
+> Σωκράτης: Ἐκ τῆς ἀγορᾶς ἥκω· ἐκεῖ γὰρ στρατηγός τις περὶ τῆς ἀρετῆς λέγει. || Socrates: From the marketplace; for there a general is speaking about virtue.
+> Μένων: Ἆρ’ οὖν ἀνδρεῖός ἐστιν; || Meno: Is he a brave man, then?
+> Σωκράτης: Ἀνδρεῖος μέν ἐστιν ἴσως, σοφὸς δ’ οὔ· τὸν γὰρ θάνατον κακὸν νομίζει. || Socrates: Brave, perhaps, but not wise; for he thinks death a bad thing.
+> Μένων: Πῶς λέγεις; ἆρ’ οὐ κακός ἐστιν ὁ θάνατος; || Meno: What do you mean? Isn't death bad?
+> Σωκράτης: Γιγνώσκεις οὖν τὸν θάνατον; || Socrates: So you know death?
+> Μένων: Μὰ Δία, οὔ. τίς γὰρ γιγνώσκει; || Meno: No, by Zeus. Who does?
+> Σωκράτης: Οὐ μὲν γιγνώσκεις, κακὸν δὲ νομίζεις; || Socrates: You don't know it, and yet you think it bad?
+> Μένων: Δεινὸς εἶ, ὦ Σώκρατες. τί οὖν σύ γε λέγεις; || Meno: You are clever, Socrates. So what do you say yourself?
+> Σωκράτης: Ἐγὼ τὸν θάνατον οὔτε κακὸν οὔτε ἀγαθὸν λέγω· οὐδὲ γὰρ ἐγὼ γιγνώσκω. || Socrates: I call death neither bad nor good; for I don't know either.
+q: Whom has Socrates heard in the marketplace? | A general | A doctor / A poet / A merchant
+q: What does Socrates doubt about that man? | His wisdom | His courage / His honesty / His age
+q: What does Meno admit? | He does not know death | He is afraid of Socrates / He is not brave / He hates the general
+q: What does Socrates call death? | Neither good nor bad | Bad / Good / A god
+talk: You are Socrates in the marketplace. The tutor claims to know what courage is. Ask who, what, how, why and where from, draw conclusions with οὖν and γάρ, and set two views side by side with μέν and δέ.

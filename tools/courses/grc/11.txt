@@ -1,0 +1,65 @@
+name: The lion and the mouse
+goal: Use the third declension: people, animals, parts of the body
+words: παῖς, φύλαξ, λέων, γέρων, δαίμων, ἕλλην, ἄρχων, ἀνήρ, γυνή, πατήρ, μήτηρ, θυγάτηρ, κύων, μῦς, πούς, χείρ, κεφαλή, στόμα, σῶμα, ὄνομα, ὀδούς, ὕδωρ, ἐλπίς, χάρις, πατρίς, ἀγών, δίκτυον, χρήσιμος, γελοῖος, σῴζω, λύω, κωλύω
+- Find the stem in the genitive | The third declension holds all the nouns that fit neither *λόγος* nor *κόρη*. Its nominative is unpredictable, but the genitive in *-ος* shows the stem: *φύλαξ, φύλακος* (guard) has the stem *φυλακ-*. All other forms are built on it. So a third-declension noun known only in the nominative is half known: always learn the genitive too.
+- The endings | Masculines and feminines share one set. Neuters have the same form for subject and object, with a short *-α* in the plural, as you would expect. Many neuters end in *-μα* with a stem in *-ματ-*. The article is a great help here: *τοῦ φύλακος*, *τὰ σώματα*.
+t: case | ὁ φύλαξ, guard | ἡ ἐλπίς, hope | τὸ σῶμα, body
+t: nominative singular | φύλαξ | ἐλπίς | σῶμα
+t: genitive singular | φύλακος | ἐλπίδος | σώματος
+t: dative singular | φύλακι | ἐλπίδι | σώματι
+t: accusative singular | φύλακα | ἐλπίδα | σῶμα
+t: nominative plural | φύλακες | ἐλπίδες | σώματα
+t: genitive plural | φυλάκων | ἐλπίδων | σωμάτων
+t: dative plural | φύλαξι(ν) | ἐλπίσι(ν) | σώμασι(ν)
+t: accusative plural | φύλακας | ἐλπίδας | σώματα
+- When a *σ* arrives | The dative plural ends in *-σι(ν)*, and the *σ* changes what stands before it. The same changes hide the stem in many nominatives.
+t: stem ends in | with σ | example
+t: κ, γ, χ | ξ | φύλαξι
+t: π, β, φ | ψ | Κύκλωψι
+t: τ, δ, θ | σ | παισί (παῖς, παιδός)
+t: ν | σ | δαίμοσι (δαίμων, δαίμονος)
+t: ντ | σ, and the vowel grows longer | λέουσι (λέων, λέοντος)
+- Lions, old men and spirits | Nouns in *-ων* are of two kinds. *Λέων* (lion), *γέρων* (old man) and *ἄρχων* (ruler) have *-οντος*. *Δαίμων* (divine spirit) has *-ονος* and *ἀγών* (contest) *-ῶνος*. *Ἕλλην* (a Greek) has *Ἕλληνος*. You cannot see the difference in the nominative, only in the genitive.
+- The family | *Πατήρ* (father), *μήτηρ* (mother) and *θυγάτηρ* (daughter) lose their *ε* in the genitive and dative singular. *Ἀνήρ* (man, husband) puts in a *δ* instead. *Γυνή* (woman, wife) has the stem *γυναικ-*.
+t: case | father | man | woman
+t: nominative singular | πατήρ | ἀνήρ | γυνή
+t: genitive singular | πατρός | ἀνδρός | γυναικός
+t: dative singular | πατρί | ἀνδρί | γυναικί
+t: accusative singular | πατέρα | ἄνδρα | γυναῖκα
+t: nominative plural | πατέρες | ἄνδρες | γυναῖκες
+t: genitive plural | πατέρων | ἀνδρῶν | γυναικῶν
+t: dative plural | πατράσι(ν) | ἀνδράσι(ν) | γυναιξί(ν)
+t: accusative plural | πατέρας | ἄνδρας | γυναῖκας
+- Short words move their accent | If the stem has only one syllable, the accent goes to the ending in the genitive and dative: *νύξ, νυκτός, νυκτί, νύκτα* (night); *πούς, ποδός, ποδί, πόδα* (foot); *χείρ, χειρός* (hand); *κύων, κυνός* (dog). *Παῖς* does the same, except that its genitive plural is *παίδων*.
+- Vocative, and mixing families | People are addressed with the bare stem, minus any letter that cannot end a Greek word: *ὦ παῖ*, *ὦ γέρον*, *ὦ πάτερ*, *ὦ ἄνερ*, *ὦ γύναι*. An adjective keeps its own endings, whatever the noun does: *ὁ ἀγαθὸς ἀνήρ*, *τὸν ἀγαθὸν ἄνδρα*, *τῇ καλῇ γυναικί*. They agree in case, not in sound.
+d: ὁ λύκος ___ φεύγει. (ὁ κύων, plural) | τοὺς κύνας | stem κυν-
+d: τὸ ὄνομα ___ Λυσίας ἐστίν. (ὁ παῖς) | τοῦ παιδὸς | short stem: accent on the ending
+d: ἡ μήτηρ ___ ἄρτον φέρει. (ὁ παῖς, plural) | τοῖς παισὶν / τοῖς παισὶ | δ disappears before σ
+d: οἱ φύλακες ___ βλέπουσιν. (ὁ λέων) | τὸν λέοντα | -οντ-
+d: οἱ πολῖται ___ πείθονται. (ὁ ἄρχων, plural) | τοῖς ἄρχουσιν / τοῖς ἄρχουσι | πείθομαι + dative; ντ + σ
+d: ἡ θυγάτηρ τῷ ___ ἕπεται. (πατήρ) | πατρὶ | the ε disappears
+d: ὁ γέρων μετὰ τῆς ___ ἔρχεται. (γυνή) | γυναικὸς | with: μετά + genitive
+d: τὰ ___ τῶν ἀνδρῶν ἐκεῖ ἦν. (σῶμα) | σώματα | neuter plural, singular verb
+d: ὁ κύων ὕδωρ ἐν τῷ ___ φέρει. (στόμα) | στόματι | stem στοματ-
+d: πόνος τῷ στρατιώτῃ ἐν τοῖς ___ ἐστιν. (πούς) | ποσίν / ποσί | -
+d: ὦ ___, τί δακρύεις; (γέρων) | γέρον | vocative
+d: The Greeks are fighting for their fatherland. (ὑπέρ) | οἱ Ἕλληνες ὑπὲρ τῆς πατρίδος μάχονται / οἱ Ἕλληνες μάχονται ὑπὲρ τῆς πατρίδος / ὑπὲρ τῆς πατρίδος μάχονται οἱ Ἕλληνες / ὑπὲρ τῆς πατρίδος οἱ Ἕλληνες μάχονται | for: ὑπέρ + genitive
+d: The man's daughter is small. | ἡ τοῦ ἀνδρὸς θυγάτηρ μικρά ἐστιν / ἡ θυγάτηρ τοῦ ἀνδρὸς μικρά ἐστιν / μικρά ἐστιν ἡ τοῦ ἀνδρὸς θυγάτηρ / μικρά ἐστιν ἡ θυγάτηρ τοῦ ἀνδρός / μικρὰ ἡ τοῦ ἀνδρὸς θυγάτηρ | -
+d: At night the guard was asleep. | νυκτὸς ὁ φύλαξ ἐκάθευδεν / νυκτὸς ἐκάθευδεν ὁ φύλαξ / ὁ φύλαξ νυκτὸς ἐκάθευδεν / τῆς νυκτὸς ὁ φύλαξ ἐκάθευδεν | during the night: genitive
+d: The mice were running around the lion's feet. | οἱ μύες περὶ τοὺς τοῦ λέοντος πόδας ἔτρεχον / οἱ μύες περὶ τοὺς πόδας τοῦ λέοντος ἔτρεχον / οἱ μύες ἔτρεχον περὶ τοὺς πόδας τοῦ λέοντος / οἱ μύες ἔτρεχον περὶ τοὺς τοῦ λέοντος πόδας / περὶ τοὺς πόδας τοῦ λέοντος ἔτρεχον οἱ μύες / περὶ τοὺς τοῦ λέοντος πόδας ἔτρεχον οἱ μύες | μῦς, μυός has the plural μύες
+d: Children, obey your father and mother! | ὦ παῖδες, πείθεσθε τῷ πατρὶ καὶ τῇ μητρί / πείθεσθε, ὦ παῖδες, τῷ πατρὶ καὶ τῇ μητρί / πείθεσθε τῷ πατρὶ καὶ τῇ μητρί, ὦ παῖδες / ὦ παῖδες, τῷ πατρὶ καὶ τῇ μητρὶ πείθεσθε | the article does for "your"
+f: cases : φύλαξ, λέων, σῶμα, γυνή
+read: Ὁ λέων καὶ ὁ μῦς
+> Λέων ποτὲ ἐν τῇ ὕλῃ ἐκάθευδεν. μῦς δέ τις περὶ τὸ σῶμα τοῦ λέοντος ἔτρεχε καὶ ἐπὶ τῆς κεφαλῆς ἔπαιζεν. || Once a lion was asleep in the woods. And a mouse was running around the lion's body and playing on his head.
+> ὁ δὲ λέων τῷ ποδὶ τὸν μῦν λαμβάνει. "τί με κωλύεις καθεύδειν;" λέγει. || But the lion catches the mouse with his foot. "Why do you keep me from sleeping?" he says.
+> "ὦ δαῖμον," ἀποκρίνεται ὁ μῦς, "μὴ ἀπόκτεινέ με! μικρὸν γάρ μοι τὸ σῶμα, καὶ παῖδές μοί εἰσι καὶ γυνή. χάριν σοι ἔχω· πολλάκις δὲ οἱ μικροὶ τοὺς ἄρχοντας σῴζουσιν." || "Divine sir," answers the mouse, "don't kill me! For my body is small, and I have children and a wife. I am grateful to you; and small people often save their rulers."
+> γελοῖος τῷ λέοντι ὁ λόγος ἐστίν· ἀλλὰ λύει τὸν μῦν. || The lion finds the speech funny; but he sets the mouse free.
+> ὕστερον δὲ ἄνδρες μετὰ κυνῶν εἰς τὴν ὕλην ἔρχονται, καὶ ὁ λέων εἰς δίκτυον πίπτει. || Later men come into the woods with dogs, and the lion falls into a net.
+> οὐ τοῖς ποσίν, οὐ τοῖς ὀδοῦσι φεύγειν ἔξεστιν. || Neither with his feet nor with his teeth can he escape.
+> ὁ δὲ μῦς τῆς φωνῆς τοῦ λέοντος ἀκούει, καὶ νυκτὸς τὸ δίκτυον τοῖς ὀδοῦσι κόπτει. || But the mouse hears the lion's voice, and at night he cuts the net with his teeth.
+> "χαῖρε, ὦ λέον," λέγει. "γελοῖος μὲν ὁ λόγος μου ἦν, χρήσιμοι δὲ οἱ ὀδόντες." || "Greetings, lion," he says. "My speech was funny, but my teeth are useful."
+q: Where was the mouse playing? | On the lion's head | In the net / In a house / In the lion's mouth
+q: Why should the lion spare the mouse? | It has a wife and children | It is old / It has gold / It can sing
+q: What does the lion fall into? | A net | A river / A fire / A deep sleep
+q: How does the mouse free him? | With its teeth | With fire / With water / With the help of dogs
+talk: Introduce your family to an Athenian guest: father, mother, daughter, children, the dog, the old man next door. Say whose child is who, what their names are and whom they obey.

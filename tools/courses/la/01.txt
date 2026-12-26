@@ -1,0 +1,65 @@
+name: Sounds and first words
+goal: Read Latin aloud the way Cicero did, greet people, and say who and where someone is
+words: ecce, ubi, ualeo, pater, mater, frater, soror, familia, uilla, porta, insula, terra, canis, lupus, animal, luna, stella, lux, uox, forum, theatrum, circus, gemma
+- Letters that differ from English | This course uses the pronunciation of Rome in the time of Cicero and Caesar, which we know from inscriptions, spelling mistakes and the remarks of Roman teachers. Nearly every letter has one sound, and no letter is silent. The surprises are *c*, *g* and *v*: always K, always the G of "get", always W. So *Caesar* sounds like "KYE-sar" and *vīlla* like "WEE-la", with the *l* held.
+t: letters | sound | example
+t: c | k, never s | circus = KIR-kus
+t: g | g as in get, never j | gemma = GEM-ma
+t: v | w | vōx = wohks
+t: i before a vowel | y as in yes | Iūlia = YOO-lee-a
+t: ae | eye | Caesar = KYE-sar
+t: au | ow as in now | aurum = OW-rum
+t: th, ph, ch | t, p, k with a puff of air | theātrum = te-AH-trum
+t: r | tapped or rolled | terra = TER-ra
+- The line over a vowel | A macron (*ā*, *ē*, *ī*, *ō*, *ū*) marks a long vowel: you hold it about twice as long as a short one. Length can change the meaning: *mālum* is an apple, *malum* is something bad. Romans rarely wrote the line, but they always heard it. So learn it as part of the word, as you learn a spelling.
+t: long | sounds like | short | sounds like
+t: ā | a in father | a | the same, but quick
+t: ē | e in they | e | e in pet
+t: ī | i in machine | i | i in pin
+t: ō | o in note | o | o in off
+t: ū | u in rude | u | u in put
+- Where the stress falls | The stress is never on the last syllable of a longer word. Look at the second to last syllable. If it is long (a long vowel, a double sound such as *ae*, or a vowel with two consonants after it), stress it. If it is short, go back one more. In a word of two syllables the first is stressed.
+t: word | stressed syllable | why
+t: porta | POR | only two syllables
+t: theātrum | Ā | the vowel is long
+t: magister | GIS | two consonants follow
+t: familia | MI | the next i is short, so go back one
+t: īnsula | ĪN | the u is short, so go back one
+- Hello and goodbye | *Salvē* is said to one person, *salvēte* to more than one. Both mean "be well". Goodbye is *valē* to one and *valēte* to several, "be strong". The ending *-te* is the sign that you are talking to more than one person.
+- Who are you? | *Sum* means "I am", *es* "you are" (to one person) and *est* "he, she or it is". The verb already contains the "I" or "you", so *Iūlia sum* is complete: I am Julia. Do not look for a separate word for "I".
+- What, who, where | *Quid est?* is "What is it?", *Quis es?* is "Who are you?" and *Ubi est?* is "Where is he, she or it?" Answer with *hīc* (here) or with *ecce* (look, here is): *Ecce porta!* (Look, the door!). Latin has no "a" and no "the", so *porta* is "door", "a door" or "the door".
+- And, not | *Et* is "and": *pater et māter* (father and mother). *Nōn* is "not" and stands before what it denies: *Lupus nōn est* (It is not a wolf). The order with *est* is loose: *māter hīc est* and *hīc est māter* both mean "mother is here".
+d: ___! Quis es? (hello, to one person) | Salvē | -
+d: ___, pater et māter! (hello, to two people) | Salvēte | several: -te
+d: ___, frāter et soror! (goodbye, to two people) | Valēte | several: -te
+d: Iūlia ___. (I am) | sum | the verb contains "I"
+d: Quis ___? (are you) | es | -
+d: Pater hīc ___. (is) | est | -
+d: ___ est? — Theātrum est. (what) | Quid | quid asks for a thing
+d: ___ es? — Iūlia sum. (who) | Quis | quis asks for a person
+d: ___ est īnsula? — Hīc est. (where) | Ubi | -
+d: ___ lūna! (look!) | Ecce | -
+d: I am Julia. | Iūlia sum / Sum Iūlia | -
+d: Where is the villa? | Ubi est vīlla / Ubi vīlla est | no word for "the"
+d: Father is not here. | Pater hīc nōn est / Pater nōn est hīc / Pater nōn hīc est / Hīc pater nōn est / Hīc nōn est pater / Nōn est hīc pater | -
+d: What is it? | Quid est | -
+d: It's a wolf! | Lupus est / Est lupus | no word for "a"
+d: It is not a dog. | Canis nōn est / Nōn est canis / Nōn canis est | nōn stands before what it denies
+d: The dog is here. | Canis hīc est / Hīc est canis / Hīc canis est / Canis est hīc | the order with est is loose
+read: Quis est?
+> Ecce lūna, ecce stēlla! Ecce vīlla et porta! || Look, the moon! Look, a star! Look, the villa and the door!
+> Iūlia: Quid est? Vōx est! || Julia: What is it? It's a voice!
+> Mārcus: Lupus est! Pater, ubi es? Ubi est lūx? || Marcus: It's a wolf! Father, where are you? Where is the light?
+> Pater: Hīc sum. Ecce lūx! || Father: Here I am. Look, a light!
+> Pater: Salvē! Quis es? || Father: Hello! Who are you?
+> Vōx: Salvēte! Lūcius sum. || Voice: Hello, everyone! I'm Lucius.
+> Iūlia: Nōn est lupus! Frāter est! || Julia: It isn't a wolf! It's our brother!
+> Mārcus: Sed quid est hīc? Animal est! || Marcus: But what is this here? It's an animal!
+> Lūcius: Canis est, nōn lupus. || Lucius: It's a dog, not a wolf.
+> Pater: Ecce familia: māter, frāter, soror... et canis! || Father: Here is the family: mother, brother, sister... and dog!
+> Iūlia: Valē, lūna! Valēte! || Julia: Goodbye, moon! Goodbye, everyone!
+q: What does Marcus think the voice is? | A wolf | A dog / A sister / A king
+q: What does the father bring? | A light | A dog / A door / A star
+q: Who is at the door? | Lucius, the brother | The mother / A stranger / A wolf
+q: What animal is with him? | A dog | A wolf / A horse / No animal
+talk: You knock at the door of a Roman villa at night. Greet whoever answers, say who you are, ask who they are and where the father, the mother and the dog are, and say goodbye.

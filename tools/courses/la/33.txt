@@ -1,0 +1,58 @@
+name: Caesar in Gaul
+goal: Read the most famous opening in Latin prose with the tools Caesar uses all the time
+words: extremus, longe, specto, diuido, prohibeo, appello, lingua, contineo, initium, pertineo, differo, fere, institutum, propterea, obtineo, inferior, attingo, humanitas, praecedo, cotidianus, incolo, septentrio, oceanus, oriens, proelium
+- The book | From 58 to 50 BC Caesar conquered Gaul, roughly modern France and Belgium, and sent Rome a yearly report in plain, exact Latin. He calls himself "Caesar" and "he", which makes a very personal account sound like a neutral one. Cicero called the style "naked, straight and charming". It uses few words and repeats them, and that makes it the best first author.
+- Relative clauses, one after another | Caesar builds with *quī*. The noun it belongs to may be missing: *quī Celtae appellantur* is "those who are called Celts". At the start of a sentence it links back and means "and this": *Quā dē causā* (and for this reason), *Quibus rēbus cognitīs* (when this was known). *Cum* hangs on at the end: *quibuscum* (with whom).
+- In what respect | A bare ablative tells in what respect something is true: *Linguā inter sē differunt* (they differ from each other in language), *Virtūte cēterōs praecēdunt* (they surpass the rest in courage). English says "in", but a Latin *in* here would be wrong.
+- Neighbors on the map | A few verbs do all the work of a map. Learn them as a group. *Ā* with the ablative can also be the side something is on: *ā Sēquanīs* (on the side of the Sequani).
+t: verb | meaning | example
+t: incolō | live in, inhabit | Belgae ūnam partem incolunt.
+t: dīvidō ab | separate from | Flūmen Gallōs ā Belgīs dīvidit.
+t: contineō | hold in, bound | Pars flūmine continētur.
+t: attingō | touch, reach | Fīnēs flūmen attingunt.
+t: pertineō ad | stretch to | Ad montēs pertinet.
+t: spectō in, vergō ad | face, slope toward | Ad septentriōnēs vergit.
+- The sky as a compass | The north is *septentriōnēs*, the seven stars of the Big Dipper. The east is *oriēns sōl* (the rising sun), the west *occāsus sōlis* (the setting of the sun), the south *merīdiēs* (midday).
+- Speech reported at length | Caesar seldom quotes. He goes on reporting, sentence after sentence, without repeating "he said". Statements go into the accusative and infinitive. Every clause that hangs on them goes into the subjunctive, and so do orders. Think of invisible quotation marks.
+t: spoken | reported after a past verb
+t: Belgae, quī trāns flūmen incolunt, fortēs sunt. | Dīxit Belgās, quī trāns flūmen incolerent, fortēs esse.
+t: Obsidēs date! | Dīxit obsidēs darent.
+- Help with the text | *Gallia omnis* is "Gaul as a whole". *Ipsōrum linguā ... nostrā* means "in their own language ... in ours". *Minimē saepe* is "very seldom". *Cultus atque hūmānitās* is the civilized life of the Roman province in the south. When two rivers share one verb, it is singular, matching the nearer one: *Matrona et Sēquana dīvidit*.
+ok: Sēquanīs, Sēquana, Matrona, Garumna, Aquītānīs, Helvētiī, Rhēnum, Rhēnus, Belgae, Belgās, Belgīs
+d: Gallia in trēs partēs ___ est. (dīvidō, perfect participle) | dīvīsa | -
+d: Helvētiī ___ cēterōs superant. (virtūs) | virtūte | in what respect: ablative
+d: Hī omnēs ___ inter sē differunt. (lingua) | linguā | no in
+d: Flūmen ___ Gallōs ab Aquītānīs dīvidit Garumna est. (which) | quod | flūmen is neuter
+d: Germānī, ___ Belgae bellum gerunt, trāns Rhēnum incolunt. (with whom, one word) | quibuscum | -
+d: Quā dē ___ Helvētiī cēterōs praecēdunt. (causa) | causā | -
+d: Pars Galliae flūmine ___. (contineō, passive) | continētur | -
+d: Caesar dīxit Belgās fortissimōs ___. (sum, "were") | esse | reported statement
+d: Caesar dīxit Belgās, quī trāns flūmen ___, fortēs esse. (incolō) | incolerent | a clause inside reported speech
+d: Lēgātī respondērunt sē pācem ___. (petō, "wanted", at that time) | petere | -
+d: Caesar eīs respondit: pontem ___. (faciō, "they should build") | facerent | a reported order
+d: Aquītānia ad montēs ___. (pertineō) | pertinet | -
+d: The river separates the Gauls from the Belgae. (dīvidō) | Flūmen Gallōs ā Belgīs dīvidit / Gallōs ā Belgīs flūmen dīvidit | -
+d: They wage war with the Germans. (gerō) | Bellum cum Germānīs gerunt / Cum Germānīs bellum gerunt | -
+d: And for this reason the Belgae are the bravest. (quā dē causā) | Quā dē causā Belgae fortissimī sunt / Quā dē causā fortissimī sunt Belgae / Quā dē causā Belgae sunt fortissimī | -
+d: The Helvetii surpass the other Gauls in courage. (praecēdō, reliquus) | Helvētiī reliquōs Gallōs virtūte praecēdunt / Helvētiī virtūte reliquōs Gallōs praecēdunt | -
+d: Gaul is divided into three parts. (dīvidō, perfect participle) | Gallia in trēs partēs dīvīsa est / Gallia dīvīsa est in trēs partēs / Gallia est dīvīsa in partēs trēs / Gallia est dīvīsa in trēs partēs / Gallia in partēs trēs dīvīsa est / Gallia dīvīsa est in partēs trēs | -
+d: The Belgae live across the river. (incolō) | Belgae trāns flūmen incolunt / Trāns flūmen Belgae incolunt / Trāns flūmen incolunt Belgae | -
+f: present : incolo, gero, fero
+f: passive present : diuido, contineo
+read: All Gaul
+src: Caesar, Gallic War, 1.1
+> Gallia est omnis divisa in partes tres, quarum unam incolunt Belgae, aliam Aquitani, tertiam qui ipsorum lingua Celtae, nostra Galli appellantur. || Gaul as a whole is divided into three parts: one is inhabited by the Belgae, another by the Aquitani, the third by those who are called Celts in their own language and Gauls in ours.
+> Hi omnes lingua, institutis, legibus inter se differunt. || All these differ from each other in language, customs and laws.
+> Gallos ab Aquitanis Garumna flumen, a Belgis Matrona et Sequana dividit. || The river Garonne separates the Gauls from the Aquitani, the Marne and the Seine separate them from the Belgae.
+> Horum omnium fortissimi sunt Belgae, propterea quod a cultu atque humanitate provinciae longissime absunt, minimeque ad eos mercatores saepe commeant atque ea quae ad effeminandos animos pertinent important, || The bravest of all these are the Belgae, because they are farthest away from the culture and refinement of the Province, and merchants very seldom travel to them and bring in the things that tend to make men soft,
+> proximique sunt Germanis, qui trans Rhenum incolunt, quibuscum continenter bellum gerunt. || and because they are nearest to the Germans, who live across the Rhine and with whom they are constantly at war.
+> Qua de causa Helvetii quoque reliquos Gallos virtute praecedunt, quod fere cotidianis proeliis cum Germanis contendunt, cum aut suis finibus eos prohibent aut ipsi in eorum finibus bellum gerunt. || For this reason the Helvetii too surpass the other Gauls in courage: they fight with the Germans in almost daily battles, when they either keep them out of their own territory or wage war themselves in theirs.
+> Eorum una pars, quam Gallos obtinere dictum est, initium capit a flumine Rhodano, continetur Garumna flumine, Oceano, finibus Belgarum, attingit etiam ab Sequanis et Helvetiis flumen Rhenum, vergit ad septentriones. || The one part of these lands that, as was said, the Gauls hold begins at the river Rhône; it is bounded by the river Garonne, the Ocean and the territory of the Belgae; it also touches the river Rhine on the side of the Sequani and the Helvetii; it slopes toward the north.
+> Belgae ab extremis Galliae finibus oriuntur, pertinent ad inferiorem partem fluminis Rheni, spectant in septentrionem et orientem solem. || The land of the Belgae begins at the farthest borders of Gaul, stretches to the lower part of the river Rhine, and faces north and east.
+> Aquitania a Garumna flumine ad Pyrenaeos montes et eam partem Oceani quae est ad Hispaniam pertinet; spectat inter occasum solis et septentriones. || Aquitania stretches from the river Garonne to the Pyrenees and to the part of the Ocean that is near Spain; it faces northwest.
+q: In quot partēs Gallia dīvīsa est? | Trēs | Duās / Quīnque / Decem
+q: Cūr Belgae fortissimī sunt? | Quod ab hūmānitāte prōvinciae absunt | Quod multōs mercātōrēs habent / Quod magnās urbēs habent / Quod Rōmānīs pārent
+q: Quibuscum Belgae bellum gerunt? | Cum Germānīs | Cum Aquītānīs / Cum mercātōribus / Cum Hispānīs
+q: Quid Gallōs ab Aquītānīs dīvidit? | Garumna flūmen | Mōns altus / Rhēnus / Mare
+q: Quī trāns Rhēnum incolunt? | Germānī | Belgae / Helvētiī / Celtae
+talk: Describe your own country or state to a Roman officer, played by the tutor, who is drawing a map: into how many parts it is divided, who lives there, what river or mountain separates them, which way it faces and in what the people differ.

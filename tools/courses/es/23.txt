@@ -1,0 +1,66 @@
+name: Will and would
+goal: Talk about the future, make polite requests and say what you would do
+words: futuro, promesa, enterrar, adivinar, espacio, nave, probablemente, éxito, destino, compañero, apostar, riqueza, cambio, planear, predecir, carrera, posible, imaginación
+- One set of endings on the whole infinitive | The future does not drop *-ar*, *-er* or *-ir*. You add the endings to the complete infinitive, and they are the same for all verbs: *hablaré* (I will speak), *comeré* (I will eat). All have an accent except the one for *nosotros*.
+t: person | hablar | comer | vivir
+t: yo | hablaré | comeré | viviré
+t: tú | hablarás | comerás | vivirás
+t: él, ella, usted | hablará | comerá | vivirá
+t: nosotros, nosotras | hablaremos | comeremos | viviremos
+t: ustedes, ellos, ellas | hablarán | comerán | vivirán
+- The conditional: would | Put the *-ía* endings of the imperfect on the same whole infinitive: *hablaría* (I would speak). Compare *comía* (I used to eat) with *comería* (I would eat): the difference is only the piece of the infinitive.
+t: person | hablar | comer | vivir
+t: yo | hablaría | comería | viviría
+t: tú | hablarías | comerías | vivirías
+t: él, ella, usted | hablaría | comería | viviría
+t: nosotros, nosotras | hablaríamos | comeríamos | viviríamos
+t: ustedes, ellos, ellas | hablarían | comerían | vivirían
+- Ten shorter stems | A few verbs shorten the infinitive. The same stem serves both tenses, so *tendré* (I will have) gives *tendría* (I would have). *Habrá* means "there will be" and *habría* "there would be".
+t: verb | stem | verb | stem
+t: tener | tendr- | poder | podr-
+t: poner | pondr- | saber | sabr-
+t: salir | saldr- | haber | habr-
+t: venir | vendr- | querer | querr-
+t: hacer | har- | decir | dir-
+- Three ways to talk about the future | In conversation people mostly say *Voy a llamarte* (I'm going to call you), or just the present for something arranged: *Mañana trabajo*. The one-word future sounds more solemn. It suits promises, predictions and writing: *Nunca te olvidaré* (I will never forget you).
+- Polite and careful | The conditional softens what you say: *Me gustaría un café* (I would like a coffee), *¿Podría ayudarme?* (Could you help me?), *Deberías descansar* (You should rest). For advice, *Yo que tú* means "if I were you": *Yo que tú, no iría* (If I were you, I wouldn't go).
+- Not every "would" is a conditional | "Every summer we would go to the lake" is a habit, so it stays imperfect: *Íbamos al lago*. But the future seen from the past is conditional: *Dijo que vendría* (She said she would come).
+- Guessing | Spanish uses the future to guess about now and the conditional to guess about the past. *¿Dónde estará Ana?* means "I wonder where Ana is". *Serán las tres* is "It must be about three", and *Serían las tres* "It must have been about three".
+d: Mañana te ___. (llamar, yo: will) | llamaré | -
+d: Algún día nosotros ___ la casa. (vender: will) | venderemos | the only one without an accent
+d: ¿Qué ___ ustedes en mi lugar? (hacer: would) | harían | stem har-
+d: Mañana yo no ___ venir. (poder: will be able to) | podré | stem podr-
+d: Pronto ___ noticias. (haber: there will be) | habrá | -
+d: Me ___ un vaso de agua. (gustar: would) | gustaría | polite
+d: Ana dijo que ___ a las ocho. (llegar: would) | llegaría | the future seen from the past
+d: Luis no contesta. ___ dormido. (estar: he must be) | Estará | a guess about now
+d: Tú ___ descansar más. (deber: should) | deberías | -
+d: De niños, todos los veranos ___ al lago. (ir, nosotros: would go) | íbamos | a habit, so imperfect
+d: I will tell you the truth. (decir, tú, one-word future) | Te diré la verdad / Yo te diré la verdad | stem dir-
+d: Would you like to dance? (tú) | ¿Te gustaría bailar? | -
+d: They will come on Saturday. (venir, one-word future) | Vendrán el sábado / El sábado vendrán / Ellos vendrán el sábado / Ellas vendrán el sábado | stem vendr-
+d: I would live in Montevideo. | Viviría en Montevideo / Yo viviría en Montevideo | -
+d: I wonder what time it is. (ser, future) | ¿Qué hora será? | one word for "I wonder"
+d: Could you help me? (poder, usted) | ¿Podría ayudarme? / ¿Me podría ayudar? / ¿Usted podría ayudarme? / ¿Podría usted ayudarme? / ¿Usted me podría ayudar? | -
+f: future : hablar, tener, hacer, decir, salir
+f: conditional : poder, gustar, venir, querer, saber
+read: Las cartas de 1999
+> En 1999, los alumnos de una escuela de Montevideo escribieron cartas al futuro. || In 1999, the students of a school in Montevideo wrote letters to the future.
+> La maestra las puso en una caja y la enterraron en el patio. “La abriremos en veinte años”, les prometió. || The teacher put them in a box and they buried it in the courtyard. "We will open it in twenty years," she promised them.
+> Lucía tenía once años y estaba muy segura de todo. Escribió esto: || Lucía was eleven and was very sure about everything. She wrote this:
+> “En 2019 seré astronauta y viviré en la Luna. No me casaré nunca. Tendré tres gatos. || "In 2019 I will be an astronaut and I will live on the Moon. I will never get married. I will have three cats.
+> Los carros podrán volar y nadie comerá verduras. Y no trabajaré en la panadería de mi papá, porque hay que levantarse a las cuatro.” || Cars will be able to fly and nobody will eat vegetables. And I will not work in my dad's bakery, because you have to get up at four."
+> Veinte años después, la maestra abrió la caja delante de todos. || Twenty years later, the teacher opened the box in front of everyone.
+> Lucía leyó su carta y se rio mucho. Los carros no volaban. Ella tenía un solo gato y era la dueña de la panadería. || Lucía read her letter and laughed a lot. The cars weren't flying. She had just one cat and was the owner of the bakery.
+> “¿Qué le dirías hoy a esa niña?”, le preguntó la maestra. || "What would you say to that girl today?" the teacher asked her.
+> “Le diría que a las cuatro de la mañana también se ven las estrellas”, contestó Lucía. || "I would tell her that at four in the morning you can see the stars too," Lucía answered.
+> Entonces alguien leyó la carta de Martín, un niño muy callado que se sentaba detrás de ella: || Then someone read the letter of Martín, a very quiet boy who used to sit behind her:
+> “En 2019 seré el esposo de Lucía. Ella todavía no lo sabe. Creo que tardará un poco en saberlo.” || "In 2019 I will be Lucía's husband. She doesn't know it yet. I think it will take her a while to find out."
+> Todos se dieron la vuelta. Al fondo de la sala, Martín estaba rojo como un tomate. || Everyone turned around. At the back of the room, Martín was as red as a tomato.
+> “Tardé doce años”, dijo Lucía, y le dio la mano a su esposo. || "It took me twelve years," said Lucía, and she took her husband's hand.
+q: ¿Dónde estaba la caja? | Bajo la tierra del patio | En la panadería / En la casa de la maestra / En la Luna
+q: ¿Qué quería ser Lucía a los once años? | Astronauta | Maestra / Panadera / Piloto de carros
+q: ¿Qué no quería hacer? | Trabajar con su papá | Tener gatos / Escribir la carta / Vivir en la Luna
+q: ¿Qué le diría hoy Lucía a esa niña? | Que a las cuatro también hay estrellas | Que debería casarse pronto / Que los carros volarán / Que tendría que estudiar más
+q: ¿Qué escribió Martín en su carta? | Que sería el esposo de Lucía | Que sería astronauta / Que nunca se casaría / Que compraría la panadería
+talk: You and an old school friend open a box of letters you wrote as children. Say what you thought life would be like, what you would tell that child today, and what you think will happen in the next twenty years.

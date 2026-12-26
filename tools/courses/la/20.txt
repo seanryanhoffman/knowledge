@@ -1,0 +1,66 @@
+name: For the most beautiful
+goal: Compare people and things: bigger, more beautiful, the best of all
+words: quam, maior, minor, plus, magis, celeriter, multo, iudico, iudex, pomum, praemium, coniunx, sapiens, gloria, uenus, nuptiae, discordia, inuito, humilis, similis, iustus, prudens, lis, pastor, praeter
+- More: the comparative | Where English says "braver" or "more brave", Latin has one ending: *-ior* for men and women, *-ius* for neuters. Take the stem from the genitive: *altus, altī* gives *altior* (higher), *fortis* gives *fortior*, *prūdēns, prūdentis* gives *prūdentior*. *Magis* (more) is used only with a few adjectives that have a vowel before *-us*, such as *magis idōneus*.
+t: case | masculine, feminine | neuter
+t: nominative singular | altior | altius
+t: genitive singular | altiōris | altiōris
+t: dative singular | altiōrī | altiōrī
+t: accusative singular | altiōrem | altius
+t: ablative singular | altiōre | altiōre
+t: nominative, accusative plural | altiōrēs | altiōra
+t: genitive plural | altiōrum | altiōrum
+t: dative, ablative plural | altiōribus | altiōribus
+- Than | Use *quam* and keep the same case on both sides: *Mōns altior est quam mūrus* (The mountain is higher than the wall). Or drop *quam* and put the second thing in the ablative: *Mōns altior est mūrō*. The second way is only for comparing with a nominative or accusative.
+- Much taller, rather tall | "Much" with a comparative is *multō*: *multō altior* (much higher). A comparative without a "than" can also mean "rather" or "too": *Senex stultior est* (The old man is rather foolish).
+- Most and very: the superlative | *-issimus, -a, -um* means both "the most" and "very": *mōns altissimus* is "the highest mountain" or "a very high mountain". The group stands in the genitive: *fortissimus mīlitum* (the bravest of the soldiers). Adjectives in *-er* have *-errimus*: *pulcherrimus*, *celerrimus*. Six in *-ilis* have *-illimus*, among them *facillimus* (easiest), *simillimus* and *humillimus*.
+- The irregular five | The commonest adjectives go their own way, as in English good, better, best. English borrowed most of these: major, minor, optimal, pessimist, maximum, plural. *Plūs* is a noun in the singular and takes a genitive: *plūs vīnī* (more wine).
+t: meaning | plain | more | most
+t: good | bonus | melior | optimus
+t: bad | malus | peior | pessimus
+t: big | magnus | maior | maximus
+t: small | parvus | minor | minimus
+t: much, many | multus | plūs, plūrēs | plūrimus
+- Adverbs | "More bravely" is simply the neuter, *fortius*. "Most bravely" ends in *-ē*: *fortissimē*. Third-declension adjectives make the plain adverb in *-iter*: *fortiter*, *celeriter* (quickly). *Quam* with a superlative means "as ... as possible": *quam celerrimē* (as quickly as possible).
+t: how? | more | most
+t: lātē (widely) | lātius | lātissimē
+t: celeriter (quickly) | celerius | celerrimē
+t: bene (well) | melius | optimē
+t: male (badly) | peius | pessimē
+d: Mōns ___ est quam mūrus. (altus) | altior | masculine: -ior
+d: Flūmen ___ est quam via. (longus) | longius | neuter: -ius
+d: Mīlitēs Rōmānī ___ erant quam hostēs. (fortis) | fortiōrēs | plural: -iōrēs
+d: Fīlia pulchrior est ___. (māter; without quam) | mātre | ablative of comparison
+d: Iūnō ___ est quam aliae deae. (magnus) | maior | irregular
+d: Hoc vīnum ___ est quam illud. (bonus) | melius | neuter of melior
+d: Venus ___ deārum erat. (pulcher) | pulcherrima | -er has -errimus
+d: Ille mīles ___ omnium est. (fortis) | fortissimus | -
+d: Hic labor ___ est. (facilis; very easy) | facillimus | one of the six in -illimus
+d: Nūntius ___ cucurrit quam equus. (celeriter) | celerius | the adverb is the neuter
+d: Cornēlia ___ sapientior est quam hospes. (much) | multō | -
+d: Paris ___ vīnī habet quam frāter. (more) | plūs | plūs with a genitive
+d: This city is bigger than Rome. (use quam) | Haec urbs maior est quam Rōma / Haec urbs maior quam Rōma est | same case on both sides
+d: The bravest of the soldiers was killed. | Fortissimus mīlitum occīsus est / Mīlitum fortissimus occīsus est / Fortissimus mīlitum necātus est | -
+d: Nothing is worse than war. (use quam) | Nihil peius est quam bellum / Nihil est peius quam bellum | nihil is neuter
+d: The judge is very wise. | Iūdex sapientissimus est / Iūdex est sapientissimus | -issimus is also "very"
+d: Come as quickly as possible! (to one) | Venī quam celerrimē / Quam celerrimē venī | quam with a superlative
+f: cases : iudex, coniunx, pomum, lis
+read: Iūdicium Paridis
+> Ad nūptiās deae Thetidis omnēs deī invītātī sunt praeter Discordiam. || All the gods were invited to the wedding of the goddess Thetis, except Discord.
+> Illa, īrātior quam umquam, pōmum aureum inter deās iēcit, in quō scrīptum erat: "Pulcherrimae." || She, angrier than ever, threw a golden apple among the goddesses, on which was written: "For the most beautiful."
+> "Meum est," inquit Iūnō; "nam maxima deārum sum." || "It's mine," said Juno, "for I am the greatest of the goddesses."
+> "At ego sapientior sum," inquit Minerva, "et fortior." || "But I am wiser," said Minerva, "and braver."
+> "Et ego," rīsit Venus, "multō pulchrior sum quam vōs." || "And I," laughed Venus, "am much more beautiful than you."
+> Iuppiter, prūdentissimus deōrum, iūdex esse nōluit: "Paris, iūstissimus pāstōrum, hanc lītem iūdicābit." || Jupiter, the wisest of the gods, did not want to be the judge: "Paris, the fairest of shepherds, will judge this quarrel."
+> Iūnō eī rēgnum maius omnibus aliīs prōmīsit, Minerva maximam in bellō glōriam. || Juno promised him a kingdom greater than all others, Minerva the greatest glory in war.
+> "Ego praemium melius dabō," inquit Venus: "pulcherrimam fēminārum!" || "I will give a better prize," said Venus: "the most beautiful of women!"
+> Ita facillimē vīcit: Paris pōmum Venerī dedit. || So she won very easily: Paris gave the apple to Venus.
+> Sed pulcherrima fēminārum erat Helena, coniūnx rēgis Graecī. || But the most beautiful of women was Helen, the wife of a Greek king.
+> Itaque Graecī et Troiānī decem annōs pugnāvērunt. Nūllum pōmum cārius fuit. || And so the Greeks and Trojans fought for ten years. No apple ever cost more.
+q: Why was Discord angry? | She wasn't invited | She lost a contest / She wanted the apple / Jupiter laughed at her
+q: What was written on the apple? | "For the most beautiful" | "For the wisest" / "For Juno" / "For the bravest"
+q: Why does Jupiter choose Paris? | He doesn't want to judge himself | Paris is a king / Venus asks him to / Paris is his son
+q: What does Juno offer? | A kingdom | Glory in war / A wife / Gold
+q: Why did the apple cost so much? | It led to a ten-year war | It was made of gold / Paris had to buy it / The gods stole it
+ok: Thetidis, prūdentior, prūdentissimus
+talk: You are Paris and must explain your choice to a friend. Compare the three goddesses and their gifts: who was more beautiful, wiser or stronger, which gift was the best, and what was worse than you expected.

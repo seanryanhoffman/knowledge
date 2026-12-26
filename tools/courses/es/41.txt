@@ -1,0 +1,90 @@
+name: How people really talk
+goal: Sound natural: fillers, reactions, idioms and polite softening, and know the rude words when you hear them
+words: broma, lengua, onda, tontería, rato, maldito, exagerar, güey, piano, ironía, susto, gracioso, cotidiano, insulto, risa, bromear, amistoso
+- Fillers buy you time | Every language has small words that keep the turn while you think. Use the Spanish ones and even your pauses will sound Spanish; "um" and "you know" break the spell at once.
+t: filler | what it does
+t: bueno... | opens an answer, or changes the subject
+t: pues... | "well...", thinking or drawing a conclusion
+t: este... | "um" in Mexico and much of Latin America
+t: o sea | "I mean", "in other words"
+t: a ver | "let's see"
+t: es que... | "the thing is...", before an excuse
+t: ¿no?, ¿verdad? | "right?", at the end of a sentence
+- React, or they will think you are not listening | Good listeners make noise in Spanish: *¿En serio?* (Really?), *¡No me digas!* (You don't say!), *¡Qué lástima!*, *¡Qué horror!*, *Ya* (I see), *Claro*, *Con razón* (No wonder). In Mexico you will hear *¡Qué padre!* (How cool!), *¡Órale!* (Wow; all right), *Ándale* (Come on; that's it) and *Ni modo* (Oh well, nothing to be done).
+- Idioms worth having | An idiom means something its words don't say. Learn it whole and change only the verb.
+t: idiom | word by word | what it means
+t: tomarle el pelo a alguien | take someone's hair | to pull someone's leg
+t: meter la pata | put the paw in | to put your foot in it
+t: costar un ojo de la cara | cost an eye of the face | to cost an arm and a leg
+t: estar en las nubes | be in the clouds | to be daydreaming
+t: ponerse las pilas | put in the batteries | to get your act together
+t: no tener pelos en la lengua | have no hairs on the tongue | to speak bluntly
+t: echar la casa por la ventana | throw the house out the window | to spare no expense
+t: hacerse bolas (Mexico) | make oneself balls | to get confused
+- Soften what you ask for | A bare *Quiero* or *Dame* can sound like an order. Put it in the imperfect or the conditional: *Quería preguntarte algo*, *¿Podrías ayudarme?*, *¿Te importaría esperar?* Diminutives shrink the favor: *un momentito*, *un favorcito*. And a negative question leaves room for a no: *¿No tendrás un lápiz?* (You wouldn't happen to have a pencil?).
+- Say no without a no | In Mexico and in much of Latin America a flat *no* feels rough. People say *Es que no puedo*, *Ahorita no, gracias*, *A ver si puedo* or *Yo te aviso* (I'll let you know). Often this last one is already the no. Do the same: a short reason, then thanks.
+- *Dar* and the feelings | *Dar* + noun with an indirect pronoun is everywhere: *me da miedo* (it scares me), *me da risa* (it makes me laugh), *me da flojera* (I can't be bothered, Mexico), *me da igual* (I don't care). *Me da pena* means "it makes me sad" in Spain and "I'm embarrassed" in Mexico and Central America.
+- Rude words, to understand | You will hear them in every film, so know their strength. Mild ones anyone can say: *caray, híjole, rayos*. Among friends in Mexico: *güey* (dude) and *no manches* (no way), the clean version of a rude phrase. Strong: *pinche* (damn, Mexico), *joder* and *coño* (Spain, frequent), *mierda, carajo, cabrón*. The last can insult or praise, depending on the voice. A foreign accent makes them sound harsher, so listen first and leave them alone.
+d: ¿Me estás tomando el ___? (idiom: pulling my leg) | pelo | tomarle el pelo a alguien
+d: Metí la ___: le pregunté por su esposo y están divorciados. (idiom: put my foot in it) | pata | meter la pata
+d: Ese coche me costó un ___ de la cara. (idiom) | ojo | an arm and a leg in English
+d: Ponte las ___, que el examen es mañana. (idiom: get your act together) | pilas | ponerse las pilas
+d: Perdón, no te oí, estaba en las ___. (idiom: daydreaming) | nubes | estar en las nubes
+d: Me ___ miedo las alturas. (dar) | dan | las alturas is the subject
+d: ¿No ___ un lápiz? (tener, tú, softened with the future) | tendrás | a gentle question
+d: ¿Te ___ cerrar la ventana? (importar, softened) | importaría | conditional: polite
+d: ___ preguntarle algo, señora. (querer, yo, softened) | Quería / Quisiera | not quiero
+d: I don't care. (dar) | Me da igual / A mí me da igual | -
+d: The thing is, I can't go today. | Es que no puedo ir hoy / Es que hoy no puedo ir / Es que yo no puedo ir hoy / Es que hoy no puedo | es que opens an excuse
+d: You don't say! (to a friend) | ¡No me digas! / No me digas | subjunctive: a negative command
+d: She says what she thinks; she doesn't mince words. (only the second half, with the idiom of the tongue) | No tiene pelos en la lengua / Ella no tiene pelos en la lengua | -
+d: Could you help me with the boxes? (tú, poder, softened) | ¿Podrías ayudarme con las cajas? / ¿Me podrías ayudar con las cajas? / ¿Tú podrías ayudarme con las cajas? | conditional
+d: What a pity! (lástima) | ¡Qué lástima! / Qué lástima | -
+d: It makes me laugh. (dar, risa) | Me da risa | -
+d: They spared no expense at the wedding. (echar, preterite, en la boda) | Echaron la casa por la ventana en la boda / En la boda echaron la casa por la ventana / Ellos echaron la casa por la ventana en la boda | echar la casa por la ventana
+f: conditional : poder, importar, tener, deber
+f: future : tener, estar, haber
+read: Un favorcito
+> Es sábado, son las ocho de la mañana y suena el teléfono de Toño. || It's Saturday, it's eight in the morning, and Toño's phone rings.
+> Paco: ¿Qué onda, güey? ¿Estabas dormido? || Paco: What's up, dude? Were you asleep?
+> Toño: No, no... Bueno, sí. ¿Qué pasó? || Toño: No, no... Well, yes. What's happened?
+> Paco: Nada, nada. Este... es que quería pedirte un favorcito. || Paco: Nothing, nothing. Um... the thing is, I wanted to ask you a tiny favor.
+> Toño: A ver. || Toño: Let's hear it.
+> Paco: ¿Te acuerdas de que hoy me cambio de departamento? || Paco: You remember I'm moving to a new apartment today?
+> Toño: ¿Hoy? ¿No era el mes que entra? || Toño: Today? Wasn't it next month?
+> Paco: Pues sí, pero me hice bolas con las fechas. O sea, metí la pata. || Paco: Well, yes, but I got the dates mixed up. I mean, I messed up.
+> Paco: Y entonces pensé: a lo mejor Toño no tiene nada que hacer. || Paco: And so I thought: maybe Toño has nothing to do.
+> Toño: Híjole, Paco. Es que hoy está complicado... || Toño: Oh boy, Paco. The thing is, today is complicated...
+> Paco: Son cuatro cajitas, te lo juro. Un ratito y ya. Y yo invito los tacos. || Paco: It's four little boxes, I swear. A little while and that's it. And the tacos are on me.
+> Toño: ¿Cuatro cajitas? || Toño: Four little boxes?
+> Paco: Bueno, y un sofá. || Paco: Well, and a sofa.
+> Toño: ¿Y no le puedes decir a tu hermano? || Toño: And can't you ask your brother?
+> Paco: Le dije, pero me salió con que «a ver si puede». Ya sabes lo que eso significa. || Paco: I did, but he came out with "I'll see if I can". You know what that means.
+> Toño: Sí, que no. ¿Y en qué piso vives ahora? || Toño: What floor do you live on?
+> Paco: En el quinto. Pero hay elevador. || Paco: The fifth. But there's an elevator.
+> Toño: Ah, menos mal. || Toño: Ah, thank goodness.
+> Paco: O sea, hay elevador, pero no funciona. || Paco: I mean, there is an elevator, but it doesn't work.
+> Toño: No manches. ¿Me estás tomando el pelo? || Toño: No way. Are you pulling my leg?
+> Paco: Ojalá. Mira, si no puedes, no pasa nada, ¿eh? Yo entiendo. Lo subo yo solito, con mi espalda mala. || Paco: I wish. Look, if you can't, it's no problem, OK? I understand. I'll carry it up all by myself, with my bad back.
+> Toño: Ay, ya, no exageres. ¿A qué hora? || Toño: Oh, stop it, don't exaggerate. What time?
+> Paco: Pues... estoy abajo. || Paco: Well... I'm downstairs.
+> Toño: ¿Abajo de dónde? || Toño: Downstairs where?
+> Paco: De tu casa. Con el camión. Y como que ya no me puedo estacionar aquí. || Paco: At your place. With the truck. And I sort of can't park here any longer.
+> Toño se asomó por la ventana. Paco le hizo una seña con la mano y le enseñó dos cafés. || Toño leaned out of the window. Paco waved at him and held up two coffees.
+> Toño: Oye, ¿y por qué hay un piano en el camión? || Toño: Hey, and why is there a piano in the truck?
+> Paco: Ah, sí. De eso también te quería hablar. || Paco: Oh, right. I wanted to talk to you about that too.
+> Hubo un silencio largo. || There was a long silence.
+> Toño: Me debes una, güey. Me debes como veinte. || Toño: You owe me one, dude. You owe me about twenty.
+> Paco: Por eso te quiero. ¡Ándale, que se enfría el café! || Paco: That's why I love you. Come on, the coffee's getting cold!
+> A las seis de la tarde el piano seguía en la escalera, entre el tercer piso y el cuarto. || At six in the evening the piano was still on the stairs, between the third floor and the fourth.
+> Los vecinos, que al principio se quejaban, acabaron por traer sillas. || The neighbors, who had complained at first, ended up bringing chairs.
+> Una señora del segundo, que no tenía pelos en la lengua, les dijo: || A lady from the second floor, who was not one to mince words, told them:
+> —Ya déjenlo ahí, muchachos, y que alguien toque algo. || "Just leave it there, boys, and somebody play something."
+> Paco no sabía tocar. Toño sí. || Paco couldn't play. Toño could.
+q: ¿Qué error cometió Paco? | Confundió la fecha de la mudanza | Perdió las llaves / Llamó a otra persona / Rompió el sofá
+q: ¿Qué problema tiene el elevador? | No funciona | Es muy pequeño / Está ocupado / Solo llega al tercer piso
+q: ¿Dónde está Paco cuando llama? | Frente a la casa de Toño | En su departamento nuevo / En una taquería / En la escalera
+q: ¿Qué quiere decir Toño con «Me debes una»? | Que Paco tendrá que devolverle el favor | Que Paco le debe una caja / Que quiere otro café / Que no piensa ayudar
+q: ¿Dónde quedó el piano a las seis? | En la escalera | En la calle / En el quinto piso / En casa de la señora
+talk: A friend calls to ask for a very big favor and pretends that it is small. React, hesitate, try to get out of it politely, and in the end agree on something, with fillers and at least two idioms.
+ok: Toño, Paco, manches, favorcito, cajitas, solito
