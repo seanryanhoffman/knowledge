@@ -2,6 +2,127 @@
  "month": "2026-12",
  "days": [
   {
+   "date": "2026-12-27",
+   "headline": "Israel killed Hezbollah's military chief near Beirut and struck eastern Lebanon the next day; at least 22 US refuelling aircraft moved to Florida as Trump weighs action against Cuba; Russian strikes hit Ukraine's power supply again after the truce.",
+   "stories": [
+    {
+     "t": "An Israeli air strike south of Beirut on 26 December 2026 killed Bilal Abu Issa, Hezbollah's military chief of staff.",
+     "d": "Hezbollah confirmed the death on 27 December. Israel says he was leading efforts to rebuild the group's forces and was an 'immediate threat', for which it gave no public evidence in these reports. It is the first Israeli strike this close to the capital since June, when a US-brokered ceasefire was agreed. On 27 December Israel carried out a wave of strikes in the eastern Bekaa Valley; no full casualty count had been given. President Joseph Aoun called the attacks a 'flagrant violation' of Lebanon's sovereignty. Israel's army is on alert for retaliation, and none had been reported.",
+     "area": "conflict",
+     "p": 98,
+     "impact": 40,
+     "src": [
+      [
+       "Al Jazeera, 27 Dec 2026",
+       "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut"
+      ],
+      [
+       "CBS News, 27 Dec 2026",
+       "https://www.cbsnews.com/news/israel-strike-targets-hezbollah-chief-bilal-abu-issa/"
+      ],
+      [
+       "ABC News, 27 Dec 2026",
+       "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063"
+      ]
+     ]
+    },
+    {
+     "t": "The US military moved at least 22 aerial refuelling aircraft to Florida in a single day, by 26 December 2026.",
+     "d": "The count is AFP's, from public flight-tracking data; the Miami Herald counted at least 16 arriving on 25 and 26 December, at MacDill Air Force Base and Cecil Airport. Such aircraft would be needed for a sustained air operation, but their arrival does not show that an attack on Cuba has been ordered. A Pentagon official told Voice of America the movements were routine training, and US Southern Command declined to explain them. President Trump said on 24 December that he would decide within weeks. US officials told the Wall Street Journal that Cuba is assessed to have few drones and no clear intent to use them against the US.",
+     "area": "conflict",
+     "p": 93,
+     "impact": 40,
+     "src": [
+      [
+       "The Defense Post, 26 Dec 2026",
+       "https://thedefensepost.com/2026/12/26/us-moves-22-tanker-planes-to-florida-amid-cuba-tensions-report/"
+      ],
+      [
+       "Miami Herald via Yahoo News, 26 Dec 2026",
+       "https://www.yahoo.com/news/politics/articles/air-force-tankers-land-florida-154607560.html"
+      ]
+     ]
+    },
+    {
+     "t": "Russian attacks from the night of 26 December to the morning of 27 December 2026 damaged energy facilities in eight regions of Ukraine.",
+     "d": "President Zelensky named the regions and said four people were killed and 12 injured. Local authorities' reports for the whole past day add up to at least 10 killed and 36 injured, most of them in Kharkiv and Donetsk regions near the front. Ukraine's Energy Ministry reported power cuts in Kyiv and five regions, and parts of Kyiv had no running water. The air force counted 229 drones, 192 of them stopped. Zelensky, citing Ukrainian intelligence, says Russia is saving missiles for a large attack at the end of the year, which cannot be checked; the next agreed pause is due to start on 31 December.",
+     "area": "conflict",
+     "p": 90,
+     "impact": 35,
+     "src": [
+      [
+       "Kyiv Independent, 27 Dec 2026",
+       "https://kyivindependent.com/russian-attacks-kill-10-injure-36-across-ukraine-over-past-day-leaving-six-regions-partially-without-power/"
+      ],
+      [
+       "Ukrainska Pravda via MY.UA, 27 Dec 2026",
+       "https://my.ua/en/news/cluster/2026-12-27-zelenskii-rosiiani-poshkodili-energetiku-u-8-regionakh-ukrayini-chetvero-liudei-zaginuli/fb381bae-1255-cbc9-5607-3555724fe06f"
+      ]
+     ],
+     "recheck": true
+    },
+    {
+     "t": "A mudslide near San Gabán, in Peru's Puno region, on 21 December 2026 killed at least 73 people.",
+     "d": "The mayor gave 73 on 25 December, and the regional emergency centre has since listed 74 dead and 57 injured. Counts of the missing run from about 50 to 60, so the toll will probably rise. The slide buried about 2 km of highway and swept away two long-distance buses. In Ecuador, floods and landslides on 24 and 25 December killed at least 17 people in Esmeraldas province. The World Meteorological Organization, as cited by the Irish Times, links the rain around San Gabán to the strongest El Niño on record; that raises the odds of such rain and does not by itself prove the cause of one slide.",
+     "area": "climate",
+     "p": 95,
+     "impact": 35,
+     "src": [
+      [
+       "Irish Times, 26 Dec 2026",
+       "https://www.irishtimes.com/world/americas/2026/12/26/ecuador-landslides-kill-at-least-17-as-mudslide-death-toll-in-peru-climbs-over-70/"
+      ],
+      [
+       "Infobae (in Spanish), 26 Dec 2026",
+       "https://www.infobae.com/peru/2026/12/26/puno-en-emergencia-por-el-huaico-de-san-gaban-72-muertos-57-heridos-y-31-desaparecidos-tras-el-deslizamiento-en-thiuni/"
+      ]
+     ]
+    },
+    {
+     "t": "Debris from a Houthi cruise missile intercepted over Riyadh on 26 December 2026 killed two women.",
+     "d": "Saudi civil defence gave the toll, with 24 injured, and The National reports they are the first deaths in the capital from this fighting since October. The Houthis had not immediately confirmed firing the missile. The same day a drone hit a school sheltering displaced people in Taiz, Yemen, killing seven civilians, according to Yemen's government and two medical workers who spoke to Reuters; the government blames the Houthis, who had not commented. Houthi-run media say Saudi strikes on Sanaa then hit the presidential palace, a power plant and a warehouse, injuring seven; this is not independently verified.",
+     "area": "conflict",
+     "p": 95,
+     "impact": 30,
+     "src": [
+      [
+       "Asharq Al-Awsat, 26 Dec 2026",
+       "https://english.aawsat.com/gulf/5357151-civil-defense-2-women-killed-24-injured-debris-intercepted-houthi-missile-riyadh"
+      ],
+      [
+       "The National, 26 Dec 2026",
+       "https://thenationalnews.com/news/mena/2026/12/26/two-women-killed-by-debris-of-houthi-cruise-missile-in-riyadh"
+      ],
+      [
+       "Arab Times, 27 Dec 2026",
+       "https://www.arabtimesonline.com/news/iran-backed-houthis-say-saudi-strikes-hit-presidential-palace-power-plant-in-sanaa/"
+      ]
+     ]
+    },
+    {
+     "t": "Iraq put its security forces on their highest alert nationwide on 26 December 2026 after the militia Kataib Hezbollah told people to stay at least 250 metres from the US Embassy in Baghdad.",
+     "d": "The Iran-aligned militia issued the warning after Iraqi forces arrested some of its members, including commanders. Prime Minister Ali al-Zaidi has ordered it to disarm. No attack on the embassy had been reported by the morning of 27 December. Iraqi News, citing an unnamed source, says a mediator then got some detainees freed and the militia told its fighters to pause; the government has not confirmed a deal, and reports differ on how many were released.",
+     "area": "conflict",
+     "p": 97,
+     "impact": 30,
+     "src": [
+      [
+       "Al Jazeera, 26 Dec 2026",
+       "https://www.aljazeera.com/news/2026/12/26/iraq-deploys-forces-kataib-hezbollah-issues-us-embassy-alert-what-we-know"
+      ],
+      [
+       "KATU, 26 Dec 2026",
+       "https://katu.com/news/nation-world/iraq-raises-security-alert-after-militia-threat-near-us-embassy-in-baghdad"
+      ],
+      [
+       "Iraqi News, 27 Dec 2026",
+       "https://www.iraqinews.com/iraq/hadi-al-amiri-brokers-calm-al-zaidi-kataib-hezbollah-december-27-2026/"
+      ]
+     ]
+    }
+   ]
+  },
+  {
    "date": "2026-12-26",
    "headline": "Russia fired missiles at Kyiv about an hour after the Christmas truce ended; confirmed Ebola deaths in DR Congo passed 7,000; Trump said he will decide on military action against Cuba within weeks.",
    "stories": [
