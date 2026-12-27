@@ -1,0 +1,78 @@
+name: The passé simple: the past of books
+goal: Read novels, tales and history in the tense they are written in
+words: vaincre, périr, surgir, bondir, songer, évanouir, traversée, corde, tempête, aube, jadis, soudainement, aussitôt, brume, falaise, redouter, efforcer, héros, ballon, nu, récit, conte, littéraire, gonfler, plomb, bagage, atterrissage, reculer, conquérir, survoler, épée, empereur, emporter, ôter, ruse
+- A tense for the page | *Il ouvrit la porte et entra*: this is the *passé simple*. It says exactly what *il a ouvert la porte et il est entré* says, but only in writing: novels, fairy tales, history books, now and then a sports report. Nobody uses it at the table or in a letter. You will need it to read, hardly ever to speak, and most of what you meet is "he", "she" and "they".
+- Three sets of endings | Verbs in *-er* take *-a*, *-èrent*. Most of the others take *-it*, *-irent*, and a group with *u* takes *-ut*, *-urent*. *Venir* and *tenir* have a sound of their own: *il vint, ils vinrent*. The final consonants are silent, so *parlai* and *parlais* sound alike to most people.
+t: person | parler | finir | vouloir | venir
+t: je | parlai | finis | voulus | vins
+t: tu | parlas | finis | voulus | vins
+t: il, elle, on | parla | finit | voulut | vint
+t: nous | parlâmes | finîmes | voulûmes | vînmes
+t: vous | parlâtes | finîtes | voulûtes | vîntes
+t: ils, elles | parlèrent | finirent | voulurent | vinrent
+- The ones you must know by sight | These verbs are on every page. The past participle is often a good hint: *eu, il eut; su, il sut; mis, il mit*. The dangerous one is *fut*, which comes from *être*, while *fit* comes from *faire*.
+t: verb | il, elle | ils, elles
+t: être | fut | furent
+t: avoir | eut | eurent
+t: faire | fit | firent
+t: voir | vit | virent
+t: prendre | prit | prirent
+t: mettre | mit | mirent
+t: savoir | sut | surent
+t: pouvoir | put | purent
+t: devoir | dut | durent
+t: mourir | mourut | moururent
+t: naître | naquit | naquirent
+t: vivre | vécut | vécurent
+- Same spelling, other tense | *Il dit* and *il finit* can be present or past, and *il vit* is either "he lives" (*vivre*) or "he saw" (*voir*). Look at the neighbors: if the verbs around it are in the *passé simple*, so is this one.
+- The *imparfait* stays | The division of labor from unit 19 doesn't change. The *imparfait* paints the scene, the *passé simple* brings the event: *Il faisait nuit quand ils arrivèrent*. A row of *passé simple* forms is a row of actions, one after the other: *Il se leva, prit son chapeau et sortit*.
+- Just before that: *il eut fini* | After *quand, dès que, aussitôt que* and *après que*, a book uses *avoir* or *être* in the *passé simple* with the participle for what was finished first: *Dès qu'il eut fini, il se leva* (As soon as he had finished, he got up), *Quand ils furent partis, elle pleura*.
+- A hat on the vowel | *Qu'il fût, qu'il eût, qu'il vînt, qu'il parlât* are the old past subjunctive: *Elle attendit qu'il fût parti* (She waited until he had left). The hat tells it apart from *fut* and *eut*. Today everyone writes the present instead. *Il eût* and *il fût* with a participle can also stand for the conditional: *Il eût été facile de mentir* (It would have been easy to lie).
+- The furniture of old stories | A few words tell you at once that you are in a book. *Jadis* is "in days gone by", *aussitôt* "at once", *soudain* "suddenly". *Or* has nothing to do with gold here: it means "now" and announces something important. *Ne ... point* is *ne ... pas*. And *Il était une fois* is "Once upon a time".
+d: Il ___ la porte et sortit. (ouvrir, passé simple) | ouvrit | -
+d: Les deux hommes ___ toute la nuit. (parler, passé simple) | parlèrent | -
+d: Elle ___ peur et s'enfuit. (avoir, passé simple) | eut | -
+d: Ce ___ une longue nuit. (être, passé simple) | fut | -
+d: Le roi ___ en 1715. (mourir, passé simple) | mourut | -
+d: Un soir, un inconnu ___ frapper à leur porte. (venir, passé simple) | vint | -
+d: Ils ne ___ pas quoi répondre. (savoir, passé simple) | surent | -
+d: Il faisait nuit quand ils ___ au village. (arriver, passé simple) | arrivèrent | event on a scene
+d: Le soldat ___ la main sur son épée. (mettre, passé simple) | mit | -
+d: Dès qu'il ___ fini, il se leva. (avoir, in a book) | eut | finished just before
+d: « Ils furent » vient du verbe « ___ ». (infinitive) | être | faire gives firent
+d: Dans un roman : « Elle vécut à Rome. » Dans une conversation : « Elle ___ à Rome. » (vivre, passé composé) | a vécu | -
+d: He took his hat and left. (as in a novel: prendre, chapeau, partir) | Il prit son chapeau et partit | -
+d: They did not answer. (ils, as in a novel: répondre) | Ils ne répondirent pas / Ils ne répondirent point | -
+d: She saw the sea and smiled. (as in a novel: voir, sourire) | Elle vit la mer et sourit | -
+d: Once upon a time there was a king. (the way tales begin; il était) | Il était une fois un roi | -
+d: They lived happily and had many children. (the way tales end; vivre, heureux, avoir, beaucoup) | Ils vécurent heureux et eurent beaucoup d'enfants | -
+f: passé simple : être, avoir, faire, venir, voir, prendre
+f: passé simple : parler, finir, vouloir, savoir, mettre, devoir
+read: Deux hommes et un ballon
+> Le 7 janvier 1785, vers une heure de l'après-midi, un ballon quitta les falaises de Douvres. Il emportait deux hommes qui ne s'aimaient guère. || On January 7, 1785, around one in the afternoon, a balloon left the cliffs of Dover. It was carrying two men who had little love for each other.
+> Jean-Pierre Blanchard, Français, vivait de ses vols. John Jeffries, médecin américain, avait payé celui-ci. || Jean-Pierre Blanchard, a Frenchman, lived by his flights. John Jeffries, an American doctor, had paid for this one.
+> Blanchard aurait préféré traverser la Manche seul, car la gloire se partage mal. || Blanchard would have preferred to cross the Channel alone, for glory is hard to share.
+> On raconte même qu'il cacha une ceinture de plomb sous ses habits, afin de prouver que le ballon ne pouvait porter deux personnes. La ruse fut découverte. || They even say that he hid a belt of lead under his clothes, in order to prove that the balloon could not carry two people. The trick was discovered.
+> Il fallut donc partir ensemble. || So they had to leave together.
+> Dans la nacelle, Blanchard avait mis de grandes rames, avec lesquelles il comptait diriger le ballon. Elles ne servirent à rien. || In the basket Blanchard had put big oars, with which he meant to steer the balloon. They were of no use at all.
+> Au premier tiers du voyage, on commença à descendre. Ils jetèrent le sable qu'ils avaient emporté. || A third of the way across, they began to go down. They threw out the sand they had brought along.
+> Le ballon remonta, hésita, puis redescendit. Ils jetèrent les livres et les provisions. || The balloon rose, hesitated, then went down again. They threw out the books and the provisions.
+> La côte française apparut enfin dans la brume, mais la mer montait vers eux plus vite que la terre. || At last the French coast appeared in the mist, but the sea was coming up toward them faster than the land.
+> Les rames partirent à leur tour, puis l'ancre et les cordes. || The oars went in their turn, then the anchor and the ropes.
+> Quand il ne resta plus rien, les deux hommes se regardèrent. || When there was nothing left, the two men looked at each other.
+> Blanchard ôta son manteau. Jeffries fit de même. Blanchard ôta son pantalon. || Blanchard took off his coat. Jeffries did the same. Blanchard took off his pants.
+> C'est ainsi que les vainqueurs de la Manche s'approchèrent du royaume de France, à moitié nus, au mois de janvier. || And that is how the conquerors of the Channel approached the kingdom of France, half naked, in the month of January.
+> Ils songeaient déjà à couper la nacelle, quand soudain, sans qu'ils pussent dire pourquoi, le ballon s'éleva. || They were already thinking of cutting away the basket when suddenly, without their being able to say why, the balloon rose.
+> Il passa au-dessus de la plage, des champs et des premiers arbres, plus haut qu'il n'était monté de tout le voyage. || It passed over the beach, the fields and the first trees, higher than it had risen during the whole journey.
+> Un peu avant quatre heures, il descendit dans la forêt de Guînes. Les deux hommes saisirent des branches et s'arrêtèrent enfin. || A little before four o'clock it came down in the forest of Guînes. The two men grabbed some branches and came to a stop at last.
+> Des gens accoururent. Ils virent deux messieurs presque nus descendre du ciel, et leur prêtèrent des vêtements. || People came running. They saw two almost naked gentlemen come down from the sky, and lent them some clothes.
+> Le roi donna une pension à Blanchard, et l'on éleva une colonne à l'endroit où ils étaient tombés. Elle s'y trouve toujours. || The king gave Blanchard a pension, and a column was put up on the spot where they had come down. It is still there.
+> De tout ce qu'ils avaient emporté, ils sauvèrent quelques lettres. Ce fut sans doute le premier courrier qui franchit une mer par les airs. || Of all they had taken along, they saved a few letters. It was probably the first mail to cross a sea through the air.
+> Quant au pantalon, la Manche ne le rendit jamais. || As for the pants, the Channel never gave them back.
+q: Pourquoi Blanchard cacha-t-il du plomb sous ses habits ? | Pour partir sans Jeffries | Pour descendre plus vite / Pour avoir chaud / Pour le vendre en France
+q: À quoi servirent les rames ? | À rien | À diriger le ballon / À remonter / À arrêter le ballon
+q: Pourquoi jetèrent-ils leurs vêtements ? | Pour être plus légers | Parce qu'ils avaient chaud / Parce qu'ils étaient mouillés / Pour appeler au secours
+q: Où finit le voyage ? | Dans une forêt | Dans la mer / Sur une plage / Dans un château
+q: Que sauvèrent-ils ? | Des lettres | Des livres / Une ancre / Un pantalon
+talk: Tell an old tale or a piece of history as a French storyteller would, starting with "Il était une fois". The tutor plays a child who keeps asking what happened next.
+ok: Douvres, Jean-Pierre, Blanchard, John, Jeffries, Guînes, Manche, Rome

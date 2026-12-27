@@ -1,0 +1,75 @@
+name: Family, age and what you have
+goal: Talk about your family, say how old people are and what there is
+words: avoir, il y a, mon, ton, son, notre, votre, leur, mère, père, frère, sœur, fils, mari, parent, maman, papa, bébé, grand-mère, grand-père, grands-parents, oncle, tante, cousin, neveu, nièce, famille, âge, an, faim, soif, chaud, froid, peur, besoin, raison, trois, quatre, cinq, six, sept, huit, neuf, dix, vingt, trente, quarante, cheveu, œil, tête, mort, eux, lui
+- To have: avoir | Short, irregular and needed every day. The liaisons do the work here: *nous*, *vous*, *ils* and *elles* all put a z in front of the verb, and *on* puts an n there.
+t: person | avoir | sound | meaning
+t: je | j'ai | zhay | I have
+t: tu | as | tü ah | you have (one friend)
+t: il, elle | a | ee-la, el-la | he, she has
+t: on | a | ohⁿ-na | we have
+t: nous | avons | noo-za-vohⁿ | we have
+t: vous | avez | voo-za-vay | you have (polite, or several)
+t: ils, elles | ont | eel-zohⁿ, el-zohⁿ | they have
+- They have or they are? | *Ils ont* is (eel-zohⁿ), with a buzzing z, and means "they have". *Ils sont* is (eel-sohⁿ), with a hissing s, and means "they are". That one sound is the only difference, so practice the pair aloud: *Ils ont un chien. Ils sont gentils.*
+- One to ten | You need numbers now for ages and families; the rest come in unit 8. Several of them change their ending with the next word. *Six* and *dix* are (seess) and (deess) alone, (see) and (dee) before a consonant, and (seez) and (deez) before a vowel. In *neuf ans* the f sounds like v: (nuh-vahⁿ).
+t: number | sound | number | sound
+t: un, une | aⁿ, ün | six | seess
+t: deux | duh | sept | set
+t: trois | trwa | huit | weet
+t: quatre | katr | neuf | nuhf
+t: cinq | saⁿk | dix | deess
+t: vingt (20) | vaⁿ | trente (30) | trahⁿt
+- You have your age | French says "I have thirty years": *J'ai trente ans* (zhay trahⁿ-tahⁿ). The word *ans* can't be left out, and *être* is wrong here, so "je suis trente" makes no sense to a French ear. Ask a friend *Tu as quel âge ?* and a stranger *Quel âge avez-vous ?*
+- Hungry, cold, right | A whole group of English "to be" phrases take *avoir*. *J'ai froid* means "I'm cold". Don't say *je suis chaud* for "I'm hot": it is slang for being turned on, or eager. *Avoir besoin de* means "to need": *J'ai besoin de toi* (I need you).
+t: French | English
+t: avoir faim (faⁿ), avoir soif (swaf) | to be hungry, to be thirsty
+t: avoir chaud (shoh), avoir froid (frwa) | to be hot, to be cold
+t: avoir peur de (puhr) | to be afraid of
+t: avoir raison (reh-zohⁿ), avoir tort (tor) | to be right, to be wrong
+t: avoir sommeil (so-may) | to be sleepy
+- My, your, his, her | The word follows the thing that is owned, not the owner. *Sa voiture* is "his car" or "her car", because *voiture* is feminine; *son père* is "his father" or "her father". Before a vowel, *ma*, *ta* and *sa* turn into *mon*, *ton* and *son*, even for a woman: *mon amie Julie* (mohⁿ-na-mee).
+t: English | masculine | feminine | plural
+t: my | mon père | ma mère | mes parents
+t: your (a friend's) | ton père | ta mère | tes parents
+t: his, her, its | son père | sa mère | ses parents
+t: our | notre père | notre mère | nos parents
+t: your (polite, or several) | votre père | votre mère | vos parents
+t: their | leur père | leur mère | leurs parents
+- There is, there are | *Il y a* (eel ya, and in quick speech just ya) covers both "there is" and "there are", and never changes: *Il y a un chat dans le jardin*, *Il y a deux chats dans le jardin*. English speakers look for a plural form; there isn't one. Raise your voice and it is a question: *Il y a un problème ?*
+- Family words with a trap | *Femme* is (fam) and means "woman" and "wife"; *fille* (fee-y) is "girl" and "daughter". *Fils* (feess, son) is one of the few words whose final s you do hear. *Les parents* are your parents, but also relatives in general. *Grand* and *petit* build the generations: *la grand-mère* (grandmother), *le petit-fils* (grandson), *la petite-fille* (granddaughter), *les petits-enfants* (grandchildren).
+d: J'___ deux sœurs. (avoir) | ai | -
+d: Vous ___ un chien ? (avoir) | avez | -
+d: Mes parents ___ une grande maison. (avoir) | ont | -
+d: Tu ___ quel âge ? (avoir) | as | you "have" your age
+d: Léa a dix ___. (years) | ans | never left out
+d: C'est ___ mère. (my) | ma | -
+d: C'est ___ amie Julie. (my) | mon | before a vowel, even for a woman
+d: Paul cherche ___ voiture. (his) | sa | la voiture, so sa
+d: Nous cherchons ___ clés. (our) | nos | -
+d: Ils habitent chez ___ parents. (their) | leurs | several parents
+d: ___ trois chambres dans la maison. (there are) | Il y a / Y a | -
+d: I'm twenty years old. | J'ai vingt ans | -
+d: I'm hungry. | J'ai faim / Moi, j'ai faim | -
+d: Her brother is a doctor. | Son frère est médecin / Son frère est docteur | frère is masculine, so son
+d: We are cold. (use on) | On a froid | -
+d: They have three children. (a man and a woman) | Ils ont trois enfants | say it with a z
+d: There is a cat in the garden. | Il y a un chat dans le jardin / Dans le jardin, il y a un chat | -
+d: You're right. (to a friend) | Tu as raison / T'as raison | -
+f: present : avoir, être
+read: La photo de famille
+> Tom et Léa regardent une photo. || Tom and Léa are looking at a photo.
+> Tom: C'est ta famille ? || Tom: Is that your family?
+> Léa: Oui. Là, ce sont mes parents. Ma mère a quarante ans. || Léa: Yes. Those are my parents there. My mother is forty.
+> Tom: Et la dame avec le chapeau ? || Tom: And the lady with the hat?
+> Léa: C'est ma grand-mère. Elle a six enfants et dix petits-enfants ! || Léa: That's my grandmother. She has six children and ten grandchildren!
+> Tom: Tu as des frères et sœurs ? || Tom: Do you have brothers and sisters?
+> Léa: Il y a Max, le bébé de la famille. Il a trois ans. Il a toujours faim, et il a peur du chat des voisins. || Léa: There's Max, the baby of the family. He's three. He's always hungry, and he's afraid of the neighbors' cat.
+> Tom: Il est sur la photo ? || Tom: Is he in the photo?
+> Léa: Oui, là, dans le jardin, devant sa maison. || Léa: Yes, there, in the garden, in front of his house.
+> Tom: Sa maison ? Il a trois ans et il a une maison ? || Tom: His house? He's three and he has a house?
+> Léa: Bien sûr. Max, c'est notre chien ! || Léa: Of course. Max is our dog!
+q: How many grandchildren does the grandmother have? | Ten | Three / Six / Forty
+q: What is Max afraid of? | The neighbors' cat | The dark / The grandmother / Dogs
+q: Where is Max in the photo? | In the garden | On a chair / Next to his mother / In the kitchen
+q: Why does Max have his own house? | He is a dog | He is forty / He is rich / He lives with the neighbors
+talk: You show a new friend a photo of your family, real or invented. Say who everyone is, how old they are, what they have and what they are afraid of, and ask about your friend's family.

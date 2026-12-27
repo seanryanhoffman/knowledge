@@ -1,0 +1,65 @@
+name: Making your case
+goal: Build an argument, grant a point, answer an objection and conclude
+words: argument, débat, conclusion, certes, néanmoins, d'une part, contester, convaincant, nuancer, contradiction, raisonnable, hygiène, coutume, saluer, embarras, thèse, synthèse, quoique, hors de question, soi-disant, adversaire, quant, toutefois, hypocrite, convivial, distinguer, tendre, opposer, inacceptable
+- The words that hold it together | French readers expect to see where an argument is going, so connectors carry more weight than in English. The formal ones belong to writing, talks and debates. Put them first in the sentence, followed by a comma, or just after the verb.
+t: to do this | everyday | more formal
+t: put in order | d'abord, ensuite, enfin | d'une part..., d'autre part
+t: add | en plus, et puis | de plus, en outre
+t: contrast | mais, par contre | cependant, toutefois, néanmoins, en revanche
+t: give a reason | parce que, comme | car, puisque, étant donné que
+t: draw the result | donc, alors, c'est pour ça que | par conséquent, c'est pourquoi
+t: sum up | bref, en gros | en somme, en conclusion
+- *En effet* is not "in fact" | *En effet* confirms or explains what was just said: *Il n'est pas venu. En effet, il était malade* (He didn't come. He was ill, you see). *En fait* corrects: *Je le croyais belge. En fait, il est suisse* (Actually he's Swiss). And *actuellement* means "at the moment", never "actually". These three sound alike to English ears and are mixed up for years.
+- Four kinds of "but" | *Mais* works everywhere. *Pourtant* is "and yet", for something you would not expect: *Il travaille beaucoup, pourtant il gagne peu*. *En revanche* (in speech *par contre*) sets two things side by side: *C'est petit ; en revanche, ce n'est pas cher*. *Au contraire* denies: *Je ne m'ennuie pas, au contraire !*
+- Granting a point | Give the other side something first, then turn. *Certes* and *il est vrai que* announce that a *mais* is coming: *Certes, c'est cher, mais ça dure* (True, it's expensive, but it lasts). You can also use one of these. Watch the mood after each.
+t: concede with | what follows | example
+t: même si | indicative | Même si c'est cher, je le prends.
+t: bien que, quoique | subjunctive | Bien que ce soit cher, je le prends.
+t: malgré | noun | Malgré le prix, je le prends.
+t: quand même | after the verb | C'est cher, mais je le prends quand même.
+- Your opinion | *À mon avis, selon moi, je trouve que, j'ai l'impression que*. Do not translate "in my opinion" as *dans mon opinion*. "I agree" needs *être*, literally "I am of accord": *Je suis d'accord avec toi*, *Je suis d'accord avec cette idée*. And *pour moi* is short and very common: *Pour moi, c'est une erreur*.
+- Disagreeing without a fight | *Je vois ce que tu veux dire, mais...* (I see what you mean, but...). *Je ne partage pas cet avis* (I don't share this opinion). *Là, je ne suis pas d'accord* (There I don't agree). *Ce n'est pas que* rejects a wrong reason and takes the subjunctive: *Ce n'est pas que je sois contre, c'est que c'est trop tôt*. French people enjoy a debate, and a clear *non* at the table is not an insult.
+- Thesis, antithesis, synthesis | French schools teach one plan for every essay: *thèse*, the case for; *antithèse*, the case against; *synthèse*, a way beyond both. You will hear it in speeches and at dinner. Useful joints: *Commençons par...*, *Passons maintenant à...*, *Quant à...* (as for), *Reste une question*, *On peut donc dire que...*.
+d: ___ la pluie, nous sommes sortis. (in spite of) | Malgré | + noun
+d: Même si c'___ cher, je vais l'acheter. (être) | est | même si: indicative
+d: Bien que ce ___ cher, je vais l'acheter. (être) | soit | bien que: subjunctive
+d: D'une part, c'est loin ; d'autre ___, c'est cher. (on the other hand) | part | -
+d: Elle ne viendra pas. En ___, elle travaille ce soir-là. (you see: this explains it) | effet | en effet explains
+d: Je le croyais belge. En ___, il est suisse. (actually) | fait | en fait corrects
+d: ___ au prix, on en parlera demain. (as for) | Quant | quant à
+d: Je ne m'ennuie pas du tout, au ___ ! (just the opposite) | contraire | -
+d: ___ tu es là, aide-moi. (since, as we both see) | Puisque | a reason you both know
+d: Ce n'est pas que je ne ___ pas venir, c'est que je ne peux pas. (vouloir) | veuille | ce n'est pas que + subjunctive
+d: ___, c'est loin, mais le quartier est superbe. (true, granted: one word) | Certes | announces the mais
+d: In my opinion, it's too expensive. (avis) | À mon avis, c'est trop cher / C'est trop cher, à mon avis | -
+d: I agree with you. (tu) | Je suis d'accord avec toi | être d'accord
+d: Even if you are right, I'm staying. (même si, tu, rester) | Même si tu as raison, je reste / Je reste même si tu as raison | -
+d: I see what you mean. (tu) | Je vois ce que tu veux dire | vouloir dire
+d: I don't share this opinion. (avis) | Je ne partage pas cet avis | -
+d: I'm tired, but I'm going there anyway. (a man speaking; y, quand même) | Je suis fatigué, mais j'y vais quand même | -
+d: At the moment, he lives in Lyon. (actuellement) | Actuellement, il habite à Lyon / Il habite actuellement à Lyon / Il habite à Lyon actuellement / Actuellement, il habite Lyon / Actuellement, il vit à Lyon / Il vit actuellement à Lyon | not "actually"
+f: present subjunctive : être, avoir, vouloir, valoir
+f: present : convaincre, défendre, tendre
+read: Faut-il en finir avec la bise ?
+> Un matin de janvier, j'ai compté : en arrivant au bureau, j'avais embrassé dix-neuf personnes avant même d'enlever mon manteau. || One January morning I counted: on arriving at the office I had kissed nineteen people before even taking off my coat.
+> D'où cette question : faut-il en finir avec la bise ? || Hence this question: should we do away with the kiss on the cheek?
+> Ses adversaires ont de bons arguments. D'abord, on perd du temps. Ensuite, en plein hiver, on se donne surtout des microbes. || Its opponents have good arguments. First, people waste time. Then, in the middle of winter, what they mostly give each other is germs.
+> De plus, personne ne connaît les règles : deux ici, trois à Montpellier, quatre ailleurs. Et par quelle joue faut-il commencer ? || Besides, nobody knows the rules: two here, three in Montpellier, four elsewhere. And which cheek should you start with?
+> Enfin, et c'est le plus sérieux, certains n'ont aucune envie d'embrasser leurs collègues et n'osent pas le dire. || Finally, and this is the most serious point, some people have no wish at all to kiss their colleagues and don't dare say so.
+> Certes, on peut tendre la main. Mais il faut du courage quand l'autre avance déjà la joue. || True, you can hold out your hand. But it takes courage when the other person is already offering a cheek.
+> Je comprends donc ceux qui veulent supprimer cette coutume. Pourtant, je ne partage pas leur avis. || So I understand those who want to abolish this custom. And yet I do not share their opinion.
+> En effet, la bise n'est pas seulement un geste. Pour la faire, on s'arrête devant quelqu'un, même si cela ne dure que deux secondes. || For the kiss is not only a gesture. To give it, you stop in front of someone, even if it only lasts two seconds.
+> En 2020, pendant l'épidémie, elle a presque disparu. On se saluait de loin, avec le coude ou d'un signe de tête. || In 2020, during the epidemic, it almost disappeared. People greeted each other from a distance, with an elbow or a nod.
+> C'était plus propre, plus rapide et plus simple. C'était aussi plus triste. || It was cleaner, quicker and simpler. It was also sadder.
+> Ce n'est pas que les gens aient été moins gentils. Mais on ne savait plus très bien qui était un collègue et qui était un ami. || It is not that people were less kind. But you no longer quite knew who was a colleague and who was a friend.
+> La bise est revenue ; toutefois, quelque chose a changé. Aujourd'hui, on demande : « On se fait la bise ? » || The kiss has come back; however, something has changed. Nowadays people ask: "Shall we do the kiss?"
+> Cette petite question me paraît raisonnable. D'une part, elle laisse à chacun le droit de dire non ; d'autre part, elle rend au geste son sens. || This little question seems reasonable to me. On the one hand, it leaves everyone the right to say no; on the other, it gives the gesture back its meaning.
+> Bref, gardons la bise, à condition qu'elle reste un choix. || In short, let's keep the kiss, provided that it remains a choice.
+> Quant au nombre, je propose qu'on en fasse deux partout. Je sais : à Montpellier, on ne me le pardonnera jamais. || As for the number, I suggest that we do two everywhere. I know: in Montpellier they will never forgive me.
+q: Quel est, pour l'auteur, l'argument le plus sérieux contre la bise ? | Certains n'en ont pas envie et n'osent pas le dire | On perd du temps / On attrape des microbes / Personne ne connaît les règles
+q: Pourquoi est-il difficile de tendre la main ? | Parce que l'autre avance déjà la joue | Parce que c'est interdit / Parce qu'il fait froid / Parce qu'on porte un manteau
+q: Que regrette l'auteur à propos de 2020 ? | C'était plus triste | C'était plus long / C'était plus sale / Les gens étaient méchants
+q: Qu'est-ce qui a changé depuis ? | On demande avant | On ne se salue plus / On en fait quatre / On porte des gants
+q: Que propose l'auteur à la fin ? | De garder la bise, comme un choix | De la supprimer / De l'interdire au bureau / D'en faire trois partout
+talk: Your friend says that everyone should give up their car and move to the city center. Disagree politely: grant two points, answer each of them, and end with your own proposal.
+ok: Montpellier, Lyon

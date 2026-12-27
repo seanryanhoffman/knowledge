@@ -1,0 +1,80 @@
+name: Tea and such
+goal: Play with echoes and doubled words, and pack a whole sentence into "the letter my mother wrote"
+words: धक्का-मुक्की, गाली-गलौज, नोक-झोंक, इधर-उधर, शान-शौकत, दिन-रात, मिल-जुलकर, भीड़-भाड़, दुबला-पतला, सोच-विचार, जैसे-तैसे, शुरू-शुरू में, घर-घर, जगह-जगह, एक-एक करके, सुबह-सुबह, सीधे-सीधे, बारी-बारी से, फटा, सड़ा, पिघलना, मुरझाना, भिगोना, अधपका, जान-पहचान, तोड़फोड़, इर्द-गिर्द, रातोंरात, उतार-चढ़ाव, लंबा-चौड़ा, सही-सलामत, कभी-कभी, साथ-साथ, कारीगर, सूना, झुर्री
+- Tea and such: चाय-वाय | Say a word, say it again with *व* in front, and you have "and that kind of thing": *चाय-वाय* (tea and such), *खाना-वाना* (something to eat), *शादी-वादी* (marriage and all that). It works with nearly every word, also with verbs and English ones: *टिकट-विकट*. The tone is casual and can be a little scornful: *मैं पढ़ाई-वढ़ाई नहीं करता।* Never use it in a letter.
+- Pairs with a life of their own | In these the second half is fixed, so learn them whole. Some join two real words, in others the second one only rhymes.
+t: pair | English
+t: भीड़-भाड़ | crowds, crush
+t: ठीक-ठाक | all right, not bad
+t: टूटी-फूटी | broken, as in टूटी-फूटी हिंदी
+t: उलटा-सीधा | any old way, nonsense (upside down and straight)
+t: लेन-देन | dealings (taking and giving)
+t: सुख-दुख | joys and sorrows
+t: चाय-पानी | refreshments, and also a small bribe
+- Doubled: each, and all over the place | Say a word twice and you hand it out one by one. With question words you ask for the whole list.
+t: Hindi | English
+t: दोनों को दस-दस रुपये दो। | Give both of them ten rupees each.
+t: सब अपने-अपने घर गए। | Everyone went to his own home.
+t: घर-घर में दीये जल रहे थे। | Lamps were burning in every home.
+t: कौन-कौन आया था? | Who all came?
+t: तुमने क्या-क्या ख़रीदा? | What all did you buy?
+t: छोटे-छोटे बच्चे खेल रहे थे। | Lots of little children were playing.
+- The same word with something between | A tiny word between the two halves gives each pattern its meaning: *ही* means nothing but that, *न* means some or other, *से* sets a limit.
+t: Hindi | English
+t: चारों तरफ़ पानी ही पानी था। | There was water and nothing but water all around.
+t: कोई न कोई ज़रूर आएगा। | Somebody or other is sure to come.
+t: कुछ न कुछ तो खा लो। | Do eat something, whatever it is.
+t: कम से कम फ़ोन तो करो। | At least call.
+t: दिन-ब-दिन गरमी बढ़ रही है। | It is getting hotter day by day.
+- Boiling water, a broken chair | A verb becomes an adjective in two ways. The *-ता* form is for what is still going on: *उबलता हुआ पानी* (boiling water), *बहती हुई नदी* (a flowing river). The past form is for what is done: *टूटी हुई कुर्सी* (a broken chair). In headlines and set phrases *हुआ* drops out. Careful with positions: *बैठी हुई औरत* is "the sitting woman", because in Hindi she has already sat down. *बैठती हुई* would catch her on the way to the chair.
+- Cooked by Mother | Such an adjective can bring its own people and places along, and the doer takes *का*: *माँ का बनाया हुआ खाना* (food cooked by Mother), *मेरी लिखी हुई चिट्ठी* (the letter I wrote), *दिल्ली से आई हुई बस* (the bus that has come from Delhi). English puts all this after the noun, Hindi before it. It is shorter than *जो ... वह* and sounds more grown up.
+- Two years since he left | For "it has been so long since", take the past form with *-ए*, put the person in *को* and add the time: *उसे गए दो साल हो गए* (It is two years since he left), *मुझे यहाँ आए तीन महीने हुए हैं* (I came here three months ago). For something that still goes on, take *-ते हुए*: *मुझे यहाँ रहते हुए पाँच साल हो गए* (I have been living here for five years).
+d: चलो, कहीं बैठकर चाय-___ पीते हैं। (tea and such) | वाय | -
+d: मेहमान आ रहे हैं, कुछ खाना-___ बनाओ। (echo word) | वाना | -
+d: माँ ने दोनों बच्चों को दस-___ रुपये दिए। (ten each) | दस | -
+d: मीटिंग के बाद सब ___-अपने कमरे में चले गए। (each to his own) | अपने | -
+d: बाढ़ के बाद चारों तरफ़ पानी ___ पानी था। (nothing but water) | ही | -
+d: चिंता मत करो, कोई ___ कोई रास्ता निकलेगा। (some way or other) | न / ना | -
+d: ___ हुए पानी में हाथ मत डालो। (उबलना, still boiling) | उबलते | -ता form, before में
+d: रसोई में एक ___ हुई प्लेट पड़ी थी। (टूटना) | टूटी | done, like प्लेट
+d: खिड़की के पास ___ हुई औरत मेरी बुआ हैं। (बैठना, she is in her seat) | बैठी | she has already sat down
+d: यह दादी ___ बनाया हुआ अचार है। (small word) | का | the doer takes का
+d: मेरी ___ हुई चिट्ठी उसे कभी नहीं मिली। (लिखना) | लिखी | -
+d: दादा जी को ___ दस साल हो गए। (जाना, "since he passed") | गए / गये | past form in -ए
+d: मेरी ___-फूटी हिंदी सुनकर वे मुस्कुराए। (broken) | टूटी | -
+d: What all did you see? (तुम, simple past) | तुमने क्या-क्या देखा? / तुमने क्या क्या देखा? | doubled for the whole list
+d: Don't wake the sleeping child. (तुम, सोना, जगाना) | सोते हुए बच्चे को मत जगाओ / सोए हुए बच्चे को मत जगाओ / सोते बच्चे को मत जगाओ / सो रहे बच्चे को मत जगाओ / सोये हुए बच्चे को मत जगाओ | a person: को
+d: It has been five years since I came to India. (मुझे, भारत, आना, हो जाना) | मुझे भारत आए पाँच साल हो गए / मुझे भारत आए हुए पाँच साल हो गए / मुझे भारत आए पाँच साल हो गए हैं / मुझे भारत आए हुए पाँच साल हो गए हैं / मुझे भारत आये पाँच साल हो गये / भारत आए मुझे पाँच साल हो गए / भारत आए मुझे पाँच साल हो गए हैं | -
+f: simple past : टूटना, लिखना, बैठना, पिघलना
+f: present : उबलना, बहना, मुरझाना
+ok: ते, वाड़ी, करीम, वाले, वाय, वाना, वादी, विकट, वढ़ाई, ब, फूटी, दीया
+read: रुकी हुई घड़ी
+> दादी के कमरे में एक पुरानी दीवार घड़ी थी, जो हमेशा छह बजकर दस मिनट दिखाती थी। || In Grandmother's room there was an old wall clock that always showed ten past six.
+> घर में सब अपने-अपने फ़ोन पर समय देखते थे, इसलिए किसी को कोई परेशानी नहीं थी। || At home everyone looked at the time on their own phone, so it was no trouble to anyone.
+> दादी का सत्तरवाँ जन्मदिन आने वाला था। "साड़ी-वाड़ी तो सब देते हैं," उनकी पोती दीया ने सोचा। "मैं घड़ी ठीक करवाऊँगी।" || Grandmother's seventieth birthday was coming. "Everyone gives saris and such," thought her granddaughter Diya. "I will have the clock repaired."
+> एक सुबह, जब दादी मंदिर गई हुई थीं, वह घड़ी लेकर करीम चाचा की दुकान पर पहुँच गई। || One morning, while Grandmother was away at the temple, she took the clock and went to Uncle Karim's shop.
+> करीम चाचा दुबले-पतले थे, उनके चेहरे पर झुर्रियाँ ही झुर्रियाँ थीं, और वे कभी जल्दी में नहीं होते थे। || Uncle Karim was a thin little man, his face was all wrinkles, and he was never in a hurry.
+> दुकान में घड़ियाँ ही घड़ियाँ थीं: टूटी हुई घड़ियाँ, खुली हुई घड़ियाँ, और हर घड़ी में अलग समय। || In the shop there were clocks and nothing but clocks: broken clocks, opened clocks, and in each clock a different time.
+> "चाचा, आपको कैसे पता चलता है कि सही समय क्या है?" || "Uncle, how do you find out what the right time is?"
+> "बाहर जाकर किसी न किसी से पूछ लेता हूँ," करीम चाचा ने कहा। || "I go outside and ask somebody or other," said Uncle Karim.
+> उन्होंने घड़ी खोली और उसके छोटे-छोटे हिस्से एक-एक करके साफ़ किए। फिर उनके हाथ रुक गए। || He opened the clock and cleaned its many small parts one by one. Then his hands stopped.
+> "बेटी, इसमें कुछ भी टूटा हुआ नहीं है। इसे किसी ने जानबूझकर रोका है।" || "My girl, nothing in it is broken. Somebody stopped it on purpose."
+> "किसने? क्यों?" || "Who? Why?"
+> "मैं घड़ियाँ ठीक करता हूँ, लोग नहीं," वे बोले, और घड़ी चल पड़ी। || "I repair clocks, not people," he said, and the clock started to run.
+> जन्मदिन की शाम घर मेहमानों से भरा हुआ था। दीया ने हँसते-हँसते घड़ी दीवार पर टाँग दी। || On the evening of the birthday the house was full of guests. Laughing, Diya hung the clock on the wall.
+> "दादी, देखिए! आपकी घड़ी चल रही है!" || "Grandmother, look! Your clock is running!"
+> कमरे में सन्नाटा छा गया। दादी का मुस्कुराता हुआ चेहरा एकदम बदल गया। || A dead silence fell over the room. Grandmother's smiling face changed all at once.
+> पापा ने दीया के कान में कहा, "दादा जी को गए बारह साल हो गए। उस शाम छह बजकर दस मिनट हुए थे। घड़ी दादी ने ही रोकी थी।" || Papa said in Diya's ear, "It is twelve years since Grandfather passed away. That evening it was ten past six. It was Grandmother herself who stopped the clock."
+> दीया डर गई। "मैं इसे अभी बंद कर देती हूँ, दादी!" || Diya was frightened. "I'll turn it off right now, Grandmother!"
+> "रहने दो," दादी ने कहा। वे देर तक खड़ी-खड़ी घड़ी की आवाज़ सुनती रहीं। || "Let it be," said Grandmother. She stood there for a long time, listening to the sound of the clock.
+> कुछ न कुछ सोच रही थीं, लेकिन पूछने की हिम्मत किसी ने नहीं की। मेहमानों ने जैसे-तैसे केक खाया और अपने-अपने घर चले गए। || She was thinking something or other, but nobody dared to ask. The guests somehow got their cake down and went home.
+> अगली सुबह दीया की आँख खुली, तो दादी नए जूते पहने हुए दरवाज़े पर खड़ी थीं। || When Diya woke up the next morning, Grandmother was standing at the door with new shoes on.
+> "आप इतनी सुबह-सुबह कहाँ जा रही हैं?" || "Where are you going so early in the morning?"
+> "पहले पार्क, फिर बाज़ार, और फिर पता नहीं कहाँ-कहाँ।" || "First to the park, then to the market, and then who knows where all."
+> दादी ने दीवार की तरफ़ देखा। "बारह साल से इस कमरे में शाम ही शाम थी। चलो, जल्दी करो, सात बजने वाले हैं!" || Grandmother looked at the wall. "For twelve years there was nothing but evening in this room. Come on, hurry up, it's almost seven!"
+q: दीया घड़ी क्यों ठीक करवाना चाहती थी? | दादी के जन्मदिन के लिए | उसे समय देखना नहीं आता था / वह घड़ी बेचना चाहती थी / दादी ने उससे कहा था
+q: करीम चाचा को घड़ी के बारे में क्या पता चला? | वह टूटी हुई नहीं थी, किसी ने उसे रोका था | वह बहुत महँगी थी / वह नक़ली थी / वह उन्हीं की दुकान की थी
+q: घड़ी छह बजकर दस मिनट पर क्यों रुकी हुई थी? | दादा जी उसी समय गुज़रे थे | दीया का जन्म उसी समय हुआ था / दादी तब मंदिर जाती थीं / वह उसी समय दीवार से गिरी थी
+q: घड़ी चलती देखकर दादी ने क्या किया? | वे देर तक उसकी आवाज़ सुनती रहीं | उन्होंने उसे फिर रोक दिया / उन्होंने दीया को डाँटा / वे रोकर बाहर चली गईं
+q: अगली सुबह दादी में क्या बदला हुआ था? | वे बाहर घूमने जा रही थीं | वे बीमार थीं / वे किसी से बोल नहीं रही थीं / वे नई घड़ी ख़रीदना चाहती थीं
+talk: You are clearing out your grandparents' attic with a friend. Describe what you find (the torn, the broken, the half-eaten, things bought by somebody, letters written by somebody), say how long it is since each thing was used, and settle who gets what.

@@ -1,0 +1,64 @@
+name: If I had known
+goal: Talk about what would have happened, what you regret and what must have happened
+words: भाग्य, दुर्भाग्य, दुर्भाग्य से, पछताना, छूटना, नसीब, संयोग, संयोग से, इत्तेफ़ाक़, इत्तेफ़ाक़ से, संभावना, टालना, टलना, वापसी, हिचकिचाना, झिझकना, चूकना, सावधान, हड़बड़ी, जल्दबाज़ी, मंगेतर, निराश, अफ़रा-तफ़री, कल्पना, परिस्थिति, बाल-बाल बचना, उदासी, भूल, बैल, शरारत, मज़ाक़ उड़ाना, ज़ाहिर, अनजाने में
+- Three kinds of "if" | You know the open *if*: *अगर वह आएगा, तो मैं बताऊँगा* (If he comes, I'll tell him). Now come the two that are not true. Hindi has no word for "would"; the bare form in *-ता* does the work in both halves, without *है* or *था*.
+t: what you mean | Hindi | English
+t: it may happen | अगर वह आएगा, तो हम खाएँगे। | If he comes, we'll eat.
+t: it isn't so | अगर वह यहाँ होता, तो हम खाते। | If he were here, we would eat.
+t: it didn't happen | अगर वह आया होता, तो हम खाते। | If he had come, we would have eaten.
+- The form for what never happened | Take the past form and add *होता*: *आया होता*, *गई होती*, *किया होता*. It agrees like any past: *अगर तुम पहले आए होते* (If you had come earlier). With an object the doer takes *ने*, and both words follow the object: *अगर मैंने पढ़ाई की होती* (If I had studied).
+t: who or what | आना | करना, with ने
+t: masculine, one | आया होता | किया होता
+t: masculine, several | आए होते | किए होते
+t: feminine, one | आई होती | की होती
+t: feminine, several | आई होतीं | की होतीं
+- The second half | After *तो* you can say *मैं आता* or *मैं आया होता*; the short one is more common. *अगर तुमने बुलाया होता, तो मैं ज़रूर आता* (If you had invited me, I would certainly have come). The short form can stand in the first half too: *अगर तुम बुलाते, तो मैं आता*. Then only the situation tells whether you mean today or last year. "Not" is *न* or *नहीं*.
+- If only: काश | *काश* begins a wish that is not true, and the same forms follow: *काश मेरे पास समय होता!* (If only I had time!), *काश मैंने उसे रोका होता!* (If only I had stopped him!). There is no *तो* half. English "I wish I knew" becomes *काश मुझे पता होता*.
+- In your place | *अगर मैं तुम्हारी जगह होता* is "If I were you", word for word "in your place". A woman says *होती*: *अगर मैं आपकी जगह होती, तो यह घर न ख़रीदती* (If I were you, I wouldn't buy this house). It is the polite way to give advice nobody asked for.
+- Should have, could have | *चाहिए था* and *सकता था* look back without any *अगर*. *तुम्हें मुझे बताना चाहिए था* (You should have told me), *तुम फ़ोन कर सकते थे* (You could have called). The verb before *चाहिए* follows its object as before: *तुम्हें दवा लेनी चाहिए थी* (You should have taken the medicine), and then *था* follows too.
+- Must have | A past form with *होगा* is a guess about the past: *वह सो गई होगी* (She must have fallen asleep), *उसने ट्रेन पकड़ ली होगी* (He must have caught the train). Don't mix it up with *होता*: *वह पहुँच गया होगा* means that he probably has arrived, *वह पहुँच गया होता* that he would have arrived but didn't.
+d: अगर तुम कल आए ___, तो बहुत मज़ा आता। (होना) | होते | like आए
+d: अगर मैंने पढ़ाई ___ होती, तो पास हो जाता। (करना) | की | पढ़ाई is feminine
+d: ___ मेरे पास थोड़ा और समय होता! (if only) | काश / काश कि | -
+d: अगर मैं तुम्हारी जगह होता, तो यह नौकरी न ___। (छोड़ना, a man speaking) | छोड़ता | the bare form in -ता
+d: अगर बारिश न ___ होती, तो हम पैदल जाते। (होना) | हुई | बारिश is feminine
+d: तुम्हें मुझे पहले बताना चाहिए ___। (should have) | था | -
+d: तुम्हें यह दवा कल ___ चाहिए थी। (लेना) | लेनी / ले लेनी | like दवा
+d: अगर मीना ने बुलाया होता, तो मैं ज़रूर ___। (जाना, a woman speaking) | जाती / गई होती | -
+d: बहुत देर हो चुकी है। बच्चे सो गए ___। (होना, must have) | होंगे | a guess
+d: अगर मेरे पास पैसे ___, तो मैं भी चलता। (होना) | होते | पैसे is plural
+d: If only I knew Hindi! (काश, आना) | काश मुझे हिंदी आती / काश कि मुझे हिंदी आती / काश मुझको हिंदी आती | a skill comes to me
+d: You should have asked. (तुम, पूछना) | तुम्हें पूछना चाहिए था / तुमको पूछना चाहिए था / तुम्हें पूछ लेना चाहिए था | -
+d: We could have won. (men speaking, जीतना) | हम जीत सकते थे | -
+d: She must have forgotten. (भूल जाना) | वह भूल गई होगी / वो भूल गई होगी | -
+d: If I were in your place, I would not go. (अगर, तुम, a woman speaking) | अगर मैं तुम्हारी जगह होती, तो नहीं जाती / अगर मैं तुम्हारी जगह होती, तो न जाती / अगर मैं तुम्हारी जगह होती, तो मैं नहीं जाती / अगर मैं तुम्हारी जगह होती, तो मैं न जाती | -
+d: If only I had not said this. (काश, यह, कहना) | काश मैंने यह न कहा होता / काश मैंने यह नहीं कहा होता / काश मैंने यह कहा न होता / काश मैंने यह कहा नहीं होता / काश मैं यह न कहता / काश मैं यह न कहती | -
+d: If you had called, I would have come. (अगर, तुम, फ़ोन करना, a man speaking) | अगर तुमने फ़ोन किया होता, तो मैं आता / अगर तुमने फ़ोन किया होता, तो मैं आ जाता / अगर तुमने फ़ोन किया होता, तो मैं आया होता / अगर तुमने फ़ोन किया होता, तो मैं आ गया होता / अगर तुम फ़ोन करते, तो मैं आता / अगर तुम फ़ोन करते, तो मैं आ जाता | -
+f: past habit : छूटना, पछताना, टालना
+f: simple past : चूकना, टालना, झिझकना
+ok: मँगवाईं, सलीम, फ़रहा, ज़ोया
+read: सात मिनट
+> हर साल 12 अगस्त को सलीम, फ़रहा और उनकी बेटी ज़ोया कानपुर स्टेशन पर चाय पीते हैं। || Every year on August 12, Salim, Farha and their daughter Zoya drink tea at Kanpur station.
+> बीस साल पहले इसी दिन फ़रहा की ट्रेन छूट गई थी, सिर्फ़ सात मिनट से। || Twenty years ago on this very day, Farha had missed her train, by only seven minutes.
+> उस सुबह अलार्म नहीं बजा। अगर बजा होता, तो वह आराम से स्टेशन पहुँच जाती। || That morning the alarm didn't ring. If it had rung, she would have reached the station with time to spare.
+> फिर उसका रिक्शा एक बैल के पीछे फँस गया। अगर बैल ज़रा तेज़ चला होता, तो भी शायद ट्रेन मिल जाती। || Then her rickshaw got stuck behind an ox. If the ox had walked a little faster, she might still have caught the train.
+> स्टेशन पर उसने आख़िरी डिब्बे को जाते हुए देखा और रोने लगी। || At the station she saw the last car leaving and began to cry.
+> उसे दिल्ली के एक बड़े बैंक में इंटरव्यू देना था, और अगली ट्रेन पाँच घंटे बाद थी। || She had an interview at a big bank in Delhi, and the next train was five hours later.
+> सलीम उस दिन अपने चाचा को लेने आया था, लेकिन चाचा एक दिन पहले ही आ चुके थे। || Salim had come that day to pick up his uncle, but the uncle had already arrived a day earlier.
+> अगर उसने माँ की बात ध्यान से सुनी होती, तो वह स्टेशन आता ही नहीं। || If he had listened carefully to his mother, he wouldn't have come to the station at all.
+> उसने एक उदास लड़की को देखा और दो चाय मँगवाईं। || He saw a sad girl and ordered two teas.
+> "काश मैं सात मिनट पहले पहुँची होती!" फ़रहा ने कहा। || "If only I had arrived seven minutes earlier!" said Farha.
+> "तब तो मुझे दोनों चाय ख़ुद पीनी पड़तीं," सलीम बोला। || "Then I would have had to drink both teas myself," said Salim.
+> फ़रहा हँसने लगी। पाँच घंटे पाँच मिनट की तरह बीत गए। दो साल बाद उनकी शादी हुई। || Farha began to laugh. Five hours passed like five minutes. Two years later they got married.
+> हर साल ज़ोया वही सवाल पूछती है: "अम्मी, अगर अलार्म बजा होता, तो मैं कहाँ होती?" || Every year Zoya asks the same question: "Mom, if the alarm had rung, where would I be?"
+> और हर साल फ़रहा जवाब देती है: "कहीं नहीं। और मैं बैंक की मैनेजर होती।" || And every year Farha answers: "Nowhere. And I would be a bank manager."
+> लेकिन इस साल उसने कुछ और कहा: "एक बात मुझे बहुत पहले बतानी चाहिए थी।" || But this year she said something else: "There is something I should have told you long ago."
+> "अलार्म ख़राब नहीं था। मैंने उसे लगाया ही नहीं था। मैं दिल्ली जाना ही नहीं चाहती थी।" || "The alarm wasn't broken. I hadn't set it at all. I didn't want to go to Delhi in the first place."
+> सलीम ने कप नीचे रखा। "तो फिर तुम रो क्यों रही थीं?" || Salim put down his cup. "Then why were you crying?"
+> "ख़ुशी से," फ़रहा ने कहा और अपनी चाय पी। || "For joy," said Farha, and drank her tea.
+q: फ़रहा दिल्ली क्यों जा रही थी? | बैंक में इंटरव्यू देने | अपने चाचा से मिलने / शादी करने / घूमने
+q: सलीम स्टेशन क्यों आया था? | अपने चाचा को लेने | फ़रहा से मिलने / ट्रेन पकड़ने / चाय बेचने
+q: अगर सलीम ने माँ की बात सुनी होती, तो क्या होता? | वह स्टेशन नहीं आता | वह दिल्ली चला जाता / चाचा नाराज़ हो जाते / वह देर से पहुँचता
+q: फ़रहा ने इस साल क्या बताया? | उसने अलार्म लगाया ही नहीं था | अलार्म ख़राब था / वह बैंक की मैनेजर है / बैल सलीम का था
+q: फ़रहा स्टेशन पर क्यों रो रही थी? | वह ख़ुश थी | उसका सामान खो गया था / उसे भूख लगी थी / वह सलीम से नाराज़ थी
+talk: Tell an old friend about a day that changed your life. Say what would have happened if you had come later, stayed home or said no, and what you should have done differently.

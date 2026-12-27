@@ -1,0 +1,59 @@
+name: Bigger, cheaper, the best
+goal: Compare things, choose colors and sizes, and bargain in the market
+words: बेहतर, गुलाबी, भूरा, नारंगी, सुनहरा, बैंगनी, गहरा, छूट, क़ीमत, ग्राहक, दुकानदार, मुफ़्त, ख़र्च, बचत, असली, नक़ली, मज़बूत, मुलायम, चौड़ा, तंग, बढ़िया, शानदार, बेकार, दुपट्टा, मोज़ा, स्वेटर, कोट, ज़्यादातर, फ़र्क़, दर्ज़ी, जितना
+- Bigger than | Hindi has no ending like "-er". Put *से* after the thing you compare with, and leave the adjective as it is: *राहुल मीना से लंबा है* is "Rahul is taller than Meena", word for word "Rahul from Meena is tall". The adjective agrees with the first one: *मीना मुझसे लंबी है*. Your forms are *मुझसे*, *तुमसे*, *उससे*.
+- More, less, even more | *ज़्यादा* (more) can be added for clearness: *यह साड़ी उससे ज़्यादा महँगी है*. You need it where there is no adjective: *मीना मुझसे ज़्यादा काम करती है* (Meena works more than I do). *कम* is "less", and *और* or *और भी* means "even more": *वह साड़ी और भी सुंदर है* (That sari is even prettier).
+- The biggest of all | *सबसे*, literally "than all", makes the highest degree: *सबसे अच्छा होटल* (the best hotel), *सबसे सस्ती दुकान* (the cheapest shop). "In the city" is then *में*: *शहर का सबसे बड़ा बाज़ार* or *शहर में सबसे बड़ा बाज़ार*. For age, *बड़ा* and *छोटा* are enough: *मेरा बड़ा भाई* (my older brother), *वह मुझसे दो साल छोटी है* (She is two years younger than me).
+- As ... as | Say *जितना* with the one and *उतना* with the other: *राहुल उतना लंबा नहीं है जितना उसका भाई* (Rahul isn't as tall as his brother). For "the same", use *एक जैसा*: *ये दोनों कमीज़ें एक जैसी हैं* (These two shirts are alike). *इतना महँगा* means "so expensive".
+- Colors | Colors in *-ā* change like other adjectives, the rest never change. *हल्का* is light, *गहरा* is dark: *हल्का नीला*, *गहरा हरा*. To ask, say *किस रंग का?* (What color?). *-सा* after an adjective means "-ish" or "rather": *नीला-सा*, *छोटा-सा*.
+t: they change | they don't change
+t: नीला, नीली, blue | लाल, red
+t: पीला, पीली, yellow | सफ़ेद, white
+t: हरा, हरी, green | गुलाबी, pink
+t: काला, काली, black | नारंगी, orange
+t: भूरा, भूरी, brown | बैंगनी, purple
+- What does it cost? | The price has *का*, and it agrees with the thing: *यह कुर्ता कितने का है?*, *यह साड़ी कितने की है?*, *ये जूते कितने के हैं?* The answer is built the same way: *पाँच सौ का*. In a bazaar the first price is an invitation to talk; in stores with price tags it is not.
+t: you hear or say | English
+t: भैया, यह कितने का है? | Brother, how much is this?
+t: बहुत महँगा है। थोड़ा कम कीजिए। | That's very expensive. Go down a little.
+t: इससे सस्ता दिखाइए। | Show me a cheaper one.
+t: तीन सौ में दीजिए। | Give it to me for three hundred.
+t: ठीक दाम बताइए। | Tell me a fair price.
+t: रहने दीजिए। | Never mind, leave it.
+- Too big | Hindi has no separate word for "too". *बहुत बड़ा* does the job, or *ज़्यादा बड़ा*: *यह कोट मेरे लिए बहुत बड़ा है* (This coat is too big for me). *थोड़ा छोटा* is "a little too small". *बेहतर* (better) is the only common word that already means "more": *यह उससे बेहतर है*.
+d: राहुल मीना ___ लंबा है। (than) | से | -
+d: यह शहर का ___ मशहूर रेस्तराँ है। (the most) | सबसे | than all
+d: यह साड़ी अच्छी है, लेकिन वह ___ भी अच्छी है। (even more) | और | -
+d: मैं राहुल से दो साल ___ हूँ। (older, a woman speaking) | बड़ी | बड़ा is enough for age
+d: मीना ___ लंबी है। (than me) | मुझसे | मैं + से
+d: राहुल उतना लंबा नहीं है ___ उसका भाई। (as) | जितना | उतना ... जितना
+d: मुझे ___ कमीज़ दिखाइए। (नीला) | नीली | it changes with the shirt
+d: मुझे दो ___ साड़ियाँ चाहिए। (लाल) | लाल | लाल never changes
+d: ये ___ जूते किसके हैं? (काला) | काले | several
+d: यह साड़ी कितने ___ है? (the small word) | की | it follows the sari
+d: यह गली बहुत ___ है। (चौड़ा) | चौड़ी | -
+d: This is the best shop. (अच्छा) | यह सबसे अच्छी दुकान है / ये सबसे अच्छी दुकान है | दुकान is feminine
+d: Tea is cheaper than coffee. | चाय कॉफ़ी से सस्ती है / चाय कॉफ़ी से ज़्यादा सस्ती है / कॉफ़ी से सस्ती चाय है / कॉफ़ी से ज़्यादा सस्ती चाय है / कॉफ़ी से चाय सस्ती है / कॉफ़ी से चाय ज़्यादा सस्ती है | -
+d: How much are these shoes? (कितने) | ये जूते कितने के हैं? | के, because there are several
+d: Show me a cheaper one. (आप, इससे) | इससे सस्ता दिखाइए / मुझे इससे सस्ता दिखाइए / इससे सस्ती दिखाइए / मुझे इससे सस्ती दिखाइए | cheaper than this
+d: This coat is too big for me. (बहुत) | यह कोट मेरे लिए बहुत बड़ा है / ये कोट मेरे लिए बहुत बड़ा है / मेरे लिए यह कोट बहुत बड़ा है / मेरे लिए ये कोट बहुत बड़ा है | no word for "too"
+d: Meena works more than me. | मीना मुझसे ज़्यादा काम करती है | here ज़्यादा is needed
+d: I like green best of all. (हरा रंग, पसंद) | मुझे हरा रंग सबसे ज़्यादा पसंद है / मुझे सबसे ज़्यादा हरा रंग पसंद है | -
+ok: दिखाइए, किसके, अकबर, बीरबल, जहाँपनाह
+read: छोटी लकीर
+> बादशाह अकबर के महल में बहुत होशियार लोग थे, लेकिन बीरबल सबसे होशियार थे। || There were many clever people in the palace of Emperor Akbar, but Birbal was the cleverest.
+> दूसरे मंत्री इससे ख़ुश नहीं थे। वे सोचते थे: "हम बीरबल से कम नहीं हैं।" || The other ministers were not happy about this. They used to think: "We are no less than Birbal."
+> एक दिन अकबर ने मिट्टी में एक लंबी लकीर खींची और मंत्रियों को बुलाया। || One day Akbar drew a long line in the dirt and called the ministers.
+> अकबर: इस लकीर को छोटा करो। लेकिन इसे मत छूना और मत मिटाना! || Akbar: Make this line shorter. But don't touch it and don't erase it!
+> मंत्रियों ने लकीर को देखा। उन्होंने एक दूसरे को देखा। सबसे बूढ़े मंत्री ने बहुत देर तक सोचा। || The ministers looked at the line. They looked at each other. The oldest minister thought for a very long time.
+> मंत्री: जहाँपनाह, यह काम सबसे ऊँचे पहाड़ पर चढ़ने से भी मुश्किल है। || Minister: Your Majesty, this job is even harder than climbing the highest mountain.
+> तब बीरबल आए। उन्होंने उस लकीर को नहीं छुआ। उन्होंने उसके पास एक दूसरी लकीर खींची, पहली से ज़्यादा लंबी। || Then Birbal came. He didn't touch that line. Next to it he drew a second line, longer than the first.
+> बीरबल: देखिए, जहाँपनाह। अब आपकी लकीर छोटी है। || Birbal: Look, Your Majesty. Now your line is the shorter one.
+> अकबर हँसने लगे। "सच है," वे बोले। "कोई चीज़ अपने आप बड़ी या छोटी नहीं होती। वह हमेशा किसी दूसरी चीज़ से बड़ी या छोटी होती है।" || Akbar began to laugh. "It's true," he said. "Nothing is big or small by itself. It is always bigger or smaller than some other thing."
+> उस दिन मंत्रियों ने भी कुछ सीखा: बीरबल को छोटा मत करो, ख़ुद उनसे बड़े बनो। || That day the ministers learned something too: don't make Birbal smaller, become bigger than him yourself.
+q: Why were the ministers unhappy? | Birbal was thought the cleverest | Akbar was angry / They had no money / Birbal was the oldest
+q: What was forbidden? | Touching or erasing the line | Drawing in the dirt / Speaking to Birbal / Leaving the palace
+q: What did the oldest minister say? | It is harder than climbing the highest mountain | It is easy / Birbal should do it / The line is already short
+q: How did Birbal make the line shorter? | He drew a longer one next to it | He erased a part / He covered it / He cut it in two
+q: What did the ministers learn? | Become better yourself instead of making others small | Never draw lines / Don't trust Akbar / Climb mountains
+talk: You are in a bazaar and want a scarf and a pair of shoes. Ask to see other colors and sizes, compare the pieces with each other, say what is too big or too expensive, and bargain until you agree on a price.

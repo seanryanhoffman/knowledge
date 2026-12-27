@@ -1,0 +1,1960 @@
+# character | what it means | how it is built (or -)
+的 | of ('s) | bright 白 + old sound 勺 (sháo); borrowed for "of"
+是 | to be; yes | sun 日 over 正 "straight" (now 疋): right, so
+在 | at; in | earth 土 + old sound 才 (cái)
+了 | done (particle) | like 子 (child) without its arms; borrowed for its sound
+我 | I; me | picture of a toothed weapon; borrowed for its sound
+你 | you | person 亻 + 尔, an old word for "you"
+好 | good; well | a woman 女 with a child 子
+和 | and; harmony | mouth 口 + sound 禾 (hé)
+有 | to have; there is | a hand (top left) holding meat 月
+不 | not | maybe a picture of roots; borrowed for its sound
+人 | person | picture of a person walking, seen from the side
+也 | also | an old picture, borrowed for its sound
+他 | he; him; other | person 亻 + old sound 也 (yě)
+这 | this | simplified from 這: walking 辶 + 言 (now 文)
+个 | counter; one item | simplified from 個: person 亻 + sound 固 (gù)
+中 | middle; China | a pole 丨 through the middle of a box 口
+年 | year | once a person 人 carrying grain 禾: one harvest, one year
+对 | right; facing | simplified from 對: now a hand 又 facing a hand 寸
+就 | then; just | tall building 京 + 尤 "outstanding"
+都 | all; capital | town 阝 + old sound 者 (zhě); first "big city"
+上 | up; on | a mark above a line; compare 下
+说 | to say | speech 讠 + old sound 兑 (duì)
+吗 | question word | mouth 口 + sound 马 (mǎ)
+们 | plural (people) | person 亻 + sound 门 (mén)
+会 | can; to meet | simplified from 會: a lid over a pot; things brought together
+到 | to arrive; to | arrive 至 + sound 刂 (dāo, knife)
+要 | to want; must | two hands on a waist; first meant "waist" (now 腰)
+来 | to come | simplified from 來: picture of a wheat plant; borrowed for "come"
+国 | country | simplified from 國: now jade 玉 inside a border 囗
+月 | moon; month | picture of a crescent moon
+没 | not (have) | simplified from 沒: a hand sinking under water 氵
+还 | still; to return | simplified from 還: walking 辶 + sound 睘 (huán)
+后 | after; behind | used for 後 (after), which has the same sound
+等 | to wait; and so on | bamboo slips ⺮ sorted in an office 寺: same grade
+什 | what (什么) | person 亻 + sound 十 (shí)
+么 | (ending of 什么) | simplified from 麼: only its last bit is left
+日 | sun; day | picture of the sun
+能 | can; able | picture of a bear, borrowed for its sound
+一 | one | one stroke
+很 | very | step 彳 + sound 艮 (gěn)
+从 | from; to follow | one person 人 following another
+大 | big | a person with arms spread wide
+她 | she; her | 他 (he) with woman 女 in place of person 亻
+着 | -ing (state) | a later way to write 著 (zhù)
+多 | many; much | two 夕 (once pieces of meat) stacked up
+给 | to give; for | thread 纟 + old sound 合 (hé)
+去 | to go | a person 大 (now 土) leaving an opening 厶
+看 | to look; to read | a hand 手 shading an eye 目
+下 | down; under | a mark below a line; compare 上
+现 | now; to appear | jade 王 + see 见 (jiàn), which also gives the sound
+过 | to pass; ever | simplified from 過: walking 辶 + sound 咼 (guō)
+新 | new | axe 斤 + sound 亲 (qīn): freshly cut wood
+里 | inside; village | fields 田 on earth 土: a village; also for 裡 (inside)
+做 | to do; to make | a later form of 作: person 亻 + 故 (cause)
+地 | ground; -ly | earth 土 + old sound 也 (yě)
+怎 | how | heart 心 + old sound 乍 (zhà)
+用 | to use | probably a picture of a bucket
+些 | some; a few | this 此 (cǐ) + two 二: these few
+想 | to think; to want | heart 心 + sound 相 (xiāng)
+最 | most | take 取 under a cover (now 日); later "the most"
+那 | that | town 阝: once a place name, borrowed for its sound
+工 | work | picture of a carpenter's tool
+作 | to do; to make | person 亻 + sound 乍 (zhà)
+三 | three | three strokes
+吧 | let's; right? | mouth 口 + sound 巴 (bā)
+知 | to know | mouth 口 + arrow 矢 (shǐ), which gives the sound
+道 | way; to say | walking 辶 + head 首: the way ahead
+前 | front; before | once a foot 止 on a boat 舟: moving forward
+时 | time; hour | simplified from 時: sun 日 + sound 寺 (sì)
+间 | between; room | sun 日 (once moon 月) shining through a door 门
+出 | out; to go out | a foot (now 屮) stepping out of a pit 凵
+再 | again | -
+小 | small | three tiny marks, like grains
+候 | to wait; time | person 亻 + sound 侯 (hóu)
+爱 | to love | simplified from 愛, whose heart 心 became 友 (friend)
+第 | number (-th) | bamboo ⺮ + sound 弟 (dì)
+谁 | who | speech 讠 + sound 隹 (zhuī)
+真 | real; really | looks like straight 直 on two legs; origin unclear
+号 | number; mark | simplified from 號: mouth 口 + sound 丂 (kǎo); to call out
+方 | square; side | perhaps a picture of a plow; borrowed for its sound
+事 | matter; thing | a hand holding a writing tool: official business
+快 | fast; happy | heart 忄 + sound 夬 (guài)
+比 | to compare; than | two people side by side
+跟 | with; to follow | foot 足 + sound 艮 (gěn)
+请 | please; to invite | speech 讠 + sound 青 (qīng)
+起 | to rise; to start | walk 走 + sound 己 (jǐ)
+问 | to ask | mouth 口 + sound 门 (mén)
+见 | to see; to meet | simplified from 見: an eye 目 on two legs 儿
+关 | to close; related | simplified from 關: a bar across a gate 門
+系 | to tie; system | threads 糸 hanging from a hand
+早 | early; morning | the sun 日 just up, over 十
+晚 | evening; late | sun 日 + old sound 免 (miǎn)
+呢 | and...? (particle) | mouth 口 + sound 尼 (ní)
+点 | dot; a bit; o'clock | simplified from 點: black 黑 + sound 占 (zhàn)
+样 | kind; look | tree 木 + sound 羊 (yáng)
+北 | north | two people back to back; borrowed for "north"
+京 | capital city | picture of a tall building on a hill
+觉 | to feel; sleep | simplified from 覺: see 见 + the top of 學 (xué) as sound
+得 | to get; (particle) | step 彳 + a hand 寸 picking up a shell (now 旦)
+重 | heavy; again | once a person with a heavy sack 東
+高 | tall; high | picture of a tall building
+喜 | happy; to like | a drum 壴 over a mouth 口
+欢 | joyful | simplified from 歡: open mouth 欠 + sound 雚 (guàn)
+学 | to learn; school | simplified from 學: a child 子 under a roof 冖
+生 | to be born; life | a plant growing out of the ground 土
+钱 | money | metal 钅 + sound 戋 (jiān)
+电 | electricity | simplified from 電: lightning under rain 雨
+影 | shadow; film | light and shade 彡 + sound 景 (jǐng)
+听 | to listen | simplified from 聽: which has an ear 耳; now mouth 口 + 斤 (jīn)
+两 | two | two alike halves in one frame
+儿 | child; son | the lower part of 兒, picture of a small child
+走 | to walk; to leave | a person running (now 土) over a foot 止
+每 | every | a woman 母 with a hair ornament; borrowed for its sound
+天 | sky; day | a person 大 with a line above the head
+今 | now; this (day) | -
+吃 | to eat | mouth 口 + old sound 乞 (qǐ)
+岁 | years old | simplified from 歲: now mountain 山 over evening 夕
+饭 | meal; rice | food 饣 + sound 反 (fǎn)
+饿 | hungry | food 饣 + sound 我 (wǒ)
+渴 | thirsty | water 氵 + old sound 曷 (hé)
+话 | speech; words | speech 讠 + tongue 舌
+太 | too; very | big 大 with an extra dot: too big
+家 | home; family | a pig 豕 under a roof 宀
+东 | east | simplified from 東: picture of a tied sack, borrowed for "east"
+西 | west | picture of a nest or basket, borrowed for "west"
+开 | to open; to start | simplified from 開: two hands 廾 lifting the bar of a gate
+校 | school | tree 木 + sound 交 (jiāo)
+朋 | friend | two strings of shells side by side: a pair
+友 | friend | two hands together
+站 | station; to stand | stand 立 + sound 占 (zhàn)
+元 | yuan; first | a person 儿 with the head marked on top
+写 | to write | simplified from 寫: roof 宀 + sound 舄 (xì)
+孩 | child | child 子 + sound 亥 (hài)
+子 | child; (noun ending) | picture of a baby with its arms out
+女 | woman; female | picture of a kneeling woman, arms crossed
+男 | man; male | strength 力 in the field 田
+打 | to hit; to do | hand 扌 + old sound 丁 (dīng)
+分 | to divide; minute | a knife 刀 dividing 八
+非 | not; wrong | two wings turned away from each other
+常 | often; usual | cloth 巾 + sound 尚 (shàng)
+买 | to buy | simplified from 買: a net over shell money 貝
+叫 | to call; be named | mouth 口 + sound 丩 (jiū)
+姓 | surname | woman 女 + born 生: the family you are born into
+本 | root; book; this | a tree 木 with a mark at its roots
+找 | to look for | hand 扌 + spear 戈
+您 | you (polite) | you 你 over heart 心
+准 | accurate; to allow | simplified from 準: water 氵 as a level + sound 隼 (sǔn)
+备 | to prepare | simplified from 備: now foot 夂 over field 田
+进 | to enter | walking 辶 + sound 井 (jǐng)
+哪 | which | mouth 口 + sound 那 (nà)
+习 | to practise; habit | simplified from 習: one wing of 羽; a bird learning to fly
+正 | correct; just now | a foot 止 going straight to a line 一
+次 | time (once, twice) | two 二 (now 冫) + open mouth 欠: second in line
+老 | old | picture of a bent old person with a stick
+认 | to recognize | speech 讠 + sound 人 (rén)
+识 | to know | simplified from 識: speech 讠 + sound 只 (zhǐ)
+外 | outside; foreign | evening 夕 + oracle 卜: outside the usual hours
+少 | few; less | small 小 with one more stroke
+星 | star | sun 日 (once three stars) + sound 生 (shēng)
+期 | period of time | moon 月 + sound 其 (qí)
+几 | how many; a few | a small table 几, used for 幾 (same sound)
+行 | to go; OK | picture of a crossroads
+路 | road | foot 足 + old sound 各 (gè)
+告 | to tell | a mouth 口 speaking; the top (牛) is debated
+诉 | to tell | speech 讠 + old sound 斥 (chì)
+手 | hand | picture of a hand with its fingers
+机 | machine; chance | tree 木 + sound 几 (jǐ)
+拿 | to take; to hold | hand 手 closing 合 on something
+先 | first; before | a foot 止 (changed) ahead of a person 儿
+二 | two | two strokes
+住 | to live; to stay | person 亻 + sound 主 (zhǔ)
+书 | book | simplified from 書: a hand with a brush
+笔 | pen | bamboo ⺮ + hair 毛: a writing brush
+别 | don't; other | a knife 刂 taking bones apart: to separate
+回 | to return | picture of something turning round and round
+送 | to send; to give | walking 辶 + 关, once two hands offering a thing
+医 | medicine; doctor | simplified from 醫: an arrow 矢 in a case 匸
+院 | courtyard; institute | mound 阝 + sound 完 (wán)
+可 | can; may | mouth 口 + sound 丂 (kǎo)
+以 | by means of | a person 人 using a tool
+让 | to let; to make | simplified from 讓: speech 讠 + sound 上 (shàng)
+自 | self; from | picture of a nose: people point there for "me"
+己 | oneself | picture of a winding thread; borrowed for "self"
+题 | topic; question | head 页 + sound 是 (shì)
+水 | water | picture of flowing water
+又 | again; also | picture of a right hand; borrowed for its sound
+因 | because; cause | a person 大 lying on a mat 囗: to rest on
+为 | for; to act as | simplified from 爲: a hand leading an elephant
+师 | teacher; master | simplified from 師, first an army unit
+已 | already | split off from 巳; mind the small gap (己 has a big one)
+经 | to go through | simplified from 經: thread 纟 + sound 巠 (jīng)
+更 | more; to change | a hand + sound 丙 (bǐng), grown together
+始 | to begin | woman 女 + old sound 台 (tái)
+公 | public; official | divide 八 + private 厶: shared by all
+司 | to manage; company | a mouth 口 giving orders
+它 | it | picture of a snake; borrowed for its sound
+美 | beautiful; America | a person 大 wearing a headdress 羊
+海 | sea | water 氵 + old sound 每 (měi)
+午 | noon | picture of a pestle; borrowed for its sound
+介 | between | a person 人 between two plates of armour
+绍 | to introduce | thread 纟 + sound 召 (zhào)
+如 | like; if | mouth 口 + sound 女 (nǚ): to go along with
+果 | fruit; result | fruit on a tree 木
+车 | car; vehicle | simplified from 車: a cart seen from above
+辆 | counter for cars | cart 车 + sound 两 (liǎng)
+只 | only | a mouth 口 letting out breath 八; borrowed for "only"
+啊 | ah (particle) | mouth 口 + sound 阿 (ā)
+才 | only then; talent | picture of a sprout just breaking the ground
+但 | but | person 亻 + sound 旦 (dàn)
+应 | should; to answer | simplified from 應, which has a heart 心 below
+该 | should | speech 讠 + sound 亥 (hài)
+视 | to look at | see 见 + sound 礻 (shì, altar)
+妈 | mum | woman 女 + sound 马 (mǎ)
+活 | to live; alive | water 氵 + 舌, once a different sound part
+明 | bright; clear | sun 日 and moon 月 together
+白 | white; clear | -
+所 | place; that which | axe 斤 + sound 户 (hù); borrowed for "place"
+长 | long; to grow | simplified from 長: an old man with long hair
+钟 | clock; bell | metal 钅 + sound 中 (zhōng)
+跑 | to run | foot 足 + sound 包 (bāo)
+名 | name | evening 夕 + mouth 口: saying who you are in the dark
+字 | character; word | child 子 (zǐ, also the sound) under a roof 宀
+房 | house; room | door 户 + sound 方 (fāng)
+床 | bed | house 广 + wood 木
+桌 | table | wood 木 + sound 卓 (zhuō), sharing strokes
+椅 | chair | tree 木 + sound 奇 (qí)
+希 | hope; rare | cloth 巾 with crossed threads above: loosely woven
+望 | to hope; to gaze | a person looking at the moon 月 + sound 亡 (wáng)
+定 | to fix; certain | a foot (from 正) coming to rest under a roof 宀
+万 | ten thousand | simplified from 萬: picture of a scorpion, borrowed for its sound
+像 | to look like | person 亻 + sound 象 (xiàng, elephant)
+放 | to put; to let go | hand with stick 攵 + sound 方 (fāng)
+门 | door; gate | simplified from 門: picture of a double door
+穿 | to wear; go through | a tooth 牙 biting through a hole 穴
+笑 | to laugh; to smile | bamboo ⺮ + sound 夭 (yāo); origin unclear
+带 | to bring; belt | a belt with things hanging from it, over cloth 巾
+虽 | although | simplified from 雖: insect 虫, first a lizard; borrowed
+然 | so; -ly | fire 灬 + dog meat 肰 (rán): first "to burn" (now 燃)
+直 | straight; directly | an eye 目 looking along a straight line
+难 | hard; difficult | simplified from 難: now a hand 又 beside a bird 隹
+四 | four | once four strokes; this shape was borrowed
+特 | special | ox 牛 + sound 寺 (sì): first "bull"
+飞 | to fly | simplified from 飛: a wing of a flying bird
+运 | to move; luck | walking 辶 + sound 云 (yún)
+动 | to move | simplified from 動: strength 力 + sound 重 (zhòng), now 云
+帮 | to help | cloth 巾 + sound 邦 (bāng)
+场 | field; place | earth 土 + sound 昜 (yáng)
+狗 | dog | animal 犭 + sound 句 (gōu)
+肉 | meat | picture of a piece of meat with its ribs
+猫 | cat | animal 犭 + sound 苗 (miáo)
+鱼 | fish | simplified from 魚: picture of a fish
+杯 | cup; glass | tree 木 + old sound 不 (bù)
+茶 | tea | made from 荼, a bitter plant 艹
+菜 | vegetable; dish | plant 艹 + sound 采 (cǎi)
+咖 | (coffee) | mouth 口 + sound 加 (jiā)
+啡 | (coffee) | mouth 口 + sound 非 (fēi)
+面 | face; noodles | outline of a face with an eye inside
+包 | bag; to wrap | wrapping 勹 around an unborn child 巳
+牛 | ox; cow; beef | picture of an ox head with horns
+奶 | milk; grandma | woman 女 + sound 乃 (nǎi)
+鸡 | chicken | simplified from 雞: bird 鸟 + 又
+蛋 | egg | insect 虫 + old sound 延 (yán), now 疋
+汤 | soup | water 氵 + sound 昜 (yáng)
+米 | rice; metre | picture of grains of rice
+条 | strip; item | simplified from 條: tree 木 + sound 攸 (yōu); a twig
+花 | flower; to spend | plant 艹 + sound 化 (huà)
+谢 | to thank | speech 讠 + sound 射 (shè)
+客 | guest | roof 宀 + old sound 各 (gè)
+气 | air; anger | picture of rising vapor
+身 | body | picture of a person with a big belly
+体 | body; style | simplified from 體: now person 亻 + root 本
+玩 | to play | jade 王 + sound 元 (yuán)
+洗 | to wash | water 氵 + sound 先 (xiān)
+情 | feeling | heart 忄 + sound 青 (qīng)
+五 | five | two crossed lines, borrowed for its sound
+或 | or; perhaps | a spear 戈 guarding a place: first "state" (now 国)
+者 | one who; -er | -
+脑 | brain | simplified from 腦: flesh 月 + a head with hair
+照 | to shine; photo | fire 灬 + sound 昭 (zhāo)
+片 | slice; film | the right half of a split tree 木
+父 | father | a hand holding a stone axe
+母 | mother | a woman 女 with two dots for the breasts
+喂 | hello; to feed | mouth 口 + sound 畏 (wèi)
+安 | peace; safe | a woman 女 under a roof 宀
+坐 | to sit; go by | two people 人 on the ground 土
+错 | wrong; mistake | metal 钅 + sound 昔 (xī)
+位 | place; seat | where a person 亻 stands 立
+故 | reason; old | hand with stick 攵 + sound 古 (gǔ)
+干 | to do; dry | a forked weapon; also stands for 乾 (dry) and 幹 (do)
+远 | far | walking 辶 + sound 元 (yuán)
+助 | to help | strength 力 + old sound 且 (qiě)
+相 | each other; looks | an eye 目 examining a tree 木
+信 | to believe; letter | a person 亻 and their word 言
+教 | to teach | a hand with a stick 攵 + a learning child 子
+记 | to remember; note | speech 讠 + sound 己 (jǐ)
+离 | to leave; away from | simplified from 離: bird 隹 + sound 离 (lí)
+南 | south | picture of a hanging bell, borrowed for "south"
+银 | silver | metal 钅 + sound 艮 (gěn)
+音 | sound | speech 言 with a mark in the mouth
+乐 | happy; music | simplified from 樂: strings on a wooden 木 instrument
+读 | to read | simplified from 讀: speech 讠 + an old sound part, now 卖
+答 | to answer | bamboo ⺮ + sound 合 (hé)
+近 | near | walking 辶 + sound 斤 (jīn)
+漂 | to float; pretty | water 氵 + sound 票 (piào)
+亮 | bright | tall 高 (cut short) over a person 儿
+意 | meaning; idea | sound 音 over heart 心: what the heart says
+思 | to think | heart 心 + skull 囟 (now 田)
+旅 | to travel | people walking under a flag 方
+游 | to swim; to travel | water 氵 + sound 斿 (yóu)
+六 | six | once a picture of a hut; borrowed for its sound
+喝 | to drink | mouth 口 + old sound 曷 (hé)
+声 | sound; voice | simplified from 聲: a stone chime being struck
+苹 | apple (苹果) | plant 艹 + sound 平 (píng)
+兴 | interest; to rise | simplified from 興: four hands lifting together
+园 | garden; park | enclosure 囗 + sound 元 (yuán)
+心 | heart | picture of a heart
+歌 | song | open mouth 欠 + sound 哥 (gē)
+短 | short | arrow 矢 + sound 豆 (dòu)
+慢 | slow | heart 忄 + sound 曼 (màn)
+山 | mountain | picture of three peaks
+热 | hot | simplified from 熱: fire 灬 underneath
+冷 | cold | ice 冫 + sound 令 (lìng)
+低 | low | person 亻 + sound 氐 (dǐ)
+累 | tired; pile up | simplified from 纍: silk thread 糸 piling up
+胖 | fat | flesh 月 + sound 半 (bàn)
+瘦 | thin | illness 疒 + sound 叟 (sǒu)
+完 | to finish; whole | roof 宀 + old sound 元 (yuán)
+七 | seven | once a line with a cut across it; borrowed for "seven"
+九 | nine | picture of a bent arm; borrowed for its sound
+十 | ten | once one upright stroke; the crossbar came later
+八 | eight | two strokes parting; borrowed for "eight"
+零 | zero; small bits | rain 雨 + sound 令 (lìng)
+百 | hundred | one 一 + sound 白 (bái)
+千 | thousand | a person 人 (rén, old sound) with a line across
+半 | half | an ox 牛 divided 八 in two
+张 | sheet; to open | bow 弓 + sound 长 (cháng)
+文 | writing; culture | picture of a person with a tattooed chest
+汉 | Han; Chinese | simplified from 漢: water 氵, first the name of a river
+语 | language | speech 讠 + sound 吾 (wú)
+卖 | to sell | simplified from 賣: buy 买 with "out" 出 (now 十) on top
+贵 | expensive; noble | shell money 贝 below
+便 | convenient; cheap | person 亻 + change 更: made easier
+宜 | suitable | meat on a stand 且 under a roof 宀
+共 | together; shared | two hands holding up one thing
+迎 | to welcome | walking 辶 + old sound 卬 (áng)
+睡 | to sleep | eyelids 目 drooping 垂 (chuí, also the sound)
+黑 | black | a person with a blackened face
+红 | red | thread 纟 + sound 工 (gōng)
+颜 | face; color | head 页 + sound 彦 (yàn)
+色 | color | one person ⺈ over a kneeling person 巴
+绿 | green | thread 纟 + sound 录 (lù)
+蓝 | blue | plant 艹 + sound 监 (jiān)
+物 | thing | ox 牛 + sound 勿 (wù)
+块 | lump; piece; yuan | earth 土 + sound 夬 (guài)
+马 | horse | simplified from 馬: picture of a horse
+休 | to rest | a person 亻 leaning on a tree 木
+息 | rest; breath | nose 自 over heart 心: breathing
+容 | to hold; looks | roof 宀 + valley 谷: both hold a lot
+易 | easy; to trade | -
+总 | always; total | simplified from 總: heart 心 below
+班 | class; shift | a knife 刂 parting two pieces of jade 王
+礼 | ritual; gift | simplified from 禮: altar 礻 + 乚
+周 | week; around | once a field full of crops; borrowed
+末 | end | a tree 木 with a mark at its top
+泳 | to swim | water 氵 + sound 永 (yǒng)
+唱 | to sing | mouth 口 + sound 昌 (chāng)
+课 | lesson | speech 讠 + sound 果 (guǒ)
+跳 | to jump | foot 足 + sound 兆 (zhào)
+舞 | to dance | a dancer with ornaments, over two feet 舛
+澡 | bath | water 氵 + sound 喿 (zào)
+步 | step | two feet, one after the other
+久 | long time | -
+拼 | to join; to spell | hand 扌 + sound 并 (bìng)
+黄 | yellow | a person wearing a jade pendant; borrowed for its sound
+差 | to differ; poor | -
+夏 | summer | once a large person drawn from head to foot
+雨 | rain | drops falling from a cloud
+春 | spring | sun 日 under sprouting plants
+雪 | snow | rain 雨 + 彐, once a broom: snow you can sweep
+冬 | winter | the end 夂 of the year, with ice ⺀
+秋 | autumn | grain 禾 + fire 火: harvest time
+晴 | clear, sunny | sun 日 + sound 青 (qīng)
+阴 | cloudy; shady | the moon 月 side of the hill 阝; compare 阳
+件 | item; counter | person 亻 + ox 牛
+风 | wind | simplified from 風: insect 虫 + sound 凡 (fán)
+哥 | older brother | two 可 (kě) for the sound; first "to sing" (now 歌)
+啤 | beer | mouth 口 + sound 卑 (bēi)
+酒 | alcohol | water 氵 + wine jar 酉 (yǒu, also the sound)
+香 | fragrant | grain 禾 + sweet 甘 (now 日)
+蕉 | banana | plant 艹 + sound 焦 (jiāo)
+饺 | dumpling | food 饣 + sound 交 (jiāo)
+汁 | juice | water 氵 + sound 十 (shí)
+坏 | bad; broken | simplified from 壞: earth 土 + 不 (not)
+昨 | yesterday | sun 日 + sound 乍 (zhà)
+刚 | just now; hard | knife 刂 + sound 冈 (gāng)
+口 | mouth; opening | picture of an open mouth
+同 | same; together | mouths 口 under one cover
+楼 | building; floor | tree 木 + sound 娄 (lóu)
+考 | to test; exam | an old person 耂 + sound 丂 (kǎo)
+试 | to try; test | speech 讠 + sound 式 (shì)
+衣 | clothes | picture of a robe with its collar
+服 | clothes; to serve | a hand 又 pressing down a kneeling person 卩
+种 | kind; to plant | grain 禾 + sound 中 (zhōng)
+双 | pair; both | simplified from 雙: two birds in a hand; now two hands 又
+鞋 | shoe | leather 革 + old sound 圭 (guī)
+裤 | trousers | clothes 衤 + sound 库 (kù)
+帽 | hat | cloth 巾 + sound 冒 (mào)
+裙 | skirt | clothes 衤 + sound 君 (jūn)
+衬 | lining; shirt | clothes 衤 + sound 寸 (cùn)
+衫 | shirt; top | clothes 衤 + sound 彡 (shān)
+头 | head | simplified from 頭: head 頁 + sound 豆 (dòu)
+眼 | eye | eye 目 + sound 艮 (gěn)
+睛 | eyeball | eye 目 + sound 青 (qīng)
+脚 | foot | flesh 月 + sound 却 (què)
+腿 | leg | flesh 月 + sound 退 (tuì)
+嘴 | mouth | mouth 口 + sound 觜 (zī)
+发 | to send; hair | stands for two characters: 發 (send out) and 髮 (hair)
+耳 | ear | picture of an ear
+朵 | (ear); blossom | blossom hanging on a tree 木
+鼻 | nose | nose 自 + sound 畀 (bì)
+肚 | belly | flesh 月 + sound 土 (tǔ)
+妻 | wife | a woman 女 with a hand 彐 at her hair
+轻 | light; gentle | simplified from 輕: cart 车 + sound 巠 (jīng)
+丈 | husband; to measure | a hand holding a measuring stick 十
+夫 | man; husband | a man 大 with a pin 一 through his hair
+英 | English; hero | plant 艹 + sound 央 (yāng)
+需 | to need | a person (now 而) waiting in the rain 雨
+爸 | dad | father 父 + sound 巴 (bā)
+云 | cloud | picture of a curling cloud
+卡 | card; stuck | up 上 and down 下 stuck together
+街 | street | crossroads 行 + sound 圭 (guī)
+票 | ticket | fire (now 示) below: first "flying sparks"
+简 | simple | bamboo ⺮ + sound 间 (jiān)
+单 | single; list | simplified from 單: picture of a forked weapon; borrowed
+店 | shop | building 广 + sound 占 (zhàn)
+哭 | to cry | two mouths 口 over a dog 犬
+火 | fire | picture of flames
+树 | tree | simplified from 樹: tree 木 + sound 尌 (shù)
+铁 | iron | simplified from 鐵: now metal 钅 + 失
+商 | business | -
+鸟 | bird | simplified from 鳥: picture of a bird
+超 | to go beyond | walk 走 + sound 召 (zhào)
+市 | city; market | -
+租 | to rent | grain 禾 + sound 且 (qiě)
+餐 | meal | food 食 + an old sound part (cán)
+厅 | hall | building 厂 + sound 丁 (dīng)
+碗 | bowl | stone 石 + sound 宛 (wǎn)
+馆 | (public) building | food 饣 + sound 官 (guān)
+务 | affair; duty | simplified from 務: strength 力 below
+员 | member; staff | round 口 over a pot (now 贝): first "round" (now 圆)
+筷 | chopsticks | bamboo ⺮ + sound 快 (kuài)
+汽 | steam; gas | water 氵 + air 气 (qì, also the sound)
+猪 | pig | animal 犭 + sound 者 (zhě)
+旁 | side; beside | stand 立 + sound 方 (fāng); the top once meant "on all sides"
+边 | side; edge | simplified from 邊: walking 辶 + 力
+附 | near; attached | mound 阝 + sound 付 (fù)
+左 | left | a left hand with a tool 工
+右 | right (side) | a right hand + mouth 口
+忙 | busy | heart 忄 + sound 亡 (wáng)
+当 | to be; when | simplified from 當: field 田 + sound 尚 (shàng)
+药 | medicine | plant 艹 + sound 约 (yuē)
+疼 | pain; to hurt | illness 疒 + sound 冬 (dōng)
+病 | illness | illness 疒 + sound 丙 (bǐng)
+懂 | to understand | heart 忄 + sound 董 (dǒng)
+脸 | face | flesh 月 + sound 佥 (qiān)
+姐 | older sister | woman 女 + sound 且 (qiě)
+妹 | younger sister | woman 女 + sound 未 (wèi)
+弟 | younger brother | a cord wound round a stake: in order, next in line
+爷 | grandfather | simplified from 爺: father 父 + sound 耶 (yé)
+办 | to do; to handle | simplified from 辦: strength 力 with a dot on each side
+换 | to change; to swap | hand 扌 + sound 奂 (huàn)
+怕 | to fear | heart 忄 + sound 白 (bái)
+图 | picture; map | simplified from 圖: a map inside a border 囗
+净 | clean | ice 冫 + sound 争 (zhēng)
+旧 | old; used | simplified from 舊
+结 | to tie; result | thread 纟 + sound 吉 (jí)
+婚 | marriage | woman 女 + dusk 昏 (hūn), when weddings were held
+停 | to stop | person 亻 + sound 亭 (tíng)
+业 | trade; study | the top of 業, a frame for hanging bells
+借 | to borrow; to lend | person 亻 + sound 昔 (xī)
+练 | to practise | thread 纟 + sound 柬 (jiǎn)
+祝 | to wish | a person 兄 praying at an altar 礻
+士 | scholar; soldier | probably a picture of an axe: a warrior
+感 | to feel | heart 心 + sound 咸 (xián)
+冒 | to give off; risk | a hat 冃 over an eye 目
+词 | word | speech 讠 + sound 司 (sī)
+典 | standard book | two hands holding a book of bamboo strips
+铅 | lead (metal) | metal 钅 + sound 㕣 (yán)
+扫 | to sweep | simplified from 掃: hand 扌 + broom 帚
+戏 | play; game | simplified from 戲: spear 戈; the old sound part is now 又
+够 | enough | many 多 + sound 句 (gōu)
+惯 | used to | heart 忄 + sound 贯 (guàn)
+把 | to take hold of | hand 扌 + sound 巴 (bā)
+城 | city; wall | earth 土 + sound 成 (chéng)
+约 | about; to arrange | thread 纟 + sound 勺 (sháo)
+卧 | to lie down | a person (now 卜) with lowered eyes 臣
+室 | room | roof 宀 + arrive 至 (zhì), also the sound
+袜 | sock | clothes 衤 + sound 末 (mò)
+套 | cover; set | big 大 over long 镸: something that covers
+胳 | arm (胳膊) | flesh 月 + sound 各 (gè)
+膊 | upper arm | flesh 月 + old sound 尃 (fū)
+继 | to continue | simplified from 繼: threads 纟 being joined
+续 | to go on | thread 纟 + 卖, an old sound part (as in 读)
+法 | law; method | water 氵 (level) + go 去; an animal part was dropped
+世 | world; generation | three tens 十 joined: thirty years, a generation
+界 | boundary; world | field 田 + sound 介 (jiè)
+甜 | sweet | tongue 舌 + sweet 甘
+盐 | salt | simplified from 鹽: now earth 土 over a dish 皿
+表 | to show; watch | fur 毛 on clothes 衣: the outer side
+冰 | ice | ice 冫 + water 水
+箱 | box | bamboo ⺮ + sound 相 (xiāng)
+窗 | window | hole 穴 + sound 囱 (cōng)
+户 | door; household | picture of a door with one leaf
+伞 | umbrella | simplified from 傘: picture of an umbrella
+辣 | spicy | sharp 辛 + sound 剌 (là), cut short
+忘 | to forget | heart 心 + sound 亡 (wáng)
+死 | to die; dead | bones 歹 beside a person 匕
+球 | ball | jade 王 + sound 求 (qiú)
+言 | speech; words | a tongue coming out of a mouth 口
+清 | clear; clean | water 氵 + sound 青 (qīng)
+楚 | clear (清楚) | wood 林 + sound 疋 (shū): first a thorny bush
+足 | foot; enough | picture of a leg and foot
+网 | net; internet | picture of a net
+篮 | basket | bamboo ⺮ + sound 监 (jiān)
+微 | tiny; micro- | step 彳 + an old sound part (wēi): to move unseen
+付 | to pay; to hand over | a hand 寸 giving to a person 亻
+护 | to protect | hand 扌 + sound 户 (hù)
+戴 | to wear (hat etc.) | 異, a person putting on a mask + an old sound part (zāi)
+厨 | kitchen | building 厂 + sound 尌 (shù), cut short
+码 | number; code | stone 石 + sound 马 (mǎ)
+厕 | toilet | building 厂 + sound 则 (zé)
+叔 | uncle (younger) | a hand 又 picking beans; borrowed for "uncle"
+沙 | sand | water 氵 + few 少: tiny grains by the water
+牙 | tooth | picture of teeth fitting together
+脏 | dirty; organ | flesh 月 + sound 庄 (zhuāng)
+钥 | key | metal 钅 + sound 月 (yuè)
+匙 | key; spoon | spoon 匕 + sound 是 (shì)
+饱 | full (of food) | food 饣 + sound 包 (bāo)
+矮 | short (in height) | arrow 矢 + sound 委 (wěi)
+凉 | cool | ice 冫 + sound 京 (jīng)
+瓶 | bottle | pottery 瓦 + sound 并 (bìng)
+暖 | warm | sun 日 + sound 爰 (yuán)
+盘 | plate | simplified from 盤: dish 皿 + sound 般 (bān), cut short
+卫 | to guard | simplified from 衛, guards walking round a place
+刷 | to brush | cloth 巾 and knife 刂: wiping and scraping
+勺 | spoon | picture of a ladle with something in it
+叉 | fork | a hand 又 with something between the fingers
+选 | to choose | walking 辶 + sound 先 (xiān)
+择 | to choose | simplified from 擇: hand 扌 + sound 睪 (yì)
+切 | to cut; all | knife 刀 + sound 七 (qī)
+而 | and; but | picture of a beard; borrowed for its sound
+且 | and; moreover | an old picture, borrowed for its sound
+度 | degree | hand 又 measuring + sound 庶 (shù), cut short
+保 | to protect; to keep | a person 亻 carrying a child (呆)
+成 | to become; done | spear 戈 + old sound 丁 (dīng)
+功 | achievement | strength 力 + sound 工 (gōng)
+较 | to compare; rather | cart 车 + sound 交 (jiāo)
+专 | special; expert | simplified from 專: a hand turning a spindle
+解 | to untie; to solve | a knife 刀 taking the horn 角 off an ox 牛
+决 | to decide | simplified from 決: water 氵 + sound 夬 (guài)
+向 | towards | picture of a window in a house wall
+必 | must; surely | once the handle of a weapon; borrowed for "must"
+须 | must; beard | hair 彡 on a face 页: a beard; borrowed for "must"
+努 | to strive | strength 力 + sound 奴 (nú)
+力 | strength; power | picture of a plow
+讲 | to talk; to explain | speech 讠 + sound 井 (jǐng)
+变 | to change | simplified from 變: 亦 (yì) over a hand 又
+骑 | to ride | horse 马 + sound 奇 (qí)
+灯 | lamp | fire 火 + sound 丁 (dīng)
+糖 | sugar; candy | rice 米 + sound 唐 (táng)
+阿 | (before names) | mound 阝 + old sound 可 (kě)
+姨 | aunt | woman 女 + sound 夷 (yí)
+糕 | cake | rice 米 + sound 羔 (gāo)
+饮 | to drink | food 饣 + open mouth 欠
+料 | material | measuring rice 米 with a ladle 斗
+宾 | guest | simplified from 賓: roof 宀 + sound 兵 (bīng)
+蔬 | vegetable | plant 艹 + sound 疏 (shū)
+帅 | handsome; commander | simplified from 帥: cloth 巾 on the right
+假 | fake; holiday | person 亻 + sound 叚 (jiǎ)
+宠 | to pamper | roof 宀 + sound 龙 (lóng)
+其 | its; that | picture of a basket; borrowed for its sound
+实 | real; true | simplified from 實: goods and money under a roof 宀
+连 | to link; even | carts 车 on the move 辶, one after another
+各 | each | a foot 夂 coming to an opening 口; borrowed for "each"
+舒 | relaxed | let go 舍 + sound 予 (yǔ)
+纸 | paper | thread 纟 + sound 氏 (shì)
+台 | platform; stage | used for 臺 (tower), which has the same sound
+食 | food; to eat | picture of a food bowl with a lid
+份 | portion; copy | person 亻 + sound 分 (fēn)
+束 | bundle; to tie | wood 木 tied with a loop 口
+整 | whole; tidy | tie 束, tap 攵, and straight 正 (zhèng): to tidy
+算 | to count | bamboo rods ⺮ for counting, held in two hands
+掉 | to drop; off | hand 扌 + sound 卓 (zhuó)
+接 | to receive; to meet | hand 扌 + sound 妾 (qiè)
+收 | to receive; collect | hand with stick 攵 + sound 丩 (jiū)
+闻 | to hear; to smell | ear 耳 + sound 门 (mén)
+参 | to join in | simplified from 參: once stars above a person
+加 | to add | strength 力 + mouth 口
+般 | kind; sort | boat 舟 + a hand with a pole 殳; borrowed for "kind"
+健 | healthy; strong | person 亻 + sound 建 (jiàn)
+康 | healthy | once grain being threshed; borrowed for its sound
+拉 | to pull | hand 扌 + sound 立 (lì)
+许 | to allow; maybe | speech 讠 + sound 午 (wǔ)
+数 | number; to count | hand with stick 攵 + sound 娄 (lóu)
+被 | by (passive); quilt | clothes 衤 + sound 皮 (pí)
+往 | towards; past | step 彳 + sound 王 (wáng)
+赛 | contest | shell money 贝 + sound 塞 (sài), cut short
+查 | to check | tree 木 + old sound 且 (qiě), now 旦
+画 | to draw; painting | simplified from 畫: lines drawn round a field 田
+节 | festival; section | simplified from 節: first a joint in bamboo ⺮
+拍 | to pat; take (photo) | hand 扌 + sound 白 (bái)
+爬 | to climb; to crawl | claw 爪 + sound 巴 (bā)
+瓜 | melon | picture of a melon on its vine
+羊 | sheep; goat | picture of a sheep's head with horns
+散 | to scatter; to stroll | a hand with a stick 攵 breaking things up
+空 | empty; air | hole 穴 + sound 工 (gōng)
+柿 | persimmon; tomato | tree 木 + sound 市 (shì)
+橙 | orange | tree 木 + sound 登 (dēng)
+恤 | shirt (T恤) | heart 忄 + sound 血 (xuè); here only for the sound of "shirt"
+婆 | old woman; wife | woman 女 + sound 波 (bō)
+拐 | to turn (corner) | hand 扌 + 另; first "walking stick"
+刮 | to scrape; to blow | knife 刂 + 舌, once a different sound part (guā)
+注 | to pour; to focus | water 氵 + sound 主 (zhǔ)
+除 | to remove; except | mound 阝 + old sound 余 (yú); first "steps"
+化 | to change | two people, one of them upside down
+取 | to take; to get | a hand 又 taking an ear 耳 (a war trophy)
+验 | to test | horse 马 + sound 佥 (qiān)
+价 | price | person 亻 + sound 介 (jiè)
+格 | pattern; standard | tree 木 + sound 各 (gè)
+建 | to build; to set up | a hand with a brush 聿 + long steps 廴: to plan
+议 | to discuss | speech 讠 + sound 义 (yì)
+亲 | relative; dear | simplified from 親: see 見 + sound 亲 (qīn)
+联 | to unite; to link | simplified from 聯: ear 耳 + threads
+警 | to warn; police | speech 言 + sound 敬 (jìng)
+察 | to examine | roof 宀 + sound 祭 (jì)
+仅 | only | simplified from 僅: person 亻 + sound 堇 (jǐn)
+庭 | courtyard | building 广 + sound 廷 (tíng)
+全 | whole; all | a whole, flawless piece of jade 王 under 人
+越 | to exceed; more | walk 走 + sound 戉 (yuè)
+阳 | sun; bright | the sun 日 side of the hill 阝; compare 阴
+坚 | firm; hard | simplified from 堅: earth 土 + 臤, "to hold firmly"
+持 | to hold; to keep | hand 扌 + sound 寺 (sì)
+装 | to install; clothes | clothes 衣 + sound 壮 (zhuàng)
+层 | layer; floor | simplified from 層: building 尸 + sound 曾 (céng)
+消 | to vanish | water 氵 + sound 肖 (xiào)
+另 | other; separate | split off from 别 (separate)
+原 | origin; original | a spring 泉 flowing out of a cliff 厂
+页 | page; head | simplified from 頁: a person with a large head
+愿 | to be willing; wish | heart 心 + sound 原 (yuán)
+梯 | ladder; stairs | tree 木 + sound 弟 (dì)
+困 | stuck; sleepy | a tree 木 shut in by walls 囗
+醒 | to wake up | wine jar 酉 + sound 星 (xīng)
+交 | to hand over; cross | picture of a person with crossed legs
+句 | sentence | mouth 口 + sound 丩 (jiū), a twist: a turn in speech
+复 | again; complex | a foot 夂 going back; stands for 復 and 複
+熊 | bear | 能, a picture of a bear, + fire 灬
+急 | urgent; anxious | heart 心 + sound 及 (jí), changed on top
+烧 | to burn; fever | fire 火 + sound 尧 (yáo)
+推 | to push | hand 扌 + sound 隹 (zhuī)
+按 | to press | hand 扌 + sound 安 (ān)
+线 | line; thread | thread 纟 + sound 戋 (jiān)
+终 | end | thread 纟 + 冬 (dōng), first written for "end"
+于 | in; at; than | an old picture, borrowed for its sound
+乎 | (ending) | a voice rising: calling out (now 呼)
+章 | chapter; seal | -
+曾 | once; ever | picture of a steamer pot; borrowed for "once"
+挺 | quite; straight | hand 扌 + sound 廷 (tíng)
+职 | job; duty | simplified from 職: ear 耳 + sound 只 (zhǐ)
+计 | to count; to plan | speech 讠 + ten 十: counting aloud
+划 | to plan; to row | knife 刂 + spear 戈; also for 劃 (to mark out)
+永 | forever | picture of a long river with branches
+目 | eye; item | picture of an eye, turned on its side
+毛 | hair; fur | picture of a tuft of hair
+强 | strong | insect 虫 + sound 弘 (hóng); borrowed for "strong"
+顾 | to look after | simplified from 顧: head 页 + 厄
+抓 | to grab | hand 扌 + sound 爪 (zhǎo)
+谈 | to talk | speech 讠 + sound 炎 (yán)
+转 | to turn | cart 车 + sound 专 (zhuān)
+误 | mistake; to delay | speech 讠 + sound 吴 (wú)
+咱 | we (you and I) | mouth 口 + old sound 自 (zì)
+担 | to carry; burden | hand 扌 + sound 旦 (dàn)
+座 | seat; base | building 广 + sound 坐 (zuò)
+使 | to make; to use | person 亻 + 吏 (lì), an official on a mission
+部 | part; department | town 阝 + sound 咅 (pǒu)
+改 | to change; correct | hand with stick 攵 + sound 己 (jǐ)
+育 | to raise; educate | a baby (upside down) being born + flesh 月
+通 | through; to connect | walking 辶 + sound 甬 (yǒng)
+确 | certain; true | stone 石 + sound 角 (jiǎo)
+检 | to inspect | tree 木 + sound 佥 (qiān)
+绩 | achievement | thread 纟 + sound 责 (zé)
+任 | duty; to appoint | person 亻 + sound 壬 (rén)
+何 | what; which | person 亻 + sound 可 (kě)
+酸 | sour | wine jar 酉 + sound 夋 (qūn)
+巧 | skilful; clever | work 工 + sound 丂 (kǎo)
+克 | to overcome; gram | -
+葡 | grape (葡萄) | plant 艹 + sound 匍 (pú)
+萄 | grape (葡萄) | plant 艹 + sound 匋 (táo)
+搬 | to move (things) | hand 扌 + sound 般 (bān)
+邮 | post; mail | town 阝 + sound 由 (yóu)
+逛 | to stroll | walking 辶 + sound 狂 (kuáng)
+折 | to break; discount | an axe 斤 cutting a plant (now 扌)
+无 | without; no | simplified from 無: picture of a dancer, borrowed for "without"
+锅 | pot; pan | metal 钅 + sound 呙 (guō)
+炒 | to stir-fry | fire 火 + sound 少 (shǎo)
+淇 | (ice cream); a river | water 氵 + sound 其 (qí)
+淋 | to pour on; (cream) | water 氵 + sound 林 (lín)
+咸 | salty | borrowed for 鹹 (salty), which has the same sound
+调 | to adjust; tune | speech 讠 + sound 周 (zhōu)
+积 | to pile up | grain 禾 + sound 只 (zhǐ)
+极 | extreme; very | tree 木 + sound 及 (jí)
+报 | to report; newspaper | simplified from 報: a hand 又 holding a kneeling prisoner 卩
+绝 | to cut off; utterly | a knife 刀 cutting silk threads 纟 (now 色)
+篇 | counter for writings | bamboo ⺮ + sound 扁 (biǎn)
+静 | quiet; calm | 青 (qīng) + 争 (zhēng), both close in sound
+聊 | to chat | ear 耳 + old sound 卯 (mǎo)
+底 | bottom | building 广 + sound 氐 (dǐ)
+具 | tool | two hands holding a pot (now 目)
+粉 | powder; pink | rice 米 + sound 分 (fēn)
+压 | to press | simplified from 壓: a weight pressing on earth 土
+突 | sudden | a dog 犬 rushing out of a hole 穴
+管 | to manage; tube | bamboo ⺮ + sound 官 (guān)
+弄 | to do; to handle | two hands 廾 playing with jade 王
+留 | to stay; to leave | field 田 + old sound 卯 (mǎo)
+主 | main; host | picture of a lamp with its flame
+受 | to receive; to suffer | one hand 爫 passing something to another 又
+科 | branch; section | measuring grain 禾 with a ladle 斗: sorting
+倒 | to fall; to pour | person 亻 + sound 到 (dào)
+广 | wide; broad | a building open at one side; stands for 廣
+平 | flat; calm | looks like a level balance; origin unclear
+历 | to go through | simplified from 歷: cover 厂 + sound 力 (lì)
+史 | history | a hand holding a writing tool: a record keeper
+况 | situation | simplified from 況: water 氵 + old sound 兄 (xiōng)
+艺 | art; skill | simplified from 藝: plant 艹 + sound 乙 (yǐ)
+术 | skill; method | simplified from 術: road 行 + sound 朮 (zhú)
+之 | of; it | a foot setting off from a line; borrowed for "of"
+释 | to explain; release | simplified from 釋: sort out 釆 + sound 睪 (yì)
+免 | to avoid; exempt | once a person in a hat (now 冕); borrowed
+费 | to spend; fee | shell money 贝 + sound 弗 (fú)
+肯 | to be willing | flesh 月 on the bone (now 止); borrowed for "willing"
+背 | back; to memorize | flesh 月 + 北 (běi), two people back to back
+麻 | hemp; numb | hemp plants drying in a building 广
+烦 | annoyed; to bother | head 页 + fire 火: a hot head
+奇 | strange | big 大 + sound 可 (kě)
+怪 | odd; to blame | heart 忄 + 圣, here an old sound part (kū)
+油 | oil | water 氵 + sound 由 (yóu)
+韩 | Korea | leather 韦 + sound 倝 (gàn), cut short
+聪 | clever; sharp ears | ear 耳 + sound 总 (zǒng)
+刀 | knife | picture of a knife
+频 | frequent | step 步 + head 页
+首 | head; first | picture of a head with hair and an eye
+危 | danger | one person up on a cliff 厂, one kneeling below
+险 | danger; risk | mound 阝 + sound 佥 (qiān)
+速 | speed | walking 辶 + sound 束 (shù)
+船 | boat | boat 舟 + sound 㕣 (yán)
+群 | group; crowd | sheep 羊 + sound 君 (jūn)
+理 | reason; to manage | jade 王 + sound 里 (lǐ); first the grain in jade
+队 | team; queue | simplified from 隊: now a person 人 beside a mound 阝
+普 | general; common | side by side 並 (now 业) under one sun 日
+至 | to; until; most | an arrow coming down to the ground 土
+扔 | to throw away | hand 扌 + sound 乃 (nǎi)
+戚 | relative | a weapon 戊 + sound 尗 (shū); first an axe
+李 | plum; luggage | tree 木 + sound 子 (zǐ)
+虎 | tiger | picture of a tiger
+预 | in advance | head 页 + sound 予 (yǔ)
+豆 | bean; tofu | picture of a dish on a stand, borrowed for "bean"
+腐 | rotten; curd | meat 肉 + sound 府 (fǔ)
+土 | earth; soil | picture of a lump of earth on the ground
+兔 | rabbit | picture of a rabbit; the dot is its tail
+堵 | to block; jam | earth 土 + sound 者 (zhě)
+维 | to keep up; -dimension | thread 纟 + sound 隹 (zhuī)
+胡 | reckless; carrot | flesh 月 + sound 古 (gǔ)
+萝 | radish; vine | plant 艹 + sound 罗 (luō)
+卜 | radish; to foretell | a crack in an oracle bone; here for 蔔 (radish)
+草 | grass | plant 艹 + sound 早 (zǎo)
+莓 | berry | plant 艹 + sound 每 (měi)
+饼 | flat cake; biscuit | food 饣 + sound 并 (bìng)
+堡 | fort; burger | earth 土 + sound 保 (bǎo)
+披 | to drape; pizza | hand 扌 + sound 皮 (pí)
+萨 | (sound "sa") | made to write the "sa" of bodhisattva (菩萨)
+治 | to govern; to cure | water 氵 + sound 台 (tái)
+巾 | cloth; towel | picture of a hanging cloth
+咳 | cough | mouth 口 + sound 亥 (hài)
+嗽 | cough | mouth 口 + sound 欶 (shuò)
+处 | place; to deal with | simplified from 處: a foot 夂 coming to rest
+提 | to lift; to mention | hand 扌 + sound 是 (shì)
+止 | to stop | picture of a foot
+随 | to follow; to let | walking 辶 + sound 隋 (suí)
+满 | full; satisfied | water 氵 + sound 㒼 (mán)
+值 | value; worth | person 亻 + sound 直 (zhí)
+排 | row; to line up | hand 扌 + sound 非 (fēi)
+河 | river | water 氵 + sound 可 (kě)
+入 | to enter | a point going in; do not mix it up with 人 (person)
+省 | to save; province | eye 目 + 少, once the sound 生 (shēng): to look into
+靠 | to lean on; near | sound 告 (gào) + 非
+段 | section | a hand with a tool 殳 breaking stone off a cliff
+示 | to show | picture of an altar
+设 | to set up | speech 讠 + a hand with a tool 殳
+代 | era; to replace | person 亻 + sound 弋 (yì)
+民 | the people | an eye with a sharp point below; origin debated
+币 | money; currency | simplified from 幣: cloth 巾; silk was once used as money
+虑 | to consider; worry | simplified from 慮: heart 心 + sound 虍 (hū)
+资 | money; resources | shell money 贝 + sound 次 (cì)
+质 | quality; matter | simplified from 質: shell money 贝 below
+量 | amount; to measure | once a sack 東 being measured
+斤 | half a kilo; axe | picture of an axe; borrowed for the weight
+将 | will; about to | hand 寸 offering meat (now 夕) + sound 丬 (qiáng)
+毕 | to finish | simplified from 畢: now sound 比 (bǐ) over 十
+观 | to look at; view | simplified from 觀: see 见 + sound 雚 (guàn), now 又
+梦 | dream | simplified from 夢: evening 夕 under trees 林
+湖 | lake | water 氵 + sound 胡 (hú)
+翻 | to turn over | wings 羽 + sound 番 (fān)
+译 | to translate | simplified from 譯: speech 讠 + sound 睪 (yì)
+金 | gold; metal | bits of metal in earth 土 + sound 今 (jīn)
+剧 | play; drama | knife 刂 + sound 居 (jū)
+德 | virtue; Germany | step 彳 + straight 直 + heart 心
+桥 | bridge | tree 木 + sound 乔 (qiáo)
+址 | site; address | earth 土 + sound 止 (zhǐ)
+厉 | severe; fierce | simplified from 厲: cliff 厂 + 万; first a grinding stone
+害 | harm; to fear | -
+适 | to suit; to fit | simplified from 適: walking 辶 + sound 啇 (dí), now 舌
+合 | to join; to fit | a lid fitting on a box 口
+趣 | interest; fun | walk 走 + sound 取 (qǔ)
+杂 | mixed | simplified from 雜, clothes of many colors
+由 | from; reason | -
+流 | to flow | water 氵 + 㐬 (liú), a baby coming out head first
+演 | to perform | water 氵 + sound 寅 (yín)
+赢 | to win | shell money 贝 in a frame that once gave the sound
+求 | to ask for; to seek | picture of a fur coat (now 裘), borrowed for "ask"
+讨 | to ask for; discuss | speech 讠 + hand 寸
+论 | to discuss; theory | speech 讠 + sound 仑 (lún)
+组 | group; to form | thread 纟 + sound 且 (qiě)
+环 | ring; to surround | simplified from 環: jade 王 + 不
+境 | border; situation | earth 土 + sound 竟 (jìng)
+输 | to lose; transport | cart 车 + sound 俞 (yú)
+志 | will; aim; mark | heart 心 + 士, once 之 (zhī): where the heart goes
+丽 | beautiful | simplified from 麗: a deer with a fine pair of antlers
+板 | board | tree 木 + sound 反 (fǎn)
+却 | but; to step back | a kneeling person 卩 + 去 (qù, to go): to step back
+光 | light; only | fire (now ⺌一) above a person 儿
+村 | village | tree 木 + sound 寸 (cùn)
+态 | attitude; state | heart 心 + sound 太 (tài)
+社 | society; group | altar 礻 + earth 土: the god of the land
+技 | skill | hand 扌 + sound 支 (zhī)
+内 | inside | something going in 入 (now 人) under a cover 冂
+增 | to increase | earth 土 + sound 曾 (zēng)
+负 | to bear; negative | a person ⺈ over shell money 贝
+责 | duty; to blame | shell money 贝 + sound 朿 (cì), changed on top
+根 | root | tree 木 + sound 艮 (gěn)
+指 | finger; to point | hand 扌 + sound 旨 (zhǐ)
+幸 | lucky | -
+福 | blessing; happiness | altar 礻 + sound 畐 (fú), a full jar
+邀 | to invite | walking 辶 + sound 敫 (jiǎo)
+踢 | to kick | foot 足 + sound 易 (yì)
+龄 | age | teeth 齿 + sound 令 (lìng)
+案 | case; file; desk | tree 木 + sound 安 (ān)
+邻 | neighbour | town 阝 + sound 令 (lìng)
+居 | to live; dwelling | a sitting person 尸 + sound 古 (gǔ)
+季 | season | grain 禾 + child 子: young grain
+镜 | mirror; lens | metal 钅 + sound 竟 (jìng)
+锻 | to forge; exercise | metal 钅 + sound 段 (duàn)
+炼 | to smelt; to train | fire 火 + sound 柬 (jiǎn)
+棒 | stick; great | tree 木 + sound 奉 (fèng)
+签 | to sign; label | bamboo ⺮ + sound 佥 (qiān)
+证 | proof; certificate | speech 讠 + sound 正 (zhèng)
+擦 | to wipe | hand 扌 + sound 察 (chá)
+航 | to sail; to fly | boat 舟 + sound 亢 (kàng)
+抱 | to hug; to hold | hand 扌 + sound 包 (bāo)
+歉 | sorry; lacking | open mouth 欠 + sound 兼 (jiān)
+拾 | to pick up; tidy | hand 扌 + old sound 合 (hé)
+貌 | looks; manner | animal 豸 + 皃 (mào), a person's face
+迟 | late | walking 辶 + sound 尺 (chǐ)
+吵 | noisy; to quarrel | mouth 口 + sound 少 (shǎo)
+架 | frame; a fight | tree 木 + sound 加 (jiā)
+脖 | neck | flesh 月 + sound 孛 (bó)
+丑 | ugly | a clutching hand; stands for 醜 (ugly)
+猴 | monkey | animal 犭 + sound 侯 (hóu)
+递 | to pass on | walking 辶 + sound 弟 (dì)
+懒 | lazy | heart 忄 + sound 赖 (lài)
+恭 | respectful | heart ⺗ + sound 共 (gòng)
+笨 | stupid; clumsy | bamboo ⺮ + sound 本 (běn)
+救 | to save; to rescue | hand with stick 攵 + sound 求 (qiú)
+命 | life; fate; order | an order 令 + mouth 口
+招 | to beckon; recruit | hand 扌 + sound 召 (zhào)
+呼 | to call; breathe out | mouth 口 + sound 乎 (hū)
+充 | to fill; to charge | -
+器 | device; tool | four vessels 口 with a dog 犬 among them
+洋 | ocean; foreign | water 氵 + sound 羊 (yáng)
+葱 | green onion | plant 艹 + sound 怱 (cōng)
+椒 | pepper | tree 木 + sound 叔 (shū)
+粥 | porridge | rice 米 with steam 弓 rising on both sides
+酱 | sauce | simplified from 醬: wine jar 酉 + sound 将 (jiàng), cut short
+膏 | paste; ointment | flesh 月 + sound 高 (gāo)
+仔 | young; careful; jeans | person 亻 + sound 子 (zǐ)
+紫 | purple | silk 糸 + sound 此 (cǐ)
+棕 | brown; palm tree | tree 木 + sound 宗 (zōng)
+嗓 | throat; voice | mouth 口 + sound 桑 (sāng)
+括 | to include | hand 扌 + 舌, once a different sound part (guā)
+遇 | to meet by chance | walking 辶 + sound 禺 (yú)
+伤 | to hurt; wound | simplified from 傷; a person 亻 on the left
+程 | journey; process | grain 禾 + sound 呈 (chéng)
+封 | to seal; (letters) | a hand 寸 planting a tree on earth 土 to mark a border
+级 | level; grade | thread 纟 + sound 及 (jí)
+紧 | tight; urgent | simplified from 緊: silk 糸 pulled tight
+例 | example | person 亻 + sound 列 (liè)
+亿 | hundred million | person 亻 + sound 乙 (yǐ)
+此 | this | a foot 止 beside a person 匕: right here
+支 | to support; branch | a hand 又 holding a branch 十
+区 | area; district | simplified from 區: things kept in a box 匚
+式 | style; form | carpenter's square 工 + sound 弋 (yì)
+标 | mark; sign | simplified from 標: wood 木 + sound 票 (piào), now 示
+品 | goods; quality | three vessels 口: many things
+显 | to appear; obvious | simplified from 顯: sun 日 on top
+失 | to lose | something slipping out of a hand 手
+反 | opposite; to turn over | a hand 又 turning something over by a cliff 厂
+顺 | smooth; along | head 页 + sound 川 (chuān)
+利 | benefit; sharp | a knife 刂 cutting grain 禾
+众 | crowd | three people 人
+养 | to raise; to keep | simplified from 養: sheep 羊 (yáng) gives the sound
+墙 | wall | earth 土 + 啬, a grain store
+吹 | to blow; to boast | mouth 口 + open mouth 欠
+络 | net; to link | thread 纟 + sound 各 (gè)
+响 | to sound; loud | mouth 口 + sound 向 (xiàng)
+纪 | record; age; century | thread 纟 + sound 己 (jǐ)
+基 | base; foundation | earth 土 + sound 其 (qí)
+础 | foundation stone | stone 石 + sound 出 (chū)
+称 | to call; to weigh | simplified from 稱: grain 禾 being weighed by hand
+精 | fine; spirit | rice 米 + sound 青 (qīng)
+神 | god; spirit | altar 礻 + sound 申 (shēn)
+农 | farming | simplified from 農, work in the fields
+创 | to create; to start | knife 刂 + sound 仓 (cāng)
+造 | to make; to build | walking 辶 + sound 告 (gào)
+修 | to repair | decoration 彡 + sound 攸 (yōu)
+赶 | to hurry; to catch up | walk 走 + sound 干 (gān)
+丢 | to lose; to throw | gone 去 with a stroke on top
+垃 | rubbish (垃圾) | earth 土 + sound 立 (lì)
+圾 | rubbish (垃圾) | earth 土 + sound 及 (jí)
+鲜 | fresh; tasty | fish 鱼 + sheep 羊
+秒 | second (of time) | grain 禾 + sound 少 (shǎo)
+脱 | to take off; escape | flesh 月 + sound 兑 (duì)
+购 | to buy | shell money 贝 + sound 勾 (gōu)
+订 | to order; to book | speech 讠 + sound 丁 (dīng)
+寄 | to send by post | roof 宀 + sound 奇 (qí)
+软 | soft | cart 车 + 欠: first wheels made soft for a smooth ride
+圆 | round | enclosure 囗 + sound 员 (yuán)
+孙 | grandchild | child 子 + small 小; simplified from 孫
+薄 | thin | plant 艹 + sound 溥 (pǔ)
+厚 | thick | cliff 厂 + 㫗, an old word for "thick"
+减 | to reduce | ice 冫 + sound 咸 (xián)
+肥 | fat | flesh 月 + 巴, once a kneeling person
+抽 | to pull out; to smoke | hand 扌 + sound 由 (yóu)
+烟 | smoke; cigarette | fire 火 + sound 因 (yīn)
+暑 | summer heat | sun 日 + sound 者 (zhě)
+羞 | shy; ashamed | sheep 羊 + a hand (now 丑): to offer; borrowed
+甚 | very; even | -
+挂 | to hang | hand 扌 + sound 圭 (guī)
+播 | to spread; broadcast | hand 扌 + sound 番 (fān)
+领 | to lead; collar | head 页 + sound 令 (lìng)
+厂 | factory | just the outside of 廠
+概 | roughly; general | tree 木 + sound 既 (jì)
+传 | to pass on; spread | person 亻 + sound 专 (zhuān)
+统 | to unite; system | thread 纟 + sound 充 (chōng)
+导 | to guide; to lead | simplified from 導: a hand 寸 showing the way
+举 | to lift; to hold | simplified from 舉: hands lifting something up
+据 | according to; proof | hand 扌 + sound 居 (jū)
+并 | and; side by side | two people joined side by side
+深 | deep | water 氵 + sound 罙 (shēn)
+追 | to chase | walking 辶 + an old sound part (duī)
+严 | strict; severe | simplified from 嚴
+乱 | messy; chaos | simplified from 亂: two hands untangling thread
+痛 | pain | illness 疒 + sound 甬 (yǒng)
+苦 | bitter; hard | plant 艹 + sound 古 (gǔ)
+味 | taste; smell | mouth 口 + sound 未 (wèi)
+温 | warm | water 氵 + sound 昷 (wēn)
+龙 | dragon | simplified from 龍: picture of a dragon
+未 | not yet | a tree 木 with extra branches; borrowed for "not yet"
+古 | ancient | ten 十 + mouth 口: by tradition, told by many mouths
+敢 | to dare | -
+港 | harbor; Hong Kong | water 氵 + sound 巷 (xiàng)
+青 | green-blue; young | a growing plant 生 over 丹 (a mineral color)
+断 | to break; to cut off | simplified from 斷: an axe 斤 cutting threads
+义 | meaning; justice | simplified from 義: now just three strokes
+仍 | still | person 亻 + sound 乃 (nǎi)
+互 | mutual | picture of a tool for winding rope
+达 | to reach | walking 辶 + sound 大 (dà)
+供 | to supply | person 亻 + sound 共 (gòng)
+研 | to grind; to study | stone 石 + sound 开 (kāi)
+究 | to study deeply | hole 穴 + sound 九 (jiǔ)
+际 | border; between | simplified from 際: mound 阝 + 示
+政 | government; politics | hand with stick 攵 + sound 正 (zhèng)
+府 | government office | building 广 + sound 付 (fù)
+济 | to help; to cross | water 氵 + sound 齐 (qí)
+存 | to exist; to keep | child 子 + 才, a young sprout
+类 | kind; type | simplified from 類: kinds of grain 米 and dogs 犬 (now 大)
+似 | to seem; similar | person 亻 + sound 以 (yǐ)
+破 | broken; to break | stone 石 + sound 皮 (pí)
+训 | to train; to lecture | speech 讠 + sound 川 (chuān)
+批 | batch; to criticize | hand 扌 + sound 比 (bǐ)
+评 | to judge; to comment | speech 讠 + sound 平 (píng)
+效 | effect | hand with stick 攵 + sound 交 (jiāo)
+丰 | rich; plentiful | a plant growing thickly; stands for 豐 (full dish)
+富 | rich | roof 宀 + sound 畐 (fú), a full jar
+与 | and; with | simplified from 與: hands passing something over
+及 | to reach; and | a hand 又 catching a person 人 from behind
+织 | to weave | thread 纟 + sound 只 (zhǐ)
+产 | to produce | simplified from 產, which has "born" 生 below
+战 | war; battle | spear 戈 + sound 占 (zhàn)
+争 | to fight over | simplified from 爭: two hands pulling at one thing
+项 | item | head 页 + sound 工 (gōng)
+蛇 | snake | insect 虫 + 它, itself once a picture of a snake
+细 | thin; fine | thread 纟 + 田, once the sound 囟 (xìn)
+粗 | thick; rough | rice 米 + old sound 且 (qiě)
+胸 | chest | flesh 月 + sound 匈 (xiōng)
+腰 | waist | flesh 月 + sound 要 (yāo)
+骨 | bone | a bony frame + flesh 月
+丝 | silk; thread | simplified from 絲: two silk threads
+舌 | tongue | picture of a tongue sticking out of a mouth 口
+摩 | to rub | hand 手 + sound 麻 (má)
+托 | to hold up; entrust | hand 扌 + sound 乇 (tuō)
+聚 | to gather | three people below + sound 取 (qǔ)
+熬 | to endure; to stew | fire 灬 + sound 敖 (áo)
+夜 | night | evening 夕 + sound 亦 (yì)
+钓 | to fish | metal 钅 + sound 勺 (sháo)
+蘑 | mushroom | plant 艹 + sound 磨 (mó)
+菇 | mushroom | plant 艹 + sound 姑 (gū)
+柠 | lemon (柠檬) | tree 木 + sound 宁 (níng)
+檬 | lemon (柠檬) | tree 木 + sound 蒙 (méng)
+桃 | peach | tree 木 + sound 兆 (zhào)
+醋 | vinegar | wine jar 酉 + old sound 昔 (xī)
+枕 | pillow | tree 木 + sound 冘 (yín)
+围 | to surround | enclosure 囗 + sound 韦 (wéi)
+膝 | knee | flesh 月 + sound 桼 (qī)
+盖 | lid; to cover | simplified from 蓋: a lid over a dish 皿
+舅 | uncle (mum's side) | man 男 + sound 臼 (jiù)
+姑 | aunt (dad's side) | woman 女 + sound 古 (gǔ)
+售 | to sell | mouth 口 + 隹, cut from the sound 雔 (chóu)
+货 | goods | shell money 贝 + sound 化 (huà)
+橡 | rubber; oak | tree 木 + sound 象 (xiàng)
+皮 | skin; leather | a hand 又 stripping off a hide
+象 | elephant; to be like | picture of an elephant with its trunk
+鸭 | duck | bird 鸟 + sound 甲 (jiǎ)
+待 | to treat; to wait | step 彳 + sound 寺 (sì)
+展 | to open out; to show | a body 尸 turning and stretching out
+立 | to stand; to set up | a person standing on the ground 一
+属 | to belong to | simplified from 屬: sound 蜀 (shǔ), now 禹
+录 | to record | simplified from 錄: metal 金 + sound 彔 (lù)
+宣 | to announce | roof 宀 + sound 亘 (xuān)
+布 | cloth; to announce | cloth 巾 + sound 父 (fù), now changed
+派 | group; to send | water 氵 splitting into branches
+状 | state; shape | simplified from 狀: dog 犬 + sound 丬 (qiáng)
+制 | to make; system | a knife 刂 trimming a tree
+烈 | fierce; strong | fire 灬 + sound 列 (liè)
+某 | a certain (one) | once a sour plum tree 木; borrowed for "certain"
+集 | to gather | birds 隹 gathered on a tree 木
+否 | no; or not | not 不 + mouth 口: to say no
+遍 | all over; one time | walking 辶 + sound 扁 (biǎn)
+独 | alone; single | simplified from 獨: dog 犭 + sound 蜀 (shǔ), now 虫
+刻 | to carve; moment | knife 刂 + sound 亥 (hài)
+置 | to place | net 罒 + sound 直 (zhí)
+亚 | Asia; second | simplified from 亞: a cross-shaped floor plan; borrowed
+洲 | continent | water 氵 + sound 州 (zhōu)
+熟 | cooked; familiar | fire 灬 + sound 孰 (shú)
+陆 | land | simplified from 陸: mound 阝 + 击
+规 | rule | man 夫 + see 见: a model to look to
+媒 | go-between; medium | woman 女 + sound 某 (mǒu)
+族 | ethnic group; clan | people with arrows 矢 under one flag 方
+角 | horn; corner | picture of an animal's horn
+形 | shape | decoration 彡 + 开, once a sound part 幵 (jiān)
+伟 | great | person 亻 + sound 韦 (wéi)
+企 | to plan; to hope | a person 人 standing on their toes 止
+律 | law; rule | step 彳 + sound 聿 (yù)
+源 | source | water 氵 + sound 原 (yuán)
+判 | to judge | knife 刂 + sound 半 (bàn)
+童 | child | -
+密 | secret; dense | mountain 山 + sound 宓 (mì)
+景 | scenery | sun 日 + sound 京 (jīng)
+胃 | stomach | a full stomach (now 田) + flesh 月
+尾 | tail; end | hair 毛 behind a body 尸
+巴 | (in names, sounds) | perhaps a picture of a snake; borrowed for its sound
+灰 | ash; gray | a hand reaching over a fire 火
+阅 | to read; to inspect | door 门 + sound 兑 (duì)
+血 | blood | a drop of blood in a dish 皿
+承 | to bear; to take on | hands lifting up a person
+湾 | bay | water 氵 + sound 弯 (wān)
+尤 | especially | -
+尽 | to use up; utmost | simplified from 盡: a brush cleaning out an empty dish
+营 | camp; to run | simplified from 營: a camp with fires 火 above
+胜 | to win | simplified from 勝: now flesh 月 + sound 生 (shēng)
+访 | to visit; interview | speech 讠 + sound 方 (fāng)
+优 | excellent | simplified from 優: person 亻 + sound 尤 (yóu)
+势 | power; tendency | simplified from 勢: strength 力 + sound 埶 (shì)
+初 | first; beginning | a knife 刀 cutting cloth 衤: the first step in sewing
+念 | to read out; to miss | heart 心 + sound 今 (jīn)
+获 | to obtain; to catch | simplified from 獲: now a hunt with dogs 犭 and 犬
+投 | to throw; to put in | hand 扌 + 殳, a weapon in a hand
+补 | to mend; to add | clothes 衤 + sound 卜 (bǔ)
+致 | to cause; to send | hand with stick 攵 + sound 至 (zhì)
+权 | power; right | simplified from 權: tree 木 + sound 雚 (guàn), now 又
+列 | to line up; row | a knife 刂 splitting bones 歹
+构 | to construct | tree 木 + sound 勾 (gōu)
+配 | to match; to mix | wine jar 酉 + a kneeling person (now 己)
+稳 | steady | simplified from 穩: grain 禾 + 急
+鼓 | drum | a drum 壴 + a hand with a drumstick 支
+励 | to encourage | strength 力 + sound 厉 (lì)
+即 | at once; namely | a person 卩 kneeling at food: about to eat
+允 | to allow | -
+碰 | to touch; to bump | stone 石 + sound 並 (bìng)
+败 | to lose; defeat | hand with stick 攵 + sound 贝 (bèi)
+朝 | towards; dynasty | the sun 日 rising in grass while the moon 月 still shows
+授 | to give; to teach | hand 扌 + sound 受 (shòu)
+喊 | to shout | mouth 口 + sound 咸 (xián)
+范 | model; limits | plant 艹 + sound 氾 (fàn)
+引 | to pull; to lead | a bow 弓 with its string drawn 丨
+退 | to go back | walking 辶 + 艮 (changed): to walk back
+申 | to state; to apply | picture of lightning (now 电); borrowed
+娘 | young woman; mother | woman 女 + sound 良 (liáng)
+拒 | to refuse | hand 扌 + sound 巨 (jù)
+既 | already; both | a person turning away from food: finished eating
+印 | to print; seal | a hand pressing down a kneeling person 卩
+兄 | older brother | a person 儿 with a large mouth 口
+呀 | ah (particle) | mouth 口 + sound 牙 (yá)
+弃 | to abandon | two hands 廾 throwing out a baby
+采 | to pick; to gather | a hand 爫 picking from a tree 木
+县 | county | simplified from 縣, first "to hang" (now 悬)
+限 | limit | mound 阝 + sound 艮 (gěn)
+逐 | to chase; one by one | walking 辶 after a pig 豕
+渐 | gradually | water 氵 + sound 斩 (zhǎn)
+阶 | step; stage | mound 阝 + sound 介 (jiè)
+升 | to rise; litre | a ladle being lifted
+疗 | to treat (illness) | illness 疒 + sound 了 (liǎo)
+均 | equal; even | earth 土 + sound 匀 (yún)
+秀 | excellent; elegant | grain 禾 coming into ear
+奖 | prize; award | big 大 + sound 将 (jiāng); cut short
+寻 | to search | simplified from 尋: two arms stretched out to measure
+载 | to carry; to load | cart 车 + an old sound part (zāi)
+浪 | wave | water 氵 + sound 良 (liáng)
+则 | rule; then | a knife 刂 cutting rules on a bronze pot (now 贝)
+键 | key (on keyboard) | metal 钅 + sound 建 (jiàn)
+庆 | to celebrate | simplified from 慶, a person bringing a gift
+秘 | secret | grain 禾 + sound 必 (bì)
+团 | group; ball | simplified from 團: enclosure 囗 + 才
+武 | military; martial | a foot 止 marching with a weapon 戈
+石 | stone | a rock 口 under a cliff 厂
+席 | seat; mat | cloth 巾 + sound 庶 (shù), cut short
+官 | official | people under the roof 宀 of an office
+综 | to put together | thread 纟 + sound 宗 (zōng)
+型 | model; type | earth 土 + sound 刑 (xíng)
+模 | model; pattern | tree 木 + sound 莫 (mò)
+益 | benefit; increase | water flowing over the edge of a dish 皿
+销 | to sell; to cancel | metal 钅 + sound 肖 (xiào)
+避 | to avoid | walking 辶 + sound 辟 (bì)
+巨 | huge | picture of a carpenter's square; borrowed for "huge"
+材 | material; timber | tree 木 + sound 才 (cái)
+殊 | special | bones 歹 + sound 朱 (zhū)
+移 | to move; to shift | grain 禾 + sound 多 (duō)
+性 | nature; sex; -ness | heart 忄 + sound 生 (shēng)
+挑 | to choose; challenge | hand 扌 + sound 兆 (zhào)
+距 | distance | foot 足 + sound 巨 (jù)
+博 | wide; rich | ten 十 (all sides) + old sound 尃 (fū)
+估 | to estimate | person 亻 + sound 古 (gǔ)
+卷 | roll; to roll up | a curled-up person 㔾 at the bottom
+防 | to guard against | mound 阝 + sound 方 (fāng)
+扩 | to expand | hand 扌 + sound 广 (guǎng)
+序 | order; sequence | building 广 + sound 予 (yǔ)
+敌 | enemy | simplified from 敵: hitting 攵 + sound 啇 (dí), now 舌
+著 | famous; to write | plant 艹 + sound 者 (zhě)
+吸 | to breathe in; suck | mouth 口 + sound 及 (jí)
+贴 | to stick; to paste | shell money 贝 + sound 占 (zhàn)
+善 | good; kind | sheep 羊 (a good sign) + words 言, now cut short
+怀 | to hold; bosom | simplified from 懷: heart 忄 + 不
+疑 | to doubt | a person with a stick, unsure which way to go
+禁 | to forbid | altar 示 + sound 林 (lín)
+骗 | to cheat | horse 马 + sound 扁 (biǎn)
+俄 | Russia | person 亻 + sound 我 (wǒ)
+罗 | net; (in names) | simplified from 羅: a net 罒 on top
+斯 | this; (in names) | axe 斤 + sound 其 (qí)
+倍 | times (x2, x3) | person 亻 + old sound 咅 (pǒu)
+尊 | to respect | a hand 寸 offering a wine jar 酋
+闭 | to close | a door 门 with a bar across it (now 才)
+占 | to occupy | mouth 口 + oracle 卜: first "to tell fortunes"
+施 | to carry out | a flag (with 方) + old sound 也 (yě)
+针 | needle | metal 钅 + 十, picture of a pin
+斗 | to fight; ladle | picture of a ladle; also stands for 鬥 (to fight)
+促 | to urge; to promote | person 亻 + sound 足 (zú)
+屋 | house; room | arrive 至 under a roof (尸)
+临 | to face; to be near | simplified from 臨: a person bending down to look at things
+财 | wealth | shell money 贝 + sound 才 (cái)
+迅 | fast | walking 辶 + sound 卂 (xùn)
+恐 | fear | heart 心 + sound 巩 (gǒng)
+森 | forest | three trees 木
+林 | woods | two trees 木
+冲 | to rush; to rinse | ice 冫 + sound 中 (zhōng)
+杀 | to kill | simplified from 殺
+控 | to control | hand 扌 + sound 空 (kōng)
+竟 | finally; actually | the end of a piece of music 音, over a person 儿
+华 | China; splendid | simplified from 華: 十 + sound 化 (huà); first "flower"
+挥 | to wave; to direct | hand 扌 + sound 军 (jūn)
+培 | to train; to grow | earth 土 + old sound 咅 (pǒu)
+竞 | to compete | simplified from 競: two people contending
+映 | to reflect; to show | sun 日 + sound 央 (yāng)
+符 | symbol; to match | bamboo ⺮ + sound 付 (fù)
+彻 | thorough | simplified from 徹: step 彳 + sound 切 (qiè)
+降 | to go down | two feet coming down a hill 阝
+描 | to trace; to describe | hand 扌 + sound 苗 (miáo)
+述 | to state | walking 辶 + sound 术 (shù)
+操 | to operate; exercise | hand 扌 + sound 喿 (zào)
+测 | to measure; to test | water 氵 + sound 则 (zé)
+良 | good | -
+含 | to contain | mouth 口 + sound 今 (jīn)
+落 | to fall; to drop | plant 艹 + sound 洛 (luò)
+拥 | to hug; to have | hand 扌 + sound 用 (yòng)
+析 | to analyse | an axe 斤 splitting wood 木
+彩 | color | decoration 彡 + sound 采 (cǎi)
+筑 | to build | simplified from 築: bamboo 竹 (zhú) gives the sound
+赚 | to earn | shell money 贝 + sound 兼 (jiān)
+污 | dirty | water 氵 + 亏, a form of the sound 于 (yú)
+染 | to dye; to infect | water 氵, nine 九 (many) dips, plants 木
+措 | to arrange; measure | hand 扌 + sound 昔 (xī)
+策 | plan; policy | bamboo ⺮ + sound 朿 (cì)
+阻 | to block | mound 阝 + sound 且 (qiě)
+详 | detailed | speech 讠 + sound 羊 (yáng)
+搞 | to do; to make | hand 扌 + sound 高 (gāo)
+替 | to replace; for | two men 夫, one taking the other's place
+植 | to plant; plant | tree 木 + sound 直 (zhí)
+厌 | to dislike | simplified from 厭
+暂 | temporary | sun 日 + sound 斩 (zhǎn)
+猜 | to guess | animal 犭 + old sound 青 (qīng)
+唯 | only | mouth 口 + sound 隹 (zhuī)
+谓 | to call; to say | speech 讠 + sound 胃 (wèi)
+刺 | thorn; to stab | knife 刂 + sound 朿 (cì), a thorn
+激 | to stir up; fierce | water 氵 + sound 敫 (jiǎo)
+顿 | pause; counter: meals | head 页 + sound 屯 (tún)
+固 | solid; firm | enclosure 囗 + sound 古 (gǔ)
+圈 | circle | enclosure 囗 + sound 卷 (juàn)
+享 | to enjoy | picture of a temple for offerings
+暗 | dark; secret | sun 日 + sound 音 (yīn)
+王 | king | picture of a big axe, the sign of a ruler
+召 | to call together | mouth 口 + old sound 刀 (dāo)
+军 | army | a war cart 车 with an enclosure 冖 around it
+粮 | grain; food | rice 米 + sound 良 (liáng)
+依 | to rely on | person 亻 + sound 衣 (yī)
+征 | to call up; sign | step 彳 + sound 正 (zhèng)
+趋 | to tend towards | walk 走 + sound 刍 (chú)
+局 | office; situation | -
+革 | leather; to reform | picture of an animal skin spread out
+执 | to hold; to carry out | simplified from 執: now a hand 扌 holding a ball 丸
+轮 | wheel; turn | cart 车 + sound 仑 (lún)
+央 | center | a person 大 with a yoke across the neck
+域 | area; region | earth 土 + old sound 或 (huò)
+兵 | soldier | two hands holding up an axe 斤
+晨 | early morning | sun 日 + sound 辰 (chén)
+登 | to climb; to log in | two feet 癶 stepping up on a stand 豆
+令 | order; to cause | a kneeling person getting an order from above
+宗 | ancestor; religion | an altar 示 under a roof 宀
+版 | edition; printing | slice 片 + sound 反 (fǎn)
+编 | to edit; to weave | thread 纟 + sound 扁 (biǎn)
+辑 | to edit; compile | cart 车 + sound 咠 (qì)
+惜 | to value; to pity | heart 忄 + sound 昔 (xī)
+诗 | poem | speech 讠 + sound 寺 (sì)
+陪 | to keep company | mound 阝 + old sound 咅 (pǒu)
+妇 | woman; wife | simplified from 婦: a woman 女 with a broom 帚
+奋 | to strive | simplified from 奮: a big bird flapping up from a field 田
+悉 | to know well | sort out 釆 + heart 心
+肤 | skin | flesh 月 + sound 夫 (fū)
+届 | session; year's class | body 尸 + 由, once the sound 凷 (kuài)
+松 | pine; loose | tree 木 + sound 公 (gōng); also stands for 鬆 (loose)
+恢 | to restore | heart 忄 + sound 灰 (huī)
+怜 | to pity | simplified from 憐: heart 忄 + sound 令 (lìng)
+忆 | to remember | heart 忄 + sound 乙 (yǐ)
+宽 | wide | simplified from 寬: roof 宀 + an old sound part, now 苋
+劳 | to labour | simplified from 勞: strength 力 used by firelight 火
+荐 | to recommend | plant 艹 + sound 存 (cún)
+伙 | partner; group | person 亻 + sound 火 (huǒ)
+伴 | companion | person 亻 + sound 半 (bàn)
+漫 | to overflow; free | water 氵 + sound 曼 (màn)
+雄 | male; hero | bird 隹 + sound 厷 (gōng)
+归 | to return | simplified from 歸: broom 帚 on the right
+协 | to cooperate | simplified from 協: ten 十 + strength 力; many working together
+闹 | noisy; make a scene | a market 市 at the gate 门
+蜡 | wax; candle | simplified from 蠟: insect 虫 (bees make wax) + 昔
+烛 | candle | simplified from 燭: fire 火 + sound 蜀 (shǔ), now 虫
+剪 | to cut; scissors | knife 刀 + sound 前 (qián)
+眠 | sleep | eye 目 + sound 民 (mín)
+俗 | custom; common | person 亻 + sound 谷 (gǔ)
+犹 | as if; to hesitate | animal 犭 + sound 尤 (yóu)
+豫 | to hesitate | elephant 象 + sound 予 (yǔ); here in 犹豫
+扰 | to disturb | hand 扌 + sound 尤 (yóu)
+抄 | to copy; to search | hand 扌 + sound 少 (shǎo)
+握 | to grip | hand 扌 + sound 屋 (wū)
+木 | tree; wood | picture of a tree with branches and roots
+齐 | even; neat | simplified from 齊: ears of grain, all level
+拜 | to bow; to visit | two hands put together
+惊 | surprised; startled | heart 忄 + sound 京 (jīng)
+孤 | lonely; orphan | child 子 + sound 瓜 (guā)
+寒 | cold | a person in straw under a roof 宀, with ice ⺀
+鼠 | mouse; rat | picture of a mouse with teeth, feet and tail
+私 | private | grain 禾 + sound 厶 (sī)
+袋 | bag; pocket | clothes 衣 + sound 代 (dài)
+虹 | rainbow | insect 虫 + sound 工 (gōng); once seen as a dragon
+款 | money; style | -
+欺 | to cheat; to bully | open mouth 欠 + sound 其 (qí)
+圣 | holy | simplified from 聖: a person with a big ear 耳, a mouth 口 beside it
+诞 | birth | speech 讠 + sound 延 (yán)
+珍 | precious | jade 王 + sound 㐱 (zhěn)
+肩 | shoulder | a shoulder (now 户) + flesh 月
+膀 | shoulder; wing | flesh 月 + sound 旁 (páng)
+堂 | hall | earth 土 + sound 尚 (shàng)
+娱 | to amuse | woman 女 + sound 吴 (wú)
+俩 | two (people) | person 亻 + sound 两 (liǎng)
+乡 | countryside; home | simplified from 鄉: two people facing over a meal
+摆 | to put; to swing | hand 扌 + sound 罢 (bà)
+册 | book; volume | picture of bamboo strips tied together
+绪 | mood; thread end | thread 纟 + sound 者 (zhě)
+宝 | treasure | jade 玉 under a roof 宀
+触 | to touch | simplified from 觸: horn 角 + sound 蜀 (shǔ), now 虫
+硬 | hard | stone 石 + sound 更 (gèng)
+链 | chain | metal 钅 + sound 连 (lián)
+纷 | numerous; tangled | thread 纟 + sound 分 (fēn)
+威 | might; to threaten | a woman 女 + a weapon 戌
+胁 | to threaten; ribs | simplified from 脅: flesh 月 (the ribs) + 办
+缺 | to lack | pot 缶 + sound 夬 (guài)
+乏 | to lack; tired | 正 (straight) turned the other way
+核 | core; to check | tree 木 + sound 亥 (hài)
+素 | plain; element | raw silk 糸 hanging down
+贡 | tribute | shell money 贝 + sound 工 (gōng)
+献 | to offer; to present | simplified from 獻: a dog 犬 offered in sacrifice
+迫 | to force; urgent | walking 辶 + sound 白 (bái)
+枪 | gun; spear | tree 木 + sound 仓 (cāng)
+旦 | dawn; day | the sun 日 above the horizon 一
+冠 | cap; to be first | a hand 寸 putting a cap 冖 on a head 元
+躺 | to lie down | body 身 + sound 尚 (shàng)
+摄 | to take in; to film | hand 扌 + sound 聂 (niè)
+疯 | crazy | illness 疒 + sound 风 (fēng)
+狂 | wild; mad | animal 犭 + sound 王 (wáng)
+余 | surplus; spare | picture of a small hut; stands for 餘 (extra)
+勇 | brave | strength 力 + sound 甬 (yǒng)
+汇 | to gather; exchange | simplified from 匯: water 氵 flowing into a box 匚
+摸 | to feel; to touch | hand 扌 + sound 莫 (mò)
+率 | rate; to lead | picture of a rope with loose fibres
+震 | to shake | rain 雨 + sound 辰 (chén)
+岛 | island | a bird 鸟 (niǎo, also the sound) on a mountain 山
+顶 | top; peak | head 页 + sound 丁 (dīng)
+贷 | loan; to lend | shell money 贝 + sound 代 (dài)
+贝 | shell; treasure | simplified from 貝: picture of a shell, once used as money
+怖 | terror | heart 忄 + sound 布 (bù)
+纯 | pure | thread 纟 + sound 屯 (tún)
+尝 | to taste; to try | simplified from 嘗: sound 尚 (shàng) on top
+骄 | proud | horse 马 + sound 乔 (qiáo)
+傲 | proud; arrogant | person 亻 + sound 敖 (áo)
+毒 | poison; drug | -
+苏 | to revive; (in names) | simplified from 蘇: plant 艹 + 办
+泛 | broad; to float | water 氵 + sound 乏 (fá)
+贸 | trade | shell money 贝 + sound 卯 (mǎo)
+击 | to strike | simplified from 擊, which has a hand 手 below
+忽 | suddenly; to neglect | heart 心 + sound 勿 (wù)
+欧 | Europe | open mouth 欠 + sound 区 (ōu)
+俱 | all; together | person 亻 + sound 具 (jù)
+撞 | to bump into | hand 扌 + sound 童 (tóng)
+啦 | (particle) | mouth 口 + sound 拉 (lā)
+纽 | button; New York | thread 纟 + sound 丑 (chǒu)
+抢 | to rob; to rush | hand 扌 + sound 仓 (cāng)
+掌 | palm; to be in charge | hand 手 + sound 尚 (shàng)
+牌 | brand; card; sign | slice 片 + sound 卑 (bēi)
+启 | to open; to start | a door 户 + mouth 口
+姻 | marriage | woman 女 + sound 因 (yīn)
+逻 | logic; to patrol | walking 辶 + sound 罗 (luō)
+骂 | to scold; to swear | two mouths 口 + sound 马 (mǎ)
+咨 | to consult | mouth 口 + sound 次 (cì)
+询 | to inquire | speech 讠 + sound 旬 (xún)
+沟 | ditch; channel | water 氵 + sound 勾 (gōu)
+鬼 | ghost | picture of a figure with a huge, strange head
+哲 | wise; philosophy | mouth 口 + sound 折 (zhé)
+恶 | evil; bad | heart 心 + sound 亚 (yà)
+践 | to put in practice | foot 足 + sound 戋 (jiān)
+损 | to damage; to lose | hand 扌 + sound 员 (yuán)
+沉 | to sink; heavy | a variant of 沈: water 氵 + sound 冘 (yín)
+默 | silent | dog 犬 + old sound 黑 (hēi)
+哦 | oh | mouth 口 + sound 我 (wǒ)
+皇 | emperor | king 王 with a shining crown (now 白)
+帝 | emperor; god | perhaps a bundle of wood for a sacrifice
+毫 | fine hair; milli- | hair 毛 + sound 高 (gāo); cut short
+亡 | to die; to lose | -
+矛 | spear | picture of a spear
+盾 | shield | a shield held over an eye 目
+坡 | slope | earth 土 + sound 皮 (pí)
+智 | wisdom | know 知 (zhī, also the sound) + 日
+惠 | favor; benefit | heart 心 at the bottom: kindness
+剩 | to be left over | knife 刂 + sound 乘 (chéng)
+哈 | ha (laughter) | mouth 口 + sound 合 (hé)
+吨 | ton | mouth 口 + sound 屯 (tún)
+搜 | to search | hand 扌 + sound 叟 (sǒu)
+索 | to search; rope | hands twisting a silk 糸 rope
+股 | share; thigh | flesh 月 + old sound 殳 (shū)
+谊 | friendship | speech 讠 + sound 宜 (yí)
+澳 | bay; Macau; Australia | water 氵 + sound 奥 (ào)
+违 | to go against | walking 辶 + sound 韦 (wéi)
+党 | (political) party | simplified from 黨: now a person 儿 + sound 尚 (shàng)
+抗 | to resist | hand 扌 + sound 亢 (kàng)
+延 | to extend; to delay | a foot on a long road 廴
+射 | to shoot | a hand 寸 drawing a bow (now 身)
+遗 | to leave behind | walking 辶 + sound 贵 (guì)
+攻 | to attack | hand with stick 攵 + sound 工 (gōng)
+愉 | happy | heart 忄 + sound 俞 (yú)
+迷 | lost; fan of | walking 辶 + sound 米 (mǐ)
+嘛 | (particle: obviously) | mouth 口 + sound 麻 (má)
+透 | to pass through | walking 辶 + sound 秀 (xiù)
+慧 | intelligent | heart 心 + sound 彗 (huì)
+欣 | glad | open mouth 欠 + sound 斤 (jīn)
+赏 | to enjoy; to reward | shell money 贝 + sound 尚 (shàng)
+守 | to guard; to keep to | a hand 寸 under a roof 宀
+吓 | to frighten | mouth 口 + sound 下 (xià)
+弹 | bullet; to bounce | bow 弓 + sound 单 (dān)
+衡 | balance; to weigh | horn 角 with a bar across + sound 行 (xíng)
+祖 | ancestor | altar 礻 + sound 且 (qiě)
+逼 | to force | walking 辶 + sound 畐 (fú)
+镇 | town; to calm | metal 钅 + sound 真 (zhēn)
+塔 | tower | earth 土 + sound 荅 (dá)
+曲 | bent; tune | picture of something bent
+凭 | to rely on; proof | sound 任 (rèn), once 冯, over a small table 几
+宇 | universe; house | roof 宀 + sound 于 (yú)
+宙 | time; universe | roof 宀 + sound 由 (yóu)
+坛 | altar; forum | simplified from 壇: earth 土 + 云
+州 | state; prefecture | islands in a river 川
+副 | deputy; vice- | knife 刂 + sound 畐 (fú)
+润 | moist; profit | water 氵 + sound 闰 (rùn)
+融 | to melt; to merge | cooking pot 鬲 + sound 虫 (chóng)
+略 | roughly; strategy | field 田 + old sound 各 (gè)
+彼 | that; the other | step 彳 + sound 皮 (pí)
+犯 | to commit; criminal | dog 犭 + a crouching person 㔾
+罪 | crime; guilt | a net 罒 over wrong 非
+驾 | to drive | horse 马 + sound 加 (jiā)
+驶 | to drive; to sail | horse 马 + sound 史 (shǐ)
+江 | river | water 氵 + sound 工 (gōng)
+憾 | regret | heart 忄 + sound 感 (gǎn)
+黎 | dawn; (in names) | millet 黍 + sound 利 (lì), cut short
+狮 | lion | animal 犭 + sound 师 (shī)
+愤 | anger | heart 忄 + sound 贲 (bēn)
+怒 | rage | heart 心 + sound 奴 (nú)
+偶 | by chance; idol | person 亻 + sound 禺 (yú)
+尔 | you; so | simplified from 爾, borrowed for its sound
+燃 | to burn | fire 火 + sound 然 (rán)
+佳 | good; fine | person 亻 + sound 圭 (guī)
+亦 | also | a person 大 with marks under the arms; borrowed
+若 | if; as if | a kneeling person fixing their hair; borrowed for "if"
+宪 | constitution | simplified from 憲: roof 宀 + sound 先 (xiān)
+委 | to entrust | a woman 女 bending like grain 禾
+盟 | alliance | dish 皿 + sound 明 (míng)
+灭 | to put out; destroy | fire 火 with a cover 一 on it
+监 | to supervise; prison | simplified from 監: a person looking into a dish 皿 of water
+督 | to supervise | eye 目 + sound 叔 (shū)
+讯 | news; to question | speech 讠 + sound 卂 (xùn)
+绕 | to go around | thread 纟 + sound 尧 (yáo)
+潮 | tide; damp; trend | water 氵 + sound 朝 (cháo)
+库 | storehouse | a cart 车 in a building 广
+皆 | all | side by side 比 + 白, here "to speak"
+障 | barrier | mound 阝 + sound 章 (zhāng)
+伍 | team; ranks; five | person 亻 + sound 五 (wǔ)
+硕 | large; master's | head 页 + sound 石 (shí): a big head
+辛 | hard; bitter | picture of a sharp tool for marking prisoners
+岸 | shore; bank | mountain 山, cliff 厂 + sound 干 (gān)
+赞 | to praise; to support | shell money 贝 + sound 兟 (shēn)
+荣 | glory; to flourish | simplified from 榮: tree 木 at the bottom
+誉 | reputation | simplified from 譽: words 言 + sound 與 (yǔ), now cut short
+晒 | to dry in the sun | sun 日 + sound 西 (xī)
+爆 | to explode | fire 火 + sound 暴 (bào)
+逃 | to escape | walking 辶 + sound 兆 (zhào)
+泪 | tear (crying) | water 氵 from the eye 目
+辩 | to argue | words 讠 inside the sound 辡 (biàn)
+隔 | to separate | mound 阝 + sound 鬲 (gé)
+械 | tool; machine | tree 木 + sound 戒 (jiè)
+税 | tax | grain 禾 + sound 兑 (duì)
+予 | to give | -
+涨 | to rise | water 氵 + sound 张 (zhāng)
+乘 | to ride; to multiply | a person up in a tree 木
+截 | to cut off | weapon 戈 + old sound 雀 (què), changed
+删 | to delete | a knife 刂 scraping words off a bamboo book 册
+吻 | kiss | mouth 口 + sound 勿 (wù)
+跃 | to leap | foot 足 + sound 夭 (yāo)
+审 | to examine; to try | simplified from 審: roof 宀 + sound 申 (shēn)
+寓 | to live; residence | roof 宀 + sound 禺 (yù)
+幻 | fantasy; illusion | the giving sign 予 turned upside down
+聘 | to hire | ear 耳 + sound 甹 (pīng)
+券 | ticket; coupon | knife 刀 + sound 龹 (juàn)
+砍 | to chop | stone 石 + sound 欠 (qiàn)
+裁 | to cut; to judge | clothes 衣 + an old sound part (zāi)
+狱 | prison | speech 讠 between two dogs 犭 and 犬
+恨 | to hate | heart 忄 + sound 艮 (gěn)
+账 | account; bill | shell money 贝 + sound 长 (cháng)
+悔 | to regret | heart 忄 + old sound 每 (měi)
+弱 | weak | two bent bows 弓 with trailing strokes
+嗯 | mm; yes | mouth 口 + sound 恩 (ēn)
+泰 | peace; Thailand | two hands and water 氺 + sound 大 (dà)
+氛 | atmosphere | air 气 + sound 分 (fēn)
+额 | forehead; amount | head 页 + sound 客 (kè)
+涉 | to wade; to involve | steps 步 through water 氵
+遭 | to meet (bad luck) | walking 辶 + sound 曹 (cáo)
+辞 | to resign; words | simplified from 辭
+遵 | to obey | walking 辶 + sound 尊 (zūn)
+啥 | what | mouth 口 + sound 舍 (shě)
+悲 | sad | heart 心 + sound 非 (fēi)
+炸 | to explode; to fry | fire 火 + sound 乍 (zhà)
+滚 | to roll; to boil | water 氵 + sound 衮 (gǔn)
+秩 | order | grain 禾 + sound 失 (shī)
+罩 | cover; mask | net 罒 + sound 卓 (zhuó)
+偷 | to steal; secretly | person 亻 + sound 俞 (yú)
+傻 | silly | -
+呆 | dull; to stay | once a picture of a baby, as in 保
+敏 | quick; sensitive | hand with stick 攵 + sound 每 (měi)
+诺 | to promise | speech 讠 + sound 若 (ruò)
+疾 | illness | an arrow 矢 hitting someone + illness 疒
+返 | to return | walking 辶 + sound 反 (fǎn)
+袖 | sleeve | clothes 衤 + old sound 由 (yóu)
+仰 | to look up | person 亻 + sound 卬 (áng)
+暴 | violent; sudden | once hands drying rice 米 in the sun 日 (now 曝)
+插 | to insert | hand 扌 + sound 臿 (chā)
+尚 | still; to value | -
+途 | way; road | walking 辶 + sound 余 (yú)
+穷 | poor | simplified from 窮: strength 力 stuck in a hole 穴
+玻 | glass (玻璃) | jade 王 + sound 皮 (pí)
+璃 | glass (玻璃) | jade 王 + sound 离 (lí)
+斑 | spot; stripe | pattern 文 between two pieces of jade 王
+览 | to look at | simplified from 覽: see 见 + sound 监 (jiān), cut short
+尺 | ruler; foot (length) | a body 尸 with a mark: length measured by the body
+寸 | inch; small | a hand with a mark at the pulse, an inch from the palm
+伦 | human relations | person 亻 + sound 仑 (lún)
+敦 | sincere; London | a hand with a stick 攵 + 享, once a different sound part
+异 | different; strange | simplified from 異: a person wearing a mask
+署 | office; to sign | net 罒 + sound 者 (zhě)
+厘 | centi-; tiny part | simplified from 釐: 里 (lǐ) gives the sound
+灾 | disaster | fire 火 in a house 宀
+菲 | Philippines | plant 艹 + sound 非 (fēi)
+傅 | teacher; master | person 亻 + sound 尃 (fū)
+辈 | generation | cart 车 + sound 非 (fēi)
+肃 | solemn; serious | simplified from 肅
+藏 | to hide; to store | plant 艹 + sound 臧 (zāng)
+胆 | gallbladder; courage | flesh 月 + sound 旦 (dàn)
+伸 | to stretch | person 亻 + sound 申 (shēn)
+耐 | to bear; patient | beard 而 + hand 寸: first shaving as a punishment
+瞧 | to look | eye 目 + sound 焦 (jiāo)
+繁 | many; complex | silk 糸 + old sound 敏 (mǐn)
+桶 | bucket | tree 木 + sound 甬 (yǒng)
+牺 | sacrifice | ox 牛 + sound 西 (xī)
+牲 | farm animal | ox 牛 + sound 生 (shēng)
+饰 | to decorate | a person with a cloth 巾 + sound 食 (shí)
+尴 | awkward (尴尬) | lame 尢 + sound 监 (jiān)
+尬 | awkward (尴尬) | lame 尢 + sound 介 (jiè)
+寿 | long life | simplified from 壽
+闪 | flash; to dodge | a person 人 glimpsed in a doorway 门
+媳 | daughter-in-law | woman 女 + sound 息 (xī)
+债 | debt | person 亻 + sound 责 (zé)
+谣 | rumour | speech 讠 + sound 䍃 (yáo)
+晕 | dizzy; to faint | sun 日 + sound 军 (jūn); first the ring around the sun
+疫 | epidemic | illness 疒 + 殳, cut from the sound 役 (yì)
+苗 | seedling; vaccine | plants 艹 in a field 田
+缓 | slow; to ease | thread 纟 + sound 爰 (yuán)
+妥 | proper; settled | a hand 爫 resting on a woman 女: calm
+忧 | worry | heart 忄 + sound 尤 (yóu)
+洪 | flood | water 氵 + sound 共 (gòng)
+娃 | baby; doll | woman 女 + sound 圭 (guī)
+隐 | hidden | simplified from 隱: mound 阝 + 急
+野 | wild; open country | village 里 + sound 予 (yǔ)
+钻 | to drill; diamond | metal 钅 + sound 占 (zhàn)
+骚 | to disturb | horse 马 + sound 蚤 (zǎo)
+隧 | tunnel | mound 阝 + sound 遂 (suì)
+泼 | to splash | water 氵 + sound 发 (fā)
+赌 | to gamble | shell money 贝 + sound 者 (zhě)
+琴 | (string) instrument | strings on top + sound 今 (jīn)
+魔 | demon; magic | ghost 鬼 + sound 麻 (má)
+灵 | spirit; clever | simplified from 靈
+糟 | bad; a mess | rice 米 + sound 曹 (cáo)
+夸 | to praise; to boast | big 大 + sound 亏 (kuī)
+袭 | to attack | clothes 衣 + 龙, cut from an old sound part
+烤 | to roast | fire 火 + sound 考 (kǎo)
+档 | file; grade | tree 木 + sound 当 (dāng)
+扮 | to dress up as | hand 扌 + sound 分 (fēn)
+吁 | to sigh; to appeal | mouth 口 + sound 于 (yú)
+狼 | wolf | animal 犭 + sound 良 (liáng)
+奴 | slave | a woman 女 seized by a hand 又
+隶 | slave; servant | a hand catching hold of an animal's tail
+患 | to suffer from | heart 心 + sound 串 (chuàn)
+探 | to explore | hand 扌 + the sound part of 深 (shēn)
+帘 | curtain | a cloth 巾 over an opening 穴
+叙 | to tell; to chat | hand 又 + sound 余 (yú)
+倾 | to lean; to pour | person 亻 + sound 顷 (qǐng)
+呈 | to show; to present | mouth 口 + an old sound part (tǐng); now written 王
+拖 | to drag; to delay | hand 扌 + old sound 㐌 (yí)
+魂 | soul | ghost 鬼 + sound 云 (yún)
+幼 | very young | small 幺 + strength 力
+浴 | to bathe | water 氵 + old sound 谷 (gǔ)
+伊 | (in names); that one | person 亻 + sound 尹 (yǐn)
+朗 | bright; clear | moon 月 + sound 良 (liáng)
+玉 | jade | pieces of jade on a string; the dot sets it apart from 王
+波 | wave | water 氵 + sound 皮 (pí)
+炉 | stove; oven | fire 火 + sound 户 (hù)
+腊 | cured meat; Greece | flesh 月 + old sound 昔 (xī)
+遥 | far away | walking 辶 + sound 䍃 (yáo)
+逮 | to catch | walking 辶 + sound 隶 (dài)
+捕 | to catch; to arrest | hand 扌 + sound 甫 (fǔ)
+仪 | ceremony; instrument | person 亻 + sound 义 (yì)
+洞 | hole; cave | water 氵 + sound 同 (tóng)
+辅 | to assist | cart 车 + sound 甫 (fǔ)
+碍 | to hinder | simplified from 礙: stone 石 in the way + 㝵
+恼 | annoyed | simplified from 惱: heart 忄 + the sound part of 脑 (nǎo)
+咬 | to bite | mouth 口 + sound 交 (jiāo)
+稍 | slightly | grain 禾 + sound 肖 (xiào)
+迹 | trace; mark | walking 辶 + sound 亦 (yì)
+弯 | to bend; curve | simplified from 彎: a bow 弓 below
+撤 | to withdraw | hand 扌 + the sound part of 徹 (chè)
+混 | to mix; confused | water 氵 + sound 昆 (kūn)
+雷 | thunder | rain 雨 + 田, once a sign for rolling thunder
+躲 | to hide; to dodge | body 身 + sound 朵 (duǒ)
+谅 | to forgive | speech 讠 + sound 京 (jīng)
+皂 | soap | -
+乌 | crow; black | simplified from 烏: a bird 鸟 so black its eye cannot be seen
+兰 | orchid; (in names) | simplified from 蘭: plant 艹 at the top
+贫 | poor | money 贝 divided up 分 (fēn, also the sound)
+径 | path | simplified from 徑: step 彳 + sound 巠 (jīng)
+幕 | curtain; screen | cloth 巾 + sound 莫 (mò)
+稚 | childish | grain 禾 + sound 隹 (zhuī)
+烂 | rotten; mushy | fire 火 + sound 兰 (lán)
+艰 | difficult | simplified from 艱: 又 + sound 艮 (gèn)
+偿 | to repay | person 亻 + sound 尝 (cháng)
+屁 | fart; bottom | body 尸 + sound 比 (bǐ)
+罚 | to punish | net 罒, speech 讠 and knife 刂: catch, judge, punish
+循 | to follow | step 彳 + sound 盾 (dùn)
+孕 | pregnant | a child 子 inside a belly (now 乃)
+搭 | to put up; to ride | hand 扌 + sound 荅 (dá)
+惧 | to fear | heart 忄 + sound 具 (jù)
+援 | to help | hand 扌 + sound 爰 (yuán)
+舆 | public (opinion) | a cart 车 carried by many hands 舁 (yú)
+剑 | sword | knife 刂 + sound 佥 (qiān)
+荷 | lotus; Holland | plant 艹 + sound 何 (hé)
+魅 | charm | ghost 鬼 + sound 未 (wèi)
+胞 | cell; sibling | flesh 月 + sound 包 (bāo)
+吐 | to spit; to vomit | mouth 口 + sound 土 (tǔ)
+缩 | to shrink | thread 纟 + sound 宿 (sù)
+谐 | harmony | speech 讠 + sound 皆 (jiē)
+赔 | to compensate; lose | shell money 贝 + old sound 咅 (pǒu)
+跨 | to step across | foot 足 + sound 夸 (kuā)
+钢 | steel | metal 钅 + sound 冈 (gāng)
+籍 | book; registry | bamboo ⺮ + sound 耤 (jí)
+侵 | to invade | person 亻 + a hand with a broom, moving forward
+昵 | close; nickname | sun 日 + sound 尼 (ní)
+哇 | wow | mouth 口 + sound 圭 (guī)
+废 | to abolish; waste | building 广 + sound 发 (fā)
+端 | end; to hold level | stand 立 + sound 耑 (duān)
+怨 | to blame; grudge | heart 心 + sound 夗 (yuàn)
+蹈 | to dance; to step | foot 足 + sound 舀 (yǎo)
+屏 | screen | body 尸 + sound 并 (bìng)
+池 | pool; pond | water 氵 + old sound 也 (yě)
+邦 | nation; state | town 阝 + sound 丰 (fēng)
+抵 | to resist; arrive | hand 扌 + sound 氐 (dǐ)
+覆 | to cover | cover 覀 + sound 復 (fù)
+姿 | posture; looks | woman 女 + sound 次 (cì)
+漠 | desert; indifferent | water 氵 + sound 莫 (mò)
+踪 | trace; footprint | foot 足 + sound 宗 (zōng)
+锁 | lock; to lock | metal 钅 + an old sound part (suǒ)
+婴 | baby | a woman 女 with a necklace of shells 贝
+屿 | small island | mountain 山 + sound 与 (yǔ)
+惩 | to punish | heart 心 + sound 征 (zhēng)
+曝 | to expose | sun 日 + sound 暴 (bào)
+恋 | love; to long for | simplified from 戀: heart 心 below
+幽 | quiet; dark | threads 幺 seen by a dim fire (now 山)
+毁 | to destroy | a hand with a tool 殳 smashing a pot 臼
+轨 | track; rail | cart 车 + sound 九 (jiǔ)
+陷 | to sink; trap | mound 阝 + sound 臽 (xiàn)
+浏 | to glance over | water 氵 + sound 刘 (liú)
+宅 | home; stay at home | roof 宀 + sound 乇 (zhé)
+裂 | to crack | clothes 衣 + sound 列 (liè)
+尸 | corpse | picture of a body with bent legs
+诚 | honest; sincere | speech 讠 + sound 成 (chéng)
+墨 | ink | black 黑 (hēi, also the sound) + earth 土
+峰 | peak | mountain 山 + sound 夆 (féng)
+娶 | to marry (a wife) | take 取 (qǔ, also the sound) + woman 女
+赖 | to rely on | shell money 贝 + sound 剌 (là)
+欠 | to owe; to lack | picture of a person yawning
+煮 | to boil; to cook | fire 灬 + sound 者 (zhě)
+湿 | wet | simplified from 濕: water 氵 + 显
+焦 | burnt; anxious | a bird 隹 over a fire 灬
+桩 | stake; post | tree 木 + sound 庄 (zhuāng)
+露 | dew; to show | rain 雨 + sound 路 (lù)
+鱿 | squid | fish 鱼 + sound 尤 (yóu)
+肌 | muscle | flesh 月 + sound 几 (jǐ)
+钉 | nail | metal 钅 + sound 丁 (dīng)
+诊 | to diagnose | speech 讠 + sound 㐱 (zhěn)
+谨 | careful | speech 讠 + sound 堇 (jǐn)
+慎 | careful | heart 忄 + sound 真 (zhēn)
+唉 | alas (sigh) | mouth 口 + sound 矣 (yǐ)
+讼 | lawsuit | speech 讠 + sound 公 (gōng)
+寂 | silent; lonely | roof 宀 + sound 叔 (shū)
+寞 | lonely | roof 宀 + sound 莫 (mò)
+敬 | respect | -
+谴 | to condemn | speech 讠 + sound 遣 (qiǎn)
+骤 | sudden; step | horse 马 + sound 聚 (jù)
+脾 | spleen; temper | flesh 月 + sound 卑 (bēi)
+愚 | stupid | heart 心 + sound 禺 (yú)
+蠢 | stupid | two insects 虫 + sound 春 (chūn): first "to wriggle"
+讽 | to mock | speech 讠 + sound 风 (fēng)
+歧 | fork; to differ | a foot 止 at a branch 支 in the road
+宫 | palace | rooms 吕 under one roof 宀
+仿 | to imitate | person 亻 + sound 方 (fāng)
+揭 | to lift off; reveal | hand 扌 + old sound 曷 (hé)
+赋 | to give; to endow | shell money 贝 + sound 武 (wǔ)
+缘 | edge; fate; reason | thread 纟 + sound 彖 (tuàn)
+裹 | to wrap | clothes 衣 + sound 果 (guǒ)
+塞 | to stuff; to block | hands stuffing earth 土 into a gap under a roof 宀
+瑜 | fine jade; yoga | jade 王 + sound 俞 (yú)
+伽 | yoga (瑜伽) | person 亻 + sound 加 (jiā)
+忍 | to endure | a blade 刃 (rèn, also the sound) over the heart 心
+撑 | to prop up | hand 扌 + sound 掌 (zhǎng)
+劣 | bad; inferior | little 少 strength 力
+挡 | to block | hand 扌 + sound 当 (dāng)
+箭 | arrow | bamboo ⺮ + sound 前 (qián)
+糊 | paste; blurred | rice 米 + sound 胡 (hú)
+绑 | to tie up | thread 纟 + sound 邦 (bāng)
+臣 | minister; official | picture of an eye looking down, as before a king
+闲 | idle; free time | wood 木 across a gate 门; borrowed for "free time"
+槽 | trough; slot | tree 木 + sound 曹 (cáo)
+恍 | dazed; suddenly | heart 忄 + sound 光 (guāng)
+悟 | to realize | heart 忄 + sound 吾 (wú)
+添 | to add | water 氵 + sound 忝 (tiǎn)
+佛 | Buddha | person 亻 + sound 弗 (fú)
+柔 | soft; gentle | tree 木 + sound 矛 (máo)
+庞 | huge | building 广 + sound 龙 (lóng)
+牢 | firm; prison | an ox 牛 in a pen 宀
+坑 | pit; to cheat | earth 土 + sound 亢 (kàng)
+闺 | girl's room | door 门 + sound 圭 (guī)
+蜜 | honey; sweet | insect 虫 + sound 宓 (mì)
+嫁 | to marry (a husband) | woman 女 + sound 家 (jiā)
+井 | well | picture of the frame around a well
+蛙 | frog | insect 虫 + sound 圭 (guī)
+宿 | to stay overnight | a person 亻 on a mat (now 百) under a roof 宀
+舍 | house; to give up | picture of a hut; also stands for 捨 (to give up)
+株 | tree trunk; plant | tree 木 + sound 朱 (zhū)
+踩 | to step on | foot 足 + sound 采 (cǎi)
+谱 | chart; music score | speech 讠 + sound 普 (pǔ)
+劝 | to persuade | simplified from 勸: strength 力 + sound 雚 (guàn), now 又
+垄 | ridge; monopoly | earth 土 + sound 龙 (lóng)
+奥 | deep; Olympics | -
+岗 | post; duty | mountain 山 + sound 冈 (gāng)
+莫 | do not; none | the sun 日 sinking into grass 艹; borrowed for "not"
+妙 | wonderful; clever | woman 女 + sound 少 (shǎo)
+梁 | beam; bridge | water 氵 + wood 木: a wooden bridge
+田 | field | picture of a field divided by paths
+拆 | to take apart | hand 扌 + sound 斥 (chì)
+凌 | to approach; insult | ice 冫 + sound 夌 (líng)
+塑 | to mold; plastic | earth 土 + sound 朔 (shuò)
+残 | cruel; damaged | bones 歹 + sound 戋 (jiān)
+酷 | cruel; cool | wine jar 酉 + sound 告 (gào)
+汗 | sweat | water 氵 + sound 干 (gān)
+舔 | to lick | tongue 舌 + sound 忝 (tiǎn)
+贺 | to congratulate | shell money 贝 + sound 加 (jiā)
+颁 | to issue; to award | head 页 + sound 分 (fēn)
+霸 | tyrant; to dominate | -
+丧 | to lose; funeral | simplified from 喪: weeping mouths and 亡 (to die)
+捡 | to pick up | hand 扌 + sound 佥 (qiān)
+刑 | punishment | knife 刂 + 开, once the sound 井 (jǐng)
+瘾 | addiction | illness 疒 + sound 隐 (yǐn)
+颗 | counter: small round | head 页 + sound 果 (guǒ)
+拯 | to rescue | hand 扌 + sound 丞 (chéng)
+穆 | solemn; (in names) | -
+倡 | to promote; to start | person 亻 + sound 昌 (chāng)
+欲 | desire | open mouth 欠 + old sound 谷 (gǔ)
+症 | disease; symptom | illness 疒 + sound 正 (zhèng)
+埃 | dust; Egypt | earth 土 + sound 矣 (yǐ)
+臭 | smelly | nose 自 + dog 犬, the animal that smells best
+辐 | spoke (of a wheel) | cart 车 + sound 畐 (fú)
+渡 | to cross (water) | water 氵 + sound 度 (dù)
+喻 | to explain; metaphor | mouth 口 + sound 俞 (yú)
+晓 | dawn; to know | sun 日 + sound 尧 (yáo)
+崩 | to collapse | mountain 山 + sound 朋 (péng)
+溃 | to burst; break down | water 氵 + sound 贵 (guì)
+讶 | surprised | speech 讠 + sound 牙 (yá)
+填 | to fill in | earth 土 + sound 真 (zhēn)
+抛 | to throw | hand 扌 + strength 力 on the right
+渠 | canal; channel | water 氵 + the sound part of 矩 (jǔ)
+燥 | dry | fire 火 + sound 喿 (zào)
+摧 | to destroy | hand 扌 + sound 崔 (cuī)
+赴 | to go to | walk 走 + sound 卜 (bǔ)
+谋 | to plan; to plot | speech 讠 + sound 某 (mǒu)
+懈 | slack; lazy | heart 忄 + sound 解 (jiě)
+邪 | evil | town 阝 + sound 牙 (yá); first a place name
+扎 | to prick; to tie | hand 扌 + 乚
+踏 | to step on | foot 足 + sound 沓 (tà)
+旗 | flag | a flag 方 + sound 其 (qí)
+帜 | flag; banner | cloth 巾 + sound 只 (zhǐ)
+罢 | to stop; to quit | net 罒 over go 去
+晰 | clear | sun 日 + sound 析 (xī)
+雾 | fog | rain 雨 + sound 务 (wù)
+浅 | shallow; light | water 氵 + sound 戋 (jiān)
+夹 | to squeeze; to clip | a big person with a small person under each arm
+幅 | width; counter: art | cloth 巾 + sound 畐 (fú)
+挤 | to squeeze; crowded | hand 扌 + sound 齐 (qí)
+廉 | cheap; honest | building 广 + sound 兼 (jiān)
+沿 | along | water 氵 + sound 㕣 (yán)
+淘 | to rinse; to sift | water 氵 + sound 匋 (táo)
+汰 | to discard | water 氵 + sound 太 (tài)
+潜 | hidden; to dive | simplified from 潛: water 氵 + 替
+砸 | to smash; to pound | stone 石 + sound 匝 (zā)
+矩 | rule; square | arrow 矢 + sound 巨 (jù)
+御 | to resist; to drive | step 彳 + 卸 (unhitch): first "to drive a carriage"
+醉 | drunk | wine jar 酉 + sound 卒 (zú)
+亏 | to lose; deficit | only the right part of 虧
+纳 | to accept; to pay | thread 纟 + sound 内 (nèi)
+巩 | to make firm | simplified from 鞏: sound 工 (gōng) on the left
+擎 | to hold up | hand 手 + sound 敬 (jìng)
+擅 | to be good at | hand 扌 + sound 亶 (dǎn)
+屠 | to slaughter | body 尸 + sound 者 (zhě)
+罕 | rare | a net on top + sound 干 (gān)
+奈 | to bear; what to do | -
+仓 | storehouse | simplified from 倉: picture of a grain store with a roof
+瞪 | to stare | eye 目 + sound 登 (dēng)
+寺 | temple | hand 寸 + old sound 之 (zhī), now 土; first "office"
+凡 | every; ordinary | perhaps a picture of a tray; borrowed for its sound
+翼 | wing; careful | wings 羽 + sound 異 (yì)
+滔 | surging | water 氵 + sound 舀 (yǎo)
+杰 | outstanding | tree 木 + fire 灬; stands for 傑
+喷 | to spray | mouth 口 + sound 贲 (bēn)
+癌 | cancer | illness 疒 + sound 嵒 (yán)
+津 | ferry; saliva | water 氵 + old sound 聿 (yù)
+粹 | pure | rice 米 + sound 卒 (zú)
+坦 | flat; frank; tank | earth 土 + sound 旦 (dàn)
+奏 | to play (music) | two hands offering something up to a ruler
+棉 | cotton | tree 木 + 帛, a white silk cloth
+吞 | to swallow | mouth 口 + sound 天 (tiān)
+咽 | to swallow; throat | mouth 口 + sound 因 (yīn)
+盛 | full; flourishing | dish 皿 + sound 成 (chéng)
+趁 | to make use of | walk 走 + sound 㐱 (zhěn)
+陌 | strange; path | mound 阝 + sound 百 (bǎi)
+壤 | soil | earth 土 + sound 襄 (xiāng)
+偕 | together | person 亻 + sound 皆 (jiē)
+摇 | to shake | hand 扌 + sound 䍃 (yáo)
+厦 | tall building | building 厂 + sound 夏 (xià)
+挖 | to dig | hand 扌 + sound 穵 (wā)
+梅 | plum | tree 木 + sound 每 (měi)
+竹 | bamboo | picture of two bamboo stalks with leaves
+慰 | to comfort | heart 心 + sound 尉 (wèi)
+盒 | box | dish 皿 + sound 合 (hé)
+凶 | fierce; murder | a trap: a cross in a pit 凵
+煤 | coal | fire 火 + sound 某 (mǒu)
+瞎 | blind; blindly | eye 目 + sound 害 (hài)
+郊 | suburbs | town 阝 + sound 交 (jiāo)
+殖 | to breed | bones 歹 + sound 直 (zhí)
+泡 | bubble; to soak | water 氵 + sound 包 (bāo)
+爽 | refreshing; frank | -
+贼 | thief | weapon 戈 + sound 则 (zé), changed
+尼 | nun; (in names) | one person 尸 close behind another 匕
+谍 | spy | speech 讠 + sound 枼 (yè)
+妨 | to hinder | woman 女 + sound 方 (fāng)
+敲 | to knock | a hand with a stick 攴 + sound 高 (gāo)
+祈 | to pray | altar 礻 + sound 斤 (jīn)
+祷 | to pray | altar 礻 + sound 寿 (shòu)
+洁 | clean | water 氵 + sound 吉 (jí)
+绘 | to draw; to paint | thread 纟 + sound 会 (huì)
+董 | to supervise | plant 艹 + sound 重 (zhòng)
+虐 | cruel | a tiger 虍 showing its claws
+绎 | to unravel | simplified from 繹: thread 纟 + sound 睪 (yì)
+液 | liquid | water 氵 + sound 夜 (yè)
+拟 | to draft; to imitate | hand 扌 + sound 以 (yǐ)
+磨 | to grind; to rub | stone 石 + sound 麻 (má)
+摔 | to fall; to throw | hand 扌 + sound 率 (shuài)
+庄 | village; solemn | simplified from 莊: now earth 土 under 广
+遣 | to send | walking 辶 + an old sound part (qiǎn)
+拔 | to pull out | hand 扌 + sound 犮 (bá)
+滩 | beach | water 氵 + sound 难 (nán)
+漏 | to leak | water 氵 + sound 屚 (lòu)
+抬 | to lift; to carry | hand 扌 + sound 台 (tái)
+豪 | grand; heroic | a boar 豕 + sound 高 (gāo), cut short
+蒙 | to cover; Mongolia | plant 艹 + sound 冡 (méng)
+羡 | to envy | a mouth watering (次) over mutton 羊
+慕 | to admire | heart ⺗ + sound 莫 (mò)
+辟 | to open up; law | a kneeling person 尸 + a tool for punishment 辛
+携 | to carry; to bring | simplified from 攜: hand 扌 on the left
+翁 | old man | wings 羽 + sound 公 (gōng)
+番 | time; kind | picture of an animal's footprint; borrowed
+炭 | charcoal | mountain 山, cliff 厂 and fire 火
+剥 | to peel; to strip | knife 刂 + sound 录 (lù)
+夺 | to take by force | simplified from 奪: a bird slipping out of a hand 寸
+锦 | brocade | silk cloth 帛 + sound 钅 (金, jīn)
+劫 | to rob | strength 力 used to stop someone going 去
+框 | frame | tree 木 + sound 匡 (kuāng)
+浇 | to water; to pour | water 氵 + sound 尧 (yáo)
+窝 | nest | hole 穴 + sound 呙 (guō)
+艘 | counter: ships | boat 舟 + sound 叟 (sǒu)
+驱 | to drive away | horse 马 + sound 区 (qū)
+脆 | crisp; fragile | flesh 月 + 危, changed from an older sound part
+扶 | to support by hand | hand 扌 + sound 夫 (fū)
+储 | to store | person 亻 + sound 诸 (zhū)
+挣 | to earn; to struggle | hand 扌 + sound 争 (zhēng)
+兼 | both; as well | one hand holding two stalks of grain 禾
+涵 | to contain | water 氵 + sound 函 (hán)
+塌 | to collapse | earth 土 + an old sound part (tà)
+涂 | to smear; to paint | water 氵 + sound 余 (yú)
+履 | shoe; to carry out | a body 尸 walking 彳 in shoes
+崇 | high; to worship | mountain 山 + sound 宗 (zōng)
+帆 | sail | cloth 巾 + sound 凡 (fán)
+壁 | wall | earth 土 + sound 辟 (bì)
+盈 | full; surplus | a dish 皿 filled up
+匿 | to hide | box 匚 + sound 若 (ruò)
+诱 | to tempt | speech 讠 + sound 秀 (xiù)
+惑 | to confuse | heart 心 + sound 或 (huò)
+鉴 | mirror; to inspect | metal 金 + sound 监 (jiān), cut short
+嘉 | excellent | drum 壴 + sound 加 (jiā)
+堆 | pile; heap | earth 土 + sound 隹 (zhuī)
+哼 | to hum; to snort | mouth 口 + sound 亨 (hēng)
+抑 | to press down | a hand 扌 pushing down a kneeling person 卩
+逝 | to pass away | walking 辶 + sound 折 (zhé)
+泥 | mud | water 氵 + sound 尼 (ní)
+筹 | to prepare; chip | bamboo ⺮ + sound 寿 (shòu)
+纠 | to tangle; correct | thread 纟 + sound 丩 (jiū)
+贪 | greedy | shell money 贝 + sound 今 (jīn)
+蛮 | rough; wild; quite | simplified from 蠻: insect 虫 below
+咋 | how; why (dialect) | mouth 口 + sound 乍 (zhà)
+宁 | calm; rather | simplified from 寧: roof 宀 + 丁
+纵 | to let loose | thread 纟 + sound 从 (cóng)
+麦 | wheat | simplified from 麥: a wheat plant above a foot 夂
+尖 | sharp; tip | small 小 on top, big 大 below
+锐 | sharp | metal 钅 + sound 兑 (duì)
+耗 | to use up | plow 耒 + sound 毛 (máo)
+尿 | urine | water 水 from a body 尸
+偏 | slanting; partial | person 亻 + sound 扁 (biǎn)
+虚 | empty; false | sound 虍 (hū) on top of 业
+辜 | guilt; crime | punishment tool 辛 + sound 古 (gǔ)
+迁 | to move | walking 辶 + sound 千 (qiān)
+墓 | grave | earth 土 + sound 莫 (mò)
+炮 | cannon | fire 火 + sound 包 (bāo)
+阐 | to explain | door 门 + sound 单 (dān)
+侮 | to insult | person 亻 + sound 每 (měi)
+辱 | to insult | a hand 寸 with a farming tool 辰; borrowed for "insult"
+弥 | to fill; to make up | bow 弓 + sound 尔 (ěr)
+掩 | to cover | hand 扌 + sound 奄 (yǎn)
+蝴 | butterfly (蝴蝶) | insect 虫 + sound 胡 (hú)
+蝶 | butterfly (蝴蝶) | insect 虫 + sound 枼 (yè)
+畴 | field; category | field 田 + sound 寿 (shòu)
+瓦 | tile | picture of roof tiles overlapping
+滤 | to filter | water 氵 + sound 虑 (lǜ)
+谎 | lie; untruth | speech 讠 + sound 荒 (huāng)
+嗨 | hi; hey | mouth 口 + sound 海 (hǎi)
+扣 | button; to deduct | hand 扌 + sound 口 (kǒu)
+惹 | to provoke | heart 心 + sound 若 (ruò)
+慈 | kind; loving | heart 心 + sound 兹 (zī)
+厢 | side room; carriage | building 厂 + sound 相 (xiāng)
+痕 | scar; trace | illness 疒 + sound 艮 (gěn)
+瞒 | to hide the truth | eye 目 + sound 㒼 (mán)
+贯 | to pass through | a string running through shells 贝
+侦 | to investigate | person 亻 + sound 贞 (zhēn)
+埋 | to bury | earth 土 + old sound 里 (lǐ)
+嫩 | tender | -
+忠 | loyal | heart 心 + sound 中 (zhōng)
+捐 | to donate | hand 扌 + sound 肙 (yuān)
+旋 | to revolve | a flag 方 + foot 疋: circling round the flag
+瞬 | blink; instant | eye 目 + sound 舜 (shùn)
+枚 | counter: small things | a hand with a stick 攵 + tree 木
+渗 | to seep | water 氵 + sound 参 (shēn)
+跪 | to kneel | foot 足 + sound 危 (wēi)
+哎 | hey; oh | mouth 口 + sound 艾 (ài)
+拓 | to open up; expand | hand 扌 + old sound 石 (shí)
+裕 | plenty | clothes 衤 + old sound 谷 (gǔ)
+阔 | wide | door 门 + sound 活 (huó)
+诈 | to swindle | speech 讠 + sound 乍 (zhà)

@@ -1,0 +1,92 @@
+name: One to ten, the time, the price
+goal: Count, tell the time, name the days, and ask what something costs
+words: وَاحِد, اِثْنَانِ, ثَلَاثَة, أَرْبَعَة, خَمْسَة, سِتَّة, سَبْعَة, ثَمَانِيَة, تِسْعَة, عَشَرَة, صِفْر, هَلْ, بِكَمْ, اَلْيَوْمَ, غَدًا, أَمْسِ, دَقِيقَة, نِصْف, رُبْع, أُسْبُوع, سَنَة, اَلْأَحَد, اَلِاثْنَيْن, اَلثُّلَاثَاء, اَلْأَرْبِعَاء, اَلْخَمِيس, اَلْجُمُعَة, اَلسَّبْت, قَبْلَ, بَعْدَ, ثَانٍ, ثَالِث, رَابِع, خَامِس, سَادِس, سَابِع, ثَامِن, تَاسِع, عَاشِر, مَوْعِد, سِعْر, فَقَطْ, دِينَار, جُنَيْه, رِيَال, مِنْ فَضْلِكَ, لَوْ سَمَحْتَ, بَائِع, إِلَّا
+- One to ten | From Egypt to Iraq you see these digits on price tags and doors. Numbers with several digits are written from left to right, as in English. In Morocco, Algeria and Tunisia people use the digits that you know.
+t: digit | number | sound
+t: ٠ | صِفْر | ṣifr
+t: ١ | وَاحِد | wāḥid
+t: ٢ | اِثْنَانِ | ithnāni
+t: ٣ | ثَلَاثَة | thalātha
+t: ٤ | أَرْبَعَة | arbaʿa
+t: ٥ | خَمْسَة | khamsa
+t: ٦ | سِتَّة | sitta
+t: ٧ | سَبْعَة | sabʿa
+t: ٨ | ثَمَانِيَة | thamāniya
+t: ٩ | تِسْعَة | tisʿa
+t: ١٠ | عَشَرَة | ʿashara
+- Counting things: the crossed rule | From three to ten the thing counted is in the plural, and the number does the opposite of what you expect. With a masculine word it has *ة*, with a feminine word it has none. Look at the singular to decide: *كِتَاب* is masculine, so three books are *ثَلَاثَة كُتُب*. "One" follows its noun like an adjective: *كِتَاب وَاحِد*. Two is a form of its own; that is unit 14. The word list gives you the plurals.
+t: number | with a masculine word | with a feminine word
+t: 3 | ثَلَاثَة كُتُب (kutub), books | ثَلَاث سَاعَات (sāʿāt), hours
+t: 4 | أَرْبَعَة أَيَّام (ayyām), days | أَرْبَع سَاعَات
+t: 5 | خَمْسَة أَقْلَام (aqlām), pens | خَمْس سَيَّارَات (sayyārāt), cars
+t: 8 | ثَمَانِيَة أَيَّام | ثَمَانِي سَاعَات
+t: 10 | عَشَرَة دَنَانِير (danānīr), dinars | عَشْر دَقَائِق (daqāʾiq), minutes
+- How many? | After *كَمْ* (kam) the thing stands in the singular: *كَمْ سَاعَة تَعْمَلُ؟* (kam sāʿa taʿmalu; How many hours do you work?). A masculine word takes -an, written with an *ا*: *كَمْ كِتَابًا عِنْدَكَ؟* (kam kitāban ʿindaka; How many books do you have?). Learn it as a pattern; unit 11 explains this ending.
+- Yes or no? | Put *هَلْ* (hal) in front of a statement and it becomes a question; nothing else changes: *هَلْ تَشْرَبُ الْقَهْوَة؟* (hal tashrabu l-qahwa; Do you drink coffee?). A short *أَ* (a) joined to the next word does the same: *أَتَعْرِفُ الْمُدِير؟* (a-taʿrifu l-mudīr; Do you know the director?). Before "the", *هَلْ* gets a helping vowel, *هَلِ الْبَيْت كَبِير؟* (hali l-bayt kabīr), and so does *كَمْ*: *كَمِ السَّاعَة؟*
+- What time is it? | *سَاعَة* (sāʿa) is an hour, a clock and a watch. Ask *كَمِ السَّاعَة؟* (kami s-sāʿa). The answer says "the hour the third", except for one o'clock. "At three" is *فِي السَّاعَة الثَّالِثَة*. For the half and the quarter use *وَ* (and), for the quarter to *إِلَّا* (illā; except): *الرَّابِعَة إِلَّا رُبْعًا* (ar-rābiʿa illā rubʿan; a quarter to four).
+t: time | Arabic | sound
+t: 1:00 | السَّاعَة الْوَاحِدَة | as-sāʿa l-wāḥida
+t: 2:00 | السَّاعَة الثَّانِيَة | as-sāʿa th-thāniya
+t: 3:00 | السَّاعَة الثَّالِثَة | as-sāʿa th-thālitha
+t: 4:15 | الرَّابِعَة وَالرُّبْع | ar-rābiʿa wa-r-rubʿ
+t: 5:30 | الْخَامِسَة وَالنِّصْف | al-khāmisa wa-n-niṣf
+t: 6, 7, 8 | السَّادِسَة، السَّابِعَة، الثَّامِنَة | as-sādisa, as-sābiʿa, ath-thāmina
+t: 9, 10 | التَّاسِعَة، الْعَاشِرَة | at-tāsiʿa, al-ʿāshira
+t: 11 | الْحَادِيَة عَشْرَة | al-ḥādiya ʿashra
+t: 12 | الثَّانِيَة عَشْرَة | ath-thāniya ʿashra
+- The days | The week begins on Sunday, and five of its days are simply counted. *يَوْم* (day) can stand in front: *يَوْم الْأَحَد*. "On" needs no word: *أَعْمَلُ يَوْم الْأَحَد* (I work on Sunday). Friday is the day of the common prayer, and in most Arab countries it is a day off. *الْيَوْمَ* (al-yawma) is today, *غَدًا* (ghadan) tomorrow and *أَمْسِ* (amsi) yesterday.
+t: day | Arabic | sound
+t: Sunday | الْأَحَد | al-aḥad
+t: Monday | الِاثْنَيْن | al-ithnayn
+t: Tuesday | الثُّلَاثَاء | ath-thulāthāʾ
+t: Wednesday | الْأَرْبِعَاء | al-arbiʿāʾ
+t: Thursday | الْخَمِيس | al-khamīs
+t: Friday | الْجُمُعَة | al-jumuʿa
+t: Saturday | السَّبْت | as-sabt
+- How much is it? | *بِكَمْ هٰذَا؟* (bi-kam hādhā) is word by word "for how much this?", and the answer has *بِـ* too: *بِخَمْسَة دَنَانِير* (bi-khamsa danānīr; five dinars), *بِعَشَرَة دُولَارَات* (ten dollars). "Please" is *مِنْ فَضْلِكَ* (min faḍlika), to a woman *مِنْ فَضْلِكِ*. To get someone's attention, say *لَوْ سَمَحْتَ* (law samaḥta; excuse me).
+- In Cairo: numbers, time and money | The th of the standard becomes t, and you can forget the crossed rule for prices and hours. The hour is a plain number. "Today" and "tomorrow" are other words. The pound, *جُنَيْه*, is said ginēh.
+t: Egyptian | sound | meaning
+t: وَاحِد ، اِتْنِين ، تَلَاتَة | wāḥid, itnēn, talāta | one, two, three
+t: بِكَام دَه؟ | bi-kām da | How much is this?
+t: غَالِي أَوِي! | ghāli ʾawi | Very expensive!
+t: السَّاعَة تَلَاتَة وِنُصّ | is-sāʿa talāta w-nuṣṣ | It's half past three.
+t: النَّهَارْدَه ، بُكْرَة | innaharda, bukra | today, tomorrow
+d: عِنْدِي ___ كُتُب. (3) | ثَلَاثَة | kitāb is masculine: with ة
+d: عِنْدَهُمْ ___ سَيَّارَات. (3) | ثَلَاث | sayyāra is feminine: without ة
+d: هٰذَا الْأُسْبُوع نَعْمَلُ ___ أَيَّام. (5) | خَمْسَة | yawm is masculine
+d: ___ تَشْرَبُ الْقَهْوَة؟ (makes it a yes-no question; its own word) | هَلْ | -
+d: كَمْ ___ تَقْرَأُ؟ (كِتَاب) | كِتَابًا | one book, with -an
+d: كَمِ السَّاعَة؟ السَّاعَة ___. (4:00) | الرَّابِعَة | "the hour the fourth"
+d: السَّاعَة الْآنَ السَّادِسَة وَ___. (6:30) | النِّصْف | "and the half"
+d: الْيَوْمَ الْخَمِيس، وَغَدًا ___. (the next day) | الْجُمُعَة | Friday
+d: الْيَوْمَ السَّبْت، وَغَدًا ___. (the next day) | الْأَحَد | the week begins
+d: ___ هٰذِهِ الْحَقِيبَة؟ (for how much) | بِكَمْ | -
+d: السَّمَك بِعَشَرَة ___. (دُولَار) | دُولَارَات | 3 to 10: plural
+d: What time is it? | كَمِ السَّاعَة / كَمِ السَّاعَة الْآنَ | -
+d: It's three o'clock. | السَّاعَة الثَّالِثَة / السَّاعَة الْآنَ الثَّالِثَة / إِنَّهَا السَّاعَة الثَّالِثَة | -
+d: Do you have a brother? (to a man, with hal) | هَلْ عِنْدَكَ أَخ / هَلْ لَكَ أَخ / هَلْ لَدَيْكَ أَخ | -
+d: How much is this book? | بِكَمْ هٰذَا الْكِتَاب | -
+d: We work eight hours every day. (we first) | نَعْمَلُ ثَمَانِي سَاعَات كُلَّ يَوْم / نَحْنُ نَعْمَلُ ثَمَانِي سَاعَات كُلَّ يَوْم | sāʿa is feminine
+d: The lesson is at nine o'clock. | الدَّرْس فِي السَّاعَة التَّاسِعَة / الدَّرْس السَّاعَة التَّاسِعَة / الدَّرْس فِي التَّاسِعَة | -
+f: present : أَكَلَ, عَمِلَ, عَرَفَ
+f: plural : كِتَاب, يَوْم, سَاعَة, قَلَم, دِينَار
+read: سَاعَة جَدِيدَة
+> فِي السُّوق الْقَدِيم يَجْلِسُ بَائِع. عَلَى طَاوِلَتِهِ عَشْر سَاعَات. || In the old market sits a seller. On his table there are ten watches.
+> السَّائِح: مَسَاءُ الْخَيْر. بِكَمْ هٰذِهِ السَّاعَة، مِنْ فَضْلِكَ؟ || Tourist: Good evening. How much is this watch, please?
+> الْبَائِع: بِتِسْعَة دَنَانِير فَقَطْ. || Seller: Only nine dinars.
+> السَّائِح: تِسْعَة؟ هٰذَا كَثِير! بِخَمْسَة؟ || Tourist: Nine? That's a lot! Five?
+> الْبَائِع: بِسَبْعَة. هِيَ جَدِيدَة وَجَمِيلَة. || Seller: Seven. It's new and beautiful.
+> السَّائِح: تَمَام. كَمِ السَّاعَة الْآنَ؟ || Tourist: All right. What time is it now?
+> الْبَائِع: السَّادِسَة وَالنِّصْف. || Seller: Half past six.
+> السَّائِح: وَلٰكِنْ عَلَى هٰذِهِ السَّاعَة السَّابِعَة! || Tourist: But on this watch it's seven!
+> الْبَائِع: طَبْعًا. هٰذِهِ سَاعَة سَرِيعَة! || Seller: Of course. This is a fast watch!
+> السَّائِح: وَتِلْكَ؟ عَلَيْهَا الْخَامِسَة. || Tourist: And that one? It shows five.
+> الْبَائِع: تِلْكَ بَطِيئَة، وَهِيَ رَخِيصَة: بِثَلَاثَة دَنَانِير. || Seller: That one is slow, and it's cheap: three dinars.
+> السَّائِح: وَأَنْتَ، كَيْفَ تَعْرِفُ الْوَقْت؟ || Tourist: And you, how do you know the time?
+> الْبَائِع: أَنَا؟ عِنْدِي هَاتِف! || Seller: Me? I have a phone!
+q: How many watches are on the table? | Ten | Nine / Seven / Three
+q: What does the seller first ask for the watch? | Nine dinars | Five dinars / Seven dinars / Ten dinars
+q: What time is it really? | Half past six | Seven / Five / Half past seven
+q: Why is one watch cheap? | It is slow | It is old / It is small / It is dirty
+q: How does the seller know the time? | From his phone | From the fast watch / From the sun / He asks the tourist
+talk: You are at a market in Amman and want to buy a bag and some fruit. Ask what they cost, say that it is a lot and offer less, ask what time it is, and agree on a day and an hour to come back.

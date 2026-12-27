@@ -1,0 +1,67 @@
+name: Winning an argument
+goal: Disagree politely, grant a point and still hold your ground
+words: 不管, 无论, 不论, 即使, 就算, 既然, 尽管, 否则, 总之, 总而言之, 争论, 辩论, 观念, 立场, 说服, 客观, 一方面, 另一方面, 相反, 反而, 必然, 的确, 毕竟, 究竟, 未必, 逻辑, 赞成, 一旦, 认同, 前途, 故乡, 家乡, 争议, 竞争, 难道, 不一定, 前提, 言论
+ok: 小雨[Xiǎoyǔ], 有道理[yǒu dàolǐ], 礼堂[lǐtáng], 掌声[zhǎngshēng]
+- *不管 … 都 …*: no matter | After *不管* there must be something open: a question word, or a yes and a no side by side. The second half has *都* or *也*: *不管 谁 来， 我 都 高兴* (Whoever comes, I'm happy), *不管 你 去 不 去， 我 都 去* (Whether you go or not, I'm going). *不管 很 贵* is wrong, because nothing is open there. Say *不管 多 贵* (however expensive). *无论* and *不论* mean the same and sound more written.
+- *即使 … 也 …*: even if | *即使 下雨， 我 也 去* (Even if it rains, I'm going). It may rain or not, that doesn't matter. *就算* is the spoken word for it. If the thing is a fact, use *虽然* or *尽管*: *尽管 下雨 了， 他 还是 去 了* (Although it rained, he went). *尽管* has a friendly second meaning, "feel free to": *有 问题 尽管 问*.
+t: word | is it a fact? | partner
+t: 虽然， 尽管 | yes, although it is so | 但是， 还是
+t: 即使， 就算 | maybe, even if it were so | 也
+t: 不管， 无论 | it makes no difference | 都
+- *既然 … 就 …*: since that is so | *既然* starts from something both of you know and draws the conclusion: *既然 你 已经 来 了， 就 坐 一会儿 吧* (Since you're here, sit down for a while). *因为* gives a reason that is new to the listener. English "since" covers both, so ask yourself: does the other person know it already?
+- *否则*: or else | *快 走， 否则 就 迟到 了* (Hurry, or else we'll be late). In conversation *不然* and *要不然* are more common. Together with *除非* (unless) it makes a hard condition: *除非 你 去， 否则 我 不 去* (I won't go unless you go).
+- Small words with a sting | These adverbs carry whole arguments. They stand before the verb.
+t: word | what it does | example
+t: 反而 | the opposite of what you'd expect | 吃 了 药， 他 的 病 反而 更 重 了。
+t: 毕竟 | after all, let's not forget | 他 毕竟 还 是 个 孩子。
+t: 未必 | not necessarily (polite doubt) | 贵 的 未必 好。
+t: 的确 | indeed (you grant it) | 这 的确 是 个 问题。
+t: 难道 | do you really mean to say ...? | 难道 你 不 知道 吗？
+- First yes, then but | A flat *你 错 了* or *我 不 同意* is a slap. People first grant something and then turn: *你 说 的 有道理， 不过 …* (You have a point, but ...), *话 是 这么 说， 可是 …* (That's what they say, but ...). For two sides use *一方面 …， 另一方面 …* (on the one hand, on the other), and to wrap up *总之* (in short). *我 不 太 同意* is already clear disagreement.
+- Characters: a hand with a stick | *攵* on the right side of a character was a hand holding a stick. It stands for making something happen: driving animals, teaching, attacking. The left side often gives the sound.
+t: character | meaning | the sound part
+t: 放 fàng | to let go, to put | 方 fāng
+t: 政 zhèng | government (政府) | 正 zhèng
+t: 故 gù | cause, old (故事) | 古 gǔ
+t: 败 bài | to be defeated (失败) | 贝 bèi
+t: 救 jiù | to rescue | 求 qiú
+t: 改 gǎi | to change | 己 jǐ
+d: ___ 明天 下 不 下雨， 我们 都 去。 (no matter) | 不管 / 无论 / 不论 | -
+d: 不管 多 忙， 他 每天 ___ 给 妈妈 打 电话。 (completes "no matter") | 都 / 也 / 总 / 都 会 / 也 会 | -
+d: 即使 你 不 同意， 我 ___ 要 去。 (completes "even if") | 也 / 还是 / 也 还是 / 还 | -
+d: ___ 你 已经 来 了， 就 坐 一会儿 吧。 (since; we both see it) | 既然 | known to both
+d: 快 走 吧， ___ 就 迟到 了。 (or else) | 否则 / 不然 / 要不然 / 要不 / 否则 的话 / 不然 的话 | -
+d: 有 问题 ___ 问， 别 客气。 (feel free to) | 尽管 / 只管 / 随便 | -
+d: 吃 了 药， 他 的 病 没 好， ___ 更 重 了。 (contrary to what you'd expect) | 反而 / 反倒 | -
+d: 除非 你 去， ___ 我 不 去。 (completes "unless") | 否则 / 不然 / 要不然 | -
+d: 贵 的 东西 ___ 好。 (not necessarily: two characters) | 未必 | -
+d: Even if it rains, I'm going. (即使; no 要 or 会) | 即使 下雨， 我 也 去 | a possibility: 即使 … 也
+d: No matter what he says, I don't believe it. (不管, 相信) | 不管 他 说 什么， 我 都 不 相信 / 不管 他 说 什么， 我 也 不 相信 / 不管 他 怎么 说， 我 都 不 相信 / 不管 他 怎么 说， 我 也 不 相信 | -
+d: Since you don't like it, don't eat it. (既然, 就 别; one person) | 既然 你 不 喜欢， 就 别 吃 了 / 既然 你 不 喜欢， 就 别 吃 / 既然 你 不 喜欢， 你 就 别 吃 了 / 既然 你 不 喜欢 吃， 就 别 吃 了 / 你 既然 不 喜欢， 就 别 吃 了 / 既然 不 喜欢， 就 别 吃 了 | -
+d: You have a point, but I don't agree. (你 说 的 ..., 不过, 同意) | 你 说 的 有道理， 不过 我 不 同意 / 你 说 得 有道理， 不过 我 不 同意 / 你 说 的 很 有道理， 不过 我 不 同意 / 你 说 的 是 有道理， 不过 我 不 同意 | -
+d: He is still a child, after all. (他 毕竟) | 他 毕竟 还 是 个 孩子 / 他 毕竟 还 是 一 个 孩子 / 他 毕竟 还 是 孩子 / 他 毕竟 还 只 是 个 孩子 / 他 毕竟 是 个 孩子 | -
+d: Don't tell me you didn't know! (难道, 知道) | 难道 你 不 知道 吗？ / 难道 你 不 知道？ / 你 难道 不 知道 吗？ / 你 难道 不 知道？ | expects "of course I knew"
+d: However expensive it is, I'll buy it. (不管, 多) | 不管 多 贵， 我 都 买 / 不管 多 贵， 我 都 要 买 / 不管 多 贵， 我 也 要 买 / 不管 多 贵， 我 都 会 买 / 不管 它 多 贵， 我 都 买 / 不管 有 多 贵， 我 都 买 / 不管 有 多 贵， 我 都 要 买 / 不管 多 贵 我 也 买 | 多, not 很
+d: Whoever it is, don't open the door. (不管 是 谁, 别 开门) | 不管 是 谁， 都 别 开门 / 不管 是 谁， 你 都 别 开门 / 不管 是 谁， 也 别 开门 | -
+f: pinyin : 即使, 既然, 否则, 毕竟, 尽管, 竞争, 说服
+f: measure words : 观念, 争议, 家乡
+read: 她 说服 了 谁？
+> 大学 辩论 比赛 的 题目 是： “毕业 以后， 应该 留 在 大 城市， 还是 回 家乡？” || The topic of the university debating contest was: "After graduating, should you stay in the big city or go back to your home town?"
+> 小雨 早就 决定 留 在 北京 了， 可是 老师 让 她 替 “回 家乡” 说话。 || Xiaoyu had long since decided to stay in Beijing, but her teacher had her speak for "going home".
+> “既然 你 最 了解 对方 的 理由，” 老师 说， “你 就 最 会 反对 他们。” || "Since you know the other side's reasons best," the teacher said, "you'll be the best at arguing against them."
+> 比赛 那 天， 礼堂 里 坐 满 了 人。 对方 先 说： “尽管 大 城市 房租 贵、 压力 大， 但是 不管 你 学 什么， 那里 的 机会 都 更 多。 年轻人 应该 去 看看 更 大 的 世界， 否则 以后 会 后悔。” || On the day of the contest the hall was full. The other side spoke first: "Rents in the big city are high and so is the pressure, but whatever you've studied, there are more opportunities there. Young people should go and see a bigger world, or they'll regret it later."
+> 小雨 站 起来： “你们 说 的 有道理。 不过， 机会 多， 竞争 也 多。 即使 每天 加班 到 十 点， 也 未必 买 得 起 一 间 卧室。” || Xiaoyu stood up: "You have a point. But where there are more opportunities, there is more competition too. Even if you work until ten every night, you still may not be able to afford one bedroom."
+> 大家 笑 了。 她 接着 说： “难道 每天 在 父母 身边 吃 一 顿 晚饭， 就 是 失败 吗？ 我 妈妈 一 年 只 能 见 我 两 次。 不管 我 多 晚 到 家， 桌子 上 都 有 热 饭。 这样 的 饭， 大 城市 再 大， 也 买 不 到。” || Everyone laughed. She went on: "Is it really failure to have dinner with your parents every day? My mother gets to see me only twice a year. No matter how late I get home, there is hot food on the table. However big the big city is, you can't buy a meal like that there."
+> 礼堂 里 安静 了 几 秒， 然后 响 起 了 掌声。 小雨 赢 了。 || The hall was silent for a few seconds, then the applause broke out. Xiaoyu had won.
+> 晚上， 妈妈 打 来 电话： “比赛 我 在 网上 看 了， 你 说 得 真 好！ 我 跟 你 爸 都 被 你 说服 了。” || In the evening her mother called: "I watched the contest online. You were so good! You convinced both your dad and me."
+> “真 的 吗？” 小雨 很 得意。 || "Really?" Xiaoyu was very pleased with herself.
+> “当然。 既然 你 想 回来， 我们 就 把 你 的 房间 收拾 好 了， 还 去 县[xiàn] 里 的 中学 帮 你 问 了 工作。” || "Of course. Since you want to come back, we've got your room ready, and we've even asked about a job for you at the middle school in town."
+> “妈！ 那 是 比赛！ 老师 让 我 说 什么， 我 就 说 什么！” || "Mom! That was a contest! I say whatever the teacher tells me to say!"
+> 妈妈 半天 没 说话， 然后 笑 着 说： “我 知道， 我 就 是 试试。 不管 你 在 哪儿， 热 饭 都 给 你 留 着。” || Her mother didn't speak for a long moment, then she said with a laugh: "I know. I was just trying. Wherever you are, there'll be hot food waiting for you."
+> 小雨 放下 电话， 在 窗户 前 站 了 很 久。 那 天 她 说服 了 所有人。 现在， 连 她 自己 也 有点 不 敢 肯定 了。 || Xiaoyu put down the phone and stood at the window for a long time. That day she had convinced everybody. Now even she herself wasn't quite so sure any more.
+q: 小雨 自己 本来 想 怎么 做？ | 毕业 以后 留 在 北京 | 毕业 以后 回 家乡 / 毕业 以后 出国 / 毕业 以后 当 老师
+q: 老师 为什么 让 她 替 “回 家乡” 说话？ | 因为 她 最 了解 对方 的 理由 | 因为 她 想 回 家乡 / 因为 她 的 妈妈 要求 的 / 因为 别人 都 不 愿意
+q: 小雨 认为 什么 东西 在 大 城市 买 不 到？ | 妈妈 做 的 热 饭 | 便宜 的 房子 / 好 的 工作 / 家乡 的 水果
+q: 比赛 以后， 妈妈 做 了 什么？ | 收拾 了 小雨 的 房间 | 去 北京 看 小雨 / 批评 了 小雨 的 老师 / 给 小雨 寄 了 晚饭
+q: 最后 小雨 怎么样 了？ | 她 开始 怀疑 自己 的 决定 | 她 马上 买 了 回 家 的 票 / 她 很 生 妈妈 的 气 / 她 再 也 不 想 参加 比赛
+talk: Your roommate thinks everyone should delete all social apps from their phone. You see it differently. Grant what is right about it, then argue against it, say under what conditions you would do it, and sum up at the end.

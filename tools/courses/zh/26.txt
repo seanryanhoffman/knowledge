@@ -1,0 +1,58 @@
+name: 是…的: when, where and how it happened
+goal: Ask and tell when, where, how and with whom something happened
+words: 农民, 皇帝, 博物馆, 士兵, 专家, 古代, 世纪, 记者, 研究, 建, 地下, 村, 著名, 来自, 首都, 出版, 原始, 遗产, 土, 挖, 空气, 发明, 制造, 首次
+ok: 秦始皇[Qín Shǐhuáng], 兵马俑[bīngmǎyǒng], 西安[Xī’ān]
+- Known fact, new detail | You see a friend at your door in Beijing. That your friend has come is obvious. What you ask about is a detail: when, how, with whom. For this Chinese has a frame: *你 是 什么时候 来 的？* (When did you come?). *是* stands right before the detail, *的* closes the sentence. English does something similar in "It was yesterday that I came", but only for emphasis. In Chinese the frame is the normal way.
+t: detail | Chinese | English
+t: when | 我 是 昨天 来 的。 | I came yesterday.
+t: where | 她 是 在 上海 出生 的。 | She was born in Shanghai.
+t: how | 我们 是 坐 火车 来 的。 | We came by train.
+t: with whom | 他 是 跟 朋友 一起 来 的。 | He came with friends.
+t: who | 这 张 照片 是 我 拍 的。 | This picture was taken by me.
+t: what for | 我 是 来 找 你 的。 | I came to see you.
+- *了* for the news, *是…的* for the details | *了* tells that something happened. Once that is known, switch to the frame. A: *你 吃饭 了 吗？* B: *吃 了。* A: *是 在 哪儿 吃 的？* (Have you eaten? Yes. Where did you eat?). English uses the same "did" for both, so learners keep saying *了* and ask *你 什么时候 来 了？*, which sounds wrong.
+- How did you come, or what brings you here? | *你 是 怎么 来 的？* asks about the means: by bus, on foot. *你 怎么 来 了？* shows surprise: "What are you doing here?" One small word at the end makes the difference.
+- What you can leave out | In everyday speech *是* is often dropped, *的* never: *你 什么时候 来 的？* In the negative you need *是* again, with *不* before it: *我 不 是 坐 飞机 来 的* (I didn't come by plane). Not *没*: the coming did happen, only the plane is wrong.
+- Where the object goes | You will hear both *你 是 在 哪儿 买 的 票？* and *你 是 在 哪儿 买 票 的？* (Where did you buy the tickets?). The easiest way is to put a known thing first: *这 本 书 你 是 在 哪儿 买 的？* A word for a person usually goes before *的*: *我 是 在 北京 认识 他 的* (I met him in Beijing).
+- Who made it: no *被* | "This book was written by my teacher" is a detail about a known book, so it is *这 本 书 是 我 老师 写 的*. English speakers reach for *被* here, and it is wrong.
+- Only for what is over | The frame looks back at one finished event. For plans and habits use a plain sentence: *我 明天 坐 火车 去* (I'm going by train tomorrow). And don't mix it up with *是* + description + *的*: *我 的 车 是 红 的* only means "My car is a red one".
+- Characters: earth and soldier | *土* is a clump of earth on the ground. It stands in *地[dì]* (ground), *城* (city, once an earth wall), *场* (open field), *块* (lump), *墙* (wall) and at the bottom of *坐* (to sit), where two people *人* sit on the earth. Look closely at *士*: here the upper line is the longer one. That is another word, "educated man, soldier", as in *女士* (lady) and *士兵* (soldier). This unit's reading is about soldiers made of earth.
+d: 你 是 什么时候 来 ___？ (the word that closes the frame) | 的 | -
+d: 我 ___ 在 美国 出生 的。 (opens the frame) | 是 | before the detail
+d: 我们 是 ___ 飞机 来 的。 (by: which verb?) | 坐 / 乘 / 搭 | -
+d: 这 张 照片 是 ___ 拍 的？ (who) | 谁 | -
+d: 你 是 ___ 谁 一起 去 的？ (with) | 跟 / 和 / 同 / 与 | -
+d: A: 小[Xiǎo] 李[Lǐ] 来 ___。 B: 他 是 怎么 来 的？ (this is news) | 了 | the news takes 了, the detail 是…的
+d: 我 ___ 坐 火车 来 的， 我 是 开车 来 的。 (not) | 不 是 | 没 would deny that you came
+d: 你 不 是 在 上海 吗？ 你 ___ 来 了？ (surprised: what brings you here?) | 怎么 | -
+d: 这 本 书 是 他 1936 年 写 ___。 (closes the frame) | 的 | -
+d: How did you come? (by what means? one person) | 你 是 怎么 来 的？ / 你 怎么 来 的？ / 您 是 怎么 来 的？ / 您 怎么 来 的？ | 你 怎么 来 了 would show surprise
+d: I was born in Shanghai. | 我 是 在 上海 出生 的 / 我 在 上海 出生 的 / 我 是 上海 出生 的 / 我 出生 在 上海 / 我 在 上海 出生 / 我 是 出生 在 上海 的 | -
+d: When did you arrive? (到, one person) | 你 是 什么时候 到 的？ / 你 什么时候 到 的？ / 您 是 什么时候 到 的？ / 您 什么时候 到 的？ / 你 是 几点 到 的？ / 你 几点 到 的？ | -
+d: I came with my mother. (来) | 我 是 跟 妈妈 一起 来 的 / 我 是 和 妈妈 一起 来 的 / 我 是 跟 我 妈妈 一起 来 的 / 我 是 和 我 妈妈 一起 来 的 / 我 跟 妈妈 一起 来 的 / 我 和 妈妈 一起 来 的 / 我 是 跟 妈妈 来 的 / 我 是 和 妈妈 来 的 / 我 是 跟 我 妈妈 来 的 / 我 是 和 我 妈妈 来 的 | -
+d: Who made this dish? (这 个 菜, 做) | 这 个 菜 是 谁 做 的？ / 这 个 菜 谁 做 的？ / 是 谁 做 的 这 个 菜？ / 谁 做 的 这 个 菜？ | a detail about a known dish
+d: I didn't buy it here. (不 是, 这儿) | 我 不 是 在 这儿 买 的 / 不 是 在 这儿 买 的 / 我 不 是 在 这里 买 的 / 不 是 在 这里 买 的 / 这 不 是 在 这儿 买 的 | bought, but somewhere else
+d: Where did you meet him? (认识, one person) | 你 是 在 哪儿 认识 他 的？ / 你 在 哪儿 认识 他 的？ / 你 是 在 哪里 认识 他 的？ / 你 在 哪里 认识 他 的？ / 你 是 在 哪儿 认识 的 他？ / 你 在 哪儿 认识 的 他？ / 你 是 在 哪里 认识 的 他？ / 你 在 哪里 认识 的 他？ | -
+d: He left last night. (you were asked when; 昨天 晚上, 走) | 他 是 昨天 晚上 走 的 / 他 昨天 晚上 走 的 / 是 昨天 晚上 走 的 / 昨天 晚上 走 的 | -
+f: measure words : 皇帝, 士兵, 记者
+f: pinyin : 历史, 著名, 出版, 参观, 首都, 世纪, 专家
+read: 地下 的 士兵
+> 西安 最 有名 的 地方 是 兵马俑 博物馆。 || The most famous place in Xi'an is the museum of the terracotta army.
+> 这些 士兵 是 两千 两百 多 年 以前 做 的， 是 为 中国 的 第一 个 皇帝 秦始皇 做 的。 || These soldiers were made more than two thousand two hundred years ago, for China's first emperor, Qin Shi Huang.
+> 可是 很 长 时间 里， 没有 人 知道 他们 在 地下。 那么， 他们 是 怎么 被 发现 的 呢？ || But for a very long time nobody knew that they were under the ground. So how were they discovered?
+> 那 是 1974 年 3 月 的 事。 那 年 春天 没有 下 多少 雨， 地[dì] 里 很 干[gān]。 || That was in March 1974. Not much rain had fallen that spring, and the fields were dry.
+> 在 西安 东边 的 一 个 村子 里， 几 个 农民 想 挖 一 口 井。 || In a village east of Xi'an, some farmers wanted to dig a well.
+> 他们 挖 了 几 天， 没有 找到 水， 却 挖 出 了 一 个 奇怪 的 东西： 一 个 人 的 身体， 是 用 土 做 的。 || They dug for several days and found no water, but they dug up something strange: the body of a man, made of clay.
+> 后来， 他们 又 找到 了 头、 手 和 脚。 || Later they also found heads, hands and feet.
+> 夏天， 专家 们 来 了。 他们 挖 了 很 久， 发现 地下 有 几千 个 士兵， 还有 马 和 车。 || In the summer the experts came. They dug for a long time and discovered that there were thousands of soldiers under the ground, and horses and chariots too.
+> 每 个 士兵 的 脸 都 不 一样， 有的 年轻， 有的 老， 有的 好像 在 笑。 || Every soldier's face is different. Some are young, some are old, some seem to be smiling.
+> 他们 原来 是 有 颜色 的。 可是 从 地下 出来 以后， 颜色 很 快 就 没有 了。 || Originally they were painted. But once they came out of the ground, the colors soon disappeared.
+> 所以， 很 多 士兵 现在 还 在 地下。 专家 们 在 等 更 好 的 办法。 || That is why many of the soldiers are still under the ground today. The experts are waiting for a better method.
+> 每年 有 几百万 人 来 参观。 他们 是 坐 飞机 和 高铁 来 的， 是 来 看 兵马俑 的。 || Every year millions of people come to visit. They come by plane and high-speed train, and they come to see the terracotta army.
+> 那 几 个 农民 只 是 来 找 水 的。 || Those few farmers had only come to look for water.
+q: 这些 士兵 是 为 谁 做 的？ | 是 为 秦始皇 做 的 | 是 为 几 个 农民 做 的 / 是 为 一 个 记者 做 的 / 是 为 博物馆 做 的
+q: 他们 是 什么时候 被 发现 的？ | 1974 年 春天 | 两百 年 以前 / 1974 年 冬天 / 去年 夏天
+q: 农民 们 为什么 挖 地[dì]？ | 他们 想 找 水 | 他们 想 找 士兵 / 他们 想 建 博物馆 / 他们 想 找 钱
+q: 士兵 的 脸 怎么样？ | 每 个 都 不 一样 | 每 个 都 很 老 / 都 一样 / 都 没有 眼睛
+q: 为什么 很 多 士兵 还 在 地下？ | 因为 出来 以后 颜色 会 没有 | 因为 他们 太 重 / 因为 农民 不 让 挖 / 因为 没有 人 想 看
+talk: At a party in Beijing you meet somebody interesting. Find out when and how this person came to China, where and with whom he or she learned the language, and who took the photo on the wall. Answer the same questions about yourself.

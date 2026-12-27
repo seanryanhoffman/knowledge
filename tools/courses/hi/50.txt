@@ -1,0 +1,89 @@
+name: Hindi for life
+goal: Hunt down the last stubborn errors, sound at home, and make a plan that keeps your Hindi growing
+words: निरंतरता, आत्मविश्वासी, मनपसंद, डायरी, सुधरना, याददाश्त, रट्टा, माहिर, प्रवीणता, महारत, संकोच, हकलाना, अवलोकन, सब्र, जिज्ञासा, अंततः, पछतावा, झिझक, उच्चारण, बोली, गड़बड़, तरक़्क़ी, तजुर्बा, आत्मकथा, चुटकुला, हँसी, अजनबी, रिकॉर्ड
+- The errors that stay | After years of Hindi, English speakers still make the same few mistakes. Read the left column, hear what is wrong, and say the right one aloud three times.
+t: often heard | right | why
+t: मैं कल फ़िल्म देखा। | मैंने कल फ़िल्म देखी। | ने, and the verb follows फ़िल्म
+t: मैंने बाज़ार गया। | मैं बाज़ार गया। | जाना has no ने
+t: मैंने उसको पूछा। | मैंने उससे पूछा। | पूछना, कहना, मिलना take से
+t: मैं दो भाई हैं। | मेरे दो भाई हैं। | no "have": people take मेरे
+t: मुझे हिंदी सीखना चाहता हूँ। | मैं हिंदी सीखना चाहता हूँ। | चाहना takes मैं, चाहिए takes मुझे
+t: मैं अच्छा करता हूँ। | मैं ठीक हूँ। | "I'm doing fine" word for word
+- Gender by company | Nobody learns gender from a list. Learn every noun with a small word that shows it: *मेरा दही*, *मेरी चाय*, *ठंडा पानी*, *लंबी बात*. Some that trip up everyone: *पानी, घी, मोती* and *हाथी* end in *-ई* and are masculine. *बात, रात, आवाज़, किताब, मेज़* and *सड़क* are feminine without any sign. If you are not sure, say it with a masculine ending and go on talking. You will be understood, and the next sentence matters more.
+- Words with two faces | One spelling, two meanings, and only the sentence decides.
+t: word | one face | the other face
+t: कल | yesterday | tomorrow (the verb tells you)
+t: परसों | the day before yesterday | the day after tomorrow
+t: सोना | to sleep | gold
+t: उत्तर | answer | north
+t: आम | mango | ordinary
+t: फल | fruit | result
+- English that isn't English | Indian English words have moved house. Use them the Hindi way when you speak Hindi.
+t: in Hindi | it means
+t: होटल में खाना खाया। | We ate at a restaurant.
+t: वह बहुत स्मार्ट है। | He is good-looking and well dressed.
+t: मेरा एक डाउट है। | I have a question.
+t: टाइमपास कर रहे हैं। | We are killing time.
+t: आपका शुभ नाम? | What is your good name? (your name, politely)
+- Leave things out | Beginners say too much. Between people who can see each other, half the sentence goes: *खाना खा लिया?* (Have you eaten?), *जा रहा हूँ* (I'm off), *नहीं पता* (No idea). *धन्यवाद* to your own family sounds cold. A smile, *अच्छा* or *बढ़िया* says it. And "please" is in the verb already: *ज़रा नमक देना* is as warm as Hindi gets.
+- Hindi is many | Hindi is spoken from Rajasthan to Bihar and from the Himalayas to Hyderabad, and most speakers have another language at home. You speak the Hindi of Delhi. Understand the others and enjoy them.
+t: where | you will hear | in Delhi
+t: Banaras, Patna | हम जा रहे हैं (said by one person) | मैं जा रहा हूँ
+t: Lucknow | आप, always, even to children | तुम
+t: Mumbai | मेरे को चाहिए | मुझे चाहिए
+t: Hyderabad | नक्को, हौ | नहीं, हाँ
+- The plan | Twenty minutes every day beat three hours on Sunday. Keep all four skills moving, and let what you love decide the subject.
+t: how often | what
+t: every day | ten minutes of listening, your cards, three sentences in a diary
+t: every week | one real conversation, one song or one page learned by heart
+t: every month | record yourself for two minutes on the same subject and compare
+t: every year | one book from beginning to end, and one trip or one new friend
+- What to read and hear next | Start with comics and children's magazines, then go to Premchand's stories, which you can now read in the original. Read the news in Hindi before you read it in English. Watch films with Hindi subtitles, not English ones. Write on the phone in Devanagari: every phone has the keyboard. And when somebody answers your Hindi in English, smile and go on in Hindi. After three sentences most people come along.
+d: ___ कल एक अच्छी फ़िल्म देखी। (मैं) | मैंने | देखना takes ने
+d: ___ कल बाज़ार गई थी। (मैं) | मैं | जाना has no ने
+d: मैंने टीचर ___ एक सवाल पूछा। (small word) | से | not को
+d: ___ हिंदी में बात करना चाहती हूँ। (मैं) | मैं | चाहना: the person is the subject
+d: ___ थोड़ा वक़्त चाहिए। (मैं) | मुझे / मुझको | चाहिए: it comes to you
+d: ___ दो बहनें हैं। (मैं; I have) | मेरी | like बहनें
+d: गरमियों में ___ पानी अच्छा लगता है। (ठंडा) | ठंडा | पानी is masculine
+d: मुझे उसकी ___ बहुत पसंद है। (voice) | आवाज़ | feminine, as उसकी shows
+d: हम परसों दिल्ली ___, और कल ही लौट आए। (जाना, simple past, men and women) | गए / गये | परसों looks both ways
+d: मेरा उच्चारण पहले से ___ रहा है। (improving; सुधरना) | सुधर | -
+d: रोज़ बोलोगे, तो झिझक अपने आप चली ___। (जाना, future) | जाएगी / जायेगी | like झिझक
+d: I asked her. (मैंने, पूछना, one word for "her" + से) | मैंने उससे पूछा / मैंने उस से पूछा | -
+d: Have you eaten? (to a friend; the short way with खा लेना) | खाना खा लिया? / खाना खा लिया क्या? / क्या खाना खा लिया? / तुमने खाना खा लिया? / क्या तुमने खाना खा लिया? / खा लिया? | -
+d: I am not afraid of making mistakes. (ग़लती करना, से, डरना; a woman speaking) | मैं ग़लती करने से नहीं डरती / मैं ग़लती करने से नहीं डरती हूँ / मैं ग़लतियाँ करने से नहीं डरती / मैं ग़लतियाँ करने से नहीं डरती हूँ / मुझे ग़लती करने से डर नहीं लगता / मुझे ग़लतियाँ करने से डर नहीं लगता | करने before से
+d: I have been learning Hindi for two years. (दो साल से; a man speaking) | मैं दो साल से हिंदी सीख रहा हूँ / दो साल से मैं हिंदी सीख रहा हूँ / मैं हिंदी दो साल से सीख रहा हूँ / मैं दो सालों से हिंदी सीख रहा हूँ | still going on: सीख रहा हूँ
+d: The more I read, the more I understand. (जितना ... उतना, पढ़ना, समझना, present; a man speaking) | मैं जितना पढ़ता हूँ, उतना समझता हूँ / जितना मैं पढ़ता हूँ, उतना समझता हूँ / मैं जितना पढ़ता हूँ, उतना ही समझता हूँ / जितना पढ़ता हूँ, उतना समझता हूँ / जितना मैं पढ़ता हूँ, उतना ही समझता हूँ / जितना पढ़ता हूँ, उतना ही समझता हूँ / मैं जितना ज़्यादा पढ़ता हूँ, उतना ज़्यादा समझता हूँ / जितना ज़्यादा पढ़ता हूँ, उतना ज़्यादा समझता हूँ / जितना ज़्यादा मैं पढ़ता हूँ, उतना ज़्यादा मैं समझता हूँ | -
+f: simple past : देखना, पूछना, सीखना, बोलना
+f: subjunctive : सुधरना, बोलना, पढ़ना, हँसना
+ok: रिक्शेवाले, शांता, नक्को, हौ, डाउट, टाइमपास, गरमियों, गांठ
+read: पहला चुटकुला
+> जब मैं हिंदी सीखने जयपुर आई, तब मेरी डायरी में एक ही पन्ना था: "मेरी ग़लतियाँ"। || When I came to Jaipur to learn Hindi, there was only one page in my diary: "My mistakes".
+> पहली ग़लती पहले ही दिन हुई। मैंने मकान मालकिन से कहा, "मैं बहुत अच्छा खाना हूँ।" || The first mistake happened on the very first day. I said to my landlady, "I am very good food."
+> मैं कहना चाहती थी कि खाना बहुत अच्छा है। शांता जी ने मुझे ऊपर से नीचे तक देखा और बोलीं, "अच्छा? तो पहले तुम्हें थोड़ा और पकाना पड़ेगा।" || I wanted to say that the food was very good. Shanta looked me up and down and said, "Really? Then we'll have to cook you a little longer first."
+> पूरा घर हँस पड़ा। मैं भी हँसी, लेकिन मुझे चुटकुला समझ में नहीं आया था। || The whole house burst out laughing. I laughed too, but I hadn't understood the joke.
+> उस रात मैंने डायरी में लिखा: "एक दिन इसी मेज़ पर मैं भी चुटकुला सुनाऊँगी।" || That night I wrote in my diary: "One day at this same table I will tell a joke too."
+> फिर महीनों तक ग़लतियाँ ही ग़लतियाँ हुईं। || Then for months there were mistakes and nothing but mistakes.
+> मैंने दर्ज़ी से कहा कि मेरी सास बहुत लंबी है, जबकि मैं "साड़ी" कहना चाहती थी। || I told the tailor that my mother-in-law was very long, when I meant to say "sari".
+> मैंने रिक्शेवाले से कहा, "कल मैं आपसे मिली थी," और वह डर गया, क्योंकि मैं "मिलूँगी" कहना चाहती थी। || I told a rickshaw driver, "I met you yesterday," and he got a fright, because I meant to say "I will meet you tomorrow".
+> बच्चे मेरी नक़ल करते थे, और दुकानदार मुझे अँग्रेज़ी में जवाब देते थे। || The children imitated me, and the shopkeepers answered me in English.
+> कई बार सोचा कि बस, अब और नहीं। || Many times I thought: enough, no more.
+> लेकिन शांता जी कहती थीं, "जिसने ग़लती नहीं की, वह बोला ही नहीं। चलो, चाय पियो और फिर से कहो।" || But Shanta used to say, "Whoever made no mistake didn't speak at all. Come, drink your tea and say it again."
+> धीरे-धीरे कुछ बदलने लगा। एक दिन बस में किसी ने मुझसे रास्ता पूछा, और मैंने बिना सोचे बता दिया। || Slowly something began to change. One day somebody asked me the way on the bus, and I told him without thinking.
+> एक रात मैंने सपना देखा, और सपने में सब लोग हिंदी बोल रहे थे, मेरी अमेरिकी दादी भी। || One night I had a dream, and in the dream everyone was speaking Hindi, even my American grandmother.
+> फिर एक शाम शांता जी के घर एक नया मेहमान आया, लंदन का एक लड़का। उसे भारत आए दो ही दिन हुए थे। || Then one evening a new guest came to Shanta's house, a boy from London. He had been in India for only two days.
+> वह बहुत संकोच से खाना खा रहा था। हम सब उसकी तरफ़ देख रहे थे। || He was eating very shyly. We were all looking at him.
+> आख़िर उसने हिम्मत की और कहा, "मैं... बहुत... मीठा हूँ।" || At last he took heart and said, "I ... am ... very ... sweet."
+> मेज़ पर एक पल के लिए ख़ामोशी छा गई। और तभी मेरे मुँह से निकला: || For a moment silence fell over the table. And just then out of my mouth came:
+> "चिंता मत करो, शांता जी चाय में चीनी कम कर देंगी।" || "Don't worry, Shanta will put less sugar in the tea."
+> सब इतना हँसे कि दादा जी के हाथ से रोटी गिर गई। || Everyone laughed so hard that the bread fell from Grandfather's hand.
+> लड़का भी हँसा, हालाँकि उसे कुछ समझ में नहीं आया था। मैं जानती थी, क्योंकि वह हँसी मेरी पुरानी हँसी थी। || The boy laughed too, though he hadn't understood a thing. I knew, because that laugh was my old laugh.
+> मैंने अपनी डायरी निकाली, उसमें से एक कोरा पन्ना फाड़ा और उसे दे दिया। || I took out my diary, tore a blank page out of it and gave it to him.
+> "ऊपर लिखो: मेरी ग़लतियाँ," मैंने कहा। "जल्दी मत करना। यह पन्ना बहुत काम आएगा।" || "Write at the top: My mistakes," I said. "Take your time. This page will be very useful."
+q: शांता जी ने क्यों कहा कि उसे "थोड़ा और पकाना पड़ेगा"? | लेखिका ने ग़लती से ख़ुद को खाना कह दिया था | खाना कच्चा था / लेखिका को भूख नहीं थी / मेहमान देर से आने वाले थे
+q: रिक्शेवाला क्यों डर गया? | लेखिका ने "मिलूँगी" की जगह "मिली थी" कहा | लेखिका बहुत ज़ोर से बोली / लेखिका के पास पैसे नहीं थे / रिक्शा टूट गया था
+q: ग़लतियों के बारे में शांता जी क्या सोचती थीं? | जो बोलता है, उससे ग़लतियाँ होती ही हैं | ग़लतियाँ शर्म की बात हैं / पहले व्याकरण पूरा सीखना चाहिए / ग़लती करने वाले को चुप रहना चाहिए
+q: लंदन के लड़के की ग़लती क्या थी? | उसने खाने की जगह ख़ुद को मीठा कहा | उसने चाय गिरा दी / उसने अँग्रेज़ी में बात की / वह देर से आया
+q: लेखिका ने लड़के को क्या दिया? | अपनी डायरी का एक कोरा पन्ना | एक कप चाय / अपनी पुरानी डायरी / एक रोटी
+talk: It is your last lesson, and it is entirely in Hindi. Tell the tutor how you began, what your funniest mistake was, what you can do now that you couldn't do then, and what your plan for the next year is. Then ask them for one honest piece of advice.

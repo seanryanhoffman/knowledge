@@ -1,0 +1,73 @@
+name: Festivals, gifts and face
+goal: Be a good guest and a good host: wish people well, give and accept gifts, and say no without saying no
+words: 传统, 礼物, 红包, 习俗, 圣诞节, 丢面子, 拜托, 祝福, 祝, 过年, 蜡烛, 入乡随俗, 犹豫, 握手, 尊敬, 饮食, 假装, 福, 主人, 神, 庆祝, 节日, 月亮, 接受, 珍贵, 敲, 醉, 盒, 聚, 推
+ok: 一点儿[yīdiǎnr], 点儿[diǎnr], 中秋节[Zhōngqiū Jié], 中秋[Zhōngqiū], 元宵节[Yuánxiāo Jié], 清明节[Qīngmíng Jié], 端午节[Duānwǔ Jié], 月饼[yuèbing], 粽子[zòngzi], 面子[miànzi], 送礼[sònglǐ], 送终[sòngzhōng], 改天[gǎitiān], 哪里哪里[nǎlǐ nǎlǐ], 心意[xīnyì], 发财[fācái], 收下[shōuxià], 人情[rénqíng], 卡片[kǎpiàn], 不好意思[bùhǎoyìsi], 好意思[hǎoyìsi], 龙舟[lóngzhōu], 元宵[yuánxiāo], 随意[suíyì], 恭喜发财[gōngxǐ fācái], 万事如意[wànshì rúyì], 年年有余[niánnián yǒuyú], 破费[pòfèi], 考虑考虑[kǎolǜ kǎolǜ], 刘总[Liú Zǒng], 梨[lí], 贵重[guìzhòng]
+- The big days | Most of the old festivals follow the moon calendar, so on ours their dates move. Each has its food, and "what do we eat?" is the first question.
+t: festival | when | what people do
+t: 春节 | the first day of the moon year, in January or February | go home, eat 饺子 in the north, give 红包
+t: 元宵节 | the first full moon of the year | lanterns, 元宵
+t: 清明节 | April 4 to 6 | visit the family graves
+t: 端午节 | the fifth day of the fifth moon | dragon boats, 粽子
+t: 中秋节 | the full moon of the eighth moon | eat 月饼 and look at the moon together
+- *祝*: wishing well | *祝* + person + wish, with no "that" and no "have": *祝 你 生日 快乐！* (Happy birthday!), *祝 您 身体 健康* (I wish you good health). At New Year you hear set phrases of four characters: *恭喜发财* (May you get rich), *万事如意* (May everything go as you wish), *年年有余* (May there be plenty left over every year). The last one is why there is a fish on the table: *余* (left over) sounds just like *鱼* (fish).
+- What not to give | Many gifts are fine: fruit, tea, something from your home country. Some are not, because of how they sound.
+t: don't give | because
+t: 钟 zhōng, a clock | 送 钟 sounds like 送终 sòngzhōng, to be with a dying parent
+t: 伞 sǎn, an umbrella | it sounds like 散 sàn, to break up
+t: 梨 lí, a pear to share | 分 梨 (split a pear) sounds like 分离 fēnlí, to part
+t: 四 sì, anything in fours | it sounds like 死 sǐ, to die
+- Giving and accepting | Hand things over and take them with both hands. The giver makes the gift small: *一点儿 心意* (just a small token). The other person refuses once or twice, *不用， 不用*, *您 太 客气 了*, and that is not a no. Offer again. At the end comes *那 我 就 不 客气 了* (Well, then I won't stand on ceremony) and *让 您 破费 了* (You've spent too much). The gift is usually put aside and opened when the guest has gone. That is politeness, not disappointment.
+- No without a no | A plain *不 行* or *我 不 想* can hurt. Listen for these instead, and use them yourself.
+t: what is said | what it usually means
+t: 改天 吧。 | Some other day. (No date means no.)
+t: 我 再 考虑 考虑。 | I'll think about it some more. (Rather not.)
+t: 恐怕 不 太 方便。 | I'm afraid it's not convenient. (No.)
+t: 有点 困难。 | It's a little difficult. (Impossible.)
+t: 以后 再说 吧。 | Let's talk about it later. (Forget it.)
+- Face | *面子* is your standing in the eyes of others. You can have it, *有 面子*, give it to others, *给 他 面子*, and lose it, *丢面子*. Praise someone in front of others, and you give face. Correct someone in front of others, *当 着 大家 的 面*, and you take it away, so do it in private. When you are praised yourself, answer *哪里哪里* or *还 差 得 远 呢* (I still have a long way to go). Younger people also just say *谢谢*.
+- At the table | The host puts food on your plate and says *多 吃 点儿*. An empty bowl gets filled, so leave a little when you've had enough and say *我 吃饱 了*. When the bill comes, everyone fights to pay: *我 来， 我 来！*, *这 次 我 请， 下 次 你 请*. With a toast, *我 敬 您 一 杯*, hold your glass a little lower than an older person's. *干杯* means "empty the glass"; *随意* lets everybody drink as they please.
+- Characters: the wine jar | *酉* was a picture of a jar for wine. It stands on the left of characters about alcohol and about things that ferment or turn sour. Don't confuse it with *西* (west), which has nothing inside.
+t: character | meaning | how it is built
+t: 酒 jiǔ | alcohol | water 氵 beside the jar
+t: 醉 zuì | drunk | 卒 zú, to finish: finished off by the jar
+t: 醒 xǐng | to wake up, first to sober up | 星 xīng for the sound
+t: 酸 suān | sour | what wine becomes when it stands too long
+t: 酱 jiàng | sauce, paste (酱油, soy sauce) | the jar stands below
+d: ___ 你 生日 快乐！ (I wish you) | 祝 | -
+d: 别 客气， ___ 吃 一点儿！ (have some more) | 多 / 再 | -
+d: 这 次 我 请， 下 次 你 ___。 (it's your turn to pay) | 请 / 来 | -
+d: 礼物 这么 贵， 让 您 ___ 了。 (you've spent too much: two characters) | 破费 | -
+d: 他 当 着 大家 的 面 批评 我， 我 觉得 很 没 ___。 (face) | 面子 | -
+d: “再 吃 一点儿 吧！” “那 我 就 不 ___ 了， 谢谢！” (accepting politely) | 客气 | -
+d: “你 的 中文 真 好！” “___， 还 差 得 远 呢。” (the modest answer: "where, where") | 哪里哪里 / 哪里 / 哪儿 啊 | -
+d: 周六 我 有 事， ___ 吧。 (some other day: a soft no) | 改天 / 改日 / 下 次 / 以后 | -
+d: 端午节 南方 人 和 北方 人 都 吃 ___。 (sticky rice in leaves) | 粽子 | -
+d: Happy New Year! (the Spring Festival; four characters) | 新年 快乐！ / 春节 快乐！ / 新春 快乐！ | -
+d: I wish you good health. (祝, polite you) | 祝 您 身体 健康 | no "have"
+d: You're too kind! (您; literally "too polite") | 您 太 客气 了 / 您 真 客气 / 您 真 是 太 客气 了 | -
+d: It's on me this time. (这 次, 请) | 这 次 我 请 / 这 次 我 请客 / 这 次 我 来 请 / 这 次 我 请 你 / 这 次 我 请 你们 / 这 次 由 我 请 | -
+d: I'll think about it some more. (a soft no; 再, 考虑) | 我 再 考虑 考虑 / 我 再 考虑 一下 / 让 我 再 考虑 考虑 / 让 我 再 考虑 一下 / 我 再 考虑 考虑 吧 / 我 再 考虑 一下 吧 | -
+d: I'm afraid Saturday isn't convenient. (星期六 恐怕, 不 太) | 星期六 恐怕 不 太 方便 / 我 星期六 恐怕 不 太 方便 / 星期六 我 恐怕 不 太 方便 | -
+d: This is just a small token. (这 是, 心意) | 这 是 一点儿 心意 / 这 是 一点 心意 / 这 是 我 的 一点儿 心意 / 这 是 我 的 一点 心意 / 这 只 是 一点儿 心意 / 这 只 是 一点 心意 / 这 是 一点儿 小 心意 / 这 是 一点 小 心意 | -
+d: What do people eat at the Mid-Autumn Festival? (中秋节 first, no "people") | 中秋节 吃 什么？ / 中秋节 要 吃 什么？ / 中秋节 都 吃 什么？ | -
+f: pinyin : 祝福, 传统, 尊敬, 庆祝, 礼物, 习俗, 珍贵
+f: measure words : 礼物, 传统, 节日
+read: 会 旅行 的 月饼
+> 中秋节 前 十 天， 老[Lǎo] 张[Zhāng] 买 了 一 盒 很 贵 的 月饼， 送 给 老板 刘总。 || Ten days before the Mid-Autumn Festival, Lao Zhang bought a very expensive box of mooncakes as a gift for his boss, Mr. Liu.
+> “你 太 客气 了， 这 怎么 好意思！” 刘总 说。 “一点儿 心意， 您 一定 要 收下。” 两 个 人 推 来 推 去， 最后 刘总 收下 了。 || "You're too kind, I couldn't possibly!" said Mr. Liu. "It's just a small token. You must take it." They pushed the box back and forth, and in the end Mr. Liu accepted it.
+> 可是 刘总 家 已经 有 十二 盒 月饼 了。 他 想到 了 邻居 王[Wáng] 奶奶， 她 常常 帮 他 照顾 猫。 || But at home Mr. Liu already had twelve boxes of mooncakes. He thought of his neighbor Granny Wang, who often looked after his cat.
+> 王[Wáng] 奶奶 连 说 “不用， 不用”。 刘总 说： “您 不 收， 就 是 不 给 我 面子。” 王[Wáng] 奶奶 只好 收下。 || Granny Wang said "No need, no need" again and again. Mr. Liu said: "If you don't take it, you're not giving me face." So Granny Wang had no choice.
+> 其实， 王[Wáng] 奶奶 只 喜欢 吃 自己 做 的 月饼。 第二 天， 她 把 那 盒 月饼 送 给 了 帮 她 修 电脑 的 小李[Xiǎo Lǐ]。 || In fact Granny Wang only liked the mooncakes she made herself. The next day she gave the box to Xiao Li, who had fixed her computer.
+> 小李[Xiǎo Lǐ] 正在 减肥。 他 犹豫 了 一下， 又 把 它 寄 给 了 女朋友 的 父母。 || Xiao Li was on a diet. He hesitated for a moment, then mailed it to his girlfriend's parents.
+> 女朋友 的 妈妈 很 高兴， 不过 她 对 丈夫 说： “咱们 家 的 月饼 也 吃 不 完。 上个月 你 的 老 同事 请 你 吃 了 饭， 这 个 人情 还 没 还[huán] 呢。 不如 给 他 送 去。” || His girlfriend's mother was very pleased, but she said to her husband: "We can't finish our own mooncakes either. Last month your old colleague took you out to dinner, and we still owe him for that. Why don't you take them to him?"
+> 中秋节 晚上， 有人 敲 老[Lǎo] 张[Zhāng] 的 门。 是 他 的 老 同事， 手里 拿 着 一 盒 月饼。 || On the evening of the festival, someone knocked at Lao Zhang's door. It was his old colleague, holding a box of mooncakes.
+> “你 太 客气 了！” 老[Lǎo] 张[Zhāng] 说。 “一点儿 心意， 你 一定 要 收下！” || "You're too kind!" said Lao Zhang. "It's just a small token. You must take it!"
+> 客人 走 了 以后， 老[Lǎo] 张[Zhāng] 一家 坐 在 阳台 上 看 月亮。 妻子 打开 盒子： “这 盒 月饼 看 起来 真 不错。 下面 还有 一 张 卡片。” || When the guest had gone, Lao Zhang's family sat on the balcony and looked at the moon. His wife opened the box. "These mooncakes look really good. There's a card underneath too."
+> 老[Lǎo] 张[Zhāng] 拿 过来 一 看， 笑 得 说 不 出 话 来。 卡片 上 写 着： “刘总， 祝 您 中秋 快乐， 全家 幸福！ 老[Lǎo] 张[Zhāng]。” || Lao Zhang took it, had a look, and laughed so hard that he couldn't speak. The card said: "Mr. Liu, I wish you a happy Mid-Autumn Festival and your whole family happiness! Lao Zhang."
+> “没想到，” 他 说， “祝福 也 会 自己 回 家。” 那 天 晚上， 他们 一边 看 月亮， 一边 吃 月饼。 味道 的确 不错。 || "Who would have thought," he said, "that good wishes come home by themselves." That evening they looked at the moon and ate mooncakes. They really did taste good.
+q: 刘总 为什么 把 月饼 送 给 王[Wáng] 奶奶？ | 因为 他 家 的 月饼 太 多 了 | 因为 他 不 喜欢 老[Lǎo] 张[Zhāng] / 因为 月饼 不 好吃 / 因为 王[Wáng] 奶奶 生日 到 了
+q: 王[Wáng] 奶奶 说 “不用” 以后， 为什么 还是 收下 了？ | 她 要 给 刘总 面子 | 她 很 饿 / 她 没有 买 月饼 / 她 想 送 给 老[Lǎo] 张[Zhāng]
+q: 小李[Xiǎo Lǐ] 为什么 不 吃 月饼？ | 他 想 减肥 | 他 牙 疼 / 他 已经 吃饱 了 / 他 对 月饼 过敏
+q: 老[Lǎo] 张[Zhāng] 的 同事 为什么 送 他 月饼？ | 因为 老[Lǎo] 张[Zhāng] 请 他 吃 过 饭 | 因为 老[Lǎo] 张[Zhāng] 是 他 的 老板 / 因为 老[Lǎo] 张[Zhāng] 帮 他 修 过 电脑 / 因为 他们 是 邻居
+q: 老[Lǎo] 张[Zhāng] 看见 卡片， 为什么 笑 了？ | 卡片 是 他 自己 写 的 | 卡片 上 写 错 了 字 / 卡片 是 王[Wáng] 奶奶 写 的 / 刘总 给 他 写 了 一 个 笑话
+talk: You are invited to dinner at a Chinese friend's home during a festival. Bring a gift, get through the polite back and forth, praise the food, refuse a third helping, and turn down an invitation for next weekend without saying no.

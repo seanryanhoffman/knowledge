@@ -1,0 +1,55 @@
+name: The one with, the one who: वाला
+goal: Use वाला for sellers, for "the red one", for "the man who" and for "about to"
+words: घरवाला, मिठाईवाला, सब्ज़ीवाला, पुलिसवाला, सूती, ख़रीदार, विक्रेता, चौकीदार, छतरी, सालाना, झोला, मेहनताना, वर्दी, कतार, पहिया, यात्री, निवासी, रेशम, आस्तीन, गद्दा, निचला, ऊपरी, भरोसेमंद, समूचा, साप्ताहिक, आमने-सामने, निपटाना, लिफ़्ट
+- One word, many jobs | *वाला* makes "the one that has to do with" whatever stands before it. *चायवाला* is the one with the tea, *दिल्लीवाला* someone from Delhi, *लाल वाला* the red one. It behaves like an adjective in *-ā*: *वाला*, *वाले*, *वाली*, *वालियाँ* only for several women.
+- People: sellers, drivers, family | After a noun it names a person: *सब्ज़ीवाला* (vegetable seller), *पुलिसवाला* (policeman), *दूधवाला* (milkman). The noun stands in the form it has before *में*: *रिक्शा*, but *रिक्शेवाला*. *घरवाले* are your family, *घरवाला* and *घरवाली* a joking "my husband" and "my wife". Call the man himself *भैया*, not *चायवाले*.
+- The red one, that one | Where English says "one", say *वाला* after the adjective: *मुझे नीली वाली दिखाइए* (Show me the blue one, a sari). It also works after *यह* and *वह*, after places and times: *यह वाला* (this one), *ऊपर वाला कमरा* (the room upstairs), *कल वाला अख़बार* (yesterday's paper), *दस रुपये वाला टिकट* (the ten-rupee ticket). *ऊपरवाला*, "the one above", is also God.
+- The man who works here | After the form in *-ने* it replaces a whole "who" sentence: *यहाँ काम करने वाला आदमी* (the man who works here), *हिंदी बोलने वाले लोग* (people who speak Hindi). Hindi likes this much better than *जो* for short descriptions. Everything that belongs to the verb goes before it: *रोज़ सुबह दूध लाने वाला लड़का* (the boy who brings milk every morning).
+t: with जो | with वाला
+t: जो लोग यहाँ रहते हैं | यहाँ रहने वाले लोग
+t: जो बस आगरा जाती है | आगरा जाने वाली बस
+t: जो पेन लाल लिखता है | लाल लिखने वाला पेन
+- About to, was about to | You know *ट्रेन आने वाली है*. Move *है* to the past and you get "was about to" or "was going to": *मैं तुम्हें फ़ोन करने वाला था* (I was about to call you). *ही* makes it closer still, and *कि* brings the surprise: *हम निकलने ही वाले थे कि बारिश होने लगी* (We were just about to leave when it began to rain).
+- Not going to | With *नहीं* it is a refusal or a firm guess: *मैं यह मानने वाली नहीं हूँ* (I'm not going to accept this), *वह आने वाला नहीं है* (He isn't going to come, forget it). It is stronger than the simple *वह नहीं आएगा*.
+- Before a small word | Like *अच्छा* and *बड़ा*, it changes with its noun before *में*, *से*, *को*: *पास वाले कमरे में* (in the next room), *ऊपर वाले लोगों से* (from the people upstairs). When it is the noun itself, it takes the noun endings: *सब्ज़ीवाले को*, *गाँववालों ने*. After a verb write it as a separate word, *करने वाला*; after a noun, joined or separate, you will see both.
+d: यह साड़ी नहीं, वह नीली ___ दिखाइए। (one) | वाली | साड़ी is feminine
+d: दूध ___ रोज़ छह बजे आता है। (the man) | वाला | -
+d: जल्दी करो, ट्रेन छूटने ___ है। (about to) | वाली | ट्रेन is feminine
+d: इस शहर में हिंदी ___ वाले बहुत लोग हैं। (बोलना) | बोलने | -
+d: पास वाले ___ में कौन रहता है? (कमरा) | कमरे | before में
+d: आगरा ___ वाली बस कहाँ से चलती है? (जाना) | जाने | -
+d: मेरे ___ गाँव में रहते हैं। (घर, my family: one word) | घरवाले / घर वाले | -
+d: ___ ने मुझे सही रास्ता बताया। (सब्ज़ी, the seller) | सब्ज़ीवाले / सब्ज़ी वाले | before ने
+d: हम निकलने ही ___ थे कि फ़ोन बजा। (about to) | वाले | -
+d: मैं उसकी बात मानने ___ नहीं हूँ। (not going to, a woman speaking) | वाली | -
+d: I want the red one. (a sari, वाला, चाहिए) | मुझे लाल वाली चाहिए / मुझको लाल वाली चाहिए / लाल वाली चाहिए | -
+d: The movie is about to start. (शुरू होना) | फ़िल्म शुरू होने वाली है / फ़िल्म शुरू होने ही वाली है | -
+d: The people who live here are good. (रहना, लोग) | यहाँ रहने वाले लोग अच्छे हैं / यहाँ के रहने वाले लोग अच्छे हैं | not जो
+d: Give me the small one. (तुम, a box, वाला) | मुझे छोटा वाला दो / मुझे छोटा वाला दे दो / मुझको छोटा वाला दो / मुझको छोटा वाला दे दो / छोटा वाला दो / छोटा वाला दे दो | डिब्बा is masculine
+d: I was about to call you. (तुम, फ़ोन करना, a man speaking) | मैं तुम्हें फ़ोन करने वाला था / मैं तुम्हें फ़ोन करने ही वाला था / मैं तुमको फ़ोन करने वाला था / मैं तुमको फ़ोन करने ही वाला था | -
+d: Who is the girl who sings? (गाना, लड़की, वाला) | गाने वाली लड़की कौन है? / वह गाने वाली लड़की कौन है? / वो गाने वाली लड़की कौन है? / गाना गाने वाली लड़की कौन है? | -
+d: It is about to rain. (बारिश) | बारिश होने वाली है / बारिश होने ही वाली है / बारिश आने वाली है | -
+f: cases : घरवाला, छतरी, पहिया, यात्री
+ok: वाले, हावजी, लोकल, उन्हीं, डब्बा, डब्बे, डब्बों, डब्बेवाले, डब्बेवालों, डब्बेवाला, दूधवाला, दिल्लीवाला, रिक्शेवाला, चायवाला, चायवाले, गाँववालों, ऊपरवाला, सब्ज़ीवाले, घरवाले, घरवाली, वालियाँ, महादेव, बच्चे, चार्ल्स, लंचबॉक्स
+read: मुंबई के डब्बेवाले
+> मुंबई में सुबह दस बजे के आसपास सफ़ेद टोपी वाले आदमी घर-घर जाते हैं और खाने के डब्बे लेते हैं। || In Mumbai, around ten in the morning, men in white caps go from house to house and collect boxes of food.
+> इन्हें डब्बेवाले कहते हैं। दोपहर तक ये डब्बे दूर के दफ़्तरों में काम करने वाले लोगों तक पहुँच जाते हैं। || They are called dabbawalas. By midday these boxes reach people who work in distant offices.
+> यह काम सन् 1890 के आसपास शुरू हुआ। मुंबई में दूसरे इलाक़ों से आने वाले लोग बढ़ रहे थे, और सबको अपने घर का खाना चाहिए था। || This work began around 1890. The number of people coming to Mumbai from other regions was growing, and all of them wanted food from their own home.
+> महादेव हावजी बच्चे नाम के एक आदमी ने क़रीब सौ लोगों के साथ यह सेवा शुरू की। || A man named Mahadeo Havaji Bachche started this service with about a hundred people.
+> सौ साल से ज़्यादा समय बाद डब्बेवाले क़रीब पाँच हज़ार थे, और वे रोज़ लगभग दो लाख डब्बे पहुँचाते थे। || More than a hundred years later there were about five thousand dabbawalas, and they delivered around two hundred thousand boxes a day.
+> डब्बा लेने वाला आदमी उसे दफ़्तर तक ख़ुद नहीं ले जाता। वह उसे स्टेशन पर दूसरे को देता है। || The man who picks up the box does not take it to the office himself. He gives it to another man at the station.
+> वहाँ डब्बे अलग-अलग किए जाते हैं: उत्तर जाने वाले यहाँ, दक्षिण जाने वाले वहाँ। || There the boxes are sorted: those going north here, those going south there.
+> फिर वे लोकल ट्रेन में चढ़ते हैं, उन्हीं यात्रियों के साथ जो काम पर जा रहे हैं। || Then they get on the local train, together with the very passengers who are going to work.
+> हर डब्बा अपने मालिक तक पहुँचने से पहले कई हाथों से गुज़रता है। || Every box passes through many hands before it reaches its owner.
+> कंप्यूटर इस काम में नहीं है। डब्बे के ढक्कन पर रंग, अक्षर और नंबर लिखे होते हैं। || There is no computer in this work. On the lid of the box colors, letters and numbers are written.
+> वे बताते हैं कि कौन-सा स्टेशन, कौन-सी इमारत और कौन-सी मंज़िल। पता कहीं नहीं लिखा होता। || They tell which station, which building and which floor. The address isn't written anywhere.
+> दोपहर के बाद यही काम उल्टा होता है: ख़ाली डब्बे शाम तक अपने घर लौट जाते हैं। || After midday the same work is done in reverse: by evening the empty boxes return to their homes.
+> सन् 2003 में ब्रिटेन के राजकुमार चार्ल्स मुंबई में डब्बेवालों से मिले। मिलने का समय डब्बेवालों के काम को देखकर तय किया गया। || In 2003 Prince Charles of Britain met the dabbawalas in Mumbai. The time of the meeting was set to fit the dabbawalas' work.
+> दस साल बाद एक फ़िल्म आई, "द लंचबॉक्स"। उसमें एक डब्बा ग़लत आदमी तक पहुँच जाता है, और उसमें रखी चिट्ठियों से एक कहानी शुरू होती है। || Ten years later came a film, "The Lunchbox". In it a box reaches the wrong man, and from the letters placed in it a story begins.
+> कहानी सुंदर है, लेकिन असली डब्बेवालों से ऐसी ग़लती बहुत कम होती है। भूखा आदमी इंतज़ार करने वाला नहीं है! || The story is beautiful, but the real dabbawalas very rarely make such a mistake. A hungry man is not going to wait!
+q: डब्बेवाले क्या पहुँचाते हैं? | घर का खाना | अख़बार / चिट्ठियाँ / दवा
+q: यह सेवा क्यों शुरू हुई? | लोगों को अपने घर का खाना चाहिए था | मुंबई में होटल नहीं थे / ट्रेनें नई थीं / सरकार ने कहा था
+q: डब्बेवाले को कैसे पता चलता है कि डब्बा कहाँ जाएगा? | ढक्कन पर रंग और नंबर होते हैं | डब्बे में पता लिखा होता है / वह कंप्यूटर देखता है / वह फ़ोन करता है
+q: दोपहर के बाद क्या होता है? | ख़ाली डब्बे घर लौटते हैं | डब्बे धोए जाते हैं / डब्बेवाले सो जाते हैं / नए डब्बे बिकते हैं
+q: फ़िल्म में क्या होता है? | एक डब्बा ग़लत आदमी को मिलता है | एक डब्बेवाला राजकुमार बनता है / एक डब्बा खो जाता है / एक ट्रेन छूट जाती है
+talk: You are in a crowded shop with a friend. Point out which shirt, which bag and which umbrella you mean, ask about the people you see (the one who is laughing, the one at the back), and say what is just about to happen.

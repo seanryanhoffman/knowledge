@@ -1,0 +1,73 @@
+name: Classical Chinese in small doses
+goal: Read a saying of Confucius and a short fable in the original, and recognize the old grammar that lives on in modern Chinese
+words: 守株待兔, 自相矛盾, 学问, 弟子, 智慧, 诚实, 讲究, 境界, 是非, 愚蠢, 无知, 师父, 后人, 学说, 永恒, 天下, 必定, 难免, 处处, 收获, 固定, 尖锐
+ok: 论语[Lúnyǔ], 韩非子[Hán Fēizǐ], 孔子[Kǒngzǐ], 说文解字[Shuōwén Jiězì], 许慎[Xǔ Shèn], 宋国[Sòngguó], 楚国[Chǔguó]
+- Why bother? | For more than two thousand years nearly everything serious was written in this language, and it has never quite left. It is in chengyu, on shop signs, in speeches and in the written style of unit 43. You read it with today's pronunciation. You need not learn to write it. But after thirty small words you can take a line of Confucius apart, and few things please a Chinese host more.
+- One character, one word | Classical Chinese is extremely short. Where we now say *老师*, *朋友*, *学习*, it says *师*, *友*, *学*. Subjects are left out when they are clear, and so are "is", "if" and "when". So read slowly, and give each character its own meaning before you look at the whole.
+t: classical | modern | meaning
+t: 知 | 知道 | to know
+t: 师 | 老师 | teacher
+t: 曰[yuē] | 说 | to say
+t: 吾[wú] | 我 | I, my
+t: 人 | 别人 | other people
+t: 必 | 一定 | certainly
+t: 勿[wù] | 别 | don't
+t: 亦 | 也 | also
+- *之* and *者* | *之* has two jobs. After a verb it is "him, her, it, them": *学 之* (to learn it). Between two nouns it is *的*: *吾[wú] 之 盾* (my shield). *者* turns what stands before it into "the one who" or "that which": *知 者* (one who knows), *善 者* (what is good). You know it from *读者* and *记者*.
+- *也*, *乎*, *矣*, *焉* | These stand at the end and do the work of our punctuation, which old books didn't have. *也* here is not "also" but closes a statement, often one that says what something is: *是 知[zhì] 也* (that is wisdom). *乎* asks. *矣* says that it has come to this, like *了*. *焉* means "in it, from them". Note also that *是* meant "this" and only later became "to be".
+- The famous frame *不 亦 … 乎* | It asks a question that expects a yes: *不 亦 乐[lè] 乎？* (Isn't that also a joy?). People still say *忙 得 不亦乐乎* for being gloriously busy.
+- Old words, false friends | Some characters look familiar and meant something else.
+t: character | then | now
+t: 走 | to run | to walk
+t: 去 | to leave | to go to
+t: 汤 | hot water | soup
+t: 兵 | weapon | soldier
+t: 说[yuè] | glad (now written 悦) | 说 shuō, to say
+t: 女[rǔ] | you (also written 汝) | 女 nǚ, woman
+- The texts below | The *论语* (Analects) are short talks that students of Confucius (551 to 479 BC) wrote down. Then come two fables by Han Fei, who died in 233 BC and liked to win arguments with a story. Each fable became a chengyu: *守株待兔* (to guard the stump and wait for a hare) is said of people who wait for luck, *自相矛盾* (spear against shield) of those who contradict themselves. *矛盾* is today the everyday word for "contradiction" and for a quarrel.
+- Characters: how the first dictionary sorted them | Around AD 100 the scholar Xu Shen finished the first great dictionary of characters, *说文解字*, with over nine thousand entries, and sorted them into six kinds. Five are clear; over the sixth scholars still disagree. You have met all these kinds in this course.
+t: kind | how it works | examples
+t: picture | it shows the thing | 日， 月， 木
+t: sign | it points to an idea | 上， 下， 本
+t: joined ideas | two parts make a third meaning | 休， 明
+t: meaning + sound | by far the most common | 妈， 清
+t: borrowed | an old picture used for its sound | 来， 而
+d: 子 曰[yuē] 的 “曰[yuē]” 就 是 今天 的 “___”。 (modern word, one character) | 说 | -
+d: 己 所 不 欲， 勿 施 ___ 人。 (to; old preposition) | 于 | -
+d: 三 人 行， ___ 有 我 师 焉。 (certainly; one character) | 必 | -
+d: 温 故 ___ 知 新。 (and thereby; the hinge) | 而 | -
+d: 有 朋 自 远方 来， 不 亦 乐[lè] ___？ (the character that asks) | 乎 | -
+d: “吾[wú] 之 盾” 的 “之” 是 现代 汉语 的 “___”。 (one character) | 的 | between two nouns
+d: “知 者” 的 意思 是 “知道 的 ___”。 (one character) | 人 | 者: the one who
+d: “走” 在 古代 的 意思 是 “___”。 (one character, modern Chinese) | 跑 | -
+d: 你 先 说 好， 又 说 不 好， 这 不 是 ___ 吗？ (contradicting yourself; four characters) | 自相矛盾 | -
+d: 不 努力， 只 等 好运 来， 就 是 ___。 (guarding the stump; four characters) | 守株待兔 | -
+d: 逝 ___ 如 斯 夫[fú]！ (that which passes) | 者 | -
+d: Don't do to others what you don't want done to yourself. (the saying of Confucius; 8 characters) | 己 所 不 欲， 勿 施 于 人 / 己 所 不 欲 勿 施 于 人 | -
+d: Put it in modern Chinese: 吾[wú] 不 知 之。 (I don't know it; 这 件 事) | 我 不 知道 这 件 事 | 吾[wú] is 我, 知 is 知道
+d: Put it in modern Chinese: 必 有 我 师。 (a teacher of mine; use 一定) | 一定 有 我 的 老师 | -
+d: Is it a joy to have friends come from far away? (modern: 朋友, 从 远方 来, 高兴; ask with 不是 … 吗) | 朋友 从 远方 来， 不是 很 高兴 吗？ / 有 朋友 从 远方 来， 不是 很 高兴 吗？ / 朋友 从 远方 来 不是 很 高兴 吗？ / 有 朋友 从 远方 来 不是 很 高兴 吗？ / 朋友 从 远方 来， 不是 很 让 人 高兴 吗？ / 有 朋友 从 远方 来， 不是 很 让 人 高兴 吗？ | -
+d: He is always contradicting himself. (他 总是, chengyu) | 他 总是 自相矛盾 / 他 说话 总是 自相矛盾 / 他 总是 自相矛盾 的 | -
+f: pinyin : 守株待兔, 自相矛盾, 智慧, 永恒, 愚蠢, 境界
+read: 孔子 与 韩非子
+src: Analects 1.1, 2.11, 2.15, 2.17, 7.22, 9.17 and 12.2; Han Feizi, chapters 49 and 36 (Chinese Wikisource, in simplified characters, with 盾 for the older 楯)
+> 子 曰[yuē]： “学 而 时 习 之， 不 亦 说[yuè] 乎？ 有 朋 自 远方 来， 不 亦 乐[lè] 乎？ 人 不 知 而 不 愠， 不 亦 君子 乎？” || The Master said: "To learn something and practice it at the right times, isn't that a pleasure? To have friends come from far away, isn't that a joy? To be unknown to others and not to mind, isn't that the mark of a noble person?"
+> 子 曰[yuē]： “温 故 而 知 新， 可以 为[wéi] 师 矣。” || The Master said: "One who keeps the old warm and comes to know the new can be a teacher."
+> 子 曰[yuē]： “学 而 不 思 则 罔， 思 而 不 学 则 殆。” || The Master said: "To learn without thinking leads nowhere; to think without learning is dangerous."
+> 子 曰[yuē]： “由， 诲 女[rǔ] 知 之 乎！ 知 之 为[wéi] 知 之， 不 知 为[wéi] 不 知， 是 知[zhì] 也。” || The Master said: "Zhong You, shall I teach you what knowing is? To count what you know as known, and what you don't know as not known: that is wisdom."
+> 子 曰[yuē]： “三 人 行， 必 有 我 师 焉。 择 其 善 者 而 从 之， 其 不 善 者 而 改 之。” || The Master said: "When three people walk together, there is sure to be a teacher of mine among them. I pick out what is good in them and follow it, and what is not good I correct in myself."
+> 子 在 川 上 曰[yuē]： “逝 者 如 斯 夫[fú]！ 不 舍[shě] 昼 夜。” || The Master stood by a river and said: "What passes is like this! Day and night it never stops."
+> “己 所 不 欲， 勿 施 于 人。” || "What you do not want for yourself, do not do to others."
+> 宋 人 有 耕 田 者， 田 中 有 株， 兔 走 触 株， 折[zhé] 颈[jǐng] 而 死。 || There was a man of Song who plowed his field. In the field stood a tree stump; a hare came running, hit the stump, broke its neck and died.
+> 因 释 其 耒[lěi] 而 守 株， 冀 复 得[dé] 兔。 || So he put down his plow and kept watch by the stump, hoping to get another hare.
+> 兔 不 可 复 得[dé]， 而 身 为[wéi] 宋 国 笑。 || But no other hare was to be had, and he himself became the laughingstock of Song.
+> 楚 人 有 鬻[yù] 盾 与 矛 者， 誉 之 曰[yuē]： “吾[wú] 盾 之 坚， 物 莫 能 陷 也。” || There was a man of Chu who sold shields and spears. He praised them: "My shields are so hard that nothing can pierce them."
+> 又 誉 其 矛 曰[yuē]： “吾[wú] 矛 之 利， 于 物 无 不 陷 也。” || Then he praised his spears: "My spears are so sharp that there is nothing they do not pierce."
+> 或 曰[yuē]： “以 子 之 矛 陷 子 之 盾， 何如？” || Someone said: "And if you take your spear to your shield, what then?"
+> 其 人 弗[fú] 能 应[yìng] 也。 || The man could not answer.
+q: 孔子 认为， 什么 是 真正 的 “知[zhì]”？ | 知道 就 说 知道， 不 知道 就 说 不 知道 | 什么 都 知道 / 读 过 很 多 书 / 从 不 回答 别人 的 问题
+q: “三 人 行” 那 句 话 告诉 我们 什么？ | 从 别人 身上 都 能 学到 东西 | 出门 要 三 个 人 一起 走 / 老师 应该 走 在 前面 / 人 多 的 地方 不 安全
+q: 种田 的 人 为什么 放下 工具？ | 他 想 再 得到[dédào] 一 只[zhī] 兔子 | 他 的 工具 坏 了 / 他 受伤 了 / 他 要 去 卖 兔子
+q: 卖 盾 和 矛 的 人 最后 为什么 说 不 出 话 来？ | 他 自己 的 话 前后 矛盾 | 他 不 认识 那 个 人 / 他 的 东西 都 卖 完 了 / 他 的 矛 坏 了
+q: 孔子 在 河边 想到 了 什么？ | 时间 像 河水 一样 不停 地 过去 | 河水 不 干净 / 他 想 坐船 回家 / 晚上 不 应该 去 河边
+talk: You are at dinner with friends of friends, and somebody quotes Confucius. Quote one of the sayings from this unit yourself, explain it in modern Chinese, and tell the story of the spear and the shield when two people at the table disagree.

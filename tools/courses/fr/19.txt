@@ -1,0 +1,65 @@
+name: The imparfait: how things were
+goal: Describe your childhood and set the scene for a story
+words: habitude, époque, jeunesse, jouet, rêver, bruit, silence, forêt, trou, cheval, vache, joie, orage, ferme, instituteur, secret, tout à coup, pendant que, longtemps, sommet, histoire, adulte, crier, chasser, lapin
+- A second past | The *passé composé* tells what happened. The *imparfait* tells what things were like: habits, descriptions, whatever was going on around the event. *Ma grand-mère habitait à Nice* reports no event, it paints a picture. English has several ways to say this, "she lived", "she used to live", "she was living". French has one.
+- One pattern for all verbs | Take the *nous* form of the present, drop *-ons*, and add the endings: *nous prenons*, *je prenais*; *nous finissons*, *je finissais*; *nous buvons*, *je buvais*. Only *être* does not follow this, with the stem *ét-*. *Pleuvoir* and *falloir*, which have no *nous*, give *il pleuvait* and *il fallait*. In sound, *-ais*, *-ait* and *-aient* are all the same (eh).
+t: person | parler | faire | être
+t: je | parlais | faisais | étais
+t: tu | parlais | faisais | étais
+t: il, elle, on | parlait | faisait | était
+t: nous | parlions | faisions | étions
+t: vous | parliez | faisiez | étiez
+t: ils, elles | parlaient | faisaient | étaient
+- Two spellings | To keep the soft sound, *manger* keeps an *e* before *a* and *commencer* takes a cedilla: *je mangeais*, *il commençait*, but *nous mangions*, *nous commencions*. And *nous étudiions* really has two *i*: one from the stem, one from the ending.
+- Habits: used to, and the other "would" | For what you did again and again, use the *imparfait*: *Quand j'étais petit, je jouais dans la rue* (When I was little, I used to play in the street). English also says "we would go to the beach every summer". French says *On allait à la plage tous les étés*. *Souvent*, *toujours*, *avant* and *le dimanche* often come with it.
+- Scenery and feelings | Age, weather, time, looks and what was in your head take the *imparfait*: *J'avais dix ans* (I was ten), *Il faisait froid* (It was cold), *Il était tard* (It was late), *Je voulais dormir* (I wanted to sleep). "There was" is *il y avait*, and *c'était* is the easy way to give your opinion: *C'était génial !* (It was great!).
+- The two together | In a story the *imparfait* is the scene and the *passé composé* is what happens on it. *Je dormais quand le téléphone a sonné* (I was sleeping when the phone rang): the sleep was going on, the phone cut into it. Ask yourself: does it answer "what was going on?" or "what happened next?"
+t: the scene: imparfait | the event: passé composé
+t: Il pleuvait, | alors j'ai pris un taxi.
+t: Nous étions à table | quand Paul est arrivé.
+t: Elle ne voulait pas venir, | mais elle a changé d'avis.
+- A counted time is an event | If you say how many times or for how long until it was over, French sees one finished event, however long it was: *J'ai habité dix ans à Lyon* (I lived in Lyon for ten years), *J'ai vu ce film trois fois* (I've seen this film three times). Compare *J'habitais à Lyon* (I was living in Lyon), which leaves the end open.
+- Verbs that change their English | With some verbs the two tenses need different English words.
+t: imparfait | passé composé
+t: je savais, I knew | j'ai su, I found out
+t: je pouvais, I was able to | j'ai pu, I managed to
+t: je devais, I was supposed to | j'ai dû, I had to
+t: j'avais peur, I was afraid | j'ai eu peur, I got scared
+d: Quand j'___ petit, j'avais un chien. (être) | étais | -
+d: Le dimanche, mon père ___ toujours des crêpes. (faire: used to make) | faisait | a habit
+d: Avant, nous ___ à la campagne. (habiter: used to live) | habitions | -
+d: À cette époque, les enfants ___ dans la rue. (jouer: used to play) | jouaient | -
+d: Avant, on ___ beaucoup de viande. (manger: used to eat) | mangeait | the e keeps the g soft
+d: Je prenais une douche quand le téléphone ___. (sonner) | a sonné | the event cuts in
+d: Nous ___ au lit quand l'orage a commencé. (être) | étions | the scene
+d: Hier, j'___ trois cafés. (boire) | ai bu | counted, so an event
+d: Il ___ froid, alors j'ai fermé la fenêtre. (faire) | faisait | -
+d: Tu ___ quand j'ai téléphoné ? (dormir) | dormais | -
+d: I was tired. (a woman speaking) | J'étais fatiguée | a state
+d: I was ten. | J'avais dix ans | age takes avoir
+d: There was a lot of noise. | Il y avait beaucoup de bruit | -
+d: It was magnificent. (ce) | C'était magnifique | -
+d: She was reading when I arrived. (a man speaking) | Elle lisait quand je suis arrivé / Quand je suis arrivé, elle lisait | -
+d: We used to go to the beach every summer. (on) | On allait à la plage tous les étés / Tous les étés, on allait à la plage / On allait à la plage chaque été / Chaque été, on allait à la plage | -
+d: I didn't know. (savoir) | Je ne savais pas | what was in your head
+d: It was raining, so I took the bus. (alors) | Il pleuvait, alors j'ai pris le bus | scene, then event
+f: imperfect : être, avoir, faire, aller, prendre, finir, manger, commencer
+ok: Montignac, Lascaux
+read: Le trou dans la forêt
+> C'était en septembre 1940, pendant la guerre. || It was September 1940, during the war.
+> Marcel avait dix-huit ans. Il habitait à Montignac, une petite ville du sud-ouest, et il se promenait souvent dans la forêt avec son chien, Robot. || Marcel was eighteen. He lived in Montignac, a small town in the southwest, and he often went for walks in the forest with his dog, Robot.
+> Un jour, selon l'histoire, le chien courait devant lui quand, tout à coup, il a disparu. Il y avait un trou sous un arbre. || One day, the story goes, the dog was running ahead of him when, all of a sudden, it disappeared. There was a hole under a tree.
+> Quatre jours plus tard, Marcel est revenu avec trois copains et une lampe. || Four days later Marcel came back with three friends and a lamp.
+> Il est descendu le premier. Il faisait noir et les garçons avaient un peu peur. || He went down first. It was dark and the boys were a little scared.
+> Puis Marcel a levé sa lampe. Sur les murs, il y avait des chevaux et des vaches énormes, rouges, noirs et jaunes. || Then Marcel raised his lamp. On the walls there were huge horses and cows, red, black and yellow.
+> Les animaux couraient partout, même au-dessus de leurs têtes. Les garçons criaient de joie. || The animals were running everywhere, even above their heads. The boys were shouting for joy.
+> Ils voulaient garder le secret, mais c'était trop beau. Quelques jours après, ils ont tout raconté à leur ancien instituteur. || They wanted to keep the secret, but it was too beautiful. A few days later they told their old schoolteacher everything.
+> La grotte s'appelait Lascaux, et ses dessins avaient presque vingt mille ans. || The cave was called Lascaux, and its drawings were almost twenty thousand years old.
+> Jacques, un des quatre, avait seulement quatorze ans. Il a dormi sous une tente, devant l'entrée, pour garder leur trésor. || Jacques, one of the four, was only fourteen. He slept in a tent, outside the entrance, to guard their treasure.
+> Plus tard, Marcel et lui sont devenus les guides de la grotte. || Later, he and Marcel became the guides of the cave.
+q: What was Marcel doing when his dog disappeared? | Walking in the forest | Going to school / Sleeping in a tent / Looking for a cave
+q: What did the boys see on the walls? | Horses and cows | Names of soldiers / Boats and fish / Nothing at all
+q: What did they do with their secret? | They told their old teacher | They kept it all their lives / They sold it / They told the police
+q: How old were the drawings? | Almost twenty thousand years | Two hundred years / Two thousand years / Nobody knew
+q: Why did Jacques sleep in a tent? | To guard the cave | He was afraid to go home / He was a soldier / He had lost his dog
+talk: Show a friend an old photo from your childhood. Describe how old you were, where you lived and what you used to do, then tell about one day when something unexpected happened.

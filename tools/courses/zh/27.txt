@@ -1,0 +1,54 @@
+name: How long, how many times
+goal: Say how long something lasted or has been going on, and how often you have done it
+words: 次数, 半年, 多年, 一生, 连续, 至今, 练, 弹, 教练, 午睡, 持续, 期间, 诗, 诗人, 画家, 书法, 写作, 多次, 白天, 指, 抄, 顿, 一次, 母亲, 每年
+ok: 王羲之[Wáng Xīzhī], 王献之[Wáng Xiànzhī], 献之[Xiànzhī]
+- When comes before, how long comes after | A point in time stands before the verb: *我 十 点 睡觉* (I go to bed at ten). A length of time stands after it: *我 睡 了 八 个 小时* (I slept for eight hours). English puts both at the end, so this has to be learned. *小时*, *星期* and *月* take *个*; *分钟*, *天* and *年* don't: *两 个 月* but *两 天*, *两 年*.
+- One *了* or two | With one *了* after the verb the thing is over. With a second *了* at the end it reaches up to now and usually goes on. English makes the same difference with "lived" and "have lived".
+t: Chinese | English
+t: 我 在 北京 住 了 三 年。 | I lived in Beijing for three years (and then I left).
+t: 我 在 北京 住 了 三 年 了。 | I have lived in Beijing for three years (and I still do).
+- With an object | The verb wants the time right behind it. So either the time slips in front of the object, *我 学 了 三 年 中文*, or you say the verb twice, *我 学 中文 学 了 三 年*. Both mean "I studied Chinese for three years". Words for people are different, they come first: *我 等 了 他 一 个 小时* (I waited for him for an hour).
+- Things that happen in a moment | You can't go on marrying or arriving. Here you count the time since then, and it goes to the very end, after the object: *我们 结婚 五 年 了* (We have been married for five years), *我 来 中国 半年 了* (It's half a year since I came to China).
+- *次*, *遍*, *顿* | *次* counts how often something happens: *我 去 过 两 次* (I've been there twice). *遍* is from beginning to end: *这 本 书 我 看 了 两 遍* (I read this book twice, all of it), and *请 再 说 一 遍* (Please say that once more). *顿* counts meals and scoldings: *一 天 吃 三 顿 饭*. A place can stand before or after the count: *去 过 两 次 北京*, *去 过 北京 两 次*. A person stands before it: *我 见 过 他 一 次*.
+- Not for a long time | If you haven't done something for a while, the time moves in front of the verb: *我 两 年 没 见 他 了* (I haven't seen him for two years). The same place is used for "per": *一 天 吃 三 次* (three times a day), *一 个 星期 游泳 两 次* (to swim twice a week).
+- Asking | *你 学 了 多 长 时间 了？* or *你 学 了 多久 了？* (How long have you been learning?). *你 去 过 几 次？* (How many times have you been there?). The question word stands where the answer will stand.
+- Characters: one stroke more | *大* (big) is a person with arms spread wide. Add one stroke and you get another word: a line on top makes *天* (sky, day), a dot below makes *太* (too, very), a dot at the upper right makes *犬* (dog), and a line that sticks out at the top makes *夫[fū]* (man), as in *丈夫* (husband). A single dot decides this unit's reading.
+d: 我 昨天 睡 了 八 ___ 小时。 (measure word) | 个 | -
+d: 我 在 上海 住 了 五 年 ___， 我 很 喜欢 这儿。 (and I still live here) | 了 | the second 了: up to now
+d: 这 本 书 我 看 了 两 ___。 (times, from beginning to end) | 遍 | -
+d: 这 个 药 一 天 吃 三 ___。 (times) | 次 / 回 | -
+d: 对不起， 我 没 听懂， 请 再 说 一 ___。 (once more, all of it) | 遍 / 次 | -
+d: 我 学 中文 ___ 了 两 年。 (say the verb again) | 学 | -
+d: 你 学 中文 学 了 多 ___ 时间 了？ (how long) | 长 / 少 | -
+d: 他 已经 三 个 月 ___ 抽烟 了。 (hasn't) | 没 / 没有 | the time stands before 没
+d: 我 等 了 ___ 一 个 小时。 (him) | 他 | a person comes before the time
+d: We waited for two hours. (it's over) | 我们 等 了 两 个 小时 / 我们 等 了 两 小时 / 我们 等 了 两 个 钟头 | 两, not 二
+d: I've been studying Chinese for a year. (学, 中文; I still am) | 我 学 中文 学 了 一 年 了 / 我 学 了 一 年 中文 了 / 我 学 中文 一 年 了 / 我 学 了 一 年 的 中文 了 / 我 学 中文 已经 一 年 了 / 我 已经 学 了 一 年 中文 了 / 我 学 中文 已经 学 了 一 年 了 / 中文 我 学 了 一 年 了 / 我 中文 学 了 一 年 了 / 我 学 中文 有 一 年 了 | two 了: up to now
+d: I waited for him for ten minutes. | 我 等 了 他 十 分钟 / 我 等 他 等 了 十 分钟 | -
+d: They have been married for ten years. (结婚) | 他们 结婚 十 年 了 / 他们 已经 结婚 十 年 了 / 他们 结婚 已经 十 年 了 / 她们 结婚 十 年 了 / 他们 结 了 十 年 婚 了 / 他们 结婚 有 十 年 了 | counted from the wedding
+d: He has been to China once. (去 过) | 他 去 过 一 次 中国 / 他 去 过 中国 一 次 / 中国 他 去 过 一 次 / 他 去 过 一 趟 中国 / 他 去 过 一 回 中国 | -
+d: I've seen this movie three times. (这 个 电影, 看 过) | 这 个 电影 我 看 过 三 遍 / 这 个 电影 我 看 过 三 次 / 我 看 过 三 遍 这 个 电影 / 我 看 过 三 次 这 个 电影 / 我 看 过 这 个 电影 三 遍 / 我 看 过 这 个 电影 三 次 / 这 个 电影 我 看 过 三 遍 了 / 这 个 电影 我 看 过 三 次 了 / 这 个 电影 我 已经 看 过 三 遍 了 | -
+d: I haven't seen her for two years. (见) | 我 两 年 没 见 她 了 / 我 已经 两 年 没 见 她 了 / 我 两 年 没有 见 她 了 / 我 两 年 没 见 过 她 了 / 我 有 两 年 没 见 她 了 / 我 两 年 没 见到 她 了 | the time before 没
+d: How long did you sleep? (多 长 时间, one person) | 你 睡 了 多 长 时间？ / 您 睡 了 多 长 时间？ | -
+f: pinyin : 遍, 练, 连续, 持续, 抽烟, 教练, 至今
+f: measure words : 诗, 画家
+read: 一 点
+> 王羲之 是 中国 最 有名 的 书法家， 他 的 儿子 王献之 也 是。 || Wang Xizhi is China's most famous calligrapher, and his son Wang Xianzhi is famous too.
+> 有 一 个 老 故事 说， 献之 七 岁 开始 跟 父亲 学 书法。 || An old story says that Xianzhi began to learn calligraphy from his father at the age of seven.
+> 有 一 天， 他 问 母亲： “我 再 写 三 年， 够 了 吗？” 母亲 没 说话。 || One day he asked his mother: "If I write for three more years, is that enough?" His mother said nothing.
+> “那么， 五 年 呢？” 母亲 还是 没 说话。 || "Then five years?" His mother still said nothing.
+> 献之 急 了： “到底 要 写 多 长 时间？” || Xianzhi lost patience: "How long do I have to write, then?"
+> 父亲 听见 了， 说： “院子 里 有 十八 缸 水。 你 用 这些 水 写字。 水 用 完 了， 你 的 字 就 好 了。” || His father heard it and said: "There are eighteen vats of water in the yard. Write with that water. When the water is used up, your writing will be good."
+> 从 那 天 起， 献之 每天 写 十 几 个 小时， 一 个 字 写 几百 遍。 || From that day on Xianzhi wrote for more than ten hours a day, every character hundreds of times.
+> 他 写 了 五 年， 用 完 了 三 缸 水。 他 觉得 自己 写 得 很 好 了， 就 把 字 拿 给 父亲 看。 || He wrote for five years and used up three vats of water. He thought he was writing very well by now, so he took his work to show his father.
+> 父亲 看 了 很 久。 看到 一 个 “大” 字， 他 拿 起 笔， 在 下面 加 了 一 点， “大” 就 变成 了 “太”。 || His father looked for a long time. When he saw a character "big", he picked up his brush and added a dot below, and "big" became "too".
+> 献之 又 把 字 拿 给 母亲 看。 母亲 看 了 三 遍， 最后 指 着 那 一 点 说： || Xianzhi took his work to his mother too. She looked at it three times, and at last she pointed at that dot and said:
+> “我 儿子 写 了 五 年， 用 了 三 缸 水。 只有 这 一 点 像 他 父亲 写 的。” || "My son has written for five years and used three vats of water. Only this dot looks as if his father had written it."
+> 献之 的 脸 红 了。 他 回到 院子 里， 接着 写。 他 没有 再 问 还 要 写 几 年。 || Xianzhi's face turned red. He went back to the yard and went on writing. He never asked again how many more years it would take.
+> 人们 说， 十八 缸 水， 他 都 用 完 了。 || People say that he used up all eighteen vats.
+q: 献之 是 从 几 岁 开始 学 书法 的？ | 七 岁 | 三 岁 / 五 岁 / 十八 岁
+q: 父亲 让 他 用 多少 水？ | 十八 缸 | 三 缸 / 五 缸 / 七 缸
+q: 五 年 以后， 他 用 完 了 多少 水？ | 三 缸 | 五 缸 / 十 缸 / 十八 缸
+q: “太” 的 那 一 点 是 谁 写 的？ | 父亲 | 献之 / 母亲 / 老师
+q: 母亲 看 了 几 遍？ | 三 遍 | 一 遍 / 五 遍 / 十八 遍
+talk: You are at a clinic because you sleep badly. The doctor asks how long you slept last night, how long this has been going on, how often you exercise, how many times a day you drink coffee and how long it has been since your last vacation.

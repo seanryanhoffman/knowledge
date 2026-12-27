@@ -1,0 +1,72 @@
+name: Two of everything
+goal: Talk about two people, two hands, two brothers, and about whose father it is
+words: إِصْبَع, ذِرَاع, كَتِف, رُكْبَة, عُنُق, صَدْر, شَفَة, أَسْنَان, خَدّ, تَوْأَم, كِلَا, كِلْتَا, حَفِيد, أَقَارِب, زِيَارَة, مُتَزَوِّج, أَعْزَب, حَقْل, قَمْح, كِيس, شَابّ, شَابَّة, زَوَاج, عُرْس, ذُو, ذَات, فَتَاة, ظُفْر, حَاجِب, جِلْد
+- Two has its own ending | Arabic counts one, two, many. For two you don't say a number but add *-āni* to the noun: *كِتَاب* (a book), *كِتَابَانِ* (two books). A final *ة* opens into *ت*: *سَيَّارَة*, *سَيَّارَتَانِ* (two cars). *اِثْنَانِ كِتَاب* is the English way and wrong.
+- -āni and -ayni | As with *مُدَرِّسُونَ* and *مُدَرِّسِينَ*, there is one form for the subject and one for all other places. After *كِلَا* (both), or *كِلْتَا* with feminine words, use *-ayni* as well: *كِلَا الْوَلَدَيْنِ هُنَا* (Both boys are here).
+t: use | one | two
+t: subject | الْوَلَد هُنَا | الْوَلَدَانِ هُنَا
+t: after a verb | رَأَيْتُ الْوَلَد | رَأَيْتُ الْوَلَدَيْنِ
+t: after a preposition | مَعَ الْوَلَد | مَعَ الْوَلَدَيْنِ
+t: feminine, subject | السَّاعَة جَدِيدَة | السَّاعَتَانِ جَدِيدَتَانِ
+t: feminine, elsewhere | بَعْدَ سَاعَة | بَعْدَ سَاعَتَيْنِ
+- Everything joins in | Adjectives and "this" take the ending too, and here things and people are alike: *بَيْتَانِ كَبِيرَانِ* (two big houses), *فِي غُرْفَتَيْنِ صَغِيرَتَيْنِ* (in two small rooms). "These two" is *هٰذَانِ*, feminine *هَاتَانِ*, and elsewhere *هٰذَيْنِ* and *هَاتَيْنِ*. The rule that things are "she" begins only at three.
+- Verbs for two | "They two" is *هُمَا*, "you two" is *أَنْتُمَا*. A verb after its subject gets *-ā* in the past and *-āni* in the present. A verb before its subject stays singular, as always: *وَصَلَ الْوَلَدَانِ* (The two boys arrived), but *الْوَلَدَانِ وَصَلَا*. After *لَمْ* the *-ni* falls off: *لَمْ يَكْتُبَا*.
+t: who | past | present
+t: هُمَا, two men or a man and a woman | كَتَبَا | يَكْتُبَانِ
+t: هُمَا, two women | كَتَبَتَا | تَكْتُبَانِ
+t: أَنْتُمَا | كَتَبْتُمَا | تَكْتُبَانِ
+- The -ni falls off before an owner | When another noun or an ending such as "my" follows, *-ni* disappears: *يَدَانِ* (two hands), *يَدَا الطِّفْل* (the child's hands), *يَدَاهُ* (his hands). "My" is *-ya* here. *وَالِد* in the dual means "parents".
+t: whose | subject | elsewhere
+t: my parents | وَالِدَايَ | وَالِدَيَّ
+t: your parents (to a man) | وَالِدَاكَ | وَالِدَيْكَ
+t: her parents | وَالِدَاهَا | وَالِدَيْهَا
+t: his eyes | عَيْنَاهُ | عَيْنَيْهِ
+- The body in pairs | Parts of the body that come in twos are feminine, though nothing in the word shows it: *يَد*, *عَيْن*, *أُذُن*, *رِجْل*, *قَدَم*, *كَتِف*, *سَاق*. So *عَيْنَاهَا جَمِيلَتَانِ* (Her eyes are beautiful). Parts that exist once are mostly masculine: *رَأْس*, *أَنْف*, *فَم*, *وَجْه*.
+- Father and brother grow a vowel | *أَب* and *أَخ* belong to a group of five old nouns that show their case with a long vowel as soon as an owner follows: *أَبُو* as subject, *أَبَا* after a verb, *أَبِي* after a preposition. Only "my" leaves them short: *أَبِي*, *أَخِي* in every place. The others are rare in speech; the one you will read is *ذُو* (having): *رَجُل ذُو مَال* (a man of means).
+t: place | your father | Ahmad's brother
+t: subject | أَبُوكَ هُنَا | أَخُو أَحْمَد هُنَا
+t: after a verb | رَأَيْتُ أَبَاكَ | رَأَيْتُ أَخَا أَحْمَد
+t: after a preposition | مَعَ أَبِيكَ | مَعَ أَخِي أَحْمَد
+- In Cairo: two teas | Only nouns have a form for two, always *-ēn*. Adjectives and verbs just use the plural. "Father of" is always *أَبُو*. In a café you order with the number in front.
+t: Egyptian | sound | meaning
+t: يُومِين | yomēn | two days
+t: بِنْتِين حِلْوِين | bintēn ḥilwīn | two pretty girls
+t: شُفْت أَبُو أَحْمَد | shuft abu aḥmad | I saw Ahmad's father
+t: اِتْنِين شَاي | itnēn shāy | two teas, please
+d: عِنْدِي ___. (two brothers) | أَخَوَانِ | أَخ becomes أَخَوَانِ
+d: فِي الشَّقَّة ___. (two rooms) | غُرْفَتَانِ | subject; ة opens into ت
+d: رَأَيْتُ ___ فِي الشَّارِع. (two girls) | بِنْتَيْنِ / فَتَاتَيْنِ | after a verb: -ayni
+d: رَجَعْتُ إِلَى الْبَيْت بَعْدَ ___. (two hours) | سَاعَتَيْنِ | after a preposition: -ayni
+d: هٰذَانِ الْكِتَابَانِ ___. (جَدِيد) | جَدِيدَانِ | the adjective joins in
+d: الْوَلَدَانِ ___ فِي الْحَدِيقَة الْآنَ. (لَعِبَ) | يَلْعَبَانِ | after the subject: dual
+d: ___ الْوَلَدَانِ قَبْلَ سَاعَة. (وَصَلَ) | وَصَلَ | before the subject: singular
+d: الْأُخْتَانِ ___ إِلَى السُّوق أَمْسِ. (ذَهَبَ) | ذَهَبَتَا | two women, past
+d: غَسَلَ الطِّفْل ___. (his hands) | يَدَيْهِ | -ayni loses its -ni before an ending
+d: كِلَا ___ مِنْ لُبْنَان. (الرَّجُل) | الرَّجُلَيْنِ | -ayni after كِلَا
+d: ___ طَبِيب. (your father, to a man) | أَبُوكَ | subject: أَبُو
+d: تَكَلَّمْتُ مَعَ ___. (his brother) | أَخِيهِ | after a preposition: أَخِي
+d: هَلْ تَعْرِفُ ___؟ (her father) | أَبَاهَا | after a verb: أَبَا
+d: I have two daughters. (بِنْت) | عِنْدِي بِنْتَانِ / لِي بِنْتَانِ / لَدَيَّ بِنْتَانِ / أَنَا عِنْدِي بِنْتَانِ | -
+d: My parents live in Cairo. (سَكَنَ) | وَالِدَايَ يَسْكُنَانِ فِي الْقَاهِرَة / يَسْكُنُ وَالِدَايَ فِي الْقَاهِرَة / أَبِي وَأُمِّي يَسْكُنَانِ فِي الْقَاهِرَة | -
+d: Her eyes are beautiful. | عَيْنَاهَا جَمِيلَتَانِ | feminine, dual
+d: I bought two new books. | اِشْتَرَيْتُ كِتَابَيْنِ جَدِيدَيْنِ / أَنَا اِشْتَرَيْتُ كِتَابَيْنِ جَدِيدَيْنِ | -
+d: Ahmad's brother is an engineer. | أَخُو أَحْمَد مُهَنْدِس | -
+ok: كَتِفَيْهِ
+read: الْأَخَوَانِ وَالْقَمْح
+> فِي قَرْيَة صَغِيرَة سَكَنَ أَخَوَانِ: سَالِم وَكَرِيم. سَالِم مُتَزَوِّج وَعِنْدَهُ وَلَدَانِ وَبِنْتَانِ، وَكَرِيم أَعْزَب. || In a small village lived two brothers: Salim and Karim. Salim is married and has two boys and two girls, and Karim is single.
+> عِنْدَ الْأَخَوَيْنِ حَقْل وَاحِد، وَهُمَا يَعْمَلَانِ فِيهِ مَعًا كُلَّ يَوْم. || The two brothers have one field, and they work in it together every day.
+> فِي الصَّيْف جَمَعَ الْأَخَوَانِ الْقَمْح، وَأَخَذَ كُلّ وَاحِد نِصْفَهُ. || In the summer the two brothers gathered the wheat, and each one took his half.
+> فِي اللَّيْل فَكَّرَ كَرِيم: «عِنْدَ أَخِي أَرْبَعَة أَطْفَال، وَأَنَا وَحْدِي. نِصْفِي كَبِير جِدًّا.» || At night Karim thought: "My brother has four children, and I am alone. My half is too big."
+> فَحَمَلَ كِيسَيْنِ عَلَى كَتِفَيْهِ وَوَضَعَهُمَا فِي بَيْت أَخِيهِ. || So he carried two sacks on his shoulders and put them in his brother's house.
+> وَفَكَّرَ سَالِم أَيْضًا: «عِنْدِي أُسْرَة تُسَاعِدُنِي، وَأَخِي لَيْسَ عِنْدَهُ أَحَد.» فَحَمَلَ كِيسَيْنِ إِلَى بَيْت كَرِيم. || And Salim was thinking too: "I have a family that helps me, and my brother has nobody." So he carried two sacks to Karim's house.
+> فِي الصَّبَاح نَظَرَ الْأَخَوَانِ إِلَى الْقَمْح وَلَمْ يَفْهَمَا شَيْئًا. الْأَكْيَاس لَيْسَتْ أَقَلّ! || In the morning the two brothers looked at the wheat and did not understand a thing. There were no fewer sacks!
+> فِي اللَّيْلَة الثَّانِيَة خَرَجَ كَرِيم مِنْ بَيْتِهِ وَعَلَى كَتِفَيْهِ كِيسَانِ. || On the second night Karim went out of his house with two sacks on his shoulders.
+> فِي الطَّرِيق رَأَى رَجُلًا، وَعَلَى كَتِفَيْهِ كِيسَانِ أَيْضًا. || On the road he saw a man, also with two sacks on his shoulders.
+> وَقَفَ الرَّجُلَانِ. نَظَرَ كُلّ أَخ إِلَى أَخِيهِ، وَفَهِمَا كُلّ شَيْء. ثُمَّ ضَحِكَا وَبَكَيَا مَعًا. || The two men stopped. Each brother looked at his brother, and they understood everything. Then they laughed and cried together.
+> وَأَهْل الْقَرْيَة يَقُولُونَ حَتَّى الْيَوْمَ: «أَرْبَع أَيْدٍ وَقَلْب وَاحِد.» || And to this day the people of the village say: "Four hands and one heart."
+q: How many children does Salim have? | Four | Two / Three / None
+q: Why did Karim give away wheat? | His brother has a big family | He doesn't like bread / His house is too small / Salim asked him for it
+q: Why did Salim give away wheat? | His brother has nobody to help him | He is richer than Karim / He is going to travel / His wife asked him to
+q: What surprised the brothers in the morning? | The sacks had not become fewer | The house was open / The field was empty / A thief had come
+q: What happened on the second night? | They met on the road | They sold the wheat / They fought over the sacks / Karim got married
+talk: Talk with a cousin about two brothers or two sisters you both know. Say what the two of them look like, where they live, what they both do every day, and what their father does.

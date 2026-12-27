@@ -1,0 +1,67 @@
+name: Saying no
+goal: Say what is not so, what there isn't and what you don't do
+words: فَارِغ, مَلِيء, ضَرُورِيّ, مُسْتَحِيل, مَمْنُوع, مَسْمُوح, كَافٍ, مَوْجُود, أَحَد, بَلَى, كَلَّا, لٰكِنَّ, طَازَج, نَادِل, بِقَالَة, عَادِيّ, وَاضِح, مُنَاسِب, مُمِلّ, مُفِيد, وَحِيد, مَجَّانِيّ, آمِن, خَطِير, خِدْمَة, مُرِيح, مَكْسُور, مُظْلِم, خَاصّ
+- No with a verb: لَا | Put *لَا* right before a verb in the present: *أَعْرِفُ* (I know), *لَا أَعْرِفُ* (I don't know). The verb keeps its form, and there is no word for "don't" or "doesn't": *هُوَ لَا يَعْمَلُ الْيَوْمَ* means "He doesn't work today" and also "He isn't working today".
+- No without a verb: لَيْسَ | *الْبَاب مَفْتُوح* (The door is open) has no verb, so *لَا* has nothing to stand before. Arabic uses *لَيْسَ* (is not), and it changes with the person: *الْبَاب لَيْسَ مَفْتُوحًا* (The door is not open). It may also stand first: *لَيْسَ الْبَاب مَفْتُوحًا*. Do not say *لَا* here, which is what English speakers tend to do.
+t: person | form | meaning
+t: أَنَا | لَسْتُ | I am not
+t: أَنْتَ | لَسْتَ | you are not (to a man)
+t: أَنْتِ | لَسْتِ | you are not (to a woman)
+t: هُوَ | لَيْسَ | he, it is not
+t: هِيَ | لَيْسَتْ | she, it is not
+t: نَحْنُ | لَسْنَا | we are not
+t: أَنْتُمْ | لَسْتُمْ | you are not (several)
+t: هُمْ | لَيْسُوا | they are not
+- The one ending you can see | Arabic nouns have endings that show their job in the sentence. You meet them in units 21 and 22, but one of them is needed now, because it is written with a real letter: *-an*, an alif with two strokes. You have seen it in *كَمْ كِتَابًا؟*. The description after *لَيْسَ* takes it: *مَشْغُول* (busy), *لَسْتُ مَشْغُولًا* (I am not busy). So does the thing a verb acts on: *أَقْرَأُ كِتَابًا* (I am reading a book).
+- When there is no alif | You write nothing extra when the word has *الـ*, when it ends in *ة*, and with colors like *أَبْيَض*: *لَسْتُ الْمُدِير* (I am not the manager), *لَيْسَتْ مَشْغُولَة* (She is not busy), *لَيْسَ أَبْيَض* (It is not white). A place needs nothing either: *لَسْتُ فِي الْبَيْت* (I am not at home).
+- There isn't any | "There is no" is *لَا يُوجَدُ*, or *لَا تُوجَدُ* before a feminine word: *لَا يُوجَدُ خُبْز* (There is no bread), *لَا تُوجَدُ مُشْكِلَة* (There is no problem). *لَيْسَ هُنَاكَ* means the same. For "I don't have" put *لَيْسَ* before *عِنْدِي*: *لَيْسَ عِنْدِي وَقْت* (I have no time). *وَقْت* takes no alif here: it is not a description but the thing that is missing.
+- Nobody, nothing, never | Arabic says "not anyone", "not a thing": *لَا أَعْرِفُ أَحَدًا* (I don't know anyone), *لَا أَفْهَمُ شَيْئًا* (I understand nothing). *لَا أَحَدَ* starts a sentence with "nobody": *لَا أَحَدَ يَعْرِفُ* (Nobody knows). *أَبَدًا* at the end makes "never": *لَا أَشْرَبُ الْقَهْوَة أَبَدًا* (I never drink coffee).
+- Yes to a question with "not" | Someone asks *أَلَيْسَ هٰذَا كِتَابَكَ؟* (Isn't this your book?). If it is yours, don't answer *نَعَمْ* but *بَلَى*, which means "yes, it is". *كَلَّا* is a strong "no, not at all".
+- In Cairo: mish and ma ... sh | Descriptions take *مِش*, the same for everyone. Around a verb Cairo wraps two pieces, *مَـ* before it and *ـش* after it. *مَا فِيش* (there isn't), which you know, is made the same way and is often written as one word.
+t: Egyptian | sound | meaning
+t: لَأ | laʾ | no
+t: أَنَا مِش مَصْرِي | ana mish maṣri | I'm not Egyptian (a man)
+t: مَعْرَفْش | maʿrafsh | I don't know
+t: مَعَنْدِيش وَقْت | maʿandīsh waʾt | I have no time
+t: مَفِيش مُشْكِلَة | mafīsh mushkila | no problem
+d: أَنَا ___ أَعْرِفُ. (not) | لَا | before a verb
+d: الْبَاب ___ مَفْتُوحًا. (is not) | لَيْسَ | no verb in the sentence
+d: السَّيَّارَة ___ جَدِيدَة. (is not) | لَيْسَتْ | السَّيَّارَة is feminine
+d: نَحْنُ ___ فِي الْبَيْت. (are not) | لَسْنَا | -
+d: أَنَا ___ مِنْ مِصْر. (am not) | لَسْتُ | -
+d: هُمْ ___ هُنَا. (are not) | لَيْسُوا | the last alif is silent
+d: الشَّارِع لَيْسَ ___. (وَاسِع) | وَاسِعًا | the description after لَيْسَ takes -an
+d: الْغُرْفَة لَيْسَتْ ___. (نَظِيف) | نَظِيفَة | feminine; no alif after ة
+d: لَا ___ حَلِيب فِي الثَّلَّاجَة. (there is) | يُوجَدُ | حَلِيب is masculine
+d: أَلَيْسَ هٰذَا بَيْتَكَ؟ ___، هٰذَا بَيْتِي. (yes) | بَلَى | yes to a question with "not"
+d: I don't know. (عَرَفَ) | لَا أَعْرِفُ / أَنَا لَا أَعْرِفُ | -
+d: I am not busy. (a man speaks) | لَسْتُ مَشْغُولًا / أَنَا لَسْتُ مَشْغُولًا | -
+d: I am not busy. (a woman speaks) | لَسْتُ مَشْغُولَة / أَنَا لَسْتُ مَشْغُولَة | no alif after ة
+d: The food is not ready. | الطَّعَام لَيْسَ جَاهِزًا / لَيْسَ الطَّعَام جَاهِزًا | -
+d: I don't have time. | لَيْسَ عِنْدِي وَقْت / أَنَا لَيْسَ عِنْدِي وَقْت / لَيْسَ لَدَيَّ وَقْت | what is missing takes no -an
+d: We don't know anyone here. (عَرَفَ) | لَا نَعْرِفُ أَحَدًا هُنَا / نَحْنُ لَا نَعْرِفُ أَحَدًا هُنَا / لَا نَعْرِفُ هُنَا أَحَدًا | -
+d: There is no problem. | لَا تُوجَدُ مُشْكِلَة / لَيْسَ هُنَاكَ مُشْكِلَة / لَيْسَتْ هُنَاكَ مُشْكِلَة / لَا مُشْكِلَةَ | مُشْكِلَة is feminine
+d: She never drinks tea. | لَا تَشْرَبُ الشَّاي أَبَدًا / هِيَ لَا تَشْرَبُ الشَّاي أَبَدًا / لَا تَشْرَبُ شَايًا أَبَدًا / هِيَ لَا تَشْرَبُ شَايًا أَبَدًا | tea in general takes الـ
+read: مَطْعَم هَادِئ
+> يَوْم الْجُمُعَة أَذْهَبُ إِلَى مَطْعَم جَدِيد. أَنَا جَائِع جِدًّا. الْمَطْعَم كَبِير، لٰكِنْ لَا أَحَدَ يَأْكُلُ فِيهِ. || On Friday I go to a new restaurant. I am very hungry. The restaurant is big, but nobody is eating in it.
+> يَجْلِسُ رَجُل قَرِيبًا مِنَ الْبَاب، وَأَمَامَهُ قَائِمَة. || A man is sitting near the door with a menu in front of him.
+> أَنَا: مَسَاءُ الْخَيْرِ. أُرِيدُ سَمَكًا مِنْ فَضْلِكَ. || Me: Good evening. I want fish, please.
+> الرَّجُل: آسِف، لَا يُوجَدُ سَمَك. || The man: Sorry, there is no fish.
+> أَنَا: وَهَلْ عِنْدَكُمْ دَجَاج؟ || Me: And do you have chicken?
+> الرَّجُل: لَا، لَيْسَ هُنَاكَ دَجَاج. || The man: No, there is no chicken.
+> أَنَا: وَالْحَسَاء؟ وَالْخُبْز؟ || Me: And the soup? And the bread?
+> الرَّجُل: الْحَسَاء لَيْسَ جَاهِزًا، وَالْخُبْز لَيْسَ طَازَجًا. || The man: The soup is not ready, and the bread is not fresh.
+> أَنَا: وَمَاذَا عِنْدَكُمْ؟ || Me: So what do you have?
+> الرَّجُل: يُوجَدُ مَاء. الْمَاء هُنَا بَارِد وَنَظِيف. || The man: There is water. The water here is cold and clean.
+> أَنَا: لَا أُرِيدُ الْمَاء، أُرِيدُ طَعَامًا! || Me: I don't want water, I want food!
+> أَنَا: هٰذَا غَرِيب! أَلَيْسَ هٰذَا مَطْعَمًا؟ || Me: That's strange! Isn't this a restaurant?
+> الرَّجُل: بَلَى، هٰذَا مَطْعَم، لٰكِنَّ الْمَطْبَخ مُغْلَق. لَا أَحَدَ يَعْمَلُ فِيهِ. || The man: Yes, it is a restaurant, but the kitchen is closed. Nobody works in it.
+> أَنَا: لَا أَفْهَمُ شَيْئًا. أَلَسْتَ النَّادِل؟ || Me: I don't understand anything. Aren't you the waiter?
+> الرَّجُل: كَلَّا! لَسْتُ النَّادِل، وَلَسْتُ الْمُدِير. أَنَا مُدَرِّس، وَأَجْلِسُ هُنَا كُلَّ أُسْبُوع. || The man: Not at all! I'm not the waiter, and I'm not the manager. I am a teacher, and I sit here every week.
+> أَنَا: لَيْسَ عِنْدَهُمْ سَمَك وَلَا دَجَاج وَلَا خُبْز! لِمَاذَا تَجْلِسُ هُنَا؟ || Me: They have no fish, no chicken and no bread! Why do you sit here?
+> الرَّجُل: لِأَنَّ الْمَكَان هَادِئ جِدًّا! || The man: Because the place is so quiet!
+q: What does the visitor want to eat first? | Fish | Chicken / Soup / Bread
+q: Why is there no food? | The kitchen is closed | The food is too expensive / The waiter is sick / The market is far
+q: Who is the man near the door? | A teacher | The waiter / The manager / The cook
+q: Why does the man come every week? | It is quiet | The food is delicious / He works there / It is near his house
+talk: You are staying in a cheap hotel in Amman and nothing is right. Call the desk and say what the room does not have and what is not clean, not open or not ready, and answer when they ask "Isn't there ...?"

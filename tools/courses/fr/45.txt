@@ -1,0 +1,84 @@
+name: Building words
+goal: Guess and make thousands of words from the ones you know, with endings, beginnings and families
+words: dérivé, adjectif, verbe, pluriel, racine, vieillir, grossir, blanchir, raccourcir, élargir, épaisseur, largeur, grandeur, douceur, fraîcheur, bêtise, honnêteté, maladresse, maladroit, malhonnête, démodé, défaire, redire, revendre, agrandir, refroidir, réchauffer, ralentir, recyclage, recycler, trier, tri, renouveau, fillette, simplicité, simplifier, nettoyage, adoucir, accroître, allonger
+- A family has two branches | From *terre* come *terrain, terrasse, enterrer, atterrir* and *souterrain*. Learn such families together, not one word at a time. But French has a second branch: the everyday noun came down from spoken Latin and changed its shape, while scholars later took the adjective straight from the books. That is why the pair often doesn't look like a pair, although English will help you with the second one.
+t: noun | adjective | English
+t: le mois | mensuel | monthly
+t: la semaine | hebdomadaire | weekly
+t: l'eau | aquatique | aquatic
+t: l'œil | oculaire | of the eye
+t: la ville | urbain | urban
+t: le père, la mère | paternel, maternel | paternal, maternal
+- Endings that make nouns | Each one also gives you the gender, which saves half the work. Watch *-eur*: a quality is feminine (*la douceur*), a person or a machine is masculine (*le serveur, l'ordinateur*).
+t: ending | makes | examples
+t: -tion, -sion (f) | the action | la création, la décision
+t: -ment (m) | the action or its result | le changement, le logement
+t: -age (m) | the action | le nettoyage, le recyclage
+t: -té (f) | the quality | la beauté, l'honnêteté
+t: -eur (f) | the quality | la douceur, la largeur
+t: -esse, -ise (f) | the quality | la tristesse, la bêtise
+t: -eur, -euse | who does it | un vendeur, une vendeuse
+t: -ier, -ière | whose job it is | un pompier, une infirmière
+t: -erie (f) | the place | la boulangerie, la librairie
+- Endings that make adjectives | *-able* and *-ible* mean "that can be": *lavable, lisible*. *-eux* is "full of": *courageux, dangereux*. *-if* turns into *-ive*: *sportif, sportive*. *-âtre* goes on colors and is not kind: *jaunâtre* is a dirty yellow. Neither is *-ard*: *un vantard* is a braggart.
+- Beginnings | *Re-* repeats, and before a vowel it is usually *ré-* or just *r-*: *refaire, réécrire, rouvrir*. *Dé-* or *dés-* undoes: *défaire, déshabiller*. *In-* denies, and becomes *im-* before *m*, *b* or *p*, *il-* before *l*, *ir-* before *r*: *inutile, impossible, illisible, irréel*. *Mal-* spoils: *malhonnête, maladroit, malheureux*. *Sur-* is too much, *sous-* too little: *surchargé, sous-payé*.
+- Verbs out of adjectives | "To become old" or "to make wide" is one verb in *-ir*, and nearly all of them go like *finir*: *vieux, vieillir; rouge, rougir; blanc, blanchir*. With *a-*, *é-*, *en-* or *r-* at the front it usually means that somebody does it to something: *grand, agrandir; large, élargir; riche, enrichir; court, raccourcir*. Compare *Il a grandi* (He has grown) and *Il a agrandi la photo* (He enlarged the photo).
+- Writing turns verbs into nouns | This is the habit that makes a text sound French and educated. Speech says *Le magasin a fermé et les gens sont en colère*. A newspaper says *La fermeture du magasin provoque la colère des habitants*. Learn the noun together with the verb, since you can't always guess the ending.
+t: verb | noun
+t: fermer, ouvrir | la fermeture, l'ouverture
+t: partir, arriver | le départ, l'arrivée
+t: acheter, vendre | l'achat, la vente
+t: perdre, choisir | la perte, le choix
+t: augmenter, baisser | l'augmentation, la baisse
+t: essayer, échouer | l'essai, l'échec
+- Adverbs in *-ment* | Take the feminine and add *-ment*: *douce, doucement*. If the masculine ends in a vowel, start from there: *vraiment, absolument*. Adjectives in *-ant* and *-ent* give *-amment* and *-emment*, and both sound the same, with an *a*: *constamment, évidemment* (ay-vee-da-mahⁿ). *Gentil* gives *gentiment*, *bref* gives *brièvement*.
+- Small ones | *-ette* and *-et* make things small: *une fillette, une maisonnette, un jardinet*. Many have become words of their own: *une cigarette* is no longer a small cigar, *une fourchette* no longer a small *fourche* (pitchfork). Unlike Spanish or Italian, French does not form these freely. If you want a small house, just say *une petite maison*.
+d: Le contraire de « faire », c'est « ___ ». (dé-) | défaire | -
+d: Quelle écriture ! Ta lettre est ___. (can't be read: from lire) | illisible | in- becomes il- before l
+d: J'aime la ___ de ce tissu. (noun from doux) | douceur | feminine
+d: Nous avons ___ la cuisine. (made bigger: from grand) | agrandi | a- : we did it to something
+d: Les feuilles ___ en automne. (turn red: from rouge, present) | rougissent | like finir
+d: La ___ de l'usine inquiète toute la ville. (noun from fermer) | fermeture | -
+d: Le ___ du train est prévu à huit heures. (noun from partir) | départ | -
+d: Elle regarde ___ son téléphone. (adverb from constant) | constamment | -ant gives -amment
+d: Un magazine qui paraît tous les mois est ___. (adjective for mois) | mensuel | -
+d: Ce pantalon est trop long, il faut le ___. (make shorter: from court) | raccourcir | -
+d: Il a menti à tout le monde, il est ___. (the opposite of honnête) | malhonnête | -
+d: My parents are getting old. (one verb from vieux) | Mes parents vieillissent | -
+d: It's unbelievable! (ce; adjective from croire) | C'est incroyable ! | -
+d: I have to redo everything. (devoir, tout) | Je dois tout refaire | -
+d: His kindness surprised me. (noun from gentil; a man speaking) | Sa gentillesse m'a surpris / Sa gentillesse m'a étonné | -
+d: Loneliness scares him. (noun from seul, faire peur) | La solitude lui fait peur | faire peur à
+d: The choice is difficult. (noun from choisir) | Le choix est difficile | -
+f: present : vieillir, élargir, défaire, revendre
+f: participles : refaire, redire, raccourcir
+read: Le préfet et la boîte
+> Certains hommes laissent leur nom à une rue, à un lycée, parfois à une étoile. || Some men leave their name to a street, to a high school, sometimes to a star.
+> Eugène Poubelle, lui, a laissé le sien à un seau. || Eugène Poubelle left his to a bucket.
+> En octobre 1883, il est nommé préfet de la Seine. À cette époque, Paris n'a pas de maire : c'est donc lui qui administre la capitale. || In October 1883 he is appointed prefect of the Seine. At that time Paris has no mayor, so he is the one who administers the capital.
+> Deux millions d'habitants jettent alors leurs ordures sur le trottoir. La saleté est partout, l'odeur aussi. || Two million inhabitants then throw their garbage onto the sidewalk. The dirt is everywhere, and so is the smell.
+> Un mois après son arrivée, le préfet signe un texte d'une grande simplicité. || One month after his arrival, the prefect signs a text of great simplicity.
+> Chaque propriétaire devra fournir à ses locataires des récipients munis d'un couvercle. || Every landlord will have to supply his tenants with containers fitted with a lid.
+> Et ce n'est pas tout. Il en faudra trois. || And that is not all. There will have to be three of them.
+> Le premier est pour les restes de cuisine, le deuxième pour les papiers et les chiffons, le dernier pour le verre et les coquilles d'huîtres. || The first is for kitchen scraps, the second for paper and rags, the last for glass and oyster shells.
+> Tout est prévu, même la taille : de quarante à cent vingt litres, pas davantage. || Everything is provided for, even the size: from forty to a hundred and twenty liters, no more.
+> Le tri, le recyclage : tout y est, avec un siècle d'avance. || Sorting, recycling: it is all there, a century ahead of time.
+> Le mécontentement est immédiat. Les propriétaires parlent de dépenses, les concierges de travail supplémentaire. || Discontent is immediate. The landlords talk about expense, the concierges about extra work.
+> Les plus inquiets sont les chiffonniers. || The most worried are the ragpickers.
+> La nuit, ils fouillent les tas d'ordures et revendent ce qui peut l'être : les os, le métal, les vieux tissus. Une boîte fermée, pour eux, c'est la faim. || At night they search the heaps of garbage and resell whatever can be resold: bones, metal, old cloth. For them, a closed box means hunger.
+> Beaucoup d'immeubles n'obéissent qu'à moitié. || Many buildings only half obey.
+> Les Parisiens, eux, se vengent comme ils savent le faire, avec un mot. Le nouvel objet reçoit le nom du coupable. || The Parisians, for their part, take revenge the way they know how, with a word. The new object is given the name of the guilty party.
+> On sort « la boîte Poubelle ». Bientôt, on ne dit plus « la boîte ». Puis la majuscule disparaît. || People take out "the Poubelle box". Soon they no longer say "the box". Then the capital letter disappears.
+> Du tri, on se fatigue vite. Du couvercle, on finit par voir l'utilité. || Of the sorting people soon tire. Of the lid they end up seeing the use.
+> Le préfet restera treize ans à son poste, ou presque. Il oblige les immeubles à se raccorder aux égouts, il permet aux étudiantes en médecine de devenir internes des hôpitaux. || The prefect will stay in his post for almost thirteen years. He forces buildings to connect to the sewers, he allows women medical students to become hospital interns.
+> De tout cela, qui se souvient ? || Who remembers any of that?
+> Il meurt en 1907, à soixante-seize ans. || He dies in 1907, at seventy-six.
+> Un nom propre était devenu un nom commun, et l'un des mots les plus sales de la langue venait de l'homme qui avait nettoyé Paris. || A proper noun had become a common noun, and one of the dirtiest words in the language came from the man who had cleaned Paris.
+> Quant aux trois récipients, regardez dans votre cour : ils sont revenus. || As for the three containers, look in your yard: they are back.
+q: Pourquoi est-ce le préfet qui administre Paris ? | Paris n'a pas de maire | Le maire est malade / Le roi l'a décidé / Les habitants l'ont élu
+q: À quoi servait le troisième récipient ? | Au verre et aux coquilles | Aux papiers / Aux restes de cuisine / Aux vieux tissus
+q: Pourquoi les chiffonniers avaient-ils peur ? | Ils vivaient de ce qu'ils trouvaient dans les ordures | Ils devaient payer les boîtes / Ils n'aimaient pas le préfet / Ils perdaient leur logement
+q: Comment les Parisiens se sont-ils vengés ? | En donnant son nom à la boîte | En jetant les boîtes / En changeant de préfet / En refusant de payer
+q: Qu'est-ce que les gens ont vite abandonné ? | Le tri | Le couvercle / Le mot / Les immeubles
+talk: You find a strange old tool in a flea market and the seller doesn't know what it is called. Invent names for it from verbs and nouns you know, explain how each is built, and bargain over the price.
+ok: Eugène, Poubelle, Seine, jaunâtre, jardinet, maisonnette, vantard, surchargé, sous-payé, lavable, lisible, illisible, irréel, oculaire, fourche, chiffonniers

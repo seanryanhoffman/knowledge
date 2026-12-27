@@ -1,0 +1,68 @@
+name: Verbs with a result
+goal: Say how an action came out: finished, found, understood, got wrong
+words: 记住, 拿到, 碰到, 答案, 题, 通知, 报告, 下载, 保存, 修改, 输入, 修, 学会, 笨, 准, 检测, 秒
+ok: 小林[Xiǎolín]
+- The action and how it came out | English often packs an action and its success into one verb: "I found it". Chinese says them one after the other. *找* only means "to look for". *找到* is "to look and get there", so "to find": *我 找 了， 但是 没 找到。* (I looked, but I didn't find it.) The first part says what you do, the second says how it came out. English speakers tend to forget the second part, and then the listener is still waiting for the outcome.
+- The six results you need first | They go behind any verb where they make sense. Learn each one with its example.
+t: result | what it says | example | English
+t: 完 | to the end, used up | 我 看 完 了。 | I've finished reading (or watching) it.
+t: 好 | done and ready | 饭 做 好 了。 | The food is ready.
+t: 到 | got there, got hold of it | 我 买 到 票 了。 | I managed to get tickets.
+t: 见 | noticed with eyes or ears | 我 听见 有人 唱歌。 | I hear someone singing.
+t: 懂 | understood | 我 听懂 了。 | I understood what I heard.
+t: 错 | wrongly | 你 打错 了。 | You've dialed the wrong number.
+- Finished or ready | *完* only says that the action is over. *好* says that the thing is now as it should be. *报告 写 完 了* means you have written the last line; *报告 写 好 了* means it can be handed in. *好* also closes agreements and preparations: *说好 了* (It's agreed), *你 准备 好 了 吗？* (Are you ready?).
+- Looking is not seeing | *看* and *听* are what you do; *看见* and *听见* are what reaches you. *看到* and *听到* mean the same and are just as common. *我 往 外面 看 了， 但是 没 看见 他。* (I looked outside but didn't see him.) So "I see him" is *我 看见 他 了*. *我 看 他* means "I look at him".
+- One block, with *没* in front | The verb and its result stick together. *了* comes after both: *我 做 完 了 作业* or *我 做 完 作业 了*, never *了* between *做* and *完*. A result either happened or didn't, so "not" is normally *没*, and *了* disappears: *我 没 听懂* (I didn't understand). You need *不* only in conditions: *你 不 做 完 作业， 就 不 能 玩。* (If you don't finish your homework, you can't play.)
+- Asking and answering | Add *吗*, or *没有* after *了*: *你 听懂 了 吗？*, *你 听懂 了 没有？* (Did you understand?). To say yes, repeat the verb with its result: *听懂 了*. To say no, use *没 听懂*, or just *没有*.
+- More words that work as results | Many adjectives and verbs can stand in second place, and you can often guess the meaning.
+t: verb + result | word for word | English
+t: 洗 干净 | wash + clean | to wash clean
+t: 看 清楚 | look + clear | to see clearly
+t: 吃饱 | eat + full | to eat one's fill
+t: 学会 | learn + able to | to learn (and now you can do it)
+t: 记住 | remember + firmly in place | to memorize, to keep in mind
+t: 打开 | do + open | to open, to turn on
+t: 拿 走 | take + away | to take away
+- Characters: the eye | *目* is an eye turned on its side. In *看* a hand lies over it, like someone shading their eyes to look into the distance. You find the eye again on the left of *眼* and *睛* (*眼睛*, eyes) and of *睡* (to sleep). *见* was once a big eye on a pair of legs; the short form keeps only the frame of the eye. It is a part of *觉* (*觉得*), *视* (*电视*) and *现* (*发现*), and all three have to do with seeing or appearing.
+d: 我 找___ 钥匙 了！ (found) | 到 | looked for it and got there
+d: 那 本 书 太 长 了， 我 还 没 看 ___。 (to the end) | 完 | -
+d: 饭 做 ___ 了， 快 来 吃 吧！ (done and ready) | 好 | ready to eat, not only over
+d: 对不起， 我 没 听___。 你 能 再 说 一 次 吗？ (understood) | 懂 / 明白 | -
+d: 这 个 字 你 写 ___ 了， 少 一 点。 (wrongly) | 错 | -
+d: 你 看___ 我 的 手机 了 吗？ (see, notice) | 见 / 到 | -
+d: 外面 有人 说话， 但是 我 ___ 听见 他们 说 什么。 (didn't) | 没 / 没有 | no 了 with 没
+d: 我 弟弟 学___ 开车 了。 (he can do it now) | 会 | -
+d: 这 件 衬衫 没 洗 ___， 你 再 洗 一 次 吧。 (clean) | 干净 | -
+d: 谢谢， 我 吃___ 了， 真 的 不 要 了。 (full) | 饱 | -
+d: I didn't understand. (what you said, 懂) | 我 没 听懂 / 没 听懂 / 我 没有 听懂 | 没, and no 了
+d: Are you ready? (one person, 准备) | 你 准备 好 了 吗？ / 准备 好 了 吗？ / 你 准备 好 了 没有？ / 准备 好 了 没有？ / 您 准备 好 了 吗？ | -
+d: You dialed the wrong number. (打) | 你 打错 了 / 您 打错 了 / 你 打错 电话 了 / 您 打错 电话 了 / 你 打错 号码 了 / 你 打错 了 号码 / 你 打错 了 电话 | what people say on the phone
+d: I didn't find my phone. (手机) | 我 没 找到 我 的 手机 / 我 没 找到 手机 / 我 没有 找到 我 的 手机 / 我 没有 找到 手机 / 我 的 手机 没 找到 / 手机 没 找到 | -
+d: I saw the teacher. (看见) | 我 看见 老师 了 / 我 看见 了 老师 | 我 看 老师 is only "I look at the teacher"
+d: He has finished his homework. (做 完) | 他 做 完 作业 了 / 他 做 完 了 作业 / 他 作业 做 完 了 / 他 的 作业 做 完 了 / 他 把 作业 做 完 了 / 他 做 完 他 的 作业 了 / 他 做 完 了 他 的 作业 | 了 never between 做 and 完
+d: We managed to get tickets. (买, 票) | 我们 买 到 票 了 / 我们 买 到 了 票 / 票 我们 买 到 了 / 我们 买 到 车票 了 | -
+f: pinyin : 紧张, 修改, 记住, 准, 输入, 清楚, 同事
+read: 发 错 了
+> 星期五 晚上 八 点， 小林 还 在 公司。 || It is eight o'clock on Friday evening, and Xiaolin is still at the office.
+> 老板 要 一 个 很 长 的 报告。 她 写 了 一 天， 还 没 写 完。 || The boss wants a very long report. She has been writing all day and still hasn't finished.
+> 她 饿 了， 也 累 了， 就 拿出 手机， 给 好 朋友 发 微信： || She is hungry and tired, so she takes out her phone and messages a good friend:
+> “老板 自己 早就 回家 了， 我 还 在 加班！ 我 真 想 现在 就 走！” || "The boss himself went home long ago, and I'm still working overtime! I really want to leave right now!"
+> 发 完 以后， 她 看 了 一下 手机。 糟糕， 她 发 错 了！ || After sending it she glanced at her phone. Oh no, she had sent it to the wrong place!
+> 她 没有 发 给 朋友， 她 发 到 公司 的 群 里 了。 || She hadn't sent it to her friend. She had sent it to the company group chat.
+> 群 里 有 三十 个 人， 老板 也 在 里面。 || There are thirty people in the group, and the boss is one of them.
+> 她 想 马上 撤回， 可是 太 紧张 了， 没 看 清楚， 又 发 了 一 个 笑脸。 || She wanted to take it back at once, but she was too nervous, didn't look properly, and sent a smiley as well.
+> 两 分钟 以后， 就 不 能 撤回 了。 || After two minutes it can't be taken back any more.
+> 大家 都 看到 了， 可是 没有 人 说话。 || Everyone had seen it, but nobody said anything.
+> 这 时候， 她 听见 门 开 了。 是 老板！ || At that moment she heard the door open. It was the boss!
+> 他 没有 回家， 他 在 楼上 开会， 刚刚 开 完。 || He hadn't gone home. He had been in a meeting upstairs, and it had only just finished.
+> “报告 写 好 了 吗？” 他 问。 || "Is the report ready?" he asked.
+> “还 没 写 好……” 小林 的 脸 红 了。 || "Not yet..." Xiaolin's face turned red.
+> “那么， 下 个 星期 再 写 吧。 我 也 真 想 现在 就 走。” || "Then finish it next week. I really want to leave right now too."
+> 他 拿出 手机， 也 在 群 里 发 了 一 个 笑脸。 || He took out his phone and sent a smiley to the group as well.
+q: Why is Xiaolin still at the office? | Her report isn't finished | She is waiting for a friend / She is in a meeting / She can't find her phone
+q: Where did her message go? | To the company group | To her best friend / To her mother / Nowhere, it wasn't sent
+q: What happened when she tried to take it back? | She sent a smiley by mistake | She called the boss / She lost her phone / It worked at once
+q: Where had the boss been? | In a meeting upstairs | At home / In a restaurant / At the airport
+q: What does the boss say about the report? | It can wait until next week | It must be ready tonight / Someone else will write it / It is full of mistakes
+talk: A meeting starts in ten minutes and you and a coworker are getting it ready. Find out what is finished, what is ready, who has been reached and what went wrong, and answer the same questions about your part.

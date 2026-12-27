@@ -1,0 +1,86 @@
+name: Building words
+goal: Take a new word apart, guess what it means, and make your own with the common beginnings and endings
+words: 词汇, 词语, 含义, 分类, 类别, 归, 简化, 恶化, 优化, 消化, 弹性, 理性, 人性, 可笑, 可行, 有害, 有毒, 无限, 无效, 无力, 无辜, 反击, 反驳, 副, 高手, 歌迷, 球迷, 网民, 平民, 学历, 学位, 字母, 称号, 命名, 出自, 取代, 淘汰, 演变, 本土, 概括
+ok: 好懂[hǎodǒng], 上海人[Shànghǎirén], 传到[chuándào], 电话费[diànhuàfèi], 德律风[délǜfēng], 德谟克拉西[démókèlāxī], 赛因斯[sàiyīnsī], 陈独秀[Chén Dúxiù], 严复[Yán Fù], 西周[Xī Zhōu], 计学[jìxué], 群学[qúnxué], 德先生[Dé xiānsheng], 赛先生[Sài xiānsheng]
+- Five ways to join two characters | Classical Chinese got by with one character per word. Modern Chinese prefers two, and they are joined in only a few ways. Once you see which one it is, you have half the meaning.
+t: pattern | example | from
+t: two of the same kind | 学习 to study | 学 learn + 习 practice
+t: the first describes the second | 火车 train | 火 fire + 车 vehicle
+t: verb and its object | 出版 to publish | 出 put out + 版 printing block
+t: verb and its result | 提高 to raise | 提 lift + 高 high
+t: a subject and what it does | 地震 earthquake | 地[dì] the earth + 震 shakes
+- Two opposites make a scale | Put two opposites side by side and you get the thing they measure: *大小* (size), *长短* (length), *高低* (height), *快慢* (speed), *多少* (amount). Some went further: *买卖* (buying and selling) is business, *东西* (east and west) is a thing, *左右* (left and right) is "about", and *反正* (back and front) is "anyway".
+- Endings for people | English has -er, -ist and -ian, Chinese has a whole set, and each has its own flavor.
+t: ending | who | examples
+t: 者 | one who does or is (written) | 读者， 学者， 志愿者
+t: 家 | a master of a field | 作家， 科学家， 画家
+t: 员 | a member of a staff | 服务员， 演员， 职员
+t: 师 | a trained expert | 律师， 厨师， 工程师
+t: 手 | someone with a skill | 歌手， 高手， 新手
+t: 迷 | a fan | 球迷， 歌迷， 戏迷
+t: 民 | one of the people | 农民， 网民， 移民
+- Endings for ideas | These turn any word into an abstract one, and newspapers can't live without them. *化* makes verbs, the others make nouns. Don't use them where a plain verb will do: *提高 重要性* is a sentence for reports, not for friends.
+t: ending | like English | examples
+t: 性 | -ness, -ity | 重要性， 可能性， 弹性
+t: 化 | -ize, -ization | 现代化， 简化， 恶化
+t: 度 | the degree of | 速度， 难度， 满意度
+t: 力 | power of | 听力， 能力， 想象力
+t: 感 | a feeling of | 安全感， 幽默感
+t: 率 | rate | 效率， 利率， 出生率
+t: 界 | the world of | 音乐界， 科学界
+- Beginnings | *可* is "-able" or "worth": *可爱* (lovable), *可笑* (laughable), *可行* (feasible). *无* is "without": *无效* (invalid), *无限* (limitless). *非* is "not a": *非法* (illegal), *非卖品* (not for sale). *反* is "against": *反击* (to strike back). *副* is "vice-": *副 校长*. *好* and *难* in front of a verb say how it is to do: *好吃*, *难看*; *好懂* is easy to understand, *难懂* hard.
+- Cutting long names short | Four characters are too long for daily life, so people keep one from each half: *北京 大学* is *北大*, *高速 铁路* is *高铁*, *环境 保护* is *环保*, *超级 市场* is *超市*. New words are born this way every week. When you meet two characters that make no sense together, ask what long name they were cut from.
+- Foreign words | Chinese borrows sounds only when it must: *沙发* (sofa), *咖啡*, *巧克力*, *幽默* (humor). Often it adds a word that says what sort of thing it is: *啤酒* is "beer" plus alcohol, *卡车* "car" plus vehicle. The best borrowings catch sound and sense together: *可口可乐* sounds like Coca-Cola and means "tasty and fun". Mostly, though, the idea is translated: *电脑* (electric brain), *热狗*, *蜜月* (honey month).
+- Characters: one character, two readings | A good many common characters have more than one reading, and the word decides which one you need. Never learn the readings alone, learn one word for each.
+t: character | first reading | second reading
+t: 行 | xíng: 旅行， 行人 (go) | háng: 银行 (line, trade)
+t: 长 | cháng: 长城 (long) | zhǎng: 校长 (head; to grow)
+t: 重 | zhòng: 重要 (heavy) | chóng: 重复 (again)
+t: 乐 | lè: 快乐 (happy) | yuè: 音乐 (music)
+t: 好 | hǎo: 好人 (good) | hào: 爱好 (to be fond of)
+t: 数 | shù: 数字 (number) | shǔ: 数[shǔ] 一 数[shǔ] (to count)
+d: 写 小说 的 人 叫 作___。 (the ending) | 家 / 者 | 作家 is a professional
+d: 看 书 的 人 叫 读___。 (the ending) | 者 | -
+d: 在 饭馆 给 客人 上菜 的 人 是 服务___。 (the ending) | 员 | -
+d: 他 每 场 比赛 都 看， 是 个 ___。 (a ball-game fan; two characters) | 球迷 | -
+d: 衣服 的 ___ 正 合适。 (size: two opposites) | 大小 | -
+d: 这 份 合同 没有 签名， 是 ___ 的。 (invalid: 无 + 效果) | 无效 | -
+d: 空气 污染 越来越 严重， 环境 正在 ___。 (to worsen: 恶[è] + ending) | 恶化 | -化 makes verbs
+d: 我 学 中文 最 弱 的 是 ___。 (the power to listen; two characters) | 听力 | -
+d: “环境 保护” 可以 简称 “___”。 (two characters) | 环保 | one from each half
+d: 这 个 办法 很 ___， 我们 试试 吧。 (feasible: 可 + 行) | 可行 | -
+d: 他 的 话 毫无 道理， 实在 ___。 (laughable: 可 + 笑) | 可笑 | -
+d: “银行” 的 “行[háng]” 跟 “旅行” 的 “行” ___ 不 一样。 (how it is read, two characters) | 读音 / 发音 | -
+d: He has a great sense of humor. (很 有) | 他 很 有 幽默感 / 他 非常 有 幽默感 | -感
+d: Don't underestimate the importance of this problem. (别 小看, 重要性) | 别 小看 这 个 问题 的 重要性 / 你 别 小看 这 个 问题 的 重要性 / 别 小看 了 这 个 问题 的 重要性 | -
+d: Is there still a possibility? (还, 可能性) | 还 有 可能性 吗？ / 还 有 没有 可能性？ / 还 有 这 个 可能性 吗？ / 还 有 这 种 可能性 吗？ | -
+d: Her father is the vice president of a university. (一 所 大学, 副) | 她 爸爸 是 一 所 大学 的 副 校长 / 她 父亲 是 一 所 大学 的 副 校长 / 她 的 爸爸 是 一 所 大学 的 副 校长 / 她 的 父亲 是 一 所 大学 的 副 校长 | 副 = vice-
+d: Machines will not replace teachers. (机器, 不会, 取代) | 机器 不会 取代 老师 / 机器 不会 取代 教师 / 机器 是 不会 取代 老师 的 | -
+f: pinyin : 弹性, 恶化, 重复, 数字, 含义, 银行
+f: measure words : 字母, 合同, 机器
+read: “德律风” 去 哪儿 了
+> 一百 多 年 前， 上海人 打 的 不 是 “电话”， 而 是 “德律风”。 || More than a hundred years ago people in Shanghai did not use a diànhuà but a délǜfēng.
+> 念 快 一点， 你 就 听 出来 了： telephone。 || Say it a little faster and you will hear it: "telephone".
+> 那时， 新 的 东西、 新 的 思想 不断 传入 中国， 可是 它们 都 还 没有 中文 名字。 || In those days new things and new ideas kept arriving in China, but as yet they had no Chinese names.
+> 翻译家 有 两 个 办法： 要么 模仿 声音， 要么 说明 意思。 || Translators had two ways: either to imitate the sound or to explain the meaning.
+> 模仿 声音 比较 容易。 民主 叫 “德谟克拉西”， 科学 叫 “赛因斯”。 || Imitating the sound was easier. Democracy was "demokelaxi", science "saiyinsi".
+> 1919 年， 陈独秀 写 文章 支持 这 两 种 思想， 称 它们 为[wéi] “德先生” 和 “赛先生”， 好像 是 两 位 外国 客人。 || In 1919 Chen Duxiu wrote in support of these two ideas and called them "Mr. De" and "Mr. Sai", as if they were two foreign guests.
+> 说明 意思 就 难 多 了。 翻译家 严复 写 过 一 句 有名 的 话： “一 名 之 立， 旬 月 踟蹰。” || Explaining the meaning was much harder. The translator Yan Fu wrote a famous line about it: "To set up a single name I waver for ten days or a month."
+> 他 把 经济学 叫做 “计学”， 把 社会学 叫做 “群学”。 两 个 词 都 很 简洁， 都 有 古典 的 味道。 || He called economics jìxué, "the study of reckoning", and sociology qúnxué, "the study of groups". Both words are concise, and both have a classical flavor.
+> 然而 读者 没有 选择 它们。 || Yet readers did not choose them.
+> 同 一 时期， 日本 学者 也 在 用 汉字 翻译 西方 的 书。 他们 造 的 词， 随着 留学生 和 书籍 传到 了 中国。 || In the same period Japanese scholars too were translating Western books, using Chinese characters. The words they made came to China with returning students and with books.
+> “哲学” 就 是 日本 学者 西周 造 的。 || The word for philosophy, zhéxué, was made by the Japanese scholar Nishi Amane.
+> 最后， “经济学” 取代 了 “计学”， “社会学” 取代 了 “群学”。 || In the end jīngjìxué took the place of jìxué, and shèhuìxué that of qúnxué.
+> 不过， 严复 也 没有 全 输。 他 书 里 的 “逻辑” 一 词， 我们 今天 还 在 用。 || Still, Yan Fu did not lose everything. The word luójí, "logic", from his books is in use to this day.
+> 为什么 有的 词 活 了 下来， 有的 却 被 淘汰 了？ || Why did some words survive, while others were weeded out?
+> 看看 “电话” 就 明白 了。 两 个 普通 的 字， 一 看 就 懂。 || Look at diànhuà and you will see. Two ordinary characters, "electric" and "speech": one glance and you understand.
+> 它 还 有 一 大 家 亲戚： 电灯、 电车、 电影、 电视、 电脑。 || It also has a big family: electric light, streetcar, movie, television, computer.
+> 它 甚至 有 自己 的 孩子： 电话卡、 电话费、 电话 号码。 || It even has children of its own: phone card, phone bill, phone number.
+> “德律风” 呢？ 没有 亲戚， 也 没有 孩子。 谁 也 不 能 从 那 三 个 字 里 看 出 它 是 做 什么 用 的。 || And délǜfēng? No relatives and no children. From those three characters nobody can tell what the thing is for.
+> 所以， 学 中文 的 人 其实 很 幸运。 遇到 生词， 先 别 急 着 查 词典， 问问 它： 你 的 父母 是 谁？ || So people who learn Chinese are in fact lucky. When you meet a new word, don't rush to the dictionary. Ask it first: who are your parents?
+q: “德律风” 是 怎么 来 的？ | 模仿 英语 的 声音 | 是 严复 造 的 / 是 从 日本 传 来 的 / 是 一 个 人 的 名字
+q: 严复 那 句 话 是 什么 意思？ | 定 一 个 名称 要 想 很 久 | 名字 越 长 越 好 / 翻译 要 模仿 声音 / 十 天 能 翻译 一 本 书
+q: “计学” 后来 怎么样 了？ | 被 “经济学” 取代 了 | 传到 了 日本 / 变 成 了 “哲学” / 现在 还 在 用
+q: 作者 说 “电话” 有 “亲戚”， 是 什么 意思？ | 很 多 词 里 都 有 “电” 字 | 很 多 亲戚 都 打 电话 / 电话 是 日本人 发明 的 / 电话 比 电灯 早
+q: 作者 建议 学 中文 的 人 遇到 生词 怎么 办？ | 先 看看 它 是 由 哪些 字 组成 的 | 马上 查 词典 / 问 自己 的 父母 / 把 它 写 十 遍
+talk: You are a translator, and three new things have no Chinese name yet (choose them yourself, for instance a gadget, a job and a habit). Suggest names with the endings and beginnings from this unit, defend them and let the tutor find something better.

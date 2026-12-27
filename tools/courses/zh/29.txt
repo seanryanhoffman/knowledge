@@ -1,0 +1,58 @@
+name: The book I bought: descriptions with 的
+goal: Say which person or thing you mean: the one who called, the place where you live
+words: 收入, 单身, 性格, 爱好, 离婚, 博士, 工程师, 律师, 对象, 印象, 公务员, 子女, 适合, 害羞, 陪, 聊, 男性, 女性, 缺点, 优点, 交换, 名单, 类型, 商人, 好奇
+ok: 李[Lǐ], 陈[Chén], 人民公园[Rénmín Gōngyuán]
+- The description comes first | English hangs it on the end: "the book that I bought yesterday". Chinese puts all of it in front, closes with *的*, and only then names the thing: *我 昨天 买 的 书*. There is no word for "who", "which", "that" or "where". It is the same *的* as in *我 的 书* and *便宜 的 书*, only with a whole sentence before it.
+t: description | 的 | thing | English
+t: 我 买 | 的 | 书 | the book I bought
+t: 买 书 | 的 | 人 | the person who is buying a book
+t: 他 住 | 的 | 地方 | the place where he lives
+t: 我 认识 她 | 的 | 时候 | the time when I met her
+- Read it from the end | When a sentence seems to go on and on, find the *的* and the noun right after it. That noun is what the talk is about; everything before it only says which one. *昨天 晚上 给 你 打 电话 的 那 个 女孩 是 谁？* Girl, which girl? The one who called you last night.
+- Who does what | The order inside stays the order of a normal sentence, and it tells you who does it. *我 喜欢 的 人* is the person I like, *喜欢 我 的 人* the person who likes me. *我* before the verb acts, *我* after the verb is acted on.
+- That one, those two | *那 个* and numbers can stand right before the noun or at the very front: *昨天 来 的 那 个 人* or *那 个 昨天 来 的 人* (that person who came yesterday). The first is the more usual way.
+- *了* drops out | "The book I bought" is finished business, yet inside a description the *了* normally disappears: *我 昨天 买 的 书*, not *我 昨天 买 了 的 书*. *过*, *在* and *着* stay: *我 去 过 的 地方* (places I've been to), *戴 着 帽子 的 人* (the person wearing a hat).
+- The noun can go | If it is clear what you mean, stop after *的*: *大 的 太 贵， 我 要 小 的* (The big one is too expensive, I'll take the small one). *这 不 是 我 想 要 的* (This isn't what I wanted). *他 说 的 都 对* (Everything he says is right). With a job it means the person: *卖 菜 的* is the vegetable seller. That is fine behind someone's back and rude to their face.
+- When Chinese makes two sentences | A description before the noun picks one out of many. If English only adds a remark, as in "my brother, who lives in Paris, is a cook", Chinese makes a new sentence of it: *我 哥哥 住 在 巴黎， 他 是 厨师*. Long chains before *的* sound like a translation. Keep what stands before *的* short and put the rest in the next sentence.
+- Characters: the woman | *女* was a kneeling woman, and is found in words for women in the family: *妈*, *姐*, *妹*, *奶*. It has a part in others too. *好* (good) is a woman with a child. *安* (peace) is a woman under a roof. *姓* (family name) is "woman" and "to be born", and it is said to come from a time when the name went through the mother. In *婚*, the second half of *结婚*, the right side gives the sound and means "dusk", the hour when weddings were once held.
+d: 这 是 我 昨天 买 ___ 手机。 (link the description) | 的 | -
+d: 喜欢 喝 茶 的 ___ 很 多。 (people) | 人 | the noun comes last
+d: 你 ___ 的 菜 真 好吃！ (make, cook) | 做 / 烧 / 炒 | no 了 inside
+d: 昨天 来 的 ___ 人 是 我 老师。 (that one: two characters) | 那 个 / 那 位 | -
+d: 大 的 太 贵 了， 我 要 ___。 (the small one) | 小 的 | the noun can go
+d: 我 第一次 见到 他 的 ___， 他 还 是 学生。 (when) | 时候 / 时 | -
+d: 他 是 我 ___ 的 作家。 (like most) | 最 喜欢 / 最 爱 | -
+d: ___ 着 帽子 的 那 个 人 是 谁？ (wearing) | 戴 | 着 stays
+d: 我 哥哥 ___ 的 地方 离 这儿 很 远。 (lives) | 住 / 居住 | -
+d: the person I love (爱, 人) | 我 爱 的 人 / 我 爱 的 那 个 人 | 我 does the loving
+d: the person who loves me (爱, 人) | 爱 我 的 人 / 爱 我 的 那 个 人 | -
+d: Who is the person who called? (打 电话) | 打 电话 的 人 是 谁？ / 打 电话 的 那 个 人 是 谁？ / 打 电话 的 是 谁？ / 那 个 打 电话 的 人 是 谁？ / 刚才 打 电话 的 人 是 谁？ / 谁 是 打 电话 的 人？ / 打 电话 来 的 人 是 谁？ / 打 电话 的 人 是 哪 位？ | -
+d: The coffee he makes is very good. (做, 好喝) | 他 做 的 咖啡 很 好喝 / 他 做 的 咖啡 非常 好喝 / 他 做 的 咖啡 真 好喝 / 他 做 的 咖啡 好喝 | -
+d: I don't know the place where he lives. (知道) | 我 不 知道 他 住 的 地方 / 我 不 知道 他 住 的 地方 在 哪儿 / 我 不 知道 他 住 的 地方 在 哪里 | -
+d: Is this the book you want to buy? (这, 想; one person) | 这 是 你 想 买 的 书 吗？ / 这 是 不 是 你 想 买 的 书？ / 这 就 是 你 想 买 的 书 吗？ / 这 是 你 想 买 的 那 本 书 吗？ / 这 本 书 是 你 想 买 的 吗？ / 这 是 您 想 买 的 书 吗？ | -
+d: I like people who love to laugh. (爱 笑) | 我 喜欢 爱 笑 的 人 | -
+d: This isn't what I want. (要) | 这 不 是 我 要 的 / 这 不 是 我 想 要 的 / 这 不 是 我 要 的 东西 / 这 不 是 我 想 要 的 东西 | -
+f: measure words : 作家, 缺点
+f: pinyin : 性格, 收入, 身高, 对象, 适合, 律师, 兴趣
+read: 公园 里 的 伞
+> 每 个 周末， 上海 的 人民公园 里 都 有 很 多 打开 的 伞， 可是 没有 下雨。 || Every weekend there are lots of open umbrellas in People's Park in Shanghai, but it isn't raining.
+> 伞 上 放 着 一 张 纸， 纸 上 写 着 年龄、 身高、 工作 和 收入。 || On each umbrella lies a sheet of paper, and on the paper are an age, a height, a job and an income.
+> 来 这儿 的 人 大部分 是 父母。 他们 想 给 还 没 结婚 的 子女 找 对象。 || Most of the people who come here are parents. They want to find a partner for children who aren't married yet.
+> 李 阿姨 的 纸 上 写 着： “女儿， 三十二 岁， 律师。 找 性格 好、 不 抽烟 的 男人。” || On Auntie Li's paper it says: "Daughter, thirty-two, a lawyer. Looking for a good-natured man who doesn't smoke."
+> 坐 在 她 旁边 的 那 位 先生 姓 陈。 他 儿子 是 工程师。 || The gentleman sitting next to her is called Chen. His son is an engineer.
+> “你 儿子 喜欢 什么样 的 女孩？” || "What kind of girl does your son like?"
+> “他 说， 他 喜欢 的 女孩 不 会 让 妈妈 来 这儿。” || "He says that the kind of girl he likes wouldn't let her mother come here."
+> “我 女儿 不 知道 我 来 了！” 李 阿姨 笑 了。 || "My daughter doesn't know I've come!" Auntie Li laughed.
+> 他们 交换 了 孩子 的 照片。 可是 两 个 年轻人 都 不 想 见面。 || They exchanged photos of their children. But neither of the two young people wanted to meet.
+> 第二 个 周末， 李 阿姨 又 来 了， 陈 先生 也 来 了， 还 带 来 了 自己 做 的 包子。 || The next weekend Auntie Li came again, and so did Mr. Chen, and he brought steamed buns he had made himself.
+> 第三 个 周末 真 的 下雨 了。 两 个 人 坐 在 一 把 伞 下面， 聊 了 一 个 下午。 原来， 他们 都 是 一 个 人 生活。 || On the third weekend it really did rain. The two of them sat under one umbrella and talked all afternoon. As it turned out, they both lived alone.
+> 纸 被 雨 打湿 了， 谁 也 没 注意。 || The paper got wet in the rain, and neither of them noticed.
+> 半年 以后， 李 阿姨 给 女儿 打 电话： “我 在 公园 里 找到 了 一 个 很 合适 的 人。” || Half a year later Auntie Li called her daughter: "I've found a very suitable person in the park."
+> “妈！ 你 找 的 人 我 不 见！” || "Mom! I'm not going to meet anyone you find!"
+> “不 是 给 你 找 的，” 李 阿姨 说， “是 给 我 自己 找 的。” || "I didn't find him for you," said Auntie Li. "I found him for myself."
+q: 来 人民公园 的 人 大部分 是 谁？ | 想 给 子女 找 对象 的 父母 | 想 买 伞 的 人 / 没有 工作 的 年轻人 / 来 旅行 的 外国人
+q: 李 阿姨 的 女儿 做 什么 工作？ | 她 是 律师 | 她 是 工程师 / 她 是 老师 / 她 是 医生
+q: 坐 在 李 阿姨 旁边 的 人 是 谁？ | 一 个 工程师 的 父亲 | 她 的 女儿 / 一 个 卖 伞 的 / 她 的 老 朋友
+q: 第二 个 周末， 陈 先生 带 来 了 什么？ | 他 自己 做 的 包子 | 他 儿子 的 照片 / 一 把 新 伞 / 一 本 书
+q: 李 阿姨 给 谁 找到 了 合适 的 人？ | 给 她 自己 | 给 她 女儿 / 给 陈 先生 的 儿子 / 给 她 的 朋友
+talk: A friend wants to introduce you to somebody nice. Describe what kind of person you like and don't like, ask about the people your friend has in mind, and find out which one is the one who called last week.

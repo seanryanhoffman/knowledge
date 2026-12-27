@@ -1,0 +1,55 @@
+name: Maybe, so that, I want you to
+goal: Say what you want others to do, what may happen, and ask "Shall I?"
+words: ताकि, सुझाव, अनुरोध, निवेदन, प्रार्थना, दुआ, आशीर्वाद, सुरक्षित, शांति, चैन, उचित, भला, कृपा, ईश्वर, ख़ुदा, कामना, प्रणाम, आज्ञा, अनाज, भगवान करे, दया, मन, मुमकिन, ख़ैर, इज़्ज़त, वचन, आराधना
+- The future without its tail | Take the future and cut off *-गा*, *-गे*, *-गी*: *करूँगा* (I will do) becomes *करूँ*. This short form does not say what will happen, but what may, should or could happen. It has no masculine and feminine, so men and women say the same. Its name in grammar books is the subjunctive.
+t: who | करना | जाना | लेना | होना
+t: मैं | करूँ | जाऊँ | लूँ | होऊँ
+t: तू, वह | करे | जाए | ले | हो
+t: तुम | करो | जाओ | लो | हो
+t: आप, हम, वे | करें | जाएँ | लें | हों
+- Shall I? Shall we? | As a question it asks for a yes: *मैं अंदर आऊँ?* (May I come in?), *चलें?* (Shall we go?), *मैं क्या करूँ?* (What should I do?). At a tea stall you will hear *चाय दूँ?* (Shall I give you tea?). Simple, polite, and used all day long.
+- I want you to | If you want something from another person, join two sentences with *कि*, and put the second verb in this form: *मैं चाहता हूँ कि तुम आओ* (I want you to come). English puts "you to come" into one sentence, and copying that gives nonsense in Hindi. If both verbs have the same person, nothing changes: *मैं आना चाहता हूँ* (I want to come).
+- Tell him to | It is the same with telling, asking and suggesting: *राहुल से कहो कि वह जल्दी आए* (Tell Rahul to come soon). Compare *राहुल ने कहा कि वह जल्दी आएगा* (Rahul said that he will come soon): there someone reports, here someone wants.
+- Maybe, possible, necessary | After *शायद* (maybe) you can use this form or the future: *शायद कल बारिश हो* is a little less sure than *शायद कल बारिश होगी*. After *हो सकता है कि* (it may be that), *मुमकिन है कि* (it's possible that) and *ज़रूरी है कि* (it's necessary that) it is the rule: *हो सकता है कि वह न आए* (He may not come).
+- So that: ताकि | *ताकि* gives the purpose: *धीरे बोलो, ताकि बच्चे न जागें* (Speak softly, so that the children don't wake up). Notice the "not": with this form it is normally *न*, not *नहीं*.
+- Wishes and signs | *भगवान करे कि आप जल्दी ठीक हो जाएँ* (May God grant that you get well soon). Old people bless you with *ख़ुश रहो* (Be happy). With *आप* the form makes a very polite request, so you read it on signs, *कृपया यहाँ न बैठें* (Please do not sit here), and hear it at every station: *यात्री कृपया ध्यान दें* (Passengers, your attention please).
+d: मैं अंदर ___? (आना: may I) | आऊँ | the future without -गा
+d: देर हो रही है। अब घर ___? (चलना: shall we) | चलें | हम
+d: मैं तुम्हें क्या ___? (देना: should I) | दूँ | दूँगा without -गा
+d: मैं चाहता हूँ कि तुम सच ___। (बोलना) | बोलो | two people
+d: मीना चाहती है कि उसका भाई डॉक्टर ___। (बनना) | बने | -
+d: मैं भी भारत ___ चाहता हूँ। (जाना) | जाना | one person: no कि
+d: राहुल से कहो कि वह मुझे फ़ोन ___। (करना) | करे | someone wants something
+d: धीरे बोलो, ताकि बच्चे ___ जागें। (not) | न / ना | न with this form
+d: ज़रूरी है कि आप समय पर ___। (पहुँचना) | पहुँचें | -
+d: हो सकता है कि वे अभी घर पर न ___। (होना) | हों | several, or respect
+d: भगवान करे कि दादी जल्दी ठीक हो ___। (जाना) | जाएँ | respect, so plural
+d: कृपया यहाँ जूते न ___। (पहनना: a polite sign) | पहनें | -
+d: What should I do? (three words) | मैं क्या करूँ? | -
+d: May I open the window? (मैं, without सकना) | मैं खिड़की खोलूँ? / क्या मैं खिड़की खोलूँ? / खिड़की खोलूँ? / मैं खिड़की खोल दूँ? / क्या मैं खिड़की खोल दूँ? | -
+d: I want you to come with me. (तुम, मेरे साथ, आना; a woman speaking) | मैं चाहती हूँ कि तुम मेरे साथ आओ | two people: कि
+d: Tell Meena to wait. (तुम, इंतज़ार करना) | मीना से कहो कि वह इंतज़ार करे / मीना से कहो कि वो इंतज़ार करे / मीना से कहो कि इंतज़ार करे / मीना से इंतज़ार करने को कहो | कहना wants से
+d: It is possible that it will rain tomorrow. (हो सकता है) | हो सकता है कि कल बारिश हो / हो सकता है कल बारिश हो / हो सकता है कि कल बारिश हो जाए | -
+d: Speak slowly so that I understand. (आप, समझना) | धीरे बोलिए ताकि मैं समझूँ / धीरे बोलिए ताकि मैं समझ सकूँ / धीरे-धीरे बोलिए ताकि मैं समझूँ / धीरे-धीरे बोलिए ताकि मैं समझ सकूँ / आप धीरे बोलिए ताकि मैं समझूँ / आप धीरे बोलिए ताकि मैं समझ सकूँ | -
+f: subjunctive : करना, जाना, देना, पीना, सोना
+ok: गी, घड़े, सूखें
+read: दो बेटियाँ, एक आसमान
+> एक औरत की दो बेटियाँ थीं। बड़ी की शादी एक किसान से हुई थी, और छोटी की एक कुम्हार से, जो मिट्टी के घड़े बनाता था। || A woman had two daughters. The older one had married a farmer, and the younger one a potter who made clay pots.
+> एक दिन माँ बड़ी बेटी से मिलने गई। बेटी परेशान थी। || One day the mother went to see the older daughter. The daughter was worried.
+> "माँ, हमारे खेत सूख रहे हैं। दुआ करो कि बारिश हो।" || "Mother, our fields are drying up. Pray that it rains."
+> "ज़रूर करूँगी," माँ ने कहा, और वह छोटी बेटी के घर गई। वहाँ आँगन में सौ नए घड़े धूप में सूख रहे थे। || "I certainly will," said the mother, and she went to the younger daughter's house. There a hundred new pots were drying in the sun in the courtyard.
+> "माँ, दुआ करो कि इस हफ़्ते बारिश न हो। मैं चाहती हूँ कि ये सब घड़े अच्छी तरह सूखें।" || "Mother, pray that it doesn't rain this week. I want all these pots to dry well."
+> माँ मंदिर गई, लेकिन वहाँ वह बहुत देर तक चुप बैठी रही। || The mother went to the temple, but there she sat silent for a very long time.
+> "क्या बात है, बहन?" एक बूढ़ी औरत ने पूछा। || "What's the matter, sister?" asked an old woman.
+> "मैं भगवान से क्या माँगूँ?" माँ ने कहा। "बारिश से एक बेटी हँसेगी और दूसरी रोएगी।" || "What should I ask God for?" said the mother. "With rain, one daughter will laugh and the other will cry."
+> बूढ़ी औरत मुस्कुराई। "भगवान को आराम करने दो। यह ज़रूरी नहीं है कि मौसम बदले। ज़रूरी यह है कि तुम्हारी बेटियाँ बदलें।" || The old woman smiled. "Let God rest. It isn't necessary that the weather change. What is necessary is that your daughters change."
+> अगले दिन माँ ने दोनों बेटियों को बुलाया। "मैं चाहती हूँ कि तुम मुझे एक वचन दो," उसने कहा। || The next day the mother called both daughters. "I want you to give me your word on something," she said.
+> "जिस महीने बारिश हो, बड़ी बहन छोटी को आधा अनाज दे। जिस महीने धूप हो, छोटी बहन बड़ी को आधे पैसे दे, ताकि कोई भूखा न सोए।" || "In a month when it rains, let the older sister give the younger half the grain. In a month when the sun shines, let the younger sister give the older half the money, so that nobody goes to sleep hungry."
+> बेटियों ने एक दूसरे को देखा। "ठीक है, माँ।" || The daughters looked at each other. "All right, Mother."
+> उस रात माँ फिर मंदिर गई। "भगवान, बारिश हो या धूप, जैसा आप चाहें," वह बोली। "बस मेरी बेटियाँ अपना वचन न भूलें।" || That night the mother went to the temple again. "God, let there be rain or sun, as you wish," she said. "Only let my daughters not forget their word."
+q: Why does the older daughter want rain? | The fields are drying up | The pots must cool / She wants to stay at home / The well is dirty
+q: What does the younger daughter need? | Sun for her pots | Rain for her garden / Money for a wedding / A bigger courtyard
+q: Why doesn't the mother know what to pray for? | Any weather hurts one of them | She has forgotten the words / The temple is closed / She doesn't believe in God
+q: What does the old woman say must change? | The daughters | The weather / The mother / The temple
+q: What do the sisters agree on? | Whoever does well shares half with the other | They will change houses / They will both make pots / They will pray together
+talk: You are planning a big birthday party for your grandmother with your family. Say what you want each person to do, ask what you should bring and when you should come, and say what might go wrong and what you hope for.

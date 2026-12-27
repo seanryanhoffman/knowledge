@@ -1,0 +1,72 @@
+name: Getting things done: work, health, paperwork
+goal: Make appointments, see a doctor, look for work and write an official email
+words: dossier, formulaire, document, guichet, préfecture, administration, signature, certificat, courrier, délai, urgence, assurance, ordonnance, médical, comprimé, piqûre, pansement, blessé, blessure, souffrir, soigner, entretien, emploi, employé, employeur, salaire, candidat, candidature, diplôme, stage, formation, congé, disponible, renseignement, plaindre, contacter, procédure, ci-joint, remboursement, mairie
+- On the phone | Say hello, give your name, then say why you are calling: *Bonjour, Anne Martin à l'appareil. Je vous appelle au sujet de mon dossier.* (Hello, this is Anne Martin. I'm calling about my file.) Say *vous* and *madame* or *monsieur* all the way through. It opens more doors than perfect grammar.
+t: you hear or say | meaning
+t: C'est de la part de qui ? | Who's calling?
+t: Ne quittez pas. | Hold the line.
+t: Je vous passe le service. | I'm putting you through to the department.
+t: Je vous entends mal. | I can't hear you well.
+t: Je peux laisser un message ? | May I leave a message?
+- Getting an appointment | *Je voudrais prendre rendez-vous* works for the doctor, the bank and the hairdresser. Then: *Vous auriez quelque chose jeudi ?* (Would you have anything on Thursday?), *Ça me convient* (That suits me). They will ask you to spell your name: *Ça s'écrit comment ?* French phone numbers are read in pairs: *06 12 34* is *zéro six, douze, trente-quatre*.
+- At the doctor's | It hurts is *avoir mal à*, with the article and not "my": *J'ai mal au dos* (My back hurts), *Elle a mal aux dents*. Say since when, with the present: *Je tousse depuis trois jours* (I've been coughing for three days). The doctor writes *une ordonnance*, a prescription. The green *carte Vitale* and a *mutuelle*, an extra insurance, pay most of the bill.
+- Work | You look for *un emploi* or, among friends, *un boulot*. You send *un CV* and *une lettre de motivation*, and with luck you are invited to *un entretien*. An open-ended contract is *un CDI*, the dream of every landlord. A temporary one is *un CDD*. If you are ill, the doctor puts you *en arrêt maladie*, and your time off is *un congé*.
+- The world of papers | Every office wants *une pièce d'identité* (an ID) and *un justificatif de domicile* (proof of address, usually an electricity bill). *Il vous faut ce formulaire* means "You need this form", and *Il manque un document* "A document is missing". Learn that second sentence. You will hear it.
+- Polite and firm | Everything you learned in this level comes together here. The conditional asks, the subjunctive says what has to happen, and *je comprends, mais* keeps the door open.
+t: French | English
+t: Serait-il possible de changer la date ? | Would it be possible to change the date?
+t: J'aimerais que vous me rappeliez. | I would like you to call me back.
+t: Il faudrait que j'aie une réponse avant lundi. | I would need an answer before Monday.
+t: Je comprends, mais je vous l'ai déjà envoyé. | I understand, but I have already sent it to you.
+- An official email | It follows fixed rules, and nobody finds them stiff. If you don't know the name, begin with *Madame, Monsieur,* and never with *Cher monsieur*. End with *Cordialement* and your full name.
+t: part | what you write
+t: why you are writing | Je vous écris au sujet de ...
+t: what is attached | Vous trouverez ci-joint ...
+t: what you ask for | Pourriez-vous me dire si ... ?
+t: thanks in advance | Je vous remercie d'avance.
+t: the end | Cordialement,
+d: Bonjour, je vous appelle au ___ de votre annonce. (about) | sujet | -
+d: Ne ___ pas, je vous passe le service. (quitter, vous) | quittez | hold the line
+d: J'ai mal ___ dos depuis trois jours. (to the) | au | à + le
+d: Vous ___ quelque chose jeudi matin ? (avoir, politely) | auriez | conditional
+d: Il faut que vous ___ ce formulaire. (remplir) | remplissiez | subjunctive
+d: Il me ___ une pièce d'identité. (falloir: I need) | faut | -
+d: J'aimerais que vous me ___ demain. (rappeler) | rappeliez | one l with vous
+d: Vous trouverez mon CV ___. (attached) | ci-joint / en pièce jointe | -
+d: Dès que j'___ les résultats, je vous préviendrai. (avoir) | aurai | dès que + future
+d: Mon dossier ? Je vous ___ ai envoyé il y a un mois. (it) | l' | vous before l'
+d: Elle est en ___ maladie depuis lundi. (off sick) | arrêt / congé | -
+d: I would like to make an appointment. (vouloir) | Je voudrais prendre rendez-vous / Je voudrais prendre un rendez-vous | no article needed
+d: I have a headache. (avoir mal) | J'ai mal à la tête | not "my head"
+d: Who's calling? (part) | C'est de la part de qui ? / De la part de qui ? | -
+d: Could you call me back tomorrow? (vous, pouvoir) | Pourriez-vous me rappeler demain ? / Vous pourriez me rappeler demain ? / Est-ce que vous pourriez me rappeler demain ? | -
+d: I sent you the form two weeks ago. (vous) | Je vous ai envoyé le formulaire il y a deux semaines / Il y a deux semaines, je vous ai envoyé le formulaire / Je vous ai envoyé le formulaire il y a quinze jours | -
+d: A document is missing. (il) | Il manque un document | -
+d: Thank you in advance. (je, vous, remercier) | Je vous remercie d'avance / Je vous remercie par avance | -
+f: present subjunctive : remplir, rappeler, recevoir, envoyer
+f: conditional : pouvoir, avoir, être, savoir
+ok: CV
+read: Le certificat de vie
+> M. Petit a quatre-vingt-un ans. Depuis deux mois, il ne reçoit plus sa retraite. Il téléphone. || Mr. Petit is eighty-one. For two months he hasn't been receiving his pension. He makes a call.
+> Après vingt minutes de musique, quelqu'un répond enfin. || After twenty minutes of music, someone finally answers.
+> Employée: Caisse de retraite, bonjour. C'est à quel sujet ? || Clerk: Pension office, good morning. What is it about?
+> M. Petit: Bonjour, madame. Je n'ai rien reçu depuis le mois d'avril. || Mr. Petit: Good morning, ma'am. I haven't received anything since April.
+> Employée: Ne quittez pas, je regarde votre dossier... Ah. C'est normal, monsieur. Vous êtes mort. || Clerk: Hold the line, I'm looking at your file... Ah. That's normal, sir. You are dead.
+> M. Petit: Pardon ? Mais enfin, madame, je vous parle ! || Mr. Petit: I beg your pardon? But really, ma'am, I'm talking to you!
+> Employée: Et je vous entends très bien. Mais il faudrait que vous nous envoyiez un certificat de vie. || Clerk: And I can hear you very well. But we would need you to send us a certificate of life.
+> M. Petit: Et qui peut me le donner ? || Mr. Petit: And who can give me one?
+> Employée: La mairie. Il faut que vous y alliez vous-même. || Clerk: The town hall. You have to go there yourself.
+> M. Petit: Parce qu'un mort pourrait y envoyer quelqu'un ? || Mr. Petit: Because a dead man could send somebody?
+> Employée: Je comprends, monsieur, mais c'est la règle. || Clerk: I understand, sir, but that's the rule.
+> Le lendemain soir, M. Petit écrit un courriel. || The next evening, Mr. Petit writes an email.
+> « Madame, Monsieur, je vous écris au sujet de ma mort, dont je viens d'apprendre la nouvelle. || "Dear Sir or Madam, I am writing to you about my death, the news of which I have just learned.
+> Vous trouverez ci-joint mon certificat de vie. La mairie me l'a donné ce matin, et le maire m'a serré la main. || Please find attached my certificate of life. The town hall gave it to me this morning, and the mayor shook my hand.
+> J'aimerais que vous me payiez le plus vite possible. À mon âge, on n'aime pas attendre. || I would like you to pay me as soon as possible. At my age, one doesn't like to wait.
+> Je vous remercie d'avance. Cordialement, Georges Petit, vivant. » || Thank you in advance. Kind regards, Georges Petit, living."
+> La réponse arrive trois semaines plus tard : « Monsieur, nous avons le plaisir de vous informer que vous êtes de nouveau vivant depuis lundi. » || The answer comes three weeks later: "Dear Sir, we are pleased to inform you that you have been alive again since Monday."
+q: Pourquoi M. Petit téléphone-t-il ? | Il ne reçoit plus sa retraite | Il cherche un emploi / Il est malade / Il a perdu son certificat
+q: Qu'est-ce qui est écrit dans son dossier ? | Qu'il est mort | Qu'il a déménagé / Qu'il est trop jeune / Qu'il travaille encore
+q: Que doit-il envoyer ? | Un certificat de vie | Une photo du maire / Une ordonnance / Un nouveau contrat
+q: Où doit-il aller lui-même ? | À la mairie | À l'hôpital / À la caisse de retraite / Au cimetière
+q: Quelle est la réponse, trois semaines plus tard ? | Il est vivant depuis lundi | Il doit rappeler demain / Il manque un document / Sa lettre est perdue
+talk: You need an important document from a French office and something is wrong with your file. Call them: say who you are and why you are calling, explain what you have already sent, stay polite but firm, and get an appointment or a date.

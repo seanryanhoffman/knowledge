@@ -7776,9 +7776,9 @@
 ""
 ],
 "diputado": [
-"¡Sí, señor diputado!",
-"Yes, Congressman!",
-""
+"Ha llegado una comisión de diputados.",
+"A committee of congressmen has arrived.",
+2264590
 ],
 "dirección": [
 "Le pregunté si él sabía su dirección.",
@@ -44919,6 +44919,10 @@
 "salar": [
 [
 "salar",
+"salt pan, salt flat"
+],
+[
+"salar",
 "to salt"
 ]
 ],
@@ -45748,6 +45752,10 @@
 [
 "soriano",
 "of, Spain"
+],
+[
+"soriano",
+"Spain"
 ]
 ],
 "sus": [
@@ -47499,6 +47507,10 @@
 ]
 ],
 "california": [
+[
+"californio",
+"Californian"
+],
 [
 "californio",
 "californium"
@@ -51677,6 +51689,10 @@
 "tamal": [
 [
 "tamal",
+"fat"
+],
+[
+"tamal",
 "tamal, tamale"
 ]
 ],
@@ -54202,6 +54218,10 @@
 [
 "matemático",
 "mathematical"
+],
+[
+"matemático",
+"mathematician"
 ]
 ],
 "medir": [
@@ -55578,6 +55598,10 @@
 [
 "tractor",
 "driving"
+],
+[
+"tractor",
+"tractor"
 ]
 ],
 "tuvo": [
@@ -56306,6 +56330,10 @@
 [
 "marciano",
 "Martian, bizarre"
+],
+[
+"marciano",
+"Martian, alien"
 ]
 ],
 "mataron": [
@@ -56454,6 +56482,10 @@
 [
 "oyente",
 "hearing"
+],
+[
+"oyente",
+"listener, hearer"
 ]
 ],
 "papel": [
@@ -65150,6 +65182,10 @@
 [
 "paco",
 "reddish"
+],
+[
+"paco",
+"llama"
 ]
 ],
 "pasa": [
@@ -68006,6 +68042,10 @@
 [
 "revisor",
 "revising"
+],
+[
+"revisor",
+"reviser, ticket inspector"
 ]
 ],
 "riera": [
@@ -70152,6 +70192,10 @@
 [
 "golpeador",
 "hitting, hit"
+],
+[
+"golpeador",
+"kicker, hitter"
 ]
 ],
 "gracias": [
@@ -70374,6 +70418,10 @@
 [
 "malcriado",
 "spoiled, misbehaving"
+],
+[
+"malcriado",
+"one who is spoiled, one who is misbehaving"
 ]
 ],
 "manchado": [
@@ -70742,6 +70790,10 @@
 [
 "serruchar",
 "to saw into pieces"
+],
+[
+"serrucho",
+"handsaw, crosscut saw"
 ]
 ],
 "señoras": [
@@ -71508,6 +71560,10 @@
 [
 "lavandera",
 "wagtail"
+],
+[
+"lavandero",
+"laundryman, laundry worker"
 ]
 ],
 "le": [
@@ -72702,6 +72758,10 @@
 [
 "estadístico",
 "statistic"
+],
+[
+"estadístico",
+"statistician"
 ]
 ],
 "están": [
@@ -73958,8 +74018,12 @@
 ],
 "cuajadas": [
 [
-"cuajar",
-"to curdle, to gel"
+"cuajada",
+"milk curd, a dessert from northern Spain"
+],
+[
+"cuajado",
+"curdled, coagulated"
 ]
 ],
 "cuando": [
@@ -74060,6 +74124,10 @@
 [
 "do",
 "where"
+],
+[
+"do",
+"do, C"
 ]
 ],
 "dos": [
@@ -74196,6 +74264,10 @@
 [
 "golondrina",
 "swallow"
+],
+[
+"golondrino",
+"Of or pertaining to the Bukelism"
 ]
 ],
 "gotas": [
@@ -74744,6 +74816,10 @@
 ],
 "regazo": [
 [
+"regazar",
+"synonym of arregazar"
+],
+[
 "regazo",
 "lap"
 ]
@@ -74898,6 +74974,10 @@
 ],
 "tapias": [
 [
+"tapia",
+"enclosing wall, wall made of adobe bricks"
+],
+[
 "tapiar",
 "enclose, cover"
 ]
@@ -74945,6 +75025,10 @@
 ]
 ],
 "tupidas": [
+[
+"tupido",
+"thick, dense"
+],
 [
 "tupir",
 "to pack tight, to stuff"
@@ -75226,11 +75310,19 @@
 ],
 "aspa": [
 [
+"aspa",
+"cross, St"
+],
+[
 "aspar",
 "to reel, wind up"
 ]
 ],
 "aspas": [
+[
+"aspa",
+"cross, St"
+],
 [
 "aspar",
 "to reel, wind up"
@@ -75451,6 +75543,10 @@
 ]
 ],
 "desaforados": [
+[
+"desaforado",
+"wild, uncontrolled"
+],
 [
 "desaforar",
 "to deprive of"
@@ -75694,6 +75790,10 @@
 [
 "galopar",
 "to gallop"
+],
+[
+"galope",
+"gallop, the fastest gait of a horse"
 ]
 ],
 "gigante": [
@@ -76408,6 +76508,10 @@
 [
 "trance",
 "trance"
+],
+[
+"tranzar",
+"to break, break off"
 ]
 ],
 "tras": [
@@ -76452,6 +76556,10 @@
 [
 "ventura",
 "fortune, chance"
+],
+[
+"venturo",
+"forthcoming, upcoming"
 ]
 ],
 "ver": [

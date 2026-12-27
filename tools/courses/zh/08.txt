@@ -1,0 +1,59 @@
+name: Where things are
+goal: Say where people and things are, where you live and work, and ask the way to a place
+words: 在, 里, 上, 下, 外, 哪儿, 哪里, 这儿, 那儿, 这里, 那里, 里面, 外面, 上面, 下面, 前面, 后面, 左边, 右边, 旁边, 中间, 对面, 附近, 左, 右, 前, 地方, 家里, 在家, 住, 离, 远, 近, 城市, 街, 路, 大学, 公司, 办公室, 医院, 药店, 银行, 超市, 商店, 书店, 饭店, 酒店, 公园, 图书馆, 电影院, 市场, 厕所, 机场, 火车站, 车站, 地铁站, 楼, 楼上, 楼下, 地图
+- *在* is "to be somewhere" | For a place, *是* won't do. *在* (zài) already means "to be at": *我 在 家* (wǒ zài jiā, I'm at home), *他 在 北京* (tā zài Běijīng, He's in Beijing). "Not there" is *不 在*: *她 不 在 家* (tā bù zài jiā, She's not at home). Rule of thumb: *是* tells you what something is, *在* tells you where it is.
+- Where? Here, there | *哪儿* (nǎr) and *哪里* (nǎlǐ) both mean "where". The first is what you hear in Beijing, the second is more usual in the south. As always, the question word stands where the answer will: *洗手间 在 哪儿？* (xǐshǒujiān zài nǎr, Where is the restroom?)
+t: north | south | meaning
+t: 哪儿 (nǎr) | 哪里 (nǎlǐ) | where
+t: 这儿 (zhèr) | 这里 (zhèlǐ) | here
+t: 那儿 (nàr) | 那里 (nàlǐ) | there
+- On, in and under come after the noun | "On the table" is "table-on": *桌子 上* (zhuōzi shàng). "In the refrigerator" is *冰箱 里* (bīngxiāng lǐ), "under the chair" is *椅子 下面* (yǐzi xiàmian). With *在* in front you have a full place: *手机 在 桌子 上* (shǒujī zài zhuōzi shàng, The phone is on the table). Leave out *里* after the names of countries and cities: *在 中国*, never *在 中国 里*.
+t: Chinese | pinyin | meaning
+t: 里, 里面 | lǐ, lǐmian | in, inside
+t: 上, 上面 | shàng, shàngmian | on, above
+t: 下面 | xiàmian | under, below
+t: 前面, 后面 | qiánmian, hòumian | in front, behind
+t: 左边, 右边 | zuǒbian, yòubian | on the left, on the right
+t: 旁边, 对面 | pángbiān, duìmiàn | next to, across from
+- The place comes before the action | English says "I work in Beijing". Chinese first says where, then what: *我 在 北京 工作* (wǒ zài Běijīng gōngzuò). *她 在 家 看书* (tā zài jiā kànshū, She reads at home). If there is a time as well, it goes first: *我 明天 在 家 工作*. "To live" is the big exception, with the place after it: *我 住 在 上海* (wǒ zhù zài Shànghǎi, I live in Shanghai).
+- *在* or *有*? | Both can translate "is". Use *在* when you know the thing and say where it is: *书 在 桌子 上* (The book is on the table). Use *有* when you name a place and say what is there: *桌子 上 有 一 本 书* (There is a book on the table). In Chinese as in English, the thing you already know comes first and the news comes last.
+- Near and far | Distance is measured from a place with *离* (lí): A, *离*, B, then near or far. *我 家 离 学校 很 远* (wǒ jiā lí xuéxiào hěn yuǎn) is "my home is far from the school". *近* (jìn) is "near". "Nearby" is *附近* (fùjìn): *附近 有 银行 吗？* (fùjìn yǒu yínháng ma, Is there a bank nearby?)
+- Sound: light syllables and the northern r | Some syllables have no tone of their own. They are short, and their pitch depends on the one before: after a third tone they hop up a little, as in *椅子* (yǐzi), after the others they drop, as in *桌子* (zhuōzi). Don't stress them. The *儿* in *哪儿* is not a syllable but an r that melts into the vowel: nǎr sounds a bit like "narr", in one beat. If this r is hard for you, use *哪里*, *这里* and *那里*.
+- Characters: things inside a border | A big box all around, 囗, is a border or a wall. *国* (country) and *园* (yuán) in *公园* (park) are places with an edge, and *图* (tú) in *地图* (map) is a drawing in its frame. In *园*, the inside, *元*, gives the sound yuán. Two pairs to keep apart: *左* (left) has 工 under its hand and *右* (right) has 口, a mouth; think of the hand you eat with. *在* (at) and *再* in *再见* sound the same but have nothing else in common.
+d: 我 ___ 家。 (I'm at home.) | 在 | no 是 with a place
+d: 洗手间 在 ___？ (where) | 哪儿 / 哪里 | -
+d: 手机 在 桌子 ___。 (on) | 上 / 上面 | after the noun
+d: 猫 在 椅子 ___。 (under) | 下面 / 下 / 底下 | after the noun
+d: 桌子 上 ___ 一 本 书。 (there is) | 有 | place first, so 有
+d: 我 妈妈 ___ 北京 工作。 (in) | 在 | the place comes before the action
+d: 银行 在 超市 ___。 (next to) | 旁边 | -
+d: 我 家 ___ 学校 很 远。 (from, for distances) | 离 | -
+d: 我 哥哥 ___ 在 上海。 (lives) | 住 | the place can follow 住
+d: Where are you? (to a friend) | 你 在 哪儿 / 你 在 哪里 / 你 在 哪 | -
+d: I'm not at home. | 我 不 在 家 / 我 没 在 家 / 我 不 在 家里 | -
+d: Where is the hospital? | 医院 在 哪儿 / 医院 在 哪里 / 医院 在 哪 | -
+d: The cat is on the bed. | 猫 在 床 上 / 猫 在 床 上面 | -
+d: My dad works at a bank. | 我 爸爸 在 银行 工作 / 我 爸爸 在 银行 上班 / 我 爸 在 银行 工作 / 我 爸 在 银行 上班 | "at bank works"
+d: I live in Shanghai. | 我 住 在 上海 / 我 在 上海 住 / 我 住 上海 | -
+d: There is a dog outside. | 外面 有 一 只[zhī] 狗 / 外面 有 一 条 狗 / 外面 有 只[zhī] 狗 / 外面 有 条 狗 / 外面 有 狗 / 外边 有 一 只[zhī] 狗 | place + 有 + thing
+d: Is there a subway station nearby? | 附近 有 地铁站 吗 / 附近 有没有 地铁站 / 这 附近 有 地铁站 吗 / 这儿 附近 有 地铁站 吗 / 这里 附近 有 地铁站 吗 | -
+f: pinyin : 哪儿, 这里, 旁边, 附近, 学校, 上海
+f: measure words : 公司, 银行, 商店, 地图
+read: 我 的 手机 在 哪儿？
+> 王明: 喂？ 你 在 哪儿？ || Wang Ming: Hello? Where are you?
+> 妻子: 我 在 公司 上班。 你 在 家 吗？ || His wife: I'm at work, at the office. Are you at home?
+> 王明: 在。 我 找 我 的 手机。 桌子 上 没有，床 上 也 没有。 || Wang Ming: Yes. I'm looking for my phone. It's not on the table, and it's not on the bed either.
+> 妻子: 沙发 下面 呢？ || His wife: And under the sofa?
+> 王明: 沙发 下面 只 有 猫。 || Wang Ming: There's only the cat under the sofa.
+> 妻子: 厨房 里 呢？ || His wife: And in the kitchen?
+> 王明: 我 看看 … 冰箱 里 有 你 的 钥匙！ || Wang Ming: Let me look ... Your keys are in the refrigerator!
+> 妻子: 我 的 钥匙 在 冰箱 里？ 为什么？ || His wife: My keys are in the refrigerator? Why?
+> 王明: 我 不 知道。 但是 我 的 手机 在 哪儿？ || Wang Ming: I don't know. But where is my phone?
+> 妻子: 王明，你 现在 用 什么 打电话？ || His wife: Wang Ming, what are you using to make this call?
+> 王明: 我 用 手机 … 没 事，没 事！ 晚上 见！ || Wang Ming: I'm using my ... Never mind, never mind! See you this evening!
+q: Where is Wang Ming's wife? | At her office | At home / In the kitchen / At the supermarket
+q: What is under the sofa? | The cat | The phone / The keys / A book
+q: What does Wang Ming find in the refrigerator? | His wife's keys | His phone / His own keys / The cat
+q: Where is the phone? | In his hand | On the bed / In the kitchen / At his wife's office
+q: How does his wife solve the problem? | She asks what he is calling with | She calls his phone / She comes home / She asks the neighbors
+talk: You have just arrived at a friend's apartment in Beijing and your friend is not at home. Call them: ask where the kitchen things, the restroom and the keys are, and which shops and stations are nearby.

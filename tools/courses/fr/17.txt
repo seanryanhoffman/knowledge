@@ -1,0 +1,72 @@
+name: The past: what happened
+goal: Tell what you did yesterday, last week and two years ago
+words: avant-hier, gagner, essayer, courir, découvrir, rencontrer, quitter, décider, accident, panne, passeport, match, tableau, gardien, voleur, voler, police, mur, vide, photographe, prison, ouvrier, rendez-vous, terminer
+- One past form for "I ate" and "I have eaten" | To tell what happened, French uses the *passé composé*. It has two parts: the present of *avoir* and a past participle, like "I have eaten". But it does the work of the plain past too: *J'ai mangé* is "I ate", "I have eaten" and "I did eat". Even for yesterday you say *Hier, j'ai mangé au restaurant*.
+t: person | parler | meaning
+t: je | j'ai parlé | I spoke, I have spoken
+t: tu | tu as parlé | you spoke
+t: il, elle, on | il a parlé | he spoke
+t: nous | nous avons parlé | we spoke
+t: vous | vous avez parlé | you spoke
+t: ils, elles | ils ont parlé | they spoke
+- Making the participle | Three patterns cover most verbs. In *-er* verbs *parler* and *parlé* sound the same.
+t: verb ends in | participle | examples
+t: -er | -é | trouver, trouvé; acheter, acheté
+t: -ir | -i | finir, fini; dormir, dormi
+t: -re | -u | perdre, perdu; attendre, attendu
+- The irregular ones | The most common verbs have participles of their own. Learn them in groups that rhyme. *Eu* is said like the *u* of *tu*.
+t: in -u | in -is and -it | others
+t: avoir, eu | prendre, pris | être, été
+t: voir, vu | comprendre, compris | faire, fait
+t: boire, bu | mettre, mis | ouvrir, ouvert
+t: lire, lu | dire, dit | offrir, offert
+t: savoir, su | écrire, écrit | découvrir, découvert
+t: pouvoir, pu | conduire, conduit | -
+t: devoir, dû | - | -
+t: vouloir, voulu | - | -
+t: recevoir, reçu | - | -
+t: courir, couru | - | -
+t: pleuvoir, plu | - | -
+- Not | *Ne ... pas* goes around *avoir*, not around the participle: *Je n'ai pas compris* (I didn't understand). *Jamais* (never) and *rien* (nothing) take the place of *pas*: *Je n'ai jamais vu la mer* (I have never seen the sea), *Il n'a rien dit* (He said nothing).
+- Short adverbs go in the middle | *Bien*, *mal*, *déjà* (already), *encore*, *beaucoup*, *trop* and *assez* stand between the two parts: *J'ai bien dormi* (I slept well), *On a déjà mangé* (We've already eaten), *Il n'a pas encore téléphoné* (He hasn't called yet). Words for the time go at the start or the end: *Hier, j'ai travaillé*.
+- When? | *Dernier* follows its noun: *la semaine dernière* (last week), *lundi dernier* (last Monday). "Ago" is *il y a*, and it comes before the time: *il y a deux ans* (two years ago). For how long something lasted, use *pendant*: *J'ai attendu pendant une heure* (I waited for an hour).
+- Pronouns and one spelling rule | *Le*, *la*, *lui* and the others stand before *avoir*: *Je l'ai vu* (I saw him), *Je lui ai parlé* (I spoke to her). The participle normally never changes: *Elle a mangé*. Only when *le*, *la* or *les* (or another direct object) stands before it does it agree, like an adjective: *Ces clés ? Je les ai trouvées*. You rarely hear it, and unit 35 comes back to it.
+d: Hier, j'___ mangé au restaurant. (avoir) | ai | -
+d: Hier soir, nous ___ un taxi. (prendre) | avons pris | -
+d: Tu ___ tes devoirs hier soir ? (finir) | as fini | -ir becomes -i
+d: Ils ___ le match dimanche dernier. (perdre) | ont perdu | -re becomes -u
+d: Vous ___ ce film la semaine dernière ? (voir) | avez vu | -
+d: Lundi dernier, il ___ toute la journée. (pleuvoir) | a plu | -
+d: Elle ___ une longue lettre à sa mère hier. (écrire) | a écrit | -
+d: Hier, mes parents ___ un accident. (avoir) | ont eu | eu sounds like the u of tu
+d: Je n'ai pas ___ ton message. (lire) | lu | -
+d: On a ___ dormi. (well) | bien | short adverbs go in the middle
+d: J'ai commencé ce travail ___ trois mois. (ago) | il y a | before the time
+d: I lost my keys. | J'ai perdu mes clés | -
+d: She didn't understand. | Elle n'a pas compris | ne ... pas around avoir
+d: What did you do yesterday? (to a friend) | Qu'est-ce que tu as fait hier ? / Tu as fait quoi hier ? / Qu'as-tu fait hier ? / Hier, qu'est-ce que tu as fait ? / Hier, tu as fait quoi ? | -
+d: We have already eaten. (on) | On a déjà mangé | -
+d: I have never seen the sea. | Je n'ai jamais vu la mer | -
+d: I bought this coat two years ago. | J'ai acheté ce manteau il y a deux ans / Il y a deux ans, j'ai acheté ce manteau | -
+d: He opened the window. | Il a ouvert la fenêtre | ouvrir, ouvert
+f: passé composé : trouver, choisir, attendre, prendre, mettre, faire, voir, être, avoir, ouvrir
+f: participles : boire, lire, écrire, dire, recevoir, devoir, pouvoir, vouloir
+ok: Vincenzo, Peruggia, Picasso
+read: Qui a volé la Joconde ?
+> Paris, lundi 21 août 1911. Le Louvre est fermé. || Paris, Monday, August 21, 1911. The Louvre is closed.
+> Un ouvrier italien, Vincenzo Peruggia, a décroché la Joconde du mur. Il a mis le tableau sous sa blouse et il a quitté le musée. || An Italian workman, Vincenzo Peruggia, took the Mona Lisa off the wall. He put the painting under his smock and left the museum.
+> Le mardi matin, un peintre a cherché la Joconde. Il a trouvé un mur vide. || On Tuesday morning, a painter looked for the Mona Lisa. He found an empty wall.
+> Il a demandé à un gardien : « Où est la Joconde ? » « Chez le photographe », a répondu le gardien. || He asked a guard, "Where is the Mona Lisa?" "At the photographer's," the guard answered.
+> Mais le photographe n'a pas vu le tableau. Alors le musée a appelé la police. || But the photographer had not seen the painting. So the museum called the police.
+> La police a fermé le Louvre pendant une semaine. Elle a même interrogé Picasso, mais elle n'a rien trouvé. || The police closed the Louvre for a week. They even questioned Picasso, but they found nothing.
+> Après, des milliers de gens ont fait la queue devant le musée. Et ils ont regardé... un mur vide ! || Afterwards, thousands of people lined up outside the museum. And they looked at... an empty wall!
+> Peruggia a gardé la Joconde deux ans dans sa petite chambre, à Paris. || Peruggia kept the Mona Lisa for two years in his small room in Paris.
+> En 1913, il a écrit à un marchand de Florence : « J'ai le tableau. » Le marchand a prévenu la police. || In 1913 he wrote to a dealer in Florence: "I have the painting." The dealer informed the police.
+> Peruggia a dit : « J'ai fait cela pour l'Italie. » Il a passé sept mois en prison. || Peruggia said, "I did it for Italy." He spent seven months in prison.
+> Mais grâce à lui, le monde entier a découvert le visage de la Joconde dans les journaux. || But thanks to him, the whole world discovered the Mona Lisa's face in the newspapers.
+q: How did Peruggia take the painting out? | Under his smock | In a suitcase / Through a window / In a box
+q: Where did the guard think the painting was? | At the photographer's | In Italy / In another room / With the police
+q: What did thousands of people come to see? | The empty wall | A copy / The thief / A painting by Picasso
+q: Where did the painting spend two years? | In a small room in Paris | In Florence / In a prison / In Picasso's house
+q: Why was Peruggia caught? | He wrote to a dealer | A guard saw him / He showed it to friends / He came back to the Louvre
+talk: It is Monday morning. A colleague asks about your weekend. Tell what you did, saw, ate and bought, what you did not do, and ask about your colleague's weekend.

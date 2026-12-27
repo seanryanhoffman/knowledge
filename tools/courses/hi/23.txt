@@ -1,0 +1,66 @@
+name: The one who, the place where
+goal: Join two sentences about the same person, thing, time or place
+words: कहावत, पहेली, जहाँ, जैसे, जैसे ही, जब तक, तब तक, तभी, वही, यही, यहीं, वहीं, उतना, लाठी, मूर्ख, ताक़तवर, ग़ायब, के बदले, मेंढक, कौआ, मकड़ी, चींटी, राह, जादू, राजकुमारी, गरजना, बरसना, सच्चा, लालच, मगर, पंख
+- Two halves that point at each other | English hangs a "who" sentence onto a word: "The boy who is standing there is my brother". Hindi says it in two halves. The first has *जो* (the one that), the second points back with *वह*: *जो लड़का वहाँ खड़ा है, वह मेरा भाई है*. Word for word: "Which boy is standing there, he is my brother."
+- Or after the noun | You can also put it the English way round: *वह लड़का जो वहाँ खड़ा है, मेरा भाई है*. After a thing that has just been named this is very common: *यह वही किताब है जो मैंने कल ख़रीदी थी* (This is the very book that I bought yesterday). Two warnings: Hindi cannot leave the word out, as English does in "the book I bought", and *कौन* only asks questions, so *वह लड़का कौन वहाँ खड़ा है* is wrong.
+- जो changes before small words | Like *वह* and *कौन*, it has a second form: *जिस* for one, *जिन* for several or for respect. *जिस शहर में मैं रहता हूँ, वह बड़ा है* (The city I live in is big). *जिसके पास पैसे हैं, उसके पास समय नहीं है* (He who has money has no time).
+t: small word | one | several, or respect
+t: none | जो | जो
+t: ने | जिसने | जिन्होंने
+t: को | जिसे, जिसको | जिन्हें, जिनको
+t: से | जिससे | जिनसे
+t: का | जिसका | जिनका
+t: में | जिसमें | जिनमें
+- Three families of words | Questions begin with *क*, the first half of such a pair with *ज*, and the answer with *व*, *त* or *उ*. Once you see it, you know a dozen words at once.
+t: question | first half | second half
+t: कौन? who? | जो | वह
+t: कब? when? | जब | तब, तो
+t: कहाँ? where? | जहाँ | वहाँ
+t: कैसा? what kind? | जैसा | वैसा
+t: कितना? how much? | जितना | उतना
+- When: जब ... तब | *जब मैं घर आया, तब सब सो रहे थे* (When I came home, everyone was sleeping). In speech *तब* is often *तो*, or falls away. *जब से* is "since", *जब भी* "whenever". *जैसे ही* is "as soon as": *जैसे ही घंटी बजी, बच्चे भागे*.
+- Until has a नहीं | "Until he comes" is *जब तक वह नहीं आता*, literally "as long as he does not come": *जब तक बारिश नहीं रुकी, तब तक हम अंदर रहे* (Until the rain stopped, we were inside). Without *नहीं* it is "as long as": *जब तक मैं यहाँ हूँ, डरो मत*.
+- Whoever, whatever | Add *भी* or *कुछ*: *जो भी आता है, चाय पीता है* (Whoever comes drinks tea), *जो कुछ मेरे पास है, तुम्हारा है* (Whatever I have is yours). *जहाँ भी* is "wherever". And *वही* (*वह* + *ही*) means "that very one, the same".
+- Proverbs love this | Many sayings are built like this, often without any verb: *जैसा देश, वैसा भेस* (As the country, so the dress: when in Rome). *जो गरजते हैं, वे बरसते नहीं* (Those that thunder don't rain: his bark is worse than his bite).
+d: ___ लड़की वहाँ बैठी है, वह मेरी बहन है। (who) | जो | first half
+d: जो किताब मेज़ पर है, ___ मेरी है। (it) | वह / वो / वही | second half
+d: ___ चाह, वहाँ राह। (where) | जहाँ | where there's a will there's a way
+d: ___ मैं छोटा था, तब यहाँ एक जंगल था। (when) | जब | -
+d: जैसा देश, ___ भेस। (such) | वैसा | जैसा ... वैसा
+d: जिस शहर ___ मैं रहता हूँ, वह बहुत बड़ा है। (in) | में | -
+d: ___ पास पैसे हैं, उसके पास समय नहीं है। (जो + के) | जिसके | उसके points back
+d: ___ यह गीत लिखा है, वह इसी गाँव में रहता है। (जो + ने) | जिसने | -
+d: ये वे लोग हैं ___ मैंने कल बुलाया था। (whom, several) | जिन्हें / जिनको | जिन for several
+d: जब तक बारिश ___ रुकी, तब तक हम अंदर रहे। (until it stopped) | नहीं | until = as long as not
+d: ___ ही घंटी बजी, बच्चे बाहर भागे। (as soon as) | जैसे | -
+d: राहुल ने उतना खाया ___ मैंने। (as much as) | जितना | -
+d: जो गरजते हैं, ___ बरसते नहीं। (they) | वे / वो / वह | -
+d: The man who lives here is a doctor. (आदमी) | जो आदमी यहाँ रहता है, वह डॉक्टर है / जो आदमी यहाँ रहता है, वो डॉक्टर है / वह आदमी जो यहाँ रहता है, डॉक्टर है / वो आदमी जो यहाँ रहता है, डॉक्टर है / यहाँ जो आदमी रहता है, वह डॉक्टर है / यहाँ जो आदमी रहता है, वो डॉक्टर है | -
+d: When I came home, everyone was sleeping. (सब; a man speaking) | जब मैं घर आया, तब सब सो रहे थे / जब मैं घर आया, सब सो रहे थे / जब मैं घर आया, तो सब सो रहे थे / जब मैं घर आया, तब सब लोग सो रहे थे / जब मैं घर आया, सब लोग सो रहे थे / जब मैं घर आया, तो सब लोग सो रहे थे | -
+d: Where there is water, there is life. (ज़िंदगी) | जहाँ पानी है, वहाँ ज़िंदगी है | -
+d: This is the very book that I bought yesterday. (ख़रीदी थी) | यह वही किताब है जो मैंने कल ख़रीदी थी / यह वही किताब है जो कल मैंने ख़रीदी थी / ये वही किताब है जो मैंने कल ख़रीदी थी / ये वही किताब है जो कल मैंने ख़रीदी थी | जो cannot be left out
+d: Whoever has the stick has the buffalo. (the proverb, four words) | जिसकी लाठी उसकी भैंस | might makes right
+f: cases : कहावत, कौआ, चींटी, राजकुमारी
+read: जिसकी लाठी, उसकी भैंस
+> एक किसान ने मेले में एक भैंस ख़रीदी। वह भैंस इतनी सुंदर थी कि जो भी उसे देखता था, रुक जाता था। || A farmer bought a buffalo at the fair. That buffalo was so beautiful that whoever saw it would stop.
+> शाम को किसान जंगल के रास्ते से घर जा रहा था। जहाँ रास्ता सबसे तंग था, वहाँ एक मोटा आदमी खड़ा था। उसके हाथ में एक लंबी लाठी थी। || In the evening the farmer was going home by the forest path. Where the path was narrowest, a fat man was standing. In his hand was a long stick.
+> आदमी: यह भैंस जिसकी भी थी, अब मेरी है। इसे यहीं छोड़ो और जाओ! || Man: Whoever's buffalo this was, now it is mine. Leave it right here and go!
+> किसान: क्यों? || Farmer: Why?
+> आदमी: क्योंकि मेरे पास वह चीज़ है जो तुम्हारे पास नहीं है: एक लाठी। || Man: Because I have the thing that you don't have: a stick.
+> किसान ताक़तवर नहीं था, लेकिन वह मूर्ख भी नहीं था। उसने थोड़ी देर सोचा। || The farmer was not strong, but he was not stupid either. He thought for a little while.
+> किसान: ठीक है, भाई, भैंस तुम्हारी है। लेकिन मैं ख़ाली हाथ घर नहीं जा सकता। मेरी पत्नी क्या कहेगी? भैंस के बदले मुझे कुछ दो। || Farmer: All right, brother, the buffalo is yours. But I can't go home empty-handed. What will my wife say? Give me something in exchange for the buffalo.
+> आदमी: मेरे पास कुछ नहीं है। || Man: I have nothing.
+> किसान: जो तुम्हारे हाथ में है, वही दो। || Farmer: Give me just what is in your hand.
+> आदमी ने सोचा: "जिसके पास ऐसी भैंस है, उसे लाठी क्यों चाहिए?" और उसने लाठी किसान को दी। || The man thought: "Why does someone who has a buffalo like this need a stick?" And he gave the farmer the stick.
+> जैसे ही लाठी किसान के हाथ में आई, उसने उसे ऊपर उठाया। || As soon as the stick was in the farmer's hand, he raised it up.
+> किसान: अब मेरी भैंस को छोड़ो और भागो! || Farmer: Now let go of my buffalo and run!
+> आदमी: लेकिन यह मेरी भैंस है! तुमने ख़ुद मुझे दी थी! || Man: But this is my buffalo! You gave it to me yourself!
+> किसान: जो तुमने मुझे सिखाया, मैं वही कह रहा हूँ: जिसकी लाठी, उसकी भैंस। || Farmer: I am only saying what you taught me: whoever has the stick has the buffalo.
+> जब तक वह आदमी जंगल में ग़ायब नहीं हुआ, तब तक किसान वहीं खड़ा रहा। || Until that man disappeared into the forest, the farmer stayed standing right there.
+> आज भी लोग यह कहावत वहाँ कहते हैं जहाँ क़ानून नहीं, सिर्फ़ ताक़त चलती है। || Even today people say this proverb where not the law but only strength counts.
+q: Where does the fat man wait? | Where the path is narrowest | At the fair / In front of the farmer's house / At the river
+q: What reason does the farmer give for wanting something? | He can't go home empty-handed | He is hungry / He is afraid of the dark / The buffalo was expensive
+q: What does he get for the buffalo? | The stick | Money / Nothing / A promise
+q: Why does the man give it away? | He thinks he no longer needs it | He is afraid of the farmer / He feels sorry / He wants to buy a goat
+q: What does the proverb mean? | The strong one gets what he wants | Animals bring luck / Honest people win / Never go through a forest
+talk: Play a guessing game. Describe a person, a place and a thing without naming them ("The one who ...", "The place where ...", "The thing that ..."), until the tutor guesses. Then guess the tutor's.

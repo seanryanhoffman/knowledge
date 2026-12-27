@@ -1,0 +1,71 @@
+name: Do this, don't do that
+goal: Give directions, advice and orders, and tell people not to worry
+words: éplucher, mélanger, verser, brûler, fondre, coller, sauter, arroser, essuyer, balayer, frotter, vider, retirer, attraper, lâcher, bouger, déranger, calmer, taire, souffler, appuyer, serrer, instruction, patient, tranquille, tradition, balai, éponge, évier, étape
+- Three forms, no subject | A command is the present tense without its subject. *Viens !* (Come!) speaks to a friend, *Venez !* to several people or to someone you call *vous*. The *nous* form means "let's": *Attendons un peu* (Let's wait a bit). In everyday speech people more often say *On attend ?* or *On y va !*
+t: verb | to a friend | let's | vous
+t: parler | parle | parlons | parlez
+t: finir | finis | finissons | finissez
+t: attendre | attends | attendons | attendez
+t: ouvrir | ouvre | ouvrons | ouvrez
+t: aller | va | allons | allez
+- The missing *s* | Verbs in *-er* lose the *s* of *tu*: *tu manges*, but *Mange !* So do *aller* (*Va !*) and verbs such as *ouvrir* and *offrir*, which take the same endings in the present (*Ouvre !*). All others keep it: *Prends !*, *Finis !*, *Fais attention !* (Be careful!). You hear no difference, so this is a mistake that the French make in writing too.
+- Four verbs of their own | *Être*, *avoir* and *savoir* have special forms, and *vouloir* has one that you will see on every sign: *Veuillez patienter* (Please wait). *N'aie pas peur* (Don't be afraid) and *Sois sage* (Be good) are what children hear all day.
+t: verb | to a friend | let's | vous
+t: être | sois | soyons | soyez
+t: avoir | aie | ayons | ayez
+t: savoir | sache | sachons | sachez
+- The pronoun moves behind | Until now pronouns stood before the verb. In a command they come after it, with a hyphen: *Regarde-la !* (Look at her!), *Donne-lui un verre* (Give him a glass). There *me* becomes *moi* and *te* becomes *toi*: *Attends-moi !* (Wait for me!), *Dites-moi tout* (Tell me everything).
+- With *ne ... pas* it moves back | Tell someone not to do something, and everything is normal again: the pronoun stands before the verb, and it is *me* and *te*.
+t: do it | don't do it
+t: Prends-le ! | Ne le prends pas !
+t: Écoutez-moi ! | Ne m'écoutez pas !
+t: Téléphone-lui ! | Ne lui téléphone pas !
+t: Assieds-toi ! | Ne t'assieds pas !
+- Get up, sit down, don't worry | Reflexive verbs keep their pronoun: *Lève-toi !* (Get up!), *Dépêchons-nous !* (Let's hurry!), *Asseyez-vous* (Sit down). English speakers forget it because "get up" has none. *Ne t'inquiète pas* (Don't worry) is one of the most useful sentences in French. Among friends it shrinks to *T'inquiète !*
+- *Vas-y !* | Before *y* and *en* the lost *s* comes back, because it makes the words flow (vah-zee): *Vas-y !* (Go ahead!), *Manges-en !* (Eat some!). To send someone away, use *s'en aller*: *Va-t'en !*, *Allez-vous-en !* (Go away!).
+- Softer than a command | With people you don't know, a bare command is rude. Use a question, *Vous pouvez m'aider ?*, or add *s'il vous plaît*. Signs and recipes often use the plain infinitive: *Ne pas toucher* (Do not touch), *Ajouter le lait* (Add the milk).
+d: ___ la porte, s'il te plaît. (fermer) | Ferme | -er verb: no -s
+d: ___ tes devoirs avant le dîner ! (finir, to your son) | Finis | not an -er verb: keeps its -s
+d: ___ patient, il arrive. (être, to a friend) | Sois | irregular
+d: N'___ pas peur, madame, le chien est gentil. (avoir) | ayez | -
+d: Il est tard. ___ à la maison. (rentrer: let's) | Rentrons | nous form without nous
+d: Tes clés sont sur la table. Prends-___ ! (them) | les | after the verb, with a hyphen
+d: Paul ne sait pas. Explique-___ ! (to him) | lui | -
+d: Attends-___, j'arrive ! (me) | moi | me becomes moi
+d: Ne ___ attends pas, je suis en retard. (me) | m' | with ne ... pas it goes back before the verb
+d: Ce gâteau est très bon. ___-en ! (manger, to a friend) | Manges | -s comes back before en
+d: Tu veux essayer ? ___-y ! (aller) | Vas | -s comes back before y
+d: Hurry up! (to a friend) | Dépêche-toi ! | te becomes toi
+d: Sit down, please. (vous) | Asseyez-vous, s'il vous plaît / S'il vous plaît, asseyez-vous / Assoyez-vous, s'il vous plaît | -
+d: Don't worry. (to a friend) | Ne t'inquiète pas / T'inquiète pas / T'inquiète / Ne t'en fais pas | t' before the verb
+d: Look at me! (to a friend) | Regarde-moi ! | -
+d: Don't touch it! (le four, vous) | Ne le touchez pas ! / N'y touchez pas ! | toucher or toucher à
+d: Give her the keys. (to a friend) | Donne-lui les clés / Donne-lui les clefs | lui is also "to her"
+d: Let's not forget the milk. | N'oublions pas le lait | -
+f: commands : être, avoir, aller, faire, finir, prendre, ouvrir, attendre
+ok: Chandeleur
+read: La première crêpe
+> Le 2 février, en France, c'est la Chandeleur. Ce jour-là, on mange des crêpes. || February 2 is Candlemas, la Chandeleur, in France. On that day people eat crêpes.
+> Hugo veut en faire pour ses amis dans son petit studio. Il téléphone à sa grand-mère. || Hugo wants to make some for his friends in his little studio. He calls his grandmother.
+> Mamie: Écoute-moi bien. Mets la farine dans un grand bol, ajoute les œufs, puis verse le lait. || Grandma: Listen to me carefully. Put the flour in a big bowl, add the eggs, then pour in the milk.
+> Hugo: Attends, ne va pas si vite ! Voilà. C'est tout ? || Hugo: Wait, don't go so fast! There. Is that all?
+> Mamie: Non, mélange bien. Et maintenant, laisse la pâte tranquille une heure. || Grandma: No, mix it well. And now leave the batter alone for an hour.
+> Hugo: Une heure ? Mais mes amis arrivent ! || Hugo: An hour? But my friends are coming!
+> Mamie: Alors, donne-leur du cidre. Et calme-toi. || Grandma: Then give them some cider. And calm down.
+> Une heure plus tard, la poêle est chaude. || An hour later, the pan is hot.
+> Mamie: Fais fondre un peu de beurre et verse la pâte. N'en mets pas trop ! Bien. Prends une pièce dans l'autre main. || Grandma: Melt a little butter and pour in the batter. Don't put in too much! Good. Take a coin in your other hand.
+> Hugo: Une pièce ? Pour quoi faire ? || Hugo: A coin? What for?
+> Mamie: Ne discute pas, c'est la tradition. Si la crêpe retombe dans la poêle, tu as de l'argent toute l'année. Vas-y, fais-la sauter ! || Grandma: Don't argue, it's the tradition. If the crêpe lands back in the pan, you have money all year. Go on, flip it!
+> Hugo compte jusqu'à trois. La crêpe monte, monte encore... et ne redescend pas. || Hugo counts to three. The crêpe goes up, up again... and doesn't come back down.
+> Mamie: Alors ? Dis-moi ! Elle est par terre ? || Grandma: Well? Tell me! Is it on the floor?
+> Hugo: Non. Elle est sur l'armoire. || Hugo: No. It's on top of the wardrobe.
+> Il y a un silence. Puis Mamie se met à rire. || There is a silence. Then Grandma starts to laugh.
+> Mamie: Ne la touche surtout pas ! Chez nous, on mettait toujours la première crêpe sur l'armoire. Elle porte bonheur. || Grandma: Whatever you do, don't touch it! In our family we always put the first crêpe on top of the wardrobe. It brings good luck.
+> Hugo: Ah bon ? Jusqu'à quand ? || Hugo: Really? Until when?
+> Mamie: Jusqu'à l'année prochaine. Mais n'en parle pas à ton propriétaire ! || Grandma: Until next year. But don't tell your landlord about it!
+q: Pourquoi Hugo fait-il des crêpes ? | C'est la Chandeleur | C'est son anniversaire / Il n'a plus de pain / Sa grand-mère vient dîner
+q: Que doit-il faire pendant que la pâte attend ? | Donner du cidre à ses amis | Acheter des œufs / Ranger son studio / Laver la poêle
+q: Qu'est-ce qu'il a dans l'autre main ? | Une pièce | Une assiette / Son téléphone / Un œuf
+q: Où est la première crêpe ? | Sur l'armoire | Dans la poêle / Par terre / Dans la rue
+q: Que dit la grand-mère à la fin ? | De laisser la crêpe où elle est | De la manger tout de suite / De nettoyer l'armoire / De la montrer au propriétaire
+talk: A friend who can't cook calls you from the kitchen. Tell them step by step how to make your favorite dish, warn them what not to do, and calm them down when something goes wrong.

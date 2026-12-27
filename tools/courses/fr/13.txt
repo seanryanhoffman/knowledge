@@ -1,0 +1,65 @@
+name: Where adjectives stand
+goal: Describe people and places in detail
+words: nouveau, vieux, joli, gros, large, étroit, court, lourd, léger, mince, laid, moche, timide, poli, fier, riche, pauvre, méchant, paresseux, calme, sombre, brun, blond, barbe, moustache, magnifique, énorme, bavard, têtu, ancien, bizarre, facteur, pierre, palais, construire
+- After the noun is normal | English says "a red car", French says *une voiture rouge*. Most adjectives follow the noun, and always those for color, nationality and shape: *un vin italien* (an Italian wine), *une table ronde* (a round table), *une rue calme* (a quiet street). When in doubt, put it after.
+- The short, common ones go before | A small group stands in front of the noun, as in English. They are about beauty, age, goodness and size: *beau*, *joli*, *jeune*, *vieux*, *nouveau*, *bon*, *mauvais*, *petit*, *grand*, *gros*, *long*. So you can have one on each side: *un petit chien noir* (a small black dog), *une jolie maison blanche* (a pretty white house). Numbers like *premier* and *deuxième* go before too.
+- *Bel*, *nouvel*, *vieil* | Before a masculine word that starts with a vowel sound, three adjectives take a special form, so that the words flow together. It sounds exactly like the feminine: *un bel homme* (behl OM). These forms are only for the singular: *de beaux hommes*.
+t: masculine | before a vowel sound | feminine | plural, m. and f.
+t: un beau jardin | un bel hôtel | une belle ville | beaux, belles
+t: un nouveau vélo | un nouvel ami | une nouvelle idée | nouveaux, nouvelles
+t: un vieux pont | un vieil arbre | une vieille photo | vieux, vieilles
+- Feminine forms to know | Most adjectives just add *-e*. These groups change more.
+t: masculine | feminine | meaning
+t: sérieux | sérieuse | serious
+t: sportif | sportive | athletic
+t: gentil | gentille | kind
+t: bon | bonne | good
+t: fier | fière | proud
+t: long | longue | long
+t: blanc | blanche | white
+t: doux | douce | soft, gentle
+t: fou | folle | crazy
+- *Des* becomes *de* | When a plural adjective stands before the noun, *des* turns into *de*: *des maisons*, but *de belles maisons* (beautiful houses). If the adjective comes after, nothing happens: *des maisons blanches*. In quick speech people often say *des belles maisons*; write *de*.
+- Same word, two places, two meanings | A few adjectives change their meaning with their place. After the noun they are literal, before it they are more of a judgment.
+t: before the noun | after the noun
+t: mon ancienne école, my former school | une maison ancienne, a very old house
+t: ma propre chambre, my own room | une chambre propre, a clean room
+t: un pauvre homme, a poor man (I pity him) | un homme pauvre, a poor man (no money)
+t: un grand homme, a great man | un homme grand, a tall man
+t: cher ami, dear friend | un hôtel cher, an expensive hotel
+- Describing a face | Eyes and hair take *avoir* and the article: *Elle a les yeux verts et les cheveux courts* (She has green eyes and short hair). *Cheveux* is plural in French, so the adjective is too. *Marron* (brown) and *orange* never change: *les yeux marron*. For a person's hair color use *brun*, *blond* or *roux* (red): *Il est brun*, *Elle est rousse*.
+d: C'est un ___ hôtel. (beau) | bel | before a vowel sound
+d: J'ai un ___ ordinateur. (nouveau) | nouvel | -
+d: Ils ont une ___ voiture. (vieux) | vieille | feminine
+d: Elle habite dans une maison ___. (blanc) | blanche | -
+d: Ma voisine est très ___. (paresseux) | paresseuse | -eux, -euse
+d: Paul a les cheveux ___. (court) | courts | hair is plural
+d: Il y a ___ fleurs rouges sur la table. (des or de) | des | the adjective comes after
+d: Nous avons ___ bons amis à Nice. (des or de) | de | the adjective comes before
+d: Elle porte une ___ robe noire. (long) | longue | the u keeps the g hard
+d: He has a small black dog. | Il a un petit chien noir | size before, color after
+d: I'm looking for a quiet street. (calme) | Je cherche une rue calme | -
+d: My sister has brown eyes. (marron) | Ma sœur a les yeux marron | marron never changes
+d: She is tall and blond. | Elle est grande et blonde | -
+d: It's an old tree. (c'est) | C'est un vieil arbre | -
+d: They are beautiful houses. (ce sont, beau) | Ce sont de belles maisons | des becomes de
+d: He has a gray beard. | Il a une barbe grise / Il a la barbe grise | barbe is feminine
+d: It's my former school. (c'est) | C'est mon ancienne école | before the noun: former
+ok: Ferdinand, Hauterives
+read: Le palais du facteur
+> Ferdinand Cheval est un facteur de campagne. C'est un homme mince et sérieux, avec une grosse moustache. || Ferdinand Cheval is a country mailman. He is a thin, serious man with a big mustache.
+> Tous les jours, il marche trente kilomètres sur de petits chemins, avec un sac lourd sur le dos. || Every day he walks thirty kilometers on small paths, with a heavy bag on his back.
+> Un jour de 1879, il tombe presque à cause d'une pierre. C'est une pierre bizarre, mais très belle. || One day in 1879, he almost falls because of a stone. It is a strange stone, but very beautiful.
+> Le lendemain, il trouve d'autres belles pierres au même endroit. Alors il a une idée folle : construire un palais dans son jardin. || The next day he finds other beautiful stones in the same place. So he has a crazy idea: to build a palace in his garden.
+> Le jour, il porte des lettres. Le soir, il travaille seul, avec une petite lampe. || By day he carries letters. In the evening he works alone, with a small lamp.
+> Dans le village, les gens disent : « Pauvre homme ! Il est fou. » || In the village people say, "Poor man! He's crazy."
+> Mais Ferdinand est têtu. Il travaille trente-trois ans. || But Ferdinand is stubborn. He works for thirty-three years.
+> À la fin, le palais est énorme. Il a de hautes tours, des animaux bizarres et trois géants. || In the end the palace is enormous. It has high towers, strange animals and three giants.
+> Aujourd'hui, des gens du monde entier viennent dans ce petit village, Hauterives, et visitent le « Palais idéal ». || Today people from all over the world come to this small village, Hauterives, and visit the "Ideal Palace".
+> Et la première pierre ? Elle est toujours là, dans le palais du vieux facteur. || And the first stone? It is still there, in the old mailman's palace.
+q: What was Ferdinand Cheval's job? | He delivered letters | He built houses / He was a gardener / He sold stones
+q: What gave him the idea? | A strange stone on his way | A book about palaces / A dream about giants / A letter from Paris
+q: What did the people of the village think? | He was crazy | He was rich / He was a great artist / He was lazy
+q: How long did he work on his palace? | Thirty-three years | One year / Three years / Seventy-nine years
+q: Where is the palace? | In a small village | In Paris / On a mountain / By the sea
+talk: A friend is picking up someone you know at a busy train station. Describe that person so well that your friend can't miss them: face, hair, clothes, character. Then swap roles.

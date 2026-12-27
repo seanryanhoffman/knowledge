@@ -1,0 +1,91 @@
+name: Traditional characters, Taiwan and Hong Kong
+goal: Read a menu and a message in traditional characters, and get along with the words people use in Taipei and Hong Kong
+words: 港, 岛屿, 海峡, 同胞, 殖民地, 港口, 方言, 风俗, 差异, 差距, 通用, 印刷, 书籍, 口味, 地带, 沿海, 语气, 误解, 惊喜, 温和, 善良, 亲切, 热心, 住宅, 屋子, 祖先, 老家, 煮, 暖, 半夜, 清晨, 时尚, 心灵, 注重, 好容易
+ok: 吃到[chīdào], 看得懂[kàndedǒng], 林[Lín], 台北[Táiběi], 台湾[Táiwān], 繁体字[fántǐzì], 简体字[jiǎntǐzì], 小本子[xiǎo běnzi], 土豆[tǔdòu], 姜汤[jiāngtāng]
+- Who writes what | In the 1950s and 60s the mainland simplified some 2,000 characters. Singapore and Malaysia followed; Taiwan, Hong Kong and Macau, and many Chinese abroad, kept the old forms. *简体字* are the simplified, *繁体字* the traditional ones. Most common characters are the same in both, or nearly so. If you can read one kind, a few weeks of menus and subtitles will give you the other. Nobody expects you to write both: every phone switches with one tap.
+- The parts give it away | Most differences come from a few parts that were simplified everywhere they stand. Learn these and you have hundreds of characters at once.
+t: simplified | traditional | example
+t: 讠 speech | 言 | 说 說[shuō]
+t: 饣 food | 食 | 饭 飯[fàn]
+t: 钅 metal | 金 | 钱 錢[qián]
+t: 纟 silk | 糸 | 红 紅[hóng]
+t: 门 gate | 門[mén] | 问 問[wèn]
+t: 车 vehicle | 車[chē] | 辆 輛[liàng]
+t: 见 to see | 見[jiàn] | 现 現[xiàn]
+t: 贝 shell | 貝[bèi] | 贵 貴[guì]
+t: 马 horse | 馬[mǎ] | 吗 嗎[ma]
+- The everyday ones to learn one by one | These look different enough to stop you, and they are everywhere.
+t: simplified | traditional | meaning
+t: 学 | 學[xué] | to learn
+t: 国 | 國[guó] | country
+t: 会 | 會[huì] | can, will
+t: 这 | 這[zhè] | this
+t: 对 | 對[duì] | right
+t: 听 | 聽[tīng] | to hear
+t: 买 | 買[mǎi] | to buy
+t: 飞 | 飛[fēi] | to fly
+- Two characters that became one | Sometimes the reform gave two old characters one simple form. Going from traditional to simplified is therefore easy, the other way takes care, and automatic conversion gets it wrong now and then.
+t: simplified | traditional 1 | traditional 2
+t: 发 | 發[fā] to send out | 髮[fà] hair
+t: 后 | 後[hòu] after | 后 empress
+t: 面 | 麵[miàn] noodles | 面 face
+t: 里 | 裡[lǐ] inside | 里 a Chinese mile
+t: 干 | 乾[gān] dry | 幹[gàn] to do
+- Same thing, other word | Mandarin in Taiwan (*国语*) and on the mainland (*普通话*) are as close as British and American English. The words that differ are mostly those for new things.
+t: mainland | Taiwan | meaning
+t: 地铁 | 捷运[jiéyùn] | subway
+t: 出租车 | 计程车[jìchéngchē] | taxi
+t: 自行车 | 脚踏车[jiǎotàchē] | bicycle
+t: 视频 | 影片[yǐngpiàn] | video
+t: 软件 | 软体[ruǎntǐ] | software
+t: 打印 | 列印[lièyìn] | to print
+t: 土豆 | 马铃薯[mǎlíngshǔ] | potato (土豆 is a peanut in Taiwan)
+t: 早上 好 | 早安[zǎo'ān] | good morning
+- How it sounds in Taipei | The tongue curls back less, so *是* comes close to "sì", and nobody adds *儿*. Some readings differ: *垃圾* is lèsè there, *和* between two nouns can be hàn. The tone is soft, with *喔*, *啦* and *耶* at the end. And in casual speech *有* marks what has happened: *我 有 看 过* for *我 看 过*. You will be understood with the Mandarin of this course everywhere; just listen, and borrow the words you hear.
+- Hong Kong and Cantonese | In Hong Kong people speak Cantonese at home and at work. It has six tones, keeps old endings such as -p, -t and -k, and can't be understood by someone who only knows Mandarin. In writing, newspapers and letters use standard Chinese in traditional characters, while chats and ads often spell out Cantonese. Mandarin has taken over a few words from there: *买单* (to ask for the bill), *巴士* (bus) and *打的* (to take a taxi).
+- Characters: a poem to practice on | Every schoolchild on both sides of the Taiwan Strait knows this poem by Wang Zhihuan, written in the early 8th century at a tower above the Yellow River. Cover the right column and read the traditional text first.
+t: traditional | simplified | English
+t: 白日依山盡[báirì yī shān jìn] | 白日 依 山 尽 | The white sun sinks behind the hills,
+t: 黃河入海流[Huánghé rù hǎi liú] | 黄河 入 海 流 | the Yellow River flows into the sea.
+t: 欲窮千里目[yù qióng qiān lǐ mù] | 欲 穷 千 里 目 | To see a thousand miles and more,
+t: 更上一層樓[gèng shàng yī céng lóu] | 更 上 一 层 楼 | climb one more flight of stairs.
+d: Write in simplified characters: 學生[xuéshēng] (student) | 学生 | -
+d: Write in simplified characters: 中國[Zhōngguó] (China) | 中国 | -
+d: Write in simplified characters: 說話[shuōhuà] (to speak) | 说话 | the speech part 言 becomes 讠
+d: Write in simplified characters: 買東西[mǎi dōngxi] (to go shopping) | 买 东西 | -
+d: Write in simplified characters: 對不起[duìbuqǐ] (sorry) | 对不起 | -
+d: Write in simplified characters: 頭髮[tóufa] (hair) | 头发 | 發 and 髮 are both 发
+d: Write in simplified characters: 牛肉麵[niúròumiàn] (beef noodles) | 牛肉 面 | 麵 and 面 are both 面
+d: 在 台北 坐 “捷运[jiéyùn]”， 在 北京 坐 “___”。 (the mainland word) | 地铁 | -
+d: 台湾 人 说 “计程车[jìchéngchē]”， 北京 人 说 “___”。 (the mainland word) | 出租车 | -
+d: 在 台湾 点 “土豆”， 你 吃到 的 是 ___。 (peanuts) | 花生 | -
+d: 台湾 和 香港 用 ___ 字。 (traditional; two characters) | 繁体 | 繁: complicated, 体: form
+d: “后” 在 “以后” 里 的 繁体字 是 “後[hòu]”， 在 “皇后” 里 写 “___”。 (which character?) | 后 | empress keeps the short form
+d: Not everyone can read traditional characters. (不是, 都, 看得懂, 繁体字) | 不是 每 个 人 都 看得懂 繁体字 / 不是 所有 人 都 看得懂 繁体字 / 不是 所有 的 人 都 看得懂 繁体字 / 不是 人人 都 看得懂 繁体字 / 不是 每 个 人 都 能 看得懂 繁体字 / 不是 谁 都 看得懂 繁体字 | -
+d: Excuse me, where is the subway station? (in Taipei: 请问, 哪里) | 请问， 捷运站[jiéyùnzhàn] 在 哪里？ / 请问 捷运站[jiéyùnzhàn] 在 哪里？ / 请问， 哪里 有 捷运站[jiéyùnzhàn]？ / 请问 哪里 有 捷运站[jiéyùnzhàn]？ | -
+d: The pronunciation is different, but the meaning is the same. (发音, 不同, 意思, 一样) | 发音 不同， 但是 意思 一样 / 发音 不同， 但 意思 一样 / 发音 不同， 意思 一样 / 发音 不同， 可是 意思 一样 / 发音 不同， 不过 意思 一样 / 虽然 发音 不同， 但是 意思 一样 / 虽然 发音 不同， 但 意思 一样 / 发音 不同， 但是 意思 是 一样 的 | -
+d: Hong Kong people speak Cantonese at home. (在 家, 粤语) | 香港 人 在 家 说 粤语 / 香港 人 在 家里 说 粤语 / 香港 人 在 家 讲 粤语 / 香港 人 在 家里 讲 粤语 | 粤语 or 广东话
+f: pinyin : 误解, 方言, 亲切, 差异, 岛屿, 老家
+f: measure words : 屋子, 菜单, 信息
+read: 窝心
+> 那 年 秋天， 我 从 北京 到 台北 做 交换生， 租 了 林 妈妈 家 的 一 间 房。 || That fall I went from Beijing to Taipei as an exchange student and rented a room in Mama Lin's apartment.
+> 第一 天 我 就 闹 了 笑话。 林 妈妈 问 我： “你 要 不 要 吃 土豆？” 我 说 好 啊， 她 端 来 的 却 是 一 盘 花生。 || On the very first day I made a fool of myself. "Would you like some tǔdòu?" Mama Lin asked. Sure, I said, and what she brought was a plate of peanuts.
+> 原来 台湾 的 “土豆” 是 花生， 我 说 的 土豆， 他们 叫 “马铃薯”。 || It turned out that tǔdòu in Taiwan are peanuts, and what I call tǔdòu they call mǎlíngshǔ.
+> 从此 我 准备 了 一 个 小本子， 左边 写 北京 的 说法， 右边 写 台北 的： 地铁 和 捷运[jiéyùn]， 出租车 和 计程车[jìchéngchē]。 || From then on I kept a little notebook, with what people say in Beijing on the left and in Taipei on the right: dìtiě and jiéyùn, chūzūchē and jìchéngchē.
+> 繁体字 也 没有 想象 中 难。 看 了 一 个 月 菜单 和 字幕， 我 差不多 都 能 猜 出来 了。 || Traditional characters weren't as hard as I had imagined either. After a month of menus and subtitles I could guess nearly all of them.
+> 冬天， 林 妈妈 感冒 了， 躺 了 好几 天。 我 照 我 妈 的 办法， 给 她 煮 了 一 锅 姜汤。 || In winter Mama Lin caught a cold and lay in bed for days. I made her a pot of ginger soup, the way my mother does.
+> 晚上， 她 给 我 发 来 一 条 信息： “謝謝[xièxie] 你 的 湯[tāng]， 我 覺得[juéde] 好 窩心[wōxīn]。” || In the evening she sent me a message: "Thank you for the soup, I feel so wōxīn."
+> 我 看 完 心里 一 沉。 在 北京， “窝心” 是 受 了 委屈 又 说 不 出来， 心里 难受。 || When I read it my heart sank. In Beijing, wōxīn means that someone has hurt you and you can't say so, and it eats at you inside.
+> 我 半夜 还 没 睡着： 是 汤 太 辣 了， 还是 我 不 该 用 她 的 厨房？ || In the middle of the night I was still awake. Was the soup too hot? Or shouldn't I have used her kitchen?
+> 第二 天 清晨， 我 敲 她 的 门， 连声 道歉。 || Early the next morning I knocked at her door and apologized over and over.
+> 林 妈妈 听 得 莫名其妙： “你 对 我 这么 好， 干嘛 道歉？” || Mama Lin had no idea what I was talking about. "You're so good to me, what are you apologizing for?"
+> 我 把 手机 拿 给 她 看， 她 笑 得 直 咳嗽： “傻 孩子， 在 台湾， 窝心 就 是 心里 很 温暖 啊！” || I showed her my phone, and she laughed until she coughed. "Silly child, in Taiwan wōxīn means that it warms your heart!"
+> 我 赶紧 拿出 小本子， 在 最后 一 页 写 上： 窝心。 左边： 难受。 右边： 温暖。 || I quickly took out the notebook and wrote on the last page: wōxīn. Left: to feel bad. Right: to feel warm.
+> 林 妈妈 戴 上 眼镜 看 了 看， 拿 过 笔， 在 右边 添 了 一 行[háng] 字： “謝謝[xièxie] 你， 歡迎[huānyíng] 常 回家。” || Mama Lin put on her glasses and had a look, took the pen and added a line on the right: "Thank you, and come home often."
+> 她 指 着 “謝[xiè]” 字 说： “你们 的 ‘谢’ 少 了 好几 笔， 不过， 意思 一 笔 也 没 少。” || She pointed at the character 謝. "Your 谢 is several strokes shorter," she said, "but of the meaning not one stroke is missing."
+q: 林 妈妈 端 来 的 “土豆” 是 什么？ | 花生 | 马铃薯 / 姜汤 / 牛肉面
+q: “我” 为什么 给 林 妈妈 煮 汤？ | 她 感冒 了 | 她 过 生日 / 她 想 学 做饭 / 她 不 喜欢 吃 面
+q: “我” 看 了 信息 以后 为什么 睡不着？ | 以为 林 妈妈 心里 难受 | 不 认识 繁体字 / 汤 喝 多 了 / 想 家 了
+q: 在 台湾， “窝心” 是 什么 意思？ | 心里 觉得 温暖 | 心里 难受 / 心脏 不 舒服 / 觉得 很 无聊
+q: 林 妈妈 最后 那 句 话 想 说 什么？ | 写法 不 一样， 感谢 是 一样 的 | 简体字 写 得 太 快 / “我” 写 错 了 字 / 繁体字 比较 好看
+talk: You have just arrived in Taipei and your landlady is showing you around. Ask the way, order food and talk about what people call things here and on the mainland. The tutor uses the words of Taiwan, and at least one of them leads to a misunderstanding that you clear up.

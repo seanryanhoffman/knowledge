@@ -1,0 +1,70 @@
+name: The Republic and its quarrels
+goal: Follow the news from France: who governs, how school works, what laïcité means and why there is a strike
+words: laïcité, grève, gréviste, syndicat, manif, manifestant, revendication, revendiquer, sénateur, sénat, référendum, réforme, usine, bac, concours, redoubler, solidarité, inégalité, loisir, croyant, banlieue, législatif, préfet, défiler, député, électeur, fiscal, impôt, tarif, démission, foi
+- Who governs | The president is elected directly by the voters for five years and names the prime minister, who leads the government. Parliament has two houses. The *Assemblée nationale* (577 *députés*) can bring the government down, and it has the last word on laws. If the president and the majority in the *Assemblée* are from opposite camps, people speak of *cohabitation*. *Voter une loi* is to pass a law, *voter pour quelqu'un* is to vote for a person.
+t: word | meaning
+t: un député, une députée | a member of the National Assembly
+t: un sénateur, une sénatrice | a senator
+t: le maire | the mayor
+t: le préfet | the state's representative in a department
+t: la gauche, la droite | the left, the right
+t: l'État | the state (with a capital letter)
+- *La laïcité* | The word has no exact English twin; "secularism" comes closest. A law of 1905 separated the churches from the state: the state pays for no religion, favors none, and must leave everyone free to believe or not. (Alsace and part of Lorraine were German then and have kept older rules.) So civil servants show no religious signs at work, and since 2004 pupils in public schools may not wear conspicuous ones. For some French people *laïcité* is above all freedom of conscience, for others it is a rule for shared places. Most debates about it turn on that difference. The adjective is *laïque*: *une école laïque*.
+- School, from three to eighteen | School years are counted downward: a child of eleven enters *la sixième*, and the last year is *la terminale*.
+t: school | ages | ends with
+t: la maternelle | 3 to 6 | -
+t: l'école primaire (du CP au CM2) | 6 to 11 | -
+t: le collège (de la sixième à la troisième) | 11 to 15 | le brevet
+t: le lycée (seconde, première, terminale) | 15 to 18 | le baccalauréat, le bac
+- *Passer un examen* | It means to take an exam, not to pass it. To pass is *réussir*, or simply *avoir*: *Elle a eu son bac !* To fail is *rater*, and to repeat a year is *redoubler*. *Un examen* is passed by everyone who has 10 out of 20. *Un concours* is a competition with a fixed number of places, and the *grandes écoles*, the schools that train much of the elite, choose their students that way.
+- On strike | The right to strike stands in the constitution. *Être en grève* is the state, *faire grève* or *se mettre en grève* the action. You will hear *une manif* for *une manifestation* (a demonstration, a false friend), *défiler* (to march), *les syndicats* (the unions), *une revendication* (a demand). *Faire le pont* is something else: taking the Friday off when Thursday is a holiday.
+- Life in capital letters | Newspapers and offices are full of abbreviations. Some are read as words (*le SMIC*, "smeek"), others letter by letter (*la SNCF*).
+t: letters | stands for | meaning
+t: le SMIC | salaire minimum interprofessionnel de croissance | the minimum wage
+t: un CDI | contrat à durée indéterminée | a permanent job contract
+t: un CDD | contrat à durée déterminée | a fixed-term contract
+t: une HLM, un HLM | habitation à loyer modéré | low-rent public housing
+t: la SNCF | Société nationale des chemins de fer français | the railways
+t: la Sécu | la Sécurité sociale | public health and family insurance
+- One or many? | *Tout le monde*, *la police*, *le gouvernement* and *la famille* are singular in French: *La police a fermé la rue* (The police have closed the street), *Tout le monde est contre*. *Les gens* is plural. After *la plupart des* the verb is plural too: *La plupart des Français sont contre*.
+d: Les conducteurs sont en ___ depuis lundi. (strike) | grève | -
+d: La France est une République ___. (secular) | laïque | same form for masculine and feminine
+d: La loi a été ___ hier soir. (voter: passed) | votée | voter une loi
+d: Demain matin, je ___ un examen. (passer: I'm taking) | passe | to take, not to pass
+d: Ses notes étaient trop mauvaises : elle ___ sa troisième. (redoubler, now) | redouble | -
+d: La plupart des Français ___ contre. (être, now) | sont | la plupart des: plural
+d: Tout le monde ___ en colère. (être, now) | est | singular
+d: La police ___ la rue. (fermer, passé composé) | a fermé | singular
+d: Le président est élu ___ cinq ans. (for) | pour | -
+d: Les syndicats demandent que le gouvernement ___ son projet. (retirer) | retire | demander que + subjunctive
+d: Le jeudi est férié, alors on fait le ___ jusqu'à lundi. (long weekend) | pont | -
+d: The drivers are on strike. (conducteurs) | Les conducteurs sont en grève / Les conducteurs font grève | -
+d: I'm for it, but my brother is against it. (pour, contre) | Je suis pour, mais mon frère est contre | no "it"
+d: She passed her exam. (réussir) | Elle a réussi son examen / Elle a réussi à son examen | -
+d: Most people agree. (la plupart des gens) | La plupart des gens sont d'accord | plural
+d: We are demonstrating against this reform. (on, manifester) | On manifeste contre cette réforme | -
+d: The police have arrived. (la police) | La police est arrivée | singular, feminine
+d: If there hadn't been a strike, I would have taken the train. (il y a, une grève, prendre) | S'il n'y avait pas eu de grève, j'aurais pris le train / S'il n'y avait pas eu une grève, j'aurais pris le train / J'aurais pris le train s'il n'y avait pas eu de grève | unit 31
+f: present : élire, défendre, obtenir, réussir
+f: participles : élire, obtenir, défendre
+read: L'été où la France a vu la mer
+> Au printemps 1936, le Front populaire, une alliance de partis de gauche, gagne les élections. Léon Blum va diriger le gouvernement. || In the spring of 1936 the Popular Front, an alliance of left-wing parties, wins the elections. Léon Blum is going to lead the government.
+> Avant même qu'il soit nommé, des grèves éclatent partout. Bientôt, près de deux millions de salariés ne travaillent plus. || Even before he is appointed, strikes break out everywhere. Soon, nearly two million employees have stopped working.
+> Ce qui surprend, c'est la forme du mouvement. Au lieu de rester chez eux, les grévistes occupent leurs usines. Ils y mangent, ils y dorment, et on y danse au son de l'accordéon. || What is surprising is the form of the movement. Instead of staying at home, the strikers occupy their factories. They eat there, they sleep there, and people dance there to the sound of the accordion.
+> Les patrons, inquiets, veulent négocier. Dans la nuit du 7 au 8 juin, un accord est signé : les salaires vont augmenter et les syndicats auront plus de droits. || The employers, worried, want to negotiate. In the night of June 7 to 8 an agreement is signed: wages will go up and the unions will have more rights.
+> Quelques jours plus tard, le Parlement vote la semaine de quarante heures et deux semaines de congés payés. || A few days later Parliament passes the forty-hour week and two weeks of paid vacation.
+> Deux semaines sans travailler, et payées ! Beaucoup d'ouvriers ont du mal à y croire. || Two weeks without working, and paid! Many workers find it hard to believe.
+> Léo Lagrange, chargé des loisirs et des sports, fait créer un billet de train à tarif réduit. Des centaines de milliers de personnes en profitent dès le premier été. || Léo Lagrange, who is in charge of leisure and sports, has a reduced-price train ticket created. Hundreds of thousands of people take advantage of it from the first summer on.
+> On part en train ou à vélo, avec une tente et une casserole. Beaucoup voient la mer pour la première fois de leur vie. || People set off by train or by bike, with a tent and a saucepan. Many see the sea for the first time in their lives.
+> Tout le monde n'est pas ravi. Dans les stations élégantes, on se plaint de ces nouveaux touristes qui mangent sur la plage. || Not everyone is delighted. In the elegant resorts, people complain about these new tourists who eat on the beach.
+> Tout le monde ne part pas non plus. L'argent manque, et la plupart des familles restent chez elles ou vont voir des parents à la campagne. || Not everyone goes away, either. Money is short, and most families stay at home or go to see relatives in the country.
+> Le gouvernement de Blum tombe un an plus tard, et la guerre approche. || Blum's government falls a year later, and war is approaching.
+> Mais les congés payés, eux, sont restés. De deux semaines, on est passé à trois, à quatre, puis à cinq. || But the paid vacations have stayed. From two weeks they went to three, to four, then to five.
+> Aujourd'hui, quand un Français se plaint des embouteillages du mois d'août, il doit aussi ce plaisir à l'été 36. || Today, when a French person complains about the traffic jams of August, he owes that pleasure, too, to the summer of '36.
+q: Qu'est-ce qui était surprenant dans ces grèves ? | Les grévistes restaient dans les usines | Elles étaient très courtes / Personne n'y participait / Les patrons faisaient grève aussi
+q: Qu'est-ce que le Parlement a voté ? | Deux semaines de congés payés | Cinq semaines de congés payés / La fin des grèves / Des trains gratuits
+q: Qu'a fait Léo Lagrange ? | Il a fait créer un billet moins cher | Il a dirigé les usines / Il a fermé les plages / Il a gagné les élections
+q: Pourquoi beaucoup de familles ne sont-elles pas parties ? | Elles n'avaient pas assez d'argent | Elles n'aimaient pas la mer / Les trains étaient en grève / C'était interdit
+q: Combien de semaines de congés payés y a-t-il aujourd'hui ? | Cinq | Deux / Trois / Quatre
+talk: You are stuck at a station during a strike, next to a traveler who is furious and a student who supports the strikers. Ask what the strike is about, listen to both and give your own opinion.
+ok: Assemblée, Front, Léon, Blum, Léo, Lagrange, CP, CM, SMIC, CDI, CDD, HLM, SNCF, Sécu, République, laïque

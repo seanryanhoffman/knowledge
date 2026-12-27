@@ -1,0 +1,55 @@
+name: He came, she went
+goal: Tell where you went, when you arrived and what happened
+words: सफ़र, उड़ान, पासपोर्ट, वीज़ा, सूटकेस, प्लेटफ़ॉर्म, रेल, सीट, चढ़ना, उतरना, लौटना, निकलना, गिरना, टूटना, भागना, घबराना, थकना, खुलना, गुज़रना, विदेश, विदेशी, परसों, आख़िर, तूफ़ान, जहाज़, किनारा, दूल्हा, दुल्हन, हैरान, मुसीबत, पहुँचना, दुर्घटना, रेगिस्तान, देर
+- One event, finished | *मैं दिल्ली जाता था* tells of a habit. For one thing that happened and was over, Hindi has a short past: *मैं दिल्ली गया* (I went to Delhi). Add an adjective ending to the bare verb. There is no word for "did" and no *है*.
+t: gender | one | several, or with respect
+t: masculine | पहुँचा | पहुँचे
+t: feminine | पहुँची | पहुँचीं
+- It follows the doer | Person makes no difference, gender and number do: *राहुल उठा* (Rahul got up), *मीना उठी*, *बच्चे उठे*, *लड़कियाँ उठीं*. *आप*, *तुम* and *हम* take the plural: *आप कब लौटे?* to a man, *आप कब लौटीं?* to a woman.
+- After a vowel | If the bare verb ends in a vowel, a *य* slips in before *-ā*: *आ* gives *आया*, *सो* gives *सोया*. The other forms are *आए*, *आई*, *आईं*. You will also see *आये* and *आयी*; both spellings are in use.
+- Two that you must simply learn | *जाना* and *होना* have their own past, and you will need them more than all the others.
+t: verb | one man, masculine | men, respect | one woman, feminine | women, respect
+t: जाना | गया | गए | गई | गईं
+t: होना | हुआ | हुए | हुई | हुईं
+- था or हुआ | *था* describes how things were, *हुआ* says that something happened. *पार्टी अच्छी थी* (The party was good), but *कल एक पार्टी हुई* (There was a party yesterday). So "What happened?" is *क्या हुआ?*, and "It rained" is *बारिश हुई*.
+- Which verbs work like this | This simple pattern is for verbs that cannot have an object: going, coming, getting up, falling, sleeping, breaking by itself. *गिलास टूटा* means that the glass broke. Three common verbs belong here although they can have an object: *लाना* (*मैं चाय लाया*, I brought tea), *बोलना* (*वह बोली*, she said) and *भूलना*, which people mostly say with *गया*: *मैं भूल गया* (I forgot). The other verbs with an object need *ने*, the subject of the next unit.
+- To me, in the past | The sentences with *मुझे* follow the same rule, and the verb agrees with the thing: *मुझे चाबी मिली* (I found the key), *मुझे फ़िल्म अच्छी लगी* (I liked the movie), *दो घंटे लगे* (It took two hours). *मिलना* with *से* is to meet someone, and there the doer counts again: *मैं मीना से मिला* (I met Meena).
+- When | *कल* and *परसों* look both ways, and only the verb tells you which: *कल आया* is yesterday, *कल आ रहा है* tomorrow. "Ago" is *पहले*, after the time: *तीन दिन पहले* (three days ago). "Last week" is *पिछले हफ़्ते*, without a word for "in".
+d: राहुल पिछले साल दिल्ली ___। (जाना) | गया | -
+d: मीना पिछले हफ़्ते मुंबई से ___। (लौटना) | लौटी | -
+d: ट्रेन दो घंटे देर से ___। (आना) | आई | ट्रेन is feminine
+d: कल सब मेहमान आठ बजे ___। (पहुँचना) | पहुँचे | several
+d: लड़कियाँ बस से ___। (उतरना) | उतरीं | several women: with the dot
+d: दादी जी सुबह पाँच बजे ___। (उठना) | उठीं | respect: plural
+d: बच्चा सीढ़ी से ___। (गिरना) | गिरा | -
+d: कल रात बहुत बारिश ___। (होना, it happened) | हुई | an event, so not थी
+d: कल मैं दस घंटे ___। (सोना, a man speaking) | सोया | य after a vowel
+d: मुझे सड़क पर एक अँगूठी ___। (मिलना) | मिली | it follows the ring
+d: सफ़र में तीन घंटे ___। (लगना) | लगे | it follows the hours
+d: तीन दिन ___ मैं मुंबई में था। (ago) | पहले | after the time
+d: What happened? | क्या हुआ? | -
+d: When did you arrive? (आप, पहुँचना) | आप कब पहुँचे? / आप कब पहुँचीं? / कब पहुँचे? / कब पहुँचीं? | to a man; to a woman
+d: I went home. (a woman speaking) | मैं घर गई / मैं घर चली गई | no word for "to" with घर
+d: I liked the movie. (अच्छा लगना) | मुझे फ़िल्म अच्छी लगी / मुझे वह फ़िल्म अच्छी लगी / मुझे यह फ़िल्म अच्छी लगी | the movie is the subject
+d: I met Meena yesterday. (a man speaking) | मैं कल मीना से मिला / कल मैं मीना से मिला | to meet someone: से
+d: The guests came three days ago. | मेहमान तीन दिन पहले आए / तीन दिन पहले मेहमान आए | -
+f: simple past : आना, जाना, होना, पहुँचना, उतरना, सोना
+ok: प्लेटफ़ॉर्म
+read: ग़लत स्टेशन
+> रवि ट्रेन से कानपुर जा रहा था। वहाँ उसके दोस्त अमित की शादी थी। रास्ते में उसे नींद आ गई। || Ravi was going to Kanpur by train. It was the wedding of his friend Amit there. On the way he fell asleep.
+> रात के दो बजे ट्रेन रुकी। रवि अचानक उठा, घबराया और जल्दी से उतरा। || At two in the night the train stopped. Ravi suddenly got up, panicked and quickly got off.
+> फिर ट्रेन चली गई। लेकिन यह कानपुर नहीं था! यह एक छोटा गाँव था, और रवि का सूटकेस ट्रेन में था। || Then the train left. But this wasn't Kanpur! It was a small village, and Ravi's suitcase was on the train.
+> प्लेटफ़ॉर्म पर एक बूढ़ा आदमी बैठा था। वह रवि के पास आया। "क्या हुआ, बेटा?" वह बोला। || An old man was sitting on the platform. He came up to Ravi. "What happened, son?" he said.
+> "मैं ग़लत स्टेशन पर उतरा," रवि बोला। "आज मेरे दोस्त की शादी है, और अगली ट्रेन शाम को है।" || "I got off at the wrong station," said Ravi. "Today is my friend's wedding, and the next train is in the evening."
+> बूढ़ा आदमी हँसा। "मेरे घर चलो। आज मेरी बेटी की भी शादी है!" || The old man laughed. "Come to my house. Today is my daughter's wedding too!"
+> रवि उसके साथ गया और दोपहर तक सोया। || Ravi went with him and slept until noon.
+> शाम को बारात आई। संगीत बजा और सब लोग नाचे। दूल्हा घोड़े से उतरा। || In the evening the groom's party came. Music played and everyone danced. The groom got down from his horse.
+> रवि आगे आया, और दोनों बहुत हैरान हुए। दूल्हा अमित था! || Ravi came forward, and both were very surprised. The groom was Amit!
+> "तुम यहाँ मुझसे पहले कैसे पहुँचे?" अमित बोला। "और तुम्हारा सामान कहाँ है?" || "How did you get here before me?" said Amit. "And where is your luggage?"
+> "मेरा सामान कानपुर गया," रवि बोला। "मैं सीधा शादी में आया।" || "My luggage went to Kanpur," said Ravi. "I came straight to the wedding."
+q: Why was Ravi going to Kanpur? | For a friend's wedding | For work / To see his parents / To buy a suitcase
+q: What went wrong? | He got off at the wrong station | He missed the train / He lost his ticket / The train was late
+q: Why did the old man laugh? | His daughter was getting married the same day | Ravi was afraid / He knew Amit / The train came back
+q: Where was the suitcase? | On the train | On the platform / At the old man's house / With Amit
+q: Whom was the old man's daughter marrying? | Amit | Ravi / Ravi's brother / A man from Delhi
+talk: Tell a friend about a trip on which something went wrong: where you went, when you left and arrived, whom you met, what happened and how you got back. Ask about their last trip.

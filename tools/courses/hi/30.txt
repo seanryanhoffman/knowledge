@@ -1,0 +1,73 @@
+name: And then what happened?
+goal: Tell a story in the right order, explain what hurts and get things done in an office
+words: घायल, गंभीर, बेहोश, होश, लक्षण, संक्रमण, चिकित्सा, उपचार, दुखना, जलन, चक्कर, चक्कर आना, तकलीफ़, आवेदन, आख़िरकार, एंबुलेंस, पट्टी, पीड़ा, अंत, शुरुआत, कथा, बीतना, मीटर, एलान, दरअसल, धीरे-धीरे, घाव, हादसा, टक्कर, दस्तावेज़, सहायता, सूचना, संघर्ष, हौसला, साहस, ज़ोर, जल्द से जल्द, फ़ॉर्म
+- The four layers of a story | A good story moves between four past forms. Ask yourself what each sentence does: paint the scene, show someone in the middle of something, push the story on, or step back.
+t: job | form | example
+t: the scene, a habit | था, -ता था | रात थी। बहुत ठंड थी।
+t: in the middle of it | रहा था | सब सो रहे थे।
+t: the next event | short past | अचानक फ़ोन बजा।
+t: what came before | -या था | किसी ने मुझे बताया था।
+- Words that hold it together | Every fairy tale begins with *एक बार की बात है* (Once upon a time). Then you need only a few words. *तभी* and *इतने में* (just then) are the favorites of good storytellers.
+t: Hindi | English
+t: पहले, फिर, उसके बाद | first, then, after that
+t: अचानक, तभी, इतने में | suddenly, just then, at that moment
+t: अगले दिन, कुछ दिन बाद | the next day, a few days later
+t: इसलिए, लेकिन, फिर भी | so, but, even so
+t: आख़िरकार, आख़िर में | at last, in the end
+- What people said stays in their time | English moves back: "She said she was sick". Hindi keeps what she really said: *उसने कहा कि वह बीमार है*. If you say *थी*, it means that she had been sick earlier. Listeners want direct speech anyway, so just quote: *उसने कहा: "मैं बीमार हूँ।"*
+- Keep the talk alive | A silent listener makes Indians nervous. Say *अच्छा?* (Really?), *फिर क्या हुआ?* (Then what happened?), *सच में?* (Seriously?), *हे भगवान!* (Oh my God!). *अच्छा* changes its meaning with the tone: "good", "I see", "oh really".
+- What hurts | Pain sits in the part of the body, and illnesses come to you with *को*: *मेरे सिर में दर्द है* (I have a headache), *मुझे बुख़ार है* (I have a fever). Dizziness comes in the plural: *मुझे चक्कर आ रहे हैं*. "For three days" is *तीन दिन से* with the present, because you still have it: *मुझे तीन दिन से खाँसी है*.
+- At the doctor's | Medicine is eaten or taken in Hindi: *दवा खाना* or *दवा लेना*.
+t: you hear or say | English
+t: क्या तकलीफ़ है? | What seems to be the trouble?
+t: कब से? | Since when?
+t: यहाँ दर्द होता है? | Does it hurt here?
+t: दिन में दो बार, खाने के बाद | twice a day, after meals
+t: घबराने की कोई बात नहीं है। | There's nothing to worry about.
+- Getting things done | In an office say what you want to have made with *बनवाना* (to have something made): *मुझे पासपोर्ट बनवाना है* (I need to get a passport). Then ask until you have a name and a day, and stay friendly.
+t: Hindi | English
+t: इसके लिए किससे मिलना होगा? | Whom do I have to see about this?
+t: कौन-से काग़ज़ चाहिए? | Which papers are needed?
+t: मेरा काम कब तक हो जाएगा? | By when will it be done?
+t: ज़रा देख लीजिए, कुछ हो सकता है? | Would you have a look, can something be done?
+d: एक ___ की बात है: एक राजा था। (once upon a time) | बार / समय | the way tales begin
+d: रात थी, और बहुत तेज़ बारिश हो ___ थी। (the scene) | रही | in the middle of it
+d: मैं सो रहा था। अचानक फ़ोन ___। (बजना: the next event) | बजा | short past
+d: सब लोग बातें कर रहे थे। ___ बिजली चली गई। (just then: two words with में) | इतने में | -
+d: जब एंबुलेंस पहुँची, घायल आदमी को होश आ ___ था। (चुकना) | चुका | it came before
+d: फ़ोन पर मीना ने कहा कि वह बीमार ___। (she said she was sick now) | है | her words stay in the present
+d: मेरे पेट ___ दर्द है। (the small word) | में | pain sits in the body
+d: ___ चक्कर आ रहे हैं। (मैं) | मुझे / मुझको | it comes to me
+d: मुझे तीन दिन ___ बुख़ार है। (for) | से | and I still have it
+d: यह दवा दिन में दो ___ लीजिए। (times) | बार | -
+d: यह गोली खाने ___ बाद लीजिए। (the small word) | के | -
+d: मुझे नया पासपोर्ट ___ है। (have one made) | बनवाना | somebody else makes it
+d: मेरा काम कब ___ हो जाएगा? (by when) | तक | -
+d: Then what happened? | फिर क्या हुआ? / तब क्या हुआ? / उसके बाद क्या हुआ? / तो फिर क्या हुआ? | keep the talk alive
+d: I have a headache. (सिर) | मेरे सिर में दर्द है / मेरे सिर में दर्द हो रहा है / मुझे सिर दर्द है / मुझे सिरदर्द है / मेरा सिर दर्द कर रहा है / मेरा सिर दुख रहा है | -
+d: I've had a cough since yesterday. (खाँसी) | मुझे कल से खाँसी है / कल से मुझे खाँसी है / मुझे कल से खाँसी हो रही है / कल से मुझे खाँसी हो रही है | the present, because you still have it
+d: Whom will I have to see? (मिलना, होगा) | मुझे किससे मिलना होगा? / किससे मिलना होगा? | मिलना wants से
+d: At last the train came. (आख़िरकार, + जाना) | आख़िरकार ट्रेन आ गई / ट्रेन आख़िरकार आ गई | -
+f: simple past : पहुँचना, बीतना, कहना, लेना, होना
+ok: हे, सिरदर्द, दीये, अकबर, बीरबल, जहाँपनाह
+read: बीरबल की खिचड़ी
+> एक बार की बात है। सर्दियों की रात थी, और महल के तालाब का पानी बर्फ़ जैसा ठंडा था। || Once upon a time, it was a winter night, and the water of the palace pond was as cold as ice.
+> बादशाह अकबर ने एलान किया था: "जो आदमी पूरी रात इस पानी में खड़ा रहेगा, उसे सोने के सौ सिक्के मिलेंगे।" || Emperor Akbar had announced: "The man who stands in this water all night will get a hundred gold coins."
+> एक ग़रीब आदमी की बेटी बीमार थी, और दवा के लिए पैसे नहीं थे। वह पानी में उतर गया। || A poor man's daughter was sick, and there was no money for medicine. He got into the water.
+> धीरे-धीरे रात बीतने लगी। उसके पैर दुख रहे थे और वह काँप रहा था, लेकिन वह बाहर नहीं आया। || Slowly the night began to pass. His legs were hurting and he was shivering, but he did not come out.
+> आख़िरकार सुबह हुई। अकबर ने पूछा: "तुमने यह कैसे किया?" || At last morning came. Akbar asked: "How did you do it?"
+> "जहाँपनाह, महल की छत पर एक दीया जल रहा था। उसे देखकर मुझे साहस मिला।" || "Your Majesty, a lamp was burning on the roof of the palace. Seeing it gave me courage."
+> तभी एक मंत्री बोला: "तो इसे दीये से गरमी मिली थी! यह धोखा है।" अकबर ने मंत्री की बात मान ली, और वह आदमी ख़ाली हाथ घर लौट गया। || Just then a minister said: "So he got warmth from the lamp! That is cheating." Akbar agreed with the minister, and the man went home empty-handed.
+> अगले दिन बीरबल महल नहीं आए। उन्होंने संदेश भेजा: "मैं खिचड़ी पका रहा हूँ। खाकर आऊँगा।" || The next day Birbal did not come to the palace. He sent a message: "I am cooking khichdi. I'll come when I have eaten."
+> दोपहर हुई, फिर शाम हुई, लेकिन बीरबल नहीं आए। आख़िर अकबर ख़ुद उनके घर पहुँच गए। || Noon came, then evening came, but Birbal did not come. Finally Akbar went to his house himself.
+> बीरबल ने ज़मीन पर थोड़ी-सी आग जलाई थी। खिचड़ी का बर्तन पाँच मीटर ऊपर एक पेड़ से लटक रहा था! || Birbal had lit a small fire on the ground. The pot of khichdi was hanging from a tree five meters above it!
+> "बीरबल, तुम पागल हो गए हो?" अकबर हँसे। "इतनी दूर से बर्तन को गरमी कैसे मिलेगी?" || "Birbal, have you gone crazy?" laughed Akbar. "How will the pot get any warmth from so far away?"
+> "जहाँपनाह, जैसे उस आदमी को दीये से मिली थी," बीरबल ने जवाब दिया। || "Your Majesty, the way that man got it from the lamp," answered Birbal.
+> अकबर समझ गए। उन्होंने उस आदमी को बुलाकर माफ़ी माँगी और उसे सौ सिक्के दे दिए। कुछ दिन बाद उसकी बेटी भी ठीक हो गई। || Akbar understood. He called the man, apologized and gave him the hundred coins. A few days later his daughter got well too.
+> आज भी जब किसी काम में बहुत देर लगती है, तब लोग कहते हैं: "यह तो बीरबल की खिचड़ी है!" || Even today, when something takes very long, people say: "This is Birbal's khichdi!"
+q: ग़रीब आदमी को पैसे क्यों चाहिए थे? | उसकी बेटी बीमार थी | उसे घर ख़रीदना था / उसे बादशाह को कुछ देना था / उसे खिचड़ी खानी थी
+q: उसे पानी में साहस कैसे मिला? | दूर के एक दीये को देखकर | मंत्री से बात करके / गरम खाना खाकर / गाना गाकर
+q: मंत्री ने क्या कहा? | कि दीये से गरमी मिली थी | कि पानी ठंडा नहीं था / कि आदमी सो गया था / कि बीरबल पागल है
+q: बीरबल की खिचड़ी क्यों नहीं पकी? | आग बर्तन से बहुत दूर थी | बर्तन में पानी नहीं था / बारिश हो रही थी / अकबर ने आग बुझा दी
+q: लोग "बीरबल की खिचड़ी" कब कहते हैं? | जब किसी काम में बहुत देर लगती है | जब खाना बहुत अच्छा होता है / जब कोई बीमार होता है / जब बहुत ठंड होती है
+talk: Tell the tutor about a time when you or somebody you know got sick or hurt on a trip: the scene, what suddenly happened, who helped, what the doctor said, which papers were needed, and how it all ended. The tutor keeps asking "फिर क्या हुआ?".

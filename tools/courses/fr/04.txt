@@ -1,0 +1,59 @@
+name: Verbs in -er
+goal: Say what you and other people do every day
+words: parler, habiter, travailler, étudier, écouter, regarder, manger, commencer, jouer, chanter, danser, chercher, trouver, donner, demander, téléphoner, arriver, rester, rentrer, acheter, payer, marcher, voyager, cuisiner, on, beaucoup, souvent, toujours, maintenant, ensemble, tard, tôt, musique, télé, travail, langue, voisin, pour, chez, magasin, moment, vie, vraiment, plusieurs, comme, tous, vidéo, lire, écrire
+- One verb, six forms | Nine out of ten French verbs end in *-er* and follow one pattern. Take *parler* (par-lay, to speak), drop *-er* and add the ending. Look at the sound column: four of the six forms sound exactly alike.
+t: person | parler | sound | meaning
+t: je | parle | parl | I speak
+t: tu | parles | parl | you speak (one friend)
+t: il, elle, on | parle | parl | he, she speaks; we speak
+t: nous | parlons | par-lohⁿ | we speak
+t: vous | parlez | par-lay | you speak (polite, or several)
+t: ils, elles | parlent | parl | they speak
+- The endings you don't hear | *-e*, *-es* and *-ent* are silent. The *-ent* of *ils parlent* tempts everyone to say "par-lahⁿ"; say (parl). *Parlez* and *parler* also sound alike, both (par-lay). Because the ending says so little, French can't leave out the pronoun the way Spanish does: it is always *je parle*, never *parle* alone.
+- Before a vowel | *Je* becomes *j'*: *j'habite* (zha-beet, I live), *j'écoute*. The s of *nous*, *vous*, *ils* and *elles* wakes up as a z: *nous habitons* (noo-za-bee-tohⁿ). Sometimes that z is all you get: *il habite* (ee-la-beet) is one person, *ils habitent* (eel-za-beet) is several.
+- On, the everyday "we" | In conversation the French say *on* (ohⁿ) much more often than *nous*. Its verb is the one of *il*: *On parle français* (We speak French), *On est fatigués* (We're tired). As you see, an adjective still goes in the plural. *On* can also mean "people", "you" in general: *En France, on mange tard* (In France people eat late). Use *nous* in careful writing.
+- One present for two in English | *Je travaille* (zhuh tra-va-y) means both "I work" and "I'm working". Never translate the "am": *je suis travaille* doesn't exist. To ask a question, just raise your voice at the end: *Tu travailles ?* (Are you working? Do you work?)
+- Small changes of spelling | They keep the sound right. In *nous mangeons* the extra e keeps the g soft (mahⁿ-zhohⁿ), and in *nous commençons* the ç keeps the c an s. Verbs like *acheter* and *préférer* need an open *è* (eh) when the ending is silent, and *appeler* doubles its l for the same reason.
+t: verb | je | nous | meaning
+t: manger | mange | mangeons | to eat
+t: commencer | commence | commençons | to begin
+t: acheter | achète | achetons | to buy
+t: préférer | préfère | préférons | to prefer
+t: appeler | appelle | appelons | to call
+t: payer | paie | payons | to pay
+- Verbs with and without a little word | Some English prepositions are already inside the French verb: *écouter la radio* (to listen to the radio), *regarder une photo* (to look at a photo), *chercher les clés* (to look for the keys). Others need one that English doesn't have: *téléphoner à Paul* (to call Paul). With *jouer*, a game takes *à* and an instrument *de*: *jouer au football*, *jouer du piano*.
+- Often, well, a lot | These words come right after the verb: *Je mange souvent ici* (I often eat here), *Elle chante bien*, *Il parle beaucoup*. English puts "often" and "always" in front of the verb. In French "je souvent mange" is impossible.
+d: Je ___ français. (parler) | parle | -
+d: Tu ___ où ? (habiter) | habites | tu: always an s
+d: Marie ___ la télé. (regarder) | regarde | -
+d: Nous ___ la radio. (écouter) | écoutons | -
+d: Vous ___ beaucoup. (travailler) | travaillez | -
+d: Les enfants ___ dans le jardin. (jouer) | jouent | -ent is silent
+d: On ___ ensemble. (manger) | mange | on takes the il form
+d: Nous ___ tôt. (manger) | mangeons | the e keeps the g soft
+d: J'___ un journal. (acheter) | achète | silent ending: è
+d: Il joue ___ piano. (the instrument) | du | jouer de + le
+d: I live in Paris. | J'habite à Paris / J'habite Paris / Je vis à Paris | -
+d: She is looking for the keys. | Elle cherche les clés / Elle cherche les clefs | "for" is inside chercher
+d: We speak English. (use on) | On parle anglais | -
+d: They sing well. (two women) | Elles chantent bien | -
+d: I often work here. | Je travaille souvent ici / Je travaille ici souvent | souvent after the verb
+d: Are you working? (to a friend) | Tu travailles ? / Est-ce que tu travailles ? / Travailles-tu ? | -
+d: We start tomorrow. (use nous) | Nous commençons demain / Demain, nous commençons | ç before o
+f: present : parler, habiter, manger, commencer, acheter
+read: Le piano
+> Nadia habite à Lyon. Elle travaille dans un hôpital et elle rentre tard. || Nadia lives in Lyon. She works in a hospital and gets home late.
+> Le soir, elle mange, et elle écoute le piano du voisin. Il joue très bien ! || In the evening she eats, and she listens to the neighbor's piano. He plays very well!
+> Nadia aime la musique. Elle chante avec le piano. || Nadia loves music. She sings along with the piano.
+> Un soir, elle arrive chez le voisin avec un gâteau. || One evening she shows up at the neighbor's with a cake.
+> Nadia: Bonsoir, monsieur. C'est pour le piano. Merci ! || Nadia: Good evening, sir. This is for the piano. Thank you!
+> Voisin: Le piano ? Mais c'est la radio, madame. Moi, je joue très mal ! || Neighbor: The piano? But that's the radio, ma'am. I play very badly!
+> Nadia: Oh ! Pardon... || Nadia: Oh! Sorry...
+> Voisin: Et le soir, une femme chante avec la radio. On écoute, ma femme et moi. C'est vous ? || Neighbor: And in the evening a woman sings along with the radio. We listen, my wife and I. Is that you?
+> Nadia: Euh... oui. || Nadia: Uh... yes.
+> Voisin: Vous chantez très bien ! On mange le gâteau ensemble ? || Neighbor: You sing very well! Shall we eat the cake together?
+q: Where does Nadia work? | In a hospital | In a store / At a radio station / In a school
+q: Why does she bring a cake? | To thank him for the music | It is his birthday / She wants to say sorry / She can't play the piano
+q: Where does the piano music really come from? | The radio | The neighbor / The neighbor's wife / A school
+q: What do the neighbors do in the evening? | They listen to Nadia | They play the piano / They sing / They watch TV
+talk: You meet your new neighbor on the stairs. Tell each other where you live and work, what you do in the evening and what you do well or badly, and use on for you and your family.

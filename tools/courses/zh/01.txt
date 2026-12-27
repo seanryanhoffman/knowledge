@@ -1,0 +1,73 @@
+name: Tones and first words
+goal: Say hello, give your name and read the tone marks
+words: 你好, 你, 您, 我, 他, 她, 好, 叫, 姓, 什么, 名字, 呢, 也, 很, 谢谢, 不客气, 再见, 对不起, 没关系, 没问题, 早上好, 晚上好, 晚安, 好的, 请, 请问, 请坐, 请进, 老师, 先生, 女士, 朋友, 同学, 高兴, 认识, 你们, 我们, 他们, 她们, 们, 大家, 欢迎, 好久不见, 早, 喂, 行, 对, 不好意思, 妈妈, 爸爸, 马, 人, 大, 小, 一, 二, 三, 字, 汉字, 拼音
+- Characters and pinyin | Chinese is written in characters, not letters. One character is one syllable, it has a meaning of its own, and you learn to know it on sight. To show how it sounds, this course prints pinyin with it: the official spelling of Chinese in Latin letters. Chinese people use pinyin every day too. On a phone they type nihao, and the phone offers *你好* (nǐ hǎo, hello). You can answer the drills the same way, in characters or in plain pinyin without the marks.
+- Four tones | Every syllable has a melody, its tone, and the tone belongs to the word as much as its vowel does. Say "ma" high and flat and it is mom, say it low and it is a horse. The little mark over the vowel draws the melody for you. English uses the same melodies to show mood; Chinese uses them to tell words apart.
+t: tone | mark | how it goes | example
+t: first | mā | high and flat, like holding one note | 妈 mom
+t: second | má | rising, like a surprised "What?" | 麻 hemp
+t: third | mǎ | low, down in your throat, like a tired "well ..." | 马 horse
+t: fourth | mà | falling fast, like a firm "No!" | 骂 to scold
+t: none | ma | short and light, with no melody of its own | 吗 question word
+- Two third tones in a row | Two low tones side by side are hard to say, so the first one turns into a rising second tone. *你好* is spelled nǐ hǎo but said ní hǎo. In the same way *很 好* (hěn hǎo, very good) is said hén hǎo. The spelling never shows this change, so remember it when you read. Everywhere else, just keep a third tone low; you don't need the dip and rise that many books draw.
+- Letters that fool you | Pinyin looks like English, but some letters stand for other sounds. These are the ones you need for your first words. Unit 3 takes the hardest consonants one by one.
+t: pinyin | sounds like | example
+t: x | "sh" said with a wide smile | 谢谢 (xièxie), thank you
+t: q | "ch" said with a wide smile | 请 (qǐng), please
+t: j | the j in "jeep" | 叫 (jiào), to be called
+t: z | the ds in "kids" | 再见 (zàijiàn), goodbye
+t: r | the r in "run", with a little of the s in "measure" | 人 (rén), person
+t: e | the u in "duh" | 呢 (ne), and ...?
+t: ian | "yen" | 再见 (zàijiàn), goodbye
+t: ui | "way" | 对 (duì), right
+t: ao | the ow in "how" | 好 (hǎo), good
+- Hello, thanks, sorry | *你好* means "you good" and works for anyone at any hour. Say *您* (nín) instead of *你* (nǐ) to be polite to an older person, a customer or a teacher. To greet several people, say *你们 好* (nǐmen hǎo). You can also put a title first: *老师 好* (lǎoshī hǎo, hello, teacher).
+t: you hear or see | pinyin | you say
+t: 谢谢。 Thank you. | xièxie | 不客气。 (bù kèqi) You're welcome.
+t: 对不起。 I'm sorry. | duìbuqǐ | 没关系。 (méiguānxi) It's OK.
+t: 早上好。 Good morning. | zǎoshang hǎo | 早上好。 or just 早。 (zǎo)
+t: 再见。 Goodbye. | zàijiàn | 再见。
+t: 请进。 Please come in. | qǐng jìn | 谢谢。
+- What's your name? | *我 叫 大卫* (wǒ jiào Dàwèi) means "My name is David"; word by word it is "I am called David". There is no extra word for "is". Ask *你 叫 什么 名字？* (nǐ jiào shénme míngzi), "you are called what name?" In Chinese the family name comes first: *王明* (Wáng Míng) belongs to the Wang family. To give only that name, say *我 姓 王* (wǒ xìng Wáng). The polite question is *您 贵姓？* (nín guìxìng), "your honored family name?"
+- Small words, no endings | Chinese words never change their form. *叫* is the same for I, you and she, and there is no "a" or "the". *他* (he) and *她* (she) are both said tā; only the writing tells them apart. For more than one person add *们* (men): *我们* (wǒmen, we), *他们* (tāmen, they). *也* (yě, too) goes before the verb: *我 也 叫 大卫* (My name is David too). *你 呢？* (nǐ ne) gives a question back: "And you?" After the names, say *很 高兴 认识 你* (hěn gāoxìng rènshi nǐ), "Nice to meet you".
+- Characters are built from parts | Don't try to learn characters line by line. Look for parts that come back. *人* (person) becomes thin at the left side of a character, 亻, and you see it in *你*, *他* and *们*, which are all about people. The part 女 (nǚ, woman) is in *她*, in *妈妈* (māma, mom) and in *好*, which shows a woman beside a child, 子. From now on, when you meet a new character, ask first which parts you know.
+d: Hello. (to one person your age) | 你好 | "you good"; said ní hǎo
+d: Hello. (politely, to an older person) | 您 好 | 您 is the polite "you"
+d: Thank you. | 谢谢 / 谢谢 你 / 谢谢 您 | -
+d: Goodbye. | 再见 | -
+d: ___ 好！ (you, several people) | 你们 | 们 makes it more than one
+d: 我 ___ 大卫。 (I'm called David.) | 叫 | no word for "is"
+d: 我 ___ 王。 (My family name is Wang.) | 姓 | 姓 is only for the family name
+d: 你 叫 什么 ___？ (What's your name?) | 名字 | -
+d: 我 很 好，你 ___？ (I'm very well, and you?) | 呢 | 呢 gives the question back
+d: 很 高兴 ___ 你。 (Nice to meet you.) | 认识 | -
+d: 我 ___ 很 高兴。 (I'm happy too.) | 也 | 也 comes before the rest, not at the end
+d: ___ 进！ (Please come in!) | 请 | -
+d: I'm very well. | 我 很 好 | said wǒ hén hǎo
+d: What's your name? (to someone your age) | 你 叫 什么 名字 / 你 叫 什么 | "you are called what name"
+d: My name is David. (use 叫, and 大卫 for David) | 我 叫 大卫 | -
+d: I'm sorry. (you did something wrong) | 对不起 | -
+d: It's OK. (when someone says sorry) | 没关系 / 没事 | -
+d: You're welcome. (when someone thanks you) | 不客气 / 不 谢 / 不用 谢 | -
+f: pinyin : 你好, 谢谢, 再见, 老师, 名字, 高兴
+ok: 大卫[Dàwèi], 王明[Wáng Míng], 李娜[Lǐ Nà], 王[Wáng]
+read: 早上好！
+> 大卫: 你好！ || David: Hello!
+> 王明: 你好！ 请进，请坐。 || Wang Ming: Hello! Please come in, please sit down.
+> 大卫: 谢谢！ 我 叫 大卫。 你 叫 什么 名字？ || David: Thank you! My name is David. What's your name?
+> 王明: 我 姓 王，叫 王明。 || Wang Ming: My family name is Wang, my full name is Wang Ming.
+> 大卫: 你好，王明！ 很 高兴 认识 你。 || David: Hello, Wang Ming! Nice to meet you.
+> 王明: 我 也 很 高兴。 || Wang Ming: I'm happy too.
+> 李娜: 王 老师，早上好！ || Li Na: Teacher Wang, good morning!
+> 大卫: 老师？ 对不起，老师！ 您 好！ || David: Teacher? I'm sorry, teacher! Hello, sir!
+> 王明: 没关系。 早上好，李娜！ || Wang Ming: It's OK. Good morning, Li Na!
+> 李娜: 你好！ 我 叫 李娜。 你 呢？ 你 叫 什么 名字？ || Li Na: Hello! My name is Li Na. And you? What's your name?
+> 大卫: 我 叫 大卫。 你好，李 老师！ || David: My name is David. Hello, Teacher Li!
+> 李娜: 不，不！ 王明，老师。 我，学生！ || Li Na: No, no! Wang Ming, teacher. Me, student!
+> 大卫: 对不起，对不起！ 你好，同学！ || David: Sorry, sorry! Hello, classmate!
+q: What is Wang Ming's family name? | Wang | Ming / Li / David
+q: Who is Wang Ming? | The teacher | A new student / Li Na's father / A doctor
+q: Why does David say sorry? | He talked to the teacher as he would to a classmate | He is late / He forgot the teacher's name / He took the wrong chair
+q: How does David change his greeting for the teacher? | He uses the polite word for "you" | He says good night / He speaks English / He uses the teacher's first name
+q: What is Li Na? | A classmate | A teacher too / David's sister / A visitor from another school
+talk: It is your first day in a Chinese class in Beijing. Greet the teacher and the student next to you, say your name, ask for theirs and say you are happy to meet them.

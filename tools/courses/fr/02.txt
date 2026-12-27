@@ -1,0 +1,62 @@
+name: Things and their gender
+goal: Name the things around you, one or several, with the right word for "the" and "a"
+words: un, deux, le, la, les, des, de, maison, table, chaise, porte, fenêtre, lit, chambre, cuisine, livre, stylo, clé, téléphone, sac, photo, voiture, jardin, homme, femme, garçon, fille, enfant, ami, arbre, fleur, chat, chien, oiseau, animal, hôtel, école, journal, bureau, c'est, voici, dans, sur, sous, mais, problème, question, tasse, lettre, cahier, crayon, ordinateur, salle de bain, appartement, chapeau
+- Every noun has a gender | Every French noun is masculine or feminine, things included: *le livre* (the book) is masculine, *la table* (the table) is feminine. This says nothing about the thing itself. It is a label that decides which words go with the noun. So never learn *table* alone; learn *une table*, as if it were one word.
+- The, a, some | English has one "the" and French has several. In the plural it makes no difference whether the noun is masculine or feminine. English often says just "books", but French needs *des*: *des livres* (books, some books). Listen to the small words, because they carry the information.
+t: English | masculine | feminine
+t: a, an | un livre (aⁿ leevr) | une table (ün tabl)
+t: the (one) | le livre (luh leevr) | la table (la tabl)
+t: the (several) | les livres (lay leevr) | les tables (lay tabl)
+t: some | des livres (day leevr) | des tables (day tabl)
+- L' before a vowel | Before a vowel or a silent h, *le* and *la* both become *l'*: *l'ami* (the friend), *l'école* (the school), *l'hôtel* (loh-tel). That hides the gender, which is one more reason to learn nouns with *un* or *une*. Here you also hear a liaison: *un ami* is (aⁿ-na-mee), with an n that belongs to the next word, and *une amie*, a female friend, is (ü-na-mee). A few words with h, such as *le héros* (the hero), refuse the *l'*; learn those as you meet them.
+- You hear the plural at the front | Most nouns add *-s*, and it is silent. *Livre* and *livres* sound exactly the same, so only *le* (luh) or *les* (lay) tells you how many. English speakers listen for the end of the word; in French, listen to the start. Before a vowel, *les* and *des* add a z: *les amis* (lay-za-mee), *les enfants* (lay-zahⁿ-fahⁿ, the children), *des hôtels* (day-zoh-tel).
+- Plurals with -x | Nouns in *-eau* and *-eu* take a silent *-x*, and most nouns in *-al* change to *-aux* (oh). Nouns that already end in *-s*, *-x* or *-z* stay as they are: *un bus*, *deux bus* (duh büss, two buses). Two everyday words surprise the ear: *un œuf* (uhf, an egg) but *des œufs* (day-zuh), and *un œil* (uh-y, an eye) but *des yeux* (day-zyuh).
+t: one | several | English
+t: un gâteau | des gâteaux | cake, cakes
+t: un oiseau | des oiseaux | bird, birds
+t: un journal | des journaux | newspaper, newspapers
+t: un animal | des animaux | animal, animals
+- Guess from the ending | The ending often gives the gender away. A final *-e* leans feminine, but it is no proof: *le livre*, *le problème*, *le musée* and *le téléphone* are masculine. English speakers often say "la problème"; it is *le problème*.
+t: ending | gender | examples
+t: -tion, -sion | feminine | la question, la télévision
+t: -té | mostly feminine | la liberté, la santé
+t: -ette | nearly always feminine | la baguette, l'assiette
+t: -age | mostly masculine | le voyage, le fromage (but la page, la plage)
+t: -ment | nearly always masculine | l'appartement, le moment
+t: -eau | mostly masculine | le bureau, le bateau (but l'eau)
+- What is it? | Ask *Qu'est-ce que c'est ?* It looks long but is only three beats: (kes-kuh-seh). Among friends you will also hear *C'est quoi ?* Answer with *c'est* (seh, it is) and, for several things, *ce sont* (suh sohⁿ): *C'est une clé. Ce sont des clés.* In conversation many people say *c'est des clés*. To hand over or show something, use *voici* (vwa-see), "here is".
+- Marie's car | French has no 's. Say "the car of Marie": *la voiture de Marie*, and before a vowel *la voiture d'Anne*. Two pairs melt together, always: *de* and *le* become *du*, *de* and *les* become *des*. So it is *la porte du jardin* (the garden gate) and *la chambre des enfants* (the children's bedroom), but *la clé de la maison* and *la porte de l'école* stay whole.
+d: ___ table (the) | la | une table
+d: ___ livre (a) | un | -
+d: ___ école (the) | l' | before a vowel
+d: ___ fenêtres (the) | les | -
+d: ___ stylos (some) | des | -
+d: ___ question (a) | une | -tion is feminine
+d: ___ problème (the) | le | masculine in spite of the -e
+d: deux ___ (gâteau) | gâteaux | -eau takes a silent -x
+d: les ___ (journal) | journaux | -al becomes -aux
+d: la porte ___ bureau (of the) | du | de + le
+d: a man and a woman | un homme et une femme | -
+d: the door and the window | la porte et la fenêtre | -
+d: Marie's car | la voiture de Marie | there is no 's in French
+d: the children's bedroom | la chambre des enfants | de + les
+d: What is it? | Qu'est-ce que c'est ? / C'est quoi ? | -
+d: It's a bird. | C'est un oiseau | -
+d: These are keys. (start with ce) | Ce sont des clés / Ce sont des clefs | des, where English says nothing
+read: Le dessin de Zoé
+> Zoé: Papa ! Voici un dessin. || Zoé: Daddy! Here is a drawing.
+> Papa: Oh, merci, Zoé ! Qu'est-ce que c'est ? Une maison avec un jardin ? || Dad: Oh, thank you, Zoé! What is it? A house with a garden?
+> Zoé: Non. || Zoé: No.
+> Papa: Ah, c'est un oiseau dans un arbre ! || Dad: Ah, it's a bird in a tree!
+> Zoé: Mais non ! || Zoé: Of course not!
+> Papa: Un bateau sur l'eau ? La tour Eiffel ? Un gâteau ? || Dad: A boat on the water? The Eiffel Tower? A cake?
+> Zoé: Non, non et non ! || Zoé: No, no and no!
+> Papa: Mais là, ce sont des fenêtres, et là, ce sont des fleurs. || Dad: But there, those are windows, and there, those are flowers.
+> Zoé: Papa ! Là, ce sont les yeux, et là, ce sont les cheveux. || Zoé: Daddy! There, those are the eyes, and there, that's the hair.
+> Papa: Les yeux et les cheveux ? Alors, c'est un animal. C'est le chien ! || Dad: The eyes and the hair? Then it's an animal. It's the dog!
+> Zoé: Non, papa. C'est toi ! || Zoé: No, Daddy. It's you!
+q: What does Zoé give her father? | A drawing | A cake / A photo / A flower
+q: What is Dad's first guess? | A house with a garden | A bird in a tree / A boat / The dog
+q: What are the "flowers" really? | Hair | Eyes / Windows / Birds
+q: What is in the picture? | Her father | The dog / The Eiffel Tower / The house
+talk: You and a friend are looking at a messy room and a table full of things. Ask what each thing is and name it, one or several, and say whose it is.

@@ -1,6 +1,6 @@
 How the full language courses (Learn > Languages) are written. tools/build_courses.py reads this folder.
 
-The learner is an American adult who starts from zero and wants real fluency: Spanish to C1 (speak, understand, read, write),
+The learner is an American adult who starts from zero and wants real fluency: Spanish, French, Chinese, Hindi and Arabic to C1 (speak, understand, read, write),
 Latin and Ancient Greek to reading real classical authors and saying things in the language. Plain, friendly, exact English. No filler, no jokes that need explaining.
 
 FILES
@@ -9,6 +9,9 @@ FILES
                        A leading "!" on the line's meaning keeps two words with the same meaning apart on cards; write meanings so that no two are identical.
                        Two Latin words that look the same get a 2 on the second (hic, hic2). Add words at the end of a level's stretch or fix entries,
                        but don't reorder: the units fill up in this order, so words would move to other units.
+                       Chinese:  word | part of speech and measure word (noun 本) | pinyin | meaning
+  <lang>.chars.txt     Chinese only: character | meaning | how it is built (or -), shown on the cards of the words written with it
+  <lang>.said.json     written by the build: how the words that occur are said (Hindi, Chinese), so that it works without the dictionaries. Never edit it.
   <lang>.lines.txt     example sentences:  sentence | English | Author  for real ones, or  sentence | English  written for the course;
                        | for: word  at the end when the script would not see which word it shows
   <lang>.skip.txt      sentences of Tatoeba that must not be used as examples, one per line, exactly
@@ -33,16 +36,30 @@ src: Author, work, place                  only for a real text by someone else (
 q: ¿Adónde va Ana? | Al mercado | A la escuela / A la playa / A casa      4 to 6 questions on the reading: question | right | three wrong
 talk: You meet a neighbor ...             the scene for a spoken conversation with an AI tutor, 1 or 2 sentences, from the learner's side, that forces this unit's grammar
 
-Reading length: Spanish A1 60-110 words, A2 120-180, B1 180-260, B2 260-350, C1 350-450. Latin and Greek units 1-10 50-90 words, 11-20 90-140, 21-30 130-190, 31-40 real texts of 100-220 words.
-Readings should be worth reading: a small story with a turn, a real place, a true piece of history. Mostly words and grammar already met. Questions: in English for Spanish A1-A2 and for Latin and Greek up to unit 20, then in the language (simple).
+Reading length: Spanish, French, Hindi and Arabic A1 60-110 words, A2 120-180, B1 180-260, B2 260-350, C1 350-450. Chinese A1 60-110 words, A2 100-150, B1 150-220, B2 220-300, C1 280-380. Latin and Greek units 1-10 50-90 words, 11-20 90-140, 21-30 130-190, 31-40 real texts of 100-220 words.
+Readings should be worth reading: a small story with a turn, a real place, a true piece of history. Mostly words and grammar already met. Questions: in English for Spanish and French A1-A2, for Chinese, Hindi and Arabic up to unit 25, and for Latin and Greek up to unit 20, then in the language (simple).
 
 SPANISH: Latin American standard as in Mexico, ustedes for all plurals; vosotros is explained and only then used. tú with friends, usted with strangers. All accents and ¿ ¡ right.
 LATIN: strictly classical, about 100 BC to AD 100; no church, medieval or modern Latin. Classical spelling with v and i (never j). Macrons on every long vowel in explanations, tables, drills, answers and written readings; real texts from unit 31 on have none, as in real books. Classical prose usage; no invented words. The checker compares every macron with the dictionary.
 
 GREEK: Attic, the Greek of Plato, Xenophon and Lysias, in full polytonic spelling: breathings, acute, grave (before another word in running text), circumflex, iota subscript, Attic ττ (θάλαττα, πράττω). No long marks. English in answers and questions as for Latin. The first time a word of units 1-5 appears in an explanation, give its sound in brackets in plain English spelling. The checker knows every form with its accent.
 
+FRENCH: everyday French of France, as educated people in Paris speak and write it. tu with friends, vous with strangers. on for "we" from early on, and the dropped ne of speech explained (unit 20). All accents, straight apostrophes ('). A space or none before ? ! : ; doesn't matter: the build prints the French way. The first time a sound rule matters (silent endings, liaison, nasal vowels) say it in plain English spelling in brackets.
+
+CHINESE: Mandarin in simplified characters, as spoken in mainland China, natural and current. Put a SPACE BETWEEN WORDS everywhere, also inside *stars*, tables, drills, answers, questions and readings: *我 想 去 北京。* The build takes the spaces out and writes the pinyin over every word by itself, so never write pinyin in readings or drills. A word is what the word list has as one entry; particles (了 过 着 的 地 得 吗 们 only in 我们 你们 他们), measure words, numbers with their measure word (三 本 书) and directions after verbs (走 进来) stand alone. Fused verbs and results that are one idea stay whole when the dictionary has them (看见, 听懂).
+  The build takes a word's reading from the word list, then the first one in CC-CEDICT. When it is another one here, give it: 长[zhǎng]大, 得[děi], 还[huán], 只[zhī], 觉得 needs nothing. Names: 小明[Xiǎomíng]. In explanations give the pinyin in brackets the first time a word or pattern of units 1-10 appears: *你 好* (nǐ hǎo).
+  In a table with a pinyin column write the pinyin yourself. Fullwidth Chinese punctuation (，。？！) in Chinese text. Drill answers are in characters; the learner may also type pinyin.
+HINDI: everyday Hindi of Delhi, Devanagari only; आप by default, तुम with friends, तू explained and then avoided. The build writes the sound in Latin letters over the line by itself. In explanations give it in brackets the first time a word or pattern of units 1-10 appears: *नमस्ते* (namaste), in this spelling: ā ī ū long, ṭ ḍ ṇ ṛ with the tongue curled back, ṅ for a nasal vowel, ch and chh, sh. Nukta and chandrabindu where standard (ज़, फ़, ड़, हाँ). End sentences with ।. Everyday loanwords from Urdu and English are right: वक़्त, ज़िंदगी, फ़ोन, स्टेशन.
+ARABIC: Modern Standard Arabic, current and natural, fully vowelled: every short vowel, shadda, sukūn, dagger alif (هٰذَا, ذٰلِكَ, لٰكِنَّ), hamza and ة. Do not write case endings on nouns and adjectives before unit 21 (*الْبَيْت كَبِير*, *فِي الْمَدْرَسَة*), except tanwīn that is always said (شُكْرًا, جِدًّا, مَثَلًا) and the indefinite -an that is spelled with an alif (أُرِيدُ كِتَابًا; taught in unit 11, avoided before); verbs always have their full ending (يَكْتُبُ, ذَهَبْتُ), and helping vowels are written (مِنَ الْبَيْت, هَلِ الْبَيْت). From unit 21 on write full endings inside the sentence and a plain consonant at a stop, the way a careful reader says it. The joined alif at the start of a word has its vowel (اِسْم, اُكْتُبْ), after the article الِا (الِاسْم). The learner can switch the vowel signs off and may answer without them, or in Latin letters.
+  The build writes the sound in Latin letters by itself. In explanations give it in brackets the first time a word or pattern of units 1-10 appears: *السَّلَامُ عَلَيْكُمْ* (as-salāmu ʿalaykum), in this spelling: ā ī ū long, ḥ ṣ ḍ ṭ ẓ, ʿ for ع, ʾ for hamza inside a word, kh gh sh th dh.
+  Sections whose heading starts with "In Cairo" teach how the same thing is said in spoken Egyptian Arabic (vowelled the way it is said; they are not checked against the dictionary). From unit 5 on every unit has one, short, with 2 to 5 phrases or a small table in which each Egyptian line has its sound in Latin letters. No drills on them, except in the units that are about Egyptian.
+
 FORM SETS
   es (verbs): present, preterite, imperfect, future, conditional, present subjunctive, imperfect subjunctive, commands, participles
+  fr (verbs): present, imperfect, future, conditional, present subjunctive, passé composé, passé simple, commands, participles
+  zh: measure words (nouns), pinyin (any words: hard sounds and tones)
+  hi (verbs): present, continuous, past habit, simple past, future, subjunctive, commands;  hi (nouns): cases
+  ar (verbs): past, present, subjunctive, jussive, passive past, passive present, commands, participles;  ar (nouns, adjectives): plural
   la (verbs): present, imperfect, future, perfect, pluperfect, future perfect, passive present, passive imperfect, passive future, present subjunctive, imperfect subjunctive, perfect subjunctive, pluperfect subjunctive, passive present subjunctive, passive imperfect subjunctive, imperatives, infinitives, participles
   la (nouns, adjectives, pronouns): cases
   grc (verbs): present, imperfect, future, aorist, perfect; the same with "middle " in front (present, imperfect and perfect middle are also the passive); passive future, passive aorist; present subjunctive, aorist subjunctive, present optative, aorist optative, and the same with "middle "; imperatives, infinitives, participles

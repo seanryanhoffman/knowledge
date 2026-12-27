@@ -1,0 +1,70 @@
+name: What you do every day
+goal: Say what you and other people do, and ask what, where and why
+words: كَتَبَ, قَرَأَ, دَرَسَ, ذَهَبَ, أَكَلَ, شَرِبَ, فَعَلَ, عَمِلَ, عَمَل, فَهِمَ, عَرَفَ, سَكَنَ, سَمِعَ, لَعِبَ, فَتَحَ, جَلَسَ, خَرَجَ, دَخَلَ, رَجَعَ, طَبَخَ, لَبِسَ, ضَحِكَ, تَكَلَّمَ, أَحَبَّ, شَاهَدَ, سَأَلَ, مَاذَا, لِمَاذَا, لِأَنَّ, دَائِمًا, أَحْيَانًا, عَادَةً, كَثِيرًا, جَيِّدًا, اَلْآنَ, جَرِيدَة, رِوَايَة, بَرِيد
+- One verb, eight forms | An Arabic verb changes for the person, at the front and for some persons also at the end. Three consonants carry the meaning and stay in place: k-t-b is writing. *تَكْتُبُ* is both "you write" (to a man) and "she writes"; the sentence tells you which. Groups of women have forms of their own, which come later; for everybody else use the ones below.
+t: person | to write | sound
+t: أَنَا | أَكْتُبُ | aktubu
+t: أَنْتَ | تَكْتُبُ | taktubu
+t: أَنْتِ | تَكْتُبِينَ | taktubīna
+t: هُوَ | يَكْتُبُ | yaktubu
+t: هِيَ | تَكْتُبُ | taktubu
+t: نَحْنُ | نَكْتُبُ | naktubu
+t: أَنْتُمْ | تَكْتُبُونَ | taktubūna
+t: هُمْ | يَكْتُبُونَ | yaktubūna
+- The form in the word list | Arabic has no form like "to write". The word list gives "he wrote", because it is the shortest, and next to it "he writes". In the present the vowel before the last consonant can be u, a or i, and you have to learn it with the verb. The front vowel is a in all of these; some verbs have u there, such as *أُحِبُّ* (uḥibbu; I love, I like) and *أُشَاهِدُ* (ushāhidu; I watch).
+t: he wrote, he writes ... | sound | meaning
+t: كَتَبَ، يَكْتُبُ | kataba, yaktubu | to write
+t: دَرَسَ، يَدْرُسُ | darasa, yadrusu | to study
+t: ذَهَبَ، يَذْهَبُ | dhahaba, yadhhabu | to go
+t: شَرِبَ، يَشْرَبُ | shariba, yashrabu | to drink
+t: فَهِمَ، يَفْهَمُ | fahima, yafhamu | to understand
+t: عَمِلَ، يَعْمَلُ | ʿamila, yaʿmalu | to work
+t: جَلَسَ، يَجْلِسُ | jalasa, yajlisu | to sit
+t: عَرَفَ، يَعْرِفُ | ʿarafa, yaʿrifu | to know
+- One present, no "do" | *أَكْتُبُ* is "I write" and "I'm writing". Never add a word for "am" or "do". The form already says who, so you can leave out the pronoun: *أَدْرُسُ الْعَرَبِيَّة* (adrusu l-ʿarabiyya; I study Arabic). The last u is written and read in careful speech, but at the end of a sentence most people drop it: aktub. If you type your answers in Latin letters, type it.
+- What stands after the verb | When you mean a thing in general, Arabic says "the": *أَشْرَبُ الشَّاي* (ashrabu sh-shāy; I drink tea). Before a place use *إِلَى* (ilā; to) after a verb of going: *أَذْهَبُ إِلَى الْمَدْرَسَة* (I go to school). Later you will meet spellings such as *كِتَابًا* (kitāban; a book) after a verb; unit 11 explains them. A noun with an ending has an a there: *أَقْرَأُ كِتَابَكَ* (I'm reading your book).
+- A hamza at the start | *أَكَلَ* (akala; to eat) begins with a hamza, which stays: *يَأْكُلُ* (yaʾkulu; he eats). With "I", two of them would meet, and they melt into *آ*: *آكُلُ* (ākulu; I eat).
+- What? why? | Before a verb, "what" is *مَاذَا* (mādhā), not *مَا*: *مَاذَا تَفْعَلُ؟* (mādhā tafʿalu; What are you doing?). "Why" is *لِمَاذَا* (limādhā). For the rest you have the words: *أَيْنَ تَسْكُنُ؟* (ayna taskunu; Where do you live?), *مَنْ يَعْرِفُ؟* (Who knows?).
+- How often, and the word order | *كُلَّ يَوْم* (kulla yawm) is "every day", *دَائِمًا* (dāʾiman) always, *أَحْيَانًا* (aḥyānan) sometimes, *عَادَةً* (ʿādatan) usually. They can stand first or last. Written Arabic likes to put the verb before the person: *يَجْلِسُ الرَّجُل فِي الْمَقْهَى* (yajlisu r-rajul fī l-maqhā; The man sits in the café). When the verb comes first, it stays in the form for one, even with several people: *يَجْلِسُ النَّاس*, but *النَّاس يَجْلِسُونَ*.
+- In Cairo: a b in front | Spoken Egyptian puts a b before the present to say what you do or are doing. The last vowels are gone. "What" is *إِيه* and stands at the end.
+t: Egyptian | sound | meaning
+t: بَكْتِب | baktib | I write, I'm writing
+t: بِتِكْتِب | bi-tiktib | you write (to a man); she writes
+t: بِيِكْتِب | bi-yiktib | he writes
+t: بَشْرَب شَاي. | bashrab shāy | I'm drinking tea.
+t: بِتِعْمِل إِيه؟ | bi-tiʿmil ēh | What are you doing? (to a man)
+d: أَنَا ___ رِسَالَة. (كَتَبَ) | أَكْتُبُ | I: a-
+d: هِيَ ___ الْقَهْوَة. (شَرِبَ) | تَشْرَبُ | she: ta-
+d: أَبِي ___ فِي بَنْك. (عَمِلَ) | يَعْمَلُ | he: ya-
+d: نَحْنُ ___ الْعَرَبِيَّة. (دَرَسَ) | نَدْرُسُ | we: na-
+d: هُمْ ___ إِلَى السُّوق. (ذَهَبَ) | يَذْهَبُونَ | they: ya- and -ūna
+d: يَا لَيْلَى، ___ هٰذِهِ الْكَلِمَة؟ (فَهِمَ, you) | تَفْهَمِينَ | to a woman: ta- and -īna
+d: أَنْتُمْ ___ فِي الْحَدِيقَة. (جَلَسَ) | تَجْلِسُونَ | -
+d: أَنَا ___ الْخُبْز كُلَّ يَوْم. (أَكَلَ) | آكُلُ | two hamzas make ā
+d: ___ تَفْعَلُ الْآنَ؟ (what) | مَاذَا / مَا | -
+d: ___ تَدْرُسُ الْعَرَبِيَّة؟ (why) | لِمَاذَا / لِمَ | -
+d: كَرِيم يَذْهَبُ ___ الْعَمَل. (to) | إِلَى | -
+d: Where do you live? (to a man) | أَيْنَ تَسْكُنُ / أَيْنَ تَعِيشُ | -
+d: I drink coffee every day. (the coffee) | أَشْرَبُ الْقَهْوَة كُلَّ يَوْم / أَنَا أَشْرَبُ الْقَهْوَة كُلَّ يَوْم / كُلَّ يَوْم أَشْرَبُ الْقَهْوَة | -
+d: What are you writing? (to a woman) | مَاذَا تَكْتُبِينَ | -
+d: He is reading the letter. | يَقْرَأُ الرِّسَالَة / هُوَ يَقْرَأُ الرِّسَالَة | no word for "is"
+d: We work in the hospital. | نَعْمَلُ فِي الْمُسْتَشْفَى / نَحْنُ نَعْمَلُ فِي الْمُسْتَشْفَى | -
+d: She goes to the university. | تَذْهَبُ إِلَى الْجَامِعَة / هِيَ تَذْهَبُ إِلَى الْجَامِعَة | -
+f: present : كَتَبَ, ذَهَبَ, جَلَسَ, شَرِبَ, دَرَسَ
+ok: لَيْلَى, مَحْمُود
+read: كَاتِب الرَّسَائِل
+> يَجْلِسُ عَمِّي مَحْمُود كُلَّ يَوْم أَمَامَ مَكْتَب الْبَرِيد فِي الْقَاهِرَة. || Every day my uncle Mahmud sits in front of the post office in Cairo.
+> عِنْدَهُ طَاوِلَة صَغِيرَة وَكُرْسِيّ وَقَلَم. هُوَ كَاتِب رَسَائِل. || He has a small table, a chair and a pen. He is a letter writer.
+> يَجْلِسُ النَّاس مَعَهُ وَيَتَكَلَّمُونَ، وَهُوَ يَسْمَعُ وَيَكْتُبُ. || People sit with him and talk, and he listens and writes.
+> أُمّ سَمِير تَعْرِفُ عَمِّي جَيِّدًا. اِبْنُهَا يَسْكُنُ فِي أَمْرِيكَا. || Umm Samir knows my uncle well. Her son lives in America.
+> مَاذَا تَكْتُبُ لَهُ؟ «يَا سَمِير، مَاذَا تَأْكُلُ؟ أَيْنَ تَعْمَلُ؟» || What does she write to him? "Samir, what do you eat? Where do you work?"
+> الْيَوْمَ مَعَهَا رِسَالَة مِنْ سَمِير. يَفْتَحُ عَمِّي الرِّسَالَة وَيَقْرَأُ. || Today she has a letter from Samir with her. My uncle opens the letter and reads.
+> «يَا أُمِّي، أَنَا بِخَيْرٍ. آكُلُ جَيِّدًا. وَأَجْلِسُ كُلَّ يَوْم أَمَامَ مَكْتَب الْبَرِيد. || "Mother, I'm fine. I eat well. And every day I sit in front of the post office.
+> عِنْدِي طَاوِلَة وَكُرْسِيّ. النَّاس يَتَكَلَّمُونَ، وَأَنَا أَكْتُبُ...» || I have a table and a chair. People talk, and I write ..."
+> يَضْحَكُ عَمِّي، وَتَضْحَكُ أُمّ سَمِير أَيْضًا. || My uncle laughs, and Umm Samir laughs too.
+q: Where does Uncle Mahmud work? | In front of the post office | In a school / At the bank / In a café
+q: Why do people come to him? | He writes their letters | He sells pens / He teaches English / He reads the newspaper to them
+q: Where does Umm Samir's son live? | In America | In Cairo / With his uncle / In Beirut
+q: What does Samir do? | He writes letters for people too | He works in a restaurant / He studies at the university / He is a doctor
+q: Why do they laugh? | Samir has the same job as Mahmud | The letter is very short / Samir can't write / The pen doesn't work
+talk: Two old friends meet and tell each other about their days. Say where you live and work, what you eat, drink, read and watch every day, and ask what the other person does and why.

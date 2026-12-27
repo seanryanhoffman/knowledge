@@ -39,6 +39,7 @@ window.Learn = (function () {
     return 1;
   }
   const sayBtn = (t, l) => t && window.speechSynthesis ? `<button class="ic say" data-say="${esc(t)}"${l ? ` data-sl="${esc(l)}"` : ''} aria-label="Hear it" title="Hear it">🔊</button>` : '';
+  const tx = t => window.Langs ? Langs.dress(esc(t)) : esc(t);      // text that may hold Arabic, Hindi or Chinese
   const bigHTML = c => c.big ? `<div class="qbig${[...c.big].length > 12 ? ' long' : ''}">${esc(c.big)}</div>` : '';
 
   /* ---------- the course ---------- */
@@ -363,7 +364,7 @@ window.Learn = (function () {
   function tCards(s, D) {
     const W0 = s.lg && wordsOf(s.lg, s.id), p = W0 || progress()(s.id), left = p.all - p.seen, enough = p.seen >= Math.min(10, p.all);
     body(`<section class="card lstep"><div><h3>${p.seen} of ${p.all} seen</h3><p>${left ? 'Go through them in small groups. Any you leave come up in your daily review, a few a day.' : 'You have seen them all. They come back in your daily review just before you would forget them.'}</p>${bar(p.seen, p.all)}</div><div class="btns" style="margin:0">${left ? `<button class="btn${enough ? ' g' : ''}" data-act="go">Learn ${Math.min(10, left)}${p.seen ? ' more' : left > 1 ? ' cards' : ' card'}</button>` : ''}${enough ? `<a class="btn" href="${path(s.id, s.lg ? 'read' : 'quiz')}">Next: ${s.lg ? 'read' : 'quiz'}</a>` : ''}</div></section>
-      <details class="lels"><summary>See all the cards</summary><div class="lcards">${D.cards.filter(c => !c.ty).map(c => `<div class="lcard${oldLg(c)}">${c.img ? `<img src="${esc(c.img)}" alt="" loading="lazy">` : ''}<div><div class="lq">${esc(c.q)}</div><div class="la">${esc(c.a)}${c.r ? ' ' + sayBtn(c.say, c.sl) : ''}</div>${c.tr ? `<div class="note">${esc(c.tr)}</div>` : ''}${c.ex ? Langs.exHTML(LX, c, s.lg) : ''}${c.x ? `<div class="note">${esc(c.x)}</div>` : ''}${c.g || c.b ? `<div class="lx">${c.g ? gkA(c.g, 'Grokipedia') : ''}${c.b ? `<a href="#${esc(c.b)}">In this app</a>` : ''}</div>` : ''}</div></div>`).join('')}</div></details>${begun(p) ? '<div class="btns"><button class="ic" data-act="forget">Remove my progress</button></div>' : ''}`);
+      <details class="lels"><summary>See all the cards</summary><div class="lcards">${D.cards.filter(c => !c.ty).map(c => `<div class="lcard${oldLg(c)}">${c.img ? `<img src="${esc(c.img)}" alt="" loading="lazy">` : ''}<div><div class="lq">${c.r ? tx(c.q) : esc(c.q)}</div><div class="la">${c.r ? tx(c.a) : esc(c.a)}${c.r ? ' ' + sayBtn(c.say, c.sl) : ''}</div>${c.tr ? `<div class="note">${esc(c.tr)}</div>` : ''}${c.ex ? Langs.exHTML(LX, c, s.lg) : ''}${c.pt ? Langs.partsHTML(LX, c) : ''}${c.x ? `<div class="note">${esc(c.x)}</div>` : ''}${c.g || c.b ? `<div class="lx">${c.g ? gkA(c.g, 'Grokipedia') : ''}${c.b ? `<a href="#${esc(c.b)}">In this app</a>` : ''}</div>` : ''}</div></div>`).join('')}</div></details>${begun(p) ? '<div class="btns"><button class="ic" data-act="forget">Remove my progress</button></div>' : ''}`);
     on('click', e => {
       if (e.target.closest('[data-act="forget"]')) { if (askForget(s.id)) dSubject(s.id, 'cards'); return; }
       if (!e.target.closest('[data-act="go"]')) return;
@@ -415,10 +416,10 @@ window.Learn = (function () {
 
   /* ---------- a question, in a quiz or in the review ---------- */
   const oldLg = c => (c.r || c.ty) && c.sl === 'it-IT' ? ' lgf' : '';      // Latin and Greek cards get the typeface that has their marks
-  const qHTML = (c, opts, pick, back, from) => `<div class="qz${oldLg(c)}">${from ? `<div class="qfrom">${esc(from)}</div>` : ''}${c.img ? `<img class="qimg" src="${esc(c.img)}" alt="">` : ''}${bigHTML(c)}<div class="qq">${esc(c.q).replace(/\n/g, '<br>')} ${c.sl ? '' : sayBtn(c.say)}${c.rv ? sayBtn(c.say, c.sl) : ''}</div>
-      <div class="qopts">${opts.map((o, i) => `<button class="qo${pick != null ? (o === c.a ? ' ok' : o === pick ? ' bad' : '') : ''}" data-o="${i}"${pick != null ? ' disabled' : ''}><span class="k">${i + 1}</span>${esc(o)}</button>`).join('')}</div>
-      ${pick != null ? `<div class="qx">${pick === c.a ? '<b class="ok">Right.</b>' : `<b class="bad">The answer is ${esc(c.a)}.</b>`}${c.sl && !c.rv ? ' ' + sayBtn(c.say, c.sl) : ''}${c.x ? ' ' + esc(c.x) : ''}${c.ex ? Langs.exHTML(LX, c, '') : ''}${back ? `<div class="note qnext">Back ${back}</div>` : ''}${c.g || c.b ? `<div class="lx">${c.g ? gkA(c.g, 'Grokipedia') : ''}${c.b ? `<a href="#${esc(c.b)}" target="_blank">In this app ↗</a>` : ''}</div>` : ''}</div><div class="btns" style="justify-content:center"><button class="btn" data-act="next">Next</button></div>` : ''}</div>`;
-  const missedHTML = L => L.length ? `<h2>Missed at first</h2>${L.map(c => `<div class="li"><span class="t">${esc(c.q)}<small>${esc(c.a)}${c.x ? '. ' + esc(c.x) : ''}</small></span></div>`).join('')}` : '';
+  const qHTML = (c, opts, pick, back, from) => `<div class="qz${oldLg(c)}">${from ? `<div class="qfrom">${esc(from)}</div>` : ''}${c.img ? `<img class="qimg" src="${esc(c.img)}" alt="">` : ''}${bigHTML(c)}<div class="qq">${tx(c.q).replace(/\n/g, '<br>')} ${c.sl ? '' : sayBtn(c.say)}${c.rv ? sayBtn(c.say, c.sl) : ''}</div>
+      <div class="qopts">${opts.map((o, i) => `<button class="qo${pick != null ? (o === c.a ? ' ok' : o === pick ? ' bad' : '') : ''}" data-o="${i}"${pick != null ? ' disabled' : ''}><span class="k">${i + 1}</span>${tx(o)}</button>`).join('')}</div>
+      ${pick != null ? `<div class="qx">${pick === c.a ? '<b class="ok">Right.</b>' : `<b class="bad">The answer is ${tx(c.a)}.</b>`}${c.sl && !c.rv ? ' ' + sayBtn(c.say, c.sl) : ''}${c.x ? ' ' + tx(c.x) : ''}${c.ex ? Langs.exHTML(LX, c, '') : ''}${back ? `<div class="note qnext">Back ${back}</div>` : ''}${c.g || c.b ? `<div class="lx">${c.g ? gkA(c.g, 'Grokipedia') : ''}${c.b ? `<a href="#${esc(c.b)}" target="_blank">In this app ↗</a>` : ''}</div>` : ''}</div><div class="btns" style="justify-content:center"><button class="btn" data-act="next">Next</button></div>` : ''}</div>`;
+  const missedHTML = L => L.length ? `<h2>Missed at first</h2>${L.map(c => `<div class="li"><span class="t">${tx(c.q)}<small>${tx(c.a)}${c.x ? '. ' + tx(c.x) : ''}</small></span></div>`).join('')}` : '';
   const quit = e => { e.preventDefault(); run = null; const s = at; at = null; render(el, s); };
   function dQuiz() {
     const Z = run, it = Z.items[Z.i];
@@ -516,12 +517,12 @@ window.Learn = (function () {
     dCard();
   }
   /* the back of a card; in a language, the phrase big with its sound, then how to say it */
-  const ansHTML = c => { if (!c.sl) return esc(c.b).replace(/\n/g, '<br>'); if (c.r) return `<div class="${c.rv ? 'lmean' : 'lnat'}">${esc(c.b)} ${c.rv ? '' : sayBtn(c.say, c.sl)}</div>${c.tr && !c.rv ? `<div class="note">${esc(c.tr)}</div>` : ''}${c.ex ? Langs.exHTML(LX, c, '') : ''}`; const [h, ...r] = c.b.split('\n\n'); return `<div class="lnat" lang="${esc(c.sl)}" dir="auto">${esc(h)} ${sayBtn(c.say, c.sl)}</div>${esc(r.join('\n\n')).replace(/\n/g, '<br>')}`; };
+  const ansHTML = c => { if (!c.sl) return esc(c.b).replace(/\n/g, '<br>'); if (c.r) return `<div class="${c.rv ? 'lmean' : 'lnat'}">${tx(c.b)} ${c.rv ? '' : sayBtn(c.say, c.sl)}</div>${c.tr && !c.rv ? `<div class="note">${esc(c.tr)}</div>` : ''}${c.ex ? Langs.exHTML(LX, c, '') : ''}${c.pt ? Langs.partsHTML(LX, c) : ''}`; const [h, ...r] = c.b.split('\n\n'); return `<div class="lnat" lang="${esc(c.sl)}" dir="auto">${esc(h)} ${sayBtn(c.say, c.sl)}</div>${esc(r.join('\n\n')).replace(/\n/g, '<br>')}`; };
   const GR = [[1, 'Again', 'Didn’t know it'], [3, 'Hard', 'Only just'], [4, 'Good', 'Knew it'], [5, 'Easy', 'At once']];
   function dCard() {
     const R = run, c = text(R.card) || R.card;
     main.innerHTML = `<div class="crumb"><a href="#learn" data-act="quit">${R.kind === 'cards' ? esc(R.s.n) : 'Learn'}</a> / ${R.kind === 'cards' ? 'Flashcards' : 'Review'} · ${R.left} left</div>` + (R.q && R.q.c.ty ? typeHTML(R.q.c, R.pick, R.back, R.from, R.src[c.deck]) : R.q ? qHTML(R.q.c, R.q.opts, R.pick, R.back, R.from) : `
-      <div class="fc${oldLg(c)}">${R.from ? `<div class="qfrom">${esc(R.from)}</div>` : ''}${c.img ? `<img class="qimg" src="${esc(c.img)}" alt="">` : ''}${bigHTML(c)}<div class="q">${esc(c.f).replace(/\n/g, '<br>')} ${c.rv ? sayBtn(c.say, c.sl) : c.sl ? '' : sayBtn(c.say)}</div>${c.rv && c.tr ? `<div class="note">${esc(c.tr)}</div>` : ''}${R.show ? `<div class="a">${ansHTML(c)}${c.g ? `<div class="lx" style="justify-content:center">${gkA(c.g, 'Grokipedia')}</div>` : ''}</div>` : ''}</div>
+      <div class="fc${oldLg(c)}">${R.from ? `<div class="qfrom">${esc(R.from)}</div>` : ''}${c.img ? `<img class="qimg" src="${esc(c.img)}" alt="">` : ''}${bigHTML(c)}<div class="q">${tx(c.f).replace(/\n/g, '<br>')} ${c.rv ? sayBtn(c.say, c.sl) : c.sl ? '' : sayBtn(c.say)}</div>${c.rv && c.tr ? `<div class="note">${esc(c.tr)}</div>` : ''}${R.show ? `<div class="a">${ansHTML(c)}${c.g ? `<div class="lx" style="justify-content:center">${gkA(c.g, 'Grokipedia')}</div>` : ''}</div>` : ''}</div>
       <div class="btns" style="justify-content:center">${R.show ? `<div class="grade">${GR.map(([g, l, w]) => `<button class="btn${g === 4 ? '' : ' g'}" data-grade="${g}">${l}<small>${w}</small><small>${nextIv(c, g)}</small></button>`).join('')}</div>` : '<button class="btn" data-act="show">Show the answer</button>'}</div>`);
     if (R.q && R.q.c.ty) typed(R.q.c);
     on('click', e => {
@@ -666,7 +667,7 @@ Write 4 to 6 summary lines, 20 to 30 flashcards and 10 to 15 quiz questions, eac
   }
 
   /* what langs.js needs */
-  const LX = {esc, sayBtn, say, sayAll, voices, voiceFor, shuffle, body, on, bar, path, sub, note, step, progress, wordsOf, drill, copy: (t, m) => copy(t, m), main: () => main};
+  const LX = {esc, tx, sayBtn, say, sayAll, voices, voiceFor, shuffle, body, on, bar, path, sub, note, step, progress, wordsOf, drill, copy: (t, m) => copy(t, m), main: () => main};
 
   /* after a quiz on the globe or in 3D that is its subject's own quiz: the subject is finished. Others return false. */
   const after = (m, pct, score, extra) => { if (!m.deck || !sub(m.deck)) return false; finish(m.deck, pct); start(m.deck); dEnd(sub(m.deck), score, extra); return true; };

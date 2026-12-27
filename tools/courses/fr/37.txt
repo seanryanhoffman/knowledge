@@ -1,0 +1,71 @@
+name: Subjunctive or not? The past and the doubts
+goal: React to what has already happened and choose the right mood
+words: déçu, soulagé, ravi, soulagement, probable, tristesse, surprenant, suspect, enquête, navré, jaloux, soupçonner, indice, crainte, étonnant, honteux, ému, bouleversé, gourmand
+- The past subjunctive | It is a *passé composé* whose *avoir* or *être* stands in the subjunctive. *Tu es venu* becomes *que tu sois venu*, *il a compris* becomes *qu'il ait compris*. The choice of the helper and the agreement stay the same.
+t: person | faire | partir
+t: que je | aie fait | sois parti(e)
+t: que tu | aies fait | sois parti(e)
+t: qu'il, elle, on | ait fait | soit parti(e)
+t: que nous | ayons fait | soyons parti(e)s
+t: que vous | ayez fait | soyez parti(e)(s)
+t: qu'ils, elles | aient fait | soient parti(e)s
+- Which of the two? | Look only at the order of events. What happens at the same time or later takes the present subjunctive, what happened before takes the past one: *Je suis contente que tu viennes* (you are coming) and *Je suis contente que tu sois venu* (you came). The main verb may be in any tense: *J'étais contente que tu sois là*. The older forms *fût* and *eût*, which you will meet in books, come in unit 47.
+- To believe or not to believe | *Je crois, je pense, je trouve, j'espère* and *je suis sûr* take the indicative: *Je crois qu'il est parti*. Deny them, and the doubt brings in the subjunctive: *Je ne crois pas qu'il soit parti*. If you know Spanish or Italian, take care with *espérer*: hope takes no subjunctive in French. *J'espère qu'il viendra*.
+- The scale of certainty | The line runs between "probable" and "possible". *Il me semble que* means "I think" and takes the indicative, but plain *il semble que* leaves a doubt.
+t: indicative | subjunctive
+t: il est certain que | il est possible que
+t: il est clair que | il se peut que
+t: il est vrai que | il n'est pas certain que
+t: il est probable que | il est peu probable que
+t: il me semble que | il semble que
+- After little words | *Bien que, pour que, avant que, sans que, à moins que* and *jusqu'à ce que* take the subjunctive: *Bien qu'il ait plu, le jardin est sec*. *Après que, pendant que, dès que, parce que* and *puisque* take the indicative, since they report facts: *après qu'il est parti*. Many French people now say *après qu'il soit parti*. Teachers still mark it.
+- One subject, no *que* | If the same person feels and acts, use the infinitive: *Je suis contente d'être venue* (I'm glad I came), not *que je sois venue*. For the past it is *avoir* or *être* + participle: *Il regrette d'avoir menti*, *Après avoir mangé, on est sortis*. With *après* you always need this past form.
+- Someone who may not exist | After a relative the subjunctive shows that you are looking for something, not that you have found it: *Je cherche quelqu'un qui sache réparer ça* (I'm looking for someone who can fix this, if there is one), but *J'ai trouvé quelqu'un qui sait le faire*. After a superlative it gives your judgment: *C'est le plus beau film que j'aie jamais vu*.
+d: Je suis content que tu ___. (venir, you are already here; to a man) | sois venu | it happened before
+d: C'est dommage qu'il ___ hier. (pleuvoir) | ait plu | -
+d: Je ne crois pas qu'ils ___ notre message. (lire, already) | aient lu | doubt, about the past
+d: Bien qu'elle ___ dix heures, elle est fatiguée. (dormir, last night) | ait dormi | bien que + subjunctive
+d: Je crois qu'il ___ déjà là. (être, now) | est | croire que: indicative
+d: Je ne pense pas que ce ___ une bonne idée. (être, now) | soit | denied, so subjunctive
+d: Il est probable qu'elle ___ en retard ce soir. (être, future) | sera | probable: indicative
+d: Il est possible qu'il ___ son train. (rater, already) | ait raté | possible: subjunctive
+d: C'est le meilleur livre que j'___ jamais lu. (avoir) | aie | after a superlative
+d: Je cherche quelqu'un qui ___ parler chinois. (savoir) | sache | not found yet
+d: Après ___ mangé, ils sont sortis. (avoir) | avoir | same people: infinitive
+d: Je sais bien que tu ___ raison. (avoir, now) | as | savoir: a fact
+d: I'm glad you called. (content, a man speaking; tu, appeler) | Je suis content que tu aies appelé | -
+d: I don't think she has left. (penser, partir) | Je ne pense pas qu'elle soit partie | -
+d: I'm sorry I'm late. (désolé, a woman speaking; en retard) | Je suis désolée d'être en retard | one subject: infinitive
+d: It's possible that they forgot. (ils, oublier) | Il est possible qu'ils aient oublié / C'est possible qu'ils aient oublié | -
+d: I hope he will come tomorrow. (venir) | J'espère qu'il viendra demain / J'espère qu'il va venir demain / J'espère qu'il vient demain | espérer: indicative
+d: I'm afraid he didn't understand. (avoir peur, comprendre) | J'ai peur qu'il n'ait pas compris | -
+f: present subjunctive : avoir, être, savoir, pouvoir, faire, venir
+f: participles : comprendre, lire, craindre, mentir
+read: L'affaire du gâteau
+> Nora: Le gâteau a disparu ! Il ne reste que l'assiette ! || Nora: The cake has disappeared! There's only the plate left!
+> Hugo: Il est impossible qu'il ait disparu tout seul. Je l'ai mis dans le frigo à midi. || Hugo: It's impossible for it to have disappeared by itself. I put it in the fridge at noon.
+> Nora: Je ne pense pas que Tom l'ait mangé. Il déteste les carottes. || Nora: I don't think Tom ate it. He hates carrots.
+> Tom: Merci ! Je suis quand même triste que tu aies pensé à moi d'abord. || Tom: Thanks! Still, I'm sad that you thought of me first.
+> Hugo: Et le chien ? || Hugo: What about the dog?
+> Nora: Je doute qu'il ait réussi à ouvrir le frigo. Et surtout à le refermer. || Nora: I doubt that he managed to open the fridge. And above all to close it again.
+> Hugo: Alors il se peut que quelqu'un soit entré par le jardin. || Hugo: Then it may be that someone came in through the garden.
+> Nora: Un voleur qui laisse l'ordinateur et qui emporte un gâteau ? Ce serait le plus gourmand que j'aie jamais vu ! || Nora: A thief who leaves the computer and takes a cake? He'd be the greediest one I've ever seen!
+> Tom: Regardez, l'assiette est propre. Il a même fait la vaisselle. || Tom: Look, the plate is clean. He even did the dishes.
+> Hugo: C'est très suspect. Je ne connais personne ici qui fasse la vaisselle sans qu'on le lui demande. || Hugo: That's very suspicious. I don't know anyone here who does the dishes without being asked.
+> Nora: Si. Ta mère. || Nora: Yes, you do. Your mother.
+> Hugo: Maman ? Le médecin lui a interdit le sucre. Je ne crois pas qu'elle ait pu nous faire ça. || Hugo: Mom? The doctor has forbidden her sugar. I don't believe she could have done that to us.
+> Mamie: De quoi parlez-vous, mes enfants ? || Grandma: What are you talking about, my children?
+> Tom: Mamie, tu as de la crème sur le menton. || Tom: Grandma, you have cream on your chin.
+> Mamie: Ah. J'avais peur que vous l'ayez oublié. Il fallait que quelqu'un s'en occupe avant qu'il soit trop vieux. || Grandma: Ah. I was afraid you had forgotten it. Someone had to take care of it before it got too old.
+> Hugo: Et tu l'as mangé tout entier ? || Hugo: And you ate the whole thing?
+> Mamie: Bien sûr que non ! Je suis vexée que tu aies pu le croire. Le chien m'a aidée. || Grandma: Of course not! I'm hurt that you could have believed it. The dog helped me.
+> Nora: Et nos invités de ce soir ? || Nora: And our guests tonight?
+> Mamie: Je leur en ai fait un autre, aux pommes. Il est caché dans ma chambre, à moins que Tom l'ait déjà trouvé. || Grandma: I made them another one, with apples. It's hidden in my room, unless Tom has already found it.
+> Tom: C'est vraiment le meilleur gâteau que j'aie jamais mangé. || Tom: It really is the best cake I've ever eaten.
+q: Pourquoi Nora croit-elle que Tom est innocent ? | Il n'aime pas les carottes | Il était à l'école / Il est trop petit / Il est malade
+q: Quel indice étonne Hugo ? | L'assiette est propre | La fenêtre est ouverte / L'ordinateur a disparu / Le chien dort
+q: Pourquoi Hugo ne soupçonnait-il pas sa mère ? | Elle n'a pas le droit de manger du sucre | Elle était partie / Elle n'aime pas les gâteaux / Elle ne ment jamais
+q: Qui a aidé Mamie ? | Le chien | Tom / Un voleur / Les invités
+q: Qu'est-il arrivé au deuxième gâteau ? | Tom l'a mangé | Mamie l'a jeté / Les invités l'ont apporté / Il est encore dans le frigo
+talk: A friend did not come to your birthday dinner and hasn't called. Talk it over with your partner: say what may have happened, what you doubt, what you hope, and how you feel about it.
+ok: Nora, Hugo, Tom, Mamie

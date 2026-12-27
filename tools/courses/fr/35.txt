@@ -1,0 +1,59 @@
+name: While doing, having done
+goal: Say how and while you do things, and get past participles to agree
+words: hasard, rayon, laboratoire, chercheur, invisible, substance, émettre, révélation, exposer, lumineux, chimique, chimie, roche, envelopper, énergie, brûlure, déduire, flou, ombre
+- The form in *-ant* | Take the *nous* form of the present and change *-ons* to *-ant*: *nous prenons* > *prenant*, *nous finissons* > *finissant*, *nous mangeons* > *mangeant*. Three verbs go their own way: *être* > *étant*, *avoir* > *ayant*, *savoir* > *sachant*.
+- *En* + *-ant*: while, by, on | *Elle travaille en écoutant la radio* (She works while listening to the radio). *J'ai appris en regardant des films* (I learned by watching films). *En arrivant, j'ai vu la lumière* (On arriving, I saw the light). The person doing both things must be the same: in *J'ai vu Paul en sortant*, I am the one who was going out.
+- *Tout en* | *Tout* in front underlines that the two things go on together, or that they don't fit: *Il a accepté, tout en sachant que c'était dangereux* (He accepted, although he knew it was dangerous).
+- Most English "-ing" words are something else | This is the trap of the unit. French uses the form in *-ant* far less than English uses "-ing".
+t: English | French | what it is
+t: She is working. | Elle travaille. | plain present
+t: I like swimming. | J'aime nager. | infinitive
+t: without speaking | sans parler | infinitive after a preposition
+t: before leaving | avant de partir | infinitive
+t: after eating | après avoir mangé | past infinitive
+t: Smoking is bad for you. | Fumer est mauvais pour la santé. | infinitive
+- Without *en* | The bare form belongs to writing. It gives a reason or replaces *qui* + verb: *Étant malade, elle est restée chez elle* (Being ill, she stayed at home), *une boîte contenant des lettres* (a box containing letters), *Ayant fini, il est parti* (Having finished, he left). It never changes. If it has become a real adjective, it agrees: *des histoires intéressantes*.
+- Agreement with *avoir* | You know the rule for *être*: the participle agrees with the subject. With *avoir* it looks for a direct object, and only one that stands before it: *J'ai pris les photos*, but *les photos que j'ai prises*. That object can be *que*, a pronoun, or a question: *Je les ai prises*, *Quelles photos as-tu prises ?* You mostly hear it with participles that end in a consonant, like *prise, mise, faite, écrite, ouverte*.
+- Agreement with *se* | *Se laver, se lever, s'asseoir*: here *se* is a direct object, so *elle s'est lavée*. But if something else is the object, nothing agrees: *elle s'est lavé les mains*. The same if *se* means "to each other" after a verb with *à*: *ils se sont parlé* (*parler à*), *elles se sont téléphoné*.
+- Where it never agrees | After *en*: *Des cerises ? J'en ai acheté*. When *fait* stands before an infinitive: *la robe qu'elle a fait faire*. And with *il y a* and weather verbs: *les problèmes qu'il y a eu*. Do not worry in conversation. French people get this wrong in writing every day.
+d: Elle écoute la radio en ___. (conduire) | conduisant | nous conduisons
+d: Il s'est fait mal en ___ du vélo. (faire) | faisant | nous faisons
+d: En ___ tôt, vous éviterez les embouteillages. (partir) | partant | by leaving
+d: Il a accepté, tout en ___ que c'était dangereux. (savoir) | sachant | irregular
+d: ___ malade, elle est restée chez elle. (être) | Étant | the reason, in writing
+d: Elle est partie sans ___ au revoir. (dire) | dire | after sans: infinitive
+d: Les photos que tu as ___ sont superbes. (prendre) | prises | que = les photos, before the verb
+d: Cette lettre, je l'ai ___ hier. (écrire) | écrite | l' = la lettre
+d: Quelles villes avez-vous ___ ? (visiter) | visitées | the object stands first
+d: Elle s'est ___ les mains. (laver) | lavé | the object is les mains
+d: Ils se sont ___ pendant des heures. (parler) | parlé | parler à
+d: Des cerises ? Oui, j'en ai ___. (acheter) | acheté | no agreement with en
+d: He fell while running. (courir) | Il est tombé en courant | -
+d: I learned French by listening to songs. (écouter, chansons) | J'ai appris le français en écoutant des chansons | -
+d: Before leaving, she closed the windows. (partir, fermer) | Avant de partir, elle a fermé les fenêtres / Elle a fermé les fenêtres avant de partir | infinitive
+d: Where is the letter I received? (recevoir) | Où est la lettre que j'ai reçue | -
+d: Don't talk while eating! (vous, manger) | Ne parlez pas en mangeant | -
+d: After eating, he went out. (manger, sortir) | Après avoir mangé, il est sorti / Il est sorti après avoir mangé | past infinitive
+f: participles : prendre, mettre, faire, ouvrir, savoir, avoir, être, conduire
+read: Le soleil n'y était pour rien
+> En février 1896, à Paris, le physicien Henri Becquerel étudiait des cristaux qui brillent un moment après avoir été exposés au soleil. || In February 1896, in Paris, the physicist Henri Becquerel was studying crystals that glow for a moment after being exposed to the sun.
+> Il se demandait si, en brillant, ils émettaient aussi des rayons X, qu'un savant allemand venait de découvrir. || He wondered whether, while glowing, they also gave off X-rays, which a German scientist had just discovered.
+> Son expérience était simple. Il enveloppait une plaque photographique dans du papier noir, posait dessus un cristal contenant de l'uranium et laissait le tout au soleil. || His experiment was simple. He wrapped a photographic plate in black paper, put a crystal containing uranium on top and left the whole thing in the sun.
+> En développant la plaque, il retrouvait la forme du cristal : des rayons avaient donc traversé le papier. || When he developed the plate he found the shape of the crystal: so rays had passed through the paper.
+> Il en a déduit que tout venait du soleil. || From this he concluded that it all came from the sun.
+> Mais à la fin du mois, le ciel s'est couvert. Ne pouvant plus travailler, Becquerel a rangé dans un tiroir les plaques qu'il avait préparées, avec leurs cristaux. || But at the end of the month the sky clouded over. No longer able to work, Becquerel put away in a drawer the plates that he had prepared, with their crystals.
+> Le 1er mars, il les a quand même développées, en pensant y trouver des images très faibles. || On March 1 he developed them all the same, expecting to find very faint images on them.
+> Les images qu'il a découvertes étaient au contraire très nettes. || The images he discovered were, on the contrary, very sharp.
+> Pourtant, les cristaux étaient restés dans le noir. Le soleil n'y était donc pour rien : les rayons venaient de la matière elle-même. || Yet the crystals had stayed in the dark. So the sun had nothing to do with it: the rays came from the matter itself.
+> En ouvrant ce tiroir, Becquerel avait ouvert une nouvelle science. Marie Curie et son mari Pierre lui ont donné son nom : la radioactivité. || By opening that drawer, Becquerel had opened up a new science. Marie Curie and her husband Pierre gave it its name: radioactivity.
+> En 1903, tous les trois ont partagé le prix Nobel de physique. || In 1903 the three of them shared the Nobel Prize in Physics.
+> À l'époque, personne ne connaissait le danger. Becquerel s'est même brûlé la peau en gardant dans sa poche un petit tube que les Curie lui avaient prêté. || At the time no one knew the danger. Becquerel even burned his skin by keeping in his pocket a small tube that the Curies had lent him.
+> On dit souvent que cette découverte est due au hasard. || People often say that this discovery was due to chance.
+> C'est vrai pour les nuages. Mais beaucoup d'autres auraient jeté ces plaques sans même les regarder. || That is true of the clouds. But many others would have thrown those plates away without even looking at them.
+q: Pourquoi Becquerel a-t-il rangé ses plaques ? | Parce qu'il n'y avait plus de soleil | Parce qu'elles étaient cassées / Parce qu'il partait en voyage / Parce qu'il avait fini
+q: Qu'est-ce qui l'a surpris le 1er mars ? | Les images étaient très nettes | Les plaques avaient disparu / Le papier avait brûlé / Il n'y avait aucune image
+q: D'où venaient les rayons ? | De la matière elle-même | Du soleil / Du papier noir / Du tiroir
+q: Comment Becquerel s'est-il brûlé ? | En portant un tube dans sa poche | En allumant une lampe / En restant au soleil / En ouvrant le tiroir
+q: Que pense l'auteur du hasard ? | Il ne suffit pas | Il explique tout / Il n'existe pas / Il est dangereux
+talk: Explain to a friend how you learned to cook, drive or play an instrument: what you did while learning, what you discovered by making mistakes, and which things you have made that you are proud of.
+ok: Henri, Becquerel, Curie, Pierre, Nobel, er, uranium, radioactivité

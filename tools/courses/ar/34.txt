@@ -1,0 +1,72 @@
+name: Seventeen camels: numbers in full
+goal: Say any number with its noun, with the right gender and ending
+words: قِيَاس, مِسَاحَة, مَجْمُوع, إِضَافَة, قَسَّمَ, ضِعْف, عُمْق, طُول, اِرْتِفَاع, تَكْلِفَة, نَقَصَ, إِجْمَالِيّ, مِيزَان, غَنَم, ذَبَحَ, خَيْمَة, بَدَوِيّ, صَحْرَاوِيّ, وَرِثَ, مِيرَاث, وَصِيَّة, قَبِيلَة, إِذَنْ, إِحْصَاء, تَضَاعَفَ, مُتَسَاوٍ, أَغْلَبِيَّة, حِسَاب, ثُلُث, مِلْيَار, قَافِلَة
+- What the number does to the noun | You know the numbers. Now they get their endings, and so does the thing you count. There are three groups, and the last part of the number decides: 103 books behaves like three, 112 books like twelve. One and two are not in the table. *وَاحِد* is an adjective after the noun, and for two the ending of the noun is enough: *كِتَابَانِ*.
+t: number | the noun | example
+t: 3 to 10 | plural, -i | ثَلَاثَةُ كُتُبٍ
+t: 11 to 99 | singular, -an | عِشْرُونَ كِتَابًا
+t: 100, 1,000, a million | singular, -i | مِئَةُ كِتَابٍ
+t: 103 | as for 3 | مِئَةٌ وَثَلَاثَةُ كُتُبٍ
+- Three to ten: crossed | The number has *ة* when the thing is a he, and none when it is a she: *ثَلَاثَةُ رِجَال*, *ثَلَاثُ نِسَاء*. Look at the singular, not the plural: *خَمْسَةُ شَوَارِع*, because *شَارِع* is a he. The number is the first word of a pair, so it changes with its job: *مَعَ ثَلَاثَةِ أَصْدِقَاء* (with three friends). Eight ends in a weak letter: *ثَمَانِي بَنَات*.
+- Eleven to nineteen: always *-a* | Both parts end in *-a* wherever they stand, and nothing can change that. The part for ten agrees with the noun; from thirteen on the small part is crossed. Eleven agrees in both parts. Only twelve has a movable part, *اِثْنَا* or *اِثْنَيْ*, like any word for two.
+t: number | with a he | with a she
+t: 11 | أَحَدَ عَشَرَ يَوْمًا | إِحْدَى عَشْرَةَ لَيْلَةً
+t: 12 | اِثْنَا عَشَرَ يَوْمًا | اِثْنَتَا عَشْرَةَ لَيْلَةً
+t: 13 | ثَلَاثَةَ عَشَرَ يَوْمًا | ثَلَاثَ عَشْرَةَ لَيْلَةً
+t: 17 | سَبْعَةَ عَشَرَ يَوْمًا | سَبْعَ عَشْرَةَ لَيْلَةً
+- The tens | They have the endings of a plural for men, *-ūna* as subject and *-īna* elsewhere: *جَاءَ عِشْرُونَ طَالِبًا*, *رَأَيْتُ عِشْرِينَ طَالِبًا*. They are the same for he and she. The small number comes first, with *وَ*, and stays crossed: *خَمْسَةٌ وَعِشْرُونَ رَجُلًا*, *خَمْسٌ وَعِشْرُونَ امْرَأَةً*.
+- Hundreds, thousands, years | *مِئَة* is a she, so the number before it has no *ة*: *ثَلَاثُمِئَةِ شَخْصٍ*. *أَلْف* is a he with the plural *آلَاف*: *ثَلَاثَةُ آلَافِ شَخْصٍ*. Two lose their n: *مِئَتَا كِتَابٍ*, *أَلْفَا كِتَابٍ*. In a year the parts go from big to small, with ones before tens, all after *سَنَةَ*: *سَنَةَ أَلْفٍ وَتِسْعِمِئَةٍ وَاثْنَتَيْنِ وَخَمْسِين* (in 1952).
+- First, eleventh, twenty-first | From second to tenth the shape is *فَاعِل*, and it agrees like an adjective: *الْفَصْلُ الثَّالِث*, *الْمَرَّةُ الثَّالِثَة*. From 11 to 19 both parts have *-a* again: *الْقَرْنُ الْحَادِيَ عَشَرَ*. After that come *الْعِشْرُونَ* and *الْحَادِي وَالْعِشْرُون*. "The three books" puts the number after the noun: *الْكُتُبُ الثَّلَاثَة*.
+- Parts of a whole | From a third to a tenth the shape is *فُعْل*, or with a second *u*: *ثُلُث*, *رُبْع*, *خُمْس*, *سُدْس*, *سُبْع*, *ثُمْن*, *تُسْع*, *عُشْر*. Two thirds are *ثُلُثَانِ*. They make a pair with "of": *نِصْفُ الْبَيْت*, *ثُلُثُ الْمَال*. "Percent" is *فِي الْمِئَة*: *خَمْسُونَ فِي الْمِئَة*.
+- In Cairo | All of this melts away. There are two forms for 3 to 10, a short one before a noun and a long one alone, and no crossing. From 11 on the noun is singular, as in the standard.
+t: Cairo | sound | meaning
+t: تَلَات كُتُب | talat kutub | three books
+t: تَلَاتَة | talāta | three (alone)
+t: خَمَسْتَاشَر يُوم | khamastāshar yōm | fifteen days
+t: مِيت جِنِيه | mīt ginēh | a hundred pounds
+t: تِلْت سَاعَة | tilt sāʿa | twenty minutes ("a third of an hour")
+d: عِنْدِي ___ كُتُبٍ جَدِيدَة. (3) | ثَلَاثَةُ | كِتَاب is a he, so ة
+d: فِي الْعَائِلَةِ ___ بَنَات. (5) | خَمْسُ | بِنْت is a she, so no ة
+d: سَافَرْتُ مَعَ ___ أَصْدِقَاء. (4) | أَرْبَعَةِ | after a preposition: -i
+d: قَرَأْتُ خَمْسَةَ عَشَرَ ___. (كِتَاب) | كِتَابًا | 11 to 99: singular, -an
+d: فِي الصَّفِّ عِشْرُونَ ___. (طَالِب) | طَالِبًا | 11 to 99: singular, -an
+d: دَفَعْتُ مِئَةَ ___ أَمْسِ. (دُولَار) | دُولَارٍ | after 100: singular, -i
+d: عُمْرُ الْبِنْتِ ثَمَانِي ___. (سَنَة) | سَنَوَات / سِنِين | 3 to 10: plural
+d: فِي السَّنَةِ ___ شَهْرًا. (12) | اِثْنَا عَشَرَ | subject: اِثْنَا
+d: جَاءَ ___ طَالِبًا إِلَى الدَّرْس. (25) | خَمْسَةٌ وَعِشْرُونَ | ones first, crossed
+d: بَقِيتُ هُنَاكَ ___ يَوْمًا. (30) | ثَلَاثِينَ | how long: accusative, -īna
+d: يَعْمَلُ هُنَا ثَلَاثَةُ ___ شَخْص. (أَلْف) | آلَافِ | plural after three
+d: نَحْنُ فِي الْقَرْنِ ___ وَالْعِشْرِين. (21st: first part) | الْحَادِي | -
+d: I have three sisters. (عِنْدَ) | عِنْدِي ثَلَاثُ أَخَوَات | أُخْت is a she
+d: I waited eleven days. (اِنْتَظَرَ) | اِنْتَظَرْتُ أَحَدَ عَشَرَ يَوْمًا / أَنَا انْتَظَرْتُ أَحَدَ عَشَرَ يَوْمًا | -
+d: He is forty years old. (عُمْر) | عُمْرُهُ أَرْبَعُونَ سَنَة / عُمْرُهُ أَرْبَعُونَ عَامًا | -
+d: I paid half of the price. (اَلثَّمَن) | دَفَعْتُ نِصْفَ الثَّمَن / أَنَا دَفَعْتُ نِصْفَ الثَّمَن | -
+d: The three brothers live here. (اَلْإِخْوَة first, سَكَنَ) | الْإِخْوَةُ الثَّلَاثَةُ يَسْكُنُونَ هُنَا | number after the noun
+f: plural : شَهْر, سَنَة, يَوْم, ثُلُث, جَمَل
+read: سَبْعَةَ عَشَرَ جَمَلًا
+> يُحْكَى أَنَّ رَجُلًا غَنِيًّا مَاتَ فِي الصَّحْرَاءِ وَتَرَكَ ثَلَاثَةَ أَبْنَاءٍ وَسَبْعَةَ عَشَرَ جَمَلًا. || They tell of a rich man who died in the desert and left three sons and seventeen camels.
+> وَتَرَكَ أَيْضًا وَرَقَةً كَتَبَ عَلَيْهَا: «لِابْنِي الْأَكْبَرِ نِصْفُ الْجِمَال، وَلِلثَّانِي ثُلُثُهَا، وَلِلْأَصْغَرِ تُسْعُهَا.» || He also left a paper on which he had written: "To my oldest son half of the camels, to the second a third of them, and to the youngest a ninth of them."
+> جَلَسَ الْإِخْوَةُ الثَّلَاثَةُ وَبَدَؤُوا يَحْسُبُونَ. نِصْفُ سَبْعَةَ عَشَرَ هُوَ ثَمَانِيَةُ جِمَالٍ... وَنِصْفُ جَمَل! || The three brothers sat down and began to count. Half of seventeen is eight camels ... and half a camel!
+> قَالَ الْأَكْبَر: «إِذَنْ آخُذُ تِسْعَة.» قَالَ الثَّانِي: «لَا، تَأْخُذُ ثَمَانِيَة. لَنْ نَذْبَحَ جَمَلًا لِأَنَّكَ تُرِيدُ نِصْفَهُ!» || The oldest said: "Then I'll take nine." The second said: "No, you'll take eight. We are not going to slaughter a camel because you want half of it!"
+> وَكَانَ الثُّلُثُ أَصْعَب: خَمْسَةُ جِمَالٍ وَثُلُثَا جَمَل. أَمَّا التُّسْعُ فَلَمْ يَعْرِفْ أَحَدٌ كَيْفَ يَحْسُبُهُ. || The third was harder: five camels and two thirds of a camel. As for the ninth, nobody knew how to work it out.
+> بَقِيَ الْإِخْوَةُ أَحَدَ عَشَرَ يَوْمًا لَا يُكَلِّمُ أَحَدُهُمُ الْآخَر، وَالْجِمَالُ تَنْظُرُ إِلَيْهِمْ وَلَا تَفْهَمُ شَيْئًا. || For eleven days the brothers did not speak to one another, and the camels looked at them and understood nothing.
+> وَفِي كُلِّ لَيْلَةٍ كَانَ كُلُّ وَاحِدٍ مِنْهُمْ يَحْسُبُ الْجِمَالَ مِنْ جَدِيد، فَهُوَ لَا يَثِقُ بِأَخَوَيْهِ. وَكَانَتْ دَائِمًا سَبْعَةَ عَشَر. || And every night each of them counted the camels again, because he did not trust his two brothers. There were always seventeen.
+> وَفِي الْيَوْمِ الثَّانِيَ عَشَرَ ذَهَبُوا إِلَى شَيْخٍ حَكِيمٍ عُمْرُهُ تِسْعُونَ سَنَة، يَسْكُنُ وَحْدَهُ فِي خَيْمَةٍ صَغِيرَة، وَيَسْأَلُهُ النَّاسُ عِنْدَمَا لَا يَجِدُونَ جَوَابًا عِنْدَ غَيْرِهِ. || On the twelfth day they went to a wise old man of ninety, who lived alone in a small tent, and whom people asked when nobody else had an answer.
+> سَمِعَ الشَّيْخُ الْقِصَّةَ وَقَالَ: «أَنَا رَجُلٌ فَقِير، وَلَيْسَ عِنْدِي إِلَّا جَمَلٌ وَاحِد. خُذُوهُ.» || The old man heard the story and said: "I am a poor man, and I have only one camel. Take it."
+> قَالَ الْأَصْغَر: «كَيْفَ نَأْخُذُ جَمَلَكَ الْوَحِيد؟» أَجَابَ الشَّيْخ: «خُذُوهُ، ثُمَّ احْسُبُوا مِنْ جَدِيد.» || The youngest said: "How can we take your only camel?" The old man answered: "Take it, then count again."
+> خَجِلَ الْإِخْوَة: ثَلَاثَةُ أَغْنِيَاءَ يَأْخُذُونَ آخِرَ جَمَلٍ مِنْ رَجُلٍ فَقِير! لٰكِنَّهُمْ فَعَلُوا مَا قَالَ. || The brothers were ashamed: three rich men taking the last camel from a poor man! But they did what he said.
+> أَصْبَحَ عِنْدَهُمْ ثَمَانِيَةَ عَشَرَ جَمَلًا. أَخَذَ الْأَكْبَرُ النِّصْف، وَهُوَ تِسْعَةُ جِمَال. || Now they had eighteen camels. The oldest took his half, which is nine camels.
+> وَأَخَذَ الثَّانِي الثُّلُث، وَهُوَ سِتَّةُ جِمَال. وَأَخَذَ الْأَصْغَرُ التُّسْع، وَهُوَ جَمَلَان. || The second took his third, which is six camels. And the youngest took his ninth, which is two camels.
+> كَانَ الْإِخْوَةُ سُعَدَاء، فَقَدْ أَخَذَ كُلُّ وَاحِدٍ مِنْهُمْ أَكْثَرَ مِمَّا كَانَ يَنْتَظِرُ. || The brothers were happy, because each of them had gotten more than he expected.
+> ثُمَّ حَسَبَ الْأَصْغَرُ عَلَى أَصَابِعِهِ: «تِسْعَةٌ وَسِتَّةٌ وَاثْنَان... سَبْعَةَ عَشَر!» || Then the youngest counted on his fingers: "Nine and six and two ... seventeen!"
+> نَظَرُوا حَوْلَهُمْ، فَوَجَدُوا جَمَلًا وَاحِدًا وَاقِفًا وَحْدَهُ تَحْتَ شَجَرَة. سَأَلَ الثَّانِي: «لِمَنْ هٰذَا؟» || They looked around them and found one camel standing alone under a tree. The second asked: "Whose is this?"
+> اِبْتَسَمَ الشَّيْخُ وَقَالَ: «وَهٰذَا جَمَلِي. سَأَرْكَبُهُ إِلَى الْبَيْت، فَأَنَا فِي التِّسْعِينَ وَالطَّرِيقُ طَوِيل.» || The old man smiled and said: "And this is my camel. I'll ride it home, for I am ninety and the road is long."
+> أَيْنَ السِّرّ؟ اِجْمَعُوا النِّصْفَ وَالثُّلُثَ وَالتُّسْع: إِنَّهَا سَبْعَةَ عَشَرَ جُزْءًا مِنْ ثَمَانِيَةَ عَشَر، وَلَيْسَتِ الْكُلّ. || Where is the secret? Add the half, the third and the ninth: they are seventeen parts out of eighteen, and not the whole.
+> أَخْطَأَ الْأَبُ فِي الْحِسَاب، وَجَمَلٌ وَاحِدٌ صَحَّحَ الْخَطَأ. || The father had made a mistake in his arithmetic, and one camel put it right.
+q: كَمْ جَمَلًا تَرَكَ الْأَب؟ | سَبْعَةَ عَشَر | ثَمَانِيَةَ عَشَر / أَحَدَ عَشَر / تِسْعَة
+q: لِمَاذَا لَمْ يَسْتَطِعِ الْإِخْوَةُ أَنْ يَأْخُذُوا الْجِمَالَ وَحْدَهُمْ؟ | لِأَنَّ نِصْفَ سَبْعَةَ عَشَرَ لَيْسَ عَدَدًا كَامِلًا | لِأَنَّ الْجِمَالَ هَرَبَتْ / لِأَنَّ الشَّيْخَ أَخَذَهَا / لِأَنَّهُمْ لَمْ يَجِدُوا الْوَرَقَة
+q: مَاذَا أَعْطَاهُمُ الشَّيْخ؟ | جَمَلَهُ الْوَحِيد | تِسْعَةَ جِمَال / خَيْمَتَهُ الصَّغِيرَة / مَالًا كَثِيرًا
+q: كَمْ جَمَلًا أَخَذَ الْأَصْغَر؟ | جَمَلَيْن | سِتَّةَ جِمَال / جَمَلًا وَاحِدًا / تِسْعَةَ جِمَال
+q: مَاذَا حَدَثَ لِجَمَلِ الشَّيْخ؟ | رَجَعَ مَعَ الشَّيْخ | أَخَذَهُ الْأَكْبَر / ذَبَحُوهُ / مَاتَ تَحْتَ الشَّجَرَة
+talk: You are the host of a big family reunion. Tell the caterer on the phone how many men, women and children are coming, how many tables and chairs you need, on what date, and what share of the guests eats no meat.
+ok: ثَلَاثُمِئَةِ, تِسْعِمِئَةٍ, وَتِسْعِمِئَةٍ, فُعْل, أَحَدُهُمُ, الْكُلّ

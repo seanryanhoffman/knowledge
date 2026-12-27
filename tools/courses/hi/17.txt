@@ -1,0 +1,60 @@
+name: What will happen
+goal: Make plans, promises and guesses about the future
+words: भविष्य, योजना, तैयारी, दावत, पार्टी, त्योहार, दीवाली, होली, ईद, शुभकामना, तोहफ़ा, उपहार, वादा, कोहरा, बाढ़, आँधी, तापमान, मनाना, बाँटना, बिताना, मेला, पूजा, मोमबत्ती, क़िस्मत, नतीजा, सप्ताह, तोता, रंगीन, शामिल, बनना, सपना, बरसात
+- One word for "will" | Hindi has no separate word for "will". It is an ending on the bare verb, in two parts: the first shows the person, the second (*-गा*, *-गे*, *-गी*) the gender. *मैं करूँगा* is "I will do" said by a man, *मैं करूँगी* said by a woman.
+t: who | a man, or men | a woman, or women
+t: मैं | करूँगा | करूँगी
+t: वह, यह | करेगा | करेगी
+t: तुम | करोगे | करोगी
+t: आप, हम, वे | करेंगे | करेंगी
+- Verbs that end in a vowel | The endings stand alone after a vowel and are written with full letters: *जाऊँगा*, *जाएगा*, *जाओगे*, *जाएँगे*. In the same way *आना* gives *आऊँगा* and *सोना* gives *सोऊँगा*. A long *ī* gets short before the ending: *पीना* gives *पिऊँगा*.
+- Three short ones | *लेना*, *देना* and *होना* have short forms. Learn them as they are, because you need them in every shop.
+t: who | लेना | देना | होना
+t: मैं | लूँगा | दूँगा | होऊँगा
+t: वह | लेगा | देगा | होगा
+t: तुम | लोगे | दोगे | होगे
+t: आप, हम, वे | लेंगे | देंगे | होंगे
+- Plans, promises, offers | Use it as you use "will" and "going to": *हम दीवाली पर दिल्ली जाएँगे* (We're going to go to Delhi for Diwali), *मैं तुम्हें फ़ोन करूँगी* (I'll call you). Ordering in a restaurant is the future too: *आप क्या लेंगे?* (What will you have?), *मैं चाय लूँगा*. For a fixed plan you can also use *जा रहा हूँ*, as you know.
+- It must be | *होगा* is also a guess about now, like English "He'll be at home by now": *पिता जी घर पर होंगे* (Father is probably at home), *वह बीमार होगी* (She must be sick). When someone asks you and you don't know, *होगा* alone means "Could be".
+- About to | The plain verb with *-ने* plus *वाला है* says that something is just about to happen: *ट्रेन आने वाली है* (The train is about to come), *बारिश होने वाली है* (It's about to rain). *वाला* follows the doer like an adjective.
+- Next week, no, never | *नहीं* stands before the verb: *मैं नहीं जाऊँगा*. "Next week" is *अगले हफ़्ते* and "in two days" is *दो दिन बाद*, literally "two days after"; *दो दिन में* means that it takes two days. With the future, *कल* can only be tomorrow.
+d: अगले हफ़्ते मैं दिल्ली ___। (जाना, a man speaking) | जाऊँगा | a full letter after a vowel
+d: मैं तुम्हें शाम को फ़ोन ___। (करना, a woman speaking) | करूँगी | -
+d: राहुल कल पार्टी में ___। (आना, will) | आएगा | -
+d: मेहमान अगले रविवार को यहाँ ___। (पहुँचना) | पहुँचेंगे | several
+d: मीना, तुम क्या ___? (पीना) | पिओगी / पियोगी | both spellings are in use
+d: मैं एक किलो आम ___। (लेना, a man speaking) | लूँगा | short
+d: दादी जी बच्चों को मिठाई ___। (देना) | देंगी | short, and respect
+d: अगले महीने बहुत ठंड ___। (होना) | होगी | ठंड is feminine
+d: रात के दस बजे हैं। पिता जी घर पर ___। (होना, probably) | होंगे | a guess about now
+d: प्लेटफ़ॉर्म पर चलो! ट्रेन ___ वाली है। (आना, about to) | आने | -
+d: दो दिन ___ मेरा जन्मदिन है। (in, literally "after") | बाद | -
+d: It will rain tomorrow. | कल बारिश होगी | बारिश is feminine
+d: What will you do on Sunday? (तुम, to a woman) | तुम रविवार को क्या करोगी? / रविवार को तुम क्या करोगी? / रविवार को क्या करोगी? | -
+d: I won't forget. (a man speaking) | मैं नहीं भूलूँगा / मैं भूलूँगा नहीं | -
+d: We will meet again. (फिर) | हम फिर मिलेंगे / फिर मिलेंगे | people say it for "See you"
+d: What will you have? (आप, to a man; लेना) | आप क्या लेंगे? / क्या लेंगे? | -
+d: Meena will be very happy. | मीना बहुत ख़ुश होगी / मीना बहुत ख़ुश हो जाएगी | -
+d: I will give you a present. (तुम, तोहफ़ा; a man speaking) | मैं तुम्हें तोहफ़ा दूँगा / मैं तुम्हें एक तोहफ़ा दूँगा / मैं तुमको तोहफ़ा दूँगा / मैं तुमको एक तोहफ़ा दूँगा | short
+f: future : करना, जाना, लेना, देना, आना, पीना, मिलना
+ok: गी, पिऊँगा, पिओगी, प्लेटफ़ॉर्म, बताएगा
+read: तोता सब जानता है
+> बाज़ार में एक आदमी बैठा था। उसके पास एक हरा तोता और बहुत-से कार्ड थे। विजय उसके सामने रुका। || A man was sitting in the market. He had a green parrot and a lot of cards. Vijay stopped in front of him.
+> आदमी: आइए, भैया! मेरा तोता आपका भविष्य बताएगा। सिर्फ़ सौ रुपये! || Man: Come, brother! My parrot will tell you your future. Only a hundred rupees!
+> विजय: क्या सब सच होगा? || Vijay: Will it all come true?
+> आदमी: बिल्कुल! यह तोता कभी झूठ नहीं बोलता। || Man: Absolutely! This parrot never lies.
+> विजय ने पैसे दिए और तोते ने एक कार्ड निकाला। || Vijay gave the money and the parrot pulled out a card.
+> आदमी: वाह! आप एक नए आदमी से मिलेंगे। आप कुछ खोएँगे, और आप बहुत दूर तक चलेंगे। लेकिन घर पर कोई हँसेगा। || Man: Wow! You will meet a new person. You will lose something, and you will walk very far. But at home someone will laugh.
+> विजय: और मैं अमीर कब बनूँगा? || Vijay: And when will I get rich?
+> आदमी: यह तोता कल बताएगा। कल फिर आइए! || Man: The parrot will tell you that tomorrow. Come again tomorrow!
+> विजय बस के पास आया। उसने जेब में हाथ डाला। जेब ख़ाली थी! उसके सौ रुपये तोते के पास थे। || Vijay came to the bus. He put his hand in his pocket. The pocket was empty! The parrot had his hundred rupees.
+> वह दो घंटे पैदल चला। घर पर उसने पत्नी को सब कुछ बताया, और वह बहुत हँसी। || He walked for two hours. At home he told his wife everything, and she laughed a lot.
+> विजय: देखो! मैं एक नए आदमी से मिला, मैंने पैसे खोए, मैं बहुत दूर तक चला और तुम हँस रही हो। तोता सब जानता है! || Vijay: Look! I met a new person, I lost money, I walked very far and you are laughing. The parrot knows everything!
+> पत्नी: तो कल तुम क्या करोगे? || Wife: So what will you do tomorrow?
+> विजय: कल मैं भी एक तोता ख़रीदूँगा। || Vijay: Tomorrow I will buy a parrot too.
+q: What does the parrot do? | It pulls out a card | It speaks to Vijay / It takes the money / It flies away
+q: What does Vijay want to know most? | When he will get rich | Whom he will marry / When the bus comes / Where he will live
+q: Why does Vijay walk home? | He has no money left for the bus | The bus is late / He lives nearby / The man told him to
+q: Who laughs? | His wife | The man in the market / The bus driver / The neighbors
+q: What does Vijay plan at the end? | To buy a parrot himself | To ask for his money back / To stay at home / To take the bus
+talk: You are planning a party with a friend for next week. Say who will come, what you will cook, who will bring what, and what the weather will be like. Make at least one promise, and guess what the guests are doing right now.

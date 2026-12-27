@@ -1,0 +1,78 @@
+name: Formal letters, notices and speeches
+goal: Write an e-mail to an office, understand notices and give a short speech without a slip in tone
+words: 致, 嘉宾, 典礼, 毕业生, 万事如意, 心想事成, 一帆风顺, 恭喜发财, 感激, 真诚, 深深, 提交, 截止, 延期, 协助, 携带, 不准, 吸烟, 问候, 拜访, 宿舍, 登记, 留言, 违反, 参赛
+ok: 深表[shēnbiǎo], 坐船[zuòchuán], 讲稿[jiǎnggǎo], 登记本[dēngjìběn], 前程似锦[qiánchéngsìjǐn], 王[Wáng], 秦国强[Qín Guóqiáng], 秦[Qín], 林[Lín], 李明[Lǐ Míng]
+- The first line | A formal letter opens with *尊敬 的*, the family name and the title, then a colon: *尊敬 的 王 经理：*. The next line is *您 好！* If you know the person a little, *王 经理： 您 好！* is enough. If you don't know who will read it: *您 好！* alone. *亲爱 的* looks like "dear" but is for family, close friends and customers of a store. First names never appear, and *你* turns into *您*.
+- Your side and mine | Your reader's company is *贵 公司*, their school *贵 校*; your own is *我 公司* or *我们 公司*. The writer steps back and the reader is raised a little. The same politeness is in *拜访* (to call on you), *光临* (your honored visit) and *请教* (to ask your advice): use them for what you do toward the other person or they do for you, never *我 光临* about yourself.
+- The sentences in the middle | These are ready-made, and no one expects you to invent new ones. Say what you want in the first line; a long approach only makes a busy reader nervous.
+t: purpose | phrase
+t: why I am writing | 我 写信 是 想 咨询 一下 … (I am writing to ask about …)
+t: thanks for a letter | 您 的 来信 已 收到， 非常 感谢。
+t: a polite request | 麻烦 您 在 周五 之前 答复。
+t: attachment | 相关 材料 请 见 附件。
+t: refusing | 很 遗憾， 由于 …， 我们 无法 …
+t: an apology | 给 您 带来 不便， 我们 深表 歉意。
+t: the door stays open | 如 有 任何 问题， 请 随时 与 我 联系。
+- The last lines | For e-mail: *期待 您 的 答复* or *祝 工作 顺利！* A classic letter ends with *此致* on one line and *敬礼* on the next: "with this, I salute you". The name comes under it at the right, the date under the name, with the year first: *2026 年 3 月 5 日*. English "Best regards" has no exact match; a wish does its job.
+- Notices and signs | Here Chinese is at its shortest. A notice states who, when, where and closes with *特此 通知* (notice is hereby given). The strength of the word tells you how serious it is.
+t: sign | meaning | how strong
+t: 请 勿 吸烟 | please do not smoke | polite
+t: 谢绝 参观 | no visitors, thank you | polite but final
+t: 不准 停车 | parking not allowed | firm
+t: 严禁 携带 宠物 | pets strictly forbidden | there will be a fine
+- A speech in five steps | Even a clever speech keeps to this frame, and listeners relax when they hear it. Stand up, name the most important guests first, and be short.
+t: step | phrase
+t: greeting | 尊敬 的 各位 来宾， 女士 们， 先生 们， 大家 晚上 好！
+t: whom you speak for | 我 谨 代表 全体 员工 …
+t: first | 首先， 请 允许 我 向 大家 表示 衷心 的 感谢。
+t: then | 其次， … 此外， …
+t: the end | 最后， 祝 大家 身体 健康， 万事如意！ 谢谢 大家！
+- The right wish | Each occasion has its own words, and people do notice.
+t: occasion | wish
+t: wedding | 白头偕老， 永远 幸福
+t: a journey, a new job | 一帆风顺 (a fair wind all the way)
+t: New Year | 恭喜发财， 心想事成 (may your wishes come true)
+t: birthday of an older person | 健康 长寿
+t: graduation | 前程似锦 (a future like brocade)
+- Characters: the *尚* family | *尚* (shàng, still; to esteem) sits on top of a whole family, its sides squeezed into a little roof, and lends it the sound -ang. What stands below gives the meaning: a hand *手* in *掌* (zhǎng, palm of the hand, as in *鼓掌*, to clap), the earth *土* in *堂* (táng, hall), money *贝* in *赏* (shǎng, to reward), a cloth *巾* in *常* (cháng, often; first a kind of skirt). In *躺* (tǎng, to lie down) it stands beside a body, *身*, in *趟* (tàng, a trip) beside *走*.
+d: ___ 的 王 经理： 您 好！ (the first word of a formal letter) | 尊敬 | not 亲爱
+d: 感谢 ___ 公司 的 支持。 (your, very polite; one character) | 贵 | -
+d: 很 ___， 由于 时间 关系， 我 无法 参加 这 次 会议。 (we regret; two characters) | 遗憾 / 抱歉 | -
+d: 如 有 任何 问题， 请 ___ 与 我 联系。 (at any time) | 随时 | -
+d: 首先， 请 ___ 我 向 大家 表示 感谢。 (allow) | 允许 | -
+d: 我 谨 ___ 全体 员工 欢迎 各位 的 到来。 (on behalf of) | 代表 | -
+d: 给 您 带来 不便， 我们 深表 ___。 (apology) | 歉意 | -
+d: 图书馆 内 请 ___ 吸烟。 (please do not; one written character) | 勿 | -
+d: 相关 材料 请 见 ___。 (attachment) | 附件 | -
+d: 此致 ___！ (the word that closes a classic letter) | 敬礼 | -
+d: 明天 你 就 要 坐船 去 旅行 了， 祝 你 ___！ (a wish with a sail in it) | 一帆风顺 | 帆 is a sail
+d: Thank you for your help. (to a customer, 您 的, 感谢) | 感谢 您 的 帮助 / 非常 感谢 您 的 帮助 / 感谢 您 的 帮助！ / 十分 感谢 您 的 帮助 | -
+d: I look forward to your reply. (期待, 答复, very polite) | 期待 您 的 答复 / 我 期待 您 的 答复 / 我 期待 着 您 的 答复 / 期待 着 您 的 答复 | -
+d: Please reply before Friday. (麻烦 您, 周五 之前, 答复) | 麻烦 您 在 周五 之前 答复 / 麻烦 您 周五 之前 答复 / 麻烦 您 在 周五 之前 答复 一下 / 麻烦 您 周五 之前 答复 一下 / 麻烦 您 在 周五 之前 答复 我 / 麻烦 您 周五 之前 答复 我 | -
+d: The meeting has been postponed to next Monday. (会议, 延期, 到) | 会议 延期 到 下 周一 / 会议 已 延期 到 下 周一 / 会议 已经 延期 到 下 周一 / 会议 延期 到 下 周一 了 / 会议 延期 到 下 星期一 / 会议 已 延期 到 下 星期一 / 会议 已经 延期 到 下 星期一 / 会议 延期 到 下 星期一 了 / 会议 延期 到 了 下 周一 | -
+d: Finally, I wish everyone good health! (最后, 祝, 身体) | 最后， 祝 大家 身体 健康！ / 最后 祝 大家 身体 健康！ / 最后， 我 祝 大家 身体 健康！ / 最后， 祝 各位 身体 健康！ | -
+d: Your application has been submitted. (您 的, 申请, 已经, 提交) | 您 的 申请 已经 提交 / 您 的 申请 已经 提交 了 / 您 的 申请 已经 提交 成功 | -
+f: pinyin : 尊敬, 嘉宾, 真诚, 携带, 一帆风顺, 心想事成, 鼓掌
+read: 秦 师傅 的 讲话
+> 尊敬 的 各位 领导、 各位 老师， 亲爱 的 同学 们： 大家 上午 好！ || Honored leaders of the university, honored teachers, dear students: good morning!
+> 我 叫 秦国强， 是 学校 的 保安。 校长 请 我 代表 全体 员工 在 毕业 典礼 上 讲话， 我 感到 十分 荣幸， 也 十分 紧张。 || My name is Qin Guoqiang, and I am a security guard at this university. The president has asked me to speak at the graduation ceremony on behalf of all the staff. I feel deeply honored, and deeply nervous.
+> 这 篇 讲稿 是 我 女儿 帮 我 写 的。 她 说， 第一 段 一定 要 有 “荣幸” 两 个 字。 || My daughter helped me write this speech. She said the word "honored" had to be in the first paragraph.
+> 首先， 请 允许 我 向 全体 毕业生 表示 最 热烈 的 祝贺！ || First of all, allow me to offer all the graduates my warmest congratulations!
+> 其次， 讲稿 上 写 着： “回顾 过去 四 年， 我们 取得 了 优异 的 成绩。” || Next, the speech says: "Looking back over the past four years, we have achieved outstanding results."
+> 这 一 句 我 想 跳 过去。 成绩 是 你们 取得 的， 我 只 负责 开门。 || I'd like to skip that sentence. The results are yours; I'm only in charge of the door.
+> 不过， 开门 的 人 也 看得见 一些 事情。 || But the man at the door sees a few things too.
+> 我 记得 有 一 位 女 同学， 冬天 每天 早上 六 点 就 在 图书馆 门口 背[bèi] 单词。 我 给 她 倒 过 几 次 热水。 听说 她 考上 了 研究生。 || I remember one student who stood at the library door at six every winter morning, learning words by heart. I poured her some hot water a few times. I hear she got into graduate school.
+> 我 也 记得 有 一 位 男 同学， 四 年 里 有 九十 多 次 过 了 半夜 才 回 宿舍。 我 不 说 名字， 他 自己 知道。 || I also remember a young man who in four years came back to the dorm after midnight more than ninety times. I won't name him. He knows who he is.
+> 你们 每 次 都 在 门口 喊： “秦 师傅， 最后 一 次 了！” 我 每 次 都 相信 了。 || Every time, you all shouted at the gate: "Mr. Qin, this is the last time!" And every time I believed you.
+> 借 今天 这 个 机会， 我 要 说明 一 件 事。 按照 规定， 晚 回来 的 学生 必须 登记， 并 通知 学院。 || I would like to take this opportunity to make a statement. According to the rules, students who come back late must be written down, and their department must be informed.
+> 那 本 登记本 我 一直 放 在 抽屉 里， 上面 一 个 名字 也 没有。 在 此， 我 向 各位 领导 表示 深深 的 歉意。 || I have always kept the book in my drawer, and there is not one name in it. I hereby offer the leaders of the university my deepest apologies.
+> 最后， 讲稿 上 写 的 是： “祝 大家 前程似锦， 万事如意！” || Finally, the speech says: "I wish you all a brilliant future and every success!"
+> 我 自己 再 加 一 句： 以后 你们 加班 到 半夜， 就 没有 人 给 你们 留 门 了， 出门 记得 带 钥匙。 || Let me add a line of my own: from now on, when you work until midnight, there'll be nobody to leave the door open for you. So remember to take your key.
+> 哪 天 想 回来 看看， 就 回来， 不用 登记。 要是 太 晚 了， 就 在 门口 喊 一 声 “最后 一 次”。 || If one day you feel like coming back for a look, come, no need to sign in. And if it's very late, just shout "the last time" at the gate.
+> 我 还是 会 相信 的。 谢谢 大家！ || I'll still believe it. Thank you all!
+q: 秦 师傅 的 工作 是 什么？ | 学校 的 保安 | 校长 / 老师 / 图书馆 的 管理员
+q: 他 为什么 不 想 念 “我们 取得 了 优异 的 成绩” 这 一 句？ | 他 觉得 成绩 是 学生 自己 取得 的 | 他 不 认识 这些 字 / 他 觉得 学生 成绩 不 好 / 他 的 女儿 不 同意
+q: 按照 规定， 学生 晚 回来 应该 怎么 办？ | 登记 并 通知 学院 | 交 罚款 / 睡 在 图书馆 / 给 家里 打 电话
+q: 秦 师傅 为什么 向 领导 道歉？ | 他 从来 没有 登记 过 晚 回来 的 学生 | 他 上班 常常 迟到 / 他 把 登记本 弄 丢 了 / 他 讲话 太 长 了
+q: 最后 他 是 什么 意思？ | 欢迎 学生 随时 回来 | 学生 以后 不 能 再 迟到 / 他 不 再 相信 学生 / 学生 回来 必须 登记
+talk: You are giving a short speech at a colleague's farewell party: greet the guests in the right order, say whom you speak for, thank, tell one small story and end with a fitting wish. Then the tutor asks you to turn one part into a formal e-mail.

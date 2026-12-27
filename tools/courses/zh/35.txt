@@ -1,0 +1,60 @@
+name: He said, she thought, I heard
+goal: Pass on what people said, asked and believed, and say how sure you are
+words: 怀疑, 据说, 否认, 透露, 说法, 谣言, 回应, 猜, 误会, 显然, 证实, 指出, 确认, 估计, 似的, 所谓, 询问, 打听, 至于, 仔细, 可见, 真相, 说不定, 反正, 看来, 吃惊, 根本, 小声, 半天, 难怪, 判断, 承认
+ok: 吕氏春秋[Lǚshì Chūnqiū], 宋国[Sòngguó], 丁[Dīng], 井[jǐng], 国君[guójūn], 点点头[diǎndiǎntóu]
+- *说* and nothing else | English changes the tense: "She is tired" becomes "She said she was tired". Chinese changes only the person: *她 说： “我 很 累。”* becomes *她 说 她 很 累*. No word for "that", no new tense. If the two "she" are the same person, *自己* makes it clear: *她 说 自己 很 累*. When the talking lies in the past, *说* usually has no *了*: *昨天 他 说 他 不 来*.
+- *说*, *告诉*, *问* and the listener | *告诉* must have a listener, right after it: *他 告诉 我 他 不 来*. *说* can't have one there. *他 说 我* means "he scolded me"! With *说* the listener goes in front: *他 跟 我 说* or *他 对 我 说*. *问* works like *告诉*: *她 问 我*. *问 跟 我* and *问 对 我* are wrong.
+- Questions inside a sentence | "Whether" and "if" have no word in Chinese. You use the form with yes and no side by side: *我 不 知道 他 来 不 来* (I don't know if he's coming), *她 问 我 有 没有 时间* (She asked me whether I had time). Two mistakes are common: *如果* here, and *吗* inside: *我 不 知道 他 来 吗* is wrong. With a question word nothing changes at all, not even the order: *她 问 我 住 在 哪儿* (She asked me where I live).
+- *觉得*, *认为*, *以为* | All three are "to think", and the third is a trap.
+t: word | what it says | example
+t: 觉得 | I feel, I find (every day) | 我 觉得 这 个 菜 太 咸。
+t: 认为 | it is my considered opinion (more formal) | 专家 认为 价格 还 会 上涨。
+t: 以为 | I thought so, but it was wrong | 我 以为 今天 是 星期天。
+- Where the "not" goes | English says "I don't think he'll come". Chinese usually puts the "no" where it belongs: *我 觉得 他 不 会 来*. *我 不 觉得 他 会 来* is possible, but it sounds as if you were contradicting somebody.
+- I have it from ... | *听说* is "I hear", and needs no "I": *听说 你 要 结婚 了*. If you want to name your source, it goes in the middle: *听 小王[Xiǎo Wáng] 说*. *据说* is "it is said", for stories and written texts. From what you see you conclude with *看来*: *看来 要 下雨 了* (It looks like rain).
+- How sure are you? | From certain to doubtful, always before the verb:
+t: word | how sure | example
+t: 肯定， 一定 | certain | 他 肯定 知道。
+t: 应该 | it ought to be so | 她 应该 到 家 了。
+t: 大概， 估计 | probably, I guess | 估计 要 一 个 小时。
+t: 可能， 也许 | maybe | 他 可能 病 了。
+t: 说不定 | you never know, he might | 说不定 他 已经 走 了。
+- Characters: spot the difference | These differ by one stroke, or by the length of a line. *己* (self, in *自己*) is open at the left; *已* (already, in *已经*) is half closed. *末* (end, in *周末*) has the longer line on top; *未* (not yet, in *未来*, the future) has the shorter one on top. *人* (person) stands with the left leg over the right, *入* (to enter) the other way round. And *干* (dry, to do) has a straight line on top, *千* (thousand) a slanting one.
+d: 我 ___ 你 是 中国人， 原来 你 是 日本人！ (thought, but wrongly) | 以为 / 还 以为 / 一直 以为 | -
+d: ___ 你 要 结婚 了， 恭喜 恭喜！ (I hear) | 听说 / 我 听说 | -
+d: 他 ___ 我 他 明天 不 来。 (told) | 告诉 / 告诉 了 | 说 我 would be "scolded me"
+d: 妈妈 问 我 想 ___ 想 吃 饺子。 (whether I want to) | 不 | -
+d: 我 ___ 小李[Xiǎo Lǐ] 说， 你 换 工作 了。 (I have it from her: one character) | 听 | -
+d: 她 ___ 我 说， 这 件 事 很 重要。 (said to me) | 跟 / 对 / 和 / 向 | -
+d: 专家 ___， 气温 还 会 上升。 (are of the opinion: formal) | 认为 | -
+d: 我 没 看见 他 的 车， ___ 他 已经 走 了。 (it looks as if) | 看来 / 看样子 | -
+d: 你 再 等等 吧， 他 ___ 会 来。 (you never know, he might: three characters) | 说不定 | -
+d: He says he is very busy. (说) | 他 说 他 很 忙 / 他 说 自己 很 忙 / 他 说 他 非常 忙 / 他 说 他 自己 很 忙 / 他 说 很 忙 | no word for "that"
+d: I don't know if he's coming. (来 twice) | 我 不 知道 他 来 不 来 / 我 不 知道 他 会 不 会 来 | no 如果, no 吗
+d: She asked me where I live. (住 在 哪儿) | 她 问 我 住 在 哪儿 / 她 问 我 住 在 哪里 / 她 问 我 住 哪儿 / 她 问 我 住 哪里 | -
+d: I don't think he'll come. (觉得, 会) | 我 觉得 他 不 会 来 / 我 不 觉得 他 会 来 / 我 觉得 他 不 会 来 了 / 我 觉得 他 不 会 来 的 | the "not" goes to the coming
+d: I thought today was Sunday. (it isn't; 星期天) | 我 以为 今天 是 星期天 / 我 还 以为 今天 是 星期天 / 我 以为 今天 星期天 / 我 还 以为 今天 星期天 / 我 以为 今天 是 星期天 呢 / 我 还 以为 今天 是 星期天 呢 | -
+d: Ask him whether he has time. (问, 时间) | 问 他 有 没有 时间 / 问问 他 有 没有 时间 / 你 问 他 有 没有 时间 / 你 问问 他 有 没有 时间 / 问 一下 他 有 没有 时间 / 你 问 一下 他 有 没有 时间 / 去 问 他 有 没有 时间 | -
+d: What did he say to you? (跟, 什么) | 他 跟 你 说 什么 了？ / 他 跟 你 说 了 什么？ / 他 跟 你 说 什么？ / 他 跟 你 说 了 些 什么？ | -
+d: She said she would call me tomorrow. (给 我 打 电话) | 她 说 明天 给 我 打 电话 / 她 说 她 明天 给 我 打 电话 / 她 说 明天 会 给 我 打 电话 / 她 说 她 明天 会 给 我 打 电话 / 她 说 明天 要 给 我 打 电话 / 她 说 她 明天 要 给 我 打 电话 | -
+f: pinyin : 怀疑, 似的, 据说, 仔细, 误会, 承认, 确认
+read: 井 里 的 人
+> 《吕氏春秋》 是 两千 多 年 前 的 一 本 书， 里面 有 一 个 关于 说话 的 故事。 || The "Lüshi Chunqiu" is a book more than two thousand years old. In it there is a story about talk.
+> 从前， 宋国 有 一 家 姓 丁 的 农民， 家里 没有 井。 每天 都 得[děi] 有 一 个 人 去 很 远 的 地方 打 水， 别的 活儿 什么 都 干[gàn] 不 了。 || Once upon a time there was a farmer's family called Ding in the state of Song who had no well. Every day one person had to go far away to fetch water and couldn't do any other work.
+> 后来， 他们 在 自己 的 院子 里 挖 了 一 口 井。 老[Lǎo] 丁 高兴 地 告诉 邻居： “我 家 挖 了 井， 多 了 一 个 人！” || Then they dug a well in their own yard. Old Ding told his neighbor happily: "We've dug a well and gained a person!"
+> 他 的 意思 是 说， 不用 派 人 打 水 了， 家里 多 了 一 个 人 干活儿。 可是 邻居 只 听 了 一半。 || What he meant was that nobody had to be sent for water any more, so there was one more person at home to work. But the neighbor had listened to only half of it.
+> 他 回 家 跟 妻子 说： “听说 丁 家 从 井 里 挖 出来 一 个 人！” || He went home and said to his wife: "I hear the Dings have dug a person out of their well!"
+> 妻子 问 他， 那 个 人 是 不 是 活 的。 他 说 他 没 问， 不过 他 认为 应该 是 活 的。 || His wife asked him whether the person was alive. He said he hadn't asked, but in his opinion the person must be.
+> 第二 天， 妻子 去 买 鱼。 卖 鱼 的 问 她 那 个 人 会 不 会 说话。 她 说 据说 会， 而且 说 的 不 是 这里 的 话。 || The next day the wife went to buy fish. The fishmonger asked her whether the person could speak. She said that people said so, and that it wasn't the language of these parts.
+> 就 这样， 你 告诉 我， 我 告诉 他， 不到 一 个 月， 全国 都 在 说 这 件 事。 || And so one told another, and in less than a month the whole country was talking about it.
+> 有人 说 那 个 人 已经 三百 岁 了。 大家 都 以为 这 是 真 的， 因为 大家 都 这么 说。 || Some said the person was three hundred years old. Everybody thought it was true, because everybody said so.
+> 最后， 连 国君 都 听说 了。 他 觉得 很 奇怪， 就 派 人 去 问 老[Lǎo] 丁 井 里 到底 有 没有 人。 || In the end even the ruler heard of it. He found it strange and sent someone to ask Old Ding whether there really was a person in the well.
+> 老[Lǎo] 丁 听 了， 半天 说 不 出 话 来。 “我 说 的 是 家里 多 了 一 个 干活儿 的 人，” 他 回答， “我 没 说 井 里 有 人 啊！” || When Old Ding heard this, he was speechless for a long while. "I said we had one more person to work," he answered. "I never said there was anybody in the well!"
+> 国君 派 来 的 人 回去 了。 路上， 一 个 老人 小声 问 他 见 没 见到 井 里 的 那 个 人。 || The ruler's man set off for home. On the way an old man asked him in a low voice whether he had seen the person in the well.
+> “根本 没有 那 个 人。” “哦，” 老人 点点头， “我 明白 了， 国君 不 让 说。” || "There is no such person." "Ah," the old man nodded. "I see. The ruler won't let you talk about it."
+q: 老[Lǎo] 丁 说 “多 了 一 个 人”， 是 什么 意思？ | 有 一 个 人 不用 再 去 打 水 了 | 他 的 妻子 生 了 孩子 / 井 里 有 一 个 人 / 家里 来 了 客人
+q: 邻居 为什么 说 错 了？ | 他 没有 听 完 老[Lǎo] 丁 的 话 | 他 不 喜欢 老[Lǎo] 丁 / 他 自己 看见 了 那 个 人 / 他 妻子 骗 了 他
+q: 大家 为什么 以为 这 是 真 的？ | 因为 每 个 人 都 这么 说 | 因为 书 上 写 着 / 因为 国君 说 了 / 因为 他们 见 过 那 个 人
+q: 国君 做 了 什么？ | 他 派 人 去 问 老[Lǎo] 丁 | 他 不 让 大家 说 / 他 自己 去 看 井 / 他 也 挖 了 一 口 井
+q: 路上 的 老人 相信 国君 的 人 吗？ | 不 相信， 他 觉得 那 个 人 不 能 说 真话 | 相信， 他 很 失望 / 相信， 他 早就 知道 了 / 不 相信， 他 要 自己 去 看
+talk: Something odd has happened in your building, and everybody tells a different story. Report to a friend what the neighbors said, what you asked them, what you thought at first and what turned out to be wrong, and say how sure you are.

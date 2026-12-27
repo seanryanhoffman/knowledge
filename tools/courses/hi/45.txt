@@ -1,0 +1,87 @@
+name: The news
+goal: Read headlines and reports in Hindi, and tell what is known from what is only claimed
+words: सुर्ख़ी, विज्ञप्ति, मुद्रास्फीति, महँगाई, जनादेश, मतगणना, घोषणापत्र, सत्ताधारी, प्रतिपक्ष, गठजोड़, अध्यादेश, संवाददाता, संपादकीय, गृहमंत्री, मंत्रिमंडल, पत्रकारिता, मुनाफ़ा, मंदी, रुझान, स्पष्टीकरण, खंडन, द्विपक्षीय, निलंबित, शिखर सम्मेलन, कूटनीति, सत्तारूढ़, जनमत, बुलेटिन, तबादला, विश्लेषक, आंदोलनकारी, प्रदर्शनकारी, चपेट, आगज़नी, शीर्षक, संपादक, प्रकाशक, विपक्ष, गठबंधन, अस्त
+- How headlines save space | A *सुर्ख़ी* (headline, from *सुर्ख़*, red) drops *है* and *गया*, drops *ने* when it can, and often puts the verb before its object. Fill the gaps in your head and it becomes a normal sentence.
+t: headline | full sentence | English
+t: पेट्रोल दो रुपये महँगा | पेट्रोल दो रुपये महँगा हो गया है। | Gasoline up two rupees
+t: बस खाई में गिरी, पाँच घायल | एक बस खाई में गिर गई और पाँच लोग घायल हो गए। | Bus falls into gorge, five hurt
+t: स्कूल कल बंद | स्कूल कल बंद रहेंगे। | Schools closed tomorrow
+t: प्रधानमंत्री आज जाएँगे जापान | प्रधानमंत्री आज जापान जाएँगे। | Prime minister to leave for Japan today
+- Who says so? | A good report tells you where each fact comes from. Look for these words first, then decide how much to believe.
+t: Hindi | English | how sure
+t: पुलिस ने बताया कि ... | the police said that ... | one named source
+t: मंत्रालय के मुताबिक़ | according to the ministry | an official claim
+t: सूत्रों के अनुसार | according to sources | nobody wants to be named
+t: बताया जा रहा है कि ... | it is being said that ... | rumor or early report
+t: उनका दावा है कि ... | they claim that ... | the paper keeps its distance
+t: कथित | alleged | not proven
+- Politics | India elects the *लोकसभा* (lower house) and each state its *विधानसभा* (state assembly). The party with a *बहुमत* (majority) forms the government, usually with a *गठबंधन* (alliance). Everyone else is the *विपक्ष*.
+t: Hindi | English
+t: प्रधानमंत्री, मुख्यमंत्री | prime minister, chief minister (of a state)
+t: मंत्रिमंडल | cabinet
+t: सत्तारूढ़ दल, सत्ताधारी दल | ruling party
+t: घोषणापत्र | manifesto
+t: मतदान, मतगणना | voting, counting of votes
+t: रुझान | trends (first results on counting day)
+t: जनादेश | mandate
+- Prices and percentages | Indian numbers group by *लाख* (100,000, written 1,00,000) and *करोड़* (ten million, 1,00,00,000). A *लाख करोड़* is a trillion. Changes have fixed patterns: *6 प्रतिशत की बढ़ोतरी* (a rise of 6 percent), *10 से बढ़कर 12 रुपये* (up from 10 to 12 rupees), *2 प्रतिशत घटा* (fell 2 percent). *महँगाई* is what people feel at the market, *मुद्रास्फीति* what the central bank measures.
+- The verbs of the news | Most are a noun plus *करना*, and the noun takes *का* or *की*: *योजना की घोषणा करना* (announce a plan), *आरोपों का खंडन करना* (deny the accusations), *मामले की जाँच करना* (investigate the matter). With *को* you find *गिरफ़्तार करना* (arrest), *निलंबित करना* (suspend) and *जारी करना* (issue). In the passive nobody is to blame: *तीन अधिकारियों को निलंबित कर दिया गया* (Three officials have been suspended).
+- Pictures the papers love | News Hindi has its own idioms. Nobody uses them all day, but no front page does without them.
+t: idiom | word for word | meaning
+t: हरी झंडी मिलना | to get a green flag | to get the go-ahead
+t: ठंडे बस्ते में डालना | to put into a cold bag | to shelve
+t: आड़े हाथों लेना | to take with crosswise hands | to take to task
+t: पल्ला झाड़ना | to shake off the hem | to wash one's hands of it
+t: गाज गिरना | lightning falls | heads roll
+t: पत्ता कटना | the leaf is cut | to be dropped (from a list, a team)
+- A way to read a paper | Read the headline and guess the story. Read the first sentence, which has who, what, where and when. Underline the source. Only then look up words, at most five. The next day listen to the same story in a *बुलेटिन*. News repeats itself, and that makes it the easiest hard Hindi there is.
+d: पुलिस ___ मुताबिक़ चोर पकड़ा गया है। (small word) | के | -
+d: मंत्री ने सभी आरोपों ___ खंडन किया। (small word) | का | खंडन is masculine
+d: सरकार ने नई योजना की घोषणा ___। (करना, simple past) | की | with ने, like घोषणा
+d: सुर्ख़ी में लिखा है "स्कूल कल बंद", यानी सारे स्कूल कल बंद ___। (रहना, future) | रहेंगे | the headline drops the verb
+d: सुर्ख़ी में लिखा है "बस खाई में गिरी", यानी एक बस खाई में गिर ___। (जाना, simple past) | गई / गयी | -
+d: पुल का उद्घाटन कल किया ___। (जाना, future) | जाएगा / जायेगा | passive
+d: महँगाई 4 प्रतिशत से ___ 6 प्रतिशत हो गई। (बढ़ना, "having risen") | बढ़कर | -
+d: वोटों की गिनती को ___ भी कहते हैं। (one formal word) | मतगणना | मत = वोट
+d: एक करोड़ में सौ ___ होते हैं। (number word) | लाख | -
+d: नए पुल को आख़िरकार हरी ___ मिल गई है। (the go-ahead) | झंडी | -
+d: विरोध के बाद सरकार ने योजना को ठंडे ___ में डाल दिया। (shelved it) | बस्ते | बस्ता before में
+d: दो अधिकारियों ___ निलंबित कर दिया गया। (small word) | को | -
+d: Three people were injured. (लोग, घायल, simple past) | तीन लोग घायल हो गए / तीन लोग घायल हुए / तीन लोग घायल हो गये | -
+d: The police are investigating the matter. (मामला, जाँच करना) | पुलिस मामले की जाँच कर रही है / पुलिस इस मामले की जाँच कर रही है | पुलिस is feminine
+d: The minister said that prices would not rise. (मंत्री, a man, simple past; क़ीमतें, बढ़ना) | मंत्री ने कहा कि क़ीमतें नहीं बढ़ेंगी | Hindi keeps his future: बढ़ेंगी
+d: It is being said that he will resign. (बताया जाना; वह, one man; इस्तीफ़ा देना) | बताया जा रहा है कि वह इस्तीफ़ा देगा / बताया जा रहा है कि वो इस्तीफ़ा देगा / बताया जा रहा है कि वह इस्तीफ़ा दे देगा / बताया जा रहा है कि वो इस्तीफ़ा दे देगा | -
+f: future : गिरना, बढ़ना, घटना, रहना
+f: cases : सुर्ख़ी, मंत्री, विश्लेषक
+ok: वोटों, वाले, खटकती, उदंत, मार्तंड, लौं, चुक्यौ, मार्तण्ड, उदन्त, अस्ताचल, अन्त
+read: समाचार-सूर्य
+> कलकत्ता, 30 मई 1826। आज शहर में एक ऐसा अख़बार निकला, जैसा पहले कभी नहीं निकला था। || Calcutta, 30 May 1826. Today a newspaper came out in the city such as had never come out before.
+> उस समय कलकत्ता में अँग्रेज़ी, फ़ारसी और बांग्ला के कई अख़बार थे। हिंदी का एक भी नहीं था। || At that time there were several newspapers in Calcutta in English, Persian and Bengali. There was not a single one in Hindi.
+> कानपुर के पंडित जुगल किशोर शुक्ल को यह बात खटकती थी। || This bothered Pandit Jugal Kishore Shukla of Kanpur.
+> उनका कहना था कि हिंदुस्तानी लोग समाचार ख़ुद पढ़ें और ख़ुद समझें, दूसरों के भरोसे न रहें। || He said that the people of India should read the news themselves and understand it themselves, and not depend on others.
+> उन्होंने अपने अख़बार का नाम रखा "उदंत मार्तंड", यानी "समाचार-सूर्य"। || He named his paper "Udant Martand", that is, "The Sun of News".
+> वह हर मंगलवार को छपता था। बताया जाता है कि पहले अंक की पाँच सौ प्रतियाँ छपीं। || It was printed every Tuesday. It is said that five hundred copies of the first issue were printed.
+> उसमें शहरों की ख़बरें, सरकारी सूचनाएँ और विज्ञान की नई खोजों के समाचार होते थे। || It had news from the cities, government notices and reports of new discoveries in science.
+> उसकी भाषा आज की हिंदी जैसी नहीं थी। उसमें खड़ी बोली और ब्रज, दोनों मिली हुई थीं, क्योंकि अख़बारों की हिंदी को अभी जन्म लेना था। || Its language was not like the Hindi of today. Khari Boli and Braj were both mixed in it, since the Hindi of the newspapers had yet to be born.
+> आज का कोई विश्लेषक यह योजना देखता, तो शायद पहले ही दिन मना कर देता। || If an analyst of today saw this plan, he would probably say no on the very first day.
+> लेकिन शुक्ल जी विश्लेषक नहीं थे, संपादक थे। || But Shukla was not an analyst, he was an editor.
+> अख़बार कलकत्ता में छपता था, जहाँ हिंदी पढ़ने वाले बहुत कम थे। || The paper was printed in Calcutta, where there were very few readers of Hindi.
+> पाठक सैकड़ों किलोमीटर दूर, उत्तर भारत के शहरों में रहते थे। वहाँ तक अख़बार केवल डाक से पहुँच सकता था, और डाक महँगी थी। || The readers lived hundreds of kilometers away, in the cities of northern India. The paper could reach them only by mail, and mail was expensive.
+> शुक्ल जी ने सरकार से अनुरोध किया कि डाक के ख़र्च में छूट दी जाए। दूसरे कुछ पत्रों को यह सुविधा मिली हुई थी। || Shukla asked the government for a reduction in the cost of postage. Some other papers had been given this privilege.
+> उनके अख़बार को नहीं मिली। || His paper was not given it.
+> ग्राहक कम थे, ख़र्च ज़्यादा था, और मुनाफ़ा तो दूर की बात थी। || Subscribers were few, expenses were high, and profit was out of the question.
+> दिसंबर 1827 में, 79 अंकों के बाद, अख़बार बंद करना पड़ा। || In December 1827, after 79 issues, the paper had to be closed.
+> आख़िरी अंक में संपादक ने पाठकों से दो पंक्तियों में विदा ली। || In the last issue the editor took leave of his readers in two lines.
+> आज दिवस लौं उग चुक्यौ मार्तण्ड उदन्त / अस्ताचल को जात है दिनकर दिन अब अन्त || Until this day the Martand Udant had risen; / now the sun goes to the western mountain, and the day is at its end.
+> सूर्य अस्त हो गया। उस दिन शायद ही किसी दूसरे अख़बार ने यह ख़बर अपनी सुर्ख़ी बनाई होगी। || The sun had set. Hardly any other paper will have made this news its headline that day.
+> शुक्ल जी ने बाद में एक और अख़बार निकाला, पर वह भी ज़्यादा दिन नहीं चला। || Later Shukla brought out another newspaper, but it did not last long either.
+> लेकिन डेढ़ साल के इस घाटे से एक परंपरा शुरू हुई। || But with this loss of a year and a half a tradition began.
+> आज हिंदी के अख़बार रोज़ करोड़ों लोग पढ़ते हैं, || Today tens of millions of people read Hindi newspapers every day,
+> और हर साल 30 मई को हिंदी पत्रकारिता दिवस मनाया जाता है। || and every year on 30 May Hindi Journalism Day is celebrated.
+> यह उस दिन की याद है जब सूरज कलकत्ता की एक गली से निकला था। || It recalls the day when the sun rose from a lane in Calcutta.
+q: "उदंत मार्तंड" ख़ास क्यों था? | वह हिंदी का पहला अख़बार था | वह रोज़ छपता था / वह मुफ़्त मिलता था / वह सरकार का अख़बार था
+q: उसके ज़्यादातर पाठक कहाँ रहते थे? | उत्तर भारत के शहरों में | कलकत्ता में / इंग्लैंड में / दक्षिण भारत में
+q: शुक्ल जी ने सरकार से क्या माँगा? | डाक के ख़र्च में छूट | नई मशीन / नौकरी / अख़बार का नाम बदलने की इजाज़त
+q: अख़बार क्यों बंद हुआ? | ख़र्च ज़्यादा था और ग्राहक कम | संपादक की तबीयत ख़राब थी / सरकार ने संपादक को गिरफ़्तार किया / दूसरा हिंदी अख़बार सस्ता था
+q: 30 मई को आज क्या मनाया जाता है? | हिंदी पत्रकारिता दिवस | हिंदी दिवस / शुक्ल जी का जन्मदिन / अख़बार की आख़िरी तारीख़
+talk: You are a radio reporter. Give the tutor a two-minute bulletin with one story about politics, one about prices and one about the weather, say for each where the information comes from, and answer questions about what is certain and what is not.

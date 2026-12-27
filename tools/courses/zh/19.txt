@@ -1,0 +1,66 @@
+name: Shopping for clothes
+goal: Ask for sizes and colors, try things on and get a better price
+words: 试, T恤, 上衣, 裤子, 牛仔裤, 短裤, 外套, 毛衣, 袜子, 手套, 围巾, 鞋, 颜色, 红色, 黑色, 白色, 蓝色, 绿色, 粉色, 灰色, 紫色, 橙色, 商场, 购物, 逛街, 打折, 价格, 现金, 信用卡, 扫码, 顾客, 质量, 合适, 镜子, 刷
+- Verbs said twice: 看看 | Say a verb twice and it becomes small and relaxed: "have a little look", "give it a try". *我 看看。* *你 试试 吧！* It makes requests polite and suggestions light. Verbs of one syllable can have *一* in between: *看 一 看*. Verbs of two syllables are repeated as a whole, *休息 休息*, without *一*. You already know another way to say the same: *看 一下*. Don't double a verb for something that is going on right now, or with a number.
+- Measure words for what you wear | Clothes are not counted with *个*. What covers the upper body is a *件*, long and narrow things for the legs or the neck are a *条*, and what comes in twos is a *双*. If you have forgotten one, *这个* and *那个* will always get you what you want.
+t: measure word | for | example
+t: 件 | shirts, sweaters, coats | 一 件 毛衣
+t: 条 | pants, skirts, scarves | 两 条 裤子
+t: 双 | shoes, socks, gloves | 一 双 鞋
+t: 顶 | hats | 这 顶 帽子
+- Colors | A color has a short form for before a noun, *红 毛衣*, and a long one with *色*, color, which likes *的*: *红色 的 毛衣*. When it is clear what you are talking about, drop the noun and keep *的*, like English "one": *我 要 红 的。* (I want the red one.) *有 黑色 的 吗？* (Do you have a black one?)
+- Too big, bigger: 有点 and 一点 | These two are easy to mix up. *有点* stands before the adjective and complains: *这 件 有点 大。* (This one is a bit too big.) *一点* stands after it and compares: *有 大 一点 的 吗？* (Do you have a bigger one?) So *这 件 一点 大* is wrong. For sizes that go by number, ask *您 穿 多 大 号 的？* (What size do you wear?)
+- Prices and discounts | *多少钱？* works everywhere, and at a market also *怎么 卖？* Bargaining is normal at markets and with street sellers, never in a mall: *太 贵 了，便宜 一点 吧！* Watch out with discounts. *打 八 折* is not 80 percent off. You pay eight tenths of the price, so it is 20 percent off.
+t: on the sign | you pay | for something of 100 kuai
+t: 九 折 | 90 percent | 九十 块
+t: 七五 折 | 75 percent | 七十五 块
+t: 五 折 or 半价 | half | 五十 块
+- Paying | In China almost everyone pays by phone: *扫码* (to scan the code). Ask *可以 刷卡 吗？* (Can I pay by card?) or *可以 用 现金 吗？* (Can I pay cash?) *付* is to pay, and *一共 多少钱？* asks for the total.
+- Characters: silk | *纟* at the left is a silk thread. It is in things made of thread, in tying and joining, and in the names of colors, because silk was what people dyed. The other part gives the sound, some better than others. In *紫* (purple) the silk stands at the bottom in its full form, *糸*.
+t: character | meaning | the sound part
+t: 红 hóng | red | 工 (gōng)
+t: 绿 lǜ | green | 录 (lù)
+t: 紫 zǐ | purple | 此 (cǐ)
+t: 线 xiàn | thread, line | 戋 (jiān)
+t: 纸 zhǐ | paper, first made with silk | 氏 (shì)
+t: 结 jié | to tie a knot (结婚, to get married) | 吉 (jí)
+d: 这 双 鞋 很 好看，你 ___ 吧！ (试: give it a try) | 试试 / 试 一 试 / 试 一下 / 试试 看 | -
+d: 我 想 买 两 ___ 裤子。 (measure word) | 条 | -
+d: 这 ___ 毛衣 很 舒服。 (measure word) | 件 | upper body
+d: 这 ___ 鞋 多少钱？ (pair) | 双 | -
+d: 这 件 衬衫 ___ 大。 (a bit too) | 有点 / 有点儿 | before the adjective: a complaint
+d: 有没有 小 ___ 的？ (a little smaller) | 一点 / 一点儿 / 一些 / 点 | after the adjective: a comparison
+d: 我 不要 黑 的，我 要 红 ___。 (the red one) | 的 / 色 的 | -
+d: 鞋 一百 块，今天 打 八 折，要 ___ 块。 (how much; in characters) | 八十 | you pay eight tenths
+d: 太 贵 了，___ 一点 吧！ (cheaper) | 便宜 | -
+d: 你 累 了，在 家 ___ 吧。 (休息, said twice) | 休息 休息 | two syllables are repeated as a whole
+d: How much is this skirt? | 这 条 裙子 多少钱？ / 这 条 裙子 怎么 卖？ / 这 条 裙子 是 多少钱？ | -
+d: I'm just looking. (to a sales clerk, 看看) | 我 只是 看看 / 我 就 看看 / 我 看看 / 我 随便 看看 / 我 只 看看 / 随便 看看 / 我 先 看看 / 我 只是 随便 看看 | -
+d: Do you have a bigger one? (大) | 有 大 一点 的 吗？ / 有没有 大 一点 的？ / 有 大 一点儿 的 吗？ / 有没有 大 一点儿 的？ / 你们 有 大 一点 的 吗？ / 你们 有没有 大 一点 的？ / 你 有 大 一点 的 吗？ / 你 有没有 大 一点 的？ / 您 有 大 一点 的 吗？ / 有 更 大 的 吗？ / 有 大 点 的 吗？ | -
+d: I want the blue one. (要) | 我 要 蓝 的 / 我 要 蓝色 的 / 我 要 那个 蓝 的 / 我 要 那个 蓝色 的 | no word for "one"
+d: Can I try it on? (可以, 试) | 可以 试试 吗？ / 我 可以 试试 吗？ / 可以 试 一下 吗？ / 我 可以 试 一下 吗？ / 可以 试 吗？ / 我 可以 试 吗？ / 可以 试 一 试 吗？ / 我 可以 试 一 试 吗？ / 可以 试穿 吗？ / 我 可以 试穿 吗？ / 可以 试穿 一下 吗？ / 我 可以 试穿 一下 吗？ / 可不可以 试试？ / 我 可不可以 试试？ | -
+d: These shoes are a bit too small. (双) | 这 双 鞋 有点 小 / 这 双 鞋 有点儿 小 / 这 双 鞋 有 一点 小 / 这 双 有点 小 | -
+d: That red sweater is too expensive. (件, 太) | 那 件 红 毛衣 太 贵 了 / 那 件 红色 的 毛衣 太 贵 了 / 那 件 红色 毛衣 太 贵 了 / 那 件 红 毛衣 太 贵 / 那 件 红色 的 毛衣 太 贵 | -
+f: measure words : 毛衣, 裤子, 鞋, 帽子, 围巾, 外套
+f: pinyin : 裤子, 衬衫, 绿色, 试
+read: 一 条 红 围巾
+ok: 多少钱, 小美[Xiǎoměi], 折[zhé], 一点儿[yīdiǎnr], 有点儿[yǒudiǎnr], 可不可以[kě bù kěyǐ], 七五[qīwǔ]
+> 小美 在 市场 看见 了 一 条 红 围巾。 || At the market Xiaomei saw a red scarf.
+> 小美: 老板，这 条 围巾 怎么 卖？ || Xiaomei: Excuse me, how much is this scarf?
+> 老板: 三百 块。你 试试，你 戴 红 的 最 好看！ || Seller: Three hundred kuai. Try it on. Red looks best on you!
+> 小美: 有点 贵。便宜 一点 吧！ || Xiaomei: It's a bit expensive. Make it cheaper!
+> 老板: 好，给 你 打 八 折，两百 四十。 || Seller: All right, twenty percent off for you: two hundred and forty.
+> 小美: 一百。 || Xiaomei: One hundred.
+> 老板: 一百？你 摸摸，这 围巾 质量 多 好！ || Seller: A hundred? Feel it, see how good the quality is!
+> 小美 笑 了 笑，慢慢 地 往 门口 走。 || Xiaomei smiled and walked slowly toward the door.
+> 老板: 等等，等等！一百 就 一百！ || Seller: Wait, wait! All right, a hundred it is!
+> 小美 扫码 付 了 钱，高兴 地 回家 了。 || Xiaomei scanned the code, paid and went home happy.
+> 妈妈: 真 好看！超市 里 也 有，红 的、蓝 的、绿 的 都 有。你 猜猜 多少钱？ || Mom: How pretty! They have them at the supermarket too, red ones, blue ones, green ones. Guess how much they cost.
+> 小美: 一百 五？ || Xiaomei: A hundred and fifty?
+> 妈妈: 六十。这个 星期 打 五 折！ || Mom: Sixty. And this week they're half price!
+q: What does the seller ask at first? | Three hundred kuai | One hundred kuai / Two hundred and forty kuai / Sixty kuai
+q: What makes the seller agree to a hundred? | Xiaomei starts to leave | Xiaomei pays cash / Mom calls / The scarf has a hole
+q: How does Xiaomei pay? | With her phone | In cash / With a credit card / Mom pays
+q: What does the scarf cost at the supermarket this week? | Thirty kuai | Sixty kuai / A hundred kuai / A hundred and fifty kuai
+q: How does Xiaomei feel on the way home? | Happy | Angry / Tired / Worried
+talk: You are at a clothes market in Beijing and need a jacket and a pair of shoes. Ask for sizes and colors, try things on, complain a little and bargain until you have a good price.

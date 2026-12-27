@@ -1,0 +1,55 @@
+name: 被, 让, 叫: what is done to you
+goal: Say what happened to you or your things, and who makes or lets whom do what
+words: 偷, 撞, 骗, 批评, 堵, 打扰, 打破, 感动, 吸引, 拒绝, 事故, 受伤, 破, 咬, 吓, 可惜, 座位, 道理, 使, 封, 骂, 锁, 恐怕
+ok: 王[Wáng]
+- *被* turns the sentence around | *他 喝 了 我 的 咖啡* tells what he did. *我 的 咖啡 被 他 喝 了* (My coffee was drunk by him) tells what happened to the coffee. First comes what it happened to, then *被*, then who did it, then the verb with something after it.
+t: what it happened to | 被 | by whom | verb + what became of it | English
+t: 我 的 自行车 | 被 | 人 | 偷 了 | My bike was stolen by someone.
+t: 杯子 | 被 | 孩子 | 打破 了 | The cup was broken by the child.
+t: 他 | 被 | 老师 | 批评 了 | He was criticized by the teacher.
+- Leaving out who did it | After *被* you may skip the person: *我 的 自行车 被 偷 了* (My bike was stolen). That is where English and Chinese part ways: "by" can't stand without a name, *被* can.
+- *把* and *被* are mirror images | Both need more than the bare verb: a result, a direction or at least *了*. *弟弟 把 蛋糕 吃 完 了* (My brother ate up the cake) becomes *蛋糕 被 弟弟 吃 完 了* (The cake was eaten up by my brother). Small words such as *没*, *已经* and *别* stand before *被*: *我 没 被 骗* (I wasn't fooled), *别 被 他 骗 了* (Don't be fooled by him).
+- Mostly for bad news | In everyday speech *被* tells of things nobody asked for: stolen, broken, scolded, rained on. English uses its passive for everything, so learners use *被* far too often. For neutral things Chinese just puts the thing first: *饭 做 好 了* (The food has been made), *票 卖 完 了* (The tickets have been sold out). In the news and in writing you will meet good things with *被* too: *大家 都 被 他 感动 了* (Everyone was moved by him).
+- *让* and *叫* for "by" | When people talk, they often say *让* or, mostly in the north, *叫* instead of *被*: *我 的 伞 让 人 拿 走 了* (My umbrella was taken by somebody). With these two you have to name who did it, even if it is only *人*.
+- *让*: to have, to let, to make | The commonest use of *让* is another one: *妈妈 让 我 去 买 菜* (Mom told me to go and buy groceries), *老师 不 让 我们 用 手机* (The teacher doesn't let us use our phones), *这 件 事 让 我 很 高兴* (This made me happy). The order is like English "let me go": person, *让*, person, verb. You can tell the two uses apart by the end: *碗 让 我 打破 了* has a result and *了*, so something was done to the bowl.
+- *叫* and *请*: to tell, to ask | *叫* is a plain "tell somebody to": *他 叫 我 等 一下* (He told me to wait a moment). *请* is polite: *我 想 请 你 帮 我* (I'd like to ask you to help me). In both the second person does the second verb, and there is no word for "to".
+- Characters: clothes or altar? | *被* has *衤* on the left, which is *衣[yī]* (clothes) squeezed thin, and *皮* (skin) on the right, for the sound. It first meant a quilt, still *被子* today: something that covers you, and so something that comes over you. The same clothes are in *裤子*, *袜子*, *裙子* and *衬衫*. With one dot less you have *礻*, an altar: *礼* (ceremony, gift), *祝* (to wish), *神* (god). Two dots, something to wear; one dot, something sacred.
+d: 我 的 手机 ___ 偷 了！ (was; nobody is named) | 被 | 让 and 叫 need a person after them
+d: 蛋糕 被 弟弟 吃 ___ 了。 (all of it, to the end) | 完 / 光 | -
+d: 他 把 我 的 水 喝 了。 = 我 的 水 ___ 喝 了。 (same meaning, two words) | 被 他 / 让 他 / 叫 他 | 把 and 被 are mirror images
+d: 别 担心， 我 ___ 被 骗。 (wasn't) | 没 / 没有 | before 被
+d: 杯子 ___ 打破 了， 所以 地上 有 水。 (has already been: two words) | 已经 被 | -
+d: 我 的 伞 ___ 人 拿 走 了。 (by; the word that also means "to call") | 叫 | -
+d: 医生 不 ___ 他 喝酒。 (doesn't let him) | 让 / 许 / 准 / 允许 | -
+d: 这 个 电影 ___ 我 很 感动。 (made me) | 让 / 使 / 令 | -
+d: 我 想 ___ 你 吃饭。 (to invite) | 请 | -
+d: My bike was stolen. (被) | 我 的 自行车 被 偷 了 / 我 的 自行车 被 人 偷 了 / 我 的 自行车 被 偷 走 了 / 我 的 自行车 被 人 偷 走 了 / 我 自行车 被 偷 了 / 自行车 被 偷 了 | -
+d: The cup was broken by the dog. (被, 打破) | 杯子 被 狗 打破 了 / 那 个 杯子 被 狗 打破 了 / 杯子 被 那 只[zhī] 狗 打破 了 | -
+d: Mom won't let me go. (让) | 妈妈 不 让 我 去 / 我 妈妈 不 让 我 去 / 妈 不 让 我 去 / 我 妈 不 让 我 去 | -
+d: This news made her happy. (这 个 消息, 让, 高兴) | 这 个 消息 让 她 很 高兴 / 这 个 消息 让 她 高兴 / 这 个 消息 让 她 高兴 了 | -
+d: He told me to wait a moment. (叫, 一下) | 他 叫 我 等 一下 | -
+d: Let him speak! (说) | 让 他 说！ / 让 他 说 吧！ / 让 他 说话！ / 让 他 说话 吧！ | -
+d: He was criticized by his boss. (被, 老板, 批评) | 他 被 老板 批评 了 / 他 被 他 老板 批评 了 / 他 被 他 的 老板 批评 了 / 他 被 老板 批评 了 一 顿 | -
+d: The tickets have been sold out. (票, 卖) | 票 卖 完 了 / 票 都 卖 完 了 / 票 已经 卖 完 了 / 票 已经 都 卖 完 了 / 票 卖 光 了 / 票 都 卖 光 了 / 票 已经 卖 光 了 | neutral news: no 被
+f: pinyin : 被, 偷, 撞, 骗, 受伤, 拒绝, 吸引
+f: measure words : 座位, 锁
+read: 两 张 电影票
+> 老 王 每天 骑 电动车 上班。 || Lao Wang rides his electric bike to work every day.
+> 一 个 星期二 早上， 他 发现 车 不见 了。 “我 的 车 被 偷 了！” || One Tuesday morning he found that the bike was gone. "My bike has been stolen!"
+> 那 天 他 走路 去 上班， 迟到 了， 还 被 老板 批评 了。 || That day he walked to work, was late, and was told off by his boss as well.
+> 晚上 回来， 他 看见 车 又 在 楼下 了， 洗 得 很 干净。 车 上 有 一 封 信 和 两 张 电影票。 || When he came back in the evening, he saw the bike downstairs again, washed clean. On it were a letter and two movie tickets.
+> “对不起！ 昨天 晚上 我 太太 突然 要 生 孩子， 我 叫 不 到 车。 您 的 车 没 锁， 就 被 我 骑 到 医院 去 了。 请 让 我 谢谢 您。” || "I'm sorry! Last night my wife was suddenly about to have her baby, and I couldn't get a cab. Your bike wasn't locked, so I rode it to the hospital. Please let me thank you."
+> 老 王 很 感动， 可是 他 儿子 不 让 他 去 看 电影。 || Lao Wang was touched, but his son wouldn't let him go to the movie.
+> “爸， 别 被 他 骗 了！ 你们 一 出门， 小偷 就 来 了， 家里 的 东西 都 会 被 偷 走。” || "Dad, don't be fooled by him! As soon as you go out, the thief will come, and everything in the house will be stolen."
+> 老 王 觉得 有 道理。 星期六 晚上， 他 和 太太 坐 在 家里 等 小偷。 || Lao Wang thought that made sense. On Saturday evening he and his wife sat at home and waited for the thief.
+> 小偷 没有 来。 || No thief came.
+> 星期天 早上， 门口 放 着 十 个 红 鸡蛋。 在 中国， 家里 有 了 孩子， 就 送 红 鸡蛋。 || On Sunday morning there were ten red eggs at the door. In China, when a family has a new baby, they give away red eggs.
+> 旁边 有 一 张 照片， 照片 上 是 一 个 刚 出生 的 女孩。 || Beside them was a photo of a newborn girl.
+> 照片 后面 写 着： “昨天 您 的 座位 是 空[kōng] 的， 真 可惜。 我 很 想 让 您 看看 她。” || On the back it said: "Your seats were empty yesterday. What a pity. I really wanted you to see her."
+> 老 王 的 脸 红 了。 “走，” 他 对 太太 说， “我们 去 买 礼物。 这 次 谁 也 别 拦 我。” || Lao Wang's face turned red. "Come on," he said to his wife, "let's go and buy a present. And this time nobody is to stop me."
+q: Why did the stranger take the bike? | His wife was having a baby | He was late for work / He wanted to sell it / He wanted to see a movie
+q: What happened to Lao Wang at work? | His boss criticized him | He lost his job / He was given tickets / He had an accident
+q: What did the son think? | That the tickets were a trick | That the movie was boring / That the bike was broken / That his father should go
+q: What did Lao Wang and his wife do on Saturday evening? | They waited at home for a thief | They went to the movies / They visited the baby / They cleaned the bike
+q: What do red eggs mean in this story? | A child has been born | Somebody is getting married / It is New Year / Somebody is sorry
+talk: You have had a terrible day: things were stolen, broken or taken, and people scolded you. Tell a friend what happened, who made you do what, and who wouldn't let you do something. Then ask about your friend's day.

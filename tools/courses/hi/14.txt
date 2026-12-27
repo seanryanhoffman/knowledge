@@ -1,0 +1,51 @@
+name: How it was, and what you used to do
+goal: Talk about your childhood and how things used to be
+words: बचपन, ज़माना, खेत, जंगल, तालाब, आँगन, बाग़, बकरी, भैंस, मुर्ग़ा, गधा, पोता, पोती, चूल्हा, दीया, चिट्ठी, डाक, रेडियो, दोस्ती, गुड़िया, खिलौना, भूत, डाँटना, कुआँ, टहलना, बैटरी, बहरा, अम्मा, जेब, झूलना
+- Was and were | The past of *है* is *था*. It does not care whether it is I, you or he; like an adjective it follows gender and number only. So a man says *मैं घर पर था* and a woman *मैं घर पर थी*.
+t: who | masculine | feminine
+t: one | था | थी
+t: several, or with respect | थे | थीं
+- Respect counts as several | *आप*, *तुम* and *हम* always take the plural forms, also for one person: *आप कहाँ थे?* to a man, *आप कहाँ थीं?* to a woman. The same goes for people you speak of with respect: *दादा जी किसान थे* (Grandfather was a farmer), *दादी जी बहुत अच्छी थीं*. With *तुम* a woman hears *तुम कहाँ थीं?*
+- I had | "To have" stays as you know it, and *था* follows the thing you had: *मेरे पास एक कुत्ता था* (I had a dog), *हमारे पास दो गायें थीं* (We had two cows). For family use *का*: *उनके तीन बेटे थे* (They had three sons).
+- Used to | Take the present habit and change *है* to *था*: *मैं खेलता हूँ* (I play), *मैं खेलता था* (I used to play). English often says only "I played every day" or "we would play"; when it was a habit, Hindi needs this form.
+t: who | a man, or men | a woman, or women
+t: मैं, वह | जाता था | जाती थी
+t: तुम, आप, हम, वे | जाते थे | जाती थीं
+- One nasal is enough | For several women only the last word shows that they are several: *लड़कियाँ खेलती थीं*, not *खेलतीं थीं*. The mistake is common even in India. The dot is easy to miss in speech, but in writing *थी* and *थीं* are two different forms.
+- Was doing | Put *था* after *रहा* for something that was going on at a moment in the past: *मैं सो रहा था* (I was sleeping), *तुम क्या कर रही थीं?* (What were you doing?). So *पढ़ता था* is a habit of those years, and *पढ़ रहा था* is what you were in the middle of when the phone rang.
+- Back then | These words set the scene: *पहले* (before, in the past), *उस समय* (at that time), *उस ज़माने में* (in those days), *बचपन में* (in my childhood). *पहले यहाँ एक तालाब था* means that there used to be a pond here. English "when I was small" is *बचपन में*, and that is all you need for now.
+d: कल मैं घर पर ___। (होना, a man speaking) | था | -
+d: मीना कल बहुत ख़ुश ___। (होना) | थी | -
+d: सब बच्चे स्कूल में ___। (होना) | थे | several
+d: मेरी बहनें कल दिल्ली में ___। (होना) | थीं | several women: with the dot
+d: दादा जी किसान ___। (होना) | थे | respect counts as several
+d: हमारे पास दो बकरियाँ ___। (होना) | थीं | it follows the goats
+d: बचपन में मैं रोज़ दूध ___। (पीना, a woman speaking) | पीती थी | a habit
+d: दादा जी खेत में काम ___। (करना, used to) | करते थे | -
+d: लड़कियाँ आँगन में ___। (खेलना, used to) | खेलती थीं | only थीं has the dot
+d: रात के दस बजे राहुल ___। (सोना, was sleeping) | सो रहा था | going on at that moment
+d: Where were you? (तुम, to a man) | तुम कहाँ थे? / कहाँ थे? | तुम: plural form
+d: It was very cold yesterday. (ठंड) | कल बहुत ठंड थी | ठंड is feminine
+d: I used to live in Delhi. (a man speaking) | मैं दिल्ली में रहता था / मैं पहले दिल्ली में रहता था / पहले मैं दिल्ली में रहता था | -
+d: We had a horse. | हमारे पास एक घोड़ा था / हमारे पास घोड़ा था | -
+d: Grandma used to tell stories. (दादी, सुनाना) | दादी कहानियाँ सुनाती थीं / दादी जी कहानियाँ सुनाती थीं | respect: थीं
+d: What were you doing? (आप, to a woman) | आप क्या कर रही थीं? / क्या कर रही थीं? | -
+d: There used to be a pond here. (पहले) | पहले यहाँ एक तालाब था / पहले यहाँ तालाब था / यहाँ पहले एक तालाब था / यहाँ पहले तालाब था | -
+f: past habit : जाना, खेलना, सुनना, रहना, पीना
+ok: रामू, सबके
+read: गाँव का रेडियो
+> बचपन में मैं गाँव में रहती थी। उस ज़माने में वहाँ न बिजली थी, न टीवी। || In my childhood I lived in a village. In those days there was neither electricity nor TV there.
+> पूरे गाँव में सिर्फ़ एक रेडियो था। वह मेरे दादा जी का था और बैटरी से चलता था। || In the whole village there was only one radio. It was my grandfather's and ran on batteries.
+> शाम को सब लोग हमारे आँगन में बैठते थे। औरतें बातें करती थीं और बच्चे मिट्टी में खेलते थे। || In the evening everyone used to sit in our courtyard. The women talked and the children played in the dirt.
+> फिर दादा जी रेडियो चलाते थे, और सब चुप हो जाते थे। लोग ख़बरें और गाने सुनते थे। कभी हँसते थे, कभी रोते थे। || Then Grandfather would turn on the radio, and everyone would fall silent. People listened to the news and songs. Sometimes they laughed, sometimes they cried.
+> एक बूढ़े किसान रोज़ आते थे। उनका नाम रामू था। वे हमेशा सबसे आगे बैठते थे और मुस्कुराते थे। || One old farmer came every day. His name was Ramu. He always sat in front of everyone and smiled.
+> लेकिन वे बहरे थे! मैं सोचती थी: वे क्यों आते हैं? वे तो कुछ नहीं सुनते। || But he was deaf! I used to wonder: why does he come? He doesn't hear anything.
+> एक शाम मैं उनके पास बैठी थी। सब लोग एक पुराना गाना सुन रहे थे, और रामू जी लोगों को देख रहे थे। || One evening I was sitting next to him. Everyone was listening to an old song, and Ramu was looking at the people.
+> उन्हें मेरा सवाल मालूम था। उनका जवाब आसान था: "बेटी, मैं रेडियो नहीं सुनता। मैं तुम सबके चेहरे देखता हूँ।" || He knew my question. His answer was simple: "Daughter, I don't listen to the radio. I watch the faces of you all."
+> आज हर जेब में एक फ़ोन है और हर फ़ोन में हज़ार गाने हैं। लेकिन मुझे वह आँगन बहुत याद आता है। || Today there is a phone in every pocket and there are a thousand songs in every phone. But I miss that courtyard very much.
+q: How did the radio run? | On batteries | On electricity from the house / It didn't work / By hand
+q: What did people do in the courtyard in the evening? | Listen to the news and songs | Watch TV / Work in the fields / Cook together
+q: Why was it strange that Ramu came every day? | He was deaf | He was very young / He lived far away / He had his own radio
+q: What did Ramu come for? | To watch people's faces | To drink tea / To hear the news / To talk to Grandfather
+q: What does the woman miss today? | The courtyard | Her phone / The school / The old farmer's songs
+talk: Someone from India asks you what life was like when you were a child. Tell them where you lived, what you had and didn't have, what you used to do every day, and what your grandparents were like. Ask them the same.

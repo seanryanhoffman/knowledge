@@ -1,0 +1,67 @@
+name: The one which, the thing that
+goal: Join sentences with lequel, ce qui, ce dont and celui-ci
+words: coffre, serrure, poignée, carnet, étiquette, précaution, manche, poussière, fouiller, marteau, grenier, utilité, soigneusement, solide, colle, artisan, duquel, auquel, celui-ci, souligner
+- After a preposition: *lequel* | English says "the chair I'm sitting on" and leaves "on" hanging at the end. French never does. The preposition moves to the front and *lequel* follows it, in the gender and number of the thing: *la chaise sur laquelle je suis assis*, *le couteau avec lequel je coupe le pain*. For people, *qui* is more natural: *l'ami avec qui je voyage*.
+t: with | masculine | feminine
+t: sur, avec, pour, dans + one | sur lequel | sur laquelle
+t: sur, avec, pour, dans + several | sur lesquels | sur lesquelles
+t: à + one | auquel | à laquelle
+t: à + several | auxquels | auxquelles
+t: de + one | duquel | de laquelle
+t: de + several | desquels | desquelles
+- *À* and *de* melt into it | Just as *à le* becomes *au*, *à lequel* becomes *auquel*: *un détail auquel je n'avais pas pensé* (a detail I hadn't thought of), because you say *penser à*. Only *à laquelle* and *de laquelle* stay in two words.
+- *Dont* or *duquel* | Plain *de* is almost always *dont*: *le livre dont je parle*. You need *duquel* only when *de* is the end of a longer preposition, such as *à côté de, près de, au bord de, au milieu de*: *le lac au bord duquel nous avons dormi* (the lake on whose shore we slept).
+- "What" that is not a question | When "what" means "the thing that", it needs *ce* in front. Which word follows depends on the verb: subject *qui*, object *que*, and with a verb that takes *de* or *à*, *dont* or *à quoi*.
+t: form | when | example
+t: ce qui | subject | Ce qui me plaît, c'est le silence.
+t: ce que | object | Je comprends ce que tu dis.
+t: ce dont | verb with de | C'est ce dont j'ai besoin.
+t: ce à quoi | verb with à | C'est ce à quoi je pensais.
+- *Ce qui* for a whole sentence | English "which" can point back to everything just said: "He's late, which worries me." French needs *ce qui* or *ce que* here: *Il est en retard, ce qui m'inquiète*. *Tout* also wants *ce*: *tout ce que je sais* (all I know), never *tout que*.
+- *Celui*, *celle*, *ceux*, *celles* | "The one", "the ones". The word cannot stand alone: something must follow it. That is *-ci* or *-là* (*celui-ci*, this one; *celles-là*, those), *de* (*celle de Paul*, Paul's), or *qui, que, dont, où* (*ceux qui veulent partir*, those who want to leave). With an adjective use the article instead: *le rouge*, not *celui rouge*.
+- When and why | "The day when" is *le jour où*, not *le jour quand*. "The reason why" is *la raison pour laquelle*, not *la raison pourquoi*. And *où* takes prepositions: *la ville d'où il vient*, *la porte par où il est entré*.
+- *Lequel ?* | As a question, *lequel* asks which one of several: *J'ai deux films. Lequel tu préfères ?* With *à* and *de* it melts as above: *Il y a trois gares. Auxquelles pensez-vous ?* Before a noun you still need *quel*: *Quel film ?*
+d: C'est la raison pour ___ je suis venu. (lequel) | laquelle | raison is feminine
+d: Voilà le projet sur ___ je travaille. (lequel) | lequel | -
+d: C'est un détail ___ je n'avais pas pensé. (à + lequel) | auquel | penser à
+d: Les questions ___ il faut répondre sont difficiles. (à + lequel) | auxquelles | répondre à
+d: C'est le lac au bord ___ nous avons dormi. (de + lequel) | duquel | au bord de
+d: ___ m'énerve, c'est le bruit. (what) | Ce qui | subject
+d: Fais ___ tu veux. (what) | ce que | object
+d: Je n'ai pas trouvé ___ j'avais besoin. (what) | ce dont | avoir besoin de
+d: Il ne m'a pas répondu, ___ m'inquiète. (which) | ce qui | the whole sentence
+d: Ma voiture est vieille, mais ___ de Paul est encore plus vieille. (the one) | celle | -
+d: Tu veux ces chaussures-ci ou ___ ? (those) | celles-là | -
+d: Je me souviens du jour ___ on s'est rencontrés. (when) | où | -
+d: I don't understand what you are saying. (tu, dire) | Je ne comprends pas ce que tu dis | -
+d: Which one do you prefer? (a film; tu, préférer) | Lequel tu préfères / Lequel préfères-tu / Lequel est-ce que tu préfères / Tu préfères lequel | -
+d: That's all I know. (savoir) | C'est tout ce que je sais | tout ce que
+d: What surprises me is the price. (étonner) | Ce qui m'étonne, c'est le prix | -
+d: Those who want to leave can leave. (partir) | Ceux qui veulent partir peuvent partir | -
+d: It's the city he comes from. (ville, venir) | C'est la ville d'où il vient / C'est la ville dont il vient | no preposition at the end
+f: participles : obtenir, asseoir, écrire, dire
+f: present : appartenir, contenir, découvrir
+read: Le tiroir
+> Quand mon grand-père est mort, j'ai hérité de son bureau, celui sur lequel il écrivait ses lettres. || When my grandfather died I inherited his desk, the one on which he wrote his letters.
+> C'est un meuble énorme, auquel toute la famille s'est cognée au moins une fois. || It is a huge piece of furniture, which everyone in the family has bumped into at least once.
+> Il a quatre tiroirs. Trois s'ouvrent facilement. Le quatrième, celui du bas, a toujours été fermé à clé. || It has four drawers. Three open easily. The fourth, the bottom one, has always been locked.
+> Enfant, je lui demandais ce qu'il y avait dedans. « Ce dont j'ai le plus besoin », répondait-il en souriant. || As a child I used to ask him what was inside. "What I need most," he would answer with a smile.
+> Pourtant, il ne l'ouvrait jamais, ce qui m'étonnait beaucoup. || And yet he never opened it, which surprised me a lot.
+> Mes cousins avaient chacun leur théorie. Celle de Paul était la plus simple : de l'argent. Celle d'Inès était la plus romantique : des lettres d'amour. || My cousins each had their theory. Paul's was the simplest: money. Inès's was the most romantic: love letters.
+> J'ai cherché la clé partout : dans la boîte où il gardait ses timbres, dans les livres entre lesquels il cachait des billets, et même derrière l'horloge. || I looked for the key everywhere: in the box where he kept his stamps, in the books between which he hid banknotes, and even behind the clock.
+> Rien. Finalement, j'ai fait venir un serrurier, ce que mon grand-père n'aurait jamais accepté. || Nothing. In the end I had a locksmith come, which my grandfather would never have accepted.
+> Le jour où il est passé, toute la famille était là. Personne ne parlait. || The day he came by, the whole family was there. Nobody spoke.
+> L'homme a regardé la serrure et il l'a ouverte en dix secondes. || The man looked at the lock and opened it in ten seconds.
+> Dans le tiroir, il y avait un petit carnet, à côté duquel était posée une enveloppe. || In the drawer there was a small notebook, and next to it lay an envelope.
+> Sur l'enveloppe, mon grand-père avait écrit : « Clé du tiroir. À ne surtout pas perdre. » || On the envelope my grandfather had written: "Key to the drawer. Must not be lost."
+> La clé était dedans. Nous avons ri pendant dix minutes. || The key was inside. We laughed for ten minutes.
+> Ce que personne n'arrive à expliquer, c'est la façon dont il avait fermé ce tiroir. || What no one can explain is the way he had locked that drawer.
+> Le carnet, lui, contenait une liste : celle des endroits où il avait déjà cherché la clé. || As for the notebook, it contained a list: the list of the places where he had already looked for the key.
+> Le dernier, souligné deux fois, était le bon : « Dans le tiroir ? » || The last one, underlined twice, was the right one: "In the drawer?"
+q: Quel tiroir était fermé à clé ? | Celui du bas | Celui du haut / Les quatre / Aucun
+q: Qu'est-ce que le grand-père disait du tiroir ? | Qu'il contenait ce dont il avait le plus besoin | Qu'il était vide / Qu'il avait perdu la clé / Qu'il y gardait de l'argent
+q: Que pensait Inès ? | Qu'il y avait des lettres d'amour | Qu'il y avait de l'argent / Que le tiroir était vide / Qu'il fallait appeler un serrurier
+q: Où était la clé ? | Dans une enveloppe, dans le tiroir | Derrière l'horloge / Dans la boîte aux timbres / Chez Paul
+q: Qu'y avait-il dans le carnet ? | Une liste d'endroits | Des lettres / Un dessin / L'adresse d'un serrurier
+talk: You are at a flea market looking for an object whose name you have forgotten. Describe it to the seller: what you do with it, what it is made of, where you put it, and choose between the ones you are shown.
+ok: Paul, Inès

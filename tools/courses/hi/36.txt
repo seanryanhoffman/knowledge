@@ -1,0 +1,65 @@
+name: Although, but rather, or else
+goal: Link your thoughts: concede, contrast, give reasons and warn
+words: हालाँकि, बल्कि, चाहे, भले ही, चूँकि, जबकि, इसके अलावा, इसके बावजूद, इसके विपरीत, के बजाय, के कारण, वैसे भी, दूसरी ओर, एक ओर, यद्यपि, अन्यथा, लगन, हौसला, परिश्रम, असाधारण, उपहास, आख़िरकार, अमर, धैर्य, दृढ़, रुकावट, मज़दूरी, हार मानना, आगे बढ़ना, बावजूद, दरअसल, शक
+- Although ... still | *हालाँकि* opens the first half, and the second half needs an answer: *लेकिन*, *पर* or *फिर भी* (still). English has "although" or "but", Hindi wants both: *हालाँकि वह थकी थी, फिर भी उसने काम किया* (Although she was tired, she still worked). *यद्यपि* is the same word in formal writing.
+- Not this but that | *बल्कि* corrects: *वह मेरा दोस्त नहीं, बल्कि मेरा भाई है* (He isn't my friend but my brother). Don't use *लेकिन* here, which only adds a contrast. With *न सिर्फ़* it raises the stakes: *वह न सिर्फ़ गाती है, बल्कि नाचती भी है* (She not only sings but also dances). Notice the *भी*.
+- Or else | *वरना* and *नहीं तो* follow a command or a "must": *जल्दी करो, वरना ट्रेन छूट जाएगी* (Hurry, or else you'll miss the train). They also look back at what was avoided: *तुमने बता दिया, वरना मैं वहीं खड़ा रहता* (You told me, otherwise I would still be standing there). *अन्यथा* is for forms and notices.
+- Whether, no matter how | *चाहे* takes the subjunctive and grants everything: *चाहे बारिश हो, मैं आऊँगा* (Even if it rains, I'll come), *चाहे तुम कुछ भी कहो* (No matter what you say), *चाहे वह कितना भी अमीर हो* (however rich he is). The *भी* belongs to the question word. *भले ही* is close: "even if, granted that".
+- Because, since, that's why | *क्योंकि* stands between the two halves, as "because" does. To put the reason first, use *चूँकि ... इसलिए*: *चूँकि आज छुट्टी है, इसलिए बैंक बंद है*. *इसीलिए* is "that is exactly why". With a noun or the form in *-ने* use *की वजह से* or *के कारण*: *बारिश की वजह से* (because of the rain).
+- In spite of, instead of | These two follow a noun or the form in *-ने*, and need *के*.
+t: Hindi | English
+t: बारिश के बावजूद | in spite of the rain
+t: बीमार होने के बावजूद | in spite of being ill
+t: चाय के बजाय कॉफ़ी | coffee instead of tea
+t: रोने के बजाय कुछ करो | do something instead of crying
+- Pairs | Hindi likes to repeat a small word. Learn the pairs as wholes.
+t: Hindi | English
+t: न राहुल आया, न मीना। | Neither Rahul nor Meena came.
+t: या तो तुम जाओ, या मैं जाता हूँ। | Either you go or I'll go.
+t: एक ओर ..., दूसरी ओर ... | on the one hand ..., on the other hand ...
+t: वह डॉक्टर है, जबकि मैं टीचर हूँ। | She is a doctor, whereas I am a teacher.
+- To open a sentence | *दरअसल* (actually), *वैसे भी* (anyway), *आख़िरकार* (in the end), *इसके अलावा* (besides), *इसके बावजूद* (in spite of that), *इसके विपरीत* (on the contrary). One of these at the start gives you time to think and sounds far better than "and then ... and then".
+d: ___ बारिश हो रही थी, फिर भी हम घूमने गए। (although) | हालाँकि / यद्यपि | -
+d: जल्दी करो, ___ ट्रेन छूट जाएगी। (or else) | वरना / नहीं तो / अन्यथा | -
+d: यह चाय नहीं, ___ कॉफ़ी है। (but rather) | बल्कि | it corrects
+d: ___ तुम कुछ भी कहो, मैं नहीं जाऊँगा। (no matter) | चाहे / भले ही | -
+d: चाहे बारिश ___, मैं ज़रूर आऊँगा। (होना) | हो | subjunctive
+d: बीमार होने के ___ वह काम पर गई। (in spite of) | बावजूद | -
+d: रोने के ___ कुछ करो। (instead of) | बजाय / बदले | -
+d: ___ आज छुट्टी है, इसलिए बैंक बंद है। (since) | चूँकि / क्योंकि | the reason comes first
+d: न उसने फ़ोन किया, ___ ख़त लिखा। (nor) | न / ना | -
+d: या ___ तुम जाओ, या मैं जाता हूँ। (either) | तो | या तो ... या
+d: ट्रैफ़िक ___ वजह से मुझे देर हो गई। (the small word) | की | वजह is feminine
+d: Run, or else you'll be late! (तुम, भागना, देर होना) | भागो, वरना देर हो जाएगी / भागो, नहीं तो देर हो जाएगी / भागो, वरना तुम्हें देर हो जाएगी / भागो, नहीं तो तुम्हें देर हो जाएगी / भागो, वरना देर होगी | -
+d: Although Rahul is rich, he still isn't happy. (फिर भी) | हालाँकि राहुल अमीर है, फिर भी वह ख़ुश नहीं है / हालाँकि राहुल अमीर है, फिर भी ख़ुश नहीं है / हालाँकि राहुल अमीर है, फिर भी वो ख़ुश नहीं है / यद्यपि राहुल अमीर है, फिर भी वह ख़ुश नहीं है | -
+d: I was ill, so I didn't come. (बीमार, इसलिए, a man speaking) | मैं बीमार था, इसलिए नहीं आया / मैं बीमार था, इसलिए मैं नहीं आया | -
+d: Meena speaks not only Hindi but also Urdu. (न सिर्फ़) | मीना न सिर्फ़ हिंदी, बल्कि उर्दू भी बोलती है / मीना न सिर्फ़ हिंदी बोलती है, बल्कि उर्दू भी / मीना न सिर्फ़ हिंदी बोलती है, बल्कि उर्दू भी बोलती है | -
+d: He went to work in spite of the rain. (काम पर) | बारिश के बावजूद वह काम पर गया / वह बारिश के बावजूद काम पर गया / बारिश के बावजूद वो काम पर गया / वो बारिश के बावजूद काम पर गया | -
+d: He is not my friend but my brother. | वह मेरा दोस्त नहीं, बल्कि मेरा भाई है / वो मेरा दोस्त नहीं, बल्कि मेरा भाई है / वह मेरा दोस्त नहीं, बल्कि भाई है / वो मेरा दोस्त नहीं, बल्कि भाई है / वह मेरा दोस्त नहीं है, बल्कि मेरा भाई है / वो मेरा दोस्त नहीं है, बल्कि मेरा भाई है | -
+f: subjunctive : होना, मानना, बढ़ना, कहना
+ok: वाले, दशरथ, माँझी, गहलौर, फाल्गुनी, वज़ीरगंज, हथौड़ा, छेनी
+read: एक आदमी और एक पहाड़
+> बिहार के गहलौर गाँव और सबसे पास के शहर के बीच एक पहाड़ खड़ा था। || Between the village of Gehlaur in Bihar and the nearest town stood a mountain.
+> शहर दूर नहीं था, लेकिन पहाड़ की वजह से लोगों को बहुत लंबा चक्कर लगाना पड़ता था। || The town wasn't far, but because of the mountain people had to go a very long way around.
+> दशरथ माँझी इसी गाँव के एक ग़रीब मज़दूर थे। उनके पास न ज़मीन थी, न पैसा। || Dashrath Manjhi was a poor laborer of this village. He had neither land nor money.
+> एक दिन उनकी पत्नी फाल्गुनी देवी उनके लिए खाना ला रही थीं और पहाड़ पर गिर गईं। || One day his wife, Falguni Devi, was bringing him food and fell on the mountain.
+> कहते हैं कि अगर अस्पताल पास होता, तो शायद वे बच जातीं। || People say that if the hospital had been near, she might have survived.
+> दशरथ ने रोने के बजाय एक फ़ैसला किया। उन्होंने अपनी बकरियाँ बेचकर एक हथौड़ा और एक छेनी ख़रीदी। || Instead of weeping, Dashrath made a decision. He sold his goats and bought a hammer and a chisel.
+> सन् 1960 में उन्होंने अकेले पहाड़ काटना शुरू किया। || In 1960 he began to cut through the mountain alone.
+> लोग न सिर्फ़ उन पर हँसते थे, बल्कि उन्हें पागल भी कहते थे। इसके बावजूद वे नहीं रुके। || People not only laughed at him but also called him mad. In spite of this he did not stop.
+> चाहे गर्मी हो या सर्दी, वे रोज़ पत्थर तोड़ते थे। पेट भरने के लिए वे दूसरों के खेतों में मज़दूरी भी करते थे। || Whether it was summer or winter, he broke stones every day. To fill his stomach he also worked for wages in other people's fields.
+> उनके पास कोई मशीन नहीं थी। फिर भी रास्ता हर साल थोड़ा और लंबा होता गया। || He had no machine. Still, the path grew a little longer every year.
+> धीरे-धीरे हँसने वाले चुप हो गए, और कुछ लोग उन्हें खाना देने लगे। || Little by little those who laughed fell silent, and some people began to give him food.
+> आख़िरकार सन् 1982 में, बाईस साल बाद, रास्ता तैयार था: क़रीब 110 मीटर लंबा और 9 मीटर चौड़ा। || At last, in 1982, after twenty-two years, the path was ready: about 110 meters long and 9 meters wide.
+> अब शहर 55 नहीं, बल्कि सिर्फ़ 15 किलोमीटर दूर था। || Now the town was not 55 but only 15 kilometers away.
+> हालाँकि रास्ता बन चुका था, लेकिन दशरथ को पक्की सड़क भी चाहिए थी। इसलिए वे पैदल दिल्ली तक गए। || Although the path was finished, Dashrath wanted a paved road too. So he went to Delhi on foot.
+> वहाँ उन्होंने लोगों को अपने गाँव और अपने पहाड़ के बारे में बताया। || There he told people about his village and his mountain.
+> वे 2007 में गुज़र गए। सड़क उनके बाद बनी। || He passed away in 2007. The road was built after him.
+> आज उनके नाम पर एक डाक टिकट है और एक फ़िल्म भी। || Today there is a postage stamp in his name, and a film too.
+> लेकिन गाँव के बच्चे टिकट या फ़िल्म की वजह से उन्हें याद नहीं करते। वे रोज़ उस रास्ते से स्कूल जाते हैं। || But the children of the village don't remember him because of the stamp or the film. They go to school by that path every day.
+q: गाँव के लोगों को लंबा चक्कर क्यों लगाना पड़ता था? | बीच में एक पहाड़ था | सड़क पर बाढ़ थी / उनके पास बकरियाँ थीं / शहर बंद था
+q: दशरथ ने हथौड़ा कैसे ख़रीदा? | उन्होंने बकरियाँ बेचीं | गाँव वालों ने पैसे दिए / उन्होंने ज़मीन बेची / सरकार ने उन्हें दिया
+q: शुरू में लोग उनके बारे में क्या सोचते थे? | कि वे पागल हैं | कि वे अमीर हैं / कि वे डॉक्टर हैं / कि वे बीमार हैं
+q: रास्ता बनाने में कितना समय लगा? | बाईस साल | नौ साल / पंद्रह साल / पचपन साल
+q: रास्ता बनने के बाद दशरथ दिल्ली क्यों गए? | उन्हें पक्की सड़क चाहिए थी | वे फ़िल्म बनाना चाहते थे / वे वहाँ रहना चाहते थे / वे बकरियाँ बेचना चाहते थे
+talk: A friend wants to give up a good job and open a tea shop in the mountains. Discuss it: grant what is good about it, contrast it with the risks, warn them, and say under which conditions you would still go along.

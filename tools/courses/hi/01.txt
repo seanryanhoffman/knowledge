@@ -1,0 +1,81 @@
+name: The first letters
+goal: Read your first sixty words in Devanagari, say hello and give your name
+words: नमस्ते, नाम, मेरा, आपका, आप, क्या, काम, आज, कल, अब, सब, आम, केला, सेब, दाल, नमक, मसाला, तेल, नाक, कान, बाल, पैर, गला, लाल, काला, हरा, नया, तैयार, आसान, पैसा, दाम, सात, दस, बस, बस2, कार, बैग, जगह, कमरा, मकान, साल, समय, रात, बात, सवाल, जवाब, मतलब, पापा, मामा, दादा, नाना, बहन, गाय, हवा, आग, बादल, नाव, बाहर, यार, हाल
+- How this writing works | Hindi is written in Devanagari, from left to right, and almost exactly as it sounds. The letters of a word hang from one line, and the line breaks where the word ends. There are no capital letters, and a sentence ends with an upright bar: *।* In this course the sound stands in brackets: *नमक* (namak; salt). A line over a vowel means that it is long: ā is the a of "father". You can type your answers in Devanagari or in Latin letters, and there you may leave the long marks out.
+- Every letter already has a vowel | *न* is not just "n" but "na", with the short, relaxed a of "about". So *न*, *म* and *क* next to each other are already a word: *नमक*. At the end of a word this a is written but not said: say namak, not "namaka". Because the a is so short, *हम* (ham; we) sounds like "hum" and *कल* (kal) like "cull". Learn these first eight letters now, and say each example aloud.
+t: letter | sound | example
+t: न | n | नमक = namak, salt
+t: म | m | कम = kam, few, less
+t: क | k as in "sky", without a puff of air | कमल = kamal, lotus
+t: ल | l | कल = kal, tomorrow, yesterday
+t: र | r tapped once, like the tt in American "better" | नरम = naram, soft
+t: स | s as in "sun", never z | रस = ras, juice
+t: त | t with the tongue against the upper teeth | मत = mat, don't
+t: ह | h | हम = ham, we
+- Eight more letters | With these you have half of the letters that you will meet every day. For *त* and *द* let the tongue touch your teeth; the English t and d are made farther back, and Hindi has other letters for those. *व* lies between v and w: put your teeth only lightly on your lip. *अ* is the short a when it has no consonant to lean on, at the start of a word.
+t: letter | sound | example
+t: प | p as in "spin", without a puff of air | पर = par, but; on
+t: ब | b | बस = bas, enough; bus
+t: ज | j as in "jam" | जब = jab, when
+t: ग | g as in "go" | जगह = jagah, place
+t: द | d with the tongue against the upper teeth | दस = das, ten
+t: य | y as in "yes" | समय = samay, time
+t: व | between v and w | वजह = vajah, reason
+t: अ | a as in "about" | अब = ab, now
+- Signs for other vowels | When the vowel is not the short a, you add a sign to the letter, and the sign takes the place of the a: *न* is na, *ना* is nā. Here are the first three; the others come in the next unit. At the start of a word the long ā is written *आ*: *आम* (ām; mango). A long vowel really lasts longer, and it can change the word: *कम* (kam) is "less", *काम* (kām) is "work".
+t: sign | sound | with क | example
+t: ा | ā as in "father" | का = kā | नाम = nām, name
+t: े | e as in "they", but it does not glide | के = ke | सेब = seb, apple
+t: ै | ai, an open sound between "bed" and "bad" | कै = kai | पैसा = paisā, money
+- Letters that look alike | Look at the part to the left of the upright stroke, because that is where the letters differ. Cover the right side of this table and test yourself.
+t: letters | how to tell them apart | words
+t: न, त | न is a small knot on a short arm; त is an open hook that hangs down | नल = nal, tap / तब = tab, then
+t: म, स | म is a closed box with a knot at the lower left; स is a र joined to a stroke | मन = man, mind / सब = sab, all
+t: व, ब | the same round belly, but ब has a slash through it | वन = van, forest / बस = bas, enough
+t: प, य | प is a plain cup; य starts with a curl | पल = pal, moment / यह = yah, this
+t: व, क | क is a व with a second curl on the right of the stroke | वह = vah, that / कब = kab, when?
+- Hello, and two letters in one | *नमस्ते* (namaste) is both "hello" and "goodbye", at any hour, to anyone. People often put their hands together in front of the chest. Look at the third letter: *स्त* is स and त with no vowel between them. The first of the two loses its upright stroke and leans on the next one. The same happens in *क्या* (kyā; what), which is half a क and *या*. More of these come in unit 4.
+- My name is ... | *मेरा नाम अमर है।* (merā nām amar hai) is "My name is Amar", word by word "my name Amar is". The verb *है* (hai; is) stands at the end, and so does nearly every Hindi verb. Don't put it in the middle as in English. To ask, put *क्या* where the answer will stand: *आपका नाम क्या है?* (āpkā nām kyā hai). *आप* (āp) is the polite "you" and *आपका* (āpkā) is "your".
+- No "a" and no "the" | Hindi has no word for "the" and usually none for "a". *सेब लाल है।* (seb lāl hai) is "The apple is red". The color or quality stands just before *है*: *कमरा नया है।* (kamrā nayā hai; The room is new). A friendly question after hello is *क्या हाल है?* (kyā hāl hai; How are things?).
+d: Which of these words is "ear": नाक or कान? | कान | nāk is the nose
+d: Which of these words is "now": अब or सब? | अब | sab is "all"
+d: Which of these words is "red": काला or लाल? | लाल | kālā is black
+d: How does नमक sound? Write it in Latin letters. | namak | the last a is not said
+d: How does समय sound? Write it in Latin letters. | samay | every letter brings its own a, except the last
+d: What does सेब mean? (one word) | apple | seb
+d: What does पैसा mean? (one word) | money | paisā
+d: What does बादल mean? (one word) | cloud | bādal
+d: ___। मेरा नाम कमल है। (hello) | नमस्ते | -
+d: मेरा ___ अमर है। (name) | नाम | -
+d: आपका नाम ___ है? (what) | क्या | it stands where the answer will stand
+d: मेरा नाम लता ___। (is) | है | the verb stands at the end
+d: ___ नाम क्या है? (your, polite) | आपका | -
+d: My name is Sara. | मेरा नाम सारा है | "my name Sara is"
+d: What is your name? (polite) | आपका नाम क्या है | -
+d: The apple is red. | सेब लाल है | no word for "the"
+d: My room is new. | मेरा कमरा नया है | -
+d: Your work is easy. (polite) | आपका काम आसान है | -
+ok: अमर, कमल, लता, सारा, स्त
+read: सात सवाल
+> सारा: नमस्ते। मेरा नाम सारा है। आपका नाम क्या है? || Sara: Hello. My name is Sara. What is your name?
+> कमल: नमस्ते, सारा। मेरा नाम कमल है। अब सात सवाल! || Kamal: Hello, Sara. My name is Kamal. Now seven questions!
+> कमल: लाल क्या है? || Kamal: What is red?
+> सारा: सेब लाल है। || Sara: The apple is red.
+> कमल: काला क्या है? || Kamal: What is black?
+> सारा: बादल काला है। || Sara: The cloud is black.
+> कमल: हरा क्या है? || Kamal: What is green?
+> सारा: आपका कमरा हरा है। || Sara: Your room is green.
+> कमल: नया क्या है? || Kamal: What is new?
+> सारा: मेरा बैग नया है। || Sara: My bag is new.
+> कमल: आसान क्या है? || Kamal: What is easy?
+> सारा: आपका सवाल आसान है! || Sara: Your question is easy!
+> कमल: बाहर क्या है? || Kamal: What is outside?
+> सारा: बाहर गाय है। || Sara: Outside there is a cow.
+> कमल: आपका काम क्या है? || Kamal: What is your job?
+> सारा: मेरा काम? जवाब! || Sara: My job? Answers!
+> कमल: सात सवाल, सात जवाब। अब सात आम! || Kamal: Seven questions, seven answers. Now seven mangoes!
+q: What is red? | The apple | The bag / The room / The cloud
+q: What does Sara say about her bag? | It is new | It is black / It is green / It is outside
+q: What is outside? | A cow | A boat / A car / A mango
+q: What does Sara get for her seven answers? | Mangoes | Money / Apples / Seven new questions
+talk: You meet someone on a train in India. Say hello, give your name, ask for theirs, and name a few things around you with their colors: red, black, green, new.

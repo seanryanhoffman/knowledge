@@ -1,0 +1,58 @@
+name: Going on right now: 在 and 着
+goal: Say what is happening, and describe what a place and a person look like
+words: 正, 戴, 挂, 抱, 帽子, 眼镜, 墙, 阳台, 被子, 电视机, 耳机, 报纸, 杂志, 广场, 街道, 游客, 观众, 响, 网上, 见面, 黄色, 裙子, 衬衫
+- 在 before a verb: "is doing" | Put *在* before the verb to say that something is going on: *我 在 吃饭。* (I'm eating.) There is no "am", and *我 是 吃饭* is wrong. It is the same *在* as in "at home", and one is enough for both: *她 在 家 看书* is "she is reading at home".
+- 正在 and 呢 | *正在* is stronger, "right in the middle of": *他 正在 开会，不能 接 电话。* (He is in a meeting right now and can't come to the phone.) In conversation people often add *呢* at the end, and then *在* may even go: *他 在 睡觉 呢。* *他 睡觉 呢。* Both mean "He's asleep". For "not" use *没 在*: *我 没 在 看 电视。* (I'm not watching TV.)
+- Where English says -ing and Chinese doesn't say 在 | *在* is only for actions that are under way, now or at some moment in the past: *昨天 八 点 我 在 看书。* (At eight yesterday I was reading.) For plans there is no *在*: *我 明天 去 上海。* (I'm going to Shanghai tomorrow.) And verbs that are not actions never take it: *喜欢*, *知道*, *是*, *有*, *要*.
+- 着: it stays that way | *着* after a verb says that the action is over but the result is still there to see: *门 开 着。* (The door is open.) *他 坐 着。* (He is sitting.) So *在* is a film and *着* is a photograph. "Not" is *没*, and *着* stays: *窗户 没 开 着。*
+t: happening, with 在 | the state, with 着
+t: 他 在 开 门。 He is opening the door. | 门 开 着。 The door is open.
+t: 她 在 穿 鞋。 She is putting on her shoes. | 她 穿 着 鞋。 She has shoes on.
+t: 他 在 挂 画。 He is hanging up a picture. | 墙 上 挂 着 画。 There is a picture on the wall.
+- What people have on: 穿 and 戴 | Clothes and shoes go with *穿*, everything you put on your head, face or hands with *戴*: *她 穿 着 一 条 红 裙子，戴 着 眼镜。* (She is wearing a red skirt and glasses.) Mixing them up sounds as odd as "putting on" a book.
+- Describing a place: 墙 上 挂 着 ... | To describe a room, start with the place, then a verb with *着*, then the thing: *桌子 上 放 着 一 本 书。* (There is a book lying on the table.) *门口 站 着 两 个 人。* (Two people are standing at the door.) It is a richer way of saying *有*, and there is no *在* at the beginning.
+- One thing while doing another | A verb with *着* can tell how you do the next thing: *他 站 着 吃饭。* (He eats standing up.) *她 笑 着 说：“没关系。”* ("It's OK," she said with a smile.) The posture comes first, the main action second.
+- Characters: under one roof | The little hat *宀* is a roof, and what stands under it is in a house. *家* (home) has a pig, *豕*, under the roof: a farm family's most valuable possession. *安* (peace) is a woman under a roof. If two more strokes hang from the roof, it is *穴*, a hole or cave: *窗* (window), *空* (empty). *穿* is a tooth, *牙*, going through a hole. It first meant "to pierce", then to put your arms and legs through your clothes.
+t: character | meaning | under the roof
+t: 家 jiā | home, family | 豕, a pig
+t: 安 ān | peace (安静, quiet) | 女, a woman
+t: 字 zì | character | 子 (zǐ), a child, and the sound
+t: 室 shì | room (教室, classroom) | 至 (zhì), the sound
+t: 客 kè | guest (客人) | 各 (gè), the sound
+d: 别 说话，孩子 ___ 睡觉。 (is ...ing) | 在 / 正在 / 正 | -
+d: 门 开 ___，请进！ (it is standing open) | 着 | a state you can see
+d: 你 在 做 什么 ___？ (goes with something going on) | 呢 | -
+d: 她 ___ 一 条 红 裙子。 (is wearing) | 穿 着 | clothes: 穿
+d: 他 ___ 一 顶 黑 帽子。 (is wearing) | 戴 着 | on the head: 戴
+d: 墙 上 ___ 一 张 地图。 (挂: is hanging) | 挂 着 | place + verb + 着 + thing
+d: 他 笑 ___ 说：“没关系。” (with a smile) | 着 | -
+d: 昨天 晚上 九 点，我 ___ 洗澡。 (was ...ing) | 在 / 正在 / 正 | 在 works for the past too
+d: 我 ___ 看 电视，我 在 看书。 (am not ...ing) | 没 在 / 没有 在 / 不是 在 / 没 | -
+d: What are you doing? (to a friend, 做) | 你 在 做 什么？ / 你 在 做 什么 呢？ / 你 做 什么 呢？ / 你 正在 做 什么？ / 你 正在 做 什么 呢？ | -
+d: They are in a meeting. (开会) | 他们 在 开会 / 他们 正在 开会 / 他们 在 开会 呢 / 他们 正在 开会 呢 / 他们 开会 呢 / 他们 正 开会 呢 | -
+d: It is raining outside. (外面 first, with 在) | 外面 在 下雨 / 外面 正在 下雨 / 外面 在 下雨 呢 / 外面 正在 下雨 呢 | -
+d: The window is open. (开, 着) | 窗户 开 着 / 窗户 是 开 着 的 / 窗户 开 着 呢 | -
+d: He is wearing glasses. | 他 戴 着 眼镜 / 他 戴 着 一 副 眼镜 / 他 戴 眼镜 | -
+d: There is a book on the table. (放, 着) | 桌子 上 放 着 一 本 书 / 桌 上 放 着 一 本 书 | starts with the place, no 在
+d: Don't eat standing up. (别) | 别 站 着 吃饭 / 别 站 着 吃 / 别 站 着 吃 东西 | -
+d: Tomorrow I'm going to Shanghai. (a plan) | 我 明天 去 上海 / 明天 我 去 上海 / 我 明天 要 去 上海 / 明天 我 要 去 上海 | no 在 for plans
+f: measure words : 帽子, 伞, 画, 裙子, 花
+f: pinyin : 眼镜, 窗户, 安静, 穿, 戴
+read: 第一次 见面
+ok: 这时候[zhè shíhou], 李明[Lǐ Míng]
+> 星期六 下午 三 点，咖啡馆 里 坐 着 很 多 人。 || Saturday, three in the afternoon. A lot of people are sitting in the café.
+> 李明 坐 在 窗户 旁边，桌子 上 放 着 一 朵 花。他 在 等 一 个 女孩。 || Li Ming is sitting by the window, with a flower lying on the table. He is waiting for a girl.
+> 他们 在 网上 聊 了 两 个 月，今天 第一次 见面。这时候，他 的 手机 响 了。 || They have been chatting online for two months, and today they are meeting for the first time. At that moment his phone rings.
+> 女孩: 喂，你 在 哪儿？我 在 咖啡馆 等 你 呢。 || Girl: Hello, where are you? I'm waiting for you in the café.
+> 李明: 我 也 在！我 穿 着 白 衬衫，戴 着 眼镜。你 呢？ || Li Ming: I'm here too! I'm wearing a white shirt and glasses. And you?
+> 女孩: 我 穿 着 黄 裙子，抱 着 一 本 大 书。你 那儿 墙 上 挂 着 什么？ || Girl: I'm wearing a yellow skirt and holding a big book in my arms. What's hanging on the wall where you are?
+> 李明: 挂 着 一 张 长城 的 照片。 || Li Ming: A photo of the Great Wall.
+> 女孩: 我 这儿 挂 着 一 张 地图！ || Girl: Here it's a map!
+> 李明 看 了 看 窗户 外面。马路 对面 也 有 一 家 咖啡馆，名字 一样。 || Li Ming looks out of the window. Across the street there is another café, with the same name.
+> 一 个 女孩 正 站 在 窗户 旁边，笑 着 看 他。 || A girl is standing at the window, looking at him with a smile.
+q: What is Li Ming doing in the café? | Waiting for someone | Working / Reading a book / Selling flowers
+q: How do the two know each other? | From the internet | From school / From work / Through his sister
+q: What is the girl wearing? | A yellow skirt | A white shirt / Glasses / A red hat
+q: What is on the wall where Li Ming sits? | A photo of the Great Wall | A map / A painting of flowers / A clock
+q: Why can't they find each other? | They are in two different cafés | She is late / He forgot his glasses / It is the wrong day
+talk: You are on the phone with a friend who can't find you on a crowded square. Tell each other what you are doing, what you are wearing and holding, and what is around you, until you have found each other.

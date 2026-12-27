@@ -30624,7 +30624,7 @@
 "lupam": [
 [
 "lupa",
-"she-wolf, prostitute"
+"she-wolf"
 ]
 ],
 "lūdunt": [
@@ -33619,6 +33619,10 @@
 [
 "Echo",
 "Echo"
+],
+[
+"echo",
+"repercussion of sound, echo"
 ]
 ],
 "ōlim": [
@@ -37925,12 +37929,20 @@
 [
 "Pompeius",
 "of or relating to Pompeii, Pompeian"
+],
+[
+"Pompeius",
+"a citizen of Pompeii, a Pompeian"
 ]
 ],
 "pompēiō": [
 [
 "Pompeius",
 "of or relating to Pompeii, Pompeian"
+],
+[
+"Pompeius",
+"a citizen of Pompeii, a Pompeian"
 ]
 ],
 "possumus": [
@@ -39706,10 +39718,18 @@
 "etrūscī": [
 [
 "Etruscus",
+"of or pertaining to Etruria, Etruscan"
+],
+[
+"Etruscus",
 "one of the people of Etruria, an Etruscan"
 ]
 ],
 "etrūscōrum": [
+[
+"Etruscus",
+"of or pertaining to Etruria, Etruscan"
+],
 [
 "Etruscus",
 "one of the people of Etruria, an Etruscan"
@@ -41567,8 +41587,12 @@
 ],
 "ō": [
 [
+"O",
+"A letter of the Latin alphabet"
+],
+[
 "o",
-"O!"
+"A letter of the Latin alphabet"
 ]
 ],
 "ōlim": [
@@ -42549,6 +42573,10 @@
 [
 "macedonus",
 "Macedonian"
+],
+[
+"macedonus",
+"a Macedonian"
 ]
 ],
 "magna": [
@@ -42561,6 +42589,10 @@
 [
 "mortuus",
 "a dead person, dead man"
+],
+[
+"mortuus",
+"dead, having died"
 ]
 ],
 "mē": [
@@ -44365,6 +44397,10 @@
 ],
 "t": [
 [
+"T",
+"A letter of the Latin alphabet"
+],
+[
 "t",
 "A letter of the Latin alphabet"
 ]
@@ -44517,11 +44553,19 @@
 ],
 "c": [
 [
+"C",
+"The third letter of the Latin alphabet"
+],
+[
 "c",
 "The third letter of the Latin alphabet"
 ]
 ],
 "circiter": [
+[
+"circiter",
+"on every side, near"
+],
 [
 "circiter",
 "near, close"
@@ -44867,6 +44911,10 @@
 [
 "manipularis",
 "maniple, private"
+],
+[
+"manipularis",
+"private, comrade"
 ]
 ],
 "me": [
@@ -44917,6 +44965,10 @@
 [
 "mortuus",
 "a dead person, dead man"
+],
+[
+"mortuus",
+"dead, having died"
 ]
 ],
 "neque": [
@@ -45205,6 +45257,10 @@
 [
 "X",
 "written in the Latin script"
+],
+[
+"x",
+"written in the Latin script"
 ]
 ]
 },
@@ -45253,11 +45309,19 @@
 ],
 "aquitani": [
 [
+"Aquitanus",
+"an Aquitanian"
+],
+[
 "aquitanus",
 "Aquitanian"
 ]
 ],
 "aquitanis": [
+[
+"Aquitanus",
+"an Aquitanian"
+],
 [
 "aquitanus",
 "Aquitanian"
@@ -45499,8 +45563,12 @@
 ],
 "germanis": [
 [
-"germanus",
-"brother"
+"Germanus",
+"Germanic"
+],
+[
+"Germanus",
+"a Germanic person"
 ]
 ],
 "gerunt": [
@@ -45513,12 +45581,20 @@
 [
 "Helvetius",
 "of or pertaining to the Helvetii, Helvetian"
+],
+[
+"Helvetius",
+"member of the Helvetii"
 ]
 ],
 "helvetiis": [
 [
 "Helvetius",
 "of or pertaining to the Helvetii, Helvetian"
+],
+[
+"Helvetius",
+"member of the Helvetii"
 ]
 ],
 "hi": [
@@ -46367,8 +46443,12 @@
 ],
 "o": [
 [
+"O",
+"A letter of the Latin alphabet"
+],
+[
 "o",
-"O!"
+"A letter of the Latin alphabet"
 ]
 ],
 "oculis": [
@@ -46415,6 +46495,10 @@
 [
 "particeps",
 "sharing, partaking"
+],
+[
+"particeps",
+"a participant, someone who has his share in"
 ]
 ],
 "patere": [
@@ -46833,6 +46917,10 @@
 [
 "attonitus",
 "exaltation, enthusiasm"
+],
+[
+"attono",
+"to strike with lightning, to distract"
 ]
 ],
 "ausus": [
@@ -46842,6 +46930,10 @@
 ]
 ],
 "c": [
+[
+"C",
+"The third letter of the Latin alphabet"
+],
 [
 "c",
 "The third letter of the Latin alphabet"
@@ -48197,6 +48289,10 @@
 [
 "perfectus",
 "complete, perfect"
+],
+[
+"perfectus",
+"finished, completed"
 ]
 ],
 "pluribus": [
@@ -48290,6 +48386,10 @@
 ]
 ],
 "quicum": [
+[
+"quicum",
+"with whom, with whom?"
+],
 [
 "quocum",
 "with whom"
@@ -49739,8 +49839,12 @@
 ],
 "o": [
 [
+"O",
+"A letter of the Latin alphabet"
+],
+[
 "o",
-"O!"
+"A letter of the Latin alphabet"
 ]
 ],
 "ob": [

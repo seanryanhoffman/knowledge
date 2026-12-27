@@ -1,0 +1,59 @@
+name: What time, what day
+goal: Tell the time and the date, and say when you do things
+words: 现在, 今天, 明天, 昨天, 前天, 后天, 早上, 上午, 中午, 下午, 晚上, 点, 几点, 小时, 分钟, 年, 月, 号, 星期, 星期一, 星期二, 星期三, 星期四, 星期五, 星期六, 星期天, 周末, 一月, 二月, 三月, 四月, 五月, 六月, 七月, 八月, 九月, 十月, 十一月, 十二月, 生日, 生日快乐, 去年, 明年, 什么时候, 每天, 每, 常常, 开始, 起床, 早饭, 午饭, 晚饭, 上班, 下班, 上课, 下课, 上学, 学校, 教室, 见
+- Time comes before the verb | English says "I'm going to Beijing tomorrow". Chinese sets the time first and then says what happens: *我 明天 去 北京* (wǒ míngtiān qù Běijīng). You can also begin with it: *明天 我 去 北京*. What you can't do is put it at the end. The verb itself doesn't change, so *明天* alone tells you that this is the future.
+- The clock | Hours are counted with *点* (diǎn), minutes with *分* (fēn). *现在 几点？* (xiànzài jǐ diǎn, What time is it now?) *现在 八 点* (It's eight o'clock). Two o'clock is *两 点* (liǎng diǎn), not *二 点*. *半* (bàn) is "half past".
+t: time | Chinese | pinyin
+t: 2:00 | 两 点 | liǎng diǎn
+t: 8:05 | 八 点 零 五 分 | bā diǎn líng wǔ fēn
+t: 8:15 | 八 点 十五 分 | bā diǎn shíwǔ fēn
+t: 8:30 | 八 点 半 | bā diǎn bàn
+t: 8:45 | 八 点 四十五 分 | bā diǎn sìshíwǔ fēn
+- Parts of the day | Instead of a.m. and p.m., say the part of the day before the hour: *早上 七 点* (zǎoshang qī diǎn, 7 a.m.), *下午 三 点* (xiàwǔ sān diǎn, 3 p.m.), *晚上 九 点* (wǎnshang jiǔ diǎn, 9 p.m.). *上午* (shàngwǔ) is the morning up to noon, *中午* (zhōngwǔ) the hours around noon. Chinese goes from the big unit to the small one: *明天 早上 七 点* is "tomorrow, morning, seven o'clock".
+- Days and months are just numbers | Monday is "week one", *星期一* (xīngqīyī), and so on to Saturday, *星期六* (xīngqīliù). Only Sunday breaks the row: *星期天* (Xīngqītiān), in writing also *星期日* (Xīngqīrì). January is "one-month", *一月* (yīyuè), December *十二月* (shí’èryuè). Ask *今天 星期 几？* (jīntiān xīngqī jǐ, What day is it today?) and answer without *是*: *今天 星期五* (Today is Friday). In the negative you do need it: *今天 不是 星期五*.
+- Dates: big to small | Year, month, day, with *号* (hào) for the day: *五月 十 号* (Wǔyuè shí hào, May 10). The year is read digit by digit: 2026 is *二 零 二 六 年* (èr líng èr liù nián). *我 的 生日 是 五月 十 号* (My birthday is May 10). Three rows are worth learning as rows.
+t: the one before | now | the next one
+t: 昨天 (zuótiān) yesterday | 今天 (jīntiān) today | 明天 (míngtiān) tomorrow
+t: 去年 (qùnián) last year | 今年 (jīnnián) this year | 明年 (míngnián) next year
+- When, every day, often | *什么时候* (shénme shíhou) is "when" and stands where the time will stand: *你 什么时候 去 中国？* (When are you going to China?) *每天* (měitiān, every day) likes to have *都* after it: *我 每天 都 喝 咖啡*. *常常* (chángcháng, often) stands right before the verb. Keep a point in time apart from a length of time: *三 点* is three o'clock, *三 个 小时* (sān ge xiǎoshí) is three hours; *五 分钟* (wǔ fēnzhōng) is five minutes.
+- Sound: -n and -ng | For -n, the tip of your tongue ends up behind your upper teeth, as in "sun". For -ng, the tip stays down and the back closes, as in "sung". The vowel changes too: "a" is bright and in front in -an, dark and at the back in -ang. If you mix them up, you say another word.
+t: -n | meaning | -ng | meaning
+t: 饭 (fàn) | meal | 放 (fàng) | to put
+t: 分 (fēn) | minute | 风 (fēng) | wind
+t: 山 (shān) | mountain | 上 (shàng) | up, on
+- Characters: sun and moon | *日* is the sun, and it marks time and light: *早* (early, with the sun on top), *晚* (late), *时* (time), *昨* in *昨天*, and *星* (star) in *星期*. Put the sun beside the moon, *月*, and you get *明*, bright, as in *明天*. Watch out for two pairs: *日* is not 目 (mù, eye), which has one more line inside, and *午* (noon) is not *牛* (niú, cow), whose middle line comes out at the top.
+d: 现在 三 ___。 (It's three o'clock now.) | 点 / 点钟 | -
+d: 现在 ___ 点。 (It's two o'clock now.) | 两 | 两, not 二, before 点
+d: 今天 星期 ___？ (What day is it today?) | 几 | the days are numbers
+d: 我 六 点 ___ 起床。 (half past) | 半 | 半 comes after 点
+d: 我 ___ 去 上海。 (tomorrow) | 明天 | the time stands before the verb
+d: 你 ___ 去 中国？ (when) | 什么时候 | -
+d: 我 每天 ___ 喝 咖啡。 (the word that goes with "every") | 都 | -
+d: 我 工作 八 个 ___。 (hours) | 小时 / 钟头 | a length of time, not 点
+d: What time is it now? | 现在 几点 / 现在 几点 了 / 几点 了 / 现在 是 几点 | -
+d: It's half past seven. | 现在 七 点 半 / 七 点 半 / 现在 是 七 点 半 / 七 点 三十 / 现在 七 点 三十 / 七 点 三十 分 / 现在 七 点 三十 分 | -
+d: Today is Friday. | 今天 星期五 / 今天 是 星期五 / 今天 周五 / 今天 是 周五 | 是 can stay out
+d: I get up at six. | 我 六 点 起床 | "I six o'clock get up"
+d: My birthday is May 10. | 我 的 生日 是 五月 十 号 / 我 的 生日 是 五月 十 日 / 我 生日 是 五月 十 号 | month, then day
+d: What are you doing this evening? (to a friend; use 今天 晚上 and 做) | 你 今天 晚上 做 什么 / 今天 晚上 你 做 什么 | -
+d: I don't work on Sundays. (use 工作) | 我 星期天 不 工作 / 星期天 我 不 工作 / 我 星期日 不 工作 / 星期日 我 不 工作 / 我 周日 不 工作 / 周日 我 不 工作 | no word for "on"
+d: I drink tea every day. | 我 每天 都 喝 茶 / 我 每天 喝 茶 / 每天 我 都 喝 茶 | -
+d: See you tomorrow! | 明天 见 | "tomorrow see"
+f: pinyin : 今天, 明天, 昨天, 现在, 星期, 晚上
+read: 王 老师 的 早上
+> 早上 六 点，王明 起床。 || At six in the morning, Wang Ming gets up.
+> 他 六 点 半 吃 早饭，七 点 去 学校。 他 八 点 上课。 || He has breakfast at half past six and goes to school at seven. His class is at eight.
+> 八 点，教室 里 没有 人。 八 点 十五 分，也 没有 人。 || At eight there is nobody in the classroom. At a quarter past eight, still nobody.
+> 八 点 半，他 打电话 找 李娜。 || At half past eight he calls Li Na.
+> 李娜: 喂？ 王 老师，早上好！ || Li Na: Hello? Teacher Wang, good morning!
+> 王明: 李娜，你们 为什么 不 来？ 我们 每天 八 点 上课！ || Wang Ming: Li Na, why aren't you all coming? We have class at eight every day!
+> 李娜: 老师，今天 星期 几？ || Li Na: Teacher, what day is it today?
+> 王明: 今天 星期一。 || Wang Ming: Today is Monday.
+> 李娜: 不 对，今天 星期天。 我们 明天 上课。 || Li Na: No, today is Sunday. We have class tomorrow.
+> 王明: 对不起！ 你 … 晚安！ 明天 见！ || Wang Ming: I'm sorry! Well ... good night! See you tomorrow!
+q: When does Wang Ming get up? | At six | At half past six / At seven / At eight
+q: What does he find in the classroom? | Nobody | Li Na / Another teacher / Two students
+q: When does he call Li Na? | At 8:30 | At 8:00 / At 8:15 / At 7:30
+q: Why has nobody come? | It is Sunday | It is a holiday / The class is in the afternoon / The students are sick
+q: Why is "good night" funny here? | It is still morning | Li Na is at work / They will not meet again / He wants to sleep at school
+talk: You and a Chinese friend want to have dinner together. Tell each other what you do on which day and at what time, find a day and an hour that suit you both, and say when your birthday is.

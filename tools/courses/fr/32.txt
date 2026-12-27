@@ -1,0 +1,75 @@
+name: Passing on what people said
+goal: Report statements, questions and orders, and keep the tenses straight
+words: nier, affirmer, rumeur, murmurer, chuchoter, prononcer, répliquer, hurler, témoignage, interroger, jurer, commerçant, soupirer, exagérer, supplier, répandre, gronder, aveu
+- *Que* always stays | English says "he says he's tired" and drops "that". French never drops *que*: *Il dit qu'il est fatigué*. With the reporting verb in the present, only the persons change: *« J'ai faim »* becomes *Elle dit qu'elle a faim*.
+- After a past verb, one step back | If the reporting verb is in the past, the tense inside usually moves back, almost exactly as in English: "I am" becomes "he said he was". The future becomes the conditional, just as "will" becomes "would". The *imparfait* and the conditional stay as they are.
+t: what was said | Il a dit que... | change
+t: « Je suis malade. » | il était malade | present > imparfait
+t: « J'ai perdu mes clés. » | il avait perdu ses clés | passé composé > plus-que-parfait
+t: « Je viendrai. » | il viendrait | future > conditional
+t: « J'avais froid. » | il avait froid | no change
+t: « Je voudrais partir. » | il voudrait partir | no change
+- Reported questions | A yes-or-no question gets *si*: *Il m'a demandé si j'étais prêt* (He asked me if I was ready). *Qu'est-ce que* turns into *ce que*, and *qu'est-ce qui* into *ce qui*: *Elle veut savoir ce que tu fais*, *Je me demande ce qui se passe*. *Où, quand, comment, pourquoi* stay, but the order goes back to normal, with no *est-ce que*: *Je lui ai demandé où il habitait*. Do not say *demandé qu'est-ce que*.
+- Reported orders | An order becomes *de* + infinitive: *« Attends ! »* > *Il m'a dit d'attendre*. If the order is negative, *ne pas* stays together in front of the verb: *« Ne bouge pas ! »* > *Elle m'a dit de ne pas bouger* (She told me not to move). English "she told me to" tempts people to say *à*. It is *de*.
+- Yesterday is not yesterday any more | When you retell something later, the time words change with the tenses. In conversation, on the same day, *demain* can of course stay *demain*.
+t: that day | later
+t: aujourd'hui | ce jour-là
+t: hier | la veille
+t: demain | le lendemain
+t: maintenant | à ce moment-là
+t: la semaine prochaine | la semaine suivante, la semaine d'après
+t: il y a deux jours | deux jours plus tôt
+- When nothing moves back | If what was said is still true, the present may stay, above all in speech: *Il m'a dit qu'il s'appelle Paul*, *Elle m'a expliqué que le musée est fermé le mardi*. Moving back is never wrong, so do it when you are not sure.
+- Better than *dire* | Each verb tells what the speaker was doing, and some take *de* + infinitive. Watch *prétendre*: it means "to claim", not "to pretend", which is *faire semblant*. When both halves have the same subject, *prétendre*, *affirmer* and *nier* can also take a plain infinitive, without *de*: *Il prétend être riche*.
+t: verb | what it does | example
+t: avouer que | admit something bad | Il a avoué qu'il avait menti.
+t: prétendre que | claim, and we doubt it | Elle prétend qu'elle n'a rien vu.
+t: nier que, nier avoir | deny | Il nie avoir pris l'argent.
+t: promettre de | promise to | J'ai promis de venir.
+t: proposer de | suggest doing | Il a proposé de m'aider.
+t: reprocher à quelqu'un de | blame someone for | Elle me reproche d'être en retard.
+- Quoting word for word | In a story the verb comes after the quotation, and it stands before its subject: *« Je pars », dit-il*, *« Entrez », a répondu Marie*. Between two vowels a *t* slips in: *a-t-elle demandé*. In everyday talk you will hear *faire* instead: *Alors il me fait : « T'es qui, toi ? »* (So he goes: "Who are you?").
+d: Elle m'a dit qu'elle ___ malade. (« Je suis malade. ») | était | present > imparfait
+d: Il a dit qu'il ___ son portefeuille. (« J'ai perdu mon portefeuille. ») | avait perdu | passé composé > plus-que-parfait
+d: Ils ont promis qu'ils ___ à l'heure. (« Nous serons à l'heure. ») | seraient | future > conditional
+d: Il a avoué qu'il ___ peur. (« J'avais peur. ») | avait | the imparfait stays
+d: Je lui ai demandé ___ elle avait faim. (« Tu as faim ? ») | si | yes or no: si
+d: Elle veut savoir ___ tu fais ce soir. (« Qu'est-ce que tu fais ce soir ? ») | ce que | -
+d: Je me demande ___ se passe. (« Qu'est-ce qui se passe ? ») | ce qui | -
+d: Le médecin m'a dit ___ rester au lit. (« Restez au lit. » One little word) | de | order: de + infinitive
+d: Le 3 mai, il a annoncé qu'il partait le ___. (« Je pars demain. ») | lendemain | -
+d: Elle a raconté qu'elle l'avait vu la ___. (« Je l'ai vu hier. ») | veille | -
+d: He said he was tired. (dire, passé composé) | Il a dit qu'il était fatigué | que stays
+d: She told me she would come. (venir, conditional) | Elle m'a dit qu'elle viendrait | -
+d: I asked him where he lived. (habiter) | Je lui ai demandé où il habitait | normal word order
+d: She asked me what I wanted. (vouloir) | Elle m'a demandé ce que je voulais | -
+d: They told us not to wait. (ils, dire, attendre) | Ils nous ont dit de ne pas attendre | ne pas stays together
+d: He claims he is rich. (prétendre) | Il prétend qu'il est riche / Il prétend être riche | -
+d: I wonder why he left. (partir) | Je me demande pourquoi il est parti | -
+d: "Come in!" Marie answered. (vous, entrer; quotation first) | « Entrez ! » a répondu Marie / « Entrez », a répondu Marie | the verb before its subject
+f: imperfect : dire, vouloir, pouvoir, savoir
+f: conditional : venir, être, aller, faire
+read: Le boulanger part au Japon
+> Lundi matin, Monsieur Roche a dit à une cliente qu'il fermerait samedi, parce qu'il allait au mariage de sa nièce. || On Monday morning Monsieur Roche told a customer that he would be closed on Saturday, because he was going to his niece's wedding.
+> La cliente a répété à sa voisine que le boulanger fermait et qu'il y avait un mariage. || The customer told her neighbor that the baker was closing and that there was a wedding.
+> La voisine a voulu savoir qui se mariait. L'autre a avoué qu'elle n'avait pas bien entendu. || The neighbor wanted to know who was getting married. The other admitted that she hadn't heard very well.
+> Mardi, au café, on racontait que Monsieur Roche vendait sa boulangerie pour se marier. || On Tuesday, in the café, people were saying that Monsieur Roche was selling his bakery to get married.
+> Quelqu'un a demandé avec qui. Le serveur a répondu que c'était sûrement avec la dame japonaise qui achetait deux croissants tous les matins. || Someone asked who to. The waiter answered that it was surely to the Japanese lady who bought two croissants every morning.
+> Mercredi, la pharmacienne a affirmé qu'elle l'avait toujours su, et que le couple allait s'installer à Tokyo. || On Wednesday the pharmacist declared that she had always known it, and that the couple were going to settle in Tokyo.
+> Le facteur a juré qu'il avait vu les billets d'avion. En réalité, il avait vu une carte postale. || The mailman swore that he had seen the plane tickets. In fact, he had seen a postcard.
+> Jeudi, le maire a demandé à ses conseillers ce qu'on pouvait faire pour garder une boulangerie au village. || On Thursday the mayor asked his councillors what could be done to keep a bakery in the village.
+> Vendredi, les clients faisaient la queue jusque dans la rue. Ils disaient tous que ce pain allait leur manquer. || On Friday the customers were lining up all the way into the street. They all said that they were going to miss this bread.
+> Une vieille dame pleurait. Elle a supplié Monsieur Roche de ne pas partir. || An old lady was crying. She begged Monsieur Roche not to leave.
+> Il n'y comprenait rien. Il a demandé à sa vendeuse ce qui se passait. || He couldn't make any sense of it. He asked his shop assistant what was going on.
+> Elle lui a répondu que tout le monde était au courant pour le Japon. || She answered that everybody knew about Japan.
+> Monsieur Roche a réfléchi un moment. Il avait soixante ans, il n'avait jamais quitté la France et il adorait le thé vert. || Monsieur Roche thought for a moment. He was sixty, he had never left France and he loved green tea.
+> Samedi, il a dansé au mariage de sa nièce. Lundi, il a accroché une feuille à sa porte. || On Saturday he danced at his niece's wedding. On Monday he hung a sheet of paper on his door.
+> Elle disait que la boulangerie serait fermée tout le mois de mai et que le patron visiterait le Japon. || It said that the bakery would be closed for the whole month of May and that the owner would be visiting Japan.
+> Au café, personne n'a été surpris. La pharmacienne a rappelé qu'elle l'avait bien dit. || In the café no one was surprised. The pharmacist reminded everyone that she had told them so.
+q: Pourquoi Monsieur Roche voulait-il fermer le samedi ? | Pour aller à un mariage | Pour se marier / Pour vendre sa boulangerie / Pour partir en avion
+q: Qu'est-ce que le facteur avait vraiment vu ? | Une carte postale | Des billets d'avion / Une lettre d'amour / Un passeport
+q: Qu'est-ce que la vieille dame a demandé au boulanger ? | De ne pas partir | De l'épouser / De baisser ses prix / De lui donner du pain
+q: Qui a expliqué la situation à Monsieur Roche ? | Sa vendeuse | Le maire / Sa nièce / La pharmacienne
+q: Qu'est-ce qu'il a fait à la fin ? | Il est allé au Japon | Il a fermé pour toujours / Il s'est marié / Il a changé de village
+talk: You heard three people talk about the same quarrel at work. Tell a colleague what each of them said, what they asked you and what they told you to do, all in the past.
+ok: Roche, Tokyo

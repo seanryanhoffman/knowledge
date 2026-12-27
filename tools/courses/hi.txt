@@ -1,0 +1,24 @@
+# The Hindi course: header for tools/build_courses.py (format: HOW.txt). level: code | what you can do | first unit | last unit | words per unit
+name: Hindi
+native: हिन्दी
+lang: hi
+speech: hi-IN
+how: the everyday Hindi of Delhi with the usual Urdu and English words, written in Devanagari with Latin letters in brackets
+english first: 30
+roman until: 10
+goal: From your first letter to full fluency: talk with anyone in northern India, follow films without subtitles, read stories and the news.
+time: About 5,000 words in 50 units. The US State Department's language school counts 44 weeks of full-time classes, 1,100 hours, to reach working fluency. An hour a day gets you to easy conversation in about a year and a half and to real fluency in three to four; two hours, in about half that.
+level: A1 | Read the script, say simple things | 1 | 10 | 60
+level: A2 | Handle everyday life, talk about the past | 11 | 20 | 80
+level: B1 | Hold a real conversation | 21 | 30 | 100
+level: B2 | Follow native speakers, argue and explain | 31 | 40 | 120
+level: C1 | Speak easily about anything, read literature | 41 | 50 | 140
+about: Which Hindi | The everyday Hindi of Delhi, with the Urdu and English words people really use. Spoken Hindi and spoken Urdu are nearly the same language, so you will understand most Pakistanis too. The Sanskrit-rich Hindi of the news and officials comes later, in units 42 to 45.
+about: The script | Units 1 to 6 teach Devanagari step by step. It is written as it is said, so two weeks are enough to read. Latin letters stand under the readings in the first ten units; after that you can switch them on whenever you want.
+about: What makes you fluent | The units give you the words, the grammar and the reading. Many Indians switch to English when they hear an accent: say that you are learning and keep going in Hindi. Do the Talk step of every unit out loud, and from unit 15 on add people.
+more: Fluent Fiction: Hindi | https://www.fluentfiction.com/hi | Short stories read aloud in Hindi and then English, from about unit 15.
+more: StoryWeaver | https://storyweaver.org.in | Thousands of free picture books in Hindi, sorted by reading level, from about unit 8.
+more: BBC News Hindi | https://www.bbc.com/hindi | News and videos in clear Hindi, from about unit 30.
+more: Hindwi | https://www.hindwi.org | Hindi poems and prose of all periods, with word meanings, from about unit 45.
+more: Shabdkosh | https://www.shabdkosh.com | Hindi-English dictionary with sound.
+more: italki | https://www.italki.com | Paid lessons and conversation with teachers by video. Two half-hours a week from unit 10 on do more for your speaking than anything else.

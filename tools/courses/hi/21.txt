@@ -1,0 +1,60 @@
+name: I have seen it: किया है and किया था
+goal: Talk about what you have done and seen in your life, and what had happened before
+words: अनुभव, लिफ़ाफ़ा, चीन, जापान, यूरोप, इंग्लैंड, अफ़्रीका, एशिया, सचमुच, अक्सर, दोबारा, अब तक, हाल ही में, इमारत, क़िला, महल, राजधानी, अभिनेता, अभिनेत्री, गायक, लेखक, कलाकार, नाटक, गीत, सिनेमा, पुस्तकालय, शूटिंग, उपन्यास, सितारा, संदेश, पर्यटन, यक़ीन
+- Have done | Take the short past you know and add *है*: *मीना आई है* (Meena has come). *मीना आई* only reports the event. *मीना आई है* says that it still counts now: she is here. The first word shows man or woman, one or several, and the second shows the person, so a man says *मैं आया हूँ* and a woman *मैं आई हूँ*.
+t: who | a man | a woman
+t: मैं | गया हूँ | गई हूँ
+t: वह | गया है | गई है
+t: तुम | गए हो | गई हो
+t: आप, हम, वे | गए हैं | गई हैं
+- With ने, look at the thing | Verbs that take *ने* in the past take it here too, and then both words follow the object: *मैंने यह नाटक देखा है* (I have seen this play), *मैंने दो फ़िल्में देखी हैं* (I have seen two movies). So *हूँ* never appears in these sentences; *मैंने देखा हूँ* is a typical mistake. For several feminine things only the last word is nasal: *देखी हैं*, not *देखीं हैं*.
+- Have you ever | This is the form for the experiences of your life: *क्या आप कभी जापान गए हैं?* (Have you ever been to Japan?), *मैं दो बार गया हूँ* (I've been twice). With *नहीं* the *है* is often dropped: *मैं कभी जापान नहीं गया* (I have never been to Japan), *मैंने अभी तक खाना नहीं खाया* (I haven't eaten yet).
+- Where English "have" misleads you | "I have lived here for two years" is not this form. You still live here, so Hindi uses the present and *से*: *मैं दो साल से यहाँ रह रहा हूँ* or *मैं दो साल से यहाँ रहता हूँ*. *मैं दो साल यहाँ रहा हूँ* means that those two years are over.
+- She is sitting, he is wearing | Some states that English gives with "-ing" are finished acts in Hindi. Someone who has sat down is sitting: *दादी कुर्सी पर बैठी हैं*. In the same way *राहुल दरवाज़े पर खड़ा है* (Rahul is standing at the door) and *मीना ने लाल साड़ी पहनी है* (Meena is wearing a red sari). *दादी बैठ रही हैं* would mean that she is just sitting down.
+- Had done | With *था* instead of *है* you step back behind another moment in the past: *उससे पहले मैंने कभी समुद्र नहीं देखा था* (Before that I had never seen the sea). With *होगा* you guess: it must have happened. Compare the four.
+t: form | example | English
+t: short past | ट्रेन आई। | The train came.
+t: with है | ट्रेन आई है। | The train has come, it is here.
+t: with था | ट्रेन आई थी। | The train had come.
+t: with होगा | ट्रेन आई होगी। | The train must have come.
+- था for "that was back then" | Hindi uses the form with *था* much more often than English uses "had". It is also the normal way to tell of something that is over and lies apart from today: *मैं पिछले साल यूरोप गया था* (I went to Europe last year). In English you would never say "I had gone" there.
+d: मीना अभी दफ़्तर से ___ है। (आना) | आई | she is here now
+d: मैंने यह उपन्यास दो बार ___ है। (पढ़ना) | पढ़ा | उपन्यास is masculine
+d: मैंने इस अभिनेता की सभी फ़िल्में देखी ___। (है) | हैं | several, feminine
+d: क्या आप कभी इंग्लैंड ___ हैं? (जाना, to a man) | गए | आप takes the plural
+d: राहुल ने एक नया कैमरा ___ है। (ख़रीदना) | ख़रीदा | it follows the camera
+d: मैं यहाँ पहले भी आई ___। (है) | हूँ | मैं without ने
+d: दादी खिड़की के पास ___ हैं। (बैठना: she is sitting) | बैठी | sat down, so she is sitting
+d: आज उसने पीली साड़ी ___ है। (पहनना: is wearing) | पहनी | साड़ी is feminine
+d: मैंने चाबी मेज़ पर रखी ___, लेकिन अब वह वहाँ नहीं है। (था) | थी | had put it there
+d: जब हम पहुँचे, नाटक अभी शुरू नहीं ___ था। (होना) | हुआ | -
+d: उसने मेरा संदेश पढ़ा ___। (must have) | होगा | a guess
+d: मैं तीन साल से दिल्ली में रह ___ हूँ। (I have lived, a man speaking) | रहा | still going on: present
+d: Have you ever been to China? (आप, जाना; to a man) | क्या आप कभी चीन गए हैं? / आप कभी चीन गए हैं? / क्या कभी आप चीन गए हैं? | -
+d: I have seen this movie. | मैंने यह फ़िल्म देखी है / मैंने ये फ़िल्म देखी है / यह फ़िल्म मैंने देखी है / ये फ़िल्म मैंने देखी है | -
+d: I haven't eaten yet. (खाना, अभी तक) | मैंने अभी तक खाना नहीं खाया / मैंने अभी तक खाना नहीं खाया है / मैंने अभी तक नहीं खाया / मैंने अभी तक नहीं खाया है | है may drop out after नहीं
+d: Meena has bought two books. | मीना ने दो किताबें ख़रीदी हैं | only हैं is nasal
+d: Rahul had never seen the sea. (कभी, समुद्र) | राहुल ने कभी समुद्र नहीं देखा था / राहुल ने समुद्र कभी नहीं देखा था | -
+d: Grandpa is wearing new shoes. (दादा जी, पहनना) | दादा जी ने नए जूते पहने हैं / दादा जी ने नए जूते पहने हुए हैं / दादा जी नए जूते पहने हैं / दादा जी नए जूते पहने हुए हैं / दादा जी ने नए जूते पहन रखे हैं | a state, so not पहन रहे हैं
+f: simple past : देखना, पहनना, पढ़ना, ख़रीदना
+ok: लंदन, पेरिस
+read: दादा जी की दुनिया
+> दादा जी के कमरे की एक दीवार पर बहुत सारी तस्वीरें हैं। || On one wall of Grandpa's room there are a great many photos.
+> एक तस्वीर में वे लंदन की बड़ी घड़ी के सामने खड़े हैं, दूसरी में पेरिस में, तीसरी में चीन की दीवार पर। || In one photo he is standing in front of the big clock of London, in the second in Paris, in the third on the Great Wall of China.
+> मोहल्ले के बच्चे अक्सर पूछते हैं: "क्या आप सचमुच चीन गए हैं?" दादा जी हमेशा यही कहते हैं: "बेटा, मैंने पूरी दुनिया देखी है।" || The children of the neighborhood often ask: "Have you really been to China?" Grandpa always says the same: "Child, I have seen the whole world."
+> उनकी पोती मीना अब बड़ी हो गई है और हवाई अड्डे पर काम करती है। || His granddaughter Meena has grown up now and works at the airport.
+> एक शाम वह उन तस्वीरों को ध्यान से देख रही थी। अचानक वह हँसने लगी। || One evening she was looking at those photos carefully. Suddenly she began to laugh.
+> मीना: दादा जी, सभी तस्वीरों में आपने एक ही जूते पहने हैं! और लंदन, पेरिस, चीन, हर जगह वही बादल हैं! || Meena: Grandpa, in all the photos you are wearing the very same shoes! And London, Paris, China, everywhere there are the same clouds!
+> दादा जी: तुम होशियार हो। आज तक किसी ने मेरे जूते नहीं देखे थे। || Grandpa: You are clever. Until today nobody had looked at my shoes.
+> दादा जी: मैंने चालीस साल मुंबई में फ़ोटो की एक दुकान में काम किया है। वहाँ लोग लंदन या पेरिस के परदे के सामने खड़े होते थे, और मैं उनकी फ़ोटो खींचता था। || Grandpa: I worked for forty years in a photo shop in Mumbai. There people used to stand in front of a curtain of London or Paris, and I used to take their photo.
+> दादा जी: वे परदे मैंने ख़ुद बनाए थे। || Grandpa: I had made those curtains myself.
+> मीना: तो आप कभी चीन नहीं गए? || Meena: So you have never been to China?
+> दादा जी: मैं कभी भारत से बाहर नहीं गया। लेकिन मैंने किताबों में हर इमारत को ध्यान से देखा है। || Grandpa: I have never been outside India. But I have looked carefully at every building in books.
+> मीना ने कुछ नहीं कहा। अगले महीने उसने दादा जी को एक लिफ़ाफ़ा दिया। उसमें लंदन के दो टिकट थे। || Meena said nothing. The next month she gave Grandpa an envelope. In it were two tickets to London.
+> आज दीवार पर एक नई तस्वीर है। लंदन में बारिश हो रही है, और दादा जी ने नए जूते पहने हैं। || Today there is a new photo on the wall. It is raining in London, and Grandpa is wearing new shoes.
+q: What do the children of the neighborhood believe? | That Grandpa has seen the whole world | That Grandpa was a pilot / That the photos are of his brother / That Meena took the photos
+q: What does Meena notice? | The shoes and the clouds are always the same | One photo is missing / Grandpa is very young / The clock is broken
+q: Where did Grandpa work? | In a photo shop | At the airport / In a movie theater / In a shoe store
+q: How did he know the buildings so well? | From books | From his travels / From Meena / From letters
+q: How can you tell that the last photo is real? | It is raining and he has new shoes | Meena is not in it / He is holding a ticket / It is in color
+talk: You meet an old friend after ten years. Tell each other where you have been, what you have seen, learned and bought, and what you have never done. Ask at least three questions with कभी.

@@ -1,0 +1,71 @@
+name: This, that and where you are from
+goal: Say what and who something is, greet people, and tell where they are from
+words: هٰذَا, هٰذِهِ, ذٰلِكَ, تِلْكَ, صَبَاحُ الْخَيْرِ, صَبَاحُ النُّورِ, مَسَاءُ الْخَيْرِ, مَسَاءُ النُّورِ, كَيْفَ حَالُكَ, حَال, بِخَيْرٍ, خَيْر, اَلْحَمْدُ لِلَّهِ, تَشَرَّفْنَا, تَفَضَّلْ, مَعَ السَّلَامَةِ, إِلَى اللِّقَاءِ, مِنْ أَيْنَ, سَيِّد, سَيِّدَة, عَرَبِيّ, أَمْرِيكِيّ, إِنْجِلِيزِيّ, مِصْرِيّ, مِصْر, اَلْقَاهِرَة, لُبْنَانِيّ, سُورِيّ, عِرَاقِيّ, أُرْدُنِيّ, تُونُسِيّ, يَمَنِيّ, مَغْرِبِيّ, فَرَنْسِيّ, هِنْدِيّ, صِينِيّ, اَلْعَرَبِيَّة, اَلْإِنْجِلِيزِيَّة, مُوَظَّف, سَائِح, جَوَاز سَفَر, هَدِيَّة
+- This is ... | "This" is *هٰذَا* (hādhā) for a masculine word and *هٰذِهِ* (hādhihi) for a feminine one. Both have a dagger alif, so the first a is long. As always there is no "is": *هٰذَا كِتَاب* (hādhā kitāb; This is a book), *هٰذِهِ سَيَّارَة* (hādhihi sayyāra; This is a car). The noun that follows decides, so look ahead before you speak. For people it is the same: *هٰذَا أَخِي* (This is my brother), *هٰذِهِ أُخْتِي* (This is my sister).
+- "This is a house" or "this house" | When "the" follows, "this" belongs to the noun: *هٰذَا بَيْت* is "This is a house", but *هٰذَا الْبَيْت* (hādhā l-bayt) is "this house". Then the sentence can go on: *هٰذَا الْبَيْت قَدِيم* (hādhā l-bayt qadīm; This house is old). English says "this house" without "the", so Americans tend to forget the *الْ* here.
+- That, over there | "That" is *ذٰلِكَ* (dhālika) and *تِلْكَ* (tilka). They work in the same way.
+t: | masculine | feminine
+t: this is ... | هٰذَا كِتَاب | هٰذِهِ حَقِيبَة
+t: that is ... | ذٰلِكَ كِتَاب | تِلْكَ حَقِيبَة
+t: this book, bag | هٰذَا الْكِتَاب | هٰذِهِ الْحَقِيبَة
+t: that book, bag | ذٰلِكَ الْكِتَاب | تِلْكَ الْحَقِيبَة
+- What? and who? | *مَا* (mā) asks for things and *مَنْ* (man) for people, and both come first: *مَا هٰذَا؟* (What is this?), *مَنْ هٰذِهِ؟* (Who is this?, about a woman). If you don't know what a thing is, ask with *هٰذَا*. The answer then takes the form that fits: *مَا هٰذَا؟* and *هٰذِهِ هَدِيَّة* (hadiyya; This is a present).
+- Where are you from? | Ask *مِنْ أَيْنَ أَنْتَ؟* (min ayna anta), word by word "from where you". You can name the country: *أَنَا مِنْ مِصْر* (anā min miṣr). Or say what you are, with the ending *-ī* for a man and *-iyya* for a woman. In careful speech the masculine ending is -iyy, and that is why it is written with a shadda.
+t: country | a man | a woman
+t: مِصْر = miṣr, Egypt | مِصْرِيّ = miṣrī | مِصْرِيَّة = miṣriyya
+t: لُبْنَان = lubnān, Lebanon | لُبْنَانِيّ = lubnānī | لُبْنَانِيَّة = lubnāniyya
+t: أَمْرِيكَا = amrīkā, America | أَمْرِيكِيّ = amrīkī | أَمْرِيكِيَّة = amrīkiyya
+t: سُورِيَا = sūriyā, Syria | سُورِيّ = sūrī | سُورِيَّة = sūriyya
+t: الْعِرَاق = al-ʿirāq, Iraq | عِرَاقِيّ = ʿirāqī | عِرَاقِيَّة = ʿirāqiyya
+- How these words are made | Take the country, drop *الْ* and a final *ـَا* or *ة*, and add the ending. So *الْيَمَن* (Yemen) gives *يَمَنِيّ*. The words describe things as well: *قَهْوَة يَمَنِيَّة* (Yemeni coffee), *جُبْن فَرَنْسِيّ* (French cheese). A language is the feminine form with "the": *الْعَرَبِيَّة* (al-ʿarabiyya; Arabic), *الْإِنْجِلِيزِيَّة* (al-injilīziyya; English).
+- Good morning, how are you? | Greetings come in pairs, and the answer likes to add something. "Morning of goodness" is answered with "morning of light". After *كَيْفَ حَالُكَ؟*, "How is your condition?", say that you are fine and thank God, whatever your religion; it is simply polite.
+t: you hear | you answer
+t: صَبَاحُ الْخَيْر = ṣabāḥu l-khayr, good morning | صَبَاحُ النُّور = ṣabāḥu n-nūr
+t: مَسَاءُ الْخَيْر = masāʾu l-khayr, good evening | مَسَاءُ النُّور = masāʾu n-nūr
+t: كَيْفَ حَالُكَ؟ = kayfa ḥāluka, how are you (to a man) | بِخَيْرٍ، الْحَمْدُ لِلَّه = bi-khayrin, al-ḥamdu li-llāh
+t: كَيْفَ حَالُكِ؟ = kayfa ḥāluki, how are you (to a woman) | بِخَيْرٍ، شُكْرًا = bi-khayrin, shukran
+t: تَشَرَّفْنَا = tasharrafnā, pleased to meet you | تَشَرَّفْنَا
+t: مَعَ السَّلَامَة = maʿa s-salāma, goodbye | مَعَ السَّلَامَة or إِلَى اللِّقَاء = ilā l-liqāʾ, see you
+- In Cairo: greetings | Nobody speaks Standard Arabic at home. From here on, each unit shows how Cairo says it, because Egyptian is understood all over the Arab world. Short vowels at the end of words are gone, and *ج* is a hard g: *جَمِيل* is gamīl. You answer "How are you?" with *كُوَيِّس*, or simply with *الْحَمْدُ لِلَّه*.
+t: Egyptian | sound | meaning
+t: إِزَّيَّك؟ | izzayyak | How are you? (to a man)
+t: إِزَّيِّك؟ | izzayyik | How are you? (to a woman)
+t: كُوَيِّس ، كُوَيِّسَة | kuwayyis, kuwayyisa | fine (a man, a woman)
+t: إِنْتَ مِنِين؟ | inta minēn | Where are you from? (to a man)
+t: أَنَا أَمْرِيكَانِي. | ana amrikāni | I'm American. (a man)
+d: ___ كِتَاب جَدِيد. (this) | هٰذَا | kitāb is masculine
+d: ___ سَيَّارَة قَدِيمَة. (this) | هٰذِهِ | sayyāra is feminine
+d: ___ مَدِينَة كَبِيرَة. (that) | تِلْكَ | madīna is feminine
+d: ___ الْبَيْت جَمِيل. (this) | هٰذَا | "this house"
+d: أُمِّي ___. (مِصْرِيّ) | مِصْرِيَّة | -
+d: هٰذِهِ قَهْوَة ___. (يَمَنِيّ) | يَمَنِيَّة | qahwa is feminine
+d: كَرِيم مِنْ سُورِيَا. هُوَ ___. (his nationality) | سُورِيّ | the ending replaces -iyā
+d: لَيْلَى مِنَ الْعِرَاق. هِيَ ___. (her nationality) | عِرَاقِيَّة | al- is dropped
+d: صَبَاحُ الْخَيْر! صَبَاحُ ___! (the usual answer) | النُّور | "light"
+d: كَيْفَ ___، يَا كَرِيم؟ (your condition) | حَالُكَ | to a man: -uka
+d: What is this? | مَا هٰذَا / مَا هٰذِهِ | -
+d: Who is this? (about a woman) | مَنْ هٰذِهِ | -
+d: Where are you from? (to a man) | مِنْ أَيْنَ أَنْتَ / أَنْتَ مِنْ أَيْنَ | -
+d: This is my sister. | هٰذِهِ أُخْتِي | -
+d: I'm American. (a woman speaks) | أَنَا أَمْرِيكِيَّة | -
+d: This house is old. | هٰذَا الْبَيْت قَدِيم | this + the + house
+d: That is my father. (over there) | ذٰلِكَ أَبِي / ذٰلِكَ وَالِدِي | ab + ī
+ok: لَيْلَى
+read: مَا هٰذَا؟
+> الْمُوَظَّف: مَسَاءُ الْخَيْر. مِنْ أَيْنَ أَنْتِ؟ || Officer: Good evening. Where are you from?
+> لَيْلَى: مَسَاءُ النُّور. أَنَا أَمْرِيكِيَّة، وَأُمِّي مِصْرِيَّة. || Layla: Good evening. I'm American, and my mother is Egyptian.
+> الْمُوَظَّف: أَهْلًا! وَمَنْ هٰذَا؟ || Officer: Welcome! And who is this?
+> لَيْلَى: هٰذَا زَوْجِي. هُوَ فَرَنْسِيّ. || Layla: This is my husband. He's French.
+> الْمُوَظَّف: تَشَرَّفْنَا. وَهٰذِهِ الْحَقِيبَة؟ مَا هٰذَا؟ || Officer: Pleased to meet you. And this suitcase? What is this?
+> لَيْلَى: هٰذِهِ قَهْوَة يَمَنِيَّة، وَهٰذَا كِتَاب عَرَبِيّ قَدِيم. || Layla: This is Yemeni coffee, and this is an old Arabic book.
+> الْمُوَظَّف: وَمَا ذٰلِكَ الشَّيْء؟ || Officer: And what is that thing?
+> لَيْلَى: ذٰلِكَ... جُبْن. || Layla: That's... cheese.
+> الْمُوَظَّف: جُبْن؟! آه! مِنْ أَيْنَ؟ || Officer: Cheese?! Ugh! Where from?
+> لَيْلَى: مِنْ فَرَنْسَا. وَهُوَ قَدِيم أَيْضًا. || Layla: From France. And it's old too.
+> الْمُوَظَّف: تَمَام، تَمَام! شُكْرًا! مَعَ السَّلَامَة، يَا سَيِّدَتِي! || Officer: Fine, fine! Thank you! Goodbye, madam!
+> لَيْلَى: هٰذَا الْجُبْن جَوَاز سَفَر! || Layla: This cheese is a passport!
+q: Where is Layla's mother from? | Egypt | Yemen / France / America
+q: Who is traveling with Layla? | Her husband | Her mother / Her brother / A French friend
+q: What is from Yemen? | The coffee | The book / The cheese / The suitcase
+q: Why does the officer let them go so fast? | The cheese smells | He has no time / He knows Layla / They have no passports
+talk: You sit next to a stranger on a flight to Cairo. Greet each other, ask how they are and where they are from, say where you and your family are from, and ask what the things on your trays are.

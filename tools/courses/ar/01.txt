@@ -1,0 +1,96 @@
+name: The first letters
+goal: Read your first fifty words in Arabic script, say hello and give your name
+words: السَّلَامُ عَلَيْكُمْ, وَعَلَيْكُمُ السَّلَام, مَرْحَبًا, شُكْرًا, نَعَمْ, لَا, سَلَام, اِسْم, مَا اسْمُكَ, مَا, مَنْ, مِنْ, كَمْ, يَا, كِتَاب, بَاب, بَيْت, بِنْت, اِبْن, نَاس, دَرْس, بَلَد, مَكَان, مَكْتَب, بَنْك, مَلَابِس, مَال, كَلْب, سَمَك, تَمْر, لَبَن, تِين, نَمِر, لَيْل, يَمِين, يَسَار, سَرِير, كَبِير, كَثِير, بَارِد, تَمَام, مُمْكِن, مَلِك, مَلَك2, مَامَا, كَلَام, لِسَان, يَد, دَم, مُدِير, كَاتِب, نَبَات, نَار, سَبَب, رَمْل, مِثَال, كَرِيم, لُبْنَان, كَنَدَا, لِيبِيَا
+- How this writing works | Arabic is written from right to left, and the letters of a word are joined, as in English handwriting. There are 28 letters and no capitals, and nearly all of them are consonants. The spelling is honest: one letter, one sound. In this course the sound stands in brackets in Latin letters: *بَاب* (bāb; door). A line over a vowel means that it is long. You can type your answers in Arabic letters or in Latin letters, and in both you may leave out the small marks.
+- One letter, up to four shapes | Arabic script grew out of fast handwriting, and it never got separate letters for print. So a letter reaches out to its neighbors, even on a screen. Its core always stays the same. For *ب* the core is a small tooth with one dot below. The long flat tail is only a finishing stroke, and it appears when nothing follows. On a keyboard you type the same key each time, and the shape comes by itself.
+t: where | shape | in a word
+t: alone | ب | بَاب = bāb, door (the last letter)
+t: at the start (right) | بـ | بِنْت = bint, girl, daughter
+t: in the middle | ـبـ | لَبَن = laban, yogurt; milk
+t: at the end (left) | ـب | كَلْب = kalb, dog
+- Five letters, one tooth | These five share the same tooth at the start and in the middle of a word, and only the dots tell them apart. Below the line: one dot is b, two are y. Above the line: one dot is n, two are t, three are th. At the end of a word *ن* becomes a deep bowl and *ي* a curved tail, so there you can also go by the shape.
+t: letter | name and sound | alone | start | middle | end
+t: ب | bāʾ: b | ب | بـ | ـبـ | ـب
+t: ت | tāʾ: t, with the tongue against the upper teeth | ت | تـ | ـتـ | ـت
+t: ث | thāʾ: th as in "three" | ث | ثـ | ـثـ | ـث
+t: ن | nūn: n | ن | نـ | ـنـ | ـن
+t: ي | yāʾ: y as in "yes"; also the long ī | ي | يـ | ـيـ | ـي
+- The vowel signs | Short vowels are not letters but small signs. A sign sits on or under a letter and is said after it: *كَتَبَ* is ka-ta-ba. For a long vowel a letter follows the sign. A long vowel really lasts twice as long, and it can change the word. Books and newspapers leave the short signs out, because people who know the words don't need them. This course prints them all.
+t: with ب | sign | sound | example
+t: بَ | fatḥa, a stroke above | a, between "bat" and "but" | بَلَد = balad, country
+t: بِ | kasra, a stroke below | i as in "bit" | مِنْ = min, from
+t: بُ | ḍamma, a small curl above | u as in "put" | مُدِير = mudīr, manager
+t: بْ | sukūn, a small circle | no vowel after this letter | دَرْس = dars, lesson
+t: بَا | fatḥa and alif | ā, the a of "dad" held long | نَاس = nās, people
+t: بِي | kasra and yāʾ | ī as in "machine" | تِين = tīn, figs
+t: بَيْ | fatḥa and yāʾ with sukūn | ay, nearly as in "day" | بَيْت = bayt, house
+- Seven more letters | *ا* (alif) is a plain upright stroke. It makes the vowel before it long, or carries a vowel at the start of a word. For *ر* tap the tip of your tongue as in Spanish "pero"; never curl it back as in "car". Say *ل* lightly, as in "leaf". With these you have twelve letters.
+t: letter | name and sound | alone | start | middle | end
+t: ا | alif: ā; at the start any vowel | ا | ا | ـا | ـا
+t: د | dāl: d, with the tongue against the upper teeth | د | د | ـد | ـد
+t: ر | rāʾ: r, tapped with the tip of the tongue | ر | ر | ـر | ـر
+t: ل | lām: l as in "leaf" | ل | لـ | ـلـ | ـل
+t: م | mīm: m | م | مـ | ـمـ | ـم
+t: ك | kāf: k | ك | كـ | ـكـ | ـك
+t: س | sīn: s as in "sun", never z | س | سـ | ـسـ | ـس
+- Three letters that let go | *ا*, *د* and *ر* join the letter before them but never the one after. The next letter has to start afresh, so there is a small gap inside the word. That is no new word; the space between words is wider. One pair has its own shape: *ل* followed by *ا* is written *لا*, as in *سَلَام* (salām; peace). Read these aloud, from the right.
+t: word | its letters | sound and meaning
+t: كِتَاب | كِـ ـتَـ ـا ب | kitāb, book
+t: دَرْس | دَ رْ س | dars, lesson
+t: سَرِير | سَـ ـرِ يـ ـر | sarīr, bed
+t: كَبِير | كَـ ـبِـ ـيـ ـر | kabīr, big
+t: كَلَام | كَـ ـلَا م | kalām, talk, speech
+t: لُبْنَان | لُـ ـبْـ ـنَـ ـا ن | lubnān, Lebanon
+- Letters that look alike | Find the one detail that decides, and look for it every time.
+t: letters | how to tell them apart | words
+t: د, ر | د is an angle that sits on the line; ر slides below it | يَد = yad, hand / نَمِر = namir, tiger
+t: ا, ل | ل joins the next letter and ends in a hook; ا does neither | مَا = mā, what / مَال = māl, money
+t: ل, ك | ك has a slanting arm, or at the end a small sign inside | لَيْل = layl, night / مَلِك = malik, king
+t: س, ب | س has three teeth without dots; the others have one tooth with dots | سَمَك = samak, fish / بَنْك = bank, bank
+t: م, ا | م is a small knot; at the end its tail hangs straight down | كَمْ = kam, how many / كَنَدَا = kanadā, Canada
+- Hello, thanks, yes and no | Learn these as whole pictures; the letters that you don't know yet come in units 2 to 4. *السَّلَامُ عَلَيْكُمْ* wishes peace, works at any hour and is the greeting of Muslims everywhere. *مَرْحَبًا* is a plain "hello" for anyone. In brackets, ʿ is a squeeze in the throat and ḥ is an h with much breath; both come in unit 3. To call someone, put *يَا* (yā) before the name: *يَا كَرِيم!*
+t: Arabic | sound | meaning
+t: السَّلَامُ عَلَيْكُمْ | as-salāmu ʿalaykum | hello (peace be upon you)
+t: وَعَلَيْكُمُ السَّلَام | wa-ʿalaykumu s-salām | the answer (and upon you peace)
+t: مَرْحَبًا | marḥaban | hello
+t: شُكْرًا | shukran | thank you
+t: نَعَمْ | naʿam | yes
+t: لَا | lā | no
+- My name is ... | *اِسْمِي كَرِيم* (ismī karīm) is "My name is Karim", word by word "my name Karim". Arabic has no word for "am", "is" or "are" here, and none for "a". The *-ī* at the end is "my": *اِسْم* is a name and *اِسْمِي* my name, *كَلْب* a dog and *كَلْبِي* (kalbī) my dog. So *كَلْبِي كَبِير* (kalbī kabīr) means "My dog is big". To ask a man for his name, say *مَا اسْمُكَ؟* (mā smuka), and to a woman *مَا اسْمُكِ؟* (mā smuki). After a vowel the i of ism is not said. The question mark faces the other way, like the writing.
+d: Which of these words is "girl": بَيْت or بِنْت? | بِنْت | one dot above is n; bayt is a house
+d: Which of these words is "king": كَلَام or مَلِك? | مَلِك | kalām is "talk"
+d: How does كِتَاب sound? Write it in Latin letters. | kitāb | a book
+d: How does سَرِير sound? Write it in Latin letters. | sarīr | a bed
+d: How does مُمْكِن sound? Write it in Latin letters. | mumkin | possible
+d: What does بَاب mean? (one word) | door / gate | bāb
+d: What does سَمَك mean? (one word) | fish | samak
+d: What does مِنْ mean, with the sign under the m? (one word) | from / of | min; man, with the sign above, is "who"
+d: السَّلَامُ ___. (upon you) | عَلَيْكُمْ | -
+d: وَعَلَيْكُمُ ___. (peace) | السَّلَام | the answer turns the greeting around
+d: ___ لِينَا. (my name) | اِسْمِي | no word for "is"
+d: ___ اسْمُكَ؟ (what) | مَا | -
+d: بَيْتِي ___. (big) | كَبِير | "my house big"
+d: My name is Karim. | اِسْمِي كَرِيم | -
+d: What is your name? (to a man) | مَا اسْمُكَ | -
+d: My dog is big. | كَلْبِي كَبِير | -
+d: My book is from Lebanon. | كِتَابِي مِنْ لُبْنَان | -
+ok: نَبِيل, سِمْسِم, لِينَا
+read: مَلِك أَمْ مَلَك؟
+> نَبِيل: مَنْ بِالْبَاب؟ || Nabil: Who's at the door?
+> مَلَك: السَّلَامُ عَلَيْكُمْ. اِسْمِي مَلَك. || Malak: Hello. My name is Malak.
+> نَبِيل: وَعَلَيْكُمُ السَّلَام. مَلِك؟ مَلِك كَبِير؟ || Nabil: Hello. A king (malik)? A great king?
+> مَلَك: لَا، لَا! مَلَك. وَمَا اسْمُكَ؟ || Malak: No, no! Malak. And what's your name?
+> نَبِيل: اِسْمِي نَبِيل. مَرْحَبًا، يَا مَلِك! || Nabil: My name is Nabil. Hello, king!
+> مَلَك: مَلَك، لَا مَلِك! بِنْت! || Malak: Malak, not malik! A girl!
+> نَبِيل: بِنْت؟ تَمَام. || Nabil: A girl? All right.
+> نَبِيل: مِنْ لُبْنَان؟ || Nabil: From Lebanon?
+> مَلَك: لَا، مِنْ لِيبِيَا. وَمَنْ سِمْسِم؟ || Malak: No, from Libya. And who is Simsim?
+> نَبِيل: سِمْسِم كَلْبِي! كَلْبِي كَبِير، وَلِسَان كَلْبِي كَبِير! || Nabil: Simsim is my dog! My dog is big, and my dog's tongue is big!
+> مَلَك: نَعَمْ. سِمْسِم بِالْبَاب! || Malak: Yes. Simsim is at the door!
+> نَبِيل: شُكْرًا، شُكْرًا، يَا مَلِك! || Nabil: Thank you, thank you, king!
+q: Who is at the door? | A girl | A king / A teacher / Nabil's mother
+q: Why does Nabil think of a king? | The words differ only in one short vowel | She wears a crown / She has a big house / She says that she is a king
+q: Who is Simsim? | Nabil's dog | Malak's brother / A tiger / The king
+q: What does Malak bring? | The dog | A book / Fish and figs / Money
+q: What does Nabil call her at the end? | King | Mom / Girl / Simsim
+talk: You move into a building in Beirut and meet a neighbor at the door. Say hello, give your name, ask for theirs, say that your dog or your house is big, and say thank you.

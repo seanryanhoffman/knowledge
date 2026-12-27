@@ -1,0 +1,80 @@
+name: Reading literature 1: Premchand
+goal: Read two scenes from a famous story by Premchand in the original, and enjoy the voice of the old father
+words: उपन्यासकार, ईमान, रिश्वत, घूस, ज़मींदार, कृतज्ञता, हिरासत, हथकड़ी, लुप्त, अखंड, चट्टान, हुक्म, उमंग, पक्षपात, ग्लानि, जायदाद, क़ायदा, नौबत, अलौकिक, वीरता, बहुसंख्यक, गोलमाल, दुर्दशा, अभियुक्त, कठोरता, दाँव, विवेक, आय, वृद्धि, ऋण, वृक्ष, निगाह, अनुभवी, उपदेश, दृढ़ता, पर्वत, आक्रमण, पीर, विद्वान, स्वाभिमान
+- The writer | Dhanpat Rai was born in 1880 in Lamhi, a village near Banaras. He taught at schools and wrote in Urdu first. When the British government had an early book of his stories burned, he took a new name: Premchand. He turned to Hindi, wrote some three hundred stories and a dozen novels, *गोदान* the greatest of them, and died in 1936. Before him Hindi fiction was mostly magic and princes. He put farmers, clerks and widows into them.
+- The story so far | Under British rule salt was taxed and nobody could deal in it freely, so it was smuggled at night. The new salt department needs inspectors, and everyone wants the post, not for the salary. Young Vanshidhar is looking for work, and his old father gives him advice for the road (first scene). He becomes an inspector, *नमक का दारोगा*. One winter night he stops a line of carts full of salt. They belong to Alopidin, the richest landowner of the district, who sends for his agent and his money (second scene). What comes of it you should read yourself. The end surprises everyone.
+- True to one's salt | Whoever has eaten your salt owes you loyalty. *नमकहलाल* is a person who is faithful to his employer, *नमकहराम* one who betrays him. So the title plays: an inspector of salt, and a question of salt.
+- Orders for the road | *देखो* and *करो* are for now. The bare infinitive, *ध्यान मत देना* or *ऐसा काम ढूँढ़ना*, is an order for later, for the time when the speaker is no longer there. Parents, teachers and dying kings talk like that. You can say it yourself: *पहुँचकर फ़ोन करना* (Call when you've arrived).
+- The father thinks in pictures | He never says "take bribes". He says *ऊपरी आय* (income from above, on top) and lets pictures do the work.
+t: he says | he means
+t: मैं कगारे पर का वृक्ष हो रहा हूँ | I am old and may fall any day, like a tree on a crumbling riverbank.
+t: पीर का मज़ार है, निगाह चढ़ावे और चादर पर | A post is like a saint's tomb: don't admire the tomb, look at the offerings and the cloth people bring.
+t: पूर्णमासी का चाँद | The salary is a full moon: it is there for one day, and then it wanes.
+t: बहता हुआ स्रोत | The rest is a flowing spring and never runs dry.
+- When virtue fights money | In the second scene Premchand turns two ideas into warriors. *धर्म* (here duty, righteousness) and *धन* (wealth) are the subjects of the sentences and even take *ने*: *धर्म ने धन को पैरों तले कुचल डाला* (Virtue crushed wealth under its feet). *कुचल डाला* is the violent *डालना* you know from unit 35.
+- His words and today's | Learn to recognize the left column. Some of it you now know from unit 42.
+t: in the text | today | English
+t: ऋण | क़र्ज़ | debt
+t: मासिक वेतन | महीने की तनख़्वाह | monthly salary
+t: सदैव | हमेशा | always
+t: ओहदा | पद | post, position
+t: उसके उपरांत | उसके बाद | after that
+t: मुख़्तार | एजेंट | agent
+t: संग्राम | लड़ाई | battle
+t: के सम्मुख | के सामने | facing, before
+t: की भाँति | की तरह | like
+t: हृष्ट-पुष्ट | तगड़ा | strong, well-fed
+d: पहुँचकर मुझे फ़ोन ___। (करना, an order for later) | करना | bare infinitive for later
+d: ऐसी नौकरी ___ जहाँ कुछ सीख सको। (ढूँढ़ना, advice for the road) | ढूँढ़ना | not ढूँढ़ो: it is for later
+d: पूर्णमासी के बाद चाँद घटते-___ लुप्त हो जाता है। (more and more) | घटते | -
+d: किसान ऋण के बोझ से ___ हुए थे। (दबना) | दबे | state: past form + हुआ
+d: ऐसा काम ढूँढ़ना ___ कुछ ऊपरी आय हो। (where) | जहाँ | -
+d: वेतन मनुष्य देता है, इसलिए ___ वृद्धि नहीं होती। (in it: वह + में) | उसमें | -
+d: "सदैव" को आजकल लोग "___" कहते हैं। (always) | हमेशा | -
+d: अकेला सिपाही सेना के सामने पर्वत की ___ खड़ा रहा। (like; the old word) | भाँति | की भाँति = की तरह
+d: धर्म ने धन को कुचल ___। (डालना, simple past) | डाला | धन को: the verb stands still
+d: मैं पच्चीस हज़ार रुपये देने ___ तैयार हूँ। (small word) | को / के लिए | -
+d: जो अपने मालिक को धोखा दे, वह ___ है। (untrue to his salt) | नमकहराम | -
+d: I don't want to hear a single word. (एक शब्द भी; a man speaking) | मैं एक शब्द भी नहीं सुनना चाहता / मैं एक शब्द भी नहीं सुनना चाहता हूँ / मैं एक शब्द भी सुनना नहीं चाहता / मैं एक शब्द भी सुनना नहीं चाहता हूँ | -
+d: He refused to take a bribe. (वह, रिश्वत लेना, से इनकार करना) | उसने रिश्वत लेने से इनकार कर दिया / उसने रिश्वत लेने से इनकार किया | infinitive before से
+d: The young man looked for work, not for money. (नौजवान, काम ढूँढ़ना, पैसा; simple past) | नौजवान ने काम ढूँढ़ा, पैसा नहीं / नौजवान ने काम ढूँढ़ा, पैसे नहीं | -
+d: Honesty has no price. (ईमान, क़ीमत) | ईमान की कोई क़ीमत नहीं / ईमान की कोई क़ीमत नहीं है / ईमान की कोई क़ीमत नहीं होती | -
+d: Now you are the master of the house. (तुम + ही in one word, घर, मालिक) | अब तुम्हीं घर के मालिक हो / अब घर के मालिक तुम्हीं हो | घर के, because तुम counts as plural
+f: simple past : ढूँढ़ना, कुचलना, देखना
+f: cases : मनुष्य, आवश्यकता, वृक्ष, निगाह
+ok: गोदान, नमकहराम, फूस, लालाजी, वंशीधर, बुद्धिहीन, अविचलित, अलोपीदीन, निपटारा, बदलू, नमकहलाल, कगारे, चढ़ावे, पूर्णमासी, मज़ार, मुख़्तार, हृष्ट, पुष्ट, एजेंट, ढूँढ़ा, तुम्हीं
+read: नमक का दारोगा
+src: प्रेमचंद, नमक का दारोगा (two scenes; first in the collection सप्तसरोज, 1917; checked against that edition on hi.wikisource.org, spelling of today)
+> उनके पिता एक अनुभवी पुरुष थे। समझाने लगे, बेटा! घर की दुर्दशा देख रहे हो। || His father was a man of experience. He began to explain: Son! You see the sorry state of our house.
+> ऋण के बोझ से दबे हुए हैं। लड़कियाँ हैं, वे घास-फूस की तरह बढ़ती चली जाती हैं। || We are crushed under the burden of debt. There are the girls, they keep shooting up like weeds.
+> मैं कगारे पर का वृक्ष हो रहा हूँ, न मालूम कब गिर पड़ूँ। अब तुम्हीं घर के मालिक-मुख़्तार हो। || I am becoming a tree on the edge of a riverbank, who knows when I may fall. Now you are the master of the house and answer for it.
+> नौकरी में ओहदे की ओर ध्यान मत देना, यह तो पीर का मज़ार है। निगाह चढ़ावे और चादर पर रखनी चाहिए। || In a job don't look at the rank, that is only the saint's tomb. One must keep one's eye on the offerings and the cloth.
+> ऐसा काम ढूँढ़ना जहाँ कुछ ऊपरी आय हो। || Look for work where there is some income on the side.
+> मासिक वेतन तो पूर्णमासी का चाँद है, जो एक दिन दिखाई देता है और घटते-घटते लुप्त हो जाता है। || A monthly salary is the full moon: it is seen for one day, and then it wanes and wanes and vanishes.
+> ऊपरी आय बहता हुआ स्रोत है जिससे सदैव प्यास बुझती है। || Income on the side is a flowing spring that always quenches the thirst.
+> वेतन मनुष्य देता है, इसी से उसमें वृद्धि नहीं होती। ऊपरी आमदनी ईश्वर देता है, इसी से उसमें बरकत होती है। || A salary is given by man, that is why it does not grow. The side income is given by God, that is why there is a blessing on it.
+> तुम स्वयं विद्वान हो, तुम्हें क्या समझाऊँ। इस विषय में विवेक की बड़ी आवश्यकता है। || You are a learned man yourself, what should I explain to you. In this matter good judgment is much needed.
+> मनुष्य को देखो, उसकी आवश्यकता को देखो और अवसर को देखो, उसके उपरांत जो उचित समझो, करो। || Look at the man, look at his need, and look at the occasion, and after that do what you think proper.
+> इन बातों को निगाह में बाँध लो, यह मेरी जन्म भर की कमाई है। || Keep these things before your eyes, they are the earnings of my whole life.
+> * * * || * * *
+> अपने मुख़्तार से बोले, लालाजी, एक हज़ार के नोट बाबू साहब की भेंट करो, आप इस समय भूखे सिंह हो रहे हैं। || He [Alopidin] said to his agent: Lalaji, present the gentleman with a thousand in notes, he is a hungry lion just now.
+> वंशीधर ने गरम होकर कहा, एक हज़ार नहीं, एक लाख भी मुझे सच्चे मार्ग से नहीं हटा सकते। || Vanshidhar said hotly: Not one thousand, not even a hundred thousand can move me from the true path.
+> धर्म की इस बुद्धिहीन दृढ़ता और देव-दुर्लभ त्याग पर धन बहुत झुँझलाया। अब दोनों शक्तियों में संग्राम होने लगा। || At this senseless firmness of virtue, at a sacrifice rare even among gods, wealth was greatly vexed. Now a battle began between the two powers.
+> धन ने उछल-उछलकर आक्रमण करने शुरू किए। || Wealth, leaping and leaping, began its attacks.
+> एक से पाँच, पाँच से दस, दस से पंद्रह और पंद्रह से बीस हज़ार तक नौबत पहुँची, || From one to five, from five to ten, from ten to fifteen, and from fifteen up to twenty thousand it went,
+> किंतु धर्म अलौकिक वीरता के साथ इस बहुसंख्यक सेना के सम्मुख अकेला पर्वत की भाँति अटल, अविचलित खड़ा था। || but virtue, with unearthly courage, stood alone before this numerous army like a mountain, firm and unshaken.
+> अलोपीदीन निराश होकर बोले, अब इससे अधिक मेरा साहस नहीं। आगे आपको अधिकार है। || Alopidin said in despair: More than this I do not dare. The rest is in your power.
+> [...] बाबू साहब, ईश्वर के लिए मुझ पर दया कीजिए, मैं पच्चीस हज़ार पर निपटारा करने को तैयार हूँ। || [...] Sir, for God's sake have mercy on me, I am ready to settle at twenty-five thousand.
+> "असंभव बात है।" || "Impossible."
+> "तीस हज़ार पर?" || "At thirty thousand?"
+> "किसी तरह भी संभव नहीं।" || "It is not possible in any way."
+> "क्या चालीस हज़ार पर भी नहीं?" || "Not even at forty thousand?"
+> "चालीस हज़ार नहीं, चालीस लाख पर भी असंभव है। || "Not at forty thousand, and not at four million either.
+> बदलू सिंह, इस आदमी को हिरासत में ले लो। अब मैं एक शब्द भी नहीं सुनना चाहता।" || Badlu Singh, take this man into custody. I do not want to hear one more word."
+> धर्म ने धन को पैरों तले कुचल डाला। || Virtue crushed wealth under its feet.
+q: पिता के अनुसार नौकरी में किस चीज़ पर ध्यान देना चाहिए? | ऊपरी आय पर | ओहदे पर / काम के घंटों पर / सच्चाई पर
+q: पिता वेतन को पूर्णमासी का चाँद क्यों कहते हैं? | वह एक दिन दिखता है और फिर घटता जाता है | वह सबको बराबर मिलता है / वह बहुत सुंदर होता है / वह कभी ख़त्म नहीं होता
+q: पिता के अनुसार ऊपरी आमदनी कौन देता है? | ईश्वर | सरकार / मनुष्य / ज़मींदार
+q: अलोपीदीन वंशीधर को पैसे क्यों देना चाहते थे? | ताकि वह उन्हें छोड़ दे | क्योंकि वह ग़रीब था / क्योंकि उसने नमक बेचा था / ताकि वह उनके यहाँ नौकरी करे
+q: आख़िर में किसकी जीत हुई? | धर्म की | धन की / अलोपीदीन की / किसी की नहीं
+talk: You are Vanshidhar, and you come home to your father the morning after that night. Tell him what happened on the bridge, how much money you were offered and why you said no, and answer his reproaches.

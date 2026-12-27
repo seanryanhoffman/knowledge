@@ -1,0 +1,58 @@
+name: Having done, while doing
+goal: Link actions without "and": after doing, while doing, as soon as
+words: चुपचाप, एकदम, झुकना, चौंकना, फिसलना, पोंछना, लपेटना, बिछाना, भीगना, पुकारना, घूरना, झाँकना, बहना, डूबना, टकराना, भटकना, मुस्कान, आँसू, ख़ासकर, जानबूझकर, मिलकर, सोच-समझकर, चमकना, वज़न, क़रीब, फ़ौरन, आकाश, गति, किरण, छाना, के बीच
+- One thing after the other: कर | English strings actions together with "and": "I went home and ate". Hindi puts *कर* on the first verb and saves the ending for the last: *मैंने घर जाकर खाना खाया*. Take the bare verb and add *कर*: *जाकर*, *सुनकर*, *देखकर*. Only *करना* is different: *करके*. In speech *-के* is common with all of them: *जाके*, *खाके*.
+- What it can mean | "After doing" is the basic meaning, but often it is "by doing" or "because": *उसने मेहनत करके पैसे कमाए* (She earned money by working hard), *यह सुनकर मैं ख़ुश हुआ* (I was happy to hear this). Two sentences with *और* are not wrong, but five of them in a row sound like a child's story.
+- One doer, one ending | Both actions must belong to the same person. The last verb decides about *ने*: *राहुल ने घर आकर खाना खाया*, because of *खाना*, but *राहुल खाना खाकर सो गया*, because of *सोना*. "Without doing" is *बिना* with the past form in *-ए*: *बिना सोचे* (without thinking), *बिना कुछ कहे* (without saying anything).
+- Some have become words | You will meet these every day, and nobody thinks of a verb any more.
+t: word | English | example
+t: मिलकर | together | हम मिलकर खाना बनाते हैं।
+t: छोड़कर | except | रविवार को छोड़कर
+t: होकर | by way of | आगरा होकर
+t: से लेकर ... तक | from ... to | सुबह से लेकर शाम तक
+t: ख़ासकर | especially | ख़ासकर गर्मियों में
+t: जानबूझकर | on purpose | उसने जानबूझकर नहीं बताया।
+- While doing: -ते हुए | For two things at the same time, put *-ते हुए* on the smaller one: *मीना हँसते हुए बोली* (Meena said, laughing). It also shows what you caught someone doing: *मैंने राहुल को आते हुए देखा* (I saw Rahul coming). If it describes a noun, it agrees like an adjective: *रोता हुआ बच्चा* (a crying child), *उड़ती हुई चिड़िया* (a flying bird).
+- Already done: हुआ | With the past form you describe a finished state: *टूटी हुई कुर्सी* (a broken chair), *खुला हुआ दरवाज़ा* (an open door), *सोया हुआ बच्चा* (a sleeping child, one who has fallen asleep). So *-ता हुआ* shows a movement and *-आ हुआ* its result.
+- As soon as: -ते ही | *घर पहुँचते ही मैं सो गया* (As soon as I got home, I fell asleep). If someone else does the first thing, that person often takes *के*: *मेहमानों के जाते ही* (as soon as the guests had left). *-ते समय* or *-ते वक़्त* is "when, while": *खाते समय फ़ोन मत देखो* (Don't look at your phone while eating).
+- Twice for going on | Saying the form twice stretches it out: *चलते-चलते हम थक गए* (We walked and walked until we were tired), *बैठे-बैठे* (just sitting there).
+d: मैं ___ दफ़्तर जाता हूँ। (नहाना + कर) | नहाकर / नहाके | the bare verb + कर
+d: काम ख़त्म ___ हम बाहर गए। (करना + कर) | करके | the one exception
+d: यह ख़बर ___ मीना चौंक गई। (सुनना + कर) | सुनकर / सुनके | -
+d: राहुल ___ कुछ कहे चला गया। (without) | बिना | -
+d: वह दुकान सोमवार को ___ रोज़ खुली रहती है। (except) | छोड़कर / छोड़के | -
+d: बच्चे ___ हुए स्कूल से आए। (हँसना) | हँसते | at the same time
+d: मैंने चोर को ___ हुए देखा। (भागना) | भागते | caught in the act
+d: सड़क पार ___ समय फ़ोन मत देखो। (करना) | करते | while crossing
+d: घर ___ ही मैं सो गया। (पहुँचना) | पहुँचते | as soon as
+d: इस ___ हुई कुर्सी पर मत बैठो। (टूटना: broken) | टूटी | the result, feminine
+d: ___ हुई चिड़िया की फ़ोटो लेना मुश्किल है। (उड़ना: flying) | उड़ती | a movement, feminine
+d: हम सब ___ घर साफ़ करते हैं। (together, from मिलना) | मिलकर / मिलके | -
+d: Wash your hands and eat. (तुम, धोना + कर, खाना खाओ) | हाथ धोकर खाना खाओ / अपने हाथ धोकर खाना खाओ / हाथ धोके खाना खाओ | no और
+d: I went home and fell asleep. (जाना + कर, सो गया; a man speaking) | मैं घर जाकर सो गया / घर जाकर मैं सो गया / मैं घर जाके सो गया | no ने: सोना decides
+d: I was happy to hear this. (सुनना + कर, ख़ुश हुई; a woman speaking) | यह सुनकर मैं ख़ुश हुई / मैं यह सुनकर ख़ुश हुई / ये सुनकर मैं ख़ुश हुई / मैं ये सुनकर ख़ुश हुई | -
+d: Rahul listens to music while working. (काम करना, संगीत) | राहुल काम करते हुए संगीत सुनता है / काम करते हुए राहुल संगीत सुनता है / राहुल काम करते समय संगीत सुनता है / राहुल काम करते वक़्त संगीत सुनता है | -
+d: As soon as the bell rang, the children ran. (बजना, भागे) | घंटी बजते ही बच्चे भागे / घंटी के बजते ही बच्चे भागे | -
+d: Don't go without eating. (तुम, one form of खाना) | बिना खाए मत जाओ / बिना खाए मत जाना / खाए बिना मत जाओ / खाए बिना मत जाना | -
+f: simple past : चौंकना, झुकना, धोना, आना
+ok: ते, वर्मा, सरला, खाके
+read: सुबह की दौड़
+> डॉक्टर ने वर्मा जी से कहा था: "मीठा छोड़कर रोज़ सुबह दौड़िए।" || The doctor had told Mr. Verma: "Give up sweets and run every morning."
+> अगले दिन से वर्मा जी सूरज निकलते ही जूते पहनकर पार्क जाने लगे। एक घंटे बाद वे भीगी हुई कमीज़ में हाँफते हुए घर लौटते थे। || From the next day on, Mr. Verma put on his shoes as soon as the sun came up and went to the park. An hour later he would come home panting, in a wet shirt.
+> उनकी पत्नी सरला जी यह देखकर बहुत ख़ुश थीं। लेकिन एक महीने बाद वर्मा जी का वज़न दो किलो बढ़ चुका था! || His wife Sarla was very happy to see this. But a month later Mr. Verma had gained two kilos!
+> एक सुबह सरला जी चुपचाप उठकर उनके पीछे चलने लगीं। || One morning Sarla quietly got up and began to follow him.
+> पार्क के सामने पहुँचकर वर्मा जी ने इधर-उधर देखा। फिर वे अंदर जाए बिना बाज़ार की ओर मुड़ गए। || When he got to the park, Mr. Verma looked this way and that. Then, without going in, he turned toward the market.
+> वहाँ एक मिठाई की दुकान थी। सरला जी ने खिड़की से झाँककर देखा। वर्मा जी आराम से बैठकर गरम जलेबियाँ खा रहे थे! || There was a sweet shop there. Sarla peeked in through the window. Mr. Verma was sitting comfortably and eating hot jalebis!
+> छह जलेबियाँ खाकर उन्होंने मुँह पोंछा और एक गिलास पानी माँगा। लेकिन उन्होंने पानी पिया नहीं। मुस्कुराते हुए उन्होंने उसे अपनी कमीज़ पर डाल लिया। || After eating six jalebis he wiped his mouth and asked for a glass of water. But he didn't drink the water. Smiling, he poured it over his shirt.
+> सरला जी दरवाज़ा खोलकर अंदर आईं। "अच्छा! तो यह है आपकी दौड़?" || Sarla opened the door and came in. "I see! So this is your run?"
+> वर्मा जी चौंककर खड़े हो गए। उनके हाथ में सातवीं जलेबी थी। || Startled, Mr. Verma stood up. In his hand was the seventh jalebi.
+> तभी दुकानदार ने सरला जी को देखा। "नमस्ते, भाभी जी!" वह ख़ुश होकर बोला। "आज सुबह-सुबह? आप तो रोज़ दोपहर को आती हैं!" || Just then the shopkeeper saw Sarla. "Hello, ma'am!" he said happily. "So early today? You always come in the afternoon!"
+> दुकान में एकदम शांति हो गई। वर्मा जी अपनी पत्नी को घूरने लगे, और सरला जी छत को। || It became completely quiet in the shop. Mr. Verma began to stare at his wife, and Sarla at the ceiling.
+> फिर दोनों ज़ोर से हँसने लगे। "चलिए," सरला जी ने उनका हाथ पकड़कर कहा, "कल से हम मिलकर दौड़ेंगे।" || Then both began to laugh out loud. "Come on," said Sarla, taking his hand, "from tomorrow we'll run together."
+> "और जलेबी?" "सिर्फ़ रविवार को, और सचमुच दौड़कर।" || "And jalebis?" "Only on Sundays, and after really running."
+q: डॉक्टर ने वर्मा जी को क्या सलाह दी? | मीठा छोड़कर रोज़ दौड़िए | रोज़ जलेबी खाइए / दोपहर को सोइए / ज़्यादा पानी पीजिए
+q: सरला जी को शक क्यों हुआ? | वर्मा जी का वज़न बढ़ गया था | वर्मा जी घर नहीं लौटे / उनके जूते खो गए थे / डॉक्टर ने फ़ोन किया था
+q: वर्मा जी की कमीज़ भीगी हुई क्यों होती थी? | वे उस पर पानी डालते थे | वे बहुत दौड़ते थे / रोज़ बारिश होती थी / वे तालाब में गिर जाते थे
+q: दुकानदार की बात से क्या पता चला? | सरला जी भी रोज़ वहाँ आती थीं | जलेबियाँ ख़त्म हो गई थीं / वर्मा जी ने पैसे नहीं दिए थे / दुकान बंद होने वाली थी
+q: अब दोनों क्या करेंगे? | मिलकर दौड़ेंगे | मिठाई की दुकान खोलेंगे / रोज़ जलेबी खाएँगे / नया डॉक्टर ढूँढेंगे
+talk: Tell the tutor about your morning today from getting up to arriving at work, and about one thing that happened on the way. Link the actions with कर, say what you did while doing something else, and ask about the tutor's morning.

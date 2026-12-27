@@ -1,0 +1,70 @@
+name: Fluency for life
+goal: Get rid of the last stubborn errors and make a plan that keeps your Chinese growing
+words: 循序渐进, 坚持不懈, 熟能生巧, 事半功倍, 后来居上, 刮目相看, 脚踏实地, 讨价还价, 流利, 熟练, 擅长, 读音, 音节, 语音, 纠正, 激励, 激发, 潜力, 障碍, 勉强, 耐心, 交谈, 常识, 忍受, 字幕, 大妈, 母, 乐趣, 随时随地
+ok: 一点儿[yīdiǎnr], 一步一步[yībùyībù], 老高[Lǎo Gāo], 学好[xuéhǎo], 本地人[běndìrén], 听到[tīngdào], 听出[tīngchū], 写错[xiěcuò], 办好[bànhǎo], 做完[zuòwán]
+- Mistakes that outlive the beginner | People understand you in spite of these, and so nobody corrects them. Read the list once a month and check your last message against it.
+t: English in your head | say | why
+t: I am very happy | 我 很 高兴 | no 是 before an adjective
+t: I met him yesterday | 我 昨天 跟 他 见面 了 | 见面 takes no object
+t: I didn't go | 我 没 去 | 没 and 了 don't go together here
+t: It's a bit expensive | 有点儿 贵 | 一点儿 comes after: 便宜 一点儿
+t: two people | 两 个 人 | 两 before a measure word, 二 for counting
+t: Call me when you arrive | 你 到 了 就 给 我 打 电话 | no word for "when", but 就
+t: He speaks Chinese well | 他 中文 说 得 很 好 | the object goes first
+- *的*, *地*, *得* | All three are said "de", and many Chinese mix them up when typing. You needn't. *的* stands before a noun: *认真 的 学生*. *地* stands before a verb: *认真 地 学习*. *得* stands after a verb, before the judgment: *学 得 很 认真*.
+- Fewer *了*, fewer *我* | Learners put *了* wherever English has a past tense. But *喜欢*, *觉得*, *是*, *在* and *想* don't take it for a past state: *小时候 我 很 喜欢 画画*. Learners also say *我* in every sentence. Once it is clear who is meant, leave it out: *昨天 起 晚 了， 没 吃 早饭 就 跑 出去 了*.
+- The known thing first | English starts with the person who acts. Chinese likes to start with what we are talking about and then say something about it: *这 本 书 我 看 过 了*, *作业 做完 了 吗？*, *那 件 事 你 别 担心*. Do this ten times a day, and you will suddenly sound less like a translation.
+- Tones, still | After the first year hardly anybody corrects your tones, and that is just when they start to slip. The cure is simple and a little unpleasant: record one minute, play it next to a native speaker, and say the worst sentence again five times. Work in groups of words, not single syllables, since tones live in sentences. The pairs that cause real trouble stay the same: *买* and *卖*, *睡觉* and *水饺*, *问* and *吻*.
+- Typing and handwriting | Type whole phrases, not syllables, and the phone nearly always finds the right characters; read once before you send. Handwriting is another matter. Even Chinese people forget how to write a character they can read, and have a phrase for it: *提笔忘字* (pick up the pen, forget the character). Learn to write your name, your address and some hundred common ones, if only to be able to fill in a form and to read other people's notes.
+- How to go on | You will now meet a stretch in which nothing seems to improve. It does, but you can no longer see it from week to week. *循序渐进* (step by step) is one half of the answer, pleasure is the other. Change the material: a subject you love, a TV series with Chinese subtitles, then a novel. *活着* (To Live) by Yu Hua is short, plain and unforgettable, and a good first one.
+t: a week that works | how much
+t: listening | 30 minutes a day, on the way to something
+t: reading | 20 minutes a day, half of it easy
+t: word review | 10 minutes a day
+t: conversation | three times a week, 30 minutes, in Chinese only
+t: writing | one short text, corrected by someone
+- Characters: how many are enough? | China's official list of common characters from 1988 has 2,500, and they make up about 98 percent of ordinary texts. The 5,000 words of this course are written with about 2,000 of them. An educated Chinese knows perhaps 3,500 to 5,000. So the characters you still lack are rare, but the rare ones carry the names and the point of a story. From now on guess first, with the part for the meaning and the part for the sound, and look up a character only when you meet it a third time.
+d: 他 认真 ___ 学习。 (的, 地 or 得) | 地 | before a verb
+d: 他 学 ___ 很 认真。 (的, 地 or 得) | 得 | after a verb
+d: 他 是 一 个 认真 ___ 学生。 (的, 地 or 得) | 的 | before a noun
+d: 这 双 鞋 ___ 贵， 有 便宜 一点儿 的 吗？ (a bit) | 有点儿 / 有点 / 有 一点儿 | -
+d: 昨天 太 累 了， 我 ___ 去 上课。 (didn't) | 没 / 没有 | no 了 at the end
+d: 我 每天 早上 都 有 ___ 个 会。 (2) | 两 | -
+d: 我 ___ 他 见 过 两 次 面。 (met with him) | 跟 / 和 / 同 / 与 | 见面 takes no object
+d: 学 语言 要 ___， 不 能 急。 (step by step; four characters) | 循序渐进 / 一步一步 | -
+d: 每天 练 一点儿， ___， 你 会 越 说 越 好。 (practice makes perfect; four characters) | 熟能生巧 | -
+d: Have you finished the homework? (你; 作业 first) | 作业 你 做完 了 吗？ / 作业 做完 了 吗？ / 作业 你 写 完 了 吗？ / 作业 写 完 了 吗？ / 作业 你 做完 了 没有？ / 作业 做完 了 没有？ | the known thing first
+d: I've read this book. (这 本 书 first) | 这 本 书 我 看 过 / 这 本 书 我 看 过 了 / 这 本 书 我 已经 看 过 了 / 这 本 书 我 读 过 / 这 本 书 我 读 过 了 / 这 本 书 我 已经 读 过 了 | -
+d: She speaks Chinese very well. (中文) | 她 中文 说 得 很 好 / 她 说 中文 说 得 很 好 / 她 的 中文 说 得 很 好 / 她 中文 说 得 非常 好 / 中文 她 说 得 很 好 / 她 中文 讲 得 很 好 | -
+d: When I was little I liked drawing very much. (小时候, 喜欢, 画画) | 小时候 我 很 喜欢 画画 / 我 小时候 很 喜欢 画画 / 小时候， 我 很 喜欢 画画 / 我 小时候 非常 喜欢 画画 / 小时候 我 非常 喜欢 画画 | no 了: a past state
+d: Call me when you get home. (到 家, 就) | 你 到 家 就 给 我 打 电话 / 你 到 家 了 就 给 我 打 电话 / 到 家 就 给 我 打 电话 / 到 家 了 就 给 我 打 电话 / 你 到 家 了 就 给 我 打 个 电话 / 你 到 家 就 给 我 打 个 电话 / 到 家 了 就 给 我 打 个 电话 / 到 家 就 给 我 打 个 电话 / 你 一 到 家 就 给 我 打 电话 / 你 到 了 家 就 给 我 打 电话 | -
+d: If I say something wrong, please correct me. (要是 … 就, 说 错, 纠正) | 要是 我 说 错 了， 就 请 你 纠正 我 / 要是 我 说 错 了， 请 你 纠正 我 / 要是 我 说 错 了， 就 请 纠正 我 / 要是 我 说 错 了， 请 纠正 我 / 我 要是 说 错 了， 请 你 纠正 我 / 我 要是 说 错 了， 就 请 你 纠正 我 / 我 要是 说 错 了， 请 纠正 我 / 我 要是 说 错 了， 你 就 纠正 我 / 要是 我 说 错 了， 你 就 纠正 我 | -
+d: The more I study, the more interesting I find it. (越 … 越 …, 觉得, 有意思) | 我 越 学 越 觉得 有意思 / 越 学 越 觉得 有意思 / 我 越 学 越 觉得 有意思 了 | -
+f: pinyin : 流利, 熟练, 音节, 循序渐进, 熟能生巧, 刮目相看
+f: measure words : 歌曲, 作业, 电视剧
+read: 没有 人 夸 我 了
+> 刚 到 中国 那 年， 我 只要 说 一 句 “你好”， 马上 就 有人 夸 我： “你 的 中文 真 好！” || In my first year in China all I had to do was say "nǐhǎo", and at once somebody praised me: "Your Chinese is so good!"
+> 我 心里 明白， 这 句 话 的 意思 是： “你 真 努力。” || I knew quite well that what it meant was: "You're trying so hard."
+> 第二 年， 我 学会 了 讨价还价。 卖 水果 的 大妈 一边 夸 我， 一边 照样 多 收 我 五 块 钱。 || In the second year I learned to bargain. The lady at the fruit stand praised me, and went on charging me five yuan too much.
+> 第三 年， 我 学会 了 说 “哪里 哪里”。 没想到 大家 夸 得 更 厉害 了： “他 连 ‘哪里 哪里’ 都 会 说！” || In the third year I learned to say "nǎlǐ nǎlǐ", you flatter me. To my surprise the praise only got worse: "He can even say nǎlǐ nǎlǐ!"
+> 我 给 自己 定 了 一 个 目标： 总 有 一 天， 我 要 让 人 在 电话 里 听 不 出 我 是 外国人。 || I set myself a goal: one day people on the phone would not be able to hear that I'm a foreigner.
+> 于是 我 每天 跟 着 广播 念 二十 分钟， 把 自己 的 声音 录 下来， 再 一 句 一 句 地 比较。 || So every day I read along with the radio for twenty minutes, recorded my voice and compared it sentence by sentence.
+> 有时候 嗓子 都 哑 了， “睡觉” 听 起来 还是 像 “水饺”。 || Sometimes I went hoarse, and "going to bed" still sounded like "boiled dumplings".
+> 有 一 天， 我 忽然 发现， 已经 很 久 没有 人 夸 我 了。 || One day it struck me that nobody had praised me for a long time.
+> 跟 邻居 为 停车 的 事 吵架， 没 人 夸。 去 银行 办 手续， 没 人 夸。 开会 时 同事 反驳 我， 一点儿 也 不 客气。 || I argued with a neighbor about parking: no praise. I did my paperwork at the bank: no praise. In meetings my colleagues contradicted me without mercy.
+> 我 心里 有点儿 难过， 晚上 跟 朋友 老高 抱怨。 || It made me a little sad, and in the evening I complained to my friend Lao Gao.
+> 他 笑 了： “这 还 不 明白？ 你 会 夸 一 个 中国人 中文 说 得 好 吗？” || He laughed. "Don't you get it? Would you praise a Chinese person for speaking good Chinese?"
+> 我 愣 了 半天， 高兴 得 多 喝 了 两 杯。 || I sat there stunned, and then was so happy that I had two glasses more than usual.
+> 第二 天 早上， 电话 响 了， 是 个 快递员： “您 好， 您 的 快递 到 了， 放 门口 行 吗？” || The next morning the phone rang. It was a delivery man. "Hello, your package is here. Is it all right to leave it at the door?"
+> “行， 放 那儿 吧， 麻烦 您 了。” || "Sure, just put it there. Thanks for your trouble."
+> 他 停 了 一下： “听 您 的 口音， 您 不 是 本地人 吧？” || He paused. "From your accent, you're not from around here, are you?"
+> 完 了， 我 想， 还是 被 听出 来 了。 || That's it, I thought. Found out after all.
+> “您 是 南方 人 吧？” || "You're from the south, right?"
+> 我 握 着 手机， 半天 没 说 出 话 来。 八 年 了， 这 是 我 听到 的 最 好 的 一 句 话。 || I held the phone and couldn't get a word out. In eight years, that was the best thing anyone had said to me.
+> “对，” 我 说， “很 南 很 南 的 南方。” || "Yes," I said. "From very, very far south."
+q: 第一 年 大家 为什么 夸 “我”？ | 因为 他 很 努力 | 因为 他 的 中文 已经 很 流利 / 因为 他 会 讨价还价 / 因为 他 口音 很 好听
+q: “我” 的 目标 是 什么？ | 打 电话 时 别人 听 不 出 他 是 外国人 | 每天 有人 夸 他 / 当 广播 记者 / 在 银行 工作
+q: 后来 为什么 没有 人 夸 他 了？ | 他 说 得 很 自然， 大家 不 觉得 奇怪 了 | 他 的 中文 越来越 差 / 他 常常 跟 人 吵架 / 他 不 再 练习 了
+q: 听 了 老高 的 话， 他 觉得 怎么样？ | 非常 高兴 | 很 难过 / 很 生气 / 不 相信
+q: 快递员 以为 他 是 哪里 人？ | 中国 南方 人 | 外国人 / 北京人 / 本地人
+talk: Look back with the tutor on how you learned Chinese: your worst misunderstanding, the day you noticed that you had improved, and what you will do every week from now on. Ask to be interrupted and corrected each time you make one of the mistakes from this unit.

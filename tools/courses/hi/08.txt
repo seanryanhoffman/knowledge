@@ -1,0 +1,59 @@
+name: My family and what I have
+goal: Talk about your family, say whose something is and what you have
+words: तुम्हारा, हमारा, उसका, इसका, उनका, अपना, माता-पिता, मौसी, बुआ, मौसा, ताऊ, ताई, चचेरा भाई, भाभी, जीजा, सास, ससुर, ससुराल, दामाद, बहू, पोता, पोती, भतीजा, भतीजी, सहेली, रिश्ता, रिश्तेदार, पड़ोसी, दूल्हा, दुल्हन, बचपन, दोनों, सभी, जवान, अलग, सारा, प्यारा, बच्ची, अम्मा, मालिक, नौकर, लैपटॉप, कंप्यूटर, मोबाइल, कैमरा, अँगूठी, गहना, ज़मीन, खेत, बकरी, भैंस, कई, ख़ुशी, जानवर, छात्रा, अध्यापिका, इंजीनियर, वकील, पार्टी, तोहफ़ा
+- My, your, his, our | These words behave like adjectives in *-ā*: they follow the thing, not the owner. That is why *उसका* (uskā) can be "his" or "her"; the ending only tells you about the thing: *उसका भाई* (uskā bhāī; his brother, her brother), *उसकी बहन* (uskī bahan; his sister, her sister).
+t: owner | one masculine thing | several masculine | feminine
+t: मैं | मेरा = merā | मेरे | मेरी
+t: तुम | तुम्हारा = tumhārā | तुम्हारे | तुम्हारी
+t: आप | आपका = āpkā | आपके | आपकी
+t: वह | उसका = uskā | उसके | उसकी
+t: यह | इसका = iskā | इसके | इसकी
+t: हम | हमारा = hamārā | हमारे | हमारी
+t: वे | उनका = unkā | उनके | उनकी
+- Respect in the family | Parents, grandparents and other older people count as several. So you say *मेरे पिता जी डॉक्टर हैं।* (mere pitā jī ḍŏkṭar haiṅ; My father is a doctor), with *मेरे* and *हैं*, and "his" is then *उनका* (unkā): *उनका दफ़्तर दूर है।* (His office is far away). For a feminine word only the verb shows it: *मेरी दादी बूढ़ी हैं।* (merī dādī būṛhī haiṅ; My grandmother is old).
+- In my house, with my sister | Before a noun with a postposition the *-ā* becomes *-e*, as you saw with adjectives: *मेरा घर*, but *मेरे घर में* (mere ghar meṅ; in my house), *हमारे शहर में* (hamāre shahar meṅ; in our city). The feminine stays: *मेरी बहन के साथ* (merī bahan ke sāth; with my sister).
+- One's own | When the owner is also the subject of the sentence, use *अपना* (apnā) for my, your, his, her and all the others: *मैं अपने कमरे में हूँ।* (maiṅ apne kamre meṅ hūṅ; I am in my room). English speakers keep saying *मेरे* here, and it sounds foreign. With "he" the difference matters: *अमित अपने घर में है* means that he is in his own house, *अमित उसके घर में है* that he is in someone else's.
+- I have: near me is | Hindi has no verb "to have". For things, money and time say *मेरे पास* (mere pās), "near me": *मेरे पास गाड़ी है।* (mere pās gāṛī hai; I have a car). The thing is the subject, so the verb follows the thing: *आपके पास कितने पैसे हैं?* (āpke pās kitne paise haiṅ; How much money do you have?). With a noun: *लड़के के पास फ़ोन नहीं है।* (laṛke ke pās fon nahīṅ hai; The boy doesn't have a phone).
+- But not for people | You don't have your brothers "near you". For relatives drop *पास* and use only the word for "my": *मेरे दो भाई हैं।* (mere do bhāī haiṅ; I have two brothers), *मेरी एक बहन है।* (merī ek bahan hai; I have a sister). *मेरे पास दो भाई हैं* is a typical mistake.
+- Which grandmother, which uncle? | Hindi names each relative by the side of the family, and an older brother has another name than a younger one. People really use these words, also instead of names. *भैया* (bhaiyā) and *दीदी* (dīdī) are for an older brother and sister, and you can say them to a taxi driver or a saleswoman too.
+t: English | father's side | mother's side
+t: grandfather | दादा = dādā | नाना = nānā
+t: grandmother | दादी = dādī | नानी = nānī
+t: uncle, a brother | चाचा = chāchā (younger), ताऊ = tāū (older) | मामा = māmā
+t: his wife | चाची = chāchī, ताई = tāī | मामी = māmī
+t: aunt, a sister | बुआ = buā | मौसी = mausī
+d: यह सारा है और ___ भाई अमित है। (her) | उसका / इसका | it follows bhāī
+d: ___ बहनें कहाँ हैं? (तुम) | तुम्हारी | -
+d: ___ घर गाँव में है। (हम) | हमारा | -
+d: दादा जी बाहर हैं। ___ चश्मा यहाँ है। (his, with respect) | उनका | -
+d: ___ पिता जी किसान हैं। (मैं) | मेरे | respect counts as several
+d: ___ घर में दो कुत्ते हैं। (मैं) | मेरे | before a noun with में
+d: मैं ___ कमरे में हूँ। (my own) | अपने | the owner is the subject
+d: अमित ___ बहन के साथ है। (his own) | अपनी | -
+d: मेरे ___ कैमरा नहीं है। (have) | पास | a thing: ke pās
+d: ___ के पास साइकिल है। (लड़का, one) | लड़के | -
+d: मेरी माँ की बहन मेरी ___ है। (aunt) | मौसी | father's sister is buā
+d: I have a car. | मेरे पास गाड़ी है / मेरे पास एक गाड़ी है / मेरे पास कार है / मेरे पास एक कार है | -
+d: I have two sisters. | मेरी दो बहनें हैं | people: no pās
+d: She doesn't have a phone. (वह) | उसके पास फ़ोन नहीं है / उसके पास मोबाइल नहीं है | -
+d: Our house is old. | हमारा घर पुराना है / हमारा मकान पुराना है | -
+d: Whose key is this? | यह किसकी चाबी है / यह चाबी किसकी है | chābī is feminine
+d: My brother is in his room. (his own) | मेरा भाई अपने कमरे में है | apne, because it is his own
+d: How much money do you have? (polite) | आपके पास कितने पैसे हैं / आपके पास कितना पैसा है | -
+f: cases : बेटा, बेटी, दोस्त, बहन
+ok: अमित, रीना, किसकी
+read: चाबी किसके पास है?
+> हमारा परिवार बड़ा है। घर में दस लोग हैं, लेकिन बाथरूम एक है। || Our family is big. There are ten people in the house, but one bathroom.
+> मेरे पिता जी के पास गाड़ी है। मेरी माँ के पास एक दुकान है। || My father has a car. My mother has a shop.
+> मेरा एक बड़ा भाई है। उसके पास नया लैपटॉप है। || I have an older brother. He has a new laptop.
+> मेरी एक बहन है, रीना। उसके पास कैमरा है और बहुत सारी साड़ियाँ हैं। || I have a sister, Rina. She has a camera and a great many saris.
+> चाचा और चाची का कमरा ऊपर है। उनके दो बच्चे हैं, और बच्चों के पास एक बंदर है! || My uncle and aunt's room is upstairs. They have two children, and the children have a monkey!
+> मेरी दादी के पास गाड़ी नहीं है, लैपटॉप नहीं है और फ़ोन भी नहीं है। || My grandmother has no car, no laptop and no phone either.
+> लेकिन उनके पास एक छोटी चाबी है। वह रसोई की अलमारी की चाबी है, और सारी मिठाई उस अलमारी में है। || But she has a small key. It is the key to the kitchen cupboard, and all the sweets are in that cupboard.
+> इसलिए हमारे घर की रानी दादी हैं। || That's why Grandma is the queen of our house.
+q: What is the problem in the house? | One bathroom for ten people | No car / A broken door / Too few rooms
+q: What does the older brother have? | A laptop | A shop / A camera / A monkey
+q: What do the uncle's children have? | A monkey | A dog / A bicycle / A lot of saris
+q: What does Grandma have? | A small key | A phone / An old car / A new kitchen
+q: Why is Grandma the queen of the house? | She has the key to the sweets | She is the oldest / She has the most money / Her room is upstairs
+talk: Show the tutor a photo of your family. Say who everyone is and what they do, how many brothers and sisters you have, and what each person has or doesn't have.

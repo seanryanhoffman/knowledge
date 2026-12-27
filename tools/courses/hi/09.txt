@@ -1,0 +1,60 @@
+name: What you do every day
+goal: Tell someone about your habits, your work and your day
+words: करना, जाना, आना, रहना, खाना, पीना, बोलना, देखना, सुनना, पढ़ना, लिखना, सोना, उठना, देना, लेना, मिलना, बैठना, चलना, जानना, समझना, सीखना, सोचना, खेलना, नहाना, बनाना, धोना, पकाना, खोलना, ख़रीदना, बेचना, लाना, रखना, गाना, गाना2, नाचना, दौड़ना, घूमना, हँसना, पहनना, चलाना, निकलना, लौटना, हमेशा, कभी, कभी नहीं, रोज़, हर, आमतौर पर, पहले, बाद, देर, अख़बार, संगीत, नौकरी, खेल, क्रिकेट, पढ़ाई, नींद, बातचीत, शुभ रात्रि
+- How the verb is built | Take the *-ना* off *करना* (karnā; to do) and you have the stem *कर*. Add *-ता* for a man, *-ते* for several men or for respect, *-ती* for a woman, and then the right form of *होना*. So the verb tells who does it twice: *मैं काम करता हूँ।* (maiṅ kām kartā hūṅ; I work). Every verb in Hindi follows this pattern, without a single exception.
+t: person | a man, men | a woman, women | meaning
+t: मैं | करता हूँ | करती हूँ | I do
+t: तुम | करते हो | करती हो | you do (friend)
+t: आप | करते हैं | करती हैं | you do (polite)
+t: यह, वह | करता है | करती है | he, she does
+t: हम | करते हैं | करती हैं | we do
+t: ये, वे | करते हैं | करती हैं | they do
+- What it means | This form is for habits and for things that are generally true: *वह चाय पीता है।* (vah chāy pītā hai; He drinks tea). It is not for what is going on this minute; "He is drinking tea right now" has its own form in unit 11. A mixed group takes the masculine *-ते*. In conversation many women also say *हम जाते हैं* for "we go".
+- Saying no | Put *नहीं* just before the verb. Then the *हूँ*, *है* or *हैं* at the end is usually dropped: *मैं मांस नहीं खाता।* (maiṅ māns nahīṅ khātā; I don't eat meat). There is no word like "do" or "does", neither here nor in questions: *क्या आप हिंदी बोलते हैं?* (kyā āp hindī bolte haiṅ; Do you speak Hindi?).
+- The order of a longer sentence | The usual order is who, when, where, what, verb: *मैं रोज़ दफ़्तर में चाय पीता हूँ।* (maiṅ roz daftar meṅ chāy pītā hūṅ; I drink tea at the office every day). The time may also come first. The verb stays at the end, so wait for it when you listen: everything important is just before it.
+- How often? | These words stand before the verb phrase. *कभी-कभी* (kabhī-kabhī) is "sometimes", and *कभी* together with *नहीं* is "never": *वह कभी नहीं हँसता।* (vah kabhī nahīṅ haṅstā; He never laughs). Leave out neither of the two.
+t: word | meaning | example
+t: हमेशा = hameshā | always | वह हमेशा देर से आती है। (She always comes late.)
+t: रोज़ = roz | every day | मैं रोज़ नहाता हूँ। (I shower every day.)
+t: आमतौर पर = āmtaur par | usually | हम आमतौर पर घर पर खाते हैं। (We usually eat at home.)
+t: कभी-कभी = kabhī-kabhī | sometimes | वह कभी-कभी गाता है। (He sings sometimes.)
+t: कभी नहीं = kabhī nahīṅ | never | मैं कभी नहीं नाचता। (I never dance.)
+- Go home, meet with | With "to go" and "to come" the place needs no "to": *घर जाना* (ghar jānā; to go home), *स्कूल जाना*. *मैं दफ़्तर जाता हूँ* (maiṅ daftar jātā hūṅ) is "I go to the office". Some verbs take *से* where English has nothing: *मैं अमित से मिलता हूँ।* (maiṅ amit se miltā hūṅ; I meet Amit), *माँ से बात करता हूँ* (I talk to Mom).
+- A noun plus करना | A huge number of Hindi verbs are a noun and *करना*: *काम करना* (kām karnā; to work), *बात करना* (bāt karnā; to talk), *मदद करना* (madad karnā; to help). To ask about someone's job, say *आप क्या करते हैं?* (āp kyā karte haiṅ; What do you do?). *पढ़ना* (paṛhnā) is both "to read" and "to study", and *रहना* (rahnā) with *में* is "to live in".
+d: मैं दिल्ली में ___ हूँ। (रहना; a man speaks) | रहता | -
+d: मैं कॉफ़ी नहीं ___। (पीना; a woman speaks) | पीती / पीती हूँ | after nahīṅ no hūṅ is needed
+d: सारा हिंदी ___ है। (सीखना) | सीखती | -
+d: लड़के मैदान में ___ हैं। (खेलना) | खेलते | several: -te
+d: आप क्या ___ हैं? (करना; to a man) | करते | -
+d: तुम कहाँ काम ___ हो? (करना; to a woman) | करती | -
+d: दादा जी सुबह जल्दी ___ हैं। (उठना) | उठते | respect counts as several
+d: लड़कियाँ बहुत अच्छा ___ हैं। (गाना) | गाती | feminine is -tī for one and for several
+d: अमित रोज़ आशा ___ मिलता है। (with) | से | milnā takes se
+d: वह ___ मांस नहीं खाता। (never: ... नहीं) | कभी | -
+d: मैं शाम को ___ जाता हूँ। (home) | घर | no word for "to"
+d: I speak Hindi. (a man) | मैं हिंदी बोलता हूँ / मैं हिन्दी बोलता हूँ | -
+d: My sister works in a bank. | मेरी बहन बैंक में काम करती है / मेरी बहन एक बैंक में काम करती है | -
+d: Does Amit eat eggs? | क्या अमित अंडे खाता है / अमित अंडे खाता है / क्या अमित अंडा खाता है / अमित अंडा खाता है | -
+d: The children don't drink tea. | बच्चे चाय नहीं पीते / बच्चे चाय नहीं पीते हैं | -
+d: Where do you live? (polite, to a man) | आप कहाँ रहते हैं | kahāṅ just before the verb
+d: I listen to music every day. (a woman) | मैं रोज़ संगीत सुनती हूँ / मैं हर रोज़ संगीत सुनती हूँ / मैं हर दिन संगीत सुनती हूँ / रोज़ मैं संगीत सुनती हूँ / मैं संगीत रोज़ सुनती हूँ | no word for "to"
+d: She always comes late. (वह) | वह हमेशा देर से आती है / वो हमेशा देर से आती है | -
+f: present : करना, जाना, पीना, पढ़ना, रहना
+ok: अमित, आशा, रमेश, मीना, ता, ते, ती
+read: शुभ रात्रि और सुप्रभात
+> रमेश दिल्ली में रहता है। वह रात को एक बैंक में काम करता है। || Ramesh lives in Delhi. He works in a bank at night.
+> शहर सोता है, लेकिन रमेश नहीं सोता। वह बैंक के सामने बैठता है और चाय पीता है। || The city sleeps, but Ramesh doesn't. He sits in front of the bank and drinks tea.
+> उसकी पत्नी मीना एक स्कूल में काम करती है। वह सुबह जल्दी उठती है। || His wife Meena works in a school. She gets up early in the morning.
+> सुबह रमेश घर आता है, और दोनों साथ खाना खाते हैं। || In the morning Ramesh comes home, and the two eat together.
+> रमेश दाल और चावल खाता है। यह उसका रात का खाना है। || Ramesh eats dal and rice. This is his dinner.
+> मीना रोटी खाती है और चाय पीती है। यह उसका नाश्ता है। || Meena eats bread and drinks tea. This is her breakfast.
+> मीना: शुभ रात्रि, रमेश! || Meena: Good night, Ramesh!
+> रमेश: सुप्रभात, मीना! || Ramesh: Good morning, Meena!
+> फिर मीना स्कूल जाती है और रमेश सोता है। || Then Meena goes to school and Ramesh sleeps.
+> लेकिन रविवार को दोनों पार्क में घूमते हैं और बहुत बातें करते हैं। || But on Sundays the two walk in the park and talk a lot.
+q: When does Ramesh work? | At night | In the morning / In the afternoon / Only on Sundays
+q: What does Meena do? | She works in a school | She works in a bank / She sells tea / She stays at home
+q: What is dinner for Ramesh and breakfast for Meena? | Their meal in the morning | Their tea at the bank / Lunch in the park / The food on Sunday
+q: What does Ramesh do when Meena goes to work? | He sleeps | He goes to the bank / He cooks / He walks in the park
+q: What do they do on Sundays? | They walk and talk | They work / They sleep all day / They visit the school
+talk: Compare your normal day with the tutor's. Say when you get up, what you eat and drink, where you work, and what you always, sometimes and never do, and ask the tutor the same things politely.

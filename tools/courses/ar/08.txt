@@ -1,0 +1,74 @@
+name: Where things are, and what you have
+goal: Say where something is, what there is, and what you have
+words: أَمَامَ, وَرَاءَ, فَوْقَ, تَحْتَ, بَيْنَ, بِجَانِبِ, دَاخِلَ2, خَارِجَ, قَرِيب, بَعِيد, لِـ, بِـ, عَنْ, لَدَى, يَمِينًا, يَسَارًا, رَفّ, دُرْج, خِزَانَة, صُنْدُوق, صَحْن, زُجَاجَة, مَقْهًى, مَحَلّ, كَنِيسَة, مَتْحَف, مَيْدَان, جِسْر, حَافِلَة, تَاكْسِي, حَيّ, قَرْيَة, وَقْت, مُشْكِلَة, فِكْرَة, مِرْآة, سَجَّادَة, مِصْبَاح
+- Words for places | These small words stand before the noun, and they never change. After them the noun usually has "the": *تَحْتَ الطَّاوِلَة* (taḥta ṭ-ṭāwila; under the table). "Near" is an adjective in Arabic and goes with *مِنْ*: *الْبَنْك قَرِيب مِنَ الْفُنْدُق* (al-bank qarīb mina l-funduq; The bank is near the hotel). *بَعِيد عَنْ* is "far from".
+t: Arabic | sound | meaning
+t: فِي الْبَيْت | fī l-bayt | in the house
+t: عَلَى الطَّاوِلَة | ʿalā ṭ-ṭāwila | on the table
+t: فَوْقَ الْبَاب | fawqa l-bāb | above the door
+t: تَحْتَ السَّرِير | taḥta s-sarīr | under the bed
+t: أَمَامَ الْمَدْرَسَة | amāma l-madrasa | in front of the school
+t: وَرَاءَ الْبَيْت | warāʾa l-bayt | behind the house
+t: بَيْنَ الْبَنْك وَالْفُنْدُق | bayna l-bank wa-l-funduq | between the bank and the hotel
+t: بِجَانِبِ الْمَقْهَى | bi-jānibi l-maqhā | next to the café
+- There is | "There is" is the word that you know as "there": *هُنَاكَ* (hunāka). *هُنَاكَ مَطْعَم فِي هٰذَا الشَّارِع* (There is a restaurant in this street). Or you simply begin with the place: *عَلَى الطَّاوِلَة كِتَاب* (On the table there is a book). Compare *الْكِتَاب عَلَى الطَّاوِلَة*, "The book is on the table". What is known comes first, what is new comes last.
+- I have: with me is ... | Arabic has no verb for "to have". It says that something is "at" you: *عِنْدِي سَيَّارَة* (ʿindī sayyāra; I have a car), word by word "at me a car". So the car is not an object but the thing that is there. With a name: *عِنْدَ كَرِيم كَلْب* (Karim has a dog). In writing you also find *لَدَى* (ladā): *لَدَيَّ* (ladayya; I have), *لَدَيْهِ* (ladayhi; he has).
+t: Arabic | sound | meaning
+t: عِنْدِي | ʿindī | I have
+t: عِنْدَكَ | ʿindaka | you have (to a man)
+t: عِنْدَكِ | ʿindaki | you have (to a woman)
+t: عِنْدَهُ | ʿindahu | he has
+t: عِنْدَهَا | ʿindahā | she has
+t: عِنْدَنَا | ʿindanā | we have
+t: عِنْدَهُمْ | ʿindahum | they have
+- For me, for you | *لِـ* (li; for, to) says what belongs to someone and is the best choice for family: *لِي أَخ* (lī akh; I have a brother), *هٰذِهِ الْهَدِيَّة لَكَ* (hādhihi l-hadiyya laka; This present is for you). Before all endings except "my" it is *لَـ*: *لَكَ*, *لَكِ*, *لَهُ*, *لَهَا*, *لَنَا*. *مَعَ* is what you have on you right now: *مَعِي قَلَم* (maʿī qalam; I have a pen with me).
+- The other small words with endings | The same endings fit all prepositions. After ī and ay, *-hu* turns into *-hi*. With *عَلَى* and *إِلَى* a y appears.
+t: | me | you (to a man) | him | her
+t: with | مَعِي (maʿī) | مَعَكَ (maʿaka) | مَعَهُ (maʿahu) | مَعَهَا (maʿahā)
+t: from | مِنِّي (minnī) | مِنْكَ (minka) | مِنْهُ (minhu) | مِنْهَا (minhā)
+t: in | فِيَّ (fiyya) | فِيكَ (fīka) | فِيهِ (fīhi) | فِيهَا (fīhā)
+t: on | عَلَيَّ (ʿalayya) | عَلَيْكَ (ʿalayka) | عَلَيْهِ (ʿalayhi) | عَلَيْهَا (ʿalayhā)
+t: to | إِلَيَّ (ilayya) | إِلَيْكَ (ilayka) | إِلَيْهِ (ilayhi) | إِلَيْهَا (ilayhā)
+- In Cairo: is there coffee? | "There is" is *فِيه* (fīh), and "there isn't" is *مَا فِيش*, two of the most useful words in the city. "Where" is *فِين*, and it can also stand at the end. "I have" is almost the same as in the standard.
+t: Egyptian | sound | meaning
+t: فِين الْحَمَّام؟ | fēn il-ḥammām | Where is the bathroom?
+t: فِيه قَهْوَة؟ | fīh ʾahwa | Is there coffee?
+t: مَا فِيش. | ma fīsh | There isn't any.
+t: عَنْدِي أُخْت. | ʿandi ukht | I have a sister.
+t: قُدَّام الْبِيت | ʾuddām il-bēt | in front of the house
+d: الْقِطَّة ___ السَّرِير. (under) | تَحْتَ | -
+d: السَّيَّارَة ___ الْبَيْت. (in front of) | أَمَامَ / قُدَّامَ | -
+d: الْبَنْك ___ الْمَطْعَم وَالْفُنْدُق. (between) | بَيْنَ | -
+d: الْفُنْدُق قَرِيب ___ الْبَحْر. (near the sea) | مِنَ | min before al-: mina
+d: ___ مَطْعَم جَيِّد فِي هٰذَا الشَّارِع. (there is) | هُنَاكَ / يُوجَدُ | -
+d: ___ سَيَّارَة جَدِيدَة. (I have) | عِنْدِي / لَدَيَّ / لِي / مَعِي | -
+d: ___ أُخْت. (she has) | لَهَا / عِنْدَهَا / لَدَيْهَا | -
+d: يَا لَيْلَى، هٰذِهِ الْهَدِيَّة ___. (for you) | لَكِ | to a woman
+d: هُوَ فِي الْمَطْبَخ، وَالْقِطَّة ___. (with him) | مَعَهُ | -
+d: أَيْنَ الْحَقِيبَة؟ الْهَاتِف ___. (in it) | فِيهَا / بِدَاخِلِهَا / دَاخِلَهَا | the bag is a "she"
+d: The key is under the chair. | الْمِفْتَاح تَحْتَ الْكُرْسِيّ | -
+d: The garden is behind the house. | الْحَدِيقَة وَرَاءَ الْبَيْت / الْحَدِيقَة خَلْفَ الْبَيْت | -
+d: On the table there is a book. (begin with "on") | عَلَى الطَّاوِلَة كِتَاب / عَلَى الطَّاوِلَة هُنَاكَ كِتَاب / عَلَى الطَّاوِلَة يُوجَدُ كِتَاب | -
+d: We have a garden. | عِنْدَنَا حَدِيقَة / لَدَيْنَا حَدِيقَة / لَنَا حَدِيقَة | "at us a garden"
+d: I have a brother in Cairo. | لِي أَخ فِي الْقَاهِرَة / عِنْدِي أَخ فِي الْقَاهِرَة / لَدَيَّ أَخ فِي الْقَاهِرَة | -
+d: My phone is in the bag. | هَاتِفِي فِي الْحَقِيبَة | -
+d: The museum is far from here. | الْمَتْحَف بَعِيد عَنْ هُنَا / الْمَتْحَف بَعِيد مِنْ هُنَا | far: usually with ʿan
+ok: لَيْلَى, سَلْمَى, عُمَر
+read: أَيْنَ هَاتِفِي؟
+> سَلْمَى: عُمَر، عِنْدِي مُشْكِلَة. أَيْنَ هَاتِفِي الْجَدِيد؟ || Salma: Omar, I have a problem. Where is my new phone?
+> عُمَر: عَلَى الطَّاوِلَة؟ || Omar: On the table?
+> سَلْمَى: لَا. عَلَى الطَّاوِلَة صَحْن وَكُوب. || Salma: No. On the table there are a plate and a cup.
+> عُمَر: تَحْتَ السَّرِير؟ || Omar: Under the bed?
+> سَلْمَى: تَحْتَ السَّرِير قِطَّة. || Salma: Under the bed there is a cat.
+> عُمَر: عِنْدَكِ قِطَّة؟! || Omar: You have a cat?!
+> سَلْمَى: لَا، هِيَ قِطَّة جَارَتِي. || Salma: No, she's my neighbor's cat.
+> عُمَر: وَمَاذَا فِي الْحَقِيبَة؟ || Omar: And what is in the bag?
+> سَلْمَى: فِيهَا كِتَاب وَمِفْتَاح، وَبَيْنَ الْكِتَاب وَالْمِفْتَاح خُبْز. || Salma: There are a book and a key in it, and between the book and the key, bread.
+> عُمَر: سَلْمَى، مَاذَا فِي يَدِكِ الْآنَ؟ || Omar: Salma, what is in your hand now?
+> سَلْمَى: فِي يَدِي؟ هَاتِفِي... آه! شُكْرًا، يَا أَخِي! || Salma: In my hand? My phone... Oh! Thank you, brother!
+> سَلْمَى: وَلٰكِنْ أَيْنَ نَظَّارَتِي؟ || Salma: But where are my glasses?
+q: What is on the table? | A plate and a cup | A phone / A book and a key / A cat
+q: Whose cat is it? | The neighbor's | Salma's / Omar's / Nobody's
+q: Where is the bread? | In the bag | On the table / Under the bed / In the kitchen
+q: Why is Omar able to help so easily? | They are talking on that phone | He has the phone / He is in the same room / He knows the cat
+talk: Your friend is staying in your apartment while you are away and can't find anything. Tell them where the key, the coffee, the lamp and the cups are, what there is near the house, and what you have in the refrigerator.

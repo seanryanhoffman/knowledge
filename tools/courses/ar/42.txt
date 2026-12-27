@@ -1,0 +1,80 @@
+name: Letters and speeches
+goal: Write a formal letter or email, ask and refuse politely, and open and close a speech
+words: قَبُول, جَزِيل, نَوَّهَ, مُرْفَق, بِصَدَدِ, مَذْكُور, صِيغَة, مُخْتَصّ, لَائِحَة, اِسْتِفْسَار, خِطَاب, أَرْشِيف, مُسَوَّدَة, خَتْم, خَتَمَ, تَوْصِيَة, خَاتِمَة, إِجْرَاء, شَأْن, مَقَرّ, تَنْفِيذ, وَثِيقَة, أَدْرَجَ, شَرَف, جُمْهُور, أَحَاطَ, وَفَاة, اِطَّلَعَ, تَكْرِيم, عَرِيضَة, وَكِيل
+- The frame of a letter | Formal letters in Arabic are built from fixed parts, and nobody expects you to invent new ones. Copy the frame and spend your effort on the middle. *تَحِيَّةً طَيِّبَةً وَبَعْدُ* is literally "a good greeting, and after that": the *وَبَعْدُ* announces that you are coming to the point.
+t: part | Arabic | meaning
+t: to | السَّيِّدُ مُدِيرُ الشَّرِكَةِ الْمُحْتَرَم | To the respected company director
+t: greeting | تَحِيَّةً طَيِّبَةً وَبَعْدُ | Dear Sir, dear Madam
+t: subject | الْمَوْضُوع: طَلَبُ وَظِيفَة | Subject: job application
+t: thanks | مَعَ جَزِيلِ الشُّكْر | With many thanks
+t: closing | وَتَفَضَّلُوا بِقَبُولِ فَائِقِ الِاحْتِرَام | Yours faithfully (please accept the highest respect)
+- "You" is plural | On paper one person of rank is *أَنْتُمْ*: *رِسَالَتُكُمْ* (your letter), *أَشْكُرُكُمْ* (I thank you). Even politer is a title with that ending: *حَضْرَتُكُمْ*, *سِيَادَتُكُمْ*. High office has its own words of honor, which stand in front as the first half of an iḍāfa: *سَعَادَةُ السَّفِير* (His Excellency the ambassador), *مَعَالِي الْوَزِير* (the minister), *فَخَامَةُ الرَّئِيس* (the president).
+- Coming to the point | The first sentence says why you write or what you are answering: *أَكْتُبُ إِلَيْكُمْ بِخُصُوصِ الْوَظِيفَة* (I am writing to you about the job), *بِالْإِشَارَةِ إِلَى رِسَالَتِكُمْ* (with reference to your letter). Good news starts with *يُسْعِدُنَا أَنْ* (it pleases us to), bad news with *يُؤْسِفُنَا أَنْ* (it saddens us to). The verb after *أَنْ* takes *-a*: *يُسْعِدُنَا أَنْ نُعْلِمَكُمْ*.
+- Asking without pushing | *أَرْجُو* (I hope, I request) with a verbal noun is the normal formal request: *أَرْجُو إِرْسَالَ الْعُنْوَان* (Please send the address). *أَرْجُو التَّكَرُّمَ بِـ* (I request the kindness of) adds a bow: *أَرْجُو التَّكَرُّمَ بِالْإِجَابَة*. A plain command such as *أَرْسِلُوا* sounds like an order, and this is the mistake that makes foreigners' letters rude.
+- The office has no face | Offices avoid "I" and "you". They use the passive with a verbal noun: *يُرْجَى إِرْفَاقُ صُورَة* (Please attach a photo), *يُمْنَعُ التَّدْخِين* (Smoking is forbidden), *تَمَّ رَفْضُ الطَّلَب* (The application has been turned down), *تَقَرَّرَ تَأْجِيلُ الِاجْتِمَاع* (It has been decided to postpone the meeting). The verbal noun is the subject here, so it has *-u*.
+- Emails | They are shorter, but the greeting stays: *الْأُسْتَاذَةُ هُدَى، تَحِيَّةً طَيِّبَة*. Then the matter in two or three sentences. *تَجِدُونَ فِي الْمُرْفَق* is "you will find attached", *أَتَطَلَّعُ إِلَى رَدِّكُمْ* "I look forward to your reply". To close: *مَعَ خَالِصِ التَّحِيَّة* (with sincere greetings) or simply *مَعَ التَّحِيَّة*.
+- Speeches | They too open and close by formula, and the case endings you know from reading come back in full. Speak slowly, and let the endings carry you from word to word.
+t: moment | Arabic | meaning
+t: opening | السَّيِّدَاتُ وَالسَّادَة | Ladies and gentlemen
+t: opening | يُشَرِّفُنِي أَنْ أَكُونَ بَيْنَكُمُ الْيَوْمَ | It is an honor to be among you today
+t: permission | اِسْمَحُوا لِي أَنْ أَبْدَأَ بِقِصَّة | Allow me to begin with a story
+t: turning | أَنْتَقِلُ الْآنَ إِلَى | I now move on to
+t: ending | وَفِي الْخِتَامِ أَوَدُّ أَنْ أَشْكُرَكُمْ | In closing I would like to thank you
+t: ending | شُكْرًا لِحُسْنِ اسْتِمَاعِكُمْ | Thank you for listening so kindly
+- In Cairo: at the counter | Officials are polite too, in their own way. The last line is a standing joke, and every Egyptian knows what it means.
+t: Cairo | sound | meaning
+t: أُؤْمُر يَا فَنْدِم | uʾmur ya fandim | How can I help you, sir?
+t: لَوْ سَمَحْت، عَايِز أَقَدِّم طَلَب | law samaḥt, ʿāyiz aʾaddim ṭalab | Excuse me, I'd like to hand in an application (a man)
+t: فُوت عَلَيْنَا بُكْرَة | fūt ʿalēna bukra | Come back tomorrow
+d: السَّيِّدُ مُدِيرُ الْجَامِعَةِ ___، تَحِيَّةً طَيِّبَةً وَبَعْدُ. (respected) | الْمُحْتَرَم | always in the address
+d: وَتَفَضَّلُوا ___ فَائِقِ الِاحْتِرَام. (قَبُول, with its preposition) | بِقَبُولِ | -
+d: بِالْإِشَارَةِ ___ رِسَالَتِكُمْ، يُسْعِدُنَا أَنْ نَدْعُوَكُمْ إِلَى مَقَرِّنَا. (preposition) | إِلَى | -
+d: يُؤْسِفُنَا أَنْ ___ بِرَفْضِ طَلَبِكُمْ. (أَعْلَمَ: we inform you, plural) | نُعْلِمَكُمْ | -a after أَنْ
+d: ___ إِرْفَاقُ صُورَةٍ مِنْ جَوَازِ السَّفَر. (رَجَا: "it is requested") | يُرْجَى | passive
+d: ___ التَّدْخِينُ فِي هٰذَا الْمَبْنَى. (مَنَعَ: "is forbidden") | يُمْنَعُ | passive
+d: تَمَّ ___ الِاجْتِمَاعِ إِلَى الْأُسْبُوعِ الْقَادِم. (أَجَّلَ: the postponing) | تَأْجِيلُ | the subject of تَمَّ: -u
+d: اِسْمَحُوا ___ أَنْ أَبْدَأَ بِسُؤَال. (me, with its preposition) | لِي | سَمَحَ لِـ
+d: I am writing to you about the job. ("you" formal; بِخُصُوص) | أَكْتُبُ إِلَيْكُمْ بِخُصُوصِ الْوَظِيفَة | -
+d: We thank you for your letter. ("you" formal; شَكَرَ عَلَى) | نَشْكُرُكُمْ عَلَى رِسَالَتِكُمْ | -
+d: I look forward to your reply. ("you" formal; تَطَلَّعَ, رَدّ) | أَتَطَلَّعُ إِلَى رَدِّكُمْ | -
+d: You will find the document in the attachment. ("you" formal, present tense; وَثِيقَة) | تَجِدُونَ الْوَثِيقَةَ فِي الْمُرْفَق / تَجِدُونَ فِي الْمُرْفَقِ الْوَثِيقَة | -
+d: Ladies and gentlemen (opening a speech) | السَّيِّدَاتُ وَالسَّادَة / أَيُّهَا السَّيِّدَاتُ وَالسَّادَة / سَيِّدَاتِي وَسَادَتِي / سَيِّدَاتِي سَادَتِي | -
+d: It honors me to be with you today. (شَرَّفَ; "you" plural) | يُشَرِّفُنِي أَنْ أَكُونَ مَعَكُمُ الْيَوْمَ / يُشَرِّفُنِي أَنْ أَكُونَ الْيَوْمَ مَعَكُمْ | -
+d: We apologize for the delay. (اِعْتَذَرَ, تَأْخِير) | نَعْتَذِرُ عَنِ التَّأْخِير | اِعْتَذَرَ عَنْ
+d: Please send the documents within a week. (يُرْجَى + verbal noun; وَثِيقَة, فِي غُضُونِ) | يُرْجَى إِرْسَالُ الْوَثَائِقِ فِي غُضُونِ أُسْبُوع | -
+f: subjunctive : أَعْلَمَ, أَرْفَقَ, دَعَا
+f: passive present : رَجَا, مَنَعَ, أَدْرَجَ
+f: plural : وَثِيقَة, سِجِلّ, تَوْصِيَة, وَكِيل
+read: الْمَوْضُوع: شَجَرَة
+> السَّيِّدُ رَئِيسُ الْبَلَدِيَّةِ الْمُحْتَرَم، تَحِيَّةً طَيِّبَةً وَبَعْدُ، || Dear Mr. Mayor,
+> أَكْتُبُ إِلَيْكُمْ بِخُصُوصِ شَجَرَةِ التُّوتِ الَّتِي تَقِفُ أَمَامَ بَيْتِي فِي شَارِعِ النَّهْر. لَقَدْ مَالَ أَحَدُ أَغْصَانِهَا، وَأَخْشَى أَنْ يَسْقُطَ عَلَى أَحَدِ الْمَارَّة. || I am writing to you about the mulberry tree that stands in front of my house in River Street. One of its branches has started to lean, and I am afraid that it will fall on someone passing by.
+> وَقَدِ اتَّصَلْتُ بِكُمْ هَاتِفِيًّا ثَلَاثَ مَرَّات، فَطُلِبَ مِنِّي أَنْ أَكْتُبَ رِسَالَةً رَسْمِيَّة، وَهَا أَنَا أَكْتُبُهَا. || I have called you on the phone three times, and I was asked to write a formal letter, so here I am writing it.
+> أَرْجُو التَّكَرُّمَ بِإِرْسَالِ مَنْ يَقْطَعُ هٰذَا الْغُصْن. وَتَفَضَّلُوا بِقَبُولِ فَائِقِ الِاحْتِرَام. سَلْمَى الْحَدَّاد. || I kindly request that you send someone to cut this branch. Yours faithfully, Salma al-Haddad.
+> السَّيِّدَةُ الْمُحْتَرَمَةُ سَلْمَى الْحَدَّاد، || Dear Ms. al-Haddad,
+> بِالْإِشَارَةِ إِلَى رِسَالَتِكُمْ، يُؤْسِفُنَا أَنْ نُعْلِمَكُمْ بِأَنَّهُ لَا تُوجَدُ شَجَرَةٌ فِي شَارِعِ النَّهْر، وَذٰلِكَ وَفْقًا لِسِجِلَّاتِنَا. || With reference to your letter, we regret to inform you that there is no tree in River Street, according to our records.
+> وَلَا يُمْكِنُ لِلْبَلَدِيَّةِ أَنْ تَقْطَعَ غُصْنًا مِنْ شَجَرَةٍ غَيْرِ مَوْجُودَة. مَعَ التَّحِيَّة، قِسْمُ الْحَدَائِق. || And the city cannot cut a branch off a tree that does not exist. Kind regards, Parks Department.
+> إِلَى قِسْمِ الْحَدَائِق، أَشْكُرُكُمْ عَلَى رَدِّكُمُ السَّرِيع. || To the Parks Department: Thank you for your quick reply.
+> تَجِدُونَ فِي الْمُرْفَقِ صُورَةً لِلشَّجَرَة، وَخَمْسَ حَبَّاتٍ مِنَ التُّوت. وَأَوَدُّ أَنْ أُشِيرَ إِلَى أَنَّ جَدِّي زَرَعَهَا قَبْلَ سَبْعِينَ عَامًا. || You will find attached a picture of the tree and five mulberries. I would like to point out that my grandfather planted it seventy years ago.
+> السَّيِّدَةُ الْمُحْتَرَمَة، وَصَلَتْنَا الصُّورَة، أَمَّا التُّوتُ فَلَمْ يَبْقَ مِنْهُ إِلَّا ظَرْفٌ أَحْمَر. || Dear Madam, we have received the picture. As for the mulberries, nothing is left of them but a red envelope.
+> يُرْجَى مَلْءُ الِاسْتِمَارَةِ الْمُرْفَقَة، «طَلَبُ اعْتِرَافٍ بِشَجَرَة»، وَإِحْضَارُ شَهَادَةِ مِيلَادِهَا إِلَى مَقَرِّنَا. || Please fill in the attached form, "Application for Recognition of a Tree", and bring its birth certificate to our office.
+> وَإِذَا كَانَتِ الشَّجَرَةُ لَا تَسْتَطِيعُ الْحُضُور، فَيُمْكِنُهَا أَنْ تُرْسِلَ وَكِيلًا عَنْهَا. || If the tree is unable to appear in person, it may send a representative.
+> إِلَى قِسْمِ الْحَدَائِق، لَيْسَ لِلشَّجَرَةِ شَهَادَةُ مِيلَاد، لٰكِنْ حُفِرَ عَلَى جِذْعِهَا قَلْبٌ فِيهِ اسْمَانِ وَتَارِيخٌ قَدِيم. || To the Parks Department: The tree has no birth certificate, but a heart is carved into its trunk with two names in it and an old date.
+> وَقَدْ يُفِيدُكُمْ أَنْ تَعْرِفُوا أَنَّ أَحَدَ الِاسْمَيْنِ هُوَ اسْمُ السَّيِّدِ رَئِيسِ الْبَلَدِيَّة. || And it may be useful for you to know that one of the two names is that of the mayor.
+> أَمَّا الِاسْتِمَارَة، فَقَدْ وَقَّعَتْهَا الشَّجَرَةُ بِوَرَقَةٍ خَضْرَاءَ تَجِدُونَهَا فِي الظَّرْف. وَهِيَ تَعْتَذِرُ عَنْ عَدَمِ الْحُضُور، فَهِيَ لَمْ تُغَادِرْ مَكَانَهَا مُنْذُ سَبْعِينَ عَامًا. || As for the form, the tree has signed it with a green leaf, which you will find in the envelope. It apologizes for not appearing in person, since it has not left its place in seventy years.
+> مَرَّ أُسْبُوعَانِ بِلَا رَدّ. قَالَ الْجِيرَانُ إِنَّ الْمِلَفَّ انْتَقَلَ مِنْ قِسْمِ الْحَدَائِقِ إِلَى قِسْمِ الشَّوَارِع، ثُمَّ إِلَى الْأَرْشِيف، ثُمَّ ظَهَرَ فَجْأَةً عَلَى مَكْتَبِ الرَّئِيسِ نَفْسِهِ. || Two weeks went by without a reply. The neighbors said that the file had moved from the Parks Department to the Streets Department, then to the archive, and then had suddenly turned up on the desk of the mayor himself.
+> وَفِي الْأُسْبُوعِ الثَّالِثِ جَاءَ إِلَى شَارِعِ النَّهْرِ رَجُلٌ أَنِيق، بِلَا مَوْعِد. || In the third week an elegant man came to River Street, without an appointment.
+> وَقَفَ تَحْتَ الشَّجَرَةِ طَوِيلًا، وَوَضَعَ يَدَهُ عَلَى جِذْعِهَا، ثُمَّ أَكَلَ التُّوتَ حَتَّى صَارَتْ أَصَابِعُهُ حَمْرَاء. || He stood under the tree for a long time and laid his hand on its trunk. Then he ate mulberries until his fingers were red.
+> السَّيِّدَةُ الْمُحْتَرَمَةُ سَلْمَى الْحَدَّاد، يُسْعِدُنِي أَنْ أُعْلِمَكُمْ بِأَنَّ الشَّجَرَةَ قَدْ أُدْرِجَتْ فِي سِجِلَّاتِ الْمَدِينَةِ تَحْتَ الرَّقْمِ وَاحِد. || Dear Ms. al-Haddad, I am pleased to inform you that the tree has been entered in the records of the city under number one.
+> وَقَدْ تَقَرَّرَ قَطْعُ الْغُصْنِ الْمَذْكُورِ يَوْمَ الْأَحَد، وَوَضْعُ مَقْعَدٍ فِي ظِلِّ الشَّجَرَة. || It has been decided to cut the branch in question on Sunday, and to put a bench in the shade of the tree.
+> وَالتُّوتُ لِلْجَمِيع، وَلٰكِنْ يُرْجَى مِنَ الْأَطْفَالِ أَلَّا يَتَسَلَّقُوا الشَّجَرَةَ خَارِجَ أَوْقَاتِ الْعَمَلِ الرَّسْمِيَّة. || The mulberries are for everyone, but children are requested not to climb the tree outside official office hours.
+> وَأَرْجُو أَلَّا يُذْكَرَ مَوْضُوعُ الْقَلْبِ فِي أَيَّةِ رِسَالَةٍ رَسْمِيَّةٍ أُخْرَى. || I request that the matter of the heart not be mentioned in any further official letter.
+> وَتَفَضَّلُوا بِقَبُولِ فَائِقِ الِاحْتِرَامِ وَالتَّقْدِير، رَئِيسُ الْبَلَدِيَّة. || Yours faithfully, the Mayor.
+> وَتَحْتَ التَّوْقِيعِ وَالْخَتْمِ كُتِبَ بِخَطِّ الْيَدِ سَطْرٌ صَغِير: «كَيْفَ حَالُ خَالَتِكِ؟» || And under the signature and the stamp a small line was written by hand: "How is your aunt?"
+> أَجَابَتْ سَلْمَى عَلَى بِطَاقَةٍ صَغِيرَة، بِلَا تَحِيَّةٍ وَلَا مَوْضُوع: «هِيَ بِخَيْر، وَتُحِبُّ الْجُلُوسَ عَلَى الْمَقَاعِدِ الْجَدِيدَة.» || Salma answered on a small card, without a greeting or a subject: "She is well, and she likes sitting on new benches."
+q: مَاذَا طَلَبَتْ سَلْمَى فِي رِسَالَتِهَا الْأُولَى؟ | قَطْعَ غُصْن | زَرْعَ شَجَرَة / وَضْعَ مَقْعَد / صُورَةً لِلشَّارِع
+q: لِمَاذَا رَفَضَ قِسْمُ الْحَدَائِقِ الطَّلَب؟ | لِأَنَّ الشَّجَرَةَ لَيْسَتْ فِي السِّجِلَّات | لِأَنَّ الْغُصْنَ صَغِير / لِأَنَّ سَلْمَى نَسِيَتِ التَّوْقِيع / لِأَنَّ الشَّارِعَ بَعِيد
+q: مَاذَا كَانَ عَلَى جِذْعِ الشَّجَرَة؟ | قَلْبٌ فِيهِ اسْمَان | رَقْمٌ رَسْمِيّ / خَتْمُ الْبَلَدِيَّة / اِسْمُ الْجَدّ
+q: مَنْ هُوَ الرَّجُلُ الْأَنِيق؟ | رَئِيسُ الْبَلَدِيَّة | مُدِيرُ قِسْمِ الْحَدَائِق / جَدُّ سَلْمَى / بَائِعُ التُّوت
+q: مَنْ صَاحِبَةُ الِاسْمِ الثَّانِي عَلَى الشَّجَرَة؟ | خَالَةُ سَلْمَى | سَلْمَى نَفْسُهَا / أُمُّ الرَّئِيس / بِنْتُ الْجِيرَان
+talk: You are the head of a small company and call an official in a ministry to follow up on a letter that nobody answered. Greet formally, refer to your letter and its date, repeat your request politely and ask for a written reply. Afterwards give the first four sentences of a speech at your company's anniversary.
+ok: مَعَالِي, التَّكَرُّمَ, رَدِّكُمُ, الْمُرْفَقَة, سَلْمَى, الْحَدَّاد

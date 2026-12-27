@@ -1,0 +1,67 @@
+name: Reading, writing, traveling: verbs as nouns
+goal: Turn verbs into nouns and say things more simply and more elegantly
+words: كِتَابَة, دِرَاسَة, تَعْلِيم, بِنَاء, بَيْع, شِرَاء, تَدْخِين, اِنْتِظَار, مَعْرِفَة, جَرْي, رَقْص, رَسْم, تَصْوِير, نَوْم, تَدْرِيب, تَنْظِيف, اِسْتِعْمَال, تَفْكِير, مُشَارَكَة, غِنَاء, تَغْيِير, اِنْقِطَاع, زِرَاعَة, اِخْتِيَار, إِقَامَة, صَلَاة, مُتَرْجِم, تَرْجَمَ, هِوَايَة, بِدَايَة, عِلْم, عَدَم
+- One noun for every verb | English makes "reading" from "read". Arabic has such a noun for every verb: *قَرَأَ* (to read), *قِرَاءَة* (reading). It is a real noun with gender, *الـ* and case: *الْقِرَاءَةُ مُفِيدَة* (Reading is useful). When you speak of an activity in general, it takes *الـ*, where English has no "the": *أُحِبُّ السِّبَاحَة* (I love swimming).
+- Form I: learn it with the verb | The plain verb has no fixed pattern for its noun, so learn the two together. Four shapes cover a large part of them.
+t: shape | verb | noun | meaning
+t: كِتَابَة | كَتَبَ، قَرَأَ، زَارَ | كِتَابَة، قِرَاءَة، زِيَارَة | writing, reading, visit
+t: دُخُول | دَخَلَ، خَرَجَ، وَصَلَ | دُخُول، خُرُوج، وُصُول | entering, going out, arrival
+t: فَهْم | فَهِمَ، أَكَلَ، نَامَ | فَهْم، أَكْل، نَوْم | understanding, eating, sleep
+t: عَمَل | عَمِلَ، سَافَرَ، طَلَبَ | عَمَل، سَفَر، طَلَب | work, travel, request
+- The other forms are regular | From Form II on, the pattern tells you the noun. Many of these words are already old friends, and you can now see the verb in them.
+t: form | verb | noun | meaning
+t: II | عَلَّمَ | تَعْلِيم | teaching
+t: III | سَاعَدَ | مُسَاعَدَة | help
+t: IV | أَرْسَلَ | إِرْسَال | sending
+t: V | تَعَلَّمَ | تَعَلُّم | learning
+t: VI | تَعَاوَنَ | تَعَاوُن | cooperation
+t: VII | اِنْقَطَعَ | اِنْقِطَاع | interruption
+t: VIII | اِجْتَمَعَ | اِجْتِمَاع | meeting
+t: X | اِسْتَعْمَلَ | اِسْتِعْمَال | use
+- In place of أَنْ | After "want", "like", "try", "begin" you can say it both ways: *أُرِيدُ أَنْ أُسَافِرَ* and *أُرِيدُ السَّفَر* (I want to travel). The noun is shorter and common in writing. It works only when both verbs have the same subject. "I want you to travel" needs *أَنْ*: *أُرِيدُ أَنْ تُسَافِرَ*.
+- What it acts on becomes the owner | "Reading the book" is a pair, like *بَابُ الْبَيْتِ*: *قِرَاءَةُ الْكِتَاب*. So the first word has no *الـ*, and the second has *-i*: *تَعَلُّمُ الْعَرَبِيَّةِ لَيْسَ صَعْبًا* (Learning Arabic is not difficult). The one who acts can be the owner too: *وُصُولُ الْقِطَار* (the arrival of the train), *وُصُولِي* (my arrival).
+- Before, after, for, without | A preposition cannot stand before a verb, but it can stand before a noun: *قَبْلَ النَّوْم* (before going to sleep), *بَعْدَ وُصُولِنَا* (after we arrived), *بِدُونِ تَفْكِير* (without thinking), *ذَهَبْتُ لِشِرَاءِ الْخُبْز* (I went to buy bread). *عَدَم* makes the opposite: *عَدَمُ التَّدْخِين* (not smoking).
+- A light verb and a noun | News and official Arabic like to say "he carried out a visit" for "he visited": *قَامَ بِزِيَارَةِ الْمَدِينَة*. Understand it, but say *زَارَ الْمَدِينَة*. On signs the noun stands almost alone: *مَمْنُوعٌ الدُّخُول* (No entry), *الرَّجَاءُ عَدَمُ التَّصْوِير* (Please do not take pictures).
+- In Cairo | People prefer two verbs side by side, as you saw in unit 17, and *بَعْد مَا* or *قَبْل مَا* with a verb. But a few of these nouns are heard all day long.
+t: Cairo | sound | meaning
+t: مَمْنُوع التَّدْخِين هِنَا | mamnūʿ it-tadkhīn hina | No smoking here
+t: عَنْدِي شُغْل كِتِير | ʿandi shughl kitīr | I have a lot of work
+t: قَبْل مَا أَنَام | ʾabl ma anām | before I go to sleep
+d: ___ مُفِيدَةٌ لِلصِّحَّة. (سَبَحَ, with الـ) | السِّبَاحَةُ | Form I: learn it with the verb
+d: ___ مَمْنُوعٌ فِي الْمُسْتَشْفَى. (دَخَّنَ, with الـ) | التَّدْخِينُ | Form II
+d: أُرِيدُ ___ الْعَرَبِيَّة. (تَعَلَّمَ) | تَعَلُّمَ | Form V: u before the last consonant
+d: شُكْرًا عَلَى ___. (سَاعَدَ, with الـ) | الْمُسَاعَدَة | Form III
+d: سَنَأْكُلُ بَعْدَ ___ أَبِي. (وَصَلَ) | وُصُولِ | -
+d: أَغْسِلُ يَدَيَّ قَبْلَ ___. (أَكَلَ, with الـ) | الْأَكْل | -
+d: ذَهَبَتْ إِلَى السُّوقِ مِنْ أَجْلِ ___ الْخُبْز. (اِشْتَرَى) | شِرَاءِ | the noun used for "buying"
+d: نَجَحَ الْمَشْرُوعُ بِسَبَبِ ___ الْجَمِيع. (تَعَاوَنَ) | تَعَاوُنِ | Form VI
+d: ___ الْكَهْرَبَاءِ مُشْكِلَةٌ كَبِيرَة. (اِنْقَطَعَ) | اِنْقِطَاعُ | Form VII
+d: هَلْ يُمْكِنُكَ ___ هٰذِهِ الرِّسَالَةِ الْيَوْمَ؟ (أَرْسَلَ) | إِرْسَالُ | Form IV: i- at the start
+d: قَامَ الْمُدِيرُ ___زِيَارَةِ الْمَدْرَسَة. (the small word after قَامَ) | بِ | -
+d: I love reading. | أُحِبُّ الْقِرَاءَة / أَنَا أُحِبُّ الْقِرَاءَة | with الـ
+d: Learning Arabic is not difficult. (تَعَلُّم, لَيْسَ) | تَعَلُّمُ الْعَرَبِيَّةِ لَيْسَ صَعْبًا / لَيْسَ تَعَلُّمُ الْعَرَبِيَّةِ صَعْبًا / تَعَلُّمُ اللُّغَةِ الْعَرَبِيَّةِ لَيْسَ صَعْبًا / لَيْسَ تَعَلُّمُ اللُّغَةِ الْعَرَبِيَّةِ صَعْبًا | -
+d: No smoking! (مَمْنُوع first) | مَمْنُوعٌ التَّدْخِين / مَمْنُوعٌ التَّدْخِينُ هُنَا | -
+d: We ate before leaving. (خُرُوج) | أَكَلْنَا قَبْلَ الْخُرُوج / نَحْنُ أَكَلْنَا قَبْلَ الْخُرُوج / أَكَلْنَا قَبْلَ خُرُوجِنَا | -
+d: Writing this letter is important. | كِتَابَةُ هٰذِهِ الرِّسَالَةِ مُهِمَّة | كِتَابَة is feminine
+d: He traveled to Egypt to study medicine. (لِـ + دِرَاسَة, الطِّبّ) | سَافَرَ إِلَى مِصْرَ لِدِرَاسَةِ الطِّبّ / هُوَ سَافَرَ إِلَى مِصْرَ لِدِرَاسَةِ الطِّبّ | -
+f: present : تَرْجَمَ, أَقَامَ, تَوَقَّفَ
+f: past : تَرْجَمَ, اِسْتَفَادَ
+ok: رِفَاعَةُ, رِفَاعَة, الطَّهْطَاوِيّ, مَرْسِيلْيَا, إِمَام, إِمَامٌ, بَارِيس, بَارِيسَ
+read: إِمَامٌ فِي بَارِيس
+> فِي سَنَةِ 1826 أَرْسَلَ مُحَمَّدُ عَلِيّ، حَاكِمُ مِصْر، أَرْبَعِينَ طَالِبًا إِلَى فَرَنْسَا لِدِرَاسَةِ الْعُلُومِ الْجَدِيدَة. || In 1826 Muhammad Ali, the ruler of Egypt, sent forty students to France to study the new sciences.
+> سَافَرَ مَعَهُمْ إِمَامٌ شَابٌّ اسْمُهُ رِفَاعَةُ الطَّهْطَاوِيّ. كَانَ عَمَلُهُ الصَّلَاةَ مَعَ الطُّلَّاب، وَلَيْسَ الدِّرَاسَة. || A young imam named Rifa'a al-Tahtawi traveled with them. His job was praying with the students, not studying.
+> وَصَلَتِ السَّفِينَةُ إِلَى مَرْسِيلْيَا بَعْدَ شَهْرٍ فِي الْبَحْر، وَبَدَأَ رِفَاعَةُ تَعَلُّمَ الْحُرُوفِ الْفَرَنْسِيَّة. || The ship reached Marseille after a month at sea, and Rifa'a began learning the French letters.
+> فِي أَوَّلِ مَقْهًى دَخَلَهُ رَأَى نَاسًا كَثِيرِينَ يَمْشُونَ وَيَجْلِسُونَ فِي كُلِّ مَكَان، فَظَنَّ أَنَّ الْمَقْهَى شَارِعٌ طَوِيل. || In the first café he entered he saw many people walking and sitting everywhere, so he thought that the café was a long street.
+> ثُمَّ رَأَى فِي هٰذَا الشَّارِعِ وَجْهَهُ وَوُجُوهَ أَصْدِقَائِهِ مَرَّاتٍ كَثِيرَة. كَانَتْ عَلَى الْجُدْرَانِ مَرَايَا كَبِيرَة! || Then in this street he saw his own face and his friends' faces many times over. There were big mirrors on the walls!
+> كَانَ فِنْجَانُ الْقَهْوَةِ هُنَاكَ كَبِيرًا مِثْلَ أَرْبَعَةِ فَنَاجِينَ فِي مِصْر، وَكَانَتْ فِي الْمَقْهَى جَرَائِدُ لِلْقِرَاءَة. وَكَتَبَ رِفَاعَةُ أَنَّ هٰذِهِ الْمَقَاهِيَ لِلْأَغْنِيَاءِ فَقَطْ، لِأَنَّ كُلَّ شَيْءٍ فِيهَا غَالٍ جِدًّا. || The coffee cup there was as big as four cups in Egypt, and in the café there were newspapers for reading. Rifa'a wrote that these cafés were only for the rich, because everything in them was very expensive.
+> قَرَّرَ الْإِمَامُ الدِّرَاسَةَ مَعَ الطُّلَّاب. أَقَامَ فِي بَارِيسَ خَمْسَ سَنَوَات، وَتَعَلَّمَ التَّرْجَمَة. كَانَ يَقْرَأُ كَثِيرًا فِي اللَّيْلِ حَتَّى تَعِبَتْ عَيْنُهُ الْيُسْرَى. || The imam decided to study with the students. He stayed in Paris for five years and learned translation. He read so much at night that his left eye grew weak.
+> قَالَ لَهُ الطَّبِيبُ إِنَّ الْقِرَاءَةَ فِي اللَّيْلِ مَمْنُوعَة، لٰكِنَّ رِفَاعَةَ لَمْ يَتَوَقَّفْ عَنْهَا. || The doctor told him that reading at night was forbidden, but Rifa'a did not stop.
+> بَعْدَ عَوْدَتِهِ إِلَى مِصْرَ كَتَبَ كِتَابًا مَشْهُورًا عَنْ إِقَامَتِهِ فِي فَرَنْسَا. || After his return to Egypt he wrote a famous book about his stay in France.
+> ثُمَّ أَصْبَحَ مُدِيرَ مَدْرَسَةٍ لِتَعْلِيمِ اللُّغَات، وَقَامَ هُوَ وَطُلَّابُهُ بِتَرْجَمَةِ كُتُبٍ كَثِيرَةٍ فِي الْعُلُومِ وَالتَّارِيخِ وَالْقَانُون. يَقُولُونَ إِنَّهَا أَكْثَرُ مِنْ أَلْفَيْ كِتَاب! || Then he became the director of a school for teaching languages, and he and his students translated many books on science, history and law. They say there were more than two thousand!
+> لَمْ يَكُنْ رِفَاعَةُ طَالِبًا فِي الْبِدَايَة، لٰكِنَّهُ هُوَ الَّذِي يَعْرِفُ الْجَمِيعُ اسْمَهُ الْيَوْمَ. || In the beginning Rifa'a was not a student, but he is the one whose name everybody knows today.
+q: مَاذَا كَانَ عَمَلُ رِفَاعَةَ فِي الْبِدَايَة؟ | الصَّلَاةُ مَعَ الطُّلَّاب | تَعْلِيمُ الْفَرَنْسِيَّة / بَيْعُ الْكُتُب / تَرْجَمَةُ الْجَرَائِد
+q: لِمَاذَا ظَنَّ أَنَّ الْمَقْهَى شَارِع؟ | بِسَبَبِ الْمَرَايَا عَلَى الْجُدْرَان | بِسَبَبِ الظَّلَام / لِأَنَّ السَّيَّارَاتِ كَانَتْ فِيهِ / لِأَنَّهُ لَمْ يَفْهَمِ اللُّغَة
+q: كَيْفَ كَانَ فِنْجَانُ الْقَهْوَة؟ | أَكْبَرَ مِنْ فِنْجَانِ مِصْر | أَصْغَرَ مِنْ فِنْجَانِ مِصْر / مَكْسُورًا / بَارِدًا
+q: مَاذَا قَالَ الطَّبِيب؟ | الْقِرَاءَةُ فِي اللَّيْلِ مَمْنُوعَة | شُرْبُ الْقَهْوَةِ مَمْنُوع / السَّفَرُ مُفِيد / الْعَوْدَةُ إِلَى مِصْرَ ضَرُورِيَّة
+q: مَاذَا فَعَلَ بَعْدَ عَوْدَتِهِ إِلَى مِصْر؟ | قَامَ هُوَ وَطُلَّابُهُ بِتَرْجَمَةِ الْكُتُب | فَتَحَ مَقْهًى كَبِيرًا / تَرَكَ الْقِرَاءَة / سَافَرَ إِلَى إِيطَالِيَا
+talk: Tell someone about your hobbies and habits: what you love doing, what you do before going to sleep and after getting up, what you have stopped doing, and what you find easy or hard about learning Arabic.

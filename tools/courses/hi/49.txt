@@ -1,0 +1,85 @@
+name: Reading literature 2: Kabir, Rahim, Bharatendu
+goal: Read seven couplets that every Hindi speaker has in the ear, and a scene from the first great comedy in modern Hindi
+words: दोहा, संत, निराकार, पंथ, चेला, कपास, अलंकार, रूपक, छंद, तुक, लोकगीत, नम्रता, विनम्र, रचयिता, फ़क़ीर, ईर्ष्या, पाखंड, अज्ञान, तिनका, कुम्हार, भिक्षा, मूर्खता, नाटककार, निंदा, धागा, तलवार, सुई, मोती, हलवाई, गद्य, भक्ति, गुरु, शिष्य, अहंकार, लालची, विनम्रता, पंडित, व्यंग्य
+- What a *दोहा* is | A *दोहा* is a poem of two lines that rhyme. Each line has a longer half and a shorter one, with a breath between them, and says something complete. That is why people quote them like proverbs. The poet often puts his own name inside, as a signature: *रहिमन* is Rahim talking to himself.
+- Kabir | A weaver in Banaras in the fifteenth century, born or raised among Muslim weavers and claimed by Hindus and Muslims alike. He laughed at priests, mullahs and scholars, and looked for a God without shape inside the human heart. He is said never to have touched pen and ink. His verses were sung and written down by others, so each exists in several versions, and many that everyone "knows" are not in the old manuscripts. You will hear *ढाई आखर* (two and a half letters) instead of *एकै आखर* below: that is how many the word *प्रेम* has.
+- Rahim | Abdur Rahim Khan-e-Khanan (1556-1627) was a general and minister at the court of the emperor Akbar, knew Persian, Arabic, Turkish and Sanskrit, and wrote couplets in the plain language of the people. Kabir preaches, Rahim advises, like an uncle who has seen a lot of the world.
+- The old language | Kabir and Rahim wrote before standard Hindi existed, in the speech of the east and of the region around Mathura. The words are nearly all known to you. Their endings are not. Vowels at the end say what *है* and *-कर* say today.
+t: old | today | English
+t: कोइ, होइ | कोई, हो (जाता है) | anyone, becomes
+t: करैं, आवै | करते हैं, आए | they do, may come
+t: खोइ, डारि | खोकर, फेंक (देना) | having lost, throw away
+t: मति तोरो | मत तोड़ो | don't break
+t: प्रेम को धागा | प्रेम का धागा | the thread of love
+t: बिनु, नहिं | बिना, नहीं | without, not
+t: निंदक नेड़ा | निंदक पास में | the critic close by
+- The couplets in the Hindi of today | Read the old line aloud first, then this one, then the old one again.
+t: it begins | in modern Hindi
+t: पोथी पढ़ि-पढ़ि | किताबें पढ़-पढ़कर दुनिया मर गई, पर कोई ज्ञानी नहीं बना। जो प्रेम का एक अक्षर पढ़ ले, वही ज्ञानी है।
+t: ऐसी बाँणी | ऐसी बात बोलिए कि मन का अहंकार मिट जाए। अपना शरीर भी शांत रहे और दूसरों को भी सुख मिले।
+t: निंदक नेड़ा | बुराई करने वाले को पास रखिए, अपने आँगन में उसकी झोपड़ी बनवा दीजिए। वह साबुन और पानी के बिना ही हमारा स्वभाव साफ़ कर देता है।
+t: माली आवत | माली को आता देखकर कलियाँ पुकारती हैं: खिले हुए फूल आज चुन लिए गए, कल हमारी बारी है।
+t: रहिमन पानी | पानी बचाकर रखिए, पानी के बिना सब सूना है। पानी चला जाए, तो न मोती बचता है, न मनुष्य, न आटा।
+t: रहिमन धागा | प्रेम का धागा झटके से मत तोड़ो। टूटने पर वह फिर नहीं जुड़ता, और जुड़े भी तो गाँठ पड़ जाती है।
+t: रहिमन देखि | बड़ों को देखकर छोटों को मत फेंक दीजिए। जहाँ सुई काम आती है, वहाँ तलवार क्या कर सकती है?
+- One word, three meanings | Rahim's *पानी* is a famous play on words. For a pearl *पानी* is its shine, for a person it is honor and self-respect, for flour it is simply water. People still say of a shameless man *उसकी आँखों का पानी मर गया है* (The water of his eyes has dried up).
+- Bharatendu and his crazy city | Harishchandra of Banaras (1850-1885), called *भारतेंदु* (moon of India), made modern Hindi prose fit for the stage. In his play *अंधेर नगरी* (1881) an old monk and his two disciples come to a city where everything costs the same: greens or sweets, one *टका* (a small coin) the *सेर* (nearly a kilo). One disciple is delighted. The master is not: where good and bad have one price, a life will be just as cheap. Before the play is over a noose is looking for a neck that fits it, and the disciple has grown fat. *अंधेर नगरी, चौपट राजा* is still what people say when a country is badly run.
+- Words of the scene | The spelling is that of an old edition.
+t: in the play | today | English
+t: मोल लेना | ख़रीदना | to buy
+t: देस, कुदेस | देश, बुरा देश | country, bad country
+t: सेत, कबहुँ | सफ़ेद, कभी | white, ever
+t: एक छन, एक क्षण भर | एक पल | for one moment
+t: नित्य स्मरण करना | रोज़ याद करना | to remember every day
+t: पछतायगा | पछताएगा | (you) will be sorry
+t: बास करना | रहना, बसना | to dwell
+d: पोथियाँ पढ़कर ___ ज्ञानी नहीं बनता। (nobody, with the नहीं) | कोई | -
+d: ऐसी बात ___ जिससे दूसरों को सुख मिले। (बोलना, आप) | बोलिए / बोलिये / बोलें | -
+d: टूटा हुआ धागा जोड़ो, तो उसमें ___ पड़ जाती है। (knot) | गाँठ / गांठ | feminine
+d: जहाँ सुई काम आती है, वहाँ ___ क्या करेगी? (sword) | तलवार | -
+d: रहीम कहते हैं "प्रेम को धागा"; आज हम कहते हैं "प्रेम ___ धागा"। (small word) | का | old को is today's का
+d: रहीम कहते हैं "मति तोरो"; आज हम कहते हैं "___ तोड़ो"। (don't) | मत / न / ना | -
+d: खिले हुए फूल आज चुन ___ गए। (लेना, they were picked) | लिए / लिये | passive of चुन लेना
+d: मोती की ___ को भी पानी कहते हैं। (shine) | चमक | -
+d: इस नगरी में सब कुछ एक ही दाम पर ___ है। (बिकना, present) | बिकता | सब कुछ is masculine, one
+d: गुरु जी बोले, "मैं यहाँ एक क्षण भी नहीं ___।" (रहना, future) | रहूँगा | -
+d: कभी संकट ___ तो मुझे याद करना। (पड़ना, if it ever comes) | पड़े | subjunctive: an open "if"
+d: You will be sorry later. (to a boy; तुम, बाद में, पछताना) | तुम बाद में पछताओगे / बाद में पछताओगे / बाद में तुम पछताओगे | -
+d: Where did you bring these sweets from? (to a boy; तू, यह मिठाई, लाना) | तू यह मिठाई कहाँ से लाया? / यह मिठाई तू कहाँ से लाया? / तू यह मिठाई कहाँ से लाया है? / यह मिठाई तू कहाँ से लाया है? / तू ये मिठाई कहाँ से लाया? / ये मिठाई तू कहाँ से लाया? | लाना has no ने
+d: I will not leave this city. (a woman speaking; शहर, छोड़ना) | मैं यह शहर नहीं छोड़ूँगी / मैं इस शहर को नहीं छोड़ूँगी / मैं ये शहर नहीं छोड़ूँगी / यह शहर मैं नहीं छोड़ूँगी / मैं यह शहर छोड़कर नहीं जाऊँगी / मैं इस शहर को छोड़कर नहीं जाऊँगी | -
+d: Love is like a thread. (प्रेम, धागा, जैसा) | प्रेम धागे जैसा है / प्रेम एक धागे जैसा है / प्रेम धागे के जैसा है / प्रेम एक धागे के जैसा है / प्रेम धागे जैसा होता है / प्रेम एक धागे जैसा होता है | धागा becomes धागे before जैसा
+f: cases : दोहा, धागा, गुरु, साधु
+f: commands : बोलना, तोड़ना, छोड़ना, चुनना
+read: सात दोहे और एक नगरी
+src: कबीर (from the कबीर ग्रंथावली tradition, text as on hindwi.org); रहीम (रहीम-कवितावली, 1926, hi.wikisource.org); भारतेंदु हरिश्चंद्र, अंधेर नगरी, act 3, shortened (भारतेंदु-नाटकावली, 1935, hi.wikisource.org)
+> कबीर || Kabir
+> पोथी पढ़ि-पढ़ि जग मुवा, पंडित भया न कोइ। / एकै आखर प्रेम का, पढ़ै सो पंडित होइ॥ || Reading book after book the world has died, and none became wise. / Who reads one letter of love, he is wise.
+> ऐसी बाँणी बोलिये, मन का आपा खोइ। / अपना तन सीतल करै, औरन कौं सुख होइ॥ || Speak such words that the mind loses its pride, / that cool your own body and bring others joy.
+> निंदक नेड़ा राखिये, आँगणि कुटी बँधाइ। / बिन साबण पाँणीं बिना, निरमल करै सुभाइ॥ || Keep the faultfinder near, build him a hut in your yard. / Without soap, without water, he washes your nature clean.
+> माली आवत देखि के, कलियाँ करैं पुकार। / फूली-फूली चुनि गई, कालि हमारी बार॥ || Seeing the gardener come, the buds cry out: / those in bloom have been picked, tomorrow is our turn.
+> रहीम || Rahim
+> रहिमन पानी राखिए, बिन पानी सब सून। / पानी गए न ऊबरै, मोती मानुष चून॥ || Rahim, guard your "water", without water all is empty. / Once the water is gone, nothing saves pearl, man or flour.
+> रहिमन धागा प्रेम को, मति तोरो चटकाइ। / टूटे से फिरि ना मिलै, मिले गाँठि परि जाइ॥ || Rahim, do not snap the thread of love. / Once broken it does not join again, and if it does, there is a knot.
+> रहिमन देखि बड़ेन को, लघु न दीजिए डारि। / जहाँ काम आवै सुई, कहा करै तरवारि॥ || Rahim, when you see the great, do not throw away the small. / Where a needle is needed, what can a sword do?
+> * * * || * * *
+> महंत: बच्चा! इतनी मिठाई कहाँ से लाया? किस धर्मात्मा से भेंट हुई? || Master: My child! Where did you get so many sweets? What pious soul did you meet?
+> गोबरधनदास: गुरुजी महाराज! सात पैसे भीख में मिले थे, उसी से इतनी मिठाई मोल ली है। || Gobardhandas: Reverend master! I got seven paise in alms, and with that I bought all these sweets.
+> महंत: बच्चा, यह कौन सी नगरी है और इसका कौन सा राजा है, जहाँ टके सेर भाजी और टके ही सेर खाजा है? || Master: Child, what city is this, and what king has it, where greens are a taka a ser, and pastry a taka a ser too?
+> गोबरधनदास: अंधेरनगरी चौपट्ट राजा, टके सेर भाजी टके सेर खाजा। || Gobardhandas: City of darkness, king of ruin, greens a taka a ser, pastry a taka a ser.
+> महंत: तो बच्चा! ऐसी नगरी में रहना उचित नहीं है, जहाँ टके सेर भाजी और टके ही सेर खाजा हों। || Master: Then, child, it is not right to stay in a city where greens and pastry both cost a taka a ser.
+> सेत सेत सब एक से, जहाँ कपूर कपास। / ऐसे देस कुदेस में, कबहुँ न कीजै बास॥ || Where all white things are held alike, camphor and cotton, / in such a country, a bad country, never make your home.
+> महंत: सो बच्चा चलो यहाँ से। ऐसी अंधेरनगरी में हज़ार मन मिठाई मुफ़्त की मिले तो किस काम की? यहाँ एक छन नहीं रहना। || Master: So come away from here, child. In such a city of darkness, what use are tons of free sweets? We won't stay here one moment.
+> गोबरधनदास: गुरुजी, ऐसा तो संसार भर में कोई देस ही नहीं है। दो पैसा पास रहने ही से मज़े में पेट भरता है। || Gobardhandas: Master, there is no other such country in all the world. With just two paise on you, you fill your belly in style.
+> गोबरधनदास: मैं तो इस नगर को छोड़कर नहीं जाऊँगा। और जगह दिन भर माँगो तो भी पेट नहीं भरता। || Gobardhandas: I for one will not leave this city. Elsewhere you may beg all day and still not fill your belly.
+> महंत: देख बच्चा, पीछे पछतायगा। || Master: Look, child, you will be sorry later.
+> गोबरधनदास: आपकी कृपा से कोई दुख न होगा; मैं तो यही कहता हूँ कि आप भी यहीं रहिए। || Gobardhandas: By your grace there will be no sorrow; what I say is, stay here too.
+> महंत: मैं तो इस नगर में अब एक क्षण भर नहीं रहूँगा। || Master: I will not stay in this city for one more moment.
+> महंत: मैं तो जाता हूँ, पर इतना कहे जाता हूँ कि कभी संकट पड़े तो हमारा स्मरण करना। || Master: I am going, but I leave you with this: if you are ever in trouble, think of me.
+> गोबरधनदास: प्रणाम गुरुजी, मैं आपका नित्य ही स्मरण करूँगा। मैं तो फिर भी कहता हूँ कि आप भी यहीं रहिए। || Gobardhandas: Farewell, master, I will think of you every day. Even so I say, stay here too.
+q: कबीर के अनुसार ज्ञानी कौन है? | जो प्रेम का एक अक्षर पढ़ ले | जो बहुत सी पोथियाँ पढ़े / जो पंडित के घर पैदा हो / जो सबकी निंदा करे
+q: कबीर निंदक को पास रखने के लिए क्यों कहते हैं? | वह हमारा स्वभाव साफ़ करता है | वह हमारे कपड़े धोता है / वह हमारा दोस्त बन जाता है / वह झोपड़ी बनाता है
+q: रहीम सुई और तलवार की बात क्यों करते हैं? | छोटी चीज़ों का भी अपना काम होता है | तलवार सुई से अच्छी होती है / लड़ाई बुरी होती है / सुई बहुत महँगी होती है
+q: महंत नगरी को बुरा क्यों मानते हैं? | वहाँ अच्छी और बुरी चीज़ का एक ही दाम है | वहाँ मिठाई नहीं मिलती / वहाँ का राजा ग़रीब है / वहाँ लोग भीख नहीं देते
+q: गोबरधनदास वहाँ क्यों रहना चाहता है? | वहाँ कम पैसों में पेट भर जाता है | वहाँ उसका घर है / राजा ने उसे बुलाया है / गुरु जी भी वहीं रहेंगे
+talk: Choose one of the seven couplets and explain it to a friend in your own Hindi: what the picture is, what it means, and a moment in your life when it would have helped you.
+ok: एकै, तोरो, पढ़ि, मुवा, भया, कोइ, पढ़ै, होइ, बाँणी, खोइ, सीतल, करै, औरन, कौं, निंदक, नेड़ा, राखिये, आँगणि, कुटी, बँधाइ, साबण, पाँणीं, निरमल, सुभाइ, आवत, देखि, करैं, चुनि, कालि, राखिए, सून, ऊबरै, चून, चटकाइ, फिरि, मिलै, गाँठि, परि, जाइ, बड़ेन, डारि, आवै, तरवारि, गुरुजी, अंधेरनगरी, चौपट्ट, सेत, कुदेस, कबहुँ, कीजै, पछतायगा, रहिमन, आखर

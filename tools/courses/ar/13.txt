@@ -1,0 +1,71 @@
+name: More than one
+goal: Make plurals and talk about groups of people and things
+words: عَامِل, فَلَّاح, مُمَثِّل, خَبَّاز, زَمِيل, رَسَّام, تَاجِر, شَاعِر, عَالِم, جُنْدِيّ, طَيَّار, مُمَرِّض, شَجَرَة, زَهْرَة, جَزِيرَة, حَيَوَان, حِصَان, سَفِينَة, نُسْخَة, مَجْمُوعَة, عَالَم, عِدَّة, بَقَرَة, غَابَة, طَائِر, نَجَّار, كَوْكَب, نَجْم, وَادٍ, أَسَد
+- Two kinds of plural | English adds -s to almost everything. Arabic has two short, regular plurals and one large group in which the word changes inside, like "man, men" or "mouse, mice". That second kind is the normal one, not the exception. So learn every noun as a pair: *كِتَاب، كُتُب*. The word cards always show both.
+- Men by their jobs: -ūna and -īna | Many words for men get *-ūna* when they are the subject and *-īna* in all other places: after a preposition, after *لَيْسَ*, or when a verb acts on them. This holds for most job words that begin with *مُـ*, and for nationalities in *-iyy*. A group with even one man in it counts as men.
+t: use | form | example
+t: one | مُدَرِّس | هُوَ مُدَرِّس
+t: several, subject | مُدَرِّسُونَ | وَصَلَ الْمُدَرِّسُونَ
+t: several, elsewhere | مُدَرِّسِينَ | مَعَ الْمُدَرِّسِينَ
+t: one | مِصْرِيّ | هُوَ مِصْرِيّ
+t: several, subject | مِصْرِيُّونَ | هُمْ مِصْرِيُّونَ
+t: several, elsewhere | مِصْرِيِّينَ | لَيْسُوا مِصْرِيِّينَ
+- Words in ة: -āt | Most nouns that end in *ة* change it to *ـات*: *سَيَّارَة*, *سَيَّارَات* (cars); *طَالِبَة*, *طَالِبَات* (women students). Many loan words and longer nouns do it as well: *تِلِفِزْيُونَات* (televisions), *حَيَوَانَات* (animals). This plural never gets the alif of *-an*: *اِشْتَرَيْتُ سَيَّارَات* (I bought cars).
+- Broken plurals: the word changes inside | The consonants stay and the vowels around them move: *k-t-b* gives *كِتَاب* and *كُتُب*. There are about ten common shapes. You cannot be sure which one a noun takes, but with every plural you learn your guesses get better.
+t: shape | plurals | from
+t: كُتُب | مُدُن، طُرُق، سُفُن | مَدِينَة، طَرِيق، سَفِينَة
+t: بُيُوت | دُرُوس، قُلُوب، مُلُوك | دَرْس، قَلْب، مَلِك
+t: أَقْلَام | أَوْلَاد، أَبْوَاب، أَشْجَار | وَلَد، بَاب، شَجَرَة
+t: رِجَال | جِبَال، كِلَاب، كِبَار | جَبَل، كَلْب، كَبِير
+t: مَكَاتِب | مَدَارِس، شَوَارِع، فَنَادِق | مَدْرَسَة، شَارِع، فُنْدُق
+t: مَفَاتِيح | صَنَادِيق، فَسَاتِين | صُنْدُوق، فُسْتَان
+t: طُلَّاب | عُمَّال، كُتَّاب، تُجَّار | عَامِل، كَاتِب، تَاجِر
+t: عُلَمَاء | زُمَلَاء، شُعَرَاء، فُقَرَاء | زَمِيل، شَاعِر، فَقِير
+t: أَصْدِقَاء | أَطِبَّاء، أَغْنِيَاء | طَبِيب، غَنِيّ
+- Things in the plural act like one woman | This rule surprises everyone: several things, ideas or animals are treated as "she". Adjective, pronoun, verb and "this" all go in the feminine singular: *الْكُتُب جَدِيدَة* (The books are new), *هٰذِهِ الْبُيُوت كَبِيرَة* (These houses are big), *أَيْنَ الْمَفَاتِيح؟ هِيَ هُنَا* (Where are the keys? They are here). Do not say *الْكُتُب جُدُد*.
+- People stay people | For human beings use real plurals: *هٰؤُلَاءِ الرِّجَال مِصْرِيُّونَ* (These men are Egyptian), *الطُّلَّاب الْجُدُد وَصَلُوا* (The new students arrived). For women only, the adjective takes *ـات* and the verb ends in *-na*: *الطَّالِبَات الْجَدِيدَات يَدْرُسْنَ* (The new women students are studying), *دَرَسْنَ* (they studied).
+- Which plurals take the alif | After a verb, short broken plurals take *-an* like any noun: *قَرَأْتُ كُتُبًا* (I read books), *رَأَيْتُ أَوْلَادًا* (I saw children). The long shapes *مَدَارِس* and *مَفَاتِيح* and the ones like *أَصْدِقَاء* never take it: *زُرْنَا مَدَارِس كَثِيرَة* (We visited many schools).
+- In Cairo: only -īn | There is only one ending for men, *-īn*, in every place, and the last vowel is gone. "These" is *دُول* and stands after the noun.
+t: Egyptian | sound | meaning
+t: الْمُدَرِّسِين هِنَا | il-mudarrisīn hina | The teachers are here
+t: النَّاس دُول كُوَيِّسِين | in-nās dōl kuwayyisīn | These people are nice
+t: عِنْدِي كُتُب كِتِير | ʿandi kutub kitīr | I have a lot of books
+d: عِنْدِي ثَلَاثَة ___. (كِتَاب) | كُتُب | broken plural
+d: فِي الشَّارِع ___ كَثِيرَة. (سَيَّارَة) | سَيَّارَات | ة becomes ـات
+d: وَصَلَ ___ الْجُدُد. (الْمُدَرِّس) | الْمُدَرِّسُونَ | subject: -ūna
+d: تَكَلَّمْتُ مَعَ ___. (الْمُدَرِّس) | الْمُدَرِّسِينَ | after a preposition: -īna
+d: هٰذِهِ الْمُدُن ___. (كَبِير) | كَبِيرَة | things in the plural are feminine singular
+d: ___ الْبُيُوت قَدِيمَة. (these) | هٰذِهِ | things: not هٰؤُلَاءِ
+d: ___ الرِّجَال مِنَ الْعِرَاق. (these) | هٰؤُلَاءِ | people
+d: هُمْ لَيْسُوا ___. (مِصْرِيّ) | مِصْرِيِّينَ | after لَيْسَ: -īna
+d: الْأَوْلَاد ___ فِي الْحَدِيقَة الْآنَ. (لَعِبَ) | يَلْعَبُونَ | people after their noun: they
+d: السُّفُن ___ أَمْسِ. (وَصَلَ) | وَصَلَتْ | ships act like "she"
+d: قَرَأْتُ ___ كَثِيرَة. (كِتَاب) | كُتُبًا | a short broken plural takes -an
+d: زُرْنَا ___ كَثِيرَة فِي سُورِيَا. (مَدْرَسَة) | مَدَارِس | this shape never takes the alif
+d: The books are on the table. | الْكُتُب عَلَى الطَّاوِلَة | -
+d: The streets are clean. | الشَّوَارِع نَظِيفَة | feminine singular
+d: The Egyptians arrived yesterday. (verb first) | وَصَلَ الْمِصْرِيُّونَ أَمْسِ | verb first: singular
+d: My friends are students. (all men) | أَصْدِقَائِي طُلَّاب | -
+d: Where are the keys? | أَيْنَ الْمَفَاتِيح | -
+d: The new workers did not understand. (subject first) | الْعُمَّال الْجُدُد لَمْ يَفْهَمُوا / الْعُمَّال الْجُدُد مَا فَهِمُوا | people: they
+f: plural : بَيْت, مَدِينَة, رَجُل, صَدِيق, شَارِع, طَالِب, قَلَم
+ok: الْجَدِيدَات, جَالِينُوس
+read: كُتُب مِنَ السُّفُن
+> قَبْلَ 2300 سَنَة كَانَتِ الْإِسْكَنْدَرِيَّة مَدِينَة جَدِيدَة وَغَنِيَّة. وَصَلَتْ إِلَيْهَا السُّفُن مِنْ بِلَاد كَثِيرَة. || 2,300 years ago Alexandria was a new and rich city. Ships arrived there from many countries.
+> سَكَنَ فِيهَا مِصْرِيُّونَ وَيُونَانِيُّونَ وَيَهُود. || Egyptians, Greeks and Jews lived in it.
+> وَكَانَتْ هُنَاكَ مَكْتَبَة مَشْهُورَة. جَاءَ إِلَيْهَا عُلَمَاء وَشُعَرَاء وَأَطِبَّاء، وَقَرَؤُوا وَكَتَبُوا وَأَكَلُوا مَعًا كُلَّ يَوْم. || And there was a famous library there. Scholars, poets and doctors came to it, and they read, wrote and ate together every day.
+> أَرَادَ مُلُوك مِصْر كُلّ كُتُب الْعَالَم. || The kings of Egypt wanted all the books in the world.
+> لٰكِنْ مِنْ أَيْنَ جَاءَتْ كُلّ هٰذِهِ الْكُتُب؟ || But where did all these books come from?
+> عِنْدَمَا وَصَلَتِ السُّفُن، صَعِدَ إِلَيْهَا رِجَال الْمَلِك. لَمْ يَبْحَثُوا عَنِ الذَّهَب. بَحَثُوا عَنِ الْكُتُب! || When the ships arrived, the king's men went aboard. They did not look for gold. They looked for books!
+> أَخَذُوا الْكُتُب إِلَى الْمَكْتَبَة، وَهُنَاكَ صَنَعَ الْعُمَّال نُسَخًا جَدِيدَة. || They took the books to the library, and there the workers made new copies.
+> ثُمَّ رَجَعَ رِجَال الْمَلِك إِلَى الْمُسَافِرِينَ وَمَعَهُمْ كُتُب. هَلْ كَانَتِ الْكُتُب الْقَدِيمَة؟ لَا! || Then the king's men went back to the travelers with books. Were they the old books? No!
+> أَخَذَ الْمُسَافِرُونَ النُّسَخ الْجَدِيدَة، وَالْكُتُب الْقَدِيمَة لَمْ تَخْرُجْ مِنَ الْمَكْتَبَة. || The travelers got the new copies, and the old books did not leave the library.
+> وَكَتَبَ الْعُمَّال عَلَيْهَا: «مِنَ السُّفُن». || And the workers wrote on them: "From the ships".
+> نَعْرِفُ هٰذِهِ الْقِصَّة مِنْ كِتَاب لِلطَّبِيب جَالِينُوس. || We know this story from a book by the doctor Galen.
+> الْيَوْمَ لَا تُوجَدُ هٰذِهِ الْكُتُب، لٰكِنْ فِي الْإِسْكَنْدَرِيَّة مَكْتَبَة جَدِيدَة قَرِيبَة مِنَ الْبَحْر، وَأَبْوَابُهَا مَفْتُوحَة لِكُلّ النَّاس. || Today these books no longer exist, but in Alexandria there is a new library near the sea, and its doors are open to everyone.
+q: Who came to the library? | Scholars, poets and doctors | Soldiers and farmers / Only kings / Workers from the ships
+q: What did the king's men look for on the ships? | Books | Gold / Food / Sick travelers
+q: What did the travelers get back? | New copies | Their old books / Gold / Nothing at all
+q: What was written on the old books? | "From the ships" | The name of the king / "New copy" / The name of the traveler
+q: What is there in Alexandria today? | A new library near the sea | The old books / The king's ships / An old school
+talk: You are showing a guest your street or your town. Describe its houses, shops, streets, trees and the people who live and work there, always talking about more than one.

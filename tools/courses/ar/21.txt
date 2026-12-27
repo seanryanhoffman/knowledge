@@ -1,0 +1,65 @@
+name: Three endings: -u, -a, -i
+goal: Read a sentence with its case endings and see who does what to whom
+words: قَاعِدَة, قَوَاعِد, صَوْت, مُفْرَدَات, أَخْطَأَ, صَحَّحَ, كَرَّرَ, أَجَابَ, عِبَارَة, صَفْحَة, غَيَّرَ, تَغَيَّرَ, غَلَط, اللَّه, الْقُرْآن, صَحِيفَة, تَمْرِين, اِخْتِبَار, سَبُّورَة, قَصِيدَة, أَدَب, حِبْر, بِبُطْءٍ, عَرَب, نَطَقَ
+- Every noun shows its job | English shows who does what by word order: "The dog bit the man" is not "The man bit the dog". Arabic marks it on the noun itself, with one short vowel at the end. *-u* marks the subject, *-a* what the verb acts on, *-i* the word after a preposition and the owner in a pair like *بَابُ الْبَيْتِ*. There are only these three endings, and they are called cases.
+t: ending | job | example | meaning
+t: -u | subject | وَصَلَ الْمُدِيرُ أَمْسِ | The manager arrived yesterday
+t: -a | what the verb acts on | رَأَيْتُ الْمُدِيرَ أَمْسِ | I saw the manager yesterday
+t: -i | after a preposition | مَعَ الْمُدِيرِ الْجَدِيد | with the new manager
+t: -i | the owner | سَيَّارَةُ الْمُدِيرِ هُنَا | The manager's car is here
+- The words can move | Because the ending shows the job, Arabic can change the order to stress something. *سَأَلَ الْمُدِيرُ الطَّالِبَ* and *سَأَلَ الْمُدِيرَ الطَّالِبُ* have the same words in the same places, but in the first the manager asks the student, and in the second the student asks the manager. In plain text without vowel signs the normal order holds: verb, doer, receiver.
+- Descriptions | In *الْبَيْتُ كَبِير* (The house is big) both halves take *-u*, the thing and what you say about it. You hear the second *-u* only when the sentence goes on: *الْبَيْتُ كَبِيرٌ وَجَمِيل* (The house is big and beautiful). Without *الـ* the endings carry an n, *-un*, *-an*, *-in*, as in *كَبِيرٌ*. Unit 22 is about them. An adjective next to its noun copies the case, as it copies gender and *الـ*: *أَعْرِفُ الْمُدِيرَ الْجَدِيدَ جَيِّدًا* (I know the new manager well), *مَعَ الْمُدِيرِ الْجَدِيدِ أَمْسِ* (with the new manager yesterday).
+- The first word of a pair | In *بَابُ الْبَيْتِ* the owner always has *-i*. The first word shows its own job in the sentence, so it can have any of the three endings. English speakers often give both words the same ending. Ask for each word separately what it does.
+t: job of باب | example | meaning
+t: subject | بَابُ الْبَيْتِ مَفْتُوح | The door of the house is open
+t: after a verb | فَتَحْتُ بَابَ الْبَيْت | I opened the door of the house
+t: after a preposition | وَقَفْتُ أَمَامَ بَابِ الْبَيْت | I stood in front of the door of the house
+- Before "his" and "my" | The case vowel stands between the noun and the ending: *كِتَابُهُ جَدِيد* (His book is new), *قَرَأْتُ كِتَابَهُ* (I read his book), *فِي كِتَابِهِ* (in his book). After *-i* the *-hu* turns into *-hi*, as in *فِيهِ*. "My" swallows the case vowel, so *كِتَابِي* is the same everywhere. You already know the endings that are written with letters: *أَبُوكَ، أَبَاكَ، أَبِيكَ* and *مُدَرِّسُونَ، مُدَرِّسِينَ*. They mark the same three jobs.
+- You drop it when you stop | At the end of a sentence, or wherever the voice rests, the last vowel is not said: *أَنَا فِي الْبَيْت*, but *أَنَا فِي الْبَيْتِ الْآنَ*. From this unit on the course writes nouns and adjectives just as a careful reader says them: full endings inside the sentence, none before a period or a comma. The *-an* with its alif stays (many read it as a long *-ā* there), and so do the vowels of verbs and of small words like *الْآنَ*.
+- Where you will hear them | News readers, speeches, poems, children's cartoons and above all the Qur'an use the endings. In conversation nobody does, and educated people who speak standard Arabic leave most of them out. So learn to understand them and to read aloud with them, and do not let them slow you down when you talk.
+- In Cairo | Spoken Arabic lost these endings long ago. Word order does the work, as in English: the doer comes before the verb.
+t: Cairo | sound | meaning
+t: الْمُدِير سَأَل الطَّالِب | il-mudīr saʾal iṭ-ṭālib | The manager asked the student
+t: بَاب الْبِيت مَفْتُوح | bāb il-bēt maftūḥ | The door of the house is open
+t: شُفْت أَبُوك | shuft abūk | I saw your father (to a man)
+d: وَصَلَ الْقِطَار___ مُتَأَخِّرًا. (type u, a or i) | u | the subject: it arrived
+d: فَتَحْتُ الْبَاب___ قَبْلَ سَاعَة. (type u, a or i) | a | the verb acts on it
+d: أَنَا فِي السُّوق___ الْآنَ. (type u, a or i) | i | after a preposition
+d: اِسْمُ الشَّارِع___ طَوِيل. (type u, a or i) | i | the owner always has -i
+d: بَاب___ الْبَيْتِ مَفْتُوح. (type u, a or i) | u | the door is the subject
+d: زُرْنَا الْمَتْحَفَ الْجَدِيد___ أَمْسِ. (type u, a or i) | a | the adjective copies the noun
+d: سَأَلَ ___ الطَّالِبَ عَنِ اسْمِهِ. (الْمُدَرِّس, several) | الْمُدَرِّسُونَ | الطَّالِبَ has -a, so the teachers ask
+d: شَكَرَ الْمُدِيرُ ___. (الْمُهَنْدِس, several) | الْمُهَنْدِسِينَ | he thanks them: not the subject
+d: بَيْتُ ___ قَرِيبٌ مِنْ هُنَا. (your father, to a man) | أَبِيكَ | the owner: -i, here a long ī
+d: رَأَيْتُ ___ فِي الْمَطَارِ أَمْسِ. (his brother) | أَخَاهُ | after a verb: -a, here a long ā
+d: يَعْمَلُ ___ فِي الْمُسْتَشْفَى. (her father) | أَبُوهَا | subject: -u, here a long ū
+d: The student opened the door. (الطَّالِب; verb first) | فَتَحَ الطَّالِبُ الْبَاب | -u for the doer
+d: The door of the house is open. | بَابُ الْبَيْتِ مَفْتُوح | -u, -i, and nothing at the stop
+d: The manager's car is in front of the hotel. | سَيَّارَةُ الْمُدِيرِ أَمَامَ الْفُنْدُق | -
+d: I work in the new office. | أَعْمَلُ فِي الْمَكْتَبِ الْجَدِيد / أَنَا أَعْمَلُ فِي الْمَكْتَبِ الْجَدِيد | both have -i, the second is silent
+d: Does your father know my brother? (to a man; عَرَفَ) | هَلْ يَعْرِفُ أَبُوكَ أَخِي / هَلْ أَبُوكَ يَعْرِفُ أَخِي | "my brother" never changes
+d: The teacher wrote his name on the board. (الْمُدَرِّس, السَّبُّورَة; verb first) | كَتَبَ الْمُدَرِّسُ اسْمَهُ عَلَى السَّبُّورَة | -
+d: We read the new book yesterday. (قَرَأَ) | قَرَأْنَا الْكِتَابَ الْجَدِيدَ أَمْسِ / نَحْنُ قَرَأْنَا الْكِتَابَ الْجَدِيدَ أَمْسِ / أَمْسِ قَرَأْنَا الْكِتَابَ الْجَدِيد | -a on both
+f: plural : نَجْم, حَرْف, صَوْت, قَاعِدَة, صَفْحَة, تَمْرِين
+f: present : فَكَّرَ, أَجَابَ, أَخْطَأَ
+read: مَا أَحْسَنَ السَّمَاءَ!
+> قَبْلَ أَكْثَرَ مِنْ 1300 سَنَةٍ عَاشَ فِي مَدِينَةِ الْبَصْرَةِ رَجُلٌ اسْمُهُ أَبُو الْأَسْوَد. كَانَ شَاعِرًا وَعَالِمًا. || More than 1,300 years ago a man named Abu al-Aswad lived in the city of Basra. He was a poet and a scholar.
+> فِي لَيْلَةٍ جَمِيلَةٍ جَلَسَ مَعَ ابْنَتِهِ أَمَامَ الْبَيْت. كَانَ الْجَوُّ لَطِيفًا، وَكَانَتِ السَّمَاءُ مَلِيئَةً بِالنُّجُوم. || One beautiful night he was sitting with his daughter in front of the house. The air was pleasant, and the sky was full of stars.
+> نَظَرَتِ الْبِنْتُ إِلَى السَّمَاءِ وَقَالَتْ: «يَا أَبِي، مَا أَحْسَنُ السَّمَاءِ؟» || The girl looked at the sky and said: "Father, what is the best thing in the sky?"
+> أَجَابَ أَبُو الْأَسْوَد: «نُجُومُهَا.» || Abu al-Aswad answered: "Its stars."
+> قَالَتِ الْبِنْت: «لَا يَا أَبِي، أَنَا لَا أَسْأَلُكَ عَنْ شَيْء. السَّمَاءُ تُعْجِبُنِي!» || The girl said: "No, Father, I am not asking you about anything. I like the sky!"
+> ضَحِكَ الْأَبُ وَقَالَ: «إِذَنْ يَجِبُ أَنْ تَقُولِي: مَا أَحْسَنَ السَّمَاءَ!» || Her father laughed and said: "Then you must say: How beautiful the sky is!"
+> الْحُرُوفُ هِيَ نَفْسُهَا، وَالْكَلِمَاتُ هِيَ نَفْسُهَا، لٰكِنَّ الصَّوْتَ الصَّغِيرَ فِي آخِرِ الْكَلِمَةِ غَيَّرَ كُلَّ شَيْء. || The letters are the same and the words are the same, but the small sound at the end of the word changed everything.
+> فَكَّرَ أَبُو الْأَسْوَدِ طَوِيلًا فِي كَلَامِ ابْنَتِهِ. كَانَ يَسْمَعُ أَخْطَاءً كَثِيرَةً فِي سُوقِ الْبَصْرَة، لِأَنَّ النَّاسَ جَاؤُوا إِلَى الْمَدِينَةِ مِنْ بِلَادٍ كَثِيرَة. || Abu al-Aswad thought for a long time about what his daughter had said. He used to hear many mistakes in the market of Basra, because people had come to the city from many countries.
+> خَافَ أَنْ يَنْسَى الْأَوْلَادُ اللُّغَةَ الصَّحِيحَة، وَأَرَادَ أَنْ يُسَاعِدَهُمْ. || He was afraid that the children would forget the correct language, and he wanted to help them.
+> وَفِي ذٰلِكَ الْوَقْتِ كَانَ النَّاسُ يَكْتُبُونَ الْحُرُوفَ فَقَطْ، وَلَا يَكْتُبُونَ الْحَرَكَات. || And at that time people wrote only the letters and did not write the vowel signs.
+> يَقُولُ الْعَرَبُ إِنَّ أَبَا الْأَسْوَدِ وَضَعَ بَعْدَ ذٰلِكَ الْقَوَاعِدَ الْأُولَى لِلُّغَةِ الْعَرَبِيَّة. || The Arabs say that Abu al-Aswad after this set down the first rules of the Arabic language.
+> ثُمَّ جَلَسَ مَعَ كَاتِب، وَقَرَأَ لَهُ الْقُرْآنَ بِبُطْء. كَانَتِ الْحُرُوفُ سَوْدَاء، فَأَخَذَ الْكَاتِبُ حِبْرًا أَحْمَر، وَكَتَبَ لِكُلِّ صَوْتٍ نُقْطَةً صَغِيرَة: نُقْطَةً فَوْقَ الْحَرْف، أَوْ تَحْتَ الْحَرْف، أَوْ أَمَامَ الْحَرْف. || Then he sat down with a scribe and read the Qur'an to him slowly. The letters were black, so the scribe took red ink and wrote a small dot for each sound: a dot above the letter, or below the letter, or in front of the letter.
+> الْيَوْمَ لِهٰذِهِ الْحَرَكَاتِ شَكْلٌ آخَر. لٰكِنَّ الْقِصَّةَ بَدَأَتْ بِكَلِمَةٍ مِنْ بِنْتٍ صَغِيرَةٍ تَنْظُرُ إِلَى النُّجُوم. || Today these signs have another shape. But the story began with a word from a small girl looking at the stars.
+q: Where are Abu al-Aswad and his daughter sitting? | In front of the house | In the market / In a school / By the river
+q: What does Abu al-Aswad think his daughter is asking? | What is the best thing in the sky | How many stars there are / Whether it is late / Where the sky ends
+q: What did the girl really want to say? | That the sky is beautiful | That she is cold / That she knows the stars / That the sky is dark
+q: What was the difference between the two sentences? | A small sound at the end of the word | One letter / The order of the words / The name of a star
+q: Why were there many mistakes in the market of Basra? | People had come from many countries | Nobody could write / The merchants were in a hurry / There were no schools
+q: What did the scribe write for each sound? | A dot | A new letter / A star / A number
+talk: Read a short news item aloud to your tutor with its endings, then say of each noun whether it is the subject, what the verb acts on, or the owner. After that, retell the story of Abu al-Aswad in your own words.

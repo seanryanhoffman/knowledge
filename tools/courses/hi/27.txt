@@ -1,0 +1,55 @@
+name: Two verbs, one action
+goal: Sound natural with verbs like खा लेना, दे देना and चला जाना
+words: छीनना, गिराना, बुझाना, मिटाना, सौंपना, बिगड़ना, फटना, पलटना, बिखरना, उड़ाना, लूटना, निगलना, चबाना, छीलना, सुधारना, सुलझाना, छेद, घुसना, गलना, जमना, दबना, मस्त, टिकना, फूटना, रूठना, हराना, हरकत, चाटना, बिगाड़ना
+- Why two verbs | Hindi often says one action with two verbs: *बच्चा सो गया* (The child fell asleep), *मैंने खाना खा लिया* (I've eaten). The first is the bare verb and carries the meaning. The second loses its own meaning and adds a color: finished, for me, for you. English does something like it with "eat up", "sit down", "give away". Without these pairs your Hindi is correct but sounds like a form.
+- जाना: it's done, it has changed | *जाना* goes above all with verbs of change and movement: *आ गया* (has arrived), *टूट गया* (broke), *हो गया* (became, is done), *भूल गया* (forgot). With *खाना* and *पीना* it means every last bit: *राहुल सारी मिठाई खा गया* (Rahul ate up all the sweets).
+- लेना for yourself, देना for others | *लेना* (to take) brings the action to the doer, *देना* (to give) sends it to somebody else. That is why you ask a friend with *दो* when it is for you.
+t: with लेना | with देना
+t: यह ख़त पढ़ लो। Read this letter (it's for you). | यह ख़त पढ़ दो। Read this letter out (for me).
+t: नंबर लिख लो। Write the number down for yourself. | नंबर लिख दो। Write the number down for me.
+t: पैसे रख लो। Keep the money. | पैसे मेज़ पर रख दो। Put the money on the table.
+- With or without ने | The second verb carries all the endings, and it decides about *ने*. *लेना* and *देना* take it if the main verb does, *जाना* never does: *मीना ने चाय पी ली*, but *मीना चाय पी गई*. So the same person can stand with or without *ने*, and the verb looks at the tea or at Meena.
+- To go away: चला जाना | "To leave, to go away" is *चला जाना*, and here the first part agrees too: *वह चला गया*, *मीना चली गई*, *मेहमान चले गए*. *चले जाओ!* is "Go away!". *लेना* gives another pair, this time in the full sense of the words: *ले जाना* is "to take along", *ले आना* "to bring": *छाता ले जाओ* (Take an umbrella with you).
+- When one verb is enough | With *नहीं* the pair normally falls apart, because nothing was completed: *मैंने खाना खा लिया*, but *मैंने खाना नहीं खाया*. It also does not go with *रहा*, *चुका* and *लगा*: say *मैं खा रहा हूँ*, not *मैं खा ले रहा हूँ*. But with *सकना* and in the future it is fine: *मैं कर लूँगा* (I'll manage it).
+- Commands get warmer | *बैठिए* is polite, *बैठ जाइए* sounds like a host who means it. In the same way *बता दीजिए* (do tell me), *ले लीजिए* (go on, take it), *रहने दो* (leave it). In stories the pair marks the steps that move things on: *उसने दरवाज़ा खोला* reports, *उसने दरवाज़ा खोल दिया* tells you that now it is open.
+d: बच्चा सो ___। (जाना) | गया | a change
+d: गिलास नीचे गिरा और टूट ___। (जाना) | गया | -
+d: मैंने खाना खा ___। (लेना) | लिया | for myself, done
+d: मैंने मीना को सारी बात बता ___। (देना) | दी | it follows बात
+d: राहुल सारी मिठाई ___ गया। (खाना: ate up) | खा | the bare verb
+d: यह मेरा नंबर है, लिख ___। (for yourself; तुम) | लो | लेना: for the doer
+d: मुझे पढ़ना नहीं आता। यह ख़त मेरे लिए पढ़ ___। (तुम) | दो | देना: for somebody else
+d: ___ सारी चाय पी ली। (मीना, with or without ने) | मीना ने | लेना takes ने
+d: ___ सारी चाय पी गई। (मीना, with or without ने) | मीना | जाना never does
+d: मेहमान कल रात ___ गए। (चलना: went away) | चले | चला जाना, several
+d: छाता साथ ले ___, बारिश होगी। (जाना; तुम) | जाओ | ले जाना, to take along
+d: मैंने अभी तक खाना नहीं ___। (खाना: one verb is enough) | खाया | with नहीं no pair
+d: चिंता मत करो, मैं यह काम ख़ुद कर ___। (लेना, will; a man speaking) | लूँगा | fine in the future
+d: I forgot. (a man speaking) | मैं भूल गया | no ने
+d: Do sit down. (आप, + जाना) | बैठ जाइए / आप बैठ जाइए | warmer than बैठिए
+d: The monkey snatched my glasses. (छीनना + लेना) | बंदर ने मेरा चश्मा छीन लिया | -
+d: Close the door for me. (आप, करना + देना) | दरवाज़ा बंद कर दीजिए / आप दरवाज़ा बंद कर दीजिए / मेरे लिए दरवाज़ा बंद कर दीजिए | -
+d: Meena has gone away. (चला जाना) | मीना चली गई / मीना चली गई है | both parts agree
+f: simple past : देना, लेना, जाना, छीनना
+f: commands : देना, लेना, बैठना
+ok: वृंदावन, सेल्समैन
+read: वृंदावन के बंदर
+> मीना अपनी दादी के साथ वृंदावन गई। स्टेशन पर ही एक आदमी ने कहा: "बहन जी, चश्मा उतारकर बैग में रख लीजिए। यहाँ के बंदर चश्मे छीन लेते हैं।" || Meena went to Vrindavan with her grandmother. Right at the station a man said: "Sister, take off your glasses and put them in your bag. The monkeys here snatch glasses."
+> मीना ने अपना चश्मा रख लिया, लेकिन दादी हँसने लगीं। "मैं सत्तर साल की हूँ। बंदर मुझसे डरेंगे!" || Meena put her glasses away, but Grandma began to laugh. "I am seventy years old. The monkeys will be afraid of me!"
+> वे मंदिर के पास पहुँच गईं। अचानक दीवार से एक बंदर कूदा और दादी की नाक से चश्मा छीनकर छत पर चढ़ गया। || They reached the temple. Suddenly a monkey jumped from the wall, snatched the glasses from Grandma's nose and climbed onto the roof.
+> "चोर!" मीना चिल्लाई। "मेरी दादी का चश्मा दे दो!" || "Thief!" shouted Meena. "Give back my grandmother's glasses!"
+> बंदर ने चश्मे को देखा, सूँघा और आराम से बैठ गया। || The monkey looked at the glasses, sniffed them and sat down comfortably.
+> पास की दुकान से एक लड़का आ गया। "चिल्लाने से कुछ नहीं होगा, दीदी। आम का एक जूस ख़रीद लीजिए। सिर्फ़ बीस रुपये।" || A boy came over from a shop nearby. "Shouting won't help, sister. Buy a mango juice. Only twenty rupees."
+> मीना ने पैसे दे दिए। लड़के ने जूस का डिब्बा छत पर फेंक दिया। || Meena gave him the money. The boy threw the juice carton onto the roof.
+> बंदर ने एक हाथ से जूस पकड़ लिया और दूसरे हाथ से चश्मा छोड़ दिया। लड़के ने चश्मा दादी को लौटा दिया। || The monkey caught the juice with one hand and let go of the glasses with the other. The boy gave the glasses back to Grandma.
+> बंदर ने डिब्बे में छेद कर दिया और एक मिनट में सारा जूस पी गया। || The monkey made a hole in the carton and drank up all the juice in a minute.
+> "ये बंदर बहुत होशियार चोर हैं," मीना ने कहा। || "These monkeys are very clever thieves," said Meena.
+> "चोर? नहीं, दीदी," लड़का मुस्कुराया। "ये मेरे सबसे अच्छे सेल्समैन हैं। मैं रोज़ सौ जूस बेच लेता हूँ।" || "Thieves? No, sister," smiled the boy. "They are my best salesmen. I manage to sell a hundred juices a day."
+> दादी ने चश्मा पहन लिया और लड़के को ध्यान से देखा। फिर वे धीरे से बोलीं: "बेटा, सच बता दो। यह बंदर तुम्हारे पास ही सोता है, है ना?" || Grandma put on her glasses and looked at the boy carefully. Then she said softly: "Child, tell me the truth. This monkey sleeps at your place, doesn't he?"
+> लड़के का चेहरा लाल हो गया, और उसने बीस रुपये चुपचाप लौटा दिए। || The boy's face turned red, and he quietly gave back the twenty rupees.
+q: स्टेशन पर आदमी ने क्या सलाह दी? | चश्मा बैग में रख लीजिए | जूस ख़रीद लीजिए / मंदिर मत जाइए / बंदर को मिठाई दे दीजिए
+q: दादी ने चश्मा क्यों नहीं उतारा? | उन्होंने सोचा कि बंदर उनसे डरेंगे | उनके पास बैग नहीं था / वे कुछ पढ़ रही थीं / चश्मा बहुत पुराना था
+q: बंदर ने चश्मा कब छोड़ दिया? | जब उसे जूस मिल गया | जब मीना चिल्लाई / जब दादी हँसीं / जब लड़का छत पर चढ़ गया
+q: लड़का बंदरों को क्या कहता है? | सेल्समैन | चोर / दोस्त / मेहमान
+q: लड़के ने पैसे क्यों लौटा दिए? | दादी सब समझ गई थीं | जूस ख़राब था / चश्मा टूट गया था / मीना ग़रीब थी
+talk: Your apartment is a mess and guests are coming in an hour. Divide the work with your roommate: who will do what, for whom, what is already finished and what got broken or forgotten. Use a two-verb pair in every answer.

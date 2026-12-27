@@ -1,0 +1,75 @@
+name: Verbs in -ir and -re
+goal: Say what you choose, take, wait for and put on
+words: finir, choisir, remplir, réussir, réfléchir, grandir, rougir, sortir, sentir, servir, vendre, attendre, entendre, perdre, rendre, répondre, descendre, prendre, apprendre, mettre, permettre, promettre, dire, ouvrir, parapluie, écharpe, gant, client, papier, objet
+- The second family: *finir* | Most French verbs end in *-er*. The next regular group ends in *-ir*, like *finir* (to finish). Drop *-ir* and add these endings. In the plural an *-iss-* slips in: *nous finissons*. Many of these verbs are made from adjectives and mean "to become so": *grandir* (to grow, from *grand*), *grossir* (to gain weight, from *gros*), *rougir* (to blush, from *rouge*).
+t: person | finir | choisir
+t: je | finis | choisis
+t: tu | finis | choisis
+t: il, elle, on | finit | choisit
+t: nous | finissons | choisissons
+t: vous | finissez | choisissez
+t: ils, elles | finissent | choisissent
+- The third family: *vendre* | Verbs in *-re* are few but very common: *attendre* (to wait), *entendre* (to hear), *perdre* (to lose), *répondre* (to answer), *rendre* (to give back), *descendre* (to go down). Drop *-re* and add the endings. After *il* and *elle* you add nothing at all: *il vend*, *elle attend*.
+t: person | vendre | attendre
+t: je | vends | attends
+t: tu | vends | attends
+t: il, elle, on | vend | attend
+t: nous | vendons | attendons
+t: vous | vendez | attendez
+t: ils, elles | vendent | attendent
+- Listen for the last consonant | One person or several? With these verbs you can hear it. In the singular the last consonants are silent: *elle finit* (fee-NEE), *elle vend* (vahⁿ). In the plural the consonant before *-ent* is pronounced: *elles finissent* (fee-NEESS), *elles vendent* (vahⁿD). The letters *-ent* themselves are always silent on a verb.
+- The short ones: *partir*, *dormir*, *servir* | A few everyday verbs in *-ir* do not take *-iss-*. In the singular they lose the last consonant of their stem, in the plural it comes back: *je dors*, *nous dormons*. *Sortir* (to go out) and *sentir* (to feel, to smell) belong here too: *Ça sent bon* (That smells good). *Ouvrir* (to open) and *offrir* (to give as a gift) go their own way, with the endings of *-er* verbs: *j'ouvre*, *il ouvre*, *nous ouvrons*.
+t: person | partir | dormir | servir
+t: je | pars | dors | sers
+t: tu | pars | dors | sers
+t: il, elle, on | part | dort | sert
+t: nous | partons | dormons | servons
+t: vous | partez | dormez | servez
+t: ils, elles | partent | dorment | servent
+- *Prendre*, *mettre*, *dire* | These three are irregular and you need them every day. *Prendre* loses its *d* in the plural, and *ils prennent* has two *n*. *Vous dites* has no *-ez*; only two other verbs do that, *vous êtes* and *vous faites*. Their families follow them: *apprendre* (to learn) and *comprendre* go like *prendre*, *permettre* (to allow) and *promettre* (to promise) like *mettre*.
+t: person | prendre | mettre | dire
+t: je | prends | mets | dis
+t: tu | prends | mets | dis
+t: il, elle, on | prend | met | dit
+t: nous | prenons | mettons | disons
+t: vous | prenez | mettez | dites
+t: ils, elles | prennent | mettent | disent
+- What *prendre* and *mettre* can do | You "take" transport and also food and drink: *Je prends le métro* (I take the metro), *Je prends un café* (I'm having a coffee), *prendre une douche* (to take a shower). *Mettre* is to put, to put on and to set: *Elle met son manteau* (She puts on her coat), *mettre la table* (to set the table). For how long something takes you, say *Je mets dix minutes* (It takes me ten minutes).
+- With or without a little word | *Attendre* already means "to wait for", so nothing follows it: *J'attends le bus*, never *pour le bus*. *Répondre* works the other way round, it needs *à*: *Elle répond à la question* (She answers the question).
+d: Je ___ le travail à six heures. (finir) | finis | je: -is
+d: Nous ___ un dessert. (choisir) | choisissons | -iss- in the plural
+d: Les enfants ___ vite. (grandir) | grandissent | -
+d: Mon oncle ___ des vélos. (vendre) | vend | nothing is added after il and elle
+d: Vous ___ le bus ? (attendre) | attendez | -
+d: Je ___ demain matin. (partir) | pars | the t goes in the singular
+d: Les chats ___ sur le canapé. (dormir) | dorment | no -iss- in this group
+d: Mes parents ___ le train. (prendre) | prennent | two n
+d: Il fait froid, alors Luc ___ une écharpe. (mettre) | met | -
+d: Qu'est-ce que vous ___ ? (dire) | dites | like vous êtes, vous faites
+d: The film finishes at ten. (finir) | Le film finit à dix heures / Le film finit à vingt-deux heures | -
+d: What are you having? (to a friend, prendre) | Qu'est-ce que tu prends ? / Tu prends quoi ? / Que prends-tu ? | prendre for food and drink
+d: I'm waiting for the bus. | J'attends le bus / Moi, j'attends le bus | no word for "for"
+d: She isn't answering. | Elle ne répond pas | -
+d: I don't understand the question. | Je ne comprends pas la question | like prendre
+d: We're leaving tomorrow. (on, partir) | On part demain / Demain, on part | -
+d: They are selling the house. (ils) | Ils vendent la maison | you hear the d in the plural
+f: present : finir, choisir, attendre, partir, prendre, mettre, dire
+read: Le parapluie rouge
+> Nadia travaille au bureau des objets trouvés, dans une grande gare. || Nadia works at the lost property office in a big train station.
+> Les gens perdent tout : des clés, des gants, des téléphones et parfois une seule chaussure. || People lose everything: keys, gloves, phones and sometimes just one shoe.
+> Ils remplissent un papier, ils disent merci et ils partent. || They fill out a form, say thank you and leave.
+> Chaque lundi, à cinq heures, monsieur Petit descend du train et entre dans le bureau. || Every Monday, at five o'clock, Mr. Petit gets off the train and comes into the office.
+> M. Petit: Bonjour, madame. Je cherche mon parapluie rouge. Je perds tout ! || Mr. Petit: Good afternoon. I'm looking for my red umbrella. I lose everything!
+> Nadia: Voilà, monsieur. À lundi ? || Nadia: Here you are, sir. See you Monday?
+> Il prend le parapluie, il rougit et il sort. || He takes the umbrella, blushes and goes out.
+> Un lundi, une collègue de Nadia attend son train. Monsieur Petit descend, il met son parapluie sur une chaise, il attend un peu et il part. || One Monday, a colleague of Nadia's is waiting for her train. Mr. Petit gets off, puts his umbrella on a chair, waits a little and leaves.
+> La collègue entre dans le bureau : « Nadia, ton client ne perd pas son parapluie ! Il vient pour toi ! » || The colleague comes into the office: "Nadia, your customer isn't losing his umbrella! He comes for you!"
+> À cinq heures, monsieur Petit arrive. Nadia réfléchit une seconde. || At five o'clock, Mr. Petit arrives. Nadia thinks for a second.
+> Nadia: Votre parapluie est là, monsieur. Et moi, je finis à six heures. || Nadia: Your umbrella is here, sir. And I finish at six.
+> À six heures, ils sortent ensemble. Le parapluie rouge reste au bureau. || At six o'clock, they go out together. The red umbrella stays at the office.
+q: Where does Nadia work? | At the lost property office | In a shoe store / On a train / In an umbrella shop
+q: When does Mr. Petit come? | Every Monday at five | Every morning / On Fridays at six / Only once
+q: What does the colleague see? | He leaves his umbrella on a chair on purpose | He buys a new umbrella / He takes someone else's umbrella / He forgets his keys
+q: Why does Nadia say when she finishes? | She would like to see him after work | The office is closing / She is tired / He needs to hurry
+q: What happens to the umbrella at the end? | It stays at the office | He takes it home / The colleague takes it / It is lost on the train
+talk: You are ordering in a café with a friend before catching a train. Ask what the other is having, say what you choose, when you leave and what you are waiting for.

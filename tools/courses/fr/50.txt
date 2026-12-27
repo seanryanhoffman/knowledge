@@ -1,0 +1,95 @@
+name: Fluency for life
+goal: Clear out the last false friends and stubborn errors, and make a plan that keeps your French growing
+words: progresser, synonyme, orthographe, tournure, couramment, confus, corriger, erreur, progression, bilingue, maîtriser, prononcé, sous-titre, feuilleter, relire, lacune, motivé, correctement, routine, éventuellement, sensible, tenace, déclic, se rendre compte, commettre, fiable, déception, décevoir, grammaire, traducteur, assister, aisément, spontané, librement, compliment, perfection, savourer, interlocuteur, préjugé
+- False friends | English took thousands of words from French, and some of them have changed since. These are the ones that survive for years, because the sentence still sounds right to you.
+t: French | means | and the English look-alike is
+t: assister à | to attend | to assist: aider
+t: une déception | a disappointment | deception: une tromperie
+t: éventuellement | possibly, if need be | eventually: finalement, un jour
+t: sensible | sensitive | sensible: raisonnable
+t: rester | to stay | to rest: se reposer
+t: la monnaie | change, coins | money: l'argent
+t: une location | a rental | location: un endroit
+t: user | to wear out | to use: utiliser
+t: blesser | to injure | to bless: bénir
+t: un collège | a middle school | college: l'université
+t: ancien (before the noun) | former | ancient: antique, très vieux
+t: une phrase | a sentence | phrase: une expression
+- One English word, several in French | The last errors are often a choice that English never makes. "To leave" is *partir* (go away), *sortir* (go out), *quitter* (a person or a place) or *laisser* (leave behind). "Time" is *temps, fois* or *heure*. "To bring" is *apporter* for things and *amener* for people. "To return" is *revenir* (come back), *retourner* (go back), *rentrer* (go home) or *rendre* (give back). "To know" is *savoir* or *connaître*.
+- Mistakes that outlive the beginner | Read this list once a month and check your own last message against it.
+t: English in your head | say
+t: I am hot | J'ai chaud (never je suis chaud)
+t: I'm excited, I look forward to it | J'ai hâte (never je suis excité: that is sexual)
+t: I'm full | Je n'ai plus faim (not je suis plein)
+t: I miss you | Tu me manques
+t: I have been here for a year | Je suis ici depuis un an
+t: I visited my aunt | Je suis allé voir ma tante (visiter is for places)
+t: She is a teacher | Elle est prof (no une)
+t: It depends on you | Ça dépend de toi
+t: on Monday, on Mondays | lundi, le lundi (never sur)
+t: before eating | avant de manger
+t: a friend of mine | un ami à moi, un de mes amis
+- When they answer in English | It will happen, above all in Paris. It is not a grade. People want to be kind, to be quick, or to practice. Go on in French, calmly, and most of them will follow. *Je préfère continuer en français, si ça ne vous dérange pas* does it politely. When you are lost, stay in the language: *Vous pouvez répéter plus lentement ?*, *Comment on dit... ?*, *C'est un truc qui sert à...*. And tell your friends: *Reprends-moi quand je me trompe* (Correct me when I make a mistake).
+- How long it really takes | The US State Department counts 600 to 750 hours of class for French, with homework on top, and its students are picked and paid to learn. That buys solid professional French, not a native's ease. At an hour a day, reckon on two to three years. If you have finished these units, you probably read far better than you follow a noisy dinner. That is normal in French more than elsewhere, because so little of what is written is heard.
+- Listen, then listen again | Every day, on the way to something. Start with podcasts for learners, then the radio, then films. Put on French subtitles, never English ones, and later none. If you catch less than half, choose something easier. Once a week, take one minute of speech, write down every word and compare it with the text. Nothing else opens the ear so quickly, for you find out exactly which sounds you swallow.
+- Read a lot, and easy | Ten pages you enjoy beat one page with a dictionary. *L'Étranger* by Albert Camus is told in the *passé composé*, in short plain sentences. *Le Petit Prince*, the detective novels of Georges Simenon and the thin books of Annie Ernaux are good next steps. Look up a word only when it comes back a third time.
+- Speak, and keep it for good | Two half-hours a week with a real person will change you more than any app: a tutor, a language exchange, a neighbor. Between times, tell your day aloud or write five lines and have them corrected. You will reach a point where nothing seems to improve. Then change the material, not the language. If life gets in the way, ten minutes a day keep nearly everything alive.
+t: a week that works | how much
+t: listening | 20 minutes a day
+t: reading | 15 minutes before bed
+t: word review | 10 minutes a day
+t: conversation | twice a week, 30 minutes
+t: dictation | one minute of speech, once a week
+d: Il n'est pas venu à ma fête : quelle ___ ! (disappointment) | déception | not a trick
+d: Elle est très ___, elle pleure au cinéma. (sensitive) | sensible | -
+d: J'ai ___ à la réunion d'hier. (attended) | assisté | assister à
+d: Je n'ai qu'un billet de cinquante. Vous avez de la ___ ? (change, coins) | monnaie | -
+d: Elle a ___ son mari l'an dernier. (left: a person) | quitté | partir takes no object
+d: C'est la première ___ que je viens ici. (time) | fois | -
+d: J'ai rendu ___ à ma grand-mère. (visited) | visite | visiter is for places
+d: Tu peux ___ ta sœur à la fête, si tu veux. (bring: a person) | amener / emmener | apporter is for things
+d: Lave-toi les mains avant de ___. (manger) | manger | infinitive after de
+d: Ça dépend ___ toi. (on) | de | -
+d: I'm hot. | J'ai chaud | -
+d: I miss you. (tu) | Tu me manques | -
+d: I'm looking forward to seeing you. (tu, hâte) | J'ai hâte de te voir | -
+d: She is a doctor. (médecin) | Elle est médecin | no une
+d: I realized that I was dreaming in French. (se rendre compte, rêver) | Je me suis rendu compte que je rêvais en français / Je me suis rendu compte que j'étais en train de rêver en français | rendu never agrees here
+d: Correct me when I make a mistake. (tu, reprendre, se tromper) | Reprends-moi quand je me trompe | -
+d: If I had started earlier, I would speak better now. (commencer, plus tôt) | Si j'avais commencé plus tôt, je parlerais mieux maintenant / Si j'avais commencé plus tôt, maintenant je parlerais mieux / Je parlerais mieux maintenant si j'avais commencé plus tôt / Si j'avais commencé plus tôt, je parlerais mieux aujourd'hui | past condition, present result
+f: present : décevoir, reprendre, maîtriser, apercevoir
+f: commands : répéter, reprendre, finir, dire
+f: present subjunctive : savoir, pouvoir, comprendre
+read: La bataille du samedi
+> Quand je suis arrivé à Lyon, j'avais quarante et un ans, une valise et six ans de français appris le soir dans l'Ohio. || When I arrived in Lyon, I was forty-one, with a suitcase and six years of French learned at night in Ohio.
+> Le premier samedi, au marché, j'ai demandé un morceau de comté. J'avais répété ma phrase trois fois dans l'escalier. || The first Saturday, at the market, I asked for a piece of Comté cheese. I had practiced my sentence three times on the stairs.
+> « Of course! A little or a lot? » a répondu la fromagère. || "Of course! A little or a lot?" answered the woman who sold cheese.
+> J'ai dit : « Un peu, s'il vous plaît. » Elle a dit : « Here you are! » Et je suis rentré chez moi avec mon fromage et ma honte. || I said: "Un peu, s'il vous plaît." She said: "Here you are!" And I went home with my cheese and my shame.
+> Le samedi suivant, même chose. Je parlais français, elle parlait anglais, et aucun de nous deux ne voulait céder. || The next Saturday, the same thing. I spoke French, she spoke English, and neither of us would give in.
+> J'ai tout essayé. J'ai travaillé mes « r », j'ai acheté une écharpe, j'ai même râlé contre la pluie. || I tried everything. I worked on my r's, I bought a scarf, I even grumbled about the rain.
+> « Have a nice day! » || "Have a nice day!"
+> Mes amis avaient beau me dire qu'elle voulait être aimable, j'entendais chaque fois une note : peut mieux faire. || However often my friends told me that she was trying to be nice, each time I heard a grade: could do better.
+> Puis la vie s'est mise à parler plus fort que moi. J'ai eu un voisin bavard, une équipe de hand le mardi, un dentiste. || Then life began to speak louder than I did. I got a talkative neighbor, a handball team on Tuesdays, a dentist.
+> Je me trompais encore entre « le » et « la », mais je me disputais avec mon propriétaire sans préparer mes phrases. || I still mixed up "le" and "la", but I argued with my landlord without preparing my sentences.
+> Un samedi de mars, la fromagère avait l'air ailleurs. || One Saturday in March, the cheese seller seemed to be somewhere else.
+> « Ça ne va pas ? » ai-je demandé. || "Is something wrong?" I asked.
+> « Si, si. C'est ma fille. Elle se marie à Boston, et je prends l'avion demain pour la première fois. Je vais rencontrer toute la famille. » || "No, no. It's my daughter. She's getting married in Boston, and tomorrow I'm taking a plane for the first time. I'm going to meet the whole family."
+> Elle me parlait français. Je ne m'en suis rendu compte qu'au milieu de sa phrase. || She was speaking French to me. I only noticed it in the middle of her sentence.
+> J'ai gagné, me suis-je dit. Trois ans de guerre, et j'ai gagné. || I've won, I said to myself. Three years of war, and I've won.
+> Alors elle a posé son couteau. || Then she put down her knife.
+> « Et mon anglais ? Franchement. Ça fait trois ans que je m'entraîne avec vous. » || "And my English? Honestly. I've been practicing with you for three years."
+> Je l'ai regardée. Pendant trois ans, j'avais cru qu'elle me donnait des notes. Elle faisait ses devoirs. || I looked at her. For three years I had believed that she was giving me grades. She was doing her homework.
+> « Je n'avais que le samedi, moi, a-t-elle ajouté. Vous étiez mon seul Américain. » || "Saturday was all I had," she added. "You were my only American."
+> Je lui ai dit la vérité : son anglais était très bon, et il m'avait rendu malheureux. Elle a ri si fort que toute la queue s'est retournée. || I told her the truth: her English was very good, and it had made me miserable. She laughed so hard that the whole line turned around.
+> Depuis son retour, nous avons un accord. Le premier samedi du mois est en anglais, les autres sont en français. || Since her return we have had an agreement. The first Saturday of the month is in English, the others are in French.
+> Elle me reprend quand je me trompe de genre, et je la reprends quand elle oublie un « s ». || She corrects me when I get a gender wrong, and I correct her when she forgets an s.
+> L'autre jour, un touriste hésitait devant les fromages, un petit papier à la main. « Je... voudrais... » || The other day a tourist was hesitating in front of the cheeses, a little piece of paper in his hand. "Je... voudrais..."
+> Elle a ouvert la bouche, elle m'a vu, elle a soupiré. || She opened her mouth, she saw me, she sighed.
+> Et elle lui a répondu en français, très lentement. || And she answered him in French, very slowly.
+q: Pourquoi le narrateur avait-il honte, le premier samedi ? | On lui avait répondu en anglais | Il n'avait pas d'argent / Il avait oublié sa phrase / Il n'aimait pas le fromage
+q: Que croyait-il quand la fromagère parlait anglais ? | Qu'elle jugeait son français | Qu'elle était américaine / Qu'elle était pressée / Qu'elle ne l'aimait pas
+q: Pourquoi parlait-elle anglais, en réalité ? | Pour s'entraîner | Pour vendre plus cher / Pour se moquer de lui / Pour plaire à sa fille
+q: Quel accord ont-ils trouvé ? | Une langue chaque samedi, selon la semaine | Toujours le français / Toujours l'anglais / Ne plus se parler
+q: Pourquoi répond-elle en français au touriste ? | Pour lui laisser sa chance | Elle a oublié son anglais / Il est français / Elle est en colère
+talk: Tell the tutor the story of your French: how you began, your most embarrassing mistake, what you would do differently if you started again, and what you are going to do every week from now on.
+ok: Lyon, Ohio, Boston, comté, hand, Of, course, little, or, lot, Here, you, are, Have, nice, day, Petit, Prince, Albert, Camus, Étranger, Georges, Simenon, Annie, Ernaux

@@ -1,0 +1,70 @@
+name: Getting there
+goal: Say how you travel, how far it is, and ask the way
+words: 高铁, 公交车, 公共汽车, 车票, 打车, 堵车, 骑, 上车, 下车, 出发, 航班, 行李, 行李箱, 船, 停, 路口, 红绿灯, 问路, 往, 拐, 公里, 参观, 旅行, 慢慢, 同事
+- 去 and the place, with nothing between | English goes "to" a place. Chinese just goes there: *我 去 北京。* (I'm going to Beijing.) *去* leads away from where you are, *来* comes toward the speaker: *你 什么时候 来 我 家？* (When are you coming to my place?) What you go for comes next, again with no "to": *我 去 超市 买 牛奶。* (I'm going to the supermarket to buy milk.)
+- How you travel comes first | Things are told in the order they happen: first you take the subway, then you get there. So it is *我 坐 地铁 去 公司* (I take the subway to the office), never *我 去 公司 坐 地铁*, which would mean that you go to the office in order to ride the subway. The whole order is: who, when, how, where, what for. *我 明天 坐 高铁 去 上海 看 朋友。* (Tomorrow I'm taking the fast train to Shanghai to see friends.)
+t: how | meaning
+t: 坐 地铁 | to take the subway (坐, to sit, for anything you ride as a passenger)
+t: 坐 高铁 | to take the high-speed train
+t: 坐 飞机 | to fly, to take a plane
+t: 开车 | to drive
+t: 打车 | to take a taxi
+t: 骑 自行车 | to ride a bike (骑, to sit with a leg on each side)
+t: 走路 | to walk
+- Asking how: 怎么 | *怎么* stands right before the verb: *你 怎么 去 机场？* (How are you getting to the airport?) The answer is a means of transport. When you are standing in the street and need the route, ask with *走*: *去 火车站 怎么 走？* (How do I get to the train station?) Start with *请问* to be polite.
+- From ... to ... | *从* is "from" and *到* is "to", for places and for times: *从 北京 到 上海* (from Beijing to Shanghai), *从 九 点 到 五 点* (from nine to five). To say how long it takes, use *要*: *从 我 家 到 机场 要 一 个 小时。* (It takes an hour from my home to the airport.) The question is *要 多 长 时间？* or, shorter, *要 多久？*
+- How far apart: 离 and a number | You know *离* from *我 家 离 公司 很 远。* (My home is far from the office.) A distance can take the place of *远*: *我 家 离 公司 五 公里。* (My home is five kilometers from the office.) To ask, say *离 这儿 多 远？* (How far is it from here?) English speakers like to put *从* here, but *从* is for where a trip starts, *离* for how far apart two places are.
+- Giving directions | *往* (toward) comes before the direction, and the verb comes last: *往 前 走* (go ahead), *往 左 拐* (turn left), *往 右 拐* (turn right). *一直* is "straight on, all the way". *到 了 路口 往 右 拐* means "when you get to the intersection, turn right".
+- Sound: the many voices of e | The letter e is said in different ways, depending on its neighbors. On its own it is not "ay" and not "ee", but an "uh" made far back, with the lips spread: *车* (chē). Next to i or ü it is the "e" of "yet". And in -ian it is the letter a that turns into this "e": *前* (qián) sounds like "chyen".
+t: written | say | words
+t: -e | "uh", far back | 车 (chē), vehicle; 热 (rè), hot
+t: -ie, -üe | "yeh" as in "yet" | 街 (jiē), street; 月 (yuè), month
+t: -ei | "ay" as in "day" | 飞 (fēi), to fly; 北 (běi), north
+t: -en, -eng | "uh" plus n or ng | 门 (mén), door; 等 (děng), to wait
+t: -ian | "yen" | 前 (qián), in front; 边 (biān), side
+- Characters: walking and feet | Two parts tell you that legs are at work. *走* (to walk) stands at the left and stretches its foot under the rest: *起* (to get up), *超* (to overtake). *足* is a foot, and it makes itself narrow at the left. The other part usually gives a hint at the sound, sometimes only a faint one after three thousand years.
+t: character | meaning | the sound part
+t: 起 qǐ | to get up | 己 (jǐ)
+t: 超 chāo | to overtake (超市, supermarket) | 召 (zhào)
+t: 跑 pǎo | to run | 包 (bāo)
+t: 跳 tiào | to jump | 兆 (zhào)
+t: 踢 tī | to kick | 易 (yì)
+t: 路 lù | road | 各 (gè), hardly a hint anymore
+d: 我 每天 ___ 地铁 去 上班。 (take) | 坐 | 坐 for anything you ride as a passenger
+d: 她 ___ 自行车 去 学校。 (rides) | 骑 | -
+d: 你 ___ 去 机场？坐 地铁 还是 打车？ (how) | 怎么 | right before the verb
+d: 从 北京 ___ 上海 要 五 个 小时。 (to) | 到 | 从 ... 到 ...
+d: 我 家 ___ 公司 很 近。 (away from) | 离 | distance takes 离, not 从
+d: 我 去 超市 ___ 牛奶。 (to buy) | 买 | no word for "to"
+d: 从 这儿 到 火车站 ___ 半 个 小时。 (takes) | 要 / 需要 | -
+d: 到 了 路口 ___ 左 拐。 (toward) | 往 / 向 | -
+d: 请问，去 地铁站 怎么 ___？ (asking for the route) | 走 | 走 for the route
+d: I take the subway to the office. (公司) | 我 坐 地铁 去 公司 / 我 坐 地铁 到 公司 | how before where
+d: How do I get to the train station? (you are in the street) | 火车站 怎么 走？ / 去 火车站 怎么 走？ / 到 火车站 怎么 走？ / 请问，火车站 怎么 走？ / 请问，去 火车站 怎么 走？ / 请问，到 火车站 怎么 走？ / 怎么 去 火车站？ / 我 怎么 去 火车站？ / 火车站 怎么 去？ | -
+d: My home is far from the school. (很) | 我 家 离 学校 很 远 / 我 的 家 离 学校 很 远 | -
+d: I'm driving to the bank. | 我 开车 去 银行 | -
+d: They are walking to the park. | 他们 走路 去 公园 / 他们 走 着 去 公园 / 他们 走路 到 公园 | -
+d: It takes two hours from here to the airport. (这儿) | 从 这儿 到 机场 要 两 个 小时 / 从 这里 到 机场 要 两 个 小时 / 从 这儿 到 机场 需要 两 个 小时 / 从 这里 到 机场 需要 两 个 小时 | 两 before a measure word
+d: Go straight ahead. (一直, 往) | 一直 往 前 走 / 往 前 一直 走 / 请 一直 往 前 走 | -
+d: Tomorrow I'm flying to Beijing to see friends. (看) | 我 明天 坐 飞机 去 北京 看 朋友 / 明天 我 坐 飞机 去 北京 看 朋友 / 我 明天 飞 北京 看 朋友 / 明天 我 飞 北京 看 朋友 | when, how, where, what for
+f: measure words : 自行车, 飞机, 票, 路
+f: pinyin : 车, 街, 飞, 前, 旅行
+read: 谁 先 到？
+ok: 小王[Xiǎo Wáng], 小李[Xiǎo Lǐ], 小张[Xiǎo Zhāng]
+> 下班 以后，三 个 同事 去 一 家 新 饭馆 吃 火锅。 || After work three colleagues are going to a new restaurant to eat hot pot.
+> 饭馆 离 公司 八 公里。最后 一 个 到 的 人 请客。 || The restaurant is eight kilometers from the office. The last one to arrive pays for everybody.
+> 小王 开车 去。小李 坐 地铁 去，从 公司 到 饭馆 要 坐 六 站。 || Xiao Wang goes by car. Xiao Li takes the subway: it is six stops from the office to the restaurant.
+> 小张 骑 自行车 去。两 个 同事 都 笑 了。 || Xiao Zhang goes by bike. Both colleagues laugh.
+> 可是 路上 堵车 了，小王 的 车 四十 分钟 没 动。 || But there is a traffic jam, and Xiao Wang's car doesn't move for forty minutes.
+> 小李 忘 了 下车，坐 到 了 机场！ || Xiao Li forgets to get off and rides all the way to the airport!
+> 小张 一直 往 前 骑，在 第二 个 路口 往 右 拐，半 个 小时 就 到 了。 || Xiao Zhang rides straight ahead, turns right at the second intersection and is there in just half an hour.
+> 她 看 了 看 饭馆 的 门，给 两 个 同事 打 了 电话。 || She looks at the restaurant's door and calls her two colleagues.
+> 小张: 你们 慢慢 来，今天 不用 请客。 || Xiao Zhang: Take your time. Nobody has to pay today.
+> 小王: 为什么？ || Xiao Wang: Why?
+> 小张: 今天 是 星期一，饭馆 休息！ || Xiao Zhang: It's Monday. The restaurant is closed!
+q: How far is the restaurant from the office? | Eight kilometers | Six kilometers / Two stops / Half a kilometer
+q: Who has to pay for dinner? | Whoever arrives last | Whoever arrives first / The one with the car / Everybody for themselves
+q: What happens to Xiao Li? | He misses his stop | He gets stuck in traffic / He loses his ticket / He turns the wrong way at an intersection
+q: Who arrives first? | The one on the bike | The one in the car / The one on the subway / All three together
+q: Why does nobody have to pay? | The restaurant is closed on Mondays | The restaurant is free today / Nobody is hungry / Xiao Zhang has already paid
+talk: You are at your hotel in Beijing and want to see the Great Wall. Ask the person at the front desk how to get there, how far it is, how long it takes and what is the most convenient way, then repeat the directions.

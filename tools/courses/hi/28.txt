@@ -1,0 +1,67 @@
+name: Do help, do wait: noun plus करना
+goal: Use the hundreds of verbs that Hindi builds from a noun
+words: इस्तेमाल, तलाश, तय, पीछा, सामना, माँग, जाँच, अनुवाद, परिचय, समर्थन, विरोध, सम्मान, स्वीकार, सहन, ज़िक्र, घोषणा, हमला, अभ्यास, प्रयोग, रक्षा, देखभाल, पालन, चर्चा, प्रयास, समाप्त, हासिल, प्रवेश, इंतज़ार करना, याद करना, याद आना, याद दिलाना, ध्यान देना, ध्यान रखना, मना करना, पता चलना, पता लगाना, महसूस करना, ख़त्म करना, बंद करना, माफ़ करना
+- The verb factory | Hindi has only a few hundred simple verbs. For everything else it takes a noun or adjective and adds *करना* (to do): *साफ़ करना* (to clean), *कोशिश करना* (to try), *फ़ोन करना* (to phone). New ones are made every day, also from English: *डाउनलोड करना*, *बुक करना*. If you don't know a verb, this is a good guess.
+- Help of someone: का or की | With many of these the person or thing belongs to the noun, as in "do the help of Meena": *मीना की मदद करना*. Whether you need *का* or *की* depends on the noun, so learn it together with the noun.
+t: with की | with का
+t: की मदद करना, to help | का इंतज़ार करना, to wait for
+t: की तारीफ़ करना, to praise | का इस्तेमाल करना, to use
+t: की देखभाल करना, to look after | का सामना करना, to face
+t: की तलाश करना, to search for | का पीछा करना, to chase
+t: की शिकायत करना, to complain about | का विरोध करना, to oppose
+- Wait for me, help me | So "me" becomes "my": *मेरा इंतज़ार करो* (Wait for me), *मेरी मदद करो* (Help me). *मेरे लिए इंतज़ार करो* is the English sentence in disguise. In the past the verb follows the noun: *मैंने उसकी मदद की*, *मैंने उसका इंतज़ार किया*.
+- Without का | With others the noun has melted into the verb, and the real object counts: *मैंने काम शुरू किया* (I started the work), but *मैंने फ़िल्म शुरू की*. So do *बंद करना*, *साफ़ करना*, *पसंद करना*, *याद करना*, *तय करना* and *महसूस करना*. *इस्तेमाल करना* can do both: *इसका इस्तेमाल करो* or *इसे इस्तेमाल करो*.
+- With से, को or पर | A third group ties the person on with a small word of its own. English gives no help here.
+t: से | को | पर
+t: से बात करना, to talk to | को फ़ोन करना, to phone | पर भरोसा करना, to trust
+t: से शादी करना, to marry | को माफ़ करना, to forgive | पर ध्यान देना, to pay attention to
+t: से वादा करना, to promise | को मना करना, to forbid | पर हमला करना, to attack
+- Someone does it, or it happens | Swap *करना* for *होना*, and nobody is doing it any more: *मैंने दुकान बंद की* (I closed the shop), *दुकान बंद हुई* (The shop closed). English uses one verb for both, so look for the doer. "The movie started" is *फ़िल्म शुरू हुई*, because the movie did not start anything.
+- Not only करना | *देना*, *लेना*, *रखना*, *खाना* and *बोलना* build such verbs too: *धोखा देना* (to deceive), *हिस्सा लेना* (to take part), *ध्यान रखना* (to take care), *क़सम खाना* (to swear, "eat an oath"), *डाँट खाना* (to get a scolding), *झूठ बोलना* (to lie).
+- The families of याद and पता | Two small nouns give you a whole set of verbs. "I miss you" is one of them: *मुझे तुम्हारी याद आती है*, word for word "your memory comes to me".
+t: याद, memory | पता, knowledge
+t: याद है, remember | पता है, know
+t: याद करना, learn by heart, think of | पता करना, find out, ask
+t: याद आना, come to mind, be missed | पता चलना, learn, get to know
+t: याद दिलाना, remind | पता लगाना, trace, discover
+d: मैंने मीना ___ मदद की। (का or की) | की | मदद is feminine
+d: हम बस ___ इंतज़ार कर रहे हैं। (का or की) | का | इंतज़ार is masculine
+d: ___ मदद करो! (मैं) | मेरी | the help of me
+d: कल मैंने दो घंटे उसका इंतज़ार ___। (करना) | किया | it follows इंतज़ार
+d: सबने उस लड़के की तारीफ़ ___। (करना) | की | it follows तारीफ़
+d: कल फ़िल्म नौ बजे शुरू ___। (करना or होना) | हुई | nobody named: it happened
+d: मज़दूरों ने दस बजे काम शुरू ___। (करना or होना) | किया | the workers did it
+d: मीना अगले साल राहुल ___ शादी करेगी। (the small word) | से | to marry "with"
+d: मैं ऐसे लोगों ___ भरोसा नहीं करता। (the small word) | पर | to trust "on"
+d: सड़क पार करते समय गाड़ियों पर ध्यान ___! (तुम) | दो / देना | ध्यान देना
+d: मुझे अपने गाँव की बहुत याद ___ है। (I miss it) | आती / आ रही | the memory comes
+d: मुझे कल ही पता ___ कि वह बीमार है। (I found out) | चला | पता चलना
+d: Wait for me. (तुम, इंतज़ार) | मेरा इंतज़ार करो / मेरा इंतज़ार करना | not मेरे लिए
+d: Meena helped us. (मदद) | मीना ने हमारी मदद की / मीना ने हमारी मदद की है / मीना ने हमारी मदद की थी | की, because मदद is feminine
+d: I am trying. (कोशिश; a woman speaking) | मैं कोशिश कर रही हूँ | -
+d: Remind me tomorrow. (तुम, याद दिलाना) | मुझे कल याद दिलाना / कल मुझे याद दिलाना / मुझे कल याद दिला देना / कल मुझे याद दिला देना | the plain verb, for later
+d: Don't use my phone. (तुम, इस्तेमाल) | मेरे फ़ोन का इस्तेमाल मत करो / मेरा फ़ोन इस्तेमाल मत करो / मेरे फ़ोन का इस्तेमाल मत करना / मेरा फ़ोन इस्तेमाल मत करना | both ways are right
+d: The meeting is over. (मीटिंग, ख़त्म, होना + जाना) | मीटिंग ख़त्म हो गई / मीटिंग ख़त्म हो गई है | it happened, so होना
+f: simple past : करना, होना, देना
+f: commands : करना, देना, रखना
+ok: रहीम
+read: रेडियो की मरम्मत
+> रहीम भाई की दुकान में पुरानी चीज़ों की मरम्मत होती है: पंखे, घड़ियाँ, रेडियो। || In Rahim's shop old things are repaired: fans, clocks, radios.
+> एक दिन एक बुज़ुर्ग ने आकर मेज़ पर एक रेडियो रख दिया। "भाई, इसने कल से बोलना बंद कर दिया है," उन्होंने शिकायत की। || One day an elderly man came and put a radio on the table. "Brother, since yesterday it has stopped talking," he complained.
+> "मैं चालीस साल से इसका इस्तेमाल कर रहा हूँ। सुबह से रात तक समाचार सुनता हूँ।" || "I have been using it for forty years. I listen to the news from morning till night."
+> रहीम भाई ने रेडियो खोलकर जाँच की। फिर उन्होंने अपनी हँसी रोकने की कोशिश की। || Rahim opened the radio and checked it. Then he tried to hold back his laughter.
+> "दादा जी, आपके घर में और कौन रहता है?" "बस मेरी पत्नी। क्यों?" "वे दिन भर क्या करती हैं?" || "Grandfather, who else lives in your house?" "Just my wife. Why?" "What does she do all day?"
+> बुज़ुर्ग ने याद करने की कोशिश की। "पता नहीं," वे बोले। "मैंने कभी ध्यान नहीं दिया। शायद वे कुछ लिखती हैं।" || The old man tried to remember. "I don't know," he said. "I never paid attention. Maybe she writes something."
+> "मैं कल तक इसे ठीक कर दूँगा," रहीम भाई ने वादा किया। "लेकिन एक शर्त है: आज शाम अपनी पत्नी से बात कीजिए।" || "I will fix it by tomorrow," Rahim promised. "But there is one condition: talk to your wife this evening."
+> अगले दिन रहीम भाई ने उनका इंतज़ार किया, लेकिन वे नहीं आए। वे पूरे एक हफ़्ते बाद आए, और इस बार उनकी पत्नी भी साथ थीं। || The next day Rahim waited for him, but he did not come. He came a whole week later, and this time his wife was with him.
+> "माफ़ कीजिए," उन्होंने कहा। "हम बातें करने लगे, और मैं रेडियो को भूल गया। आपको पता है, वे कविताएँ लिखती हैं! मुझे चालीस साल बाद पता चला।" || "I'm sorry," he said. "We started talking, and I forgot about the radio. Do you know, she writes poems! I found out after forty years."
+> "मरम्मत के कितने पैसे हुए?" "कुछ नहीं," रहीम भाई ने जवाब दिया। "रेडियो ख़राब नहीं था। उसमें बस बैटरी नहीं थी।" || "How much is the repair?" "Nothing," answered Rahim. "The radio wasn't broken. There was just no battery in it."
+> बुज़ुर्ग चौंक गए। "लेकिन बैटरी किसने निकाली?" || The old man was startled. "But who took out the battery?"
+> उनकी पत्नी ने अपना पर्स खोला और दो बैटरियाँ मेज़ पर रख दीं। || His wife opened her purse and put two batteries on the table.
+> "मैंने चालीस साल इंतज़ार किया," उन्होंने कहा। "फिर मैंने तय किया कि अब मेरी बारी है।" || "I waited for forty years," she said. "Then I decided that now it's my turn."
+q: बुज़ुर्ग ने क्या शिकायत की? | रेडियो नहीं बोलता | उनकी पत्नी नहीं बोलतीं / दुकान बंद है / घड़ी ख़राब है
+q: रहीम भाई ने कौन-सी शर्त रखी? | पत्नी से बात कीजिए | पहले पैसे दीजिए / नया रेडियो ख़रीदिए / कल मत आइए
+q: बुज़ुर्ग एक हफ़्ते बाद क्यों आए? | वे पत्नी से बातें करने लगे थे | वे बीमार हो गए थे / दुकान बंद थी / उन्हें रास्ता याद नहीं था
+q: उन्हें अपनी पत्नी के बारे में क्या पता चला? | कि वे कविताएँ लिखती हैं | कि वे रेडियो सुनती हैं / कि वे दुकान में काम करती हैं / कि वे बीमार हैं
+q: रेडियो क्यों बंद हो गया था? | पत्नी ने बैटरी निकाली थी | बैटरी पुरानी थी / वह गिर गया था / उसमें पानी था
+talk: You are leaving for a month and a friend will look after your apartment. Ask for help, explain what they should use, close, clean and pay attention to, what they must not forget, and whom to phone if something happens.

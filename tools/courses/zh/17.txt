@@ -1,0 +1,65 @@
+name: Things that changed: the other 了
+goal: Say what is new, what is over, and what is about to happen
+words: 变, 变化, 变成, 改变, 长大, 出生, 成为, 毕业, 搬, 搬家, 小时候, 就要, 停止, 困, 醒, 减肥, 开学, 放学, 放假, 假期, 春节, 老板, 几年, 年纪, 当时, 终于
+- 了 at the end: the situation is new | You know *了* after a verb: the action is done. At the end of a sentence *了* says something else: things are different from before. *下雨 了。* (It's raining, and it wasn't a moment ago.) *我 饿 了。* (I'm hungry now.) *天 黑 了。* (It has gotten dark.) English needs words such as "now", "already", "has become" for it.
+- No verb needed | Ages, times, seasons and dates can take *了* by themselves, because they are always moving on: *他 五 岁 了。* (He is five now.) *十 点 了，睡觉 吧。* (It's ten already, let's go to bed.) *春天 了。* (It's spring.)
+- Not anymore: 不 ... 了 | *不* or *没有* with *了* at the end means that something has stopped: *我 不 抽烟 了。* (I don't smoke anymore.) *没有 牛奶 了。* (There's no milk left.) Mind the difference between *没* and *不*: one is about what didn't happen, the other about a new decision or state.
+t: Chinese | English
+t: 他 没 来。 | He didn't come.
+t: 他 不 来 了。 | He isn't coming after all.
+t: 我 不 住 这儿。 | I don't live here.
+t: 我 不 住 这儿 了。 | I don't live here anymore.
+- About to: 快 ... 了 | A change that is just around the corner has *快*, *要*, *快要* or *就要* before the verb and *了* at the end: *火车 快 开 了！* (The train is about to leave!) *要 下雨 了。* (It's going to rain any minute.) With an exact time use *就要*, not *快要*: *她 明天 就要 走 了。* (She is leaving tomorrow already.)
+- Both 了 in one sentence | With a length of time or a number, one *了* closes the matter, two leave it open up to now: *我 学 了 两 年 中文。* (I studied Chinese for two years. It may be long ago.) *我 学 了 两 年 中文 了。* (I've been studying Chinese for two years, and I still am.) Unit 27 comes back to this.
+- Said a hundred times a day | Many short everyday phrases live on this *了*: something begins, ends or is enough.
+t: phrase | when you say it
+t: 走 了！ | Let's go. Or: I'm off.
+t: 来 了！ | Coming! (someone knocks or calls)
+t: 好 了。 | Done. All right, that's enough.
+t: 太 好 了！ | Great!
+t: 别 说 了。 | Stop talking. Say no more.
+t: 算 了。 | Forget it. Never mind.
+- 变, 变成, 长大 | *变* is "to turn, to change", with an adjective: *天气 变 冷 了。* (The weather has turned cold.) Before a noun it is *变成*: *水 变成 了 冰。* (The water has turned into ice.) In *长大* (to grow up) the character *长[zhǎng]* is said zhǎng, "to grow", not cháng, "long": *孩子 长大 了。* (The child has grown up.)
+- Characters: bamboo | Before there was paper and plastic, China wrote on bamboo, ate with it, and stored and counted things with it. *竹* (bamboo) is squeezed flat along the top of a character, like two little twigs side by side. In *笔* it sits on *毛* (hair): a writing brush. In *算* it is the sticks people did their sums with, so *算 了* is something like "stop counting".
+t: character | meaning | under the bamboo
+t: 笔 bǐ | pen | 毛, hair
+t: 筷 kuài | chopstick (筷子) | 快 (kuài), the sound
+t: 箱 xiāng | box, case (冰箱, refrigerator) | 相 (xiāng), the sound
+t: 篮 lán | basket (篮球, basketball) | 监 (jiān), a rough sound
+t: 算 suàn | to count, to work out | an old counting tool in two hands
+d: 天 黑 ___，我们 回家 吧。 (it has become dark) | 了 | a new situation
+d: 我 以前 抽烟，现在 ___ 抽 了。 (not anymore) | 不 | -
+d: 冰箱 里 ___ 牛奶 了。 (there is no ... left) | 没有 / 没 | -
+d: 快 上车，火车 ___ 开 了！ (is about to) | 快 / 要 / 快要 / 就要 / 马上 要 / 马上 就要 | -
+d: 她 下 个 月 ___ 结婚 了。 (is about to; there is an exact time) | 就要 / 要 | not 快要 with an exact time
+d: 你 儿子 几 岁 ___？ (by now) | 了 | -
+d: 我 学 了 两 年 中文 ___，我 还 想 学。 (and I'm still at it) | 了 | the second 了 brings it up to now
+d: 现在 是 冬天，水 ___ 了 冰。 (has turned into) | 变成 | 变成 before a noun
+d: 他 说 他 明天 ___ 来 了。 (isn't coming after all) | 不 | -
+d: I'm not hungry anymore. | 我 不 饿 了 | -
+d: It's eight o'clock already. (three characters) | 八 点 了 | no verb needed
+d: My daughter is six now. (岁) | 我 女儿 六 岁 了 / 我 的 女儿 六 岁 了 / 我 女儿 现在 六 岁 了 / 我 女儿 已经 六 岁 了 / 我 女儿 今年 六 岁 了 | -
+d: The movie is about to start. (快) | 电影 快 开始 了 / 电影 快要 开始 了 / 电影 很 快 就要 开始 了 | -
+d: The weather has turned cold. (变) | 天气 变 冷 了 / 天 变 冷 了 | -
+d: She doesn't live here anymore. (这儿) | 她 不 住 这儿 了 / 她 不 住 在 这儿 了 / 她 不 在 这儿 住 了 / 她 已经 不 住 这儿 了 / 她 已经 不 住 在 这儿 了 / 她 现在 不 住 这儿 了 / 她 现在 不 住 在 这儿 了 | -
+d: The children have grown up. (孩子 们) | 孩子 们 长大 了 / 孩子 们 都 长大 了 / 孩子 们 已经 长大 了 / 孩子 们 都 已经 长大 了 | -
+d: He didn't come. | 他 没 来 / 他 没有 来 | it didn't happen: 没, no 了
+f: pinyin : 长大, 变化, 筷子, 冰箱, 毕业
+read: 一 碗 面
+ok: 多少钱, 那天, 老家[lǎojiā], 面馆[miànguǎn]
+> 我 十 年 没 回 老家 了。今年 春节，我 坐 高铁 回去 了。 || I hadn't been back to my hometown for ten years. This Spring Festival I went back on the fast train.
+> 老家 变 了。小路 变成 了 大路，我 的 小学 变成 了 超市。 || My hometown had changed. The little path had turned into a big road, my elementary school into a supermarket.
+> 天 快 黑 了，我 饿 了。马路 对面 有 一 家 小 面馆，门口 的 灯 还 开 着。 || It was getting dark and I was hungry. Across the street there was a small noodle place, and the light at the door was still on.
+> 老板 的 头发 都 白 了。他 看 了 我 一会儿。 || The owner's hair had gone all white. He looked at me for a while.
+> 老板: 你 是 李 老师 的 儿子 吧？长[zhǎng] 这么 高 了！ || Owner: You're Teacher Li's son, aren't you? You've gotten so tall!
+> 我: 您 还 记得 我？ || Me: You still remember me?
+> 老板: 记得！你 小时候 每天 放学 以后 都 来 吃 面。 || Owner: Of course! When you were little you came to eat noodles every day after school.
+> 我 吃 了 两 碗。十 年 了，味道 没 变。 || I ate two bowls. After ten years, the taste hadn't changed.
+> 我: 我 吃饱 了。一共 多少钱？ || Me: I'm full. How much is it altogether?
+> 老板: 今天 的 两 碗 二十 块，还有 十 年 前 的 一 碗，五 块。那天 你 忘 了 带 钱！ || Owner: Twenty kuai for today's two bowls, and five for the one ten years ago. You forgot to bring money that day!
+q: How long had the man been away from his hometown? | Ten years | Two years / Five years / One year
+q: What is his old school now? | A supermarket | A noodle restaurant / A train station / A road
+q: Why does the owner know him? | He came to eat there as a child | He is the owner's son / They took the same train / He was the owner's teacher
+q: What has not changed? | The taste of the noodles | The road / The owner's hair / The school
+q: How much does he have to pay in all? | Twenty-five kuai | Twenty kuai / Five kuai / Fifteen kuai
+talk: You run into an old classmate you haven't seen for ten years. Tell each other what has changed in your lives: work, home, family, habits you no longer have, and what is about to happen.

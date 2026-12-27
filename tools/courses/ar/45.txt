@@ -1,0 +1,89 @@
+name: Idioms and proverbs
+goal: Understand what people mean when they talk in pictures, and say the right formula at the right moment
+words: فَرَج, عِبْرَة, أُحْجِيَّة, مَحْصُول, جَهِلَ, جَهْل, رَفِيق, عَزَاء, وَاسَى, جُثْمَان, عِتَاب, عَاتَبَ, إِكْرَام, طَمَع, سَرَاب, شَوْك, سَاذَج, سَذَاجَة, مَكْر, مُرُوءَة, شَهَامَة, حَسْرَة, وَلِيمَة, خَيْل, صَمِيم, تَفْسِير, أَحْمَق, ذُلّ, سَيْل, زَوَال, أُكْذُوبَة
+- The body speaks | Many idioms live in the body, and most are an iḍāfa of the type "light of blood". The first word agrees with the person: *هُوَ خَفِيفُ الدَّم*, *هِيَ خَفِيفَةُ الدَّم* (He is, she is funny and charming).
+t: Arabic | literally | meaning
+t: ثَقِيلُ الدَّم | heavy of blood | unfunny, a bore
+t: طَوِيلُ اللِّسَان | long of tongue | insolent, gossiping
+t: عَلَى الرَّأْسِ وَالْعَيْن | on the head and the eye | with the greatest pleasure
+t: مِنْ كُلِّ قَلْبِي | from my whole heart | with all my heart
+t: عَلَى قَدَمٍ وَسَاق | on a foot and a leg | in full swing
+- Pictures that every newspaper uses | You can't guess these, so learn each with its story. The one about Hunayn the shoemaker and his slippers you have read in unit 26.
+t: Arabic | literally | meaning
+t: عَادَ بِخُفَّيْ حُنَيْن | he came back with Hunayn's slippers | he came back empty-handed
+t: وَضَعَ النِّقَاطَ عَلَى الْحُرُوف | he put the dots on the letters | he made things clear
+t: زَادَ الطِّينَ بِلَّة | he made the mud wetter | he made things worse
+t: ضَرَبَ عُصْفُورَيْنِ بِحَجَر | he hit two birds with a stone | the same as in English
+t: بَلَغَ السَّيْلُ الزُّبَى | the flood has reached the hilltops | enough is enough
+t: لَا نَاقَةَ لِي فِيهَا وَلَا جَمَل | I have no camel in it, female or male | it is none of my business
+- How a proverb is built | It is short, it is balanced, and it often rhymes. The past tense stands for what is always true: *مَنْ جَدَّ وَجَدَ* (Whoever tries hard finds), *مَنْ زَرَعَ حَصَدَ* (Whoever sows reaps). In other proverbs there is no verb at all: *الْجَارُ قَبْلَ الدَّار* (The neighbor before the house: choose your neighbors first). After *رُبَّ* (many a) the noun takes *-in*: *رُبَّ أَخٍ لَكَ لَمْ تَلِدْهُ أُمُّكَ* (You may have a brother your mother did not bear).
+- Six to know by heart | Say them aloud until the rhythm is yours.
+t: proverb | meaning
+t: الصَّبْرُ مِفْتَاحُ الْفَرَج | Patience is the key to relief
+t: خَيْرُ الْكَلَامِ مَا قَلَّ وَدَلَّ | The best speech is what is short and to the point
+t: خَيْرُ الْأُمُورِ أَوْسَاطُهَا | The best of things are the middle ones: nothing to excess
+t: الْعَيْنُ بَصِيرَةٌ وَالْيَدُ قَصِيرَة | The eye sees far, but the arm is short: I would love to, but I can't afford it
+t: لِكُلِّ جَوَادٍ كَبْوَة | Every fine horse stumbles: anybody can make a mistake
+t: الْوِقَايَةُ خَيْرٌ مِنَ الْعِلَاج | Prevention is better than cure
+- The right words at the right moment | Arabic has a fixed formula for almost everything that happens to people, and often a fixed answer. Leaving it out feels colder than getting it wrong.
+t: moment | you say | the answer
+t: someone is ill | سَلَامَتُكَ! (to a man) | اللَّهُ يُسَلِّمُكَ
+t: a wedding, a new job | مُبَارَك! | بَارَكَ اللَّهُ فِيكَ
+t: after a haircut or a bath | نَعِيمًا! | أَنْعَمَ اللَّهُ عَلَيْكَ
+t: before or after a meal | بِالْهَنَاءِ وَالشِّفَاء | شُكْرًا
+t: a death | أَعْظَمَ اللَّهُ أَجْرَكُمْ | شَكَرَ اللَّهُ سَعْيَكُمْ
+- God in everyday sentences | *إِنْ شَاءَ اللَّهُ* belongs to every sentence about the future, *الْحَمْدُ لِلَّهِ* to every good state of affairs, *مَا شَاءَ اللَّهُ* to praise, so that no envy clings to it. Muslims, Christians and people who never pray all say them. *إِنْ شَاءَ اللَّهُ* is a sincere yes; only the tone tells you when it is a polite "we'll see".
+- Using them well | Put one proverb where the point is, not three in a row. You can announce it: *كَمَا يُقَالُ* (as they say), *وَكَمَا يَقُولُ الْمَثَل* (as the proverb says). Often half is enough, because everybody can finish it: *رُبَّ أَخٍ لَكَ...* or *الْعَيْنُ بَصِيرَة...*
+- In Cairo | Egypt has thousands of proverbs of its own, and they fall in every conversation.
+t: Cairo | sound | meaning
+t: الْقِرْد فِي عِين أُمُّه غَزَال | il-ʾird fi ʿēn ummu ghazāl | In his mother's eye the monkey is a gazelle
+t: إِيد لِوَحْدَهَا مَا تْسَقَّفْش | īd liwaḥdaha ma tsaʾʾafsh | One hand alone doesn't clap
+t: اِلِّي فَات مَات | illi fāt māt | What's past is dead: let it go
+d: لَا تَغْضَبْ وَانْتَظِرْ قَلِيلًا، فَالصَّبْرُ مِفْتَاحُ ___. ("relief", with الـ) | الْفَرَج | -
+d: بَحَثَ عَنْ عَمَلٍ سَنَةً كَامِلَةً وَعَادَ بِخُفَّيْ ___. (the man's name) | حُنَيْن | empty-handed
+d: رُبَّ ___ لَكَ لَمْ تَلِدْهُ أُمُّكَ. (أَخ, with its ending) | أَخٍ | -in after رُبَّ
+d: هٰذِهِ مُشْكِلَتُهُمْ، لَا نَاقَةَ لِي فِيهَا وَلَا ___. (the other animal) | جَمَل | -
+d: زُرْتُ جَدِّي وَاشْتَرَيْتُ الْخُبْزَ فِي طَرِيقِي، فَضَرَبْتُ ___ بِحَجَر. (عُصْفُور, two) | عُصْفُورَيْنِ | the object: -ayn
+d: مَنْ جَدَّ ___. (the second half of the proverb) | وَجَدَ | the past for what is always true
+d: أُخْتُكَ ___ الدَّمِ وَالْجَمِيعُ يُحِبُّهَا. ("light", so: charming) | خَفِيفَةُ | it agrees with the sister
+d: لَمْ أَفْهَمْ قَصْدَك. ضَعِ النِّقَاطَ ___ الْحُرُوف. (preposition) | عَلَى | -
+d: The neighbor before the house. (the proverb) | الْجَارُ قَبْلَ الدَّار | -
+d: Whoever sows reaps. (the proverb, in the past tense) | مَنْ زَرَعَ حَصَدَ | -
+d: We will meet tomorrow, God willing. (سَـ, اِلْتَقَى) | سَنَلْتَقِي غَدًا إِنْ شَاءَ اللَّهُ / إِنْ شَاءَ اللَّهُ سَنَلْتَقِي غَدًا | -
+d: He made things worse. ("he made the mud wetter") | زَادَ الطِّينَ بِلَّة / لَقَدْ زَادَ الطِّينَ بِلَّة | -
+d: She came back empty-handed. (عَادَ; the slippers) | عَادَتْ بِخُفَّيْ حُنَيْن / لَقَدْ عَادَتْ بِخُفَّيْ حُنَيْن | -
+d: Your friend is sick. Wish him well in one word. | سَلَامَتُكَ / سَلَامَتَكَ | -
+d: I thank you with all my heart. (to a woman) | أَشْكُرُكِ مِنْ كُلِّ قَلْبِي | -
+d: The best speech is what is short and to the point. (the proverb) | خَيْرُ الْكَلَامِ مَا قَلَّ وَدَلَّ | -
+f: present : جَهِلَ, عَادَ, وَافَقَ
+f: past : عَاتَبَ, جَدَّ, وَاسَى
+read: وَافَقَ شَنٌّ طَبَقَة
+> كَانَ شَنٌّ مِنْ أَذْكَى الْعَرَب، وَلَمْ يَكُنْ مُتَزَوِّجًا. وَكُلَّمَا سُئِلَ عَنِ السَّبَبِ قَالَ: «وَاللَّهِ لَأَطُوفَنَّ فِي الْبِلَادِ حَتَّى أَجِدَ امْرَأَةً مِثْلِي!» || Shann was one of the cleverest of the Arabs, and he was not married. Whenever he was asked why, he said: "By God, I will wander through the land until I find a woman like me!"
+> وَفِي أَحَدِ أَسْفَارِهِ الْتَقَى بِشَيْخٍ يَقْصِدُ الْقَرْيَةَ نَفْسَهَا، فَسَارَا مَعًا، كُلٌّ عَلَى جَمَلِهِ. || On one of his journeys he met an old man who was heading for the same village, so they traveled together, each on his camel.
+> سَأَلَهُ شَنٌّ بَعْدَ قَلِيل: «أَتَحْمِلُنِي أَمْ أَحْمِلُكَ؟» || After a little while Shann asked him: "Will you carry me, or shall I carry you?"
+> اِسْتَغْرَبَ الشَّيْخُ وَقَالَ: «يَا جَاهِل! أَنْتَ رَاكِبٌ وَأَنَا رَاكِب، فَكَيْفَ يَحْمِلُ أَحَدُنَا الْآخَر؟» فَسَكَتَ شَنّ. || The old man was puzzled and said: "You fool! You are riding and I am riding, so how can one of us carry the other?" Shann said nothing.
+> وَسَارَا سَاعَةً لَا يُسْمَعُ فِيهَا إِلَّا صَوْتُ الْجِمَال، وَبَدَا الطَّرِيقُ طَوِيلًا جِدًّا. || They rode for an hour in which nothing was heard but the sound of the camels, and the road seemed very long.
+> وَقُرْبَ الْقَرْيَةِ مَرَّا بِحَقْلِ قَمْحٍ جَاءَ وَقْتُ حَصَادِهِ، فَسَأَلَ شَنّ: «أَتَظُنُّ أَنَّ هٰذَا الْقَمْحَ قَدْ أُكِلَ أَمْ لَا؟» || Near the village they passed a field of wheat that was ready to be harvested, and Shann asked: "Do you think this wheat has been eaten or not?"
+> قَالَ الشَّيْخ: «أَنْتَ تَرَاهُ أَمَامَكَ فِي الْحَقْل، وَتَسْأَلُ هَلْ أُكِلَ؟» وَقَالَ فِي نَفْسِهِ إِنَّ رَفِيقَهُ أَحْمَق. || The old man said: "You see it in front of you in the field, and you ask whether it has been eaten?" And he said to himself that his companion was an idiot.
+> ثُمَّ مَرَّتْ بِهِمَا جَنَازَة. نَظَرَ إِلَيْهَا شَنٌّ طَوِيلًا وَسَأَلَ: «أَحَيٌّ صَاحِبُهَا أَمْ مَيِّت؟» || Then a funeral passed by them. Shann looked at it for a long time and asked: "Is the man in it alive or dead?"
+> صَاحَ الشَّيْخ: «مَا رَأَيْتُ أَجْهَلَ مِنْكَ! هَلْ يَحْمِلُ النَّاسُ الْأَحْيَاءَ إِلَى الْقُبُور؟» || The old man cried: "I have never seen anyone more ignorant than you! Do people carry the living to their graves?"
+> أَرَادَ شَنٌّ أَنْ يُوَدِّعَهُ، وَلٰكِنَّ الشَّيْخَ لَمْ يَقْبَلْ. فَالضَّيْفُ ضَيْف، وَإِنْ كَانَ أَحْمَق. فَأَخَذَهُ إِلَى بَيْتِهِ. || Shann wanted to say goodbye to him, but the old man would not accept that. A guest is a guest, even if he is an idiot. So he took him to his house.
+> وَكَانَتْ لِلشَّيْخِ بِنْتٌ اسْمُهَا طَبَقَة. قَالَ لَهَا عِنْدَ الْبَاب: «جِئْتُكِ الْيَوْمَ بِأَغْبَى رَجُلٍ فِي بِلَادِ الْعَرَب! أَكْرِمِيهِ بِالطَّعَام، وَلَا تَسْأَلِيهِ عَنْ شَيْء.» || The old man had a daughter named Tabaqa. He said to her at the door: "Today I've brought you the stupidest man in all Arabia! Treat him to a good meal, and don't ask him anything."
+> ثُمَّ حَكَى لَهَا الْأَسْئِلَةَ الثَّلَاثَةَ وَهُوَ يَضْحَكُ. || Then he told her the three questions, laughing.
+> لَمْ تَضْحَكْ طَبَقَة. قَالَتْ: «مَا هٰذَا بِجَاهِلٍ يَا أَبِي. أَمَّا سُؤَالُهُ الْأَوَّلُ فَمَعْنَاهُ: هَلْ تُحَدِّثُنِي أَمْ أُحَدِّثُكَ، حَتَّى لَا نَشْعُرَ بِطُولِ الطَّرِيق؟ || Tabaqa did not laugh. She said: "This man is no fool, Father. His first question means: Will you talk to me, or shall I talk to you, so that we don't feel how long the road is?
+> وَأَمَّا الْقَمْح، فَقَدْ أَرَادَ أَنْ يَعْرِفَ هَلْ بَاعَهُ أَصْحَابُهُ قَبْلَ الْحَصَادِ وَأَكَلُوا ثَمَنَهُ. || As for the wheat, he wanted to know whether its owners had sold it before the harvest and used up the money.
+> وَأَمَّا الْجَنَازَة، فَقَدْ سَأَلَ هَلْ تَرَكَ الْمَيِّتُ أَوْلَادًا يَعِيشُ بِهِمِ اسْمُهُ.» || And as for the funeral, he was asking whether the dead man had left children through whom his name lives on."
+> سَكَتَ الشَّيْخُ طَوِيلًا، ثُمَّ خَرَجَ إِلَى ضَيْفِهِ وَقَالَ كَأَنَّهُ فَكَّرَ فِي الْأَمْرِ وَحْدَهُ: «أَتُحِبُّ أَنْ أُفَسِّرَ لَكَ أَسْئِلَتَكَ؟» وَفَسَّرَهَا وَاحِدًا وَاحِدًا. || The old man was silent for a long time. Then he went out to his guest and said, as if he had thought about the matter by himself: "Would you like me to explain your questions to you?" And he explained them one by one.
+> وَانْتَظَرَ أَنْ يَمْدَحَهُ ضَيْفُهُ. || And he waited for his guest to praise him.
+> اِبْتَسَمَ شَنٌّ وَقَالَ: «هٰذَا كَلَامٌ جَمِيل، وَلٰكِنَّهُ لَيْسَ كَلَامَك. فَمَنْ صَاحِبُهُ؟» قَالَ الشَّيْخ: «اِبْنَتِي.» || Shann smiled and said: "These are fine words, but they are not your words. So whose are they?" The old man said: "My daughter's."
+> فَطَلَبَ شَنٌّ أَنْ يَتَزَوَّجَهَا. أَمَّا طَبَقَة، فَلَمْ تَسْأَلْهُ عَنْ مَالِهِ، بَلْ سَأَلَتْهُ سُؤَالًا قَصِيرًا لَمْ يَفْهَمْهُ أَبُوهَا، فَضَحِكَ الِاثْنَانِ طَوِيلًا. || So Shann asked to marry her. As for Tabaqa, she did not ask him about his money but asked him a short question that her father did not understand, and the two of them laughed for a long time.
+> وَلَمَّا رَجَعَ بِهَا إِلَى أَهْلِهِ وَعَرَفُوا ذَكَاءَهَا، قَالُوا: «وَافَقَ شَنٌّ طَبَقَة.» || When he brought her back to his family and they saw how clever she was, they said: "Shann has met his match in Tabaqa."
+> وَمَا زَالَ الْعَرَبُ يَقُولُونَ ذٰلِكَ كُلَّمَا الْتَقَى اثْنَانِ كَأَنَّ أَحَدَهُمَا خُلِقَ لِلْآخَر. || And the Arabs still say it whenever two people meet who seem made for each other.
+> أَمَّا الشَّيْخ، فَلَعَلَّهُ صَارَ يَسْأَلُ كُلَّ مَنْ يُرَافِقُهُ فِي الطَّرِيق: «أَتَحْمِلُنِي أَمْ أَحْمِلُكَ؟» || As for the old man, perhaps he took to asking everyone who kept him company on the road: "Will you carry me, or shall I carry you?"
+q: لِمَاذَا كَانَ شَنٌّ يُسَافِرُ فِي الْبِلَاد؟ | لِيَجِدَ امْرَأَةً تُشْبِهُهُ | لِيَبِيعَ الْجِمَال / لِيَزُورَ أَهْلَهُ / لِيَشْتَرِيَ الْقَمْح
+q: مَا مَعْنَى «أَتَحْمِلُنِي أَمْ أَحْمِلُكَ؟» | مَنْ يَبْدَأُ الْحَدِيث؟ | مَنْ جَمَلُهُ أَقْوَى؟ / مَنْ يَدْفَعُ الْمَال؟ / مَنْ يَعْرِفُ الطَّرِيق؟
+q: مَاذَا أَرَادَ شَنٌّ أَنْ يَعْرِفَ عَنِ الْقَمْح؟ | هَلْ بِيعَ قَبْلَ الْحَصَاد | هَلْ طَعْمُهُ لَذِيذ / مَنْ زَرَعَهُ / مَتَى سَيُحْصَدُ
+q: كَيْفَ عَرَفَ شَنٌّ أَنَّ الشَّيْخَ لَمْ يَفْهَمِ الْأَسْئِلَةَ وَحْدَهُ؟ | قَالَ لَهُ إِنَّ هٰذَا لَيْسَ كَلَامَهُ | سَمِعَ الْبِنْتَ مِنْ وَرَاءِ الْبَاب / أَخْبَرَهُ أَهْلُ الْقَرْيَة / رَأَى الشَّيْخَ يَقْرَأُ كِتَابًا
+q: مَتَى يَقُولُ النَّاسُ «وَافَقَ شَنٌّ طَبَقَة»؟ | عِنْدَمَا يَلْتَقِي اثْنَانِ مُتَشَابِهَان | عِنْدَمَا يَمُوتُ شَخْصٌ كَرِيم / عِنْدَمَا يَضِيعُ الْمُسَافِر / عِنْدَمَا يَرْبَحُ التَّاجِر
+talk: You sit at a long family dinner in Amman: one guest has been ill, one has just got married, one tells you about a business that failed. Say the right formula to each, comfort the unlucky one with a proverb, and explain an English proverb to the table.
+ok: حُنَيْن, لَأَطُوفَنَّ, شَنٌّ, طَبَقَة

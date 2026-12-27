@@ -1,0 +1,51 @@
+name: What is going on now
+goal: Say what you and others are doing right now, and how long you have been doing it
+words: बुलाना, भेजना, ढूँढना, पड़ोसी, चुप, शांत, आजकल, बजना, बजाना, चिल्लाना, कूदना, खींचना, फेंकना, उबलना, उबालना, सजाना, जलना, जलाना, उड़ना, लेटना, घंटी, पतंग, सीढ़ी, मोहल्ला, भीड़, गली, लगातार, अचानक, आसपास, केक, नाचना
+- Three pieces | For something that is going on at this moment, Hindi puts three pieces in a row: the bare verb without *-ना*, then *रहा*, then *हूँ*, *है*, *हैं* or *हो*. *मैं चाय पी रहा हूँ* is "I am drinking tea". The bare verb never changes; the other two do.
+t: who | a man, or men | a woman, or women
+t: मैं | कर रहा हूँ | कर रही हूँ
+t: वह, यह | कर रहा है | कर रही है
+t: तुम | कर रहे हो | कर रही हो
+t: आप, हम, वे | कर रहे हैं | कर रही हैं
+- रहा follows the doer | *रहा* behaves like an adjective in *-ā*: *रहा* for one man or a masculine thing, *रहे* for several or for respect, *रही* for everything feminine. So a woman always says *मैं जा रही हूँ*. Things have a gender too: *फ़ोन बज रहा है* (the phone is ringing), but *घंटी बज रही है* (the bell is ringing).
+- Every day or right now | English and Hindi draw the same line here. *मैं चाय पीता हूँ* means that I drink tea in general; *मैं चाय पी रहा हूँ* means that the cup is in my hand. *आजकल* (these days) goes with the second one: *आजकल मैं हिंदी सीख रही हूँ*. Knowing and wanting are not actions in progress, so say *मैं राहुल को जानता हूँ*, never *जान रहा हूँ*.
+- Plans that are fixed | As in English, the same form serves for a plan: *मैं कल दिल्ली जा रहा हूँ* (I'm going to Delhi tomorrow). And *आ रहा हूँ* or *अभी आ रही हूँ* is what people call out for "Coming!".
+- For two years | English needs "have been doing" when something started earlier and still goes on. Hindi keeps the form for now and adds *से* to the time: *मैं दो साल से हिंदी सीख रहा हूँ* (I have been learning Hindi for two years), *वह एक घंटे से सो रही है* (She has been sleeping for an hour). The usual mistake is to use *के लिए* for this "for".
+- Sitting, standing, lying | English uses "-ing" for a position, but in Hindi someone who is sitting has already sat down. So it is *मीरा बैठी है* (Mira is sitting), *राहुल खड़ा है* (Rahul is standing) and *वह लेटा है* (He is lying down), with no *रहा*. *मीरा बैठ रही है* means that she is lowering herself into the chair at this second.
+- Not going | *नहीं* stands before the verb: *मैं नहीं जा रहा हूँ*. In speech the last word usually falls away after *नहीं*, and the sentence is just as correct: *मैं नहीं जा रहा* (I'm not going), *वह नहीं आ रही* (She isn't coming).
+d: मैं चाय ___। (पीना, a man speaking) | पी रहा हूँ | रहा for a man
+d: मैं खाना ___। (बनाना, a woman speaking) | बना रही हूँ | रही for a woman
+d: बच्चे छत पर ___। (खेलना) | खेल रहे हैं | several: रहे हैं
+d: राहुल, तुम क्या ___? (करना) | कर रहे हो | तुम: रहे हो
+d: दादी जी ___। (सोना) | सो रही हैं | हैं for respect
+d: बाहर बारिश ___। (होना) | हो रही है | बारिश is feminine
+d: आसमान में दो पतंगें ___। (उड़ना) | उड़ रही हैं | पतंग is feminine
+d: मैं दो साल ___ हिंदी सीख रहा हूँ। (for) | से | since, not के लिए
+d: अनिल दरवाज़े पर ___ है। (standing) | खड़ा / खड़ा हुआ | a position, so no रहा
+d: मैं राहुल को ___। (know, a man speaking) | जानता हूँ | knowing is not an action in progress
+d: What are you doing? (तुम, to a man) | तुम क्या कर रहे हो? / क्या कर रहे हो? | -
+d: The bell is ringing. | घंटी बज रही है | घंटी is feminine
+d: My neighbors are shouting. (चिल्लाना) | मेरे पड़ोसी चिल्ला रहे हैं | -
+d: I'm not going. (a woman speaking) | मैं नहीं जा रही हूँ / मैं नहीं जा रही / मैं जा नहीं रही हूँ / मैं जा नहीं रही | हूँ may go after नहीं
+d: Mira is sitting on the chair. | मीरा कुर्सी पर बैठी है / मीरा कुर्सी पर बैठी हुई है | already seated: no रही
+d: She is coming tomorrow. | वह कल आ रही है / वो कल आ रही है / कल वह आ रही है / कल वो आ रही है | a fixed plan
+d: I have been waiting for an hour. (इंतज़ार करना) | मैं एक घंटे से इंतज़ार कर रहा हूँ / मैं एक घंटे से इंतज़ार कर रही हूँ | the form for now, with से
+f: continuous : करना, जाना, पीना, खेलना, सोना, बजाना
+read: ऊपर कौन है?
+> रात के दस बज रहे हैं। बाहर बारिश हो रही है और मीना अपने कमरे में पढ़ रही है। || It is ten at night. It is raining outside and Meena is reading in her room.
+> अचानक ऊपर से आवाज़ आती है। कोई चल रहा है। लेकिन ऊपर का मकान ख़ाली है! || Suddenly a sound comes from above. Someone is walking. But the apartment upstairs is empty!
+> मीना अपने दोस्त राहुल को फ़ोन करती है। || Meena phones her friend Rahul.
+> मीना: राहुल, तुम क्या कर रहे हो? || Meena: Rahul, what are you doing?
+> राहुल: मैं... मैं घर पर हूँ। टीवी देख रहा हूँ। तुम इतना धीरे क्यों बोल रही हो? || Rahul: I ... I'm at home. I'm watching TV. Why are you speaking so softly?
+> मीना: ऊपर कोई है! कोई हँस रहा है, और कोई मेज़ खींच रहा है। मैं पुलिस को फ़ोन कर रही हूँ। || Meena: There is someone upstairs! Someone is laughing, and someone is dragging a table. I'm calling the police.
+> राहुल: नहीं, नहीं! पुलिस नहीं! मैं आ रहा हूँ। || Rahul: No, no! Not the police! I'm coming.
+> एक मिनट बाद घंटी बजती है। राहुल दरवाज़े पर खड़ा है। || One minute later the bell rings. Rahul is standing at the door.
+> मीना: तुम एक मिनट में यहाँ? तुम्हारा घर तो बहुत दूर है! || Meena: You, here in one minute? But your house is very far away!
+> राहुल हँस रहा है। उसके हाथ में एक केक है। उसके पीछे सब पड़ोसी खड़े हैं और गा रहे हैं। || Rahul is laughing. There is a cake in his hand. Behind him all the neighbors are standing and singing.
+> राहुल: हम तीन घंटे से ऊपर का कमरा सजा रहे हैं। जन्मदिन मुबारक, मीना! || Rahul: We have been decorating the room upstairs for three hours. Happy birthday, Meena!
+q: What is Meena doing at ten at night? | Reading | Watching TV / Sleeping / Cooking
+q: Why do the sounds surprise her? | Nobody lives upstairs | It is raining / The neighbors are away on a trip / Her phone isn't working
+q: What does Rahul say he is doing? | Watching TV at home | Reading / Decorating a room / Calling the police
+q: Why doesn't Rahul want the police? | He is upstairs with the neighbors | He is afraid of them / They are too far away / He is a thief
+q: How long have they been decorating? | Three hours | One minute / One hour / Since morning
+talk: A friend calls you while you are sitting on the roof of your building. Tell them what you are doing, what you see, what the neighbors, the children and the animals are doing right now, and how long you have been learning Hindi.

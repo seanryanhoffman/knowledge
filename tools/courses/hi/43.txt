@@ -1,0 +1,82 @@
+name: The Urdu layer
+goal: Understand film songs and couplets, and use the words that love and longing have brought into Hindi
+words: लफ़्ज़, महफ़िल, हुस्न, आरज़ू, लम्हा, वफ़ा, बेवफ़ा, तनहा, दरिया, साहिल, हसरत, जुदाई, नूर, महबूब, महबूबा, अरमान, परिंदा, रूह, अक्स, तक़दीर, ख़ामोशी, शिद्दत, क़यामत, ख़ाक, हमसफ़र, इज़हार, अदब, रौनक़, मुकम्मल, साया, शोहरत, ज़ालिम, गुज़ारिश, इश्क़, शायर, शायरी, ग़ज़ल, नादान, हालात, दास्तान
+- One language in two coats | Hindi and Urdu share their grammar and nearly all their everyday words. Urdu is written in the Arabic script and takes its learned words from Persian and Arabic. Hindi is written in Devanagari and takes them from Sanskrit. When somebody buys onions, nobody can tell which of the two it is. When somebody falls in love, it is Urdu, also in films that call themselves Hindi.
+t: plain word | word of the songs | English
+t: प्यार | इश्क़, मोहब्बत | love
+t: शब्द | लफ़्ज़ | word
+t: सुंदरता | हुस्न | beauty
+t: पल | लम्हा | moment
+t: किनारा | साहिल | shore
+t: अकेला | तनहा | alone
+t: आँसू | अश्क | tear
+t: इच्छा | आरज़ू, ख़्वाहिश | wish
+- The dots matter here | *क़, ख़, ग़, ज़* and *फ़* are the sounds of the borrowed words. Many Hindi speakers say *क़लम* and *ग़ज़ल* with a plain *क* and *ग*, and nobody minds. But *ज़* and *फ़* are heard everywhere, and a singer or an actor makes all five. If you want to recite, learn them.
+- "Of" the other way round: -ए- | Persian puts the owned thing first and ties it to the owner with a short *-ए-*. So the order is that of English "pain of the heart", and *का* turns it round. It works for a noun with its adjective too. Do not build new ones. Learn the ready-made ones.
+t: Persian order | with का | English
+t: दर्द-ए-दिल | दिल का दर्द | pain of the heart
+t: शाम-ए-ग़म | ग़म की शाम | evening of sorrow
+t: अंदाज़-ए-बयाँ | कहने का अंदाज़ | way of saying things
+t: दिल-ए-नादाँ | नादान दिल | naive heart
+- "And" as -ओ- | The sister of *-ए-* is *-ओ-* (and): *आब-ओ-हवा* is literally "water and air" and means climate, *अजीब-ओ-ग़रीब* is "strange and curious", *जान-ओ-दिल* "life and heart". These you may use anywhere, also over tea.
+- Pieces from Persian | Unit 42 had the Sanskrit pieces. These are the Persian ones, and they sit in hundreds of ordinary words.
+t: piece | what it does | examples | English
+t: बे- | without | बेवफ़ा, बेवजह | unfaithful, for no reason
+t: ना- | not | नामुमकिन, नापसंद | impossible, disliked
+t: हम- | sharing the same | हमसफ़र, हमदर्द | fellow traveler, one who feels with you
+t: बद- | bad | बदक़िस्मत, बदबू | unlucky, stench
+t: -दार | who has or keeps | दुकानदार, ईमानदार | shopkeeper, honest
+t: -ख़ाना | place for | दवाख़ाना, डाकख़ाना | pharmacy, post office
+- Plurals from Arabic | Some words brought their own plural along. In plain Hindi *लफ़्ज़ों में* and *हाल* do the job, but these are common enough to know: *लफ़्ज़, अल्फ़ाज़* (words), *हाल, हालात* (circumstances), *ख़याल, ख़यालात* (thoughts), *जज़्बा, जज़्बात* (feelings). *अख़बार* (newspaper) is by origin just the plural of *ख़बर* (news).
+- Short forms of the songs | Verse needs short words. In a song *पर* becomes *पे*, *एक* becomes *इक*, *बिना* becomes *बिन*, and *अगर* becomes *गर*: *तेरे बिन* is "without you". The beloved is often masculine in form, even when a man sings to a woman. That is a habit of the old poetry, not a mistake.
+- How a ghazal works | A *ग़ज़ल* is a string of couplets, each called a *शेर* and each a little world of its own. The first two lines, and then every second line, end in the same words, and just before them comes the rhyme. In the ghazal of the reading below the words are *क्या है* and the rhymes *हुआ, दवा, बुरा*. In the last couplet the poet names himself. Mirza Ghalib of Delhi (1797-1869) begins another one like this:
+t: Ghalib | in English
+t: हज़ारों ख़्वाहिशें ऐसी कि हर ख़्वाहिश पे दम निकले | Thousands of longings, such that each could take my last breath away.
+t: बहुत निकले मेरे अरमान लेकिन फिर भी कम निकले | Many of my wishes came true, and still they were too few.
+d: दर्द-ए-दिल का मतलब है "दिल ___ दर्द"। (the small word) | का | the owner comes last in Persian
+d: शाम-ए-ग़म का मतलब है "ग़म की ___"। (the missing noun) | शाम | -
+d: जो वफ़ा न करे, वह ___ है। (बे-) | बेवफ़ा | -
+d: जो सफ़र में साथ चले, वह ___ है। (हम-) | हमसफ़र | -
+d: जो मुमकिन नहीं, वह ___ है। (ना-) | नामुमकिन | -
+d: मैं इस शहर में बिल्कुल ___ हूँ। (the song word for अकेला) | तनहा | -
+d: तुम्हारे साथ बिताया हर ___ याद है। (the song word for पल) | लम्हा | -
+d: इस समय देश के ___ ठीक नहीं हैं। (Arabic plural of हाल) | हालात | -
+d: ग़ज़ल की दो पंक्तियों को ___ कहते हैं। (couplet) | शेर | -
+d: तेरे ___ यह घर सूना है। (बिना, as in a song) | बिन | -
+d: मुंबई की आब-ओ-___ मुझे अच्छी नहीं लगी। (climate) | हवा | water and air
+d: What is the medicine for this pain? (दर्द, दवा) | इस दर्द की दवा क्या है? / इस दर्द की क्या दवा है? | -
+d: I have fallen in love with you. (मुझे, तुम, प्यार, हो जाना) | मुझे तुमसे प्यार हो गया है / मुझे तुमसे प्यार हो गया / मुझे तुम से प्यार हो गया है / मुझे तुम से प्यार हो गया | प्यार comes to you, with से
+d: Silence also says something. (ख़ामोशी) | ख़ामोशी भी कुछ कहती है | -
+d: I have no words for this. (इसके लिए, मेरे पास, अल्फ़ाज़) | इसके लिए मेरे पास अल्फ़ाज़ नहीं हैं / मेरे पास इसके लिए अल्फ़ाज़ नहीं हैं / इसके लिए मेरे पास कोई अल्फ़ाज़ नहीं हैं / मेरे पास इसके लिए कोई अल्फ़ाज़ नहीं हैं | अल्फ़ाज़ is plural
+d: Don't break my heart. (तुम, दिल, तोड़ना) | मेरा दिल मत तोड़ो / मेरा दिल मत तोड़ना / मेरा दिल न तोड़ो / मेरा दिल न तोड़ना | -
+f: cases : लफ़्ज़, ग़ज़ल, परिंदा, आँसू
+f: subjunctive : तोड़ना, मिलना, लिखना
+read: ग़ालिब की दवा
+> पुरानी दिल्ली की एक तंग गली में नसरीन की दवा की दुकान थी। || In a narrow lane of Old Delhi Nasreen had a pharmacy.
+> एक सर्द शाम को एक बूढ़े आदमी ने उसके सामने एक पर्चा रखा। उस पर किसी डॉक्टर का नाम नहीं था, सिर्फ़ दो पंक्तियाँ थीं: || One cold evening an old man put a slip of paper in front of her. There was no doctor's name on it, only two lines:
+> दिल-ए-नादाँ तुझे हुआ क्या है / आख़िर इस दर्द की दवा क्या है || Naive heart, what has happened to you? / What, after all, is the medicine for this pain?
+> "यह तो ग़ालिब का शेर है," नसरीन ने कहा। "माफ़ कीजिए, यह दवा हमारे पास नहीं है।" || "But this is a couplet by Ghalib," said Nasreen. "I'm sorry, we don't have this medicine."
+> "मुझे मालूम है," बूढ़े ने अदब से कहा। "फिर भी पूछना ज़रूरी था।" || "I know," said the old man courteously. "Still, I had to ask."
+> अगली शाम वह फिर आया। फिर वह रोज़ आने लगा: वही वक़्त, वही पर्चा, वही जवाब। || The next evening he came again. Then he began to come every day: the same time, the same slip, the same answer.
+> दुकान का लड़का हँसता था। "मैडम, यह आदमी पागल है।" || The shop boy laughed. "Ma'am, this man is crazy."
+> "पागल नहीं है," नसरीन ने कहा। "उसे किसी चीज़ का इंतज़ार है।" || "He isn't crazy," said Nasreen. "He is waiting for something."
+> एक दिन तेज़ बारिश हो रही थी और दुकान में कोई ग्राहक नहीं था। नसरीन ने बूढ़े को बिठाया और पूछा, "आप यह शेर रोज़ क्यों लाते हैं?" || One day it was raining hard and there was no customer in the shop. Nasreen had the old man sit down and asked, "Why do you bring this couplet every day?"
+> कुछ देर ख़ामोशी रही। फिर उसने कहा, "मैं और मेरी बीवी सलमा चालीस साल इसी गली में साथ रहे। || For a while there was silence. Then he said, "My wife Salma and I lived together in this very lane for forty years.
+> हमारा एक खेल था। मैं किसी ग़ज़ल का एक शेर लिखकर उसके तकिये पर रख देता था, और वह उसी ग़ज़ल के किसी शेर से जवाब देती थी। || We had a game. I would write down a couplet from some ghazal and put it on her pillow, and she would answer with a couplet from the same ghazal.
+> पिछली सर्दियों में मैंने यह शेर लिखा था। लेकिन उसी रात उसकी तबीयत बिगड़ गई, और..." || Last winter I wrote this couplet. But that same night she fell ill, and ..."
+> उसने अपनी बात पूरी नहीं की। "जवाब अब तक नहीं आया," वह बस इतना बोला। || He didn't finish his sentence. "The answer has not come yet," was all he said.
+> उस रात नसरीन को नींद नहीं आई। उसने अपनी दादी की पुरानी किताब निकाली और पूरी ग़ज़ल पढ़ी, शुरू से आख़िर तक। || That night Nasreen could not sleep. She took out her grandmother's old book and read the whole ghazal, from beginning to end.
+> अगली शाम बूढ़े ने हमेशा की तरह अपना पर्चा रखा। || The next evening the old man put down his slip as always.
+> नसरीन ने उसके सामने गरम चाय का एक प्याला रखा, और साथ में एक बिल। बिल पर कोई क़ीमत नहीं थी। उस पर लिखा था: || Nasreen put a cup of hot tea in front of him, and with it a bill. There was no price on the bill. On it was written:
+> मैंने माना कि कुछ नहीं 'ग़ालिब' / मुफ़्त हाथ आए तो बुरा क्या है || I grant you, Ghalib is worth nothing; / but if you get him for free, where is the harm?
+> बूढ़े ने उसे एक बार पढ़ा, फिर दोबारा। उसकी आँखें भर आईं, और साथ ही वह हँस पड़ा। || The old man read it once, then once again. His eyes filled with tears, and at the same time he burst out laughing.
+> "सलमा भी यही लिखती," उसने कहा। || "Salma would have written exactly this," he said.
+> उसके बाद वह पर्चा लेकर कभी नहीं आया। लेकिन चाय पीने वह रोज़ आता है, || After that he never came with the slip again. But he comes every day to drink tea,
+> और जाते-जाते एक नया शेर छोड़ जाता है। जवाब अब दुकान का लड़का ढूँढ़ता है। || and on his way out he leaves behind a new couplet. It is the shop boy now who looks for the answer.
+q: बूढ़े आदमी के पर्चे पर क्या लिखा था? | ग़ालिब का एक शेर | किसी डॉक्टर का नाम / एक दवा का नाम / उसकी बीवी का पता
+q: बूढ़ा और उसकी बीवी कौन-सा खेल खेलते थे? | वे एक-दूसरे को शेर से जवाब देते थे | वे साथ ताश खेलते थे / वे ग़ालिब की नक़ल करते थे / वे पुरानी किताबें ढूँढ़ते थे
+q: उसे जवाब क्यों नहीं मिला था? | उसी रात उसकी बीवी बीमार पड़ गई थी | उसकी बीवी को ग़ालिब पसंद नहीं था / पर्चा खो गया था / उसकी बीवी पढ़ नहीं सकती थी
+q: नसरीन ने जवाब कहाँ ढूँढ़ा? | अपनी दादी की पुरानी किताब में | डॉक्टर के पर्चे में / दुकान के बिल में / बूढ़े के घर में
+q: आख़िर में क्या बदल गया? | दुकान का लड़का भी अब शेर ढूँढ़ता है | बूढ़ा अब कभी नहीं आता / नसरीन ने दुकान बेच दी / चाय अब मुफ़्त नहीं है
+talk: You and a friend translate an old film song into plain Hindi. Say what each difficult word means, invent two lines of your own about loneliness, the sea or a train, and explain why you like them.
+ok: नसरीन, सलमा, नादाँ, बयाँ, ग़ज़ल, मोहब्बत, अश्क, ख़्वाहिश, ख़्वाहिशें

@@ -1,0 +1,63 @@
+name: Comparing, and how speech shortens
+goal: Compare things and understand French as people really say it
+words: meilleur, pire, autant, pareil, différence, tellement, truc, gars, mec, boulot, ouais, ben, bah, hein, super, cool, sympa, nul, génial, franchement, loyer, balcon, quartier, même, moins, comparer, avis, facile, choix
+- More, less, as | Put *plus* (more), *moins* (less) or *aussi* (as) before the adjective or adverb and *que* before the second half. French has no ending like English "-er": "taller" is simply *plus grand*. After *que* use *moi*, *toi*, *lui*, *elle*, *eux*, not *je* or *il*. The adjective still agrees.
+t: pattern | example | meaning
+t: plus ... que | Elle est plus grande que moi. | She is taller than me.
+t: moins ... que | Le bus est moins cher que le train. | The bus is less expensive than the train.
+t: aussi ... que | Il est aussi têtu que toi. | He is as stubborn as you.
+- *Meilleur* and *mieux* | English "better" does two jobs, French has a word for each. *Meilleur* goes with a noun and agrees: *Cette pizza est meilleure* (This pizza is better). *Mieux* goes with a verb and never changes: *Elle chante mieux que moi* (She sings better than me). Never say *plus bon* or *plus bien*. For "worse", *pire* and *plus mauvais* are both used.
+t: plain | better | the best
+t: bon, bonne | meilleur, meilleure | le meilleur, la meilleure
+t: bien | mieux | le mieux
+- The most, the least | Add *le*, *la* or *les*: *la plus grande ville* (the biggest city). An adjective that follows its noun needs the article twice: *l'hôtel le moins cher* (the cheapest hotel). "In" is *de* here: *le plus beau village de France* (the most beautiful village in France).
+- Amounts | With nouns say *plus de*, *moins de* and *autant de*: *J'ai plus de livres que toi* (I have more books than you), *Il y a autant de bruit ici* (There is as much noise here). After a verb use *plus*, *moins* and *autant* alone: *Il mange autant que moi* (He eats as much as me). "The same" is *le même*, *la même*, *les mêmes*: *On a le même âge* (We are the same age).
+- How to say *plus* | *Plus* has three sounds. Before a consonant: plü (*plus grand*). Before a vowel: plüz (*plus intéressant*). For an amount, or at the end, most people say plüss: *J'en veux plus* (I want more). That keeps it apart from *Je n'en veux plus* (I don't want any more), said plü.
+- *Ne* disappears | In relaxed speech French people leave out *ne* almost all the time and only *pas* is left: *Je sais pas*, *C'est pas vrai*, *Il est jamais là*. You will hear this from the first day. Do it yourself with friends, but always write *ne* in letters, at work and in exams.
+- Swallowed letters | *Je* loses its *e* and melts into the next word: *j'sais pas* often sounds like shay-PAH. *Tu* becomes *t'* before a vowel, and *il y a* becomes *y a*. People only write this way in text messages.
+t: written | what you hear | meaning
+t: Je ne sais pas. | J'sais pas. | I don't know.
+t: Tu as faim ? | T'as faim ? | Are you hungry?
+t: Tu es où ? | T'es où ? | Where are you?
+t: Il y a du pain. | Y a du pain. | There is some bread.
+t: Il n'y a pas de pain. | Y a pas de pain. | There is no bread.
+t: Il ne faut pas. | Faut pas. | You mustn't.
+- Little words that fill the gaps | *Ben* (baⁿ, with the a of "cat") and *bah* are "well", *ouais* (weh) is "yeah", *hein ?* (aⁿ, the same sound) is "right?" or "huh?". *Un truc* is a thing, *le boulot* is work, *un mec* or *un gars* is a guy, *nul* is lousy. All of this is fine with friends and wrong in a job interview.
+d: Paris est ___ grand que Lyon. (more) | plus | -
+d: Mon frère est moins patient ___ moi. (than) | que | -
+d: Il est ___ grand que son père. (as) | aussi | with an adjective: aussi
+d: J'ai ___ de travail que toi. (as much) | autant | with a noun: autant de
+d: Cette tarte est ___ que l'autre. (bon: better) | meilleure | meilleur agrees
+d: Tu danses ___ que moi. (bien: better) | mieux | with a verb: mieux
+d: C'est la plus belle ville ___ France. (in) | de | -
+d: Les enfants sont plus ___ que leurs parents. (sportif) | sportifs | the adjective still agrees
+d: « J'sais pas. » On écrit : Je ___ pas. (savoir, in full) | ne sais | ne comes back in writing
+d: « T'as faim ? » On écrit : ___ faim ? (tu, avoir, in full) | Tu as / As-tu / Est-ce que tu as | -
+d: « Y a pas de pain. » On écrit : ___ pas de pain. (in full) | Il n'y a | -
+d: She is taller than me. | Elle est plus grande que moi | moi, not je
+d: The bus is less expensive than the train. (cher) | Le bus est moins cher que le train | -
+d: It's better than nothing. (c'est) | C'est mieux que rien | a fixed phrase
+d: It's the best restaurant in the neighborhood. | C'est le meilleur restaurant du quartier | in: de
+d: I have more books than my sister. | J'ai plus de livres que ma sœur | plus de with a noun
+d: He eats as much as me. | Il mange autant que moi | -
+d: We are the same age. (on) | On a le même âge | -
+ok: Karim
+read: Le troisième appartement
+> Inès et Karim cherchent un appartement. Ils sortent du troisième. || Inès and Karim are looking for an apartment. They are coming out of the third one.
+> Inès: Alors, t'en penses quoi ? || Inès: So, what do you think?
+> Karim: Ben, j'sais pas. Il est plus grand que les autres, mais il est moins clair. || Karim: Well, I don't know. It's bigger than the others, but it's darker.
+> Inès: Ouais, mais y a un balcon ! Et la cuisine est bien mieux. || Inès: Yeah, but there's a balcony! And the kitchen is much better.
+> Karim: T'as vu le loyer ? C'est le plus cher des trois. || Karim: Did you see the rent? It's the most expensive of the three.
+> Inès: Il est aussi cher que le deuxième, et le deuxième, c'était nul. Y avait même pas de douche ! || Inès: It's as expensive as the second one, and the second one was lousy. There wasn't even a shower!
+> Karim: Et le premier ? C'est le meilleur quartier, et c'est à côté de mon boulot. J'peux dormir plus longtemps le matin. || Karim: And the first one? It's the best neighborhood, and it's next to my work. I can sleep longer in the morning.
+> Inès: Karim, il est au-dessus d'un bar. Si tu dors pas la nuit, tu dors pas mieux le matin, hein ! || Inès: Karim, it's above a bar. If you don't sleep at night, you don't sleep any better in the morning, right?
+> Karim: Bon, d'accord, t'as raison. Le troisième est plus calme. Et les voisins ? || Karim: OK, fine, you're right. The third one is quieter. And the neighbors?
+> Inès: J'connais déjà la dame du dessous. Elle est super sympa, et elle cuisine mieux que toi et moi. || Inès: I already know the lady downstairs. She's really nice, and she cooks better than you and me.
+> Karim: Ah bon ? C'est qui ? || Karim: Really? Who is she?
+> Inès: Ben... c'est ma mère. || Inès: Well... it's my mother.
+q: What does Karim not like about the third apartment? | It is darker and expensive | It is too small / It has no kitchen / It is above a bar
+q: What was wrong with the second one? | It had no shower | It had no balcony / It was too noisy / It was too far from work
+q: Why does Karim like the first one? | It is next to his work | It is the biggest / It is the cheapest / It has a balcony
+q: Why doesn't Inès want the first one? | There is a bar underneath | It is too far away / The rent is too high / The neighbors are unfriendly
+q: Who lives below the third apartment? | Inès's mother | Karim's boss / The owner of a bar / Nobody
+talk: You and a friend have to choose between two restaurants, two apartments or two cities for a vacation. Compare them in relaxed spoken French, disagree at first, and then decide on the best one.

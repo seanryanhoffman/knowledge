@@ -1,0 +1,65 @@
+name: If things had been different
+goal: Say what would have happened, what you should have done and what you regret
+words: regret, regretter, hypothèse, destin, opportunité, coïncidence, circonstance, échouer, trajet, malheureux, expédition, océan, imprévu, faillir, héritier, siège, observation, patience, vaisseau, débarquer, malheur, rater, chaleureux
+- The past that did not happen | You already say what you would do now: *Si j'avais le temps, je viendrais*. For the past, both halves move one step back: *Si j'avais eu le temps, je serais venu* (If I had had time, I would have come). It is too late, and both sentences show it. English does the same with "had" and "would have", so the logic is familiar. Only the forms are new.
+- The conditional past | Put *avoir* or *être* in the conditional and add the past participle. The choice between the two and the agreement are the same as in the *passé composé*: *j'aurais mangé*, *elle serait partie*, *ils se seraient trompés*. Keep the two apart: *j'avais fait* is "I had done", *j'aurais fait* is "I would have done".
+t: person | faire | venir
+t: je | aurais fait | serais venu(e)
+t: tu | aurais fait | serais venu(e)
+t: il, elle, on | aurait fait | serait venu(e)
+t: nous | aurions fait | serions venu(e)s
+t: vous | auriez fait | seriez venu(e)(s)
+t: ils, elles | auraient fait | seraient venu(e)s
+- The three kinds of *si* | Learn them as a set. The tense after *si* decides the other one.
+t: after si | in the other half | example
+t: present | future or present | Si tu viens, on dînera ensemble.
+t: imparfait | conditional | Si tu venais, on dînerait ensemble.
+t: plus-que-parfait | conditional past | Si tu étais venu, on aurait dîné ensemble.
+- Never a conditional after *si* | French children say *si j'aurais su* and are corrected all through school: *les « si » n'aiment pas les « rais »*, teachers tell them. Say *si j'avais su*. The only *si* that takes a conditional is the one that means "whether": *Je ne sais pas s'il aurait accepté* (I don't know whether he would have accepted).
+- A past cause, a present result | The two halves can stand in different times. *Si j'avais pris ce travail, j'habiterais à Lyon* (If I had taken that job, I would live in Lyon now): the choice is past, the result is today. The other way round, something always true can explain a past event: *Si tu étais plus patient, tu aurais attendu* (If you were more patient, you would have waited).
+- Should have, could have, would have liked | English changes the second verb ("should have called"). French puts *devoir*, *pouvoir* or *vouloir* in the conditional past and leaves the second verb in the infinitive: *J'aurais dû appeler* (I should have called), *Tu aurais pu me prévenir !* (You could have told me!), *Elle aurait voulu être médecin* (She would have liked to be a doctor). Do not say *je devrais avoir appelé*.
+- Regrets without a second half | *Si seulement* starts a wish about the past: *Si seulement je l'avais écouté !* (If only I had listened to him!). *J'aurais mieux fait de me taire* means "I would have done better to keep quiet". And *sans* can do the work of a whole *si* clause: *Sans toi, j'aurais échoué* (Without you I would have failed).
+- *J'ai failli* | For something that almost happened, French has a small treasure: *faillir* in the *passé composé* with an infinitive. *J'ai failli rater mon train* (I almost missed my train). *Il a failli tomber* (He nearly fell). Nothing happened in the end, and no *presque* is needed.
+d: Si tu m'avais appelé, je t'___. (aider) | aurais aidé | si + plus-que-parfait, then conditional past
+d: Si j'avais su, je ne ___ pas venue. (être, a woman speaking) | serais | venir takes être
+d: S'il ___ beau, on serait sortis. (faire) | avait fait | never a conditional after si
+d: Si elle ___ plus tôt, elle n'aurait pas raté son train. (partir) | était partie | agreement with elle
+d: Sans les embouteillages, nous ___ à l'heure. (arriver, men and women) | serions arrivés | sans does the work of si
+d: Tu ___ me le dire plus tôt ! (pouvoir: could have) | aurais pu | -
+d: Vous n'___ pas dû lui parler comme ça. (avoir) | auriez | should not have
+d: Si j'avais pris ce travail, j'___ à Lyon aujourd'hui. (habiter) | habiterais | past cause, present result
+d: J'aurais mieux ___ de me taire. (faire) | fait | -
+d: Il a ___ tomber dans l'escalier. (faillir: nearly fell) | failli | -
+d: I should have called. (téléphoner) | J'aurais dû téléphoner | -
+d: If I had known, I would have stayed. (savoir, a man speaking) | Si j'avais su, je serais resté / Je serais resté si j'avais su | -
+d: You could have waited for me! (tu, attendre) | Tu aurais pu m'attendre | -
+d: What would you have done? (tu) | Qu'est-ce que tu aurais fait / Qu'aurais-tu fait / Tu aurais fait quoi | -
+d: Without you, we would have lost. (tu, on, perdre) | Sans toi, on aurait perdu / On aurait perdu sans toi | -
+d: If only I had listened to him! (écouter) | Si seulement je l'avais écouté | -
+d: If he had slept, he would be less tired today. (moins fatigué) | S'il avait dormi, il serait moins fatigué aujourd'hui / S'il avait dormi, aujourd'hui il serait moins fatigué / Il serait moins fatigué aujourd'hui s'il avait dormi | -
+d: She would have loved this film. (adorer) | Elle aurait adoré ce film | -
+f: conditional : avoir, être, devoir, pouvoir, vouloir
+f: participles : devoir, pouvoir, vouloir, savoir, perdre
+read: L'homme qui a raté Vénus
+> En 1760, l'astronome français Guillaume Le Gentil a pris la mer pour l'Inde. || In 1760 the French astronomer Guillaume Le Gentil set sail for India.
+> Il voulait observer un événement très rare : le passage de la planète Vénus devant le Soleil, prévu pour juin 1761. || He wanted to observe a very rare event: the passage of the planet Venus in front of the Sun, expected in June 1761.
+> Si tout s'était bien passé, il serait rentré en France au bout de deux ans. || If everything had gone well, he would have been back in France after two years.
+> Mais la France et l'Angleterre étaient en guerre. En approchant de l'Inde, il a appris que les Anglais avaient pris Pondichéry, et son bateau a dû faire demi-tour. || But France and England were at war. As he was nearing India he learned that the English had taken Pondicherry, and his ship had to turn back.
+> Le 6 juin, le ciel était magnifique, mais Le Gentil était en plein océan, sur un bateau qui bougeait trop pour faire des mesures. || On June 6 the sky was magnificent, but Le Gentil was in the middle of the ocean, on a ship that moved too much for taking measurements.
+> S'il avait été à terre ce jour-là, il aurait réussi. || If he had been on land that day, he would have succeeded.
+> Heureusement, Vénus allait repasser huit ans plus tard. Après, il aurait fallu attendre plus de cent ans ! || Luckily, Venus was going to pass again eight years later. After that, one would have had to wait more than a hundred years!
+> Il a donc décidé de rester. Il est allé à Manille, puis il est reparti pour Pondichéry, que la France avait retrouvée. || So he decided to stay. He went to Manila, then he left again for Pondicherry, which France had got back.
+> Là, il a préparé ses instruments et il a attendu. Pendant tout le mois de mai, les matins ont été superbes. || There he got his instruments ready and waited. All through May the mornings were superb.
+> Le 4 juin 1769, un nuage a caché le Soleil au mauvais moment. Un peu plus tard, le ciel était de nouveau bleu. || On June 4, 1769, a cloud hid the Sun at the wrong moment. A little later the sky was blue again.
+> À Manille, ce matin-là, il faisait un temps parfait. S'il y était resté, il aurait tout vu. || In Manila, that morning, the weather was perfect. If he had stayed there, he would have seen everything.
+> Malade, puis pris dans des tempêtes, il n'a revu la France qu'en 1771, après onze ans d'absence. || Ill, and then caught in storms, he did not see France again until 1771, after eleven years away.
+> Il aurait pu espérer un accueil chaleureux. Mais on le croyait mort : ses héritiers voulaient déjà se partager ses biens, et un autre avait pris son siège à l'Académie des sciences. || He could have hoped for a warm welcome. But people thought he was dead: his heirs already wanted to divide up his property, and someone else had taken his seat at the Academy of Sciences.
+> Il a fini par retrouver sa place, il s'est marié, il a eu une fille et il a écrit le récit de ses voyages. || In the end he got his place back, married, had a daughter and wrote the story of his travels.
+> Sans ce nuage, nous aurions sans doute oublié son nom. || Without that cloud, we would probably have forgotten his name.
+q: Pourquoi Le Gentil n'a-t-il pas pu travailler en juin 1761 ? | Il était sur un bateau, en mer | Il y avait des nuages / Il était malade / Il était en prison
+q: Pourquoi est-il resté si longtemps en Asie ? | Il attendait le deuxième passage de Vénus | Il s'était marié à Manille / Il n'avait plus d'argent / Il cherchait un trésor
+q: Que s'est-il passé le 4 juin 1769 ? | Un nuage a caché le Soleil | Ses instruments sont tombés / Les Anglais ont attaqué / Il a dormi trop tard
+q: Où aurait-il pu voir Vénus ce jour-là ? | À Manille | À Paris / Sur l'océan / Nulle part
+q: Qu'est-ce qu'il a trouvé en rentrant en France ? | Tout le monde le croyait mort | Une grande fête / Une lettre du roi / Une nouvelle guerre
+talk: Tell a friend about a trip or an exam that went wrong. Say what you should have done, what would have happened then, and how your life would be different today.
+ok: Le, Gentil, Vénus, Pondichéry, Manille

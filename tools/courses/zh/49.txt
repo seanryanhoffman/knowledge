@@ -1,0 +1,70 @@
+name: Reading literature: Lu Xun and two Tang poems
+goal: Read a page of Lu Xun's "My Old Home" and two famous poems in the original
+words: 天才, 文艺, 诗歌, 古典, 童年, 模糊, 孤独, 遥远, 怀念, 悲伤, 沉重, 神圣, 树立, 陌生, 岁月, 情景, 逃避, 动人, 描绘, 刻, 灰, 创办, 夜里
+ok: 灰黄[huīhuáng], 银圈[yínquān], 胯下[kuàxià], 现出[xiànchū], 作声[zuòshēng], 老屋[lǎowū], 角鸡[jiǎojī], 跳鱼儿[tiàoyúr], 鲁迅[Lǔ Xùn], 闰土[Rùntǔ], 闰土哥[Rùntǔ gē], 李白[Lǐ Bái], 孟浩然[Mèng Hàorán], 猹[chá], 绍兴[Shàoxīng]
+- Lu Xun | *鲁迅* (1881 to 1936) gave up medicine because he thought that his country needed waking more than healing. In 1918 he published the first great story in the spoken language instead of classical Chinese, and every Chinese schoolchild has read him since. *故乡* (My Old Home) appeared in 1921. A man comes back after twenty years to sell the family house, and meets again the friend of his childhood, *闰土*, the son of a man who worked for his father.
+- His Chinese and yours | The written language was only just being invented, so some small words are not today's. None of them should stop you.
+t: Lu Xun writes | today | example
+t: 的 before a verb | 地 | 尽力 的 刺 去
+t: 便 | 就 | 便 是 闰土
+t: 罢 | 吧 | 你 该 记得 罢[ba]
+t: 似乎， 仿佛 | 好像 | 我 似乎 打 了 一 个 寒噤
+t: 阿 | 啊 | 阿！ 闰土哥
+t: 教[jiào] | 叫， 让 | 教[jiào] 我 坐下
+- How to read a page like this | Read the English first, once. Then read the Chinese aloud without stopping, and mark only the words that carry the story. The rest can stay in the dark: nobody quite knew what animal a *猹* was, Lu Xun made up the character himself from what he had heard. Read the page again the next day. The third time you will hear a voice instead of words.
+- Colors and measure words that paint | Chinese prose likes its colors double: *深蓝* (deep blue), *金黄* (golden), *碧绿* (emerald), *灰黄* (ashen). And the measure word does more than count: *一 幅 图画* is a picture unrolled, *一 轮 圆月* a moon round as a wheel, *一 层 障壁* a wall as a layer between two people. A good writer picks them the way English picks adjectives.
+- What is left unsaid | The turning point of the story is one word, *老爷* (master, sir). As boys the two said "brother" to each other. Lu Xun doesn't explain: he shows the mouth moving, and no sound. Chinese prose, like the poems, trusts the reader. When you ask yourself what a passage means, look for the smallest thing in it.
+- How a Tang poem works | The short form has four lines of five or seven characters. In a five-character line you pause after the second: *床 前 — 明 月 光*. Lines 2 and 4 rhyme, often line 1 as well, though in today's sounds not every rhyme has survived. There is hardly ever an "I". This one by *李白* (701 to 762) is the best known in the language.
+t: 静夜思 | Thoughts on a quiet night
+t: 床 前 明 月 光， | Before my bed, the bright moonlight:
+t: 疑 是 地[dì] 上 霜。 | I take it for frost on the ground.
+t: 举 头 望 明 月， | I lift my head and look at the bright moon,
+t: 低 头 思 故乡。 | I bow my head and think of home.
+- A morning in spring | *孟浩然* (689 to 740) needs twenty characters for a man who is still in bed. He hears it all and sees nothing. *眠* is to sleep, *晓* is daybreak, *啼* what birds do, and *多少* leaves the question open: how many, who knows?
+t: 春晓 | Spring dawn
+t: 春 眠 不 觉[jué] 晓， | Asleep in spring, I didn't notice the dawn.
+t: 处处 闻 啼 鸟。 | Everywhere I hear birds singing.
+t: 夜 来 风雨 声， | In the night there was the sound of wind and rain:
+t: 花 落 知 多少。 | who knows how many blossoms fell?
+- Characters: what stands in the gate | *门* is a pair of doors, and many characters put something between them. The sun shining through the crack is *间* (a space between). A person who slips past is *闪* (to flash), a horse that storms in is *闯* (to rush in), a heart shut in is *闷* (gloomy). In *问* and *闻* the gate is the sound and the mouth and the ear give the meaning. The *闰* in Runtu's name is a king, *王*, in the gate: in the extra month of a leap year, says the old dictionary, the king held his ceremonies there. The boy was born in such a month.
+d: 床 前 明 月 光， 疑 是 地[dì] 上 ___。 (frost) | 霜 | -
+d: 举 头 望 明 月， 低 头 思 ___。 (home) | 故乡 | -
+d: 春 眠 不 觉[jué] 晓， 处处 闻 啼 ___。 (birds) | 鸟 | -
+d: 夜 来 风雨 声， 花 落 知 ___。 (how many) | 多少 | -
+d: 天空 中 挂 着 一 ___ 圆月。 (the measure word: a wheel) | 轮 | -
+d: 我 的 脑 里 忽然 闪 出 一 ___ 图画。 (the measure word for pictures) | 幅 / 张 | 幅 in the text
+d: 鲁迅 写 “尽力 的 刺 去”， 今天 我们 写 “尽力 ___ 刺 去”。 (one character) | 地 | before a verb
+d: “这 少年 便 是 闰土” 里 的 “便” 就 是 今天 的 “___”。 (one character) | 就 | -
+d: 他 动 着 嘴唇， 却 没有 作 ___。 (a sound) | 声 | -
+d: 希望 是 本 无所谓 有， ___ 无 的。 (three characters, repeated) | 无所谓 | -
+d: 其实 地[dì] 上 本 没有 路， 走 的 人 多 了， 也 便 成 了 ___。 (one character) | 路 | -
+d: I don't know what to say. (才 好; 怎么 说) | 我 不 知道 怎么 说 才 好 / 不 知道 怎么 说 才 好 / 我 不 知道 该 怎么 说 才 好 / 我 真 不 知道 怎么 说 才 好 | -
+d: I recognized him at a glance. (一 眼, 就, 认出) | 我 一 眼 就 认出 了 他 / 我 一 眼 就 认出 他 了 / 我 一 眼 就 认出 他 来 了 / 我 一 眼 就 把 他 认出 来 了 / 我 一 眼 就 认出 他 来 | -
+d: There is a thick wall between us. (我们 之间, 隔 着, 厚, 墙) | 我们 之间 隔 着 一 堵 厚 墙 / 我们 之间 隔 着 一 道 厚 墙 / 我们 之间 隔 着 一 堵 厚厚 的 墙 / 我们 之间 隔 着 一 道 厚厚 的 墙 / 我们 之间 隔 着 一 堵 很 厚 的 墙 / 我们 之间 隔 着 一 道 很 厚 的 墙 / 我们 之间 隔 着 厚厚 的 墙 | -
+d: The farther we went, the blurrier the mountains became. (越 走 越 远, 山, 也 越来越 模糊) | 越 走 越 远， 山 也 越来越 模糊 / 我们 越 走 越 远， 山 也 越来越 模糊 / 我们 越 走 越 远， 山 也 越来越 模糊 了 / 越 走 越 远， 山 也 越来越 模糊 了 | -
+d: He looks completely different from before. (他 看起来, 以前, 完全) | 他 看起来 跟 以前 完全 不 一样 / 他 看起来 和 以前 完全 不 一样 / 他 看起来 跟 以前 完全 不同 / 他 看起来 和 以前 完全 不同 / 他 看起来 跟 以前 完全 不 一样 了 / 他 看起来 和 以前 完全 不 一样 了 / 他 看起来 与 以前 完全 不同 | -
+f: pinyin : 模糊, 陌生, 怀念, 遥远, 神圣, 岁月
+read: 故乡
+src: Lu Xun, My Old Home (1921), five passages (Complete Works 1, 1948; Chinese Wikisource, in simplified characters)
+> 这时候， 我 的 脑 里 忽然 闪 出 一 幅 神异 的 图画 来： || At that moment a strange and wonderful picture suddenly flashed into my mind:
+> 深蓝 的 天空 中 挂 着 一 轮 金黄 的 圆月， 下面 是 海边 的 沙地， 都 种[zhòng] 着 一望无际 的 碧绿 的 西瓜， || a golden full moon hanging in a deep blue sky, and beneath it the sands by the sea, planted as far as the eye could reach with emerald watermelons,
+> 其间 有 一 个 十一二 岁 的 少年， 项 带 银圈， 手 捏 一 柄 钢叉， 向 一 匹 猹 尽力 的 刺 去， || and in the midst of them a boy of eleven or twelve, a silver ring around his neck and a steel fork in his hand, who thrust with all his might at a cha.
+> 那 猹 却 将 身 一 扭， 反 从 他 的 胯下 逃走 了。 || But the cha gave a twist and escaped between his legs.
+> 这 少年 便 是 闰土。 我 认识 他 时， 也 不过 十 多 岁， 离 现在 将 有 三十 年 了； 那时 我 的 父亲 还 在世， 家景 也 好， 我 正 是 一 个 少爷。 || This boy was Runtu. When I came to know him he was just over ten; that is close to thirty years ago now. My father was still alive then, the family was well off, and I was a real young master.
+> （……） 这 来 的 便 是 闰土。 虽然 我 一 见 便 知道 是 闰土， 但 又 不 是 我 这 记忆 上 的 闰土 了。 || [...] The man who came was Runtu. I knew at first sight that it was Runtu, and yet it was not the Runtu of my memory.
+> 他 身材 增加 了 一 倍； 先前 的 紫色 的 圆 脸， 已经 变作 灰黄， 而且 加上 了 很 深 的 皱纹 …… || He had grown to twice his size; the round face, once ruddy as purple, had turned an ashen yellow and had deep lines in it ...
+> （……） 我 这时 很 兴奋， 但 不 知道 怎么 说 才 好， 只是 说： “阿！ 闰土哥， —— 你 来 了？ ……” || [...] I was very moved, but I didn't know what to say, and said only: "Ah! Brother Runtu, you've come? ..."
+> 我 接着 便 有 许多 话， 想要 连珠 一般 涌出： 角鸡、 跳鱼儿、 贝壳、 猹， …… 但 又 总 觉得 被 什么 挡 着 似的。 单 在 脑 里面 回旋， 吐 不 出 口 外 去。 || Then there were many things that wanted to pour out like a string of pearls: pheasants, jumping fish, shells, the cha ... but I felt all along as if something held them back. They only went round and round in my head and would not leave my mouth.
+> 他 站住 了， 脸 上 现出 欢喜 和 凄凉 的 神情； 动 着 嘴唇， 却 没有 作声。 || He stood still, and on his face there was joy and desolation; his lips moved, but he made no sound.
+> 他 的 态度 终于 恭敬 起来 了， 分明 的 叫 道： “老爷！ ……” || At last his manner turned respectful, and he said distinctly: "Master! ..."
+> 我 似乎 打 了 一 个 寒噤； 我 就 知道， 我们 之间 已经 隔 了 一 层 可悲 的 厚 障壁 了。 我 也 说 不 出 话。 || I think a shiver ran through me; I knew then that a thick, sad wall already stood between us. I too could not speak.
+> （……） 老屋 离 我 愈 远 了； 故乡 的 山水 也 都 渐渐 远离 了 我， 但 我 却 并 不 感到 怎样 的 留恋。 || [...] The old house was farther and farther from me; the hills and waters of home too were slowly drawing away, and yet I did not feel much longing for them.
+> （……） 我 在 朦胧 中， 眼前 展开 一 片 海边 碧绿 的 沙地 来， 上面 深蓝 的 天空 中 挂 着 一 轮 金黄 的 圆月。 || [...] As I was dozing, a stretch of emerald sands by the sea opened before my eyes, and above it in the deep blue sky hung a golden full moon.
+> 我 想： 希望 是 本 无所谓 有， 无所谓 无 的。 || I thought: hope can't be said to exist, nor can it be said not to exist.
+> 这 正 如 地[dì] 上 的 路， 其实 地[dì] 上 本 没有 路； 走 的 人 多 了， 也 便 成 了 路。 || It is just like the roads across the earth. For in fact the earth had no roads to begin with; but when many people walk one way, a road is made.
+q: “我” 记忆 中 的 闰土 是 什么 样子？ | 一 个 勇敢 的 少年 | 一 个 老 农民 / 一 个 有钱 的 老爷 / 一 个 害羞 的 学生
+q: 再次 见面 时， 闰土 的 脸 有 什么 变化？ | 颜色 灰黄， 有 很 深 的 皱纹 | 又 圆 又 红 / 完全 没 变 / 比 以前 白
+q: 闰土 叫 “我” 什么？ | 老爷 | 哥哥 / 先生 / 老朋友
+q: 听到 这 个 称呼， “我” 为什么 说 不 出 话？ | 他 发现 两 个 人 之间 有 了 距离 | 他 没 认出 闰土 / 他 感冒 了 / 他 很 高兴
+q: 作者 用 “路” 来 说明 什么？ | 很 多 人 一起 走， 希望 就 会 变 成 现实 | 回 故乡 的 路 太 远 / 地[dì] 上 的 路 太 多 / 一 个 人 走路 很 危险
+talk: You meet a childhood friend after twenty years, and your lives have gone very different ways. Talk about what you remember, what has changed and what stands between you. End with your own answer to the question whether hope is like a road.

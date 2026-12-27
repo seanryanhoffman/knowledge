@@ -1,0 +1,76 @@
+name: At the office
+goal: Work with Chinese colleagues: say what it is about, who is in charge, and write a short message
+words: 通过, 关于, 对于, 根据, 按照, 依照, 职位, 职责, 招聘, 面试, 简历, 辞职, 待遇, 奖金, 主管, 客户, 效率, 业务, 提议, 协商, 沟通, 培训, 团队, 岗位, 针对, 白领, 上班族, 负责人, 秘书, 跳槽, 裁员, 年终奖, 远程办公, 尽快, 辛苦, 将, 合作, 职工
+ok: 会议室[huìyìshì], 准时[zhǔnshí], 来说[láishuō], 总[Zǒng], 不得[bùdé]
+- *关于*: about | *关于* names the topic. It opens the sentence, *关于 这 个 问题， 我们 明天 再 谈* (About this question: let's talk tomorrow), or it goes with *的* before a noun: *一 本 关于 中国 历史 的 书* (a book about Chinese history). After verbs English has "about", but Chinese has nothing: *谈 这 个 问题* (to talk about this question), *讨论 工资* (to discuss pay), *想 你* (to think about you).
+- *对 … 来说* and *对于* | *对 我 来说* is "for me, as I see it": *对 我 来说， 时间 比 钱 重要* (For me time is more important than money). *对于* is "toward, as for" and says what an attitude is aimed at: *对于 这 件 事， 公司 非常 重视* (The company takes this very seriously). In doubt take *关于* for the topic and *对* for the attitude.
+- *根据*, *按照*, *通过* | Three ways of saying what something rests on.
+t: word | meaning | example
+t: 根据 | on the basis of (facts, reports) | 根据 天气预报， 明天 有 雨。
+t: 按照 | following (rules, a plan) | 请 按照 规定 办理。
+t: 通过 | by means of, through | 我 通过 朋友 找到 了 这 个 工作。
+t: 通过 (verb) | to pass | 她 通过 了 面试。
+- *由*: whose job it is | *由* names the person who has to do something: *这 个 项目 由 张 经理 负责* (Manager Zhang is in charge of this project). It isn't the same as *被*. Nothing bad happens, it is about responsibility. You will read it in every announcement: *会议 由 王[Wáng] 主任 主持*.
+- Office Chinese and spoken Chinese | Notices, contracts and official emails use shorter, older words. You need to recognize them; in conversation they sound stiff.
+t: written | spoken | meaning
+t: 将 在 三 楼 举行 | 会 在 三 楼 开 | will be held on the third floor
+t: 是否 | 是 不 是， … 不 … | whether
+t: 与 客户 沟通 | 跟 客户 说 | to talk to the client
+t: 如 有 问题 | 如果 有 问题 | if there are any questions
+t: 请 准时 参加 | 别 迟到 | please be on time
+- What to call people | Family name first, then the job: *王[Wáng] 经理*, *李[Lǐ] 老师*, *张[Zhāng] 总* for a general manager, short for *总经理*. Colleagues are *小[Xiǎo] 王[Wáng]* or *老[Lǎo] 王[Wáng]* depending on age, a slightly older woman is *张[Zhāng] 姐*. In internet companies many go by English names or simply *同学*. Never call your boss by the given name unless asked to.
+- Sentences you will need | At work people soften requests and thank each other for effort.
+t: Chinese | when you say it
+t: 收到！ | Got it. (the answer to any instruction)
+t: 辛苦 了！ | Thanks for your hard work!
+t: 麻烦 你 看 一下。 | Could you have a look, please?
+t: 请 尽快 回复。 | Please reply as soon as possible.
+t: 您 现在 方便 吗？ | Do you have a moment?
+t: 我 考虑 一下。 | Let me think about it. (often a no)
+- Characters: the 工 family | *工* (gōng) is a tool, perhaps a carpenter's square, and means "work". In other characters it mostly gives the sound. A long time ago g, k, h and j lay closer together, so today the family says gōng, kōng, hóng and jiāng. *经* in *经理* is no relative: its right side is what is left of *巠*.
+t: character | sound | meaning
+t: 功 | gōng | achievement (成功, success)
+t: 攻 | gōng | to attack
+t: 红 | hóng | red: a color of silk
+t: 空[kōng] | kōng | empty: a hole
+t: 江 | jiāng | river: water
+t: 项 | xiàng | an item (项目, project)
+d: 我 在 看 一 本 ___ 中国 历史 的 书。 (about: two characters) | 关于 / 有关 | -
+d: ___ 天气预报， 明天 有 大雨。 (on the basis of) | 根据 / 据 | -
+d: ___ 我 来说， 时间 比 钱 重要。 (for) | 对 / 对于 | -
+d: 这 个 项目 ___ 张[Zhāng] 经理 负责。 (it is her job: one character) | 由 / 归 | -
+d: 请 ___ 公司 的 规定 办理。 (following the rules) | 按照 / 依照 / 按 / 根据 / 遵照 / 依 | -
+d: 恭喜， 你 ___ 了 面试！ (passed) | 通过 / 过 | -
+d: ___ 工资 的 问题， 我们 明天 再 谈。 (about) | 关于 / 有关 / 至于 | -
+d: 明天 的 会议 ___ 在 上午 九 点 开始。 (will; written style) | 将 / 将要 | 会 in speech
+d: “你 今天 把 文件 发 给 客户。” “___！” (got it) | 收到 / 好的 / 没问题 / 明白 / 好 / 知道 了 | -
+d: Please reply as soon as possible. (尽快, 回复) | 请 尽快 回复 / 请 您 尽快 回复 / 请 你 尽快 回复 / 请 尽快 回复 我 | -
+d: I found this job through a friend. (是 ... 的, 个) | 我 是 通过 朋友 找到 这 个 工作 的 / 这 个 工作 是 通过 朋友 找到 的 / 这 个 工作 是 我 通过 朋友 找到 的 / 这 个 工作 我 是 通过 朋友 找到 的 / 我 是 通过 一 个 朋友 找到 这 个 工作 的 / 我 这 个 工作 是 通过 朋友 找到 的 | -
+d: Who is in charge of this? (由, 这 件 事) | 这 件 事 由 谁 负责？ / 这 件 事 是 由 谁 负责 的？ / 由 谁 负责 这 件 事？ | -
+d: This job is very important to me. (对, 这 份 工作) | 这 份 工作 对 我 来说 很 重要 / 对 我 来说， 这 份 工作 很 重要 / 这 份 工作 对 我 很 重要 / 这 份 工作 对 我 来说 非常 重要 / 对 我 来说， 这 份 工作 非常 重要 / 这 份 工作 对 我 非常 重要 | -
+d: I'd like to ask a question about pay. (想, 关于 工资) | 我 想 问 一 个 关于 工资 的 问题 / 我 想 问 个 关于 工资 的 问题 / 关于 工资， 我 想 问 一 个 问题 / 关于 工资， 我 想 问 个 问题 | -
+d: Thank you all for your hard work! (大家) | 大家 辛苦 了 / 辛苦 大家 了 | -
+d: Is now a good time for you? (方便; polite) | 您 现在 方便 吗？ / 您 现在 方便 不 方便？ / 现在 您 方便 吗？ | -
+d: Let me think about it. (考虑 一下) | 我 考虑 一下 / 让 我 考虑 一下 / 我 要 考虑 一下 / 我 再 考虑 一下 / 我 想 考虑 一下 / 我 先 考虑 一下 / 让 我 再 考虑 一下 | -
+f: pinyin : 根据, 按照, 招聘, 效率, 沟通, 尽快, 辞职
+f: measure words : 会议, 简历, 项目
+read: 少 开会
+> 星期一 早上， 公司 里 每 个 人 都 收到 了 一 份 通知： || On Monday morning everyone in the company received a notice:
+> “关于 减少 会议 的 通知。 根据 员工 的 意见， 目前 公司 会议 太 多， 影响 工作 效率。 对于 这 个 问题， 公司 非常 重视。 || "Notice concerning the reduction of meetings. According to feedback from employees, there are currently too many meetings, which affects efficiency. The company takes this problem very seriously.
+> 今天 下午 两 点 将 在 三 楼 会议室 开会， 讨论 怎么 减少 会议。 请 所有人 准时 参加。” || Today at 2 p.m. a meeting will be held in the third-floor meeting room to discuss how to reduce meetings. Everyone is asked to attend on time."
+> 两 点， 会议室 里 坐 满 了 人。 王[Wáng] 经理 说： “关于 这 个 问题， 大家 有 什么 想法？ 对 我 来说， 每 个 意见 都 很 重要。” || At two the meeting room was full. Manager Wang said: "What are your thoughts on this question? To me every opinion is important."
+> 小林[Xiǎo Lín] 说： “我 上个月 一共 开 了 四十二 个 会。 根据 我 的 计算， 真正 有用 的 只有 五 个。” || Xiao Lin said: "I had forty-two meetings last month. By my count, only five of them were really of any use."
+> 张[Zhāng] 姐 说： “很 多 事情 可以 通过 邮件 解决， 不用 开会。” || Sister Zhang said: "A lot of things can be settled by email, without a meeting."
+> 王[Wáng] 经理 认真 地 记 了 下来， 然后 看 了 看 表： “时间 到 了。 这 个 问题 比较 复杂， 我们 明天 接着 谈。” || Manager Wang wrote it all down carefully, then looked at his watch. "Time's up. This question is rather complicated. We'll go on tomorrow."
+> 第二 天 谈 了 两 个 小时， 第三 天 谈 了 三 个 小时。 最后 大家 决定， 由 小林[Xiǎo Lín] 负责 写 一 份 报告。 || The next day they talked for two hours, the day after for three. In the end it was decided that Xiao Lin would be in charge of writing a report.
+> 为了 写 这 份 报告， 小林[Xiǎo Lín] 又 开 了 六 个 会。 || To write the report, Xiao Lin had six more meetings.
+> 一 个 月 以后， 新 的 通知 来 了： “通过 大家 的 努力， 减少 会议 的 工作 进行 得 非常 顺利。 按照 新 规定， 从 今天 起， 每 个 会议 不得 超过 半 个 小时。 || A month later there was a new notice: "Through everybody's efforts, the work of reducing meetings is going very smoothly. Under the new rules, from today on no meeting may be longer than half an hour.
+> 为了 检查 效果， 公司 成立 了 ‘减少 会议 小组’， 每天 早上 九 点 开会。” || To check the results, the company has set up a 'Meeting Reduction Group'. It will meet every morning at nine."
+> 小林[Xiǎo Lín] 看 完 通知， 给 张[Zhāng] 姐 发 了 一 条 微信： “对于 这 个 决定， 你 怎么 看？” || When Xiao Lin had read the notice, he sent Sister Zhang a message: "What do you make of this decision?"
+> 过[guò] 了 一 个 小时， 张[Zhāng] 姐 才 回复： “对不起， 我 刚才 在 开会。” || Sister Zhang didn't reply until an hour later: "Sorry, I was in a meeting."
+q: 星期一 的 会议 要 讨论 什么？ | 怎么 减少 会议 | 怎么 写 报告 / 员工 的 工资 / 新 的 客户
+q: 小林[Xiǎo Lín] 觉得 上个月 的 会议 怎么样？ | 大部分 没有 用 | 都 很 重要 / 时间 太 短 / 参加 的 人 太 少
+q: 张[Zhāng] 姐 有 什么 提议？ | 有些 事 写 邮件 就 可以 了 | 每天 早上 开会 / 让 小林[Xiǎo Lín] 写 报告 / 把 会议 放 在 下午
+q: 小林[Xiǎo Lín] 为什么 又 开 了 六 个 会？ | 因为 他 要 写 那 份 报告 | 因为 他 是 经理 / 因为 他 喜欢 开会 / 因为 他 忘 了 时间
+q: 最后 公司 的 会议 少 了 吗？ | 没有， 还 多 了 一 个 小组 会 | 少 了 很 多 / 少 了 一半 / 公司 不 再 开会 了
+talk: You have a job interview at a Chinese company. Say how you heard about the position, talk about your experience and what matters to you, ask who is responsible for what, and ask politely about pay and working from home.

@@ -1,0 +1,61 @@
+name: To me, to them, there, some
+goal: Say who gets what, and answer in short, natural sentences
+words: envoyer, offrir, montrer, prêter, emprunter, expliquer, raconter, conseiller, plaire, manquer, souhaiter, recevoir, ressembler, appartenir, cadeau, carte, bague, bijou, message, conseil, enveloppe, timbre, poste, vérité, surprise, portable, remercier
+- *Lui* and *leur*: to him, to her, to them | *Je donne un livre à Paul* becomes *Je lui donne un livre* (I give him a book). *Lui* is both "to him" and "to her", and *leur* is "to them". This *leur* never has an *s*. They stand before the verb, just like *le* and *les*.
+t: person | without à | with à
+t: je | me, m' | me, m'
+t: tu | te, t' | te, t'
+t: il | le, l' | lui
+t: elle | la, l' | lui
+t: nous | nous | nous
+t: vous | vous | vous
+t: ils, elles | les | leur
+- *Le* or *lui*? Look for the *à* | If the French verb takes *à* before a person, use *lui* or *leur*. If not, use *le*, *la*, *les*. English does not help you here: you phone somebody, but the French phone "to" somebody.
+t: with à: lui, leur | without à: le, la, les
+t: téléphoner à, to call | appeler, to call
+t: répondre à, to answer | écouter, to listen to
+t: demander à, to ask | attendre, to wait for
+t: dire à, to tell | regarder, to look at
+t: ressembler à, to look like | aider, to help
+- *Me*, *te*, *nous*, *vous* do both jobs | For "me", "you" and "us" there is nothing to choose: *Il me voit* (He sees me), *Il me parle* (He talks to me). *Me* and *te* lose their *e* before a vowel sound: *Je t'aime* (I love you), *Elle m'écrit* (She writes to me).
+- *Y*: there, about it | *Y* (ee) replaces a place: *Tu vas à Paris ? Oui, j'y vais demain* (Yes, I'm going there tomorrow). French wants this word where English drops it: *J'y vais* (I'm going). It also replaces *à* with a thing: *Je pense à l'examen* becomes *J'y pense* (I'm thinking about it). You hear it everywhere in *On y va !* (Let's go!).
+- *En*: some, any, of it | *En* (ahⁿ) replaces *du*, *de la*, *des* and *de* with a noun: *Tu veux du thé ? Oui, j'en veux bien* (Yes, I'd like some). With a number or a quantity you must keep *en*, even though English says nothing: *J'ai deux frères* becomes *J'en ai deux* (I have two). *Il y a* becomes *il y en a*: *Il y en a trois* (There are three).
+- Two verbs that run backwards | *Plaire* is "to please", so the thing you like comes first: *Ce film me plaît* (I like this film). *Manquer* is "to be missing": *Tu me manques* means "I miss you", word for word "you are missing to me". *Je te manque* is "You miss me". The plural of *plaît* is *plaisent*: *Tes chaussures me plaisent*.
+- Where they stand | The places are those of unit 14: before the verb (*Je ne lui parle pas*, I'm not speaking to him), or before the second of two verbs (*Je vais leur écrire*, I'm going to write to them; *Tu peux m'aider ?*, Can you help me?).
+- *Envoyer* and *recevoir* | *Envoyer* (to send) changes its *y*: *j'envoie*, *tu envoies*, *il envoie*, *ils envoient*, but *nous envoyons*, *vous envoyez*. *Recevoir* (to receive) takes a cedilla before *o*: *je reçois*, *tu reçois*, *il reçoit*, *nous recevons*, *vous recevez*, *ils reçoivent*.
+d: Marie est à l'hôpital. Je ___ téléphone tous les jours. (to her) | lui | téléphoner à
+d: Mes parents habitent loin. Je ___ écris souvent. (to them) | leur | never with an s
+d: Paul est en retard. On ___ attend devant le cinéma. (him) | l' | attendre has no à
+d: Mes grands-parents ___ donnent de l'argent. (to me) | me | -
+d: Tu aimes la plage ? Oui, j'___ vais tous les étés. (there) | y | -
+d: Du café ? Non merci, je n'___ bois pas. (any) | en | -
+d: Vous avez des enfants ? Oui, j'___ ai trois. (of them) | en | keep en with a number
+d: Nos voisins ___ invitent samedi. (us) | nous | -
+d: Je vais ___ montrer la ville. (to you, a friend) | te | before the second verb
+d: Il ___ beaucoup de messages. (recevoir) | reçoit | cedilla before o
+d: I love you. (to one person) | Je t'aime | -
+d: I'm telling them the truth. (dire) | Je leur dis la vérité | dire à
+d: She doesn't answer me. | Elle ne me répond pas | -
+d: Do you want some? (to a friend) | Tu en veux ? / Est-ce que tu en veux ? / En veux-tu ? | -
+d: We're going there tomorrow. (on) | On y va demain / Demain, on y va | -
+d: There are three of them. (il y a) | Il y en a trois | -
+d: I miss you. (to a friend) | Tu me manques | you are missing to me
+d: I like this house. (plaire) | Cette maison me plaît | the house comes first
+f: present : envoyer, recevoir, offrir, montrer
+read: Le téléphone de mamie
+> Mamie a quatre-vingts ans aujourd'hui. Ses enfants lui offrent un portable. || Grandma is eighty today. Her children give her a cell phone.
+> Mamie: Un portable ? Mais je n'en veux pas ! || Grandma: A cell phone? But I don't want one!
+> Sa petite-fille Zoé lui montre les appels, les messages et les photos. Mamie la regarde et ne dit rien. || Her granddaughter Zoé shows her the calls, the messages and the photos. Grandma looks at her and says nothing.
+> La première semaine, ses enfants lui téléphonent tous les jours. Elle ne leur répond pas. Le portable reste dans un tiroir. || The first week, her children call her every day. She doesn't answer them. The phone stays in a drawer.
+> Puis, un matin, Zoé reçoit une photo : un gâteau au chocolat. « Je te garde un morceau », lui écrit mamie. || Then one morning Zoé receives a photo: a chocolate cake. "I'm saving you a piece," Grandma writes to her.
+> Le lendemain, elle en reçoit trois. La semaine suivante, vingt par jour ! || The next day she receives three. The following week, twenty a day!
+> Mamie écrit à tous ses enfants. Elle leur raconte sa journée, elle leur donne des conseils, elle leur envoie des chansons. || Grandma writes to all her children. She tells them about her day, she gives them advice, she sends them songs.
+> Papa: Zoé, tu dois lui parler. Elle nous écrit même la nuit ! || Dad: Zoé, you have to talk to her. She even writes to us at night!
+> Jeudi, Zoé va chez sa grand-mère. Elle y trouve six vieilles dames autour de la table, avec six portables. || On Thursday, Zoé goes to her grandmother's. There she finds six old ladies around the table, with six cell phones.
+> Mamie: Ah, te voilà ! Tu peux nous aider ? C'est mon cours du jeudi. Je leur montre tout ! || Grandma: Ah, there you are! Can you help us? It's my Thursday class. I'm showing them everything!
+q: What do the children give Grandma? | A cell phone | A cake / A ring / A trip
+q: What does she do with it at first? | She leaves it in a drawer | She gives it to Zoé / She calls everybody / She breaks it
+q: What is in the first photo she sends? | A chocolate cake | Six old ladies / Her drawer / Her cat
+q: Why does Dad ask Zoé to talk to her? | She writes too many messages | She never answers / She is ill / She has lost her phone
+q: What does Zoé find on Thursday? | A phone class for old ladies | A birthday party / An empty house / A broken phone
+talk: Two old friends have birthdays this month. Decide with your partner what you give each of them, what you write to them, and who calls them. Answer questions such as "Do they have a dog?" in short sentences with en and y.

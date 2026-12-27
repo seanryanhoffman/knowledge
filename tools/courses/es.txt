@@ -3,6 +3,7 @@ name: Spanish
 native: Español
 lang: es
 speech: es-MX
+how: Latin American, the way people really talk
 english first: 30
 goal: From your first word to full fluency: follow any conversation, read a novel, argue your point.
 time: About 5,000 words in 50 units. The US State Department's language school counts 24 to 30 weeks of full-time classes, 600 to 750 hours plus homework, to reach working fluency. An hour a day gets you there in two to three years; two hours, in about half that.

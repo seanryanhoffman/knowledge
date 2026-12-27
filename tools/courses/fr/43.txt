@@ -1,0 +1,78 @@
+name: Shades of meaning
+goal: Say how sure you are, pass on a rumor without vouching for it, and read ne when it denies nothing
+words: avoir beau, nuance, subtil, ambigu, ambiguïté, vraisemblablement, vraisemblable, invraisemblable, soupçon, présumé, guère, à moins que, avant que, sans que, démentir, certitude, incertain, incertitude, berger, troupeau, empreinte, manifestement, douteux, crédible, prudent, prudence, gendarme, aboyer, à peine, anonyme, soit, barrière, visiblement
+- A *ne* that denies nothing | In careful French you meet a *ne* without *pas* that has no meaning at all: *Pars avant qu'il ne pleuve* (Leave before it rains). It comes after a few fixed triggers, and you may always leave it out. In conversation most people do. If you really want to deny, you need both halves: *Je crains qu'il ne vienne* (I'm afraid he will come), but *Je crains qu'il ne vienne pas* (I'm afraid he won't come).
+t: trigger | example | meaning
+t: avant que | avant qu'il ne parte | before he leaves
+t: à moins que | à moins qu'elle ne refuse | unless she refuses
+t: craindre que, avoir peur que | Je crains qu'il ne soit trop tard. | I'm afraid it's too late.
+t: de peur que | de peur qu'on ne le voie | for fear that he might be seen
+t: plus, moins ... que | Il est plus malin qu'il ne le paraît. | He is cleverer than he looks.
+- A *ne* that denies all alone | The opposite exists too. With *pouvoir, savoir, oser* and *cesser*, written French may drop *pas* and still say no: *Je ne peux l'accepter* (I cannot accept it), *Elle ne savait que répondre* (She did not know what to answer), *Il ne cesse de pleuvoir* (It never stops raining). *Ne ... guère* means "hardly": *Il n'a guère changé*.
+- "Reportedly": the conditional of the press | When a journalist passes on what is not confirmed, the verb goes into the conditional. *Le ministre aurait démissionné* does not mean "would have resigned" but "has reportedly resigned". *Le voleur serait encore en ville* is "The thief is said to be still in town". No other word is needed, though *selon* and *d'après* often stand beside it. Miss this and you will take rumors for facts.
+- *Avoir beau* | It looks like "to have beautiful" and means "no matter how much": *J'ai beau chercher, je ne trouve pas* (However hard I look, I can't find it), *Il a beau être riche, il n'est pas heureux* (Rich as he is, he isn't happy). An infinitive follows, and the second half says what goes wrong. Never put *mais* between the two.
+- *Devoir*, seven ways | One French verb covers "must", "have to", "should", "be due to" and "owe". The tense tells you which. With a noun it is "to owe": *Je te dois dix euros*.
+t: French | English
+t: Je dois partir. | I have to leave.
+t: Il doit être malade. | He must be ill. (a guess)
+t: Le train doit arriver à midi. | The train is due at noon.
+t: Il a dû oublier. | He must have forgotten. / He had to forget.
+t: Il devait venir. | He was supposed to come.
+t: Tu devrais dormir. | You should sleep.
+t: Tu aurais dû dormir. | You should have slept.
+- Guessing with the future | The doorbell rings: *Ce sera le facteur* (That'll be the mailman). He's late: *Il aura raté son train* (He'll have missed his train). As in English, a future can be a guess about now or about the past. *Pouvoir* does it for numbers: *Il pouvait être minuit* (It was probably around midnight).
+- *Sans doute* has a doubt in it | It means "probably". For "without any doubt" you say *sans aucun doute*. Between yes and no there is a whole ladder.
+t: how sure | French
+t: certain | C'est sûr et certain. / sans aucun doute
+t: likely | sans doute, vraisemblablement, probablement
+t: open | peut-être, il se peut que
+t: unlikely | c'est peu probable, ça m'étonnerait
+t: hard to believe | c'est invraisemblable, c'est douteux
+d: Rentrons avant qu'il ne ___. (pleuvoir) | pleuve | -
+d: Je crains qu'elle ne ___ en retard. (être) | soit | this ne denies nothing
+d: Il est plus malin qu'il ne le ___. (paraître, present) | paraît / parait | -
+d: J'ai ___ chercher, je ne trouve pas mes clés. (however hard I look) | beau | avoir beau
+d: Selon un témoin, le voleur ___ quitté la ville. (avoir: not confirmed) | aurait | press conditional
+d: D'après la radio, il y ___ trois blessés. (avoir: not confirmed, now) | aurait | -
+d: Il n'est pas là ? Il a ___ rater son train. (devoir: he must have) | dû | -
+d: Le train ___ arriver à midi, mais il a une heure de retard. (devoir: was supposed to) | devait | -
+d: Tu es crevé, tu ___ te reposer. (devoir: ought to) | devrais | -
+d: Elle viendra sans ___, mais ce n'est pas sûr. (probably) | doute | -
+d: On sonne. Ce ___ le facteur. (être, future: a guess) | sera | -
+d: However hard he works, he earns nothing. (avoir beau, travailler, gagner) | Il a beau travailler, il ne gagne rien | no mais
+d: She must be ill. (devoir) | Elle doit être malade | -
+d: The minister has reportedly resigned. (le ministre, démissionner) | Le ministre aurait démissionné | -
+d: He must have forgotten. (devoir, passé composé) | Il a dû oublier | -
+d: You should have told me. (tu, devoir, le dire) | Tu aurais dû me le dire | -
+d: I'm staying, unless he comes. (à moins que, with ne) | Je reste, à moins qu'il ne vienne | -
+f: conditional : devoir, être, avoir, pouvoir
+f: present subjunctive : craindre, pleuvoir, revenir, devoir
+read: Un loup aurait été aperçu
+> L'Écho des collines, lundi. Un loup aurait été aperçu samedi soir près de Saint-Aubin. || The Hills Echo, Monday. A wolf was reportedly seen on Saturday evening near Saint-Aubin.
+> Selon un chasseur qui préfère rester anonyme, l'animal serait « énorme ». || According to a hunter who prefers to remain anonymous, the animal is said to be "huge".
+> Mardi. Trois moutons auraient disparu. Leur berger, M. Faure, craint que la bête ne revienne avant que la clôture ne soit réparée. || Tuesday. Three sheep have reportedly disappeared. Their shepherd, Mr. Faure, fears that the beast will come back before the fence is repaired.
+> Mercredi. La mairie a beau appeler au calme, l'école a fermé ses portes à quinze heures. || Wednesday. However much the town hall calls for calm, the school closed its doors at three in the afternoon.
+> D'après plusieurs témoins, il y aurait deux loups, sans doute trois. || According to several witnesses, there are two wolves, probably three.
+> L'un d'eux aurait même été vu devant la pharmacie. || One of them has reportedly even been seen in front of the pharmacy.
+> Jeudi. Les trois moutons ont été retrouvés. Ils étaient dans le jardin du notaire, où ils mangeaient les roses. || Thursday. The three sheep have been found. They were in the notary's garden, where they were eating the roses.
+> M. Faure a dû oublier de fermer la barrière, ce qu'il dément. || Mr. Faure must have forgotten to close the gate, which he denies.
+> Vendredi. Des empreintes ont été découvertes au bord de la rivière. Un spécialiste doit arriver de Lyon demain matin. || Friday. Tracks have been discovered by the river. A specialist is due to arrive from Lyon tomorrow morning.
+> Le club de randonnée a annulé sa sortie de dimanche, de peur que quelqu'un ne se perde dans la forêt. || The hiking club has canceled its Sunday outing, for fear that someone might get lost in the forest.
+> « Il ne peut s'agir que d'un loup », affirme le chasseur, qui n'est plus anonyme depuis qu'il est passé à la télévision. || "It can only be a wolf," declares the hunter, who has no longer been anonymous since he appeared on television.
+> Samedi. Le spécialiste a étudié les empreintes pendant quatre minutes. Ce sont celles d'un chien. || Saturday. The specialist studied the tracks for four minutes. They are those of a dog.
+> Dimanche. Le loup s'appelle Câlin. || Sunday. The wolf's name is Cuddles.
+> Il pèse soixante-dix kilos, il a onze ans et il appartient à Mme Rossi, arrivée au village il y a dix jours. || He weighs seventy kilos, he is eleven years old and he belongs to Mrs. Rossi, who arrived in the village ten days ago.
+> « Il devait rester dans la cour, explique-t-elle, mais il a beau être vieux, il saute encore. J'aurais voulu le dire à quelqu'un. Tout le monde courait. » || "He was supposed to stay in the yard," she explains, "but old as he is, he still jumps. I would have liked to tell someone. Everybody was running."
+> La rédaction regrette d'avoir employé le mot « énorme », qui a pu blesser l'animal. || The editors regret having used the word "huge", which may have hurt the animal's feelings.
+> Lundi. Cette nuit, Câlin a dormi dans le salon, porte fermée à clé. Sa maîtresse est catégorique. || Monday. Last night Câlin slept in the living room, behind a locked door. His owner is positive about it.
+> Or, vers deux heures du matin, M. Faure a entendu hurler du côté de la forêt. Il serait sorti. || And yet, around two in the morning, Mr. Faure heard howling from the direction of the forest. He is said to have gone out.
+> Il aurait vu, de l'autre côté de la rivière, deux yeux jaunes. || He is said to have seen, on the other side of the river, two yellow eyes.
+> « Ce sera un renard », répond la mairie. || "It'll be a fox," replies the town hall.
+> L'école ouvrira normalement. Quant à notre chasseur, il est parti en vacances un peu plus tôt qu'il ne l'avait prévu. || The school will open as usual. As for our hunter, he has left on vacation a little earlier than he had planned.
+q: Le journal est-il sûr, le premier jour, qu'il y a un loup ? | Non, il parle au conditionnel | Oui, il a une photo / Oui, le spécialiste l'a dit / Non, il dit que c'est un chien
+q: Où étaient les trois moutons ? | Chez le notaire | Dans la forêt / Chez Mme Rossi / Au bord de la rivière
+q: À qui étaient les empreintes ? | À un vieux chien | À un loup / À un renard / À un mouton
+q: Pourquoi Mme Rossi n'a-t-elle rien dit ? | Personne ne s'arrêtait pour l'écouter | Elle avait honte / Elle n'était au courant de rien / Elle était en vacances
+q: Pourquoi la fin laisse-t-elle un doute ? | Câlin était enfermé quand on a entendu hurler | Câlin est mort / Le spécialiste a menti / M. Faure a perdu ses moutons
+talk: Something strange has happened in your building, and every neighbor has a theory. Pass on the rumors without vouching for them, say what must have happened in your opinion and what someone should have done.
+ok: Saint-Aubin, Saint, Aubin, Écho, Faure, Rossi, Câlin, Lyon, Mme

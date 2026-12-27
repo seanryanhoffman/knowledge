@@ -1,0 +1,89 @@
+name: Didn't, don't, do!
+goal: Say what did not happen, tell someone not to do something, and give commands and advice
+words: نَدِمَ, عُصْفُور, صَادَ, أَمْسَكَ, حِكْمَة, حَزِنَ, شَبِعَ, هَدَأَ, اِسْتَعْجَلَ, صَبَرَ, سَكَتَ, صَمَتَ, اِقْتَرَبَ, لَمَسَ, أَطَاعَ, تَجَنَّبَ, حَذَّرَ, نَصَحَ, قَلِقَ2, غْرَام, كَذَبَ, قَلَّدَ, أَوْقَفَ, تَجَاهَلَ, إِشَارَة, فَوْرًا
+- The shortest form of the verb | You have met it after *لَمْ*: *يَكْتُبُ*, *لَمْ يَكْتُبْ*. Its name is the jussive, and it stands after *لَمْ* (did not), after *لَا* when that means "don't", and after *لِـ* in "let's". The final vowel is gone. Forms in *-īna* and *-ūna* lose their *-na*, exactly as after *أَنْ*.
+t: person | normal | after أَنْ | after لَمْ
+t: أَنَا | أَكْتُبُ | أَكْتُبَ | أَكْتُبْ
+t: أَنْتَ، هِيَ | تَكْتُبُ | تَكْتُبَ | تَكْتُبْ
+t: أَنْتِ | تَكْتُبِينَ | تَكْتُبِي | تَكْتُبِي
+t: هُوَ | يَكْتُبُ | يَكْتُبَ | يَكْتُبْ
+t: نَحْنُ | نَكْتُبُ | نَكْتُبَ | نَكْتُبْ
+t: هُمْ | يَكْتُبُونَ | يَكْتُبُوا | يَكْتُبُوا
+- Weak verbs get shorter still | A weak middle turns short, and a weak end falls off, leaving only its short vowel. Before *الـ* the usual helping *i* appears: *لَمْ يَقُلِ الْحَقِيقَة* (He did not tell the truth). With *-ī* and *-ū* at the end the middle stays long: *لَمْ يَقُولُوا*.
+t: he does | he did not | meaning
+t: يَقُولُ | لَمْ يَقُلْ | say
+t: يَبِيعُ | لَمْ يَبِعْ | sell
+t: يَنَامُ | لَمْ يَنَمْ | sleep
+t: يَمْشِي | لَمْ يَمْشِ | walk
+t: يَدْعُو | لَمْ يَدْعُ | invite
+t: يَنْسَى | لَمْ يَنْسَ | forget
+t: يَرَى | لَمْ يَرَ | see
+- Don't! | *لَا* with the "you" of the present in its shortest form is a ban: *لَا تَخَفْ* (Don't be afraid), to a woman *لَا تَخَافِي*, to several *لَا تَخَافُوا*. With the normal ending it is only a statement: *لَا تَخَافُ* (You are not afraid). A command never has *لَا* before the command form itself, so *لَا اُكْتُبْ* does not exist.
+- Do! | Take the form you use after *لَا* and cut off the *ta-*: *تَجْلِسْ* gives *جْلِسْ*. Nobody can start with two consonants, so an alif helps: *اِجْلِسْ* (Sit down!). The alif says *u* if the verb has *u* in the middle, and *i* otherwise. A woman hears *-ī*, several people *-ū*.
+t: verb | to a man | to a woman | to several
+t: جَلَسَ | اِجْلِسْ | اِجْلِسِي | اِجْلِسُوا
+t: فَتَحَ | اِفْتَحْ | اِفْتَحِي | اِفْتَحُوا
+t: كَتَبَ | اُكْتُبْ | اُكْتُبِي | اُكْتُبُوا
+t: نَظَرَ | اُنْظُرْ | اُنْظُرِي | اُنْظُرُوا
+- Commands of the longer verbs | Forms II, III, V and VI start with one consonant after the cut, so nothing is added: *عَلِّمْ*, *سَاعِدْ*, *تَعَلَّمْ*. Form IV gets its *أَ* back: *أَرْسِلْ*, *أَغْلِقْ*. The others take *اِ*: *اِنْتَظِرْ*, *اِسْتَمِعْ*. "Me" and "it" are glued on: *سَاعِدْنِي* (Help me), *أَعْطِنِي الْمِفْتَاح* (Give me the key).
+- The short ones you need every day | Weak verbs give tiny commands. *خُذْ* and *كُلْ* simply lose their hamza. *تَعَالَ* (come!) and *هَاتِ* (give me, bring) belong to no other form of a verb.
+t: meaning | to a man | to a woman | to several
+t: say | قُلْ | قُولِي | قُولُوا
+t: sleep | نَمْ | نَامِي | نَامُوا
+t: stop, stand | قِفْ | قِفِي | قِفُوا
+t: put | ضَعْ | ضَعِي | ضَعُوا
+t: walk | اِمْشِ | اِمْشِي | اِمْشُوا
+t: take | خُذْ | خُذِي | خُذُوا
+t: eat | كُلْ | كُلِي | كُلُوا
+t: come | تَعَالَ | تَعَالَيْ | تَعَالَوْا
+- Let's, and how to be polite | "Let's" is *لِـ* or *فَلْـ* with the short form for "we": *لِنَذْهَبْ* or *فَلْنَذْهَبْ* (Let's go). *هَيَّا* (come on!) often stands before it. A bare command can sound sharp to strangers, so add *مِنْ فَضْلِكَ*, or ask with *هَلْ يُمْكِنُ أَنْ*.
+- In Cairo | "Don't" wraps the verb with *مَـ* and *ـش*, just like "did not". Commands are close to the standard, usually without the alif trouble: *رُوح* (go), *خُد* (take).
+t: Cairo | sound | meaning
+t: مَتْخَافْش | matkhafsh | Don't be afraid (to a man)
+t: مَتْخَافِيش | matkhafīsh | Don't be afraid (to a woman)
+t: خُد بَالَك | khud bālak | Watch out (to a man)
+t: يَلَّا نِمْشِي | yalla nimshi | Let's go
+d: لَمْ ___ الرِّسَالَةَ أَمْسِ. (كَتَبَ, I) | أَكْتُبْ | no last vowel
+d: لَمْ ___ أَحَدٌ شَيْئًا. (رَأَى) | يَرَ | the weak end falls off
+d: لَمْ ___ أُخْتِي أَمْسِ. (نَامَ) | تَنَمْ | the middle turns short
+d: لَا ___ يَا سَمِير! (خَافَ) | تَخَفْ | to a man
+d: لَا ___ يَا سَلْمَى! (خَافَ) | تَخَافِي | the ending is a vowel, so the middle is long
+d: ___ يَا سَلْمَى! (جَلَسَ: sit down) | اِجْلِسِي | -
+d: ___ اسْمَكَ هُنَا. (كَتَبَ: write) | اُكْتُبْ | u in the middle: اُ at the start
+d: ___ لِي الْحَقِيقَةَ يَا وَلَد. (قَالَ: tell) | قُلْ | -
+d: يَا أَوْلَاد، ___ الْبَاب! (أَغْلَقَ: close) | أَغْلِقُوا | Form IV keeps أَ
+d: ___ مِنْ فَضْلِكِ. (سَاعَدَ: help me, to a woman) | سَاعِدِينِي | -
+d: ___ هٰذَا الدَّوَاءَ يَا أَبِي. (أَخَذَ: take) | خُذْ | the hamza is lost
+d: لَا ___ شَيْئًا قَبْلَ الْعَمَلِيَّة. (أَكَلَ, to several) | تَأْكُلُوا | -ūna loses its -na
+d: Don't forget the key. (to a man) | لَا تَنْسَ الْمِفْتَاح | the ā falls off
+d: Give me the book, please. (to a man; أَعْطَى) | أَعْطِنِي الْكِتَابَ مِنْ فَضْلِكَ / مِنْ فَضْلِكَ أَعْطِنِي الْكِتَاب / أَعْطِنِي الْكِتَابَ لَوْ سَمَحْتَ | -
+d: Wait for me here. (to a woman) | اِنْتَظِرِينِي هُنَا | -
+d: Let's go. (ذَهَبَ, with لِـ) | لِنَذْهَبْ / هَيَّا لِنَذْهَبْ | -
+d: Open the window and close the door. (to a man; النَّافِذَة, أَغْلَقَ) | اِفْتَحِ النَّافِذَةَ وَأَغْلِقِ الْبَاب | helping i before الـ
+d: He did not say anything. (لَمْ) | لَمْ يَقُلْ شَيْئًا / هُوَ لَمْ يَقُلْ شَيْئًا / لَمْ يَقُلْ أَيَّ شَيْء / هُوَ لَمْ يَقُلْ أَيَّ شَيْء | -
+ok: جْلِسْ, فَلْنَذْهَبْ
+f: jussive : كَتَبَ, قَالَ, نَامَ, مَشَى, نَسِيَ, رَأَى
+f: commands : كَتَبَ, جَلَسَ, فَتَحَ, قَالَ, أَخَذَ, سَاعَدَ, أَرْسَلَ, اِنْتَظَرَ
+read: ثَلَاثُ حِكَم
+> صَادَ رَجُلٌ عُصْفُورًا صَغِيرًا وَأَمْسَكَهُ بِيَدِهِ. قَالَ الْعُصْفُور: «لَا تَقْتُلْنِي! مَاذَا سَتَفْعَلُ بِي؟» || A man caught a little sparrow and held it in his hand. The sparrow said: "Don't kill me! What are you going to do with me?"
+> قَالَ الرَّجُل: «سَآكُلُكَ.» || The man said: "I will eat you."
+> قَالَ الْعُصْفُور: «اُنْظُرْ إِلَيَّ! أَنَا صَغِيرٌ جِدًّا وَلَنْ تَشْبَعَ. اُتْرُكْنِي، وَسَأُعْطِيكَ ثَلَاثَ حِكَمٍ أَفْضَلَ مِنْ لَحْمِي. || The sparrow said: "Look at me! I am very small and you won't get full. Let me go, and I will give you three pieces of wisdom better than my meat.
+> سَتَسْمَعُ الْأُولَى هُنَا فِي يَدِكَ، وَالثَّانِيَةَ عِنْدَمَا أَصِلُ إِلَى الشَّجَرَة، وَالثَّالِثَةَ عِنْدَمَا أَصِلُ إِلَى الْجَبَل.» || You will hear the first here in your hand, the second when I reach the tree, and the third when I reach the mountain."
+> فَكَّرَ الرَّجُلُ قَلِيلًا ثُمَّ قَالَ: «هَاتِ الْأُولَى.» || The man thought a little, then he said: "Give me the first."
+> قَالَ الْعُصْفُور: «لَا تَنْدَمْ عَلَى شَيْءٍ ضَاعَ مِنْكَ.» || The sparrow said: "Don't regret a thing you have lost."
+> قَالَ الرَّجُل: «هٰذَا سَهْل! لَنْ أَنْدَمَ أَبَدًا.» وَفَتَحَ يَدَهُ، فَطَارَ الْعُصْفُورُ إِلَى الشَّجَرَةِ وَقَالَ: «وَالثَّانِيَة: لَا تُصَدِّقْ شَيْئًا مُسْتَحِيلًا.» || The man said: "That's easy! I will never regret anything." And he opened his hand, and the sparrow flew to the tree and said: "And the second: don't believe an impossible thing."
+> قَالَ الرَّجُل: «طَبْعًا! أَنَا لَسْتُ مَجْنُونًا.» || The man said: "Of course not! I am not crazy."
+> ثُمَّ طَارَ الْعُصْفُورُ إِلَى الْجَبَلِ وَنَادَى: «يَا مِسْكِين! لَمْ تَعْرِفْ مَاذَا كَانَ فِي يَدِكَ. فِي بَطْنِي لُؤْلُؤَتَانِ، وَزْنُ كُلِّ وَاحِدَةٍ مِئَةُ غْرَام!» || Then the sparrow flew to the mountain and called: "You poor man! You didn't know what was in your hand. There are two pearls in my belly, and each one weighs a hundred grams!"
+> حَزِنَ الرَّجُلُ وَصَرَخَ: «اِرْجِعْ! لَا تَخَفْ مِنِّي! تَعَالَ وَعِشْ فِي بَيْتِي! لُؤْلُؤَةٌ وَاحِدَةٌ تَكْفِينِي!» || The man grew sad and shouted: "Come back! Don't be afraid of me! Come and live in my house! One pearl is enough for me!"
+> لَمْ يَرْجِعِ الْعُصْفُور. قَالَ الرَّجُل: «إِذَنْ قُلْ لِي الثَّالِثَةَ مِنْ فَضْلِكَ.» || The sparrow did not come back. The man said: "Then tell me the third one, please."
+> ضَحِكَ الْعُصْفُور: «نَسِيتَ الْأُولَى وَالثَّانِيَة، فَمَاذَا سَتَفْعَلُ بِالثَّالِثَة؟ || The sparrow laughed: "You have forgotten the first and the second, so what will you do with the third?
+> قُلْتُ لَكَ: لَا تَنْدَمْ، فَنَدِمْتَ. وَقُلْتُ لَكَ: لَا تُصَدِّقْ شَيْئًا مُسْتَحِيلًا، فَصَدَّقْتَ. || I told you: don't regret, and you regretted. And I told you: don't believe an impossible thing, and you believed.
+> أَنَا بِلَحْمِي وَرِيشِي لَا أَزِنُ ثَلَاثِينَ غْرَامًا! كَيْفَ أَحْمِلُ لُؤْلُؤَتَيْنِ فِي بَطْنِي؟» || With my meat and my feathers I don't weigh thirty grams! How can I carry two pearls in my belly?"
+> وَطَارَ بَعِيدًا، وَالرَّجُلُ وَاقِفٌ وَفَمُهُ مَفْتُوح. لَمْ يَسْمَعِ الرَّجُلُ الْحِكْمَةَ الثَّالِثَةَ أَبَدًا، أَوْ لَعَلَّهُ سَمِعَهَا. || And it flew far away, while the man stood there with his mouth open. The man never heard the third piece of wisdom, or perhaps he did.
+q: مَاذَا أَرَادَ الرَّجُلُ أَنْ يَفْعَلَ بِالْعُصْفُور؟ | أَرَادَ أَنْ يَأْكُلَهُ | أَرَادَ أَنْ يَبِيعَهُ / أَرَادَ أَنْ يُعَلِّمَهُ / أَرَادَ أَنْ يَرْسُمَهُ
+q: أَيْنَ سَمِعَ الرَّجُلُ الْحِكْمَةَ الْأُولَى؟ | وَالْعُصْفُورُ فِي يَدِهِ | وَالْعُصْفُورُ عَلَى الشَّجَرَة / وَالْعُصْفُورُ عَلَى الْجَبَل / وَالْعُصْفُورُ فِي بَيْتِهِ
+q: مَا هِيَ الْحِكْمَةُ الثَّانِيَة؟ | لَا تُصَدِّقْ شَيْئًا مُسْتَحِيلًا | لَا تَنْدَمْ عَلَى شَيْءٍ ضَاع / لَا تَأْكُلِ الْعَصَافِير / لَا تَخَفْ مِنَ النَّاس
+q: لِمَاذَا حَزِنَ الرَّجُل؟ | صَدَّقَ أَنَّ فِي بَطْنِ الْعُصْفُورِ لُؤْلُؤَتَيْنِ | مَاتَ الْعُصْفُور / كَانَ جَائِعًا جِدًّا / لَمْ يَجِدِ الْجَبَل
+q: كَمْ يَزِنُ الْعُصْفُور؟ | أَقَلَّ مِنْ ثَلَاثِينَ غْرَامًا | مِئَةَ غْرَام / مِئَتَيْ غْرَام / كِيلُوغْرَامًا وَاحِدًا
+q: هَلْ قَالَ الْعُصْفُورُ حِكْمَةً ثَالِثَة؟ | لَا، ضَحِكَ وَطَارَ بَعِيدًا | نَعَمْ، قَالَ: اِرْجِعْ إِلَى بَيْتِكَ / نَعَمْ، قَالَ: كُنْ غَنِيًّا / لَا، لِأَنَّ الرَّجُلَ لَمْ يَسْأَلْ
+talk: A friend is traveling alone to a big city for the first time and is nervous. Tell them what to do and what not to do: at the airport, in taxis, at the market and in the hotel. Your friend keeps asking "Why?".

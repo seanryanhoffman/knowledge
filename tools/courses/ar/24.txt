@@ -1,0 +1,79 @@
+name: Sending, learning, meeting: patterns IV to VI
+goal: Use the verbs built like أَرْسَلَ, تَعَلَّمَ and تَقَابَلَ
+words: أَغْلَقَ, أَصْلَحَ, أَسْرَعَ, أَنْهَى, أَعْلَنَ, أَنْفَقَ, أَدْرَكَ, أَكْمَلَ, أَنْشَأَ, أَنْتَجَ, أَطْفَأَ, أَدْخَلَ, أَنْقَذَ, تَأَخَّرَ, تَحَدَّثَ, تَزَوَّجَ, تَعَرَّفَ, تَخَيَّلَ, تَدَرَّبَ, تَقَدَّمَ, تَحَرَّكَ, تَطَوَّرَ, تَعَطَّلَ, تَعَاوَنَ, تَعَامَلَ, تَوَاصَلَ, قَبَّلَ, مَشْرُوع, لَاحَظَ, قَرْن
+- Form IV: a hamza in front | Put *أَ* before the root and silence the first consonant: *خَرَجَ* (to go out), *أَخْرَجَ* (to take out). Like Form II, it often makes someone or something do it. Many everyday verbs have this shape and simply mean what they mean: *أَرْسَلَ* (to send), *أَغْلَقَ* (to close), *أَسْرَعَ* (to hurry).
+t: Form I | meaning | Form IV | meaning
+t: خَرَجَ | to go out | أَخْرَجَ | to take out
+t: دَخَلَ | to go in | أَدْخَلَ | to put in, to let in
+t: عَادَ | to come back | أَعَادَ | to give back
+t: غَضِبَ | to get angry | أَغْضَبَ | to make angry
+- In the present the hamza goes | "He sends" is *يُرْسِلُ*, with the same *yu- ... -i-* as Forms II and III, and the *أَ* of the past is gone. Take care with "I": *أَرْسَلْتُ* (I sent), *أُرْسِلُ* (I send). The *أَ* of Form IV is a real consonant. It never melts into the word before it: *وَأَرْسَلَ* is *wa-ʾarsala*.
+- Form V: Form II with ta- | Put *تَـ* before Form II and the action comes back to the subject: *عَلَّمَ* (to teach), *تَعَلَّمَ* (to learn). In English one verb often does both jobs: "I changed the plan" is *غَيَّرْتُ الْخُطَّة*, but "The plan changed" is *تَغَيَّرَتِ الْخُطَّة*.
+t: Form II | meaning | Form V | meaning
+t: عَلَّمَ | to teach | تَعَلَّمَ | to learn
+t: غَيَّرَ | to change something | تَغَيَّرَ | to change
+t: حَرَّكَ | to move something | تَحَرَّكَ | to move
+t: ذَكَّرَ | to remind | تَذَكَّرَ | to remember
+- Form VI: Form III with ta- | *تَـ* before Form III makes it mutual, so you need at least two: *قَابَلْتُ سَامِي* (I met Sami), *تَقَابَلْنَا فِي الْمَقْهَى* (We met at the café). With one person it can mean pretending: *تَظَاهَرَ* (to pretend, and also to demonstrate in the street). *تَنَاوَلَ* (to eat, to take) is common and simply has this shape.
+- The present is all a | Forms V and VI have *a* in every syllable of the present: *يَتَعَلَّمُ*, *يَتَقَابَلُ*. Compare *يُعَلِّمُ* (he teaches) and *يَتَعَلَّمُ* (he learns). For "you" and "she" two t's meet, and both are said: *تَتَعَلَّمُ*.
+t: person | IV, past | IV, present | V, present | VI, present
+t: أَنَا | أَرْسَلْتُ | أُرْسِلُ | أَتَعَلَّمُ | أَتَعَاوَنُ
+t: أَنْتِ | أَرْسَلْتِ | تُرْسِلِينَ | تَتَعَلَّمِينَ | تَتَعَاوَنِينَ
+t: هُوَ | أَرْسَلَ | يُرْسِلُ | يَتَعَلَّمُ | يَتَعَاوَنُ
+t: هِيَ | أَرْسَلَتْ | تُرْسِلُ | تَتَعَلَّمُ | تَتَعَاوَنُ
+t: نَحْنُ | أَرْسَلْنَا | نُرْسِلُ | نَتَعَلَّمُ | نَتَعَاوَنُ
+t: هُمْ | أَرْسَلُوا | يُرْسِلُونَ | يَتَعَلَّمُونَ | يَتَعَاوَنُونَ
+- The small word belongs to the verb | Learn these verbs with their preposition: *تَحَدَّثَ مَعَ* (to talk with), *تَحَدَّثَ عَنْ* (to talk about), *تَعَرَّفَ عَلَى* (to get to know), *تَأَخَّرَ عَنْ* (to be late for), *تَعَاوَنَ مَعَ* (to work together with). *تَزَوَّجَ* needs none: *تَزَوَّجَ امْرَأَةً مِنَ الْمَغْرِب* (He married a woman from Morocco).
+- One root in many shapes | Here is one root, *q-b-l*, in all the shapes you know. The idea behind it is "facing" or "receiving".
+t: form | verb | meaning
+t: I | قَبِلَ، يَقْبَلُ | to accept
+t: II | قَبَّلَ، يُقَبِّلُ | to kiss
+t: III | قَابَلَ، يُقَابِلُ | to meet someone
+t: IV | أَقْبَلَ، يُقْبِلُ | to come near
+t: V | تَقَبَّلَ، يَتَقَبَّلُ | to receive, to put up with
+t: VI | تَقَابَلَ، يَتَقَابَلُ | to meet each other
+- In Cairo | Forms V and VI begin with *اِتْـ*. Form IV has almost disappeared, and other verbs do its work: "to close" is *قَفَل*, "to send" is *بَعَت*.
+t: Cairo | sound | meaning
+t: اِتْعَلِّمْت عَرَبِي فِين؟ | itʿallimt ʿarabi fēn? | Where did you learn Arabic? (to a man)
+t: اِتْقَابِلْنَا إِمْبَارِح | itʾabilna mbāriḥ | We met yesterday
+t: بَعَتّ لَك رِسَالَة | baʿatt lak risāla | I sent you a message (to a man)
+d: الْمُدِيرُ ___ رَسَائِلَ كَثِيرَةً كُلَّ يَوْم. (أَرْسَلَ, present) | يُرْسِلُ | the hamza goes, yu- comes
+d: هَلْ ___ الْبَابَ يَا سَلْمَى؟ (أَغْلَقَ, past) | أَغْلَقْتِ | to a woman
+d: أَنَا ___ الْعَرَبِيَّةَ مُنْذُ سَنَة. (تَعَلَّمَ) | أَتَعَلَّمُ | still going on: present
+d: أُخْتِي ___ مَعَ صَدِيقَتِهَا الْآنَ. (تَحَدَّثَ) | تَتَحَدَّثُ | two t's
+d: الْمُدَرِّسُ يُعَلِّمُ، وَالطُّلَّابُ ___. (learn) | يَتَعَلَّمُونَ | Form V
+d: الْأَصْدِقَاءُ ___ فِي الْمَقْهَى كُلَّ مَسَاء. (تَقَابَلَ, present) | يَتَقَابَلُونَ | -
+d: ___ الْحَافِلَةُ أَمْسِ. (تَأَخَّرَ) | تَأَخَّرَتِ | -at with a helping i before الـ
+d: فَتَحَ الْحَقِيبَةَ وَ___ مِنْهَا كِتَابًا. (took out: خَرَجَ in Form IV) | أَخْرَجَ | -
+d: تَعَرَّفْتُ ___ زَوْجَتِي فِي الْجَامِعَة. (the preposition that goes with the verb) | عَلَى / إِلَى | both are used
+d: ___ الْخُطَّةُ كَثِيرًا. (changed: غَيَّرَ in Form V) | تَغَيَّرَتِ | nobody is named who changed it
+d: يَجِبُ أَنْ ___ مَعَ جِيرَانِنَا. (تَعَاوَنَ, we) | نَتَعَاوَنَ | -a after أَنْ
+d: We met at the station. (each other) | تَقَابَلْنَا فِي الْمَحَطَّة / نَحْنُ تَقَابَلْنَا فِي الْمَحَطَّة | -
+d: I want to learn Arabic. | أُرِيدُ أَنْ أَتَعَلَّمَ الْعَرَبِيَّة / أُرِيدُ أَنْ أَتَعَلَّمَ اللُّغَةَ الْعَرَبِيَّة / أَنَا أُرِيدُ أَنْ أَتَعَلَّمَ الْعَرَبِيَّة / أَنَا أُرِيدُ أَنْ أَتَعَلَّمَ اللُّغَةَ الْعَرَبِيَّة | -
+d: I will send you a letter tomorrow. (to a man; أَرْسَلَ) | سَأُرْسِلُ لَكَ رِسَالَةً غَدًا / سَأُرْسِلُ إِلَيْكَ رِسَالَةً غَدًا / سَوْفَ أُرْسِلُ لَكَ رِسَالَةً غَدًا / سَوْفَ أُرْسِلُ إِلَيْكَ رِسَالَةً غَدًا | -
+d: The city has changed a lot. (verb first) | تَغَيَّرَتِ الْمَدِينَةُ كَثِيرًا | -
+d: Did you close the window? (to a man; أَغْلَقَ) | هَلْ أَغْلَقْتَ النَّافِذَة / هَلْ أَغْلَقْتَ الشُّبَّاك | -
+d: They are talking about the new project. (men; تَحَدَّثَ) | يَتَحَدَّثُونَ عَنِ الْمَشْرُوعِ الْجَدِيد / هُمْ يَتَحَدَّثُونَ عَنِ الْمَشْرُوعِ الْجَدِيد | عَنْ gets a helping i
+f: present : أَرْسَلَ, أَغْلَقَ, تَعَلَّمَ, تَحَدَّثَ, تَعَاوَنَ
+f: past : أَصْلَحَ, تَزَوَّجَ, تَقَابَلَ
+ok: الْفِهْرِيّ, الْفِهْرِيِّ, الْقَيْرَوَان, الْقَيْرَوَانِ, فَاسَ, فَاسُ, الْقَرَوِيِّين, مَرْيَم, سَامِي
+read: بِنْتُ التَّاجِر
+> فِي الْقَرْنِ التَّاسِعِ تَرَكَ مُحَمَّدٌ الْفِهْرِيُّ مَدِينَةَ الْقَيْرَوَانِ فِي تُونِس، وَسَافَرَ مَعَ أُسْرَتِهِ إِلَى مَدِينَةِ فَاسَ فِي الْمَغْرِب. || In the ninth century Muhammad al-Fihri left the city of Kairouan in Tunisia and traveled with his family to the city of Fez in Morocco.
+> كَانَتْ فَاسُ مَدِينَةً جَدِيدَة، وَكَانَتْ تَتَطَوَّرُ بِسُرْعَة. أَصْبَحَ مُحَمَّدٌ هُنَاكَ تَاجِرًا غَنِيًّا، وَتَعَلَّمَتْ بِنْتَاهُ فَاطِمَةُ وَمَرْيَمُ كَثِيرًا. || Fez was a new city and it was growing fast. Muhammad became a rich merchant there, and his two daughters, Fatima and Maryam, learned a great deal.
+> ثُمَّ مَاتَ الْأَبُ وَتَرَكَ لَهُمَا مَالًا كَثِيرًا. تَحَدَّثَتِ الْأُخْتَانِ طَوِيلًا: مَاذَا نَفْعَلُ بِهٰذَا الْمَال؟ || Then the father died and left them a lot of money. The two sisters talked for a long time: What shall we do with this money?
+> قَالَتْ مَرْيَم: «لَا نَحْتَاجُ إِلَى بَيْتٍ أَكْبَر.» وَقَالَتْ فَاطِمَة: «الْمَالُ يَذْهَبُ، وَالْعِلْمُ يَبْقَى.» || Maryam said: "We don't need a bigger house." And Fatima said: "Money goes, and knowledge stays."
+> لَمْ تُنْفِقْهُ فَاطِمَةُ عَلَى قَصْرٍ أَوْ عَلَى الذَّهَب. لَاحَظَتْ أَنَّ مَسْجِدَ الْمَدِينَةِ أَصْبَحَ صَغِيرًا جِدًّا، فَقَرَّرَتْ أَنْ تُنْشِئَ مَسْجِدًا كَبِيرًا. || Fatima did not spend it on a palace or on gold. She noticed that the city's mosque had become very small, so she decided to found a big one.
+> اِشْتَرَتْ أَرْضًا وَاسِعَة، وَبَدَأَ الْعَمَلُ فِي سَنَةِ 859. كَانَتْ فَاطِمَةُ تُتَابِعُ كُلَّ شَيْءٍ بِنَفْسِهَا، وَتَتَحَدَّثُ مَعَ الْعُمَّالِ كُلَّ يَوْم. || She bought a large piece of land, and the work began in the year 859. Fatima followed everything herself and talked with the workers every day.
+> تَقُولُ الْقِصَّةُ إِنَّ الْعُمَّالَ أَخْرَجُوا كُلَّ شَيْءٍ مِنْ أَرْضِهَا: الْحِجَارَةَ وَالرَّمْلَ وَالْمَاءَ أَيْضًا. لَمْ تُرِدْ فَاطِمَةُ شَيْئًا مِنْ أَرْضِ إِنْسَانٍ آخَر. || The story says that the workers took everything out of her own land: the stones, the sand and also the water. Fatima did not want anything from another person's land.
+> وَتَقُولُ الْقِصَّةُ أَيْضًا إِنَّهَا كَانَتْ تَصُومُ كُلَّ يَوْمٍ حَتَّى أَكْمَلَ الْعُمَّالُ الْبِنَاء. || The story also says that she fasted every day until the workers completed the building.
+> أَمَّا مَرْيَمُ فَأَنْشَأَتْ مَسْجِدًا آخَرَ فِي الْمَدِينَةِ نَفْسِهَا. || As for Maryam, she founded another mosque in the same city.
+> تَطَوَّرَ مَسْجِدُ فَاطِمَةَ وَأَصْبَحَ مَكَانًا لِلْعِلْم، وَفِيهِ مَكْتَبَةٌ مَشْهُورَة. جَاءَ إِلَيْهِ طُلَّابٌ مِنْ بِلَادٍ كَثِيرَة، وَتَعَلَّمُوا فِيهِ اللُّغَةَ وَالطِّبَّ وَالرِّيَاضِيَّات. || Fatima's mosque grew and became a place of learning, with a famous library. Students came to it from many countries and learned language, medicine and mathematics there.
+> اِسْمُهُ الْيَوْمَ جَامِعَةُ الْقَرَوِيِّين، وَيَقُولُ كَثِيرُونَ إِنَّهَا أَقْدَمُ جَامِعَةٍ فِي الْعَالَم. || Its name today is the University of al-Qarawiyyin, and many say that it is the oldest university in the world.
+> وَمَا زَالَ الطُّلَّابُ يَتَقَابَلُونَ هُنَاكَ وَيَتَحَدَّثُونَ عَنْ بِنْتِ التَّاجِر. || And students still meet there and talk about the merchant's daughter.
+q: Where did the family come from? | Kairouan | Fez / Baghdad / Cordoba
+q: Why did Fatima have so much money? | Her father left it to her | She was a merchant / She found gold / Her husband was a king
+q: What did she notice? | The city's mosque was too small | The city had no market / The workers were tired / Her sister was sad
+q: Where did the stones and the water come from? | From her own land | From Tunisia / From the sea / From her neighbors
+q: What did she do until the building was finished? | She fasted | She traveled / She taught medicine / She stayed silent
+q: What do many people say about it today? | It is the oldest university in the world | It is the smallest mosque in Fez / Maryam built it / It is closed
+talk: Tell a friend how you met your partner or your best friend: where you got to know each other, what you talked about, how you stayed in touch, and what has changed since then.

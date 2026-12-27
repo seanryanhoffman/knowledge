@@ -1,0 +1,71 @@
+name: If, if only, even if
+goal: Make conditions, say what you would do and what you would have done
+words: عَلَى الْأَرْجَح, لَوْ, لَوْلَا, مَهْمَا, وَلَوْ, رَبِحَ, اِقْتِرَاح, اِفْتَرَضَ, اِحْتِمَال, إِمْكَانِيَّة, مُحْتَمَل, خَسَارَة, ثَرْوَة, اِدَّخَرَ, أَيْنَمَا, مُغَامَرَة, غَضَب, أُمْنِيَة, هُدُوء, تَرَدَّدَ, أَقْنَعَ, اِسْتَحَقَّ, ضَرُورَة, طَمُوح, مَصِير, بَدِيل, تَضْحِيَة, صَفْقَة, شَاءَ
+- Three words for "if" | Arabic sorts its ifs by how real they are. *إِذَا* is for what may well happen, close to "when". *إِنْ* is an open "if", more formal, and frequent in proverbs. *لَوْ* is for what is not so or never was. English shows the difference with the verb ("if I have", "if I had"); in Arabic the first word already says it.
+- *إِذَا* takes the past | After *إِذَا* the verb stands in the past, although you are talking about the future: *إِذَا وَصَلَ أَبِي مُبَكِّرًا أَكَلْنَا مَعًا* (If my father arrives early, we'll eat together). It is not about time, only a habit of the word. The answer may be in the past too, in the present, or a command or a future with *فَـ*.
+- *فَـ* opens the answer | When the answer does not start with a plain verb, *فَـ* is put in front of it, and it works like the English "then". You need it before a command, before *سَـ* and *لَنْ*, and before a sentence without a verb.
+t: the answer is | example | meaning
+t: a command | إِذَا كُنْتَ تَعْبَانَ فَنَمْ | If you're tired, sleep
+t: the future | إِذَا نَزَلَ الْمَطَرُ فَسَنَبْقَى هُنَا | If it rains, we'll stay here
+t: "will not" | إِذَا سَافَرْتَ فَلَنْ أَنَامَ | If you go away, I won't sleep
+t: no verb | إِذَا فَهِمْتَ فَأَنْتَ ذَكِيّ | If you understand, you're smart
+- *إِنْ* takes the short form | After *إِنْ* both verbs can stand in the jussive, the form you know from *لَمْ*: *إِنْ تَدْرُسْ تَنْجَحْ* (If you study, you'll succeed). The past is just as good, as in *إِنْ شَاءَ اللَّه*. *مَنْ* (whoever) and *مَهْمَا* (whatever) do the same: *مَنْ يَزْرَعْ يَحْصُدْ* (He who sows reaps). "If not" is *إِنْ لَمْ*: *إِنْ لَمْ تَدْرُسْ فَلَنْ تَنْجَحَ*.
+- *لَوْ* and its *لَـ* | For what is not real use *لَوْ* + past and answer with *لَـ* + past: *لَوْ كُنْتُ غَنِيًّا لَسَافَرْتُ*. This means both "If I were rich, I would travel" and "If I had been rich, I would have traveled", and the situation decides. In the negative it is *لَوْ لَمْ* and *لَمَا*.
+t: Arabic | meaning
+t: لَوْ عَرَفْتُ لَجِئْتُ | If I had known, I would have come
+t: لَوْ كُنْتُ مَكَانَكَ لَذَهَبْتُ | If I were you, I would go
+t: لَوْ لَمْ تُسَاعِدْنِي لَمَا نَجَحْتُ | If you hadn't helped me, I wouldn't have succeeded
+- If it weren't for, if only | *لَوْلَا* stands before a noun, without any verb: *لَوْلَا أُمِّي لَمَا نَجَحْتُ* (If it weren't for my mother, I wouldn't have succeeded). *لَيْتَ* is "if only". It works like *إِنَّ*, so a noun after it has *-a* and a pronoun hangs on it: *لَيْتَنِي أَعْرِفُ!* (If only I knew!), *لَيْتَ الشِّتَاءَ قَصِير!* (If only the winter were short!).
+- Unless, even if, whether | *إِلَّا إِذَا* is "unless": *لَنْ أَذْهَبَ إِلَّا إِذَا ذَهَبْتَ مَعِي* (I won't go unless you go with me). "Even if" is *حَتَّى لَوْ* or *وَلَوْ*. The English "if" that means "whether" is no condition at all. For that one say *إِنْ كَانَ*, *مَا إِذَا* or simply *هَلْ*: *لَا أَعْرِفُ إِنْ كَانَ فِي الْبَيْت* (I don't know if he is at home).
+- In Cairo | One word is enough, *لَوْ*, for the real and the unreal. For "would have" Cairo puts *كَان* before the verb. "If only" is *يَا رِيت*.
+t: Cairo | sound | meaning
+t: لَوْ عَنْدَك وَقْت، تَعَالَ | law ʿandak waʾt, taʿāla | If you have time, come (to a man)
+t: لَوْ كُنْت أَعْرَف كُنْت جِيت | law kunt aʿraf kunt gēt | If I'd known, I would have come
+t: يَا رِيت! | ya rēt! | If only!
+d: إِذَا ___ الْحَافِلَةُ فَسَنَمْشِي. (تَأَخَّرَ: is late) | تَأَخَّرَتِ | past after إِذَا; i before الـ
+d: إِذَا كُنْتَ مَرِيضًا ___ إِلَى الطَّبِيب. (ذَهَبَ: then go!) | فَاذْهَبْ | فَـ before a command
+d: إِذَا جَاءَ جَدِّي ___ مَعًا. (أَكَلَ: then we will eat, with سَـ) | فَسَنَأْكُلُ | فَـ before the future
+d: إِنْ ___ كُلَّ يَوْمٍ تَنْجَحْ. (دَرَسَ: you, a man; present) | تَدْرُسْ | jussive after إِنْ
+d: ___ كُنْتُ طَائِرًا لَطِرْتُ إِلَيْكَ. (if) | لَوْ | not real
+d: لَوْ عَرَفْتُ رَقْمَكَ ___ بِكَ. (اِتَّصَلَ: I would have called) | لَاتَّصَلْتُ | لَـ + past
+d: لَوْ كَانَ عِنْدِي وَقْتٌ ___ مَعَكُمْ. (ذَهَبَ: I would go) | لَذَهَبْتُ | لَـ + past
+d: لَوْ لَمْ تُسَاعِدْنِي ___ نَجَحْتُ. (would not) | لَمَا | the negative of لَـ
+d: ___ الْمَطَرُ لَذَهَبْنَا إِلَى الْبَحْر. (if it weren't for) | لَوْلَا | before a noun, no verb
+d: لَنْ أَشْتَرِيَ السَّيَّارَةَ ___ كَانَتْ رَخِيصَة. (unless) | إِلَّا إِذَا | "except if"
+d: لَوْ ___ غَنِيَّةً لَاشْتَرَيْتُ هٰذَا الْبَيْت. (كَانَ: a woman about herself) | كُنْتُ | -
+d: سَأَخْرُجُ الْيَوْمَ ___ نَزَلَ الْمَطَر. (even if: two words) | حَتَّى لَوْ / حَتَّى وَلَوْ / حَتَّى إِذَا / حَتَّى إِنْ | -
+d: If I were you, I would go. (to a man; مَكَانَكَ) | لَوْ كُنْتُ مَكَانَكَ لَذَهَبْتُ | -
+d: If you have time, call me. (to a man; إِذَا, كَانَ, اِتَّصَلَ) | إِذَا كَانَ عِنْدَكَ وَقْتٌ فَاتَّصِلْ بِي / إِذَا كَانَ لَدَيْكَ وَقْتٌ فَاتَّصِلْ بِي | فَـ before a command
+d: If I had known, I would have come. (عَرَفَ, جَاءَ) | لَوْ عَرَفْتُ لَجِئْتُ / لَوْ كُنْتُ أَعْرِفُ لَجِئْتُ / لَوْ كُنْتُ عَرَفْتُ لَجِئْتُ | -
+d: If only I knew! (لَيْتَ, عَرَفَ) | لَيْتَنِي أَعْرِفُ! / يَا لَيْتَنِي أَعْرِفُ! / لَيْتَنِي عَرَفْتُ! | -
+d: If it weren't for my mother, I wouldn't have succeeded. (نَجَحَ) | لَوْلَا أُمِّي لَمَا نَجَحْتُ / لَوْلَا أُمِّي مَا نَجَحْتُ | -
+f: past : كَانَ, عَرَفَ, جَاءَ
+f: jussive : دَرَسَ, كَانَ, أَرَادَ
+read: بَيْتٌ عَلَى الْبَحْر
+> كَانَ نَبِيلٌ وَزَوْجَتُهُ هُدَى يَشْرَبَانِ الشَّايَ فِي الْمَطْبَخِ عِنْدَمَا سَأَلَهَا: «لَوْ رَبِحْنَا مِلْيُونَ دِينَار، مَاذَا نَفْعَلُ؟» || Nabil and his wife Huda were drinking tea in the kitchen when he asked her: "If we won a million dinars, what would we do?"
+> ضَحِكَتْ هُدَى وَقَالَتْ: «لَوْ رَبِحْنَا مِلْيُونًا لَاشْتَرَيْتُ بَيْتًا عَلَى الْبَحْر.» || Huda laughed and said: "If we won a million, I would buy a house by the sea."
+> قَالَ نَبِيل: «فِكْرَةٌ جَمِيلَة! وَإِذَا اشْتَرَيْنَا بَيْتًا عَلَى الْبَحْرِ فَسَأَضَعُ مَكْتَبِي فِي الْغُرْفَةِ الْكَبِيرَة، أَمَامَ النَّافِذَة. لَوْ كَانَ عِنْدِي مَكْتَبٌ أَمَامَ الْبَحْرِ لَكَتَبْتُ رِوَايَةً كُلَّ سَنَة!» || Nabil said: "A lovely idea! And if we buy a house by the sea, I'll put my desk in the big room, in front of the window. If I had a desk facing the sea, I would write a novel every year!"
+> «مَكْتَبَكَ؟ لَا، الْغُرْفَةُ الْكَبِيرَةُ لِأُمِّي. وَإِنْ لَمْ تَسْكُنْ أُمِّي مَعَنَا فَلَنْ أَذْهَبَ.» || "Your desk? No, the big room is for my mother. And if my mother doesn't live with us, I won't go."
+> وَضَعَ نَبِيلٌ فِنْجَانَهُ عَلَى الطَّاوِلَة: «أُمُّكِ؟ لَوْ سَكَنَتْ أُمُّكِ مَعَنَا لَمَا كَتَبْتُ سَطْرًا وَاحِدًا فِي حَيَاتِي!» || Nabil put his cup on the table: "Your mother? If your mother lived with us, I would never write a single line in my life!"
+> «وَلَوْلَا أُمِّي لَمَا تَزَوَّجْنَا. هَلْ نَسِيتَ؟» || "And if it weren't for my mother, we wouldn't have gotten married. Have you forgotten?"
+> «لَمْ أَنْسَ. وَلَوْ نَسِيتُ لَذَكَّرَتْنِي هِيَ كُلَّ يَوْم!» || "I haven't forgotten. And if I had, she would remind me every day!"
+> وَقَفَتْ هُدَى: «إِذَا كَانَتْ أُمِّي مُشْكِلَةً عِنْدَكَ فَاسْكُنْ فِي بَيْتِ الْبَحْرِ وَحْدَكَ، وَأَنَا سَأَبْقَى هُنَا.» || Huda stood up: "If my mother is a problem for you, then live in the house by the sea alone, and I'll stay here."
+> «حَسَنًا! وَسَآخُذُ السَّيَّارَةَ الْجَدِيدَة.» «أَيَّ سَيَّارَة؟» «السَّيَّارَةَ الَّتِي سَنَشْتَرِيهَا!» || "Fine! And I'll take the new car." "What car?" "The car we're going to buy!"
+> «لَنْ أَشْتَرِيَ سَيَّارَةً مَعَ رَجُلٍ لَا يُحِبُّ أُمِّي!» «وَأَنَا لَنْ أَعِيشَ فِي بَيْتٍ لَيْسَ فِيهِ مَكَانٌ لِمَكْتَبِي!» || "I won't buy a car with a man who doesn't like my mother!" "And I won't live in a house that has no room for my desk!"
+> بَعْدَ نِصْفِ سَاعَةٍ كَانَ نَبِيلٌ فِي غُرْفَةٍ وَهُدَى فِي غُرْفَةٍ أُخْرَى، وَكَانَ الْبَابَانِ مُغْلَقَيْن. || Half an hour later Nabil was in one room and Huda in another, and both doors were closed.
+> وَلَوْ مَرَّ جَارٌ فِي تِلْكَ اللَّحْظَةِ لَظَنَّ أَنَّ شَيْئًا خَطِيرًا قَدْ حَدَث. || And if a neighbor had come by at that moment, he would have thought that something serious had happened.
+> عَادَتِ ابْنَتُهُمَا لَيْلَى مِنَ الْجَامِعَة، فَوَجَدَتِ الشَّايَ بَارِدًا وَالْبَيْتَ سَاكِتًا. سَأَلَتْ: «مَاذَا حَدَثَ؟» || Their daughter Layla came home from the university and found the tea cold and the house silent. She asked: "What happened?"
+> فَتَحَ الِاثْنَانِ الْبَابَيْنِ وَبَدَآ يَشْرَحَانِ الْمُشْكِلَةَ فِي وَقْتٍ وَاحِد: الْبَحْرُ وَالْمَكْتَبُ وَالْأُمُّ وَالسَّيَّارَة. || The two of them opened their doors and began to explain the problem at the same time: the sea, the desk, the mother and the car.
+> سَمِعَتْ لَيْلَى كُلَّ شَيْءٍ بِهُدُوء، وَكَتَبَتْ بَعْضَ الْأَرْقَام، ثُمَّ قَالَتْ: «إِنْ دَفَعْنَا ثَمَنَ كُلِّ هٰذَا فَلَنْ يَكْفِيَ الْمِلْيُون.» || Layla listened to everything calmly, wrote down some numbers, then said: "If we pay for all this, the million won't be enough."
+> ثُمَّ سَأَلَتْ: «وَأَيْنَ وَرَقَةُ الْيَانَصِيب؟» || Then she asked: "And where is the lottery ticket?"
+> نَظَرَ نَبِيلٌ إِلَى هُدَى: «ظَنَنْتُ أَنَّكِ اشْتَرَيْتِهَا.» «أَنَا؟ لَوِ اشْتَرَيْتُهَا لَأَخْبَرْتُكَ!» || Nabil looked at Huda: "I thought you had bought it." "Me? If I had bought it, I would have told you!"
+> ضَحِكُوا طَوِيلًا. ثُمَّ وَضَعَتْ هُدَى الْمَاءَ عَلَى النَّارِ مِنْ جَدِيد، وَقَالَتْ: «مَنْ يُرِدْ شَايًا فَلْيَجْلِسْ.» || They laughed for a long time. Then Huda put the water on again and said: "Whoever wants tea, sit down."
+> قَالَ نَبِيل: «لَوْ كُنَّا أَغْنِيَاءَ لَشَرِبْنَاهُ عَلَى الْبَحْر.» قَالَتْ هُدَى: «وَلَوْ كُنَّا عَلَى الْبَحْرِ لَشَرِبَتْهُ أُمِّي مَعَنَا.» || Nabil said: "If we were rich, we would be drinking it by the sea." Huda said: "And if we were by the sea, my mother would be drinking it with us."
+> سَكَتَ نَبِيلٌ لَحْظَة، ثُمَّ قَالَ: «الشَّايُ هُنَا لَذِيذٌ جِدًّا.» || Nabil was silent for a moment, then he said: "The tea here is delicious."
+q: مَاذَا تُرِيدُ هُدَى أَنْ تَشْتَرِيَ إِذَا رَبِحَا؟ | بَيْتًا عَلَى الْبَحْر | مَكْتَبًا كَبِيرًا / مَقْهًى فِي الْمَدِينَة / هَدِيَّةً لِأُمِّهَا
+q: لِمَنِ الْغُرْفَةُ الْكَبِيرَةُ فِي رَأْيِ هُدَى؟ | لِأُمِّهَا | لِنَبِيل / لِلَيْلَى / لِلضُّيُوف
+q: لِمَاذَا لَا يُرِيدُ نَبِيلٌ أَنْ تَسْكُنَ أُمُّ هُدَى مَعَهُمْ؟ | لِأَنَّهُ لَنْ يَسْتَطِيعَ أَنْ يَكْتُبَ | لِأَنَّ الْبَيْتَ صَغِير / لِأَنَّهَا لَا تُحِبُّ الْبَحْر / لِأَنَّهَا مَرِيضَة
+q: مَاذَا نَسِيَ الزَّوْجَان؟ | أَنْ يَشْتَرِيَا وَرَقَةَ الْيَانَصِيب | أَنْ يَشْرَبَا الشَّاي / أَنْ يَتَّصِلَا بِالْأُمّ / أَنْ يَفْتَحَا الْبَاب
+q: لِمَاذَا يَقُولُ نَبِيلٌ فِي النِّهَايَةِ إِنَّ الشَّايَ هُنَا لَذِيذ؟ | لِأَنَّ أُمَّ هُدَى لَيْسَتْ هُنَا | لِأَنَّ لَيْلَى طَبَخَتْهُ / لِأَنَّهُ يَكْرَهُ الْبَحْر / لِأَنَّ الشَّايَ بَارِد
+talk: You have two job offers, one in Dubai and one in Tunis. Talk it through with a friend: what you will do if each one works out, what you would do if money didn't matter, and what you would have done if you had been asked ten years ago.
+ok: فَلْيَجْلِسْ, نَبِيل, هُدَى, لَيْلَى, الْيَانَصِيب

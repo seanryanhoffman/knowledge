@@ -1,0 +1,75 @@
+name: None at all, nothing but
+goal: Deny a whole kind, make exceptions, say "only" in the elegant way, and recognize strong emphasis
+words: لَا رَيْبَ, بَيْدَ أَنَّ, قَطُّ, مُطْلَق, يَقِين, اِسْتِثْنَاء, اِقْتَصَرَ, اِنْفَرَدَ, خَلَا, بَأْس, نَدَم, عُذْر, عَيْب, حِيلَة, خَلِيفَة, سَاخِر, دِرْهَم, حَرَمَ, دُعَابَة, دُونَمَا, قَلَّمَا, بِضْع, أَبَد, هَمّ
+- Not one of the kind | *لَا* directly before a noun denies every last member of the kind. The noun takes a single *-a*, without the n and without *الـ*: *لَا شَكَّ فِي ذٰلِكَ* (There is no doubt about that), *لَا أَحَدَ هُنَا* (There is nobody here). Compare *لَيْسَ الْكِتَابُ هُنَا* (The book is not here), which is about one book. As soon as a word stands between *لَا* and the noun, this rule is off, and modern Arabic says it with *لَيْسَ*: *لَيْسَ فِي الْبَيْتِ أَحَد*.
+- Set phrases with this *لَا* | You have used some of them for a long time. Now you see why they all end in *-a*.
+t: phrase | meaning | example
+t: لَا بُدَّ مِنْ | there is no way around | لَا بُدَّ مِنَ السَّفَر (We have to travel)
+t: لَا بَأْسَ بِـ | not bad, no harm in | فِيلْمٌ لَا بَأْسَ بِهِ (a decent film)
+t: لَا مَفَرَّ مِنْ | there is no escape from | لَا مَفَرَّ مِنَ الْحَقِيقَة (There is no escaping the truth)
+t: لَا فَائِدَةَ مِنْ | there is no use in | لَا فَائِدَةَ مِنَ النَّدَم (Regret is no use)
+t: لَا رَيْبَ فِي أَنَّ | no doubt that (formal) | لَا رَيْبَ فِي أَنَّهُ صَادِق (He is honest, no doubt)
+- All except | After a complete, positive sentence the exception with *إِلَّا* takes *-a*: *حَضَرَ الطُّلَّابُ إِلَّا طَالِبًا وَاحِدًا* (The students came except one). After a negative sentence that names the group you may also let it copy the group's case, and that sounds better: *لَمْ يَحْضُرْ أَحَدٌ إِلَّا سَلِيمٌ مِنْ صَفِّنَا* (Nobody came from our class except Salim).
+- "Only" is "not ... but" | Good Arabic seldom uses *فَقَطْ*. It denies everything and then lets one thing through: *مَا جَاءَ إِلَّا الْمُدِيرُ وَحْدَهُ* (Only the manager came), *لَمْ أَرَ إِلَّا الْمُدِيرَ هُنَاكَ* (I only saw the manager there). Take away the *مَا* and the *إِلَّا* in your head: the noun has the ending it would have had without them. *مَا هٰذَا إِلَّا وَهْم* is "This is nothing but an illusion". The one-word version is *إِنَّمَا* at the start, and what it limits comes last: *إِنَّمَا هُوَ طِفْل* (He is only a child).
+- *سِوَى*, *غَيْر*, *عَدَا* | They mean "except" too. The word after *سِوَى* and *غَيْر* takes *-i*, because it is an iḍāfa: *لَا أَعْرِفُ سِوَى اسْمِهِ* (I know only his name). *غَيْر* itself carries the ending that the noun after *إِلَّا* would have. *مَا عَدَا* is followed by *-a*: *كُلُّ الْأَيَّامِ مَا عَدَا الْجُمُعَةَ وَالسَّبْت* (every day except Friday and Saturday). They also take pronouns: *سِوَايَ* (but me), *غَيْرُهُ* (other than him).
+- First place means "only you" | What you move in front of the verb is singled out: *أَعْتَمِدُ عَلَيْكَ* is "I rely on you", *عَلَيْكَ أَعْتَمِدُ* is "It is you I rely on, and nobody else". A direct object that moves forward as a pronoun needs *إِيَّا*: *إِيَّاكَ أَعْنِي* (You are the one I mean).
+- The nūn that swears | In oaths, speeches and older books a verb can end in *-anna*, usually with *لَـ* in front: *لَأَذْهَبَنَّ* (I will go, I swear), *وَاللَّهِ لَأَقُولَنَّ الْحَقِيقَة* (By God, I will tell the truth). With *لَا* it is a strong warning: *لَا تَنْسَيَنَّ ذٰلِكَ* (Never forget that). You need to recognize it, not to use it at the grocer's. Softer and still alive is *إِنَّ* with *لَـ* further on: *إِنَّهُ لَرَجُلٌ عَظِيم* (He truly is a great man).
+t: plain | emphatic | meaning
+t: أَكْتُبُ | لَأَكْتُبَنَّ | I will certainly write
+t: تَكْتُبُ | لَتَكْتُبَنَّ | you will certainly write (to a man)
+t: تَكْتُبِينَ | لَتَكْتُبِنَّ | you will certainly write (to a woman)
+t: تَكْتُبُونَ | لَتَكْتُبُنَّ | you will certainly write (to several)
+t: يَكْتُبُ | لَيَكْتُبَنَّ | he will certainly write
+- In Cairo | "Nobody" is *مَفِيش حَدّ*, and "only" is again "not ... other than".
+t: Cairo | sound | meaning
+t: مَفِيش حَدّ هِنَا | mafīsh ḥadd hina | There's nobody here
+t: مَا شُفْتِش غِير أَحْمَد | ma shuftish ghēr aḥmad | I only saw Ahmad
+t: كُلُّهُم جُم إِلَّا إِنْتَ | kulluhum gum illa inta | They all came except you (to a man)
+t: مَفِيش مُشْكِلَة خَالِص | mafīsh mushkila khāliṣ | No problem at all
+d: لَا ___ فِي ذٰلِكَ. (شَكّ, with its ending) | شَكَّ | -a without the n
+d: لَا ___ فِي الْمَكْتَبِ الْآنَ. (أَحَد, with its ending) | أَحَدَ | -a without the n
+d: حَضَرَ كُلُّ الطُّلَّابِ إِلَّا ___ وَاحِدًا. (طَالِب) | طَالِبًا | after a positive sentence: -an
+d: مَا جَاءَ إِلَّا ___ الْجَدِيد. (الْمُدِير, with its ending) | الْمُدِيرُ | he came: -u
+d: لَمْ أَقْرَأْ إِلَّا ___ الْأُولَى. (الصَّفْحَة, with its ending) | الصَّفْحَةَ | I read it: -a
+d: لَا ___ مِنَ الِانْتِظَارِ سَاعَةً أُخْرَى. ("there is no way around") | بُدَّ | -
+d: وَاللَّهِ ___ الْحَقِيقَةَ كُلَّهَا! (قَالَ: "I will tell", emphatic) | لَأَقُولَنَّ | لَـ and -anna
+d: ___ هُوَ طِفْلٌ صَغِيرٌ لَا يَفْهَمُ. ("only", one word at the start) | إِنَّمَا | -
+d: لَا أَعْرِفُ فِي هٰذِهِ الْمَدِينَةِ ___ أُخْتِكَ. ("except", the word with س) | سِوَى | the word after it takes -i
+d: There is no doubt that he is right. (شَكّ; عَلَى حَقّ) | لَا شَكَّ فِي أَنَّهُ عَلَى حَقّ / لَا شَكَّ أَنَّهُ عَلَى حَقّ | -
+d: Nobody knows except me. (start with لَا أَحَدَ; use إِلَّا) | لَا أَحَدَ يَعْرِفُ إِلَّا أَنَا | -
+d: I only have one brother. (لَيْسَ لِي ... إِلَّا) | لَيْسَ لِي إِلَّا أَخٌ وَاحِد | "one brother" is the subject of لَيْسَ
+d: There is no use in regret. (نَدَم) | لَا فَائِدَةَ مِنَ النَّدَم / لَا فَائِدَةَ فِي النَّدَم | -
+d: Everybody came except Salim. (جَاءَ, الْجَمِيع, إِلَّا; verb first) | جَاءَ الْجَمِيعُ إِلَّا سَلِيمًا | -
+d: This is nothing but a game. (مَا ... إِلَّا) | مَا هٰذَا إِلَّا لُعْبَة / مَا هٰذِهِ إِلَّا لُعْبَة | -
+d: It is you I rely on. (to a man; اِعْتَمَدَ, two words) | عَلَيْكَ أَعْتَمِدُ | what stands first is singled out
+f: jussive : بَقِيَ, رَأَى, أَجَابَ
+f: past : شَكَا, حَرَمَ, بَكَى
+read: كَلْبُ صَيْدٍ لَا غَيْر
+> كَانَ أَبُو دُلَامَةَ شَاعِرًا فِي بَغْدَاد، وَلَمْ يَكُنْ فِي الْمَدِينَةِ أَحَدٌ أَفْقَرَ مِنْهُ، وَلَا أَحَدٌ أَخَفَّ دَمًا. || Abu Dulama was a poet in Baghdad. There was nobody poorer than him in the city, and nobody funnier.
+> لَمْ يَكُنْ يَمْلِكُ إِلَّا لِسَانَهُ، وَلٰكِنَّ لِسَانَهُ كَانَ يَفْتَحُ لَهُ أَبْوَابَ الْقَصْر. || He owned nothing but his tongue, but his tongue opened the gates of the palace to him.
+> دَخَلَ يَوْمًا عَلَى الْخَلِيفَةِ الْمَهْدِيّ، وَأَلْقَى أَمَامَهُ قَصِيدَة، فَأُعْجِبَ بِهَا الْخَلِيفَةُ وَقَالَ لَهُ: «اُطْلُبْ مَا تَشَاءُ، فَوَاللَّهِ لَأُعْطِيَنَّكَ إِيَّاهُ!» || One day he came before the caliph al-Mahdi and recited a poem to him. The caliph liked it and said to him: "Ask for whatever you wish, and by God, I will give it to you!"
+> قَالَ أَبُو دُلَامَةَ بِأَدَب: «لَا أُرِيدُ سِوَى كَلْبِ صَيْد.» || Abu Dulama said politely: "I want nothing but a hunting dog."
+> غَضِبَ الْخَلِيفَةُ وَقَالَ: «أَقُولُ لَكَ اطْلُبْ مَا تَشَاء، فَلَا تَطْلُبُ إِلَّا كَلْبًا؟» || The caliph got angry and said: "I tell you to ask for whatever you wish, and you ask for nothing but a dog?"
+> سَأَلَهُ الشَّاعِرُ بِهُدُوء: «هَلِ الْحَاجَةُ حَاجَتِي أَمْ حَاجَتُكَ؟» فَأَمَرَ لَهُ بِكَلْب. || The poet asked him calmly: "Is it my need or yours?" So the caliph ordered that he be given a dog.
+> لَمْ يَتَحَرَّكْ أَبُو دُلَامَةَ مِنْ مَكَانِهِ. قَالَ: «يَا أَمِيرَ الْمُؤْمِنِين، لَا صَيْدَ بِلَا حِصَان. أَأَجْرِي وَرَاءَ الْكَلْبِ عَلَى رِجْلَيَّ؟» فَأَمَرَ لَهُ بِحِصَان. || Abu Dulama did not move from his place. He said: "Commander of the Faithful, there is no hunting without a horse. Am I to run after the dog on my own two legs?" So he ordered him a horse.
+> قَالَ لَهُ بَعْدَ ذٰلِكَ: «وَلَا حِصَانَ بِلَا خَادِمٍ يَهْتَمُّ بِهِ.» فَأَمَرَ لَهُ بِخَادِم. || Then he said to him: "And no horse without a servant to look after it." So he ordered him a servant.
+> ثُمَّ سَأَلَ مُبْتَسِمًا: «وَإِذَا رَجَعْتُ إِلَى الْبَيْتِ بِالصَّيْد، فَمَنْ يَطْبُخُهُ؟» فَأَمَرَ لَهُ بِطَبَّاخَة. || Then he asked with a smile: "And when I come home with the game, who will cook it?" So he ordered him a cook.
+> هُنَا بَدَأَ الشَّاعِرُ يَشْكُو: «كُنْتُ رَجُلًا لَا هَمَّ لَهُ، وَالْآنَ عِنْدِي كَلْبٌ وَحِصَانٌ وَخَادِمٌ وَطَبَّاخَة، وَلَا طَعَامَ لَدَيَّ لِوَاحِدٍ مِنْهُمْ!» || At this point the poet began to complain: "I was a man without a worry, and now I have a dog, a horse, a servant and a cook, and no food for a single one of them!"
+> ضَحِكَ الْمَهْدِيُّ وَقَالَ: «أَعْطَيْتُكَ أَرْضًا عَامِرَةً وَأَرْضًا غَامِرَة.» || Al-Mahdi laughed and said: "I give you land that is ʿāmira and land that is ghāmira."
+> سَأَلَ أَبُو دُلَامَة: «أَمَّا الْعَامِرَةُ فَأَعْرِفُهَا. فَمَا الْغَامِرَة؟» || Abu Dulama asked: "ʿĀmira I know, it means cultivated. But what is ghāmira?"
+> أَجَابَهُ الْخَلِيفَةُ وَهُوَ يَضْحَكُ: «أَرْضٌ لَا زَرْعَ فِيهَا وَلَا مَاء.» || The caliph answered him, laughing: "Land with no crops on it and no water."
+> فَقَالَ أَبُو دُلَامَةَ فَوْرًا: «إِذَنْ أُعْطِي أَمِيرَ الْمُؤْمِنِينَ أَلْفَ أَرْضٍ مِثْلَهَا فِي الصَّحْرَاء!» فَلَمْ يَأْخُذْ إِلَّا أَرْضًا عَامِرَة. || Abu Dulama said at once: "Then I will give the Commander of the Faithful a thousand like it in the desert!" And so he got only cultivated land.
+> وَقَبْلَ أَنْ يَخْرُجَ طَلَبَ أَنْ يُقَبِّلَ يَدَ الْخَلِيفَة، فَقَالَ لَهُ: «لَا. كُلُّ شَيْءٍ إِلَّا هٰذَا.» || Before leaving he asked to kiss the caliph's hand, who told him: "No. Anything but that."
+> قَالَ الشَّاعِرُ رَاضِيًا: «وَاللَّهِ مَا رَفَضْتَ لِي طَلَبًا أَهْوَنَ عَلَيَّ مِنْهُ!» || The poet said contentedly: "By God, you have never refused me a request that mattered less to me!"
+> وَبَعْدَ أَيَّامٍ خَرَجَ مَعَ الْخَلِيفَةِ إِلَى الصَّيْد. أَصَابَ الْمَهْدِيُّ غَزَالًا، أَمَّا رَفِيقُهُ عَلِيٌّ فَلَمْ يُصِبْ إِلَّا كَلْبًا. فَهَنَّأَهُمَا الشَّاعِرُ قَائِلًا: «كُلُّ وَاحِدٍ مِنْكُمَا يَأْكُلُ مَا صَادَ!» || A few days later he went out hunting with the caliph. Al-Mahdi hit a gazelle, but his companion Ali hit nothing but a dog. The poet congratulated them both, saying: "Each of you eats what he has caught!"
+> لَمْ يَدُمِ الْمَالُ طَوِيلًا، فَدَخَلَ عَلَى الْخَلِيفَةِ مَرَّةً أُخْرَى وَهُوَ يَبْكِي: «مَاتَتْ أُمُّ دُلَامَة، وَلَا أَحَدَ لِي سِوَاهَا!» فَأَعْطَاهُ أَلْفَ دِرْهَم. || The money did not last long, so he came before the caliph again, weeping: "Umm Dulama has died, and I have nobody but her!" He gave him a thousand dirhams.
+> وَفِي السَّاعَةِ نَفْسِهَا كَانَتْ زَوْجَتُهُ تَبْكِي أَمَامَ زَوْجَةِ الْخَلِيفَة: «مَاتَ أَبُو دُلَامَة، وَلَا مَالَ عِنْدِي!» فَأَعْطَتْهَا أَلْفًا آخَر. || At the same hour his wife was weeping before the caliph's wife: "Abu Dulama has died, and I have no money!" She gave her another thousand.
+> وَفِي الْمَسَاءِ جَلَسَ الْخَلِيفَةُ مَعَ زَوْجَتِهِ حَزِينًا وَقَالَ: «مِسْكِينَةٌ أُمُّ دُلَامَة.» فَقَالَتْ: «لَمْ يَمُتْ إِلَّا أَبُو دُلَامَة!» || In the evening the caliph sat sadly with his wife and said: "Poor Umm Dulama." She said: "Nobody has died but Abu Dulama!"
+> نَظَرَ أَحَدُهُمَا إِلَى الْآخَر، ثُمَّ فَهِمَا كُلَّ شَيْء. وَفِي بَيْتٍ قَرِيبٍ كَانَ الْمَيِّتَانِ يَأْكُلَانِ مَعًا وَيَضْحَكَانِ. || They looked at each other, and then they understood everything. And in a house nearby the two dead people were having dinner together and laughing.
+q: مَاذَا كَانَ أَبُو دُلَامَةَ يَمْلِكُ فِي الْبِدَايَة؟ | لَا شَيْءَ إِلَّا لِسَانَهُ | كَلْبًا وَحِصَانًا / أَرْضًا فِي الصَّحْرَاء / بَيْتًا قُرْبَ الْقَصْر
+q: لِمَاذَا غَضِبَ الْخَلِيفَةُ أَوَّلًا؟ | لِأَنَّ الطَّلَبَ كَانَ صَغِيرًا جِدًّا | لِأَنَّ الْقَصِيدَةَ لَمْ تُعْجِبْهُ / لِأَنَّهُ يَخَافُ مِنَ الْكِلَاب / لِأَنَّ الشَّاعِرَ طَلَبَ مَالًا
+q: مَا مَعْنَى «أَرْضٌ غَامِرَة»؟ | أَرْضٌ لَا زَرْعَ فِيهَا | أَرْضٌ فِيهَا قَصْر / أَرْضٌ لِلصَّيْد / أَرْضٌ غَنِيَّة
+q: مَاذَا رَفَضَ الْخَلِيفَةُ أَنْ يُعْطِيَهُ؟ | تَقْبِيلَ يَدِهِ | كَلْبَ صَيْد / طَبَّاخَة / أَرْضًا عَامِرَة
+q: كَمْ شَخْصًا مَاتَ فِي آخِرِ الْقِصَّة؟ | لَا أَحَد | أَبُو دُلَامَةَ وَحْدَهُ / زَوْجَتُهُ وَحْدَهَا / الِاثْنَان
+talk: You are the only one in your family who believes that the old house by the river must be left before the winter. Convince them: say that there is no doubt and no other way, that everybody except them has gone, and that you will certainly not stay.
+ok: دُلَامَةَ, فَوَاللَّهِ, لَأُعْطِيَنَّكَ, مُبْتَسِمًا, لَأَذْهَبَنَّ, لَأَقُولَنَّ, تَنْسَيَنَّ, سَلِيمٌ

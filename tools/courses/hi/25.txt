@@ -1,0 +1,59 @@
+name: If
+goal: Make deals and plans with "if", and dream about what isn't so
+words: यदि, वरना, सौदा, कारोबार, व्यापारी, लाभ, हानि, निवेश, पूँजी, क़र्ज़, ब्याज, जोखिम, धोखा, दावा, चुनौती, समझौता, गिरावट, शर्त, इरादा, काश, नहीं तो, हिलाना, डरपोक, विकल्प, आमदनी, शेष, सच कहूँ तो, यानी
+- अगर ... तो | An "if" sentence has two halves: *अगर आप थके हैं, तो आराम कीजिए* (If you're tired, take a rest). The second half begins with *तो*, and this is the word you cannot leave out. *अगर* itself often disappears in speech: *आप थके हैं, तो आराम कीजिए*. In writing you will also see *यदि* for *अगर*.
+- If it rains tomorrow | English says "if it rains" and not "if it will rain". Hindi is more logical: what lies ahead is in the future in both halves. Two other forms are just as common, the short form of unit 24 and the short past. All three mean the same in practice.
+t: form after अगर | first half | second half
+t: future | अगर बारिश होगी, | तो हम घर पर रहेंगे।
+t: short form | अगर बारिश हो, | तो हम घर पर रहेंगे।
+t: short past | अगर बारिश हुई, | तो हम घर पर रहेंगे।
+- If I were rich | For what is not so, put both verbs in the *-ता* form and leave out *है*: *अगर मैं अमीर होता, तो घर ख़रीदता* (If I were rich, I would buy a house). There is no word for "would". The endings follow the person as always, and with several women the last vowel is nasal, because no *हैं* comes after it.
+t: who | होना | करना
+t: a man | होता | करता
+t: a woman | होती | करती
+t: men, or respect | होते | करते
+t: women, or respect | होतीं | करतीं
+- In your place | The most useful sentence of this kind gives advice: *अगर मैं तुम्हारी जगह होता, तो यह सौदा नहीं करता* (If I were you, I wouldn't make this deal). *जगह* is "place", so you say "in your place". The same form speaks about a chance that is gone: *अगर तुम बताते, तो मैं आता* (If you had told me, I would have come).
+- If only: काश | *काश* opens a wish that isn't true, with the same *-ता*: *काश मेरे पास पंख होते!* (If only I had wings!), *काश तुम यहाँ होतीं!* said to a woman (I wish you were here!).
+- Or else | *वरना* and *नहीं तो* threaten a little, or just warn: *जल्दी करो, वरना ट्रेन छूट जाएगी* (Hurry up, or else we'll miss the train). Both stand between the two sentences and mean the same.
+- Whether is not अगर | "Ask if he is coming" has nothing to do with a condition. Hindi says *पूछो कि वह आ रहा है या नहीं*, literally "ask that he is coming or not". *पूछो अगर वह आ रहा है* is English in Hindi words.
+- Small phrases with तो | *हो सके तो* (if possible), *तुम चाहो तो* (if you like), *सच कहूँ तो* (to tell the truth). They need no *अगर*, and they make you sound at home: *हो सके तो कल आइए* (Come tomorrow, if you can).
+d: अगर आप थके हैं, ___ आराम कीजिए। (then) | तो | never left out
+d: अगर कल धूप ___, तो हम क्रिकेट खेलेंगे। (होना: future) | होगी | the future after अगर too
+d: जल्दी करो, ___ ट्रेन छूट जाएगी। (or else) | वरना / नहीं तो / अन्यथा | -
+d: अगर दाम कम हुआ, तो हम यह घर ___। (ख़रीदना, men speaking) | ख़रीदेंगे | a real chance: future
+d: अगर तुम सच बोलोगे, तो मैं ग़ुस्सा नहीं ___। (करना, a woman speaking) | करूँगी | -
+d: अगर मेरे पास समय ___, तो मैं रोज़ तैरता। (होना: but I have none) | होता | not so: -ता
+d: अगर मीना यहाँ होती, तो वह हमारी मदद ___। (करना) | करती | -
+d: अगर हम अमीर होते, तो काम नहीं ___। (करना, men speaking) | करते | -
+d: अगर मैं तुम्हारी ___ होता, तो यह सौदा नहीं करता। (in your place) | जगह | if I were you
+d: काश मेरे पास पंख ___! (होना) | होते | several wings
+d: राहुल से पूछो कि वह आएगा ___ नहीं। (whether) | या | whether = that ... or not
+d: हो ___ तो कल आइए। (if possible) | सके | from सकना
+d: ___ कहूँ तो मुझे यह फ़िल्म पसंद नहीं आई। (to tell the truth) | सच | -
+d: If it rains, I'll stay at home. (होगी, घर पर; a man speaking) | अगर बारिश होगी, तो मैं घर पर रहूँगा / अगर बारिश होगी, तो मैं घर पर ही रहूँगा / बारिश होगी, तो मैं घर पर रहूँगा | -
+d: If I were rich, I would buy a house. (a man speaking) | अगर मैं अमीर होता, तो घर ख़रीदता / अगर मैं अमीर होता, तो मैं घर ख़रीदता / अगर मैं अमीर होता, तो एक घर ख़रीदता / अगर मैं अमीर होता, तो मैं एक घर ख़रीदता | -
+d: If you're hungry, eat something. (तुम, भूख लगी है) | अगर तुम्हें भूख लगी है, तो कुछ खाओ / अगर तुम्हें भूख लगी है, तो कुछ खा लो / तुम्हें भूख लगी है, तो कुछ खाओ / तुम्हें भूख लगी है, तो कुछ खा लो | -
+d: Ask Meena whether she drinks tea. (आप) | मीना से पूछिए कि वह चाय पीती है या नहीं / मीना से पूछिए कि वो चाय पीती है या नहीं / मीना से पूछिए कि क्या वह चाय पीती है / मीना से पूछिए कि क्या वो चाय पीती है | not अगर
+d: I wish I could fly! (काश, सकना; a woman speaking) | काश मैं उड़ सकती! | -
+f: future : होना, देना, ख़रीदना, बेचना
+ok: शेख़चिल्ली
+read: शेख़चिल्ली की टोकरी
+> शेख़चिल्ली को काम से ज़्यादा सपने पसंद थे। || Sheikh Chilli liked dreams more than work.
+> एक दिन एक व्यापारी ने उसे अंडों की एक टोकरी दी। "अगर तुम इसे मेरे घर तक पहुँचाओगे, तो मैं तुम्हें दो अंडे दूँगा।" || One day a merchant gave him a basket of eggs. "If you take this to my house, I'll give you two eggs."
+> शेख़चिल्ली ने टोकरी सिर पर रखी और रास्ते में सोचने लगा। || Sheikh Chilli put the basket on his head, and on the way he began to think.
+> "अगर मैं ये दो अंडे न खाऊँ, तो उनसे दो मुर्ग़ियाँ निकलेंगी। वे और अंडे देंगी। एक साल में मेरे पास सौ मुर्ग़ियाँ होंगी!" || "If I don't eat these two eggs, two hens will come out of them. They will lay more eggs. In a year I'll have a hundred hens!"
+> "फिर मैं मुर्ग़ियाँ बेचूँगा और बकरियाँ ख़रीदूँगा। अगर बकरियों से लाभ हुआ, तो मैं दस भैंसें लूँगा और दूध का कारोबार शुरू करूँगा।" || "Then I'll sell the hens and buy goats. If the goats bring a profit, I'll get ten buffaloes and start a milk business."
+> "अगर मैं इतना अमीर हो गया, तो राजा अपनी बेटी की शादी मुझसे करेगा। हमारे चार बच्चे होंगे।" || "If I get that rich, the king will marry his daughter to me. We'll have four children."
+> "बच्चे रोज़ बोलेंगे: 'अब्बा, पैसे दो!' अगर मैं हर बार हाँ कहूँगा, तो वे आलसी बनेंगे। इसलिए मैं ज़ोर से सिर हिलाऊँगा: नहीं!" || "Every day the children will say: 'Dad, give us money!' If I say yes every time, they'll become lazy. So I'll shake my head hard: No!"
+> और उसने सचमुच ज़ोर से सिर हिलाया। टोकरी गिरी, और सारे अंडे टूट गए। || And he really did shake his head hard. The basket fell, and all the eggs broke.
+> व्यापारी पीछे से चिल्लाया: "तुमने यह क्या किया? अगर तुम रास्ते पर ध्यान देते, तो मेरा नुक़सान नहीं होता!" || The merchant shouted from behind: "What have you done? If you had paid attention to the road, I wouldn't have had this loss!"
+> शेख़चिल्ली ज़मीन पर बैठा था और ज़ोर से रो रहा था। || Sheikh Chilli was sitting on the ground and crying loudly.
+> "आपका नुक़सान? आपके तो सिर्फ़ अंडे टूटे। मेरी तो सौ मुर्ग़ियाँ, दस भैंसें, मेरी पत्नी और मेरे चार बच्चे चले गए!" || "Your loss? Only your eggs broke. But my hundred hens, ten buffaloes, my wife and my four children are gone!"
+> व्यापारी ग़ुस्सा करना चाहता था, लेकिन उसे हँसी आई। "काश मेरे पास भी ऐसे सपने होते," उसने कहा। || The merchant wanted to be angry, but he had to laugh. "If only I had dreams like that too," he said.
+q: What was Sheikh Chilli to get for his work? | Two eggs | A basket / Two hens / A goat
+q: What did he plan to start with the buffaloes? | A milk business | A school / A restaurant / A farm for hens
+q: Why did he shake his head? | He was saying no to children he didn't have | A fly was on his nose / The basket was too heavy / The merchant called him
+q: What does he cry about? | His lost dream family and animals | The merchant's anger / His hurt head / The two eggs he wanted to eat
+q: How does the merchant feel in the end? | He has to laugh | He calls the police / He is afraid / He wants a hundred hens
+talk: You and a friend think about opening a small tea shop in Delhi together. Say what you will do if it goes well and if it goes badly, set your conditions, and dream out loud about what you would do if you had a lot of money.

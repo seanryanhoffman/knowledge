@@ -1,0 +1,62 @@
+name: Reflexive verbs and your day
+goal: Describe your daily routine from waking up to falling asleep
+words: lever, coucher, réveiller, habiller, doucher, brosser, raser, dépêcher, promener, reposer, endormir, ennuyer, amuser, inquiéter, tromper, marier, asseoir, savon, shampoing, serviette, dentifrice, brosse, rasoir, peigne, oreiller, drap, pyjama, douche, lavabo, sinon
+- Doing it to yourself | *Je lave la voiture* is "I wash the car". If I wash myself, the action comes back to me and French shows it with an extra pronoun: *Je me lave*. In the dictionary such verbs have *se*: *se laver*, *se lever* (to get up). Only *il*, *elle*, *on*, *ils* and *elles* use *se*; the others are the ones you know.
+t: person | se laver | s'habiller, to get dressed
+t: je | me lave | m'habille
+t: tu | te laves | t'habilles
+t: il, elle, on | se lave | s'habille
+t: nous | nous lavons | nous habillons
+t: vous | vous lavez | vous habillez
+t: ils, elles | se lavent | s'habillent
+- English hides it | English just says "I get up", "I shower", "I hurry". French needs the pronoun every time: *Je me lève*, *Je me douche*, *Je me dépêche*. Without it you do the action to someone else: *Je réveille mon fils* (I wake my son), but *Je me réveille* (I wake up).
+- An accent that comes and goes | In *se lever* and *se promener* (to go for a walk) the *e* takes a grave accent when the ending is silent: *je me lève*, *ils se lèvent*, but *nous nous levons*, *vous vous levez*. *S'appeler* doubles its *l* instead: *je m'appelle*, *nous nous appelons*.
+- Teeth, hands, hair | With parts of the body use *le*, *la*, *les*, not "my". The pronoun already says whose they are: *Je me brosse les dents* (I brush my teeth), *Elle se lave les mains* (She washes her hands).
+- Negatives, two verbs, questions | *Ne* goes before the pronoun and *pas* after the verb: *Je ne me lève pas tôt* (I don't get up early). With two verbs the pronoun stands before the second one and still matches the person: *Je vais me coucher*, *Nous devons nous dépêcher*. A question by tone is easiest: *Tu te lèves à quelle heure ?* (What time do you get up?).
+- Each other | In the plural, and with *on*, these pronouns can mean "each other": *Ils s'aiment* (They love each other), *On se voit samedi ?* (Shall we meet on Saturday?), *On se téléphone* (We'll call each other).
+- One small word, new meaning | For some verbs the pronoun changes the sense.
+t: without | with
+t: ennuyer, to bore | s'ennuyer, to be bored
+t: tromper, to deceive | se tromper, to be wrong
+t: trouver, to find | se trouver, to be located
+t: demander, to ask | se demander, to wonder
+t: passer, to pass | se passer, to happen
+t: aller, to go | s'en aller, to go away
+- Sitting down | *S'asseoir* (to sit down) is irregular and has two sets of forms, both right: *je m'assieds* or *je m'assois*, *il s'assied* or *il s'assoit*, *nous nous asseyons* or *nous nous assoyons*. If you are already sitting, use *être assis*: *Elle est assise* (She is sitting).
+d: Je ___ lève à sept heures. (se lever) | me | -
+d: Tu ___ à quelle heure ? (se coucher) | te couches | -
+d: Lucas ___ avant le petit-déjeuner. (s'habiller) | s'habille | se becomes s' before a silent h
+d: Nous ___ dans le parc. (se promener) | nous promenons | no accent with nous
+d: Mes voisins ___ très tôt. (se lever) | se lèvent | accent before a silent ending
+d: Pourquoi est-ce que vous ___ ? Il est tôt. (se dépêcher) | vous dépêchez | -
+d: Elle se brosse ___ dents. (her) | les | the article; se already says whose
+d: Anne ___ sa fille à huit heures. (réveiller or se réveiller) | réveille | she wakes someone else
+d: Je dois ___ : ce n'est pas la bonne rue. (se tromper) | me tromper | the pronoun matches je
+d: Paul et Julie ___ beaucoup. (s'aimer) | s'aiment | each other
+d: I get up at six. | Je me lève à six heures / À six heures, je me lève | -
+d: I'm not getting up early tomorrow. | Je ne me lève pas tôt demain / Demain, je ne me lève pas tôt / Je ne vais pas me lever tôt demain / Demain, je ne vais pas me lever tôt | ne before the pronoun
+d: He is washing his hands. | Il se lave les mains | les, not ses
+d: The children are bored. | Les enfants s'ennuient | y becomes i
+d: We're going to have a rest. (on, se reposer) | On va se reposer | -
+d: What time do you wake up? (to a friend) | Tu te réveilles à quelle heure ? / À quelle heure est-ce que tu te réveilles ? / À quelle heure tu te réveilles ? / À quelle heure te réveilles-tu ? | -
+d: What is happening? (se passer) | Qu'est-ce qui se passe ? / Que se passe-t-il ? / Il se passe quoi ? | learn it as one phrase
+f: present : lever, promener, appeler, ennuyer
+ok: shirt
+read: Où habite Léo ?
+> Léo se réveille à six heures. Son lit est un grand sac, et le sac est sur un mur. || Léo wakes up at six. His bed is a big bag, and the bag is on a wall.
+> Il se lave avec une serviette mouillée, parce qu'il n'y a pas de douche. Il se brosse les dents, mais il n'y a pas de lavabo. || He washes with a wet towel, because there is no shower. He brushes his teeth, but there is no sink.
+> Puis il s'habille. Il met un pantalon et un tee-shirt, mais pas de chaussures : il n'en a pas besoin. || Then he gets dressed. He puts on pants and a T-shirt, but no shoes: he doesn't need them.
+> Il travaille avec six collègues. Ils se parlent en anglais et en russe. || He works with six colleagues. They speak to each other in English and Russian.
+> Tous les jours, il fait deux heures de sport, sinon ses jambes deviennent faibles. || Every day he exercises for two hours, otherwise his legs get weak.
+> Le soir, il se repose devant la fenêtre. Il ne s'ennuie jamais : là-bas, le soleil se lève seize fois par jour. || In the evening he relaxes at the window. He is never bored: over there the sun rises sixteen times a day.
+> À dix heures, il se couche. Il doit bien fermer son sac, sinon il se réveille de l'autre côté de la pièce ! || At ten he goes to bed. He has to close his bag properly, otherwise he wakes up on the other side of the room!
+> Avant de s'endormir, il téléphone à sa femme. || Before he falls asleep, he calls his wife.
+> Sa femme: Tu es où, maintenant ? || His wife: Where are you now?
+> Léo: Au-dessus de la maison, mais je ne m'arrête pas. On se voit dans trois mois ! || Léo: Over the house, but I'm not stopping. See you in three months!
+> Vous savez où il habite ? Ce soir, regardez le ciel. Le point blanc qui passe très vite, c'est peut-être sa maison. || Do you know where he lives? Tonight, look at the sky. The white dot that goes by very fast may be his house.
+q: Where does Léo sleep? | In a bag on a wall | On the floor / In a hotel bed / On a boat
+q: How does he wash? | With a wet towel | In the sea / In a bath / Under a cold shower
+q: Why does he exercise so much? | To keep his legs strong | He is bored / He wants to lose weight / He is training for a race
+q: How often does the sun rise there? | Sixteen times a day | Once a day / Never / Six times a day
+q: Where does Léo live? | On a space station | On a ship / On a mountain / At the North Pole
+talk: Compare your daily routine with a friend's, from waking up to falling asleep. Say when you do each thing, what you do differently on Sundays, and what bores you.

@@ -1,0 +1,82 @@
+name: The weak end and the weak start: مَشَى, رَأَى, وَصَلَ
+goal: Tell what you saw, where you walked, what came and who arrived
+words: جَرَى, رَمَى, حَكَى, رَوَى, غَنَّى, صَلَّى, أَلْقَى, اِلْتَقَى, لَقِيَ, رَضِيَ, شَكَا, رَجَا, نَجَا, نَادَى, اِخْتَفَى, أَخْفَى, أَجْرَى, سَقَى, حَمَى, مَضَى, وَثِقَ, وَلَدَ2, أَتَى, عَدُوّ, جَيْش, شَجَر, غُصْن, بُرْج
+- Two more places for a weak letter | In unit 26 the weak letter stood in the middle. It can also stand at the end, as in *مَشَى* (to walk, *m-sh-y*), or at the start, as in *وَصَلَ* (to arrive, *w-ṣ-l*). Verbs with a weak end change their endings, and verbs with a weak start lose the *w* in the present.
+- Weak end, past | There are three types, and "I" shows you which: *-aytu*, *-awtu* or *-ītu*. In the first two the *ā* of "he" disappears before *-at* and before *-ū*, so "they" ends in *-aw*: *مَشَتْ* (she walked), *مَشَوْا* (they walked). In the third the *y* is a full consonant with "he" and "she".
+t: person | مَشَى | دَعَا | نَسِيَ
+t: أَنَا | مَشَيْتُ | دَعَوْتُ | نَسِيتُ
+t: أَنْتِ | مَشَيْتِ | دَعَوْتِ | نَسِيتِ
+t: هُوَ | مَشَى | دَعَا | نَسِيَ
+t: هِيَ | مَشَتْ | دَعَتْ | نَسِيَتْ
+t: نَحْنُ | مَشَيْنَا | دَعَوْنَا | نَسِينَا
+t: هُمْ | مَشَوْا | دَعَوْا | نَسُوا
+- Weak end, present | The verb ends in a long vowel, *-ī*, *-ū* or *-ā*, and the *-u* you expect is not there: *أَمْشِي* (I walk), *أَدْعُو* (I invite), *أَنْسَى* (I forget). After *أَنْ* you hear an *a* on the first two, *أَنْ أَمْشِيَ*, *أَنْ أَدْعُوَ*, but nothing on *أَنْ أَنْسَى*.
+t: person | مَشَى | دَعَا | نَسِيَ
+t: أَنَا | أَمْشِي | أَدْعُو | أَنْسَى
+t: أَنْتِ | تَمْشِينَ | تَدْعِينَ | تَنْسَيْنَ
+t: هُوَ | يَمْشِي | يَدْعُو | يَنْسَى
+t: نَحْنُ | نَمْشِي | نَدْعُو | نَنْسَى
+t: هُمْ | يَمْشُونَ | يَدْعُونَ | يَنْسَوْنَ
+- To see and to come | Two of the most common verbs go their own way. *رَأَى* loses its hamza in the present. *جَاءَ* is weak in the middle and has a hamza at the end. In the present, written Arabic often uses *يَأْتِي*, from *أَتَى*, instead of *يَجِيءُ*.
+t: person | رَأَى, past | present | جَاءَ, past | present
+t: أَنَا | رَأَيْتُ | أَرَى | جِئْتُ | أَجِيءُ
+t: أَنْتِ | رَأَيْتِ | تَرَيْنَ | جِئْتِ | تَجِيئِينَ
+t: هُوَ | رَأَى | يَرَى | جَاءَ | يَجِيءُ
+t: هِيَ | رَأَتْ | تَرَى | جَاءَتْ | تَجِيءُ
+t: نَحْنُ | رَأَيْنَا | نَرَى | جِئْنَا | نَجِيءُ
+t: هُمْ | رَأَوْا | يَرَوْنَ | جَاؤُوا | يَجِيئُونَ
+- Weak start: the w drops out | The past is regular: *وَصَلْتُ*, *وَجَدْتُ*. In the present the *w* is gone, and what is left is very short: *يَصِلُ*, *يَجِدُ*. In longer verbs it stays, as in *يُوَافِقُ* (he agrees).
+t: past | present | meaning
+t: وَصَلَ | يَصِلُ | to arrive
+t: وَجَدَ | يَجِدُ | to find
+t: وَقَفَ | يَقِفُ | to stand, to stop
+t: وَعَدَ | يَعِدُ | to promise
+t: وَثِقَ | يَثِقُ | to trust
+t: وَضَعَ | يَضَعُ | to put
+- Longer verbs with a weak end | In the past they all go like *مَشَى*, whatever the root: *أَعْطَيْتُ* (I gave), *اِشْتَرَيْنَا* (we bought), *غَنَّتْ* (she sang). In the present they end in *-ī*: *يُعْطِي*, *يَشْتَرِي*, *يُغَنِّي*, *يُنَادِي*. Only Forms V and VI end in *-ā*: *يَتَمَنَّى* (he wishes).
+- In Cairo | The past of *مَشَى* has *i*, and *مِشِي* often means to leave. "To come" is *جَا* or *جِه*, present *يِيجِي*, and *وِصِل* keeps its *w*.
+t: Cairo | sound | meaning
+t: مِشِيت بَدْرِي | mishīt badri | I left early
+t: هُوَ جِه إِمْبَارِح | huwwa geh imbāriḥ | He came yesterday
+t: هَتِيجِي إِمْتَى؟ | hatīgi imta? | When will you come?
+d: أَمْسِ ___ إِلَى الْبَحْر. (مَشَى, I) | مَشَيْتُ | -aytu
+d: الْأَوْلَادُ ___ فِي الشَّارِعِ أَمْسِ. (جَرَى) | جَرَوْا | "they" in -aw
+d: أُخْتِي ___ مِفْتَاحَهَا فِي الْمَكْتَب. (نَسِيَ, past) | نَسِيَتْ | the y is a full consonant
+d: ___ أُمِّي الْجِيرَانَ إِلَى الْعَشَاءِ أَمْسِ. (دَعَا) | دَعَتْ | the ā is gone
+d: نَحْنُ ___ إِلَى الْمَدْرَسَةِ كُلَّ يَوْم. (مَشَى, present) | نَمْشِي | -
+d: هُمْ لَا ___ شَيْئًا فِي الظَّلَام. (رَأَى) | يَرَوْنَ | -
+d: يَا سَارَة، هَلْ ___ ذٰلِكَ الْبُرْج؟ (رَأَى, present) | تَرَيْنَ | -
+d: أَنَا ___ مِنَ الْمَطَارِ قَبْلَ سَاعَة. (جَاءَ) | جِئْتُ | -
+d: الْقِطَارُ ___ دَائِمًا فِي السَّاعَةِ الثَّامِنَة. (وَصَلَ, present) | يَصِلُ | no w
+d: أَنَا لَا ___ مِفْتَاحِي. (وَجَدَ) | أَجِدُ | -
+d: يَجِبُ أَنْ ___ إِلَى الْبَيْت. (مَشَى, we) | نَمْشِيَ | after أَنْ the a is heard
+d: الْمُطْرِبَةُ ___ كُلَّ مَسَاءٍ فِي هٰذَا الْمَقْهَى. (غَنَّى, present) | تُغَنِّي | -
+d: We bought a new car. | اِشْتَرَيْنَا سَيَّارَةً جَدِيدَة / نَحْنُ اشْتَرَيْنَا سَيَّارَةً جَدِيدَة | -
+d: I forgot his name. | نَسِيتُ اسْمَهُ / أَنَا نَسِيتُ اسْمَهُ | -
+d: They came yesterday. (men; جَاءَ) | جَاؤُوا أَمْسِ / جَاءُوا أَمْسِ / هُمْ جَاؤُوا أَمْسِ / هُمْ جَاءُوا أَمْسِ / أَمْسِ جَاؤُوا / أَمْسِ جَاءُوا | also spelled جَاءُوا -
+d: Where do you put the books? (to a man; وَضَعَ) | أَيْنَ تَضَعُ الْكُتُب | no w in the present
+d: She saw me at the airport. | رَأَتْنِي فِي الْمَطَار / هِيَ رَأَتْنِي فِي الْمَطَار | -
+d: I invited my friends to dinner. (الْعَشَاء; men) | دَعَوْتُ أَصْدِقَائِي إِلَى الْعَشَاء / أَنَا دَعَوْتُ أَصْدِقَائِي إِلَى الْعَشَاء | -
+f: past : مَشَى, دَعَا, نَسِيَ, رَأَى, جَاءَ, اِشْتَرَى
+f: present : مَشَى, دَعَا, نَسِيَ, رَأَى, وَصَلَ, وَضَعَ
+ok: جَاءُوا, الْمُطْرِبَةُ, الْيَمَامَة, الْيَمَامَةِ, زَرْقَاوَانِ, شِكْسِبِير, أَبْصَرُ
+read: شَجَرٌ يَمْشِي
+> فِي قَدِيمِ الزَّمَانِ عَاشَتْ قَبِيلَةٌ عَرَبِيَّةٌ فِي الْيَمَامَة، فِي وَسَطِ بِلَادِ الْعَرَب. || In ancient times an Arab tribe lived in al-Yamama, in the middle of Arabia.
+> وَكَانَتْ فِي الْقَبِيلَةِ امْرَأَةٌ عَيْنَاهَا زَرْقَاوَانِ، فَسَمَّاهَا النَّاسُ زَرْقَاءَ الْيَمَامَة. || And in the tribe there was a woman whose eyes were blue, so people called her the Blue One of al-Yamama.
+> كَانَتِ الزَّرْقَاءُ تَرَى أَشْيَاءَ لَا يَرَاهَا أَحَد. يَحْكُونَ أَنَّهَا كَانَتْ تَرَى الرَّجُلَ عَلَى جَمَلِهِ مِنْ مَسَافَةِ ثَلَاثَةِ أَيَّام! || The Blue One could see things that nobody else saw. They tell that she could see a man on his camel from a distance of three days!
+> كُلَّ صَبَاحٍ كَانَتْ تَقِفُ عَلَى بُرْجٍ عَالٍ وَتَنْظُرُ إِلَى الصَّحْرَاء. وَعِنْدَمَا كَانَ الْأَعْدَاءُ يَأْتُونَ، كَانَتْ تُنَادِي قَوْمَهَا قَبْلَ أَنْ يَصِلُوا. كَانَ النَّاسُ يَنَامُونَ جَيِّدًا، لِأَنَّ عَيْنَيْهَا كَانَتَا تَحْمِيَانِهِمْ. || Every morning she stood on a high tower and looked at the desert. And whenever the enemies came, she would call out to her people before they arrived. The people slept well, because her eyes protected them.
+> عَرَفَ الْأَعْدَاءُ ذٰلِكَ، فَفَكَّرُوا فِي حِيلَة. قَطَعُوا أَشْجَارًا كَثِيرَة، وَحَمَلَ كُلُّ رَجُلٍ شَجَرَةً وَمَشَى وَرَاءَهَا. || The enemies learned of this, so they thought of a trick. They cut down many trees, and each man carried a tree and walked behind it.
+> فِي الصَّبَاحِ نَادَتِ الزَّرْقَاء: «يَا قَوْمِي، إِنِّي أَرَى شَجَرًا يَمْشِي!» || In the morning the Blue One called out: "My people, I see trees walking!"
+> ضَحِكَ النَّاس: «الشَّجَرُ لَا يَمْشِي! هَلْ يَمْشِي الْبَيْتُ أَيْضًا؟ أَصْبَحْتِ عَجُوزًا يَا زَرْقَاء، وَلَمْ تَعُدْ عَيْنَاكِ قَوِيَّتَيْنِ.» وَقَالَ شَيْخُ الْقَبِيلَة: «الشَّمْسُ قَوِيَّةٌ الْيَوْمَ. يَجِبُ أَنْ تَرْتَاحِي.» || The people laughed: "Trees don't walk! Does the house walk too? You have grown old, Blue One, and your eyes are no longer strong." And the elder of the tribe said: "The sun is strong today. You should rest."
+> قَالَتْ: «لٰكِنَّنِي أَرَى رَجُلًا وَرَاءَ شَجَرَة، وَفِي يَدِهِ حِذَاؤُهُ! لِمَاذَا لَا تَثِقُونَ بِعَيْنَيَّ؟» || She said: "But I can see a man behind a tree, and his shoe is in his hand! Why don't you trust my eyes?"
+> نَسِيَ النَّاسُ كَلَامَهَا، وَأَكَلُوا وَغَنَّوْا وَنَامُوا. || The people forgot what she said, and ate and sang and slept.
+> بَعْدَ لَيْلَتَيْنِ وَصَلَ الشَّجَر. رَمَى الْأَعْدَاءُ الْأَغْصَان، وَدَخَلُوا الْمَدِينَة، وَلَمْ يَجِدُوا أَحَدًا أَمَامَهُمْ. || Two nights later the trees arrived. The enemies threw down the branches and entered the city, and they found nobody in their way.
+> بَكَى النَّاسُ وَقَالُوا: «كَانَتْ تَرَى، وَكُنَّا لَا نَرَى.» || The people wept and said: "She could see, and we could not."
+> وَبَعْدَ قُرُونٍ كَثِيرَةٍ كَتَبَ شِكْسِبِيرُ أَيْضًا عَنْ غَابَةٍ تَمْشِي. لٰكِنَّ الْعَرَبَ مَا زَالُوا يَقُولُونَ عَنْ إِنْسَانٍ يَرَى جَيِّدًا: «أَبْصَرُ مِنْ زَرْقَاءِ الْيَمَامَة.» || Many centuries later Shakespeare also wrote about a forest that walks. But the Arabs still say of a person who sees well: "sharper-eyed than the Blue One of al-Yamama."
+q: لِمَاذَا سَمَّاهَا النَّاسُ الزَّرْقَاء؟ | بِسَبَبِ لَوْنِ عَيْنَيْهَا | بِسَبَبِ مَلَابِسِهَا / بِسَبَبِ بَيْتِهَا / لِأَنَّهَا تُحِبُّ الْبَحْر
+q: مَاذَا كَانَتْ تَفْعَلُ كُلَّ صَبَاح؟ | تَقِفُ عَلَى الْبُرْجِ وَتَنْظُرُ | تَسْقِي الْأَشْجَار / تَمْشِي فِي الصَّحْرَاء / تُغَنِّي لِلنَّاس
+q: لِمَاذَا حَمَلَ الْأَعْدَاءُ الْأَشْجَار؟ | لِأَنَّهُمْ أَرَادُوا أَنْ يَخْتَفُوا وَرَاءَهَا | لِأَنَّهُمْ أَرَادُوا أَنْ يَبْنُوا بَيْتًا / لِأَنَّ الْجَوَّ كَانَ بَارِدًا / لِأَنَّهُمْ يَبِيعُونَ الْخَشَب
+q: لِمَاذَا ضَحِكَ النَّاس؟ | لَمْ يُصَدِّقُوا أَنَّ الشَّجَرَ يَمْشِي | رَأَوْا رَجُلًا مِنْ دُونِ حِذَاء / سَقَطَتِ الزَّرْقَاءُ مِنَ الْبُرْج / كَانَ الْأَعْدَاءُ يُغَنُّونَ
+q: مَتَى وَصَلَ الْأَعْدَاء؟ | بَعْدَ لَيْلَتَيْنِ | بَعْدَ سَاعَة / فِي الصَّبَاحِ نَفْسِهِ / بَعْدَ شَهْر
+q: مَنْ كَتَبَ أَيْضًا عَنْ غَابَةٍ تَمْشِي؟ | شِكْسِبِير | الزَّرْقَاء / لُقْمَان / اِبْنُ بَطُّوطَة
+talk: Something strange happened on your way home last night. Tell a friend where you walked, what you saw, who came, what you forgot or lost, and what you found when you arrived. Your friend does not believe a word.

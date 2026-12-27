@@ -1,0 +1,107 @@
+name: The Sanskrit layer
+goal: Understand formal Hindi, and take its long words apart instead of learning them one by one
+words: प्रत्यय, पर्याय, विशुद्ध, शुद्ध, सहजता, सरलता, उपयोगिता, निर्धन, निडर, असफलता, अनुचित, अनावश्यक, पूर्णतः, निरर्थक, अपमानजनक, सफलतापूर्वक, मित्रता, नेत्र, जल, जगत, मानचित्र, रेलगाड़ी, शब्दावली, राष्ट्रभाषा, संज्ञा, स्वप्न, वार्तालाप, संधि, संस्कृत, सामाजिक, दैनिक, मौखिक, भौगोलिक, सूर्योदय, परोपकार, पुनर्जन्म, दुर्गंध, प्रतिदिन, धार्मिक, मानसिक
+- Two words for everything | Hindi borrows its learned words from Sanskrit, as English borrows from Latin. "Ask" and "inquire" are such a pair in English. In Hindi nearly every important word has a formal twin. You speak with the left column and read, study and listen to speeches with the right one.
+t: at home | in a book or speech | English
+t: पानी | जल | water
+t: किताब | पुस्तक | book
+t: दोस्त, दोस्ती | मित्र, मित्रता | friend, friendship
+t: आँख | नेत्र | eye
+t: मदद | सहायता | help
+t: कोशिश | प्रयास | attempt
+t: ज़रूरत | आवश्यकता | need
+t: सपना | स्वप्न | dream
+t: शुरू | आरंभ | beginning
+- How much is too much | *शुद्ध हिंदी* (pure Hindi) is right on the news, in schoolbooks and in a speech. At a tea stall it sounds like asking in English for "a heated beverage". Hindi speakers joke about it themselves: for *ट्रेन* they invented *लौहपथगामिनी* (she who walks the iron path), and nobody has ever said it seriously. Good Hindi mixes: a formal word where the subject is serious, a plain one everywhere else.
+- Old coins and new ones | Many plain words are Sanskrit too, only worn smooth by two thousand years of use. The old form came back later from books. If you see the link, you get the formal word for free.
+t: old form | everyday word | where the old form lives on
+t: दंत | दाँत | दंत चिकित्सक, dentist
+t: हस्त | हाथ | हस्ताक्षर, signature
+t: गृह | घर | गृहमंत्री, home minister
+t: रात्रि | रात | शुभ रात्रि, good night
+t: नव | नया | नव वर्ष, new year
+t: सप्त | सात | सप्ताह, week
+- Beginnings | A small piece in front turns the meaning. *अ-* becomes *अन-* before a vowel, just like "a-" and "an-" in Greek words.
+t: piece | what it does | example | English
+t: अ-, अन- | not | अज्ञान, अनुचित, अनावश्यक | ignorance, improper, unnecessary
+t: निर्-, नि- | without | निर्धन, निडर | poor (without money), fearless
+t: दुर्- | bad | दुर्गंध, दुर्घटना | bad smell, accident
+t: सु- | good | सुगंध, सुपुत्र | fragrance, good son
+t: सह- | together | सहकर्मी, सहयोग | coworker, cooperation
+t: पुनर्- | again | पुनर्जन्म | rebirth
+t: प्रति- | every | प्रतिदिन, प्रतिवर्ष | every day, every year
+- Endings | *-ता* makes a quality out of an adjective, and the new word is always feminine. The others make adjectives and adverbs that never change their ending.
+t: piece | what it does | example | English
+t: -ता | quality (feminine) | सरल, सरलता | simple, simplicity
+t: -त्व | quality (masculine) | व्यक्ति, व्यक्तित्व | person, personality
+t: -ईय | belonging to | भारत, भारतीय | India, Indian
+t: -पूर्ण | full of | महत्व, महत्वपूर्ण | importance, important
+t: -हीन | without | अर्थ, अर्थहीन | meaning, meaningless
+t: -जनक | causing | अपमान, अपमानजनक | insult, insulting
+t: -पूर्वक | with, in the manner of | सफलता, सफलतापूर्वक | success, successfully
+- -इक stretches the first vowel | *-इक* is the "-ic" and "-al" of Hindi. It makes the first vowel of the word as long as it can be: *अ* becomes *आ*, *इ, ई* and *ए* become *ऐ*, *उ, ऊ* and *ओ* become *औ*.
+t: noun | adjective | English
+t: समाज | सामाजिक | society, social
+t: धर्म | धार्मिक | religion, religious
+t: दिन | दैनिक | day, daily
+t: इतिहास | ऐतिहासिक | history, historical
+t: मुख | मौखिक | mouth, oral
+t: भूगोल | भौगोलिक | geography, geographical
+- When words melt together | Sanskrit words join without a gap, and the vowels that meet become one. This is called *संधि*. Equal vowels make a long one, *अ* plus *इ* makes *ए*, *अ* plus *उ* makes *ओ*. Read a long word from its end, as in English "railway station": the last part says what it is.
+t: parts | word | English
+t: विद्या + आलय | विद्यालय | school (home of knowledge)
+t: हिम + आलय | हिमालय | Himalaya (home of snow)
+t: सूर्य + उदय | सूर्योदय | sunrise
+t: महा + उत्सव | महोत्सव | great festival
+t: पर + उपकार | परोपकार | doing good to others
+t: गण + ईश | गणेश | Ganesh (lord of the hosts)
+- Gender surprises | An everyday thing in *-आ* is masculine: *कमरा*. A Sanskrit thing or idea in *-आ* is nearly always feminine and has its plural in *-एँ*: *भाषा, भाषाएँ*; *इच्छा, इच्छाएँ*. Men in *-आ* from Sanskrit stay as they are: *पिता ने*, *एक राजा, दो राजा, राजा को*, not *राजे को*.
+d: यह एक ___ अख़बार है, हर सुबह आता है। (दिन + -इक) | दैनिक | इ becomes ऐ
+d: दहेज एक ___ समस्या है। (समाज + -इक) | सामाजिक | अ becomes आ
+d: दिल्ली में बहुत-सी ___ इमारतें हैं। (इतिहास + -इक) | ऐतिहासिक | इ becomes ऐ
+d: परीक्षा दो भागों में है: लिखित और ___। (मुख + -इक) | मौखिक | उ becomes औ
+d: इस कविता की ___ मुझे पसंद है। (noun from सरल) | सरलता | -ता: always feminine
+d: जहाँ बच्चे पढ़ते हैं, वह ___ है। (विद्या + आलय) | विद्यालय | two long आ make one
+d: हम ___ से पहले निकलेंगे। (सूर्य + उदय) | सूर्योदय | अ + उ = ओ
+d: वह बहुत ग़रीब, यानी ___, परिवार से था। (one word: without धन) | निर्धन | -
+d: आपका व्यवहार ___ है। (not उचित) | अनुचित | अन- before a vowel
+d: भारत में सैकड़ों ___ बोली जाती हैं। (plural of भाषा) | भाषाएँ | feminine, so -एँ
+d: इस ___ का क्या नाम था? (राजा, one king) | राजा | does not change before का
+d: "कोशिश" के लिए किताबों में अक्सर "___" लिखा जाता है। (the formal word) | प्रयास / प्रयत्न | -
+d: Friendship is more important than money. (मित्रता, महत्वपूर्ण, पैसा) | मित्रता पैसे से ज़्यादा महत्वपूर्ण है / मित्रता पैसे से अधिक महत्वपूर्ण है / मित्रता पैसों से ज़्यादा महत्वपूर्ण है / मित्रता पैसों से अधिक महत्वपूर्ण है | पैसा becomes पैसे before से
+d: Your question is not meaningless. (आप, अर्थहीन) | आपका सवाल अर्थहीन नहीं है / आपका प्रश्न अर्थहीन नहीं है | -
+d: They finished the work successfully. (काम पूरा करना, adverb from सफलता) | उन्होंने सफलतापूर्वक काम पूरा किया / उन्होंने काम सफलतापूर्वक पूरा किया / उन्होंने सफलतापूर्वक काम पूरा कर लिया / उन्होंने काम सफलतापूर्वक पूरा कर लिया | -
+d: We don't speak pure Hindi at home. (शुद्ध, men and women) | हम घर में शुद्ध हिंदी नहीं बोलते / हम घर पर शुद्ध हिंदी नहीं बोलते / घर में हम शुद्ध हिंदी नहीं बोलते / घर पर हम शुद्ध हिंदी नहीं बोलते / हम घर में शुद्ध हिंदी नहीं बोलते हैं / हम घर पर शुद्ध हिंदी नहीं बोलते हैं / घर में हम शुद्ध हिंदी नहीं बोलते हैं / घर पर हम शुद्ध हिंदी नहीं बोलते हैं | -
+f: cases : भाषा, मित्र, पुस्तक, राजा, नेता
+ok: अन, एँ, मिश्रा, वाले, रिक्शेवाले
+read: शुद्ध हिंदी का एक दिन
+> मिश्रा जी तीस साल तक स्कूल में हिंदी पढ़ाते रहे थे। अँग्रेज़ी मिली हुई हिंदी सुनकर उनका सिर दुखता था। || Mishra had taught Hindi at a school for thirty years. Hindi mixed with English gave him a headache.
+> चौदह सितंबर को, यानी हिंदी दिवस पर, उन्होंने नाश्ते के समय घोषणा की: || On the fourteenth of September, that is, on Hindi Day, he announced at breakfast:
+> "आज मैं केवल शुद्ध हिंदी बोलूँगा। एक भी विदेशी शब्द नहीं!" || "Today I will speak only pure Hindi. Not a single foreign word!"
+> उनकी पोती तारा कॉलेज में भाषाओं का इतिहास पढ़ रही थी। उसने मेज़ पर एक ख़ाली डिब्बा रख दिया। || His granddaughter Tara was studying the history of languages at college. She put an empty box on the table.
+> "हर विदेशी शब्द के दस रुपये, दादा जी।" || "Ten rupees for every foreign word, Grandfather."
+> "स्वीकार है," दादा जी मुस्कुराए। "अब मुझे एक प्याला चाय दो।" || "Accepted," smiled Grandfather. "Now give me a cup of tea."
+> "बीस रुपये," तारा ने कहा। "'प्याला' फ़ारसी से आया है, और 'चाय' चीन से।" || "Twenty rupees," said Tara. "'Pyala' came from Persian, and 'chai' from China."
+> दादा जी ने पैसे डाले और बोले, "ठीक है, मैं अपनी कुर्सी पर बैठकर जल पिऊँगा।" || Grandfather put the money in and said, "Fine, I will sit on my chair and drink water."
+> "'जल' तो शुद्ध है। लेकिन 'कुर्सी' अरबी है।" || "'Jal' is pure. But 'kursi' is Arabic."
+> "मैं अपने कमरे में जा रहा हूँ!" || "I am going to my room!"
+> "'कमरा' पुर्तगाली है, दादा जी। और 'चाबी' भी, अगर आप दरवाज़ा बंद करने वाले हैं।" || "'Kamra' is Portuguese, Grandfather. And so is 'chabi', if you are about to lock the door."
+> खाने में उन्होंने सब्ज़ी माँगी, तो पता चला कि "सब्ज़ी" भी फ़ारसी है। फिर अचार माँगा, तो वह भी! || At lunch he asked for vegetables, and it turned out that "sabzi" is Persian too. Then he asked for pickle, and so was that!
+> दोपहर तक डिब्बे में सौ रुपये हो गए। दादा जी ने बोलना ही बंद कर दिया और टहलने निकल गए। || By noon there were a hundred rupees in the box. Grandfather stopped speaking altogether and went out for a walk.
+> गरमी बहुत थी। थककर उन्होंने एक रिक्शा रोका और बहुत सोचकर कहा: || It was very hot. Tired, he stopped a rickshaw, and after much thought he said:
+> "बंधु, क्या आप मुझे मेरे निवास तक पहुँचाने का कष्ट करेंगे?" || "Brother, would you take the trouble of conveying me to my residence?"
+> रिक्शेवाले ने उन्हें ध्यान से देखा। "बाबू जी, आपकी तबीयत तो ठीक है? अस्पताल चलूँ?" || The rickshaw driver looked at him carefully. "Sir, are you feeling all right? Shall I go to the hospital?"
+> शाम को दादा जी हारकर बोले, "तुम जीत गईं। पर अगर ये सारे शब्द विदेशी हैं, तो हिंदी में बचा क्या?" || In the evening Grandfather said, defeated, "You have won. But if all these words are foreign, then what is left in Hindi?"
+> "सब कुछ," तारा ने कहा। "देखिए, 'कमरा' बाहर से आया था, पर हमने उसे अपना व्याकरण सिखा दिया: कमरा, कमरे, कमरों में। वह मेहमान बनकर आया और घर का हो गया।" || "Everything," said Tara. "Look, 'kamra' came from outside, but we taught it our grammar: kamra, kamre, kamron men. It came as a guest and became family."
+> दादा जी देर तक चुप रहे। "चलो, मान लिया। लेकिन कम से कम 'हिंदी' शब्द तो हमारा अपना है!" || Grandfather was silent for a long time. "All right, I grant it. But at least the word 'Hindi' is our own!"
+> तारा ने कुछ नहीं कहा। उसने बस डिब्बा उनकी तरफ़ सरका दिया। || Tara said nothing. She just pushed the box toward him.
+> "नहीं!" दादा जी चौंक पड़े। || "No!" Grandfather was startled.
+> "फ़ारसी," तारा ने धीरे से कहा। || "Persian," said Tara softly.
+> दादा जी पहले तो उसे देखते रहे, फिर ज़ोर से हँस पड़े। उन्होंने दस रुपये और डाले और डिब्बा उठा लिया। || At first Grandfather kept looking at her, then he burst out laughing. He put in ten more rupees and picked up the box.
+> "चलो, अब इन पैसों से बाहर चाय पीते हैं। फ़ारसी प्याले में चीनी चाय, और हिंदी में गपशप।" || "Come on, now let's drink tea outside with this money. Chinese tea in a Persian cup, and a chat in Hindi."
+q: मिश्रा जी ने हिंदी दिवस पर क्या तय किया? | कि वे एक भी विदेशी शब्द नहीं बोलेंगे | कि वे दिन भर चुप रहेंगे / कि वे चाय छोड़ देंगे / कि वे तारा को संस्कृत पढ़ाएँगे
+q: डिब्बे में पैसे क्यों डाले जा रहे थे? | हर विदेशी शब्द के दस रुपये लगते थे | तारा को किताब ख़रीदनी थी / दादा जी चाय बेचते थे / रिक्शेवाले को पैसे देने थे
+q: रिक्शेवाले ने अस्पताल की बात क्यों की? | दादा जी की भाषा सुनकर उसे लगा कि वे बीमार हैं | दादा जी गिर गए थे / दादा जी अस्पताल में काम करते थे / दादा जी ने अस्पताल का रास्ता पूछा
+q: तारा के अनुसार "कमरा" हिंदी का शब्द कैसे बन गया? | उसने हिंदी का व्याकरण अपना लिया | वह संस्कृत से आया / दादा जी ने उसे शुद्ध किया / सब लोग उसे भूल गए
+q: आख़िरी दस रुपये किस शब्द के लिए थे? | हिंदी | चाय / जल / कुर्सी
+talk: You are preparing a short speech for Hindi Day and practice it with a friend. Say each idea once in everyday Hindi and once in formal Hindi, and explain three long words by taking them apart.

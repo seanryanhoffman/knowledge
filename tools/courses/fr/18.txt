@@ -1,0 +1,64 @@
+name: The past with être
+goal: Tell where you went and how a life went
+words: monter, tomber, naître, mourir, retourner, devenir, naissance, mariage, arrivée, départ, étage, échelle, ascenseur, escalier, siècle, île, plante, habitant, soldat, capitaine, tour, lendemain, roi, nord, sud, courage, étranger
+- A small group takes *être* | Most verbs build the past with *avoir*. About fifteen take *être* instead: *Je suis allé à Lyon* (I went to Lyon), never *j'ai allé*. They are mostly about coming, going, or changing from one state to another. Many come in pairs.
+t: verb | participle | verb | participle
+t: aller, to go | allé | venir, to come | venu
+t: arriver, to arrive | arrivé | partir, to leave | parti
+t: entrer, to go in | entré | sortir, to go out | sorti
+t: monter, to go up | monté | descendre, to go down | descendu
+t: naître, to be born | né | mourir, to die | mort
+t: rester, to stay | resté | tomber, to fall | tombé
+t: retourner, to go back | retourné | rentrer, to go home | rentré
+t: revenir, to come back | revenu | devenir, to become | devenu
+- After *être* the participle agrees | With *être* the participle behaves like an adjective. Add *-e* for a woman, *-s* for several people, *-es* for several women: *Marc est parti*, *Anne est partie*, *Ils sont partis*, *Elles sont parties*. All of these sound the same. You hear a difference only in a few, like *mort*, with a silent *t*, and *morte*, where you hear it.
+t: person | a man speaks, or men | a woman speaks, or women
+t: je | je suis allé | je suis allée
+t: tu | tu es allé | tu es allée
+t: il, elle | il est allé | elle est allée
+t: nous | nous sommes allés | nous sommes allées
+t: vous, one person | vous êtes allé | vous êtes allée
+t: vous, several | vous êtes allés | vous êtes allées
+t: ils, elles | ils sont allés | elles sont allées
+- *On est allés* | When *on* means "we", the participle is usually written for the people meant: *On est allés au cinéma* (We went to the movies). *On est allé*, without *-s*, is right too.
+- Reflexive verbs | All of them take *être*: *Je me suis levé tôt* (I got up early), *Elle s'est trompée* (She was wrong). *Ne* goes before the pronoun, *pas* after *être*: *Je ne me suis pas ennuyé* (I wasn't bored). If the thing washed or brushed comes after the verb, nothing is added: *Elle s'est lavée*, but *Elle s'est lavé les mains*.
+- Born, not "was born" | *Je suis né en 1990* is "I was born in 1990". Do not say *j'étais né*. The same with *mourir*: *Victor Hugo est mort en 1885* (Victor Hugo died in 1885).
+- When these verbs carry something, *avoir* | *Monter*, *descendre*, *sortir*, *rentrer*, *retourner* and *passer* take *avoir* when they act on a thing: *Elle est montée* (She went up), but *Elle a monté les valises* (She took the suitcases up). *Il est sorti* (He went out), but *Il a sorti le chien* (He took the dog out). In the same way: *J'ai passé une semaine à Rome* (I spent a week in Rome).
+- *Pas* and *y* | The little words stand before *être*: *Elle n'est pas venue* (She didn't come), *J'y suis allé hier* (I went there yesterday), *Je n'y suis jamais allé* (I have never been there).
+d: Marc ___ dans l'escalier hier. (tomber) | est tombé | -
+d: Ma sœur ___ en 1995. (naître) | est née | -e for a woman
+d: Paul et Marie ___ hier. (partir) | sont partis | one man in the group is enough for the masculine
+d: Mes deux tantes ___ à midi hier. (arriver) | sont arrivées | -
+d: Victor Hugo ___ en 1885. (mourir) | est mort | -
+d: Hier, Lucie ___ à six heures. (se lever) | s'est levée | reflexive verbs take être
+d: Je suis ___ à la maison hier. (rester, a woman speaking) | restée | -
+d: Elle ___ les valises dans la rue hier. (descendre) | a descendu | she carried something, so avoir
+d: Mes grands-parents ___ en 1960. (se marier) | se sont mariés | -
+d: I went to Paris. (a man speaking) | Je suis allé à Paris | -
+d: She didn't come. | Elle n'est pas venue | -
+d: They left yesterday. (a group of women) | Elles sont parties hier / Hier, elles sont parties | -
+d: I was born in Chicago. (a woman speaking) | Je suis née à Chicago | -
+d: He became a doctor. (médecin) | Il est devenu médecin | no article before a job
+d: I got up at seven. (a man speaking) | Je me suis levé à sept heures / À sept heures, je me suis levé | -
+d: Did you go out last night? (to a male friend, hier soir) | Tu es sorti hier soir ? / Est-ce que tu es sorti hier soir ? / Es-tu sorti hier soir ? | -
+d: She spent a week in Rome. | Elle a passé une semaine à Rome | passer with an object: avoir
+d: He washed his hands. | Il s'est lavé les mains | -
+f: passé composé : aller, venir, partir, descendre, naître, mourir, rester, devenir
+ok: Barret, Commerson
+read: La femme qui est devenue Jean
+> Jeanne Barret est née en 1740 dans un petit village de Bourgogne, dans une famille pauvre. || Jeanne Barret was born in 1740 in a small village in Burgundy, in a poor family.
+> Elle a travaillé pour un botaniste, Philibert Commerson, et elle est allée à Paris avec lui. || She worked for a botanist, Philibert Commerson, and went to Paris with him.
+> Un jour, le roi a choisi Commerson pour un voyage autour du monde, avec le capitaine Bougainville. Mais sur les bateaux du roi, pas de femmes ! || One day the king chose Commerson for a voyage around the world, with Captain Bougainville. But on the king's ships, no women!
+> Alors Jeanne s'est habillée en homme, elle a pris le nom de Jean et elle est montée à bord. || So Jeanne dressed as a man, took the name Jean and went aboard.
+> Au Brésil, elle est descendue à terre avec Commerson. Elle a porté des sacs très lourds et ils ont trouvé beaucoup de plantes. || In Brazil she went ashore with Commerson. She carried very heavy bags and they found many plants.
+> En 1768, ils sont arrivés à Tahiti. Les habitants l'ont regardée et ils ont compris tout de suite : « C'est une femme ! » || In 1768 they arrived in Tahiti. The people there looked at her and understood at once: "It's a woman!"
+> Commerson et Jeanne sont restés à l'île Maurice. Commerson y est mort en 1773. || Commerson and Jeanne stayed in Mauritius. Commerson died there in 1773.
+> L'année suivante, Jeanne s'est mariée avec un soldat français. Puis ils sont rentrés en France. || The following year, Jeanne married a French soldier. Then they went home to France.
+> Voilà comment une paysanne est devenue la première femme à faire le tour du monde. || That is how a peasant woman became the first woman to go around the world.
+> Et le roi ? En 1785, il lui a donné de l'argent. Il a oublié la règle, et il a parlé d'une « femme extraordinaire ». || And the king? In 1785 he gave her money. He forgot the rule and spoke of an "extraordinary woman".
+q: Why did Jeanne dress as a man? | Women were not allowed on the king's ships | She was hiding from the police / She wanted to be a soldier / Commerson did not know her
+q: What did she do in Brazil? | She carried bags and collected plants | She got married / She stayed on the ship / She sold plants
+q: Who saw at once that she was a woman? | The people of Tahiti | The captain / The king / The soldiers
+q: What happened in Mauritius in 1773? | Commerson died | Jeanne was born / The ship sank / Jeanne went to Brazil
+q: What did the king do in 1785? | He gave her money | He put her in prison / He sent her on a new voyage / He married her
+talk: Tell a new friend the story of your life or of a grandparent: where and when they were born, where they went, who they married, when they moved or came back. Your friend asks questions.

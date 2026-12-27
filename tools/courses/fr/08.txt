@@ -1,0 +1,65 @@
+name: Numbers, time and dates
+goal: Count, tell the time, ask the price and say when something happens
+words: onze, douze, treize, quatorze, quinze, seize, dix-sept, dix-huit, dix-neuf, cinquante, soixante, soixante-dix, quatre-vingts, quatre-vingt-dix, cent, mille, zéro, heure, minute, midi, minuit, quart, demi, matin, après-midi, soir, jour, semaine, mois, année, aujourd'hui, hier, lundi, mardi, mercredi, jeudi, vendredi, samedi, dimanche, janvier, février, mars, avril, mai, juin, juillet, août, septembre, octobre, novembre, décembre, premier, date, euro, coûter, prix, anniversaire, cher, demain, début
+- From 11 to 69 | Up to sixteen every number has its own name; then French starts to build: *dix-sept* is "ten-seven". In the tens, *et* (and) appears only before *un*: *vingt et un*, *trente et un*, but *vingt-deux*, *trente-deux*. Newer spelling puts hyphens everywhere (*vingt-et-un*), and both are right.
+t: 11–16 | 17–22 | 30–60
+t: onze (ohⁿz) | dix-sept (dee-set) | trente (trahⁿt)
+t: douze (dooz) | dix-huit (dee-zweet) | trente et un
+t: treize (trez) | dix-neuf (deez-nuhf) | trente-deux
+t: quatorze (ka-torz) | vingt (vaⁿ) | quarante (ka-rahⁿt)
+t: quinze (kaⁿz) | vingt et un (vaⁿ-tay-aⁿ) | cinquante (saⁿ-kahⁿt)
+t: seize (sez) | vingt-deux (vaⁿt-duh) | soixante (swa-sahⁿt)
+- From 70 to 99 | Here the French of France does arithmetic. 70 is "sixty-ten", 80 is "four twenties" and 90 is "four twenties ten", and the teens are added on top. *Quatre-vingts* has an *-s* only when it stands at the end. In Belgium and Switzerland people say *septante* (70) and *nonante* (90), which is much easier, and everyone in France understands it.
+t: 70–79 | 80–89 | 90–99
+t: 70 soixante-dix | 80 quatre-vingts | 90 quatre-vingt-dix
+t: 71 soixante et onze | 81 quatre-vingt-un | 91 quatre-vingt-onze
+t: 72 soixante-douze | 82 quatre-vingt-deux | 92 quatre-vingt-douze
+t: 77 soixante-dix-sept | 87 quatre-vingt-sept | 97 quatre-vingt-dix-sept
+- Hundreds, thousands, prices | *Cent* and *mille* take no "one" in front: *cent euros* (a hundred euros). *Cent* gets an *-s* in round hundreds, *deux cents*, but not in *deux cent dix*; *mille* never changes. Ask the price with *C'est combien ?* or *Ça coûte combien ?* The comma does the work of our decimal point: 3,50 € is *trois euros cinquante*.
+- What time is it? | Ask *Quelle heure est-il ?* or, more casually, *Il est quelle heure ?* The answer starts with *il est* and needs the word *heure*: *Il est deux heures* (duh-zuhr). For the second half of the hour, count back from the next one with *moins* (mwaⁿ, minus). Trains, stores and offices use 24 hours: *quinze heures trente* is 3:30 p.m.
+t: time | French
+t: 1:00 | Il est une heure.
+t: 2:10 | Il est deux heures dix.
+t: 3:15 | Il est trois heures et quart.
+t: 4:30 | Il est quatre heures et demie.
+t: 4:45 | Il est cinq heures moins le quart.
+t: 12:00 | Il est midi. Il est minuit.
+- At what time? | "At" is *à*: *À quelle heure est-ce que tu arrives ? À huit heures.* After a clock time say *du matin*, *de l'après-midi* or *du soir*: *huit heures du soir*. Without a clock time, there is no word for "in": *Je travaille le matin* (I work in the morning), *le soir*, *l'après-midi*. "This evening" is *ce soir*.
+- Days of the week | They have no word for "on". *Lundi* alone is one Monday, *Je travaille lundi* (I'm working on Monday). *Le lundi* is every Monday, *Je travaille le lundi* (I work on Mondays). "From Monday to Friday" is *du lundi au vendredi*. Days and months are written with a small letter, and the week starts on Monday.
+- Dates | Say *le*, the number, the month: *le quatorze juillet* (July 14). Only the first is special: *le premier mai*. In numbers, too, the day comes before the month, so 03/04 is April 3. "In" with a month is *en*: *en juillet*. Ask *On est quel jour ?* and answer *On est mardi* or *On est le dix mars*. A year is read as a full number: *mille neuf cent quatre-vingt-dix-huit* (1998), *deux mille vingt-six* (2026).
+d: Léa a ___ ans. (16, in letters) | seize | -
+d: J'ai ___ ans. (21, in letters) | vingt et un / vingt-et-un | et only before un
+d: Mon grand-père a ___ ans. (72, in letters) | soixante-douze | sixty and twelve
+d: Ça coûte ___ euros. (95, in letters) | quatre-vingt-quinze | four twenties and fifteen
+d: L'hôtel a ___ chambres. (200, in letters) | deux cents | round hundreds take -s
+d: Il est six heures et ___. (6:30) | demie | -
+d: Il est huit heures moins le ___. (7:45) | quart | -
+d: Le train arrive ___ neuf heures. (at) | à | -
+d: Je travaille ___ matin. (in the) | le | no word for "in"
+d: C'est le ___ mai. (May 1) | premier / 1er | only the first is special
+d: On va à la plage ___ juillet. (in) | en / au mois de | -
+d: What time is it? | Quelle heure est-il ? / Il est quelle heure ? / Quelle heure il est ? | -
+d: It's noon. | Il est midi | -
+d: How much is it? (use combien) | C'est combien ? / Ça coûte combien ? / Combien ça coûte ? / Combien est-ce que ça coûte ? / Ça fait combien ? | -
+d: I don't work on Sundays. | Je ne travaille pas le dimanche / Le dimanche, je ne travaille pas / Je travaille pas le dimanche | le dimanche: every Sunday
+d: Is it Monday? No, it's Tuesday. (use on) | On est lundi ? Non, on est mardi / Est-ce qu'on est lundi ? Non, on est mardi | days: on est
+d: My birthday is March tenth. | Mon anniversaire est le dix mars / Mon anniversaire est le 10 mars / Mon anniversaire, c'est le dix mars / Mon anniversaire, c'est le 10 mars | le, number, month
+ok: numéro
+read: Le journal du 29 février
+> Nous sommes le jeudi vingt-neuf février 2024. Il est neuf heures. || It is Thursday, February 29, 2024. It is nine o'clock.
+> Paul va au magasin. Il cherche un journal : La Bougie du sapeur. || Paul goes to the store. He is looking for a newspaper: La Bougie du sapeur (The Soldier's Candle).
+> C'est un vrai journal, mais il est très bizarre. Il arrive au magasin le vingt-neuf février, et c'est tout ! || It is a real newspaper, but it is very strange. It gets to the store on February 29, and that's all!
+> En France, le premier numéro est de 1980, et le numéro deux est de 1984. || In France the first issue is from 1980, and number two is from 1984.
+> « Ça coûte combien ? » demande Paul. || "How much is it?" asks Paul.
+> « Quatre euros quatre-vingt-dix. » || "Four euros ninety."
+> « Ce n'est pas cher pour quatre ans ! Et aujourd'hui, c'est mon anniversaire. » || "That's not expensive for four years! And today is my birthday."
+> « Ah ! Vous avez quel âge ? » || "Oh! How old are you?"
+> « J'ai dix ans », dit Paul. || "I'm ten," says Paul.
+> La dame regarde Paul. Il est grand, et il a une barbe. || The lady looks at Paul. He is tall, and he has a beard.
+> « Dix ans ? Non, monsieur. Vous avez quarante ans ! » || "Ten? No, sir. You are forty!"
+q: How often does this newspaper come out? | Every four years | Every day / Every month / Every ten years
+q: What does it cost? | €4.90 | €4.19 / €4.70 / €14.90
+q: What day of the week is it in the story? | Thursday | Tuesday / Friday / Sunday
+q: Why does Paul say that he is ten? | He has had only ten real birthdays | He is a child / He is talking about his son / He can't count in French
+q: When does the next issue come out? | In February 2028 | Tomorrow / In March 2024 / In February 2025
+talk: You and a friend are trying to find a time to go to the movies this week. Say on which days and at what times you work and are free, ask what the tickets cost, and agree on a day, a date and an hour.

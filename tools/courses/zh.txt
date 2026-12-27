@@ -1,0 +1,25 @@
+# The Chinese course: header for tools/build_courses.py (format: HOW.txt). level: code | what you can do | first unit | last unit | words per unit
+name: Mandarin Chinese
+native: 普通话
+lang: zh-CN
+speech: zh-CN
+how: Mandarin as spoken in mainland China, the way people really talk, written in simplified characters with pinyin in brackets
+english first: 30
+roman until: 10
+goal: From your first tone to full fluency: hold any conversation, read the news and a novel, type and text like everyone else.
+time: About 5,000 words and the characters to write them, in 50 units. The US State Department's language school counts 88 weeks of full-time classes, 2,200 hours, to reach working fluency: about three times as long as Spanish. An hour a day gets you to easy conversation in about two years and to real fluency in five or six; two hours, in about half that.
+level: A1 | Tones, pinyin and simple sentences | 1 | 10 | 60
+level: A2 | Handle everyday life, talk about the past | 11 | 20 | 80
+level: B1 | Hold a real conversation | 21 | 30 | 100
+level: B2 | Follow native speakers, argue and explain | 31 | 40 | 120
+level: C1 | Speak easily about anything, read the news and literature | 41 | 50 | 140
+about: Which Chinese | Mandarin as spoken in mainland China, in simplified characters. Pinyin, the spelling in Latin letters, stands over the characters in the first ten units; after that you can switch it on whenever you want. Traditional characters and Taiwan come in unit 47.
+about: How the characters work | You learn to read them and to type them by their sound, which is how people write today. Each new character comes with its meaning and how it is built. Writing them by hand is not taught: it takes as long again, and few people need it.
+about: What makes you fluent | Tones first: a word said with the wrong tone is another word, so say everything out loud after the 🔊 from day one. Then hours of listening. Speaking comes only from speaking: do the Talk step of every unit out loud, and from unit 15 on add people.
+more: Lazy Chinese | https://www.youtube.com/@Lazychinese | Videos you can follow from the first weeks, told with pictures and gestures.
+more: TeaTime Chinese | https://teatimechinese.com | A podcast in slow, clear Mandarin with transcripts, from about unit 18.
+more: Mandarin Corner | https://www.youtube.com/@MandarinCorner | Real conversations and street interviews with characters, pinyin and English, from about unit 20.
+more: Du Chinese | https://duchinese.net | Graded stories with audio, sorted by level. Partly paid. The best way to read a lot early.
+more: Chinese Grammar Wiki | https://resources.allsetlearning.com/chinese/grammar/ | Every grammar pattern explained by level.
+more: Pleco | https://www.pleco.com | The dictionary app everyone uses: draw, type or photograph a character.
+more: italki | https://www.italki.com | Paid lessons and conversation with teachers by video. Have someone correct your tones in the first month.

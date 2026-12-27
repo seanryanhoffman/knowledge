@@ -1,0 +1,65 @@
+name: Even, everything, nothing at all
+goal: Stress what you say: even he knows, not a single one, everybody except me
+words: 除了, 以外, 而且, 不但, 不仅, 连, 甚至, 学费, 穷, 穷人, 荣誉, 此外, 并不, 本身, 难以, 无数, 其余, 唯一, 全都, 各个, 之外, 疯, 存, 躺, 劝, 干活儿, 一辈子, 草, 肯, 任何, 法语
+ok: 一点儿[yīdiǎnr], 武训[Wǔ Xùn], 山东[Shāndōng], 要饭[yàofàn], 跪[guì]
+- *连 … 都 …*: even | To say "even", put *连* before the surprising thing and *都* or *也* before the verb: *连 孩子 都 知道* (Even children know it). If the surprising thing is an object, it moves to the front too: *他 连 早饭 都 没 吃* (He didn't even eat breakfast). The *都* is what English speakers forget, and without it the sentence falls apart. *更 不用 说* adds "let alone": *我 连 他 的 名字 都 不 知道， 更 不用 说 电话 了* (I don't even know his name, let alone his phone number).
+- Not a single one | *一* + measure word + thing, then *都* or *也*, then the "no": *我 一 个 人 也 不 认识* (I don't know a single person), *他 一 句 话 都 没 说* (He didn't say a word). For qualities use *一点* or *一点儿*: *一点儿 都 不 贵* (not expensive at all). The thing stands before the verb. *没 说 一 句 话* exists too, but it is weaker.
+- Question words that mean "every" and "any" | Put *都* after a question word, and it no longer asks: *谁 都 知道* (Everybody knows). With *不* or *没* it turns into "nobody, nothing", and then *也* can stand in for *都*. The object comes before the verb: *我 什么 都 吃*, never *我 吃 什么 都*.
+t: question word | with a yes | with a no
+t: 谁 | 谁 都 喜欢 她。 Everybody likes her. | 谁 也 不 知道。 Nobody knows.
+t: 什么 | 他 什么 都 会。 He can do everything. | 我 什么 都 没 买。 I didn't buy anything.
+t: 哪儿 | 哪儿 都 有。 They have it everywhere. | 我 哪儿 也 不 去。 I'm not going anywhere.
+t: 怎么 | 怎么 做 都 行。 Any way you do it is fine. | 怎么 说 他 都 不 听。 Whatever you say, he won't listen.
+t: 哪 天 | 哪 天 都 可以。 Any day is fine. | 哪 天 都 不 行。 No day works.
+- *除了 … 以外*: except, or besides | The pair is the same, and the little word in the second half decides. With *都* you take something out: *除了 他 以外， 大家 都 来 了* (Everybody came except him). With *还* or *也* you add something: *除了 英语 以外， 她 还 会 说 法语* (Besides English she also speaks French). *以外* can be dropped. If you leave out *都* or *还*, the listener doesn't know which one you mean.
+- *不但 … 而且 …*: not only, but also | *她 不但 会 唱歌， 而且 会 跳舞*. The second half must go further than the first. If both halves are about the same person, that person stands before *不但*. If they are different, *不但* comes first: *不但 我 不 知道， 而且 连 老师 都 不 知道*. *不仅* means the same and is a little more formal. Instead of *而且* you will also hear *还* or *也*.
+- How strong do you want it? | *甚至* is "even" as an adverb and climbs a ladder: *他 忙 得 没 时间 吃饭， 甚至 没 时间 睡觉*. *并 不* and *并 没* deny what the other person expects: *这 并 不 难* (It isn't hard, whatever you think). *任何* is the written "any": *没有 任何 问题* (no problem of any kind).
+- Characters: grass | *艹* on top of a character is grass, squeezed flat from *草*. It marks plants and what is made from them. The rest gives the sound, sometimes only roughly.
+t: character | meaning | the sound part
+t: 草 cǎo | grass | 早 zǎo
+t: 花 huā | flower | 化 huà
+t: 菜 cài | vegetable, dish | 采 cǎi
+t: 药 yào | medicine, once mostly herbs | 约 yuē
+t: 苦 kǔ | bitter, like some herbs | 古 gǔ
+t: 蓝 lán | blue, from the indigo plant | 监 jiān
+d: 这 个 字 连 老师 ___ 不 认识。 (completes "even") | 都 / 也 | 连 … 都
+d: 他 ___ 早饭 都 没 吃 就 走 了。 (even; one character) | 连 | the object moves to the front
+d: 今天 我 一 分 钱 ___ 没 花。 (not a single one) | 都 / 也 | -
+d: 她 真 厉害， 什么 ___ 会。 (everything) | 都 | with a yes only 都
+d: ___ 都 喜欢 听 好 消息。 (everybody: a question word) | 谁 | -
+d: 太 累 了， 周末 我 ___ 都 不 想 去。 (nowhere: a question word) | 哪儿 / 哪里 / 什么 地方 | -
+d: 除了 他 以外， 大家 ___ 来 了。 (only he is missing) | 都 / 全 / 全都 | 都: he is taken out
+d: 除了 英语 以外， 她 ___ 会 说 法语。 (she speaks both) | 还 / 也 | 还: one more
+d: 他 不但 会 唱歌， ___ 唱 得 很 好。 (but also) | 而且 / 并且 / 还 | -
+d: Even children know this. (连, 孩子, 这 件 事) | 连 孩子 都 知道 这 件 事 / 连 孩子 也 知道 这 件 事 / 这 件 事 连 孩子 都 知道 / 这 件 事 连 孩子 也 知道 | -
+d: He didn't say a word. (句 话) | 他 一 句 话 都 没 说 / 他 一 句 话 也 没 说 / 他 连 一 句 话 都 没 说 / 他 连 一 句 话 也 没 说 / 他 一 句 话 都 没有 说 / 他 一 句 话 也 没有 说 | -
+d: I eat everything. (什么) | 我 什么 都 吃 / 什么 我 都 吃 | the object comes first
+d: It's not expensive at all. (一点儿) | 一点儿 都 不 贵 / 一点儿 也 不 贵 / 这 个 一点儿 都 不 贵 / 这 个 一点儿 也 不 贵 / 它 一点儿 都 不 贵 / 它 一点儿 也 不 贵 / 一点 都 不 贵 / 一点 也 不 贵 | -
+d: Everyone went except me. (除了, 大家) | 除了 我 以外， 大家 都 去 了 / 除了 我， 大家 都 去 了 / 除了 我 之外， 大家 都 去 了 / 大家 都 去 了， 除了 我 | -
+d: Any day is fine. (哪 天) | 哪 天 都 行 / 哪 天 都 可以 / 哪 天 都 好 / 哪 天 都 没问题 | -
+d: Nobody knows where he is. (谁) | 谁 也 不 知道 他 在 哪儿 / 谁 都 不 知道 他 在 哪儿 / 谁 也 不 知道 他 在 哪里 / 谁 都 不 知道 他 在 哪里 | -
+d: She can not only sing but also dance. (不但, 会) | 她 不但 会 唱歌， 而且 会 跳舞 / 她 不但 会 唱歌， 还 会 跳舞 / 她 不但 会 唱歌， 而且 还 会 跳舞 / 她 不但 会 唱歌， 也 会 跳舞 / 她 不但 会 唱歌， 而且 也 会 跳舞 | one person: before 不但
+f: pinyin : 连, 除了, 甚至, 唯一, 劝, 荣誉
+f: measure words : 学校, 学费, 房子
+read: 一 个 字 也 不 认识
+> 一百 多 年 前， 山东 有 一 个 穷人， 叫 武训。 || More than a hundred years ago there was a poor man in Shandong called Wu Xun.
+> 他 家里 什么 都 没有， 连 饭 都 吃 不 饱， 当然 也 没 钱 上学。 || His family had nothing. They didn't even have enough to eat, so of course there was no money for school.
+> 年轻 的 时候， 他 给 有钱人 家 干活儿。 干 了 三 年， 他 去 要 钱， 老板 拿出 一 个 本子 说： “钱 都 给 过 你 了， 这儿 写 着 呢！” || As a young man he worked for a rich family. After three years he went to ask for his pay. The boss took out a notebook and said: "You've had all your money. It says so right here!"
+> 武训 一 个 字 也 不 认识， 说 什么 都 没 用。 他 不但 没 拿到 钱， 而且 还 被 打 了 一 顿。 || Wu Xun couldn't read a single character, and nothing he said helped. Not only did he get no money, he was beaten as well.
+> 据说， 他 在 床 上 躺 了 三 天， 一 句 话 也 没 说。 || They say he lay in bed for three days without saying a word.
+> 然后 他 出门 了， 见到 谁 都 说： “我 要 办 一 所 学校， 让 穷 孩子 不 花 钱 读书。” 大家 都 觉得 他 疯 了。 || Then he went out and told everyone he met: "I'm going to start a school where poor children can study for free." Everybody thought he had gone mad.
+> 从 那 天 起， 他 开始 要饭。 除了 要饭 以外， 他 还 帮 人 干活儿， 在 街 上 表演。 || From that day on he begged. Besides begging, he also did odd jobs and performed in the street.
+> 别人 给 他 一点儿 好 东西， 他 连 一 口 都 舍不得 吃， 都 拿 去 卖 了。 || When people gave him something good, he couldn't bring himself to eat even one bite. He sold it all.
+> 就 这样， 他 一点儿 一点儿 地 存 了 差不多 三十 年。 || In this way he saved, bit by bit, for almost thirty years.
+> 一八八八 年， 他 的 学校 终于 开学 了， 有 五十 多 个 学生， 谁 都 不用 交 学费。 || In 1888 his school opened at last, with more than fifty students, and none of them had to pay.
+> 那 天 学校 请 老师 吃饭， 武训 怎么 也 不 肯 坐下， 只 站 在 门外。 || That day the school gave a dinner for the teachers. Wu Xun would not sit down for anything; he just stood outside the door.
+> 听说 有 一 次， 他 早上 去 学校， 老师 还 在 睡觉。 || The story goes that one morning he went to the school and the teacher was still asleep.
+> 武训 没有 生气， 他 在 老师 的 床 前 跪 下来， 什么 也 没 说。 老师 醒来 看见 他， 脸 都 红 了， 从此 再 也 没有 迟到 过。 || Wu Xun didn't get angry. He knelt down by the teacher's bed and said nothing. When the teacher woke up and saw him, he blushed, and he was never late again.
+> 朋友 都 劝 他 结婚， 他 不 肯。 他 一辈子 连 一 间 自己 的 房子 都 没有， 可是 后来 又 办 了 两 所 学校。 || His friends all urged him to marry, but he wouldn't. In his whole life he didn't have even one room of his own, but later he started two more schools.
+> 三 所 学校 里 坐 满 了 孩子。 除了 他 自己 以外， 那儿 每 个 人 都 会 写 “武训” 这 两 个 字。 || The three schools were full of children. Except for himself, everyone there could write the two characters "Wu Xun".
+q: 武训 为什么 没 拿到 钱？ | 他 不 认识 字， 老板 骗 了 他 | 他 没有 好好 干活儿 / 他 把 钱 丢 了 / 老板 也 没有 钱
+q: 他 为什么 要 办 学校？ | 他 想 让 穷 孩子 也 能 读书 | 他 想 当 老师 / 他 想 变成 有钱人 / 他 的 孩子 要 上学
+q: 别人 给 他 好 吃 的 东西， 他 怎么 做？ | 他 拿 去 卖 | 他 马上 吃 了 / 他 送 给 老师 / 他 都 不 要
+q: 老师 为什么 脸 红 了？ | 因为 他 起 得 太 晚， 被 武训 看见 了 | 因为 他 喝 了 酒 / 因为 学生 太 多 / 因为 他 不 会 写字
+q: 在 那 三 所 学校 里， 谁 不 会 写 “武训”？ | 武训 自己 | 老师 / 新 学生 / 谁 都 不 会
+talk: You are back from a trip where everything went wrong. Tell a friend what there wasn't a single one of, what didn't even work, what you couldn't find anywhere, and what was good apart from all that.

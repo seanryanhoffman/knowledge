@@ -1,0 +1,92 @@
+name: Street Hindi and movie Hindi
+goal: Follow fast, cheeky, friendly Hindi, and use ही, भी and तो the way Delhi does
+words: टेंशन, जुगाड़, चमचा, बिंदास, फटाफट, छोटू, धमाल, मूड, हीरो, मीम, दादागिरी, नौटंकी, कॉमेडियन, छी, उफ़, भई, अजी, जाने दो, छोड़ो भी, क्या फ़र्क़ पड़ता है, फ़िदा, झमेला, नाक में दम करना, टाँग अड़ाना, आँख मारना, मुँह बनाना, कान भरना, नीचा दिखाना, फ़िल्मी, चांस, मुहावरा, हाथ-पैर मारना, दिल दुखाना, निर्देशक, किरदार
+- ही squeezes | *ही* stands right after the word it stresses and says "this one and no other": *माँ ही जानती हैं* (only Mother knows), *माँ जानती ही हैं* (Mother does know, of course). Move it and the meaning moves too. English speakers put "only" somewhere early in the sentence. In Hindi it must touch its word.
+- ही melts into small words | With pronouns and words of place and time *ही* fuses. You have used *अभी* and *सभी* for a long time without seeing it inside.
+t: word | with ही | meaning
+t: यह, वह | यही, वही | this very one, that same one
+t: इस, उस | इसी, उसी | the same, before में, को ...
+t: मुझ, तुझ | मुझी, तुझी | me and nobody else
+t: हम, तुम | हमीं, तुम्हीं | we ourselves, you yourself
+t: यहाँ, वहाँ | यहीं, वहीं | right here, right there
+t: अब, तब, सब | अभी, तभी, सभी | right now, just then, every one
+- भी adds, or goes to the edge | *भी* is "also" (*मैं भी आऊँगा*, I'll come too) and "even" (*उसने देखा भी नहीं*, He didn't even look). After a word like *कोई* it closes the last door: *कोई भी नहीं आया* (Nobody at all came). *और भी अच्छा* is "even better".
+- तो: as for me | *तो* takes one thing out of the crowd and leaves the rest open: *मैं तो नहीं जाऊँगा* (I for one won't go, do as you like). After the verb it admits something before a "but": *वह आया तो था, लेकिन कुछ बोला नहीं* (He did come, but he said nothing). In *सुनो तो!* it coaxes: "do listen!"
+- Words of the street | Young Delhi uses all of these. They are friendly, not rude, but not for your boss or your friend's grandmother.
+t: they say | they mean
+t: यार, मस्त है! | man, that's great!
+t: बिंदास रहो। | Stay cool, don't care.
+t: पंगा मत लो। | Don't pick a fight.
+t: क्या चक्कर है? | What's going on here?
+t: मत पकाओ। | Don't bore me. (don't cook me)
+t: ज़्यादा मत फेंको। | Don't exaggerate. (don't throw so much)
+t: कोई जुगाड़ लगाओ। | Find some clever way.
+t: वह तो उसका चमचा है। | He is his flunky. (his spoon)
+- Mumbai on the screen | Gangsters and taxi drivers in films speak the Hindi of the Mumbai streets. Understand it, enjoy it, and keep speaking your own.
+t: in the film | in standard Hindi | English
+t: अपुन | मैं, हम | I, we
+t: मेरे को, तेरे को | मुझे, तुझे | to me, to you
+t: काय को? | क्यों? | why?
+t: बोले तो | यानी | that is to say
+t: झकास! | बहुत बढ़िया! | fantastic!
+- The body in idioms | Hindi gets angry, lies and gossips with parts of the body. The verb changes as usual, the picture stays.
+t: idiom | word for word | meaning
+t: नाक में दम करना | breath into the nose | to drive someone crazy
+t: कान भरना | to fill ears | to turn one person against another
+t: सिर खाना | to eat the head | to pester
+t: टाँग अड़ाना | to stick a leg in | to interfere
+t: मुँह बनाना | to make a mouth | to pull a face
+t: दिल पर लेना | to take on the heart | to take something hard
+t: हाथ-पैर मारना | to beat hands and feet | to try everything
+- What to leave to others | You will hear *साला* all day. It is a man's word for his wife's brother and, thrown at anyone else, an insult. Between old friends it is affection, from you it is a fight. The same goes for *तू* and for every curse that you pick up from a film. For anger that is always allowed, say *हद है!* (That's the limit!) or *बस करो!* (Enough!).
+d: रवि ___ आएगा, और कोई नहीं। (only) | ही | right after its word
+d: मीना आ रही है, और रवि ___ आ रहा है। (also) | भी | -
+d: मैं ___ नहीं जाऊँगा, तुम चाहो तो जाओ। (as for me) | तो | -
+d: उसने जाते समय मेरी तरफ़ देखा ___ नहीं। (even) | भी | -
+d: हम दोनों ___ गली में रहते हैं। (one word: the same; वह + ही) | उसी | वह becomes उस before में
+d: यह काम ___ ने किया है, मुझे मालूम है! (one word: तुम + ही) | तुम्हीं | -
+d: वह आया ___ था, लेकिन जल्दी चला गया। (he did come, but) | तो | admits it before a "but"
+d: बच्चों ने मेरी नाक में ___ कर दिया है। (they drive me crazy) | दम | -
+d: दूसरों के काम में टाँग मत ___। (अड़ाना, तुम) | अड़ाओ | -
+d: फ़िल्म का हीरो बोला, "मेरे को मालूम है।" किताब में लिखा है, "___ मालूम है।" (standard Hindi) | मुझे / मुझको | मेरे को is street Hindi
+d: सब्ज़ी देखकर बेटी ने मुँह ___। (बनाना, simple past) | बनाया | with ने, so it follows मुँह
+d: Nobody at all came. (भी) | कोई भी नहीं आया | कोई भी + नहीं
+d: Don't take it to heart, yaar. (तुम) | दिल पर मत लो यार / यार, दिल पर मत लो / इसे दिल पर मत लो यार / यार, इसे दिल पर मत लो / इसको दिल पर मत लो यार / यार, इसको दिल पर मत लो | -
+d: Stop eating my head! (तुम, मत) | मेरा सिर मत खाओ / सिर मत खाओ मेरा | -
+d: Sit right here. (आप, one word for "right here") | यहीं बैठिए / आप यहीं बैठिए / यहीं बैठिएगा | यहाँ + ही
+d: I'm not in the mood today. (मूड) | आज मेरा मूड नहीं है / मेरा आज मूड नहीं है / मेरा मूड नहीं है आज / आज मूड नहीं है | -
+d: We will do it right now. (अब + ही; करना) | हम अभी करेंगे / हम यह अभी करेंगे / हम इसे अभी करेंगे / हम ये अभी करेंगे / हम अभी यह करेंगे | -
+f: commands : बनाना, छोड़ना, फेंकना, बैठना
+f: simple past : अड़ाना, खाना, मारना
+ok: राजू, डायलॉग, विलेन, बुलवाई, तुम्हीं, अपुन, झकास, पंगा, अड़ाओ, बैठिएगा
+read: एक लाइन का हीरो
+> राजू झाँसी से मुंबई हीरो बनने आया था। पाँच साल हाथ-पैर मारने के बाद उसे एक फ़िल्म में काम मिला। || Raju had come from Jhansi to Mumbai to become a hero. After trying everything for five years he got work in a film.
+> काम भी क्या था! उसे हीरो के कमरे में जाना था, मेज़ पर कप रखना था और एक ही लाइन बोलनी थी: "साहब, आपकी चाय।" || And what work! He had to go into the hero's room, put a cup on the table and say just one line: "Sir, your tea."
+> राजू ने फटाफट माँ को फ़ोन किया। "माँ, मुझे चांस मिल गया! मेरा भी डायलॉग है!" || Raju quickly phoned his mother. "Mom, I've got my chance! I have a line too!"
+> उस रात उसने अपने दोस्तों की नाक में दम कर दिया। || That night he drove his friends crazy.
+> वही लाइन वह कभी रोकर बोलता, कभी हँसकर, कभी विलेन की तरह। || He said that same line now crying, now laughing, now like a villain.
+> "अरे यार, चाय ही तो देनी है!" उसका दोस्त चिल्लाया। "अब सो भी जा!" || "Man, all you have to do is serve tea!" shouted his friend. "Now go to sleep already!"
+> अगले दिन राजू सुबह सात बजे ही तैयार बैठा था। लेकिन बड़े हीरो का मूड नहीं था। || The next day Raju was sitting there ready by seven in the morning. But the big hero wasn't in the mood.
+> पहले उसे अपनी कमीज़ पसंद नहीं आई, फिर रोशनी, फिर मौसम। || First he didn't like his shirt, then the light, then the weather.
+> हीरो का चमचा हर दस मिनट में आकर कहता, "टेंशन मत लो, बस अभी शुरू करते हैं।" || Every ten minutes the hero's flunky came and said, "Don't stress, we're just about to start."
+> दोपहर हो गई, शाम हो गई। राजू कप पकड़े खड़ा ही रहा। || Noon came, evening came. Raju just stood there holding the cup.
+> रात को नौ बजे निर्देशक ने आवाज़ दी, "छोटू, अंदर जा!" || At nine at night the director called, "Kid, go in!"
+> राजू अंदर गया। कैमरा चल रहा था। उसने कप मेज़ पर रखा, हीरो की तरफ़ देखा और उसके मुँह से निकला: || Raju went in. The camera was running. He put the cup on the table, looked at the hero, and out of his mouth came:
+> "साहब, आपकी चाय तो सुबह ही ठंडी हो गई।" || "Sir, your tea already got cold this morning."
+> एक पल के लिए कोई कुछ नहीं बोला। राजू को लगा कि उसका काम तो गया। || For a moment nobody said anything. Raju thought that his job was gone.
+> फिर कैमरे के पीछे से कोई हँसा, और फिर सब हँस पड़े, हीरो भी। || Then someone laughed behind the camera, and then everyone burst out laughing, the hero too.
+> "यही रखेंगे," निर्देशक ने कहा। "पूरी फ़िल्म में एक यही आदमी सच बोल रहा है।" || "We'll keep just that," said the director. "In the whole film this is the only man who is telling the truth."
+> फ़िल्म तो नहीं चली। चार ही दिन में सिनेमा से उतर गई। || The film didn't do well. In just four days it was out of the theaters.
+> लेकिन राजू की लाइन चल गई। लोगों ने उस पर मीम बनाए। || But Raju's line did. People made memes of it.
+> ट्रेन देर से आती, तो कोई न कोई कहता, "साहब, आपकी चाय तो सुबह ही ठंडी हो गई।" || When a train came late, somebody or other would say, "Sir, your tea already got cold this morning."
+> एक बड़े कॉमेडियन ने भी उसे अपने शो में बुलाया। || Even a famous comedian invited him to his show.
+> दीवाली पर राजू घर गया। पूरा मोहल्ला उससे मिलने आया, और सबने उससे वही लाइन बुलवाई। || At Diwali Raju went home. The whole neighborhood came to meet him, and everyone made him say that same line.
+> सिर्फ़ माँ चुप थीं। राजू ने पूछा, "माँ, तुम्हें मेरा काम अच्छा नहीं लगा?" || Only Mother was silent. Raju asked, "Mom, didn't you like my work?"
+> माँ ने उसके हाथ में गरम चाय का कप रख दिया। || Mother put a cup of hot tea in his hand.
+> "काम तो अच्छा था, बेटा," वे बोलीं। "पर उन लोगों ने तुझे दिन भर खड़ा रखा और किसी ने चाय भी नहीं पूछी?" || "The work was fine, son," she said. "But those people kept you standing all day, and nobody even offered you tea?"
+q: राजू को फ़िल्म में क्या करना था? | चाय देनी थी और एक लाइन बोलनी थी | हीरो को मारना था / गाना गाना था / गाड़ी चलानी थी
+q: राजू को दिन भर क्यों खड़ा रहना पड़ा? | हीरो का मूड नहीं था | कैमरा ख़राब था / राजू अपनी लाइन भूल गया था / निर्देशक बीमार था
+q: निर्देशक ने नई लाइन क्यों रखी? | क्योंकि वह सच थी | क्योंकि वह छोटी थी / क्योंकि हीरो ने वह लिखी थी / क्योंकि राजू रो पड़ा
+q: फ़िल्म का क्या हुआ? | वह नहीं चली, पर राजू की लाइन मशहूर हो गई | वह साल भर चली / वह कभी बनी ही नहीं / वह सिर्फ़ झाँसी में चली
+q: माँ को किस बात का दुख था? | किसी ने उसके बेटे को चाय नहीं पूछी | राजू हीरो नहीं बना / फ़िल्म लंबी थी / राजू देर से घर आया
+talk: You and a friend walk out of a bad movie in Delhi. Make fun of it together in street Hindi: who was the only good one, what even a child would do better, and which line you for one will never forget.

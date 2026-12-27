@@ -1,0 +1,92 @@
+name: Formal French: letters and offices
+goal: Write a formal letter that opens doors, and read what an office is really telling you
+words: correspondance, requête, virement, indemnité, solliciter, ci-dessous, ci-dessus, souscrire, ultérieur, clôture, renouveler, démarche, rédiger, paragraphe, usager, délivrer, renseigner, notice, honorer, adhérer, appréciation, formule, litige, compte tenu de, guise, secrétariat, postuler, abonnement, rembourser, prochainement, volontiers, inventaire, disposition
+- Another set of clothes | In unit 41 you took off the tie. Now it goes back on. Formal French is less about hard grammar than about choosing the longer, cooler word. In a letter the plain one looks careless, just as the formal one sounds comical at the dinner table.
+t: every day | formal
+t: demander | solliciter
+t: dire | informer, signaler, préciser
+t: donner (un document) | délivrer, remettre
+t: avoir | disposer de
+t: à cause de | en raison de
+t: après | à la suite de
+t: bientôt | prochainement
+t: vite | dans les meilleurs délais
+- How a letter begins | Your name and address stand on the left, theirs on the right, then the place and date: *Lyon, le 4 mars 2026*. A line starting with *Objet :* gives the subject in a few words without a verb: *Objet : demande de remboursement*. Then you greet by title only: *Madame, Monsieur,* if you don't know who reads it, *Monsieur le Maire,* or *Madame la Directrice,* if you do. The family name stays out of the greeting, and *Cher* or *Chère* is only for people you already know.
+- The first sentence | Say at once what you are answering or asking. A French letter likes to begin with the occasion, *Suite à* or *En réponse à*, and only then comes *je*.
+t: French | English
+t: Je me permets de vous écrire au sujet de ... | I am taking the liberty of writing to you about ...
+t: Suite à notre conversation téléphonique du 3 mai, ... | Following our telephone conversation of May 3, ...
+t: J'ai bien reçu votre courrier et je vous en remercie. | I have received your letter, and thank you for it.
+t: Je vous prie de bien vouloir trouver ci-joint ... | Please find attached ...
+- Asking without pushing | The key is *bien vouloir*, "to be so kind as to". *Je vous prie de bien vouloir me répondre avant lundi* is firm, *Je vous serais reconnaissant de bien vouloir me répondre* is softer (a woman writes *reconnaissante*). The most elegant one is *Je vous saurais gré de me répondre*. It comes from *savoir gré*, so *je vous serais gré* is a mistake, one that many French people make too.
+- Saying no | An office never says that it doesn't want to. It is sorry, and it is unable. *Nous sommes au regret de vous informer que...* (We regret to inform you that...), *Nous ne sommes pas en mesure de...* (We are not in a position to...), *Nous ne pouvons donner une suite favorable à votre demande* (We cannot grant your request). In that last one *ne* denies all by itself, which unit 43 explains.
+- The last sentence | The closing formula has no meaning, and leaving it out is rude. The title you put at the top comes back in the middle, between commas. Copy the first one and you are never wrong.
+t: how formal | what you write
+t: a letter on paper | Je vous prie d'agréer, Madame, l'expression de mes salutations distinguées.
+t: the same, shorter | Veuillez agréer, Monsieur, mes salutations distinguées.
+t: an email | Cordialement, / Bien cordialement,
+t: a colleague you like | Bien à vous, / Bonne journée,
+t: a friend | Je t'embrasse, / Bises,
+- What the office is telling you | Administrative style likes nouns, the passive and sentences in which nobody acts. Translate it back in your head, and it becomes quite simple.
+t: they write | they mean
+t: Il a été constaté que ... | We have noticed that ...
+t: Il convient de ... | You should ...
+t: Les usagers sont tenus de ... | You must ...
+t: Votre dossier est en cours de traitement. | Wait.
+t: sauf erreur de notre part | unless we are mistaken
+t: sous réserve de places disponibles | if there is any room
+t: le formulaire ci-dessous, ci-dessus | the form below, above
+- Before you send it | Reread for three things. Is it *vous* all the way through? Does each paragraph have one idea? And is the title in the last sentence the same as the one at the top? For something important, such as ending a lease, send *une lettre recommandée avec accusé de réception*, a registered letter with a receipt. In a dispute it is your proof.
+d: Je vous prie de bien ___ me répondre avant lundi. (be so kind as to) | vouloir | -
+d: Je vous ___ gré de me répondre rapidement. (savoir, conditional) | saurais | never "serais gré"
+d: ___ à notre conversation d'hier, je vous envoie le contrat. (following) | Suite | -
+d: Je me ___ de vous écrire au sujet de votre annonce. (permettre) | permets | -
+d: Je vous prie d'___, Madame, l'expression de mes salutations distinguées. (closing formula) | agréer | -
+d: En ___ des travaux, la mairie sera fermée lundi. (because of, formal) | raison | en raison de
+d: Je vous serais ___ de m'envoyer une copie du contrat. (grateful; a woman writing) | reconnaissante | -
+d: Nous ne sommes pas en ___ de vous rembourser. (not in a position to) | mesure | -
+d: Dans l'___ de votre réponse, je vous prie d'agréer mes salutations distinguées. (while waiting: noun) | attente | -
+d: Nous sommes au ___ de vous informer que votre demande a été refusée. (we are sorry) | regret | -
+d: Please find my CV attached. (veuillez, start with it; ci-joint, mon CV) | Veuillez trouver ci-joint mon CV / Veuillez trouver mon CV ci-joint | -
+d: I am taking the liberty of writing to you. | Je me permets de vous écrire | -
+d: I have received your letter, and I thank you for it. (bien, votre courrier) | J'ai bien reçu votre courrier et je vous en remercie | remercier de: en
+d: Users must show their card. (formal: les usagers, être tenu de, présenter) | Les usagers sont tenus de présenter leur carte | -
+d: I thank you in advance. (d'avance) | Je vous remercie d'avance / Je vous en remercie d'avance | -
+d: Your file has been received. (dossier, recevoir, passive) | Votre dossier a été reçu / Votre dossier a bien été reçu | -
+d: We will contact you shortly. (nous, future, contacter, prochainement) | Nous vous contacterons prochainement | -
+f: present : joindre, prier, renouveler, souscrire
+f: conditional : savoir, être, pouvoir, vouloir
+read: Le banc de la rue des Tilleuls
+> Objet : disparition d'un banc || Subject: disappearance of a bench
+> Monsieur le Maire, || Dear Mr. Mayor,
+> Je me permets d'attirer votre attention sur la disparition du banc public situé face au 12, rue des Tilleuls. || I am taking the liberty of drawing your attention to the disappearance of the public bench across from 12 rue des Tilleuls.
+> Âgée de quatre-vingt-trois ans, je m'y reposais chaque jour en revenant du marché. Je vous serais reconnaissante de bien vouloir le faire remettre en place. || At the age of eighty-three, I used to rest there every day on my way back from the market. I would be grateful if you would kindly have it put back.
+> Je vous prie d'agréer, Monsieur le Maire, l'expression de mes salutations distinguées. Odette Garnier || Yours sincerely, Odette Garnier
+> Madame, || Dear Madam,
+> Nous avons bien reçu votre courrier du 4 mars et nous vous en remercions. || We have received your letter of March 4, and we thank you for it.
+> Après consultation de nos archives, nous sommes au regret de vous informer qu'aucun banc n'a jamais été installé à cette adresse. || After consulting our records, we regret to inform you that no bench has ever been installed at that address.
+> Par conséquent, nous ne sommes pas en mesure de donner une suite favorable à votre demande. || Consequently, we are not in a position to grant your request.
+> Veuillez agréer, Madame, nos salutations distinguées. Le service technique || Yours sincerely, The technical department
+> Madame, Monsieur, || Dear Sir or Madam,
+> J'ai lu votre réponse avec intérêt, debout. || I read your reply with interest, standing up.
+> Je ne doute pas de la qualité de vos archives. Je me permets seulement de vous signaler qu'elles n'ont jamais mal aux genoux. || I do not doubt the quality of your records. I merely take the liberty of pointing out that they never have sore knees.
+> Vous trouverez ci-joint une photographie prise en juin 1961. On y voit un banc et, sur ce banc, un jeune homme qui vient de me demander en mariage. || You will find attached a photograph taken in June 1961. It shows a bench and, on that bench, a young man who has just asked me to marry him.
+> Compte tenu de ma réponse, qui a été positive, il m'est difficile d'admettre que ce banc n'ait jamais existé. || In view of my answer, which was positive, I find it hard to accept that this bench never existed.
+> Dans l'attente d'une nouvelle recherche, je vous prie d'agréer, Madame, Monsieur, mes salutations les plus patientes. || Awaiting a further search, I remain most patiently yours.
+> Madame, || Dear Madam,
+> À la suite de votre courrier du 2 avril, une enquête a été menée. || Following your letter of April 2, an inquiry has been carried out.
+> Il en ressort que le banc, retiré en janvier pour être repeint, se trouvait dans notre dépôt, où il avait été enregistré par erreur comme « clôture ». || It appears that the bench, removed in January to be repainted, was in our warehouse, where it had been recorded by mistake as a "fence".
+> Il sera remis en place lundi prochain. Votre photographie vous est retournée ci-jointe. || It will be put back next Monday. Your photograph is returned to you herewith.
+> Nous vous prions d'agréer, Madame, l'expression de nos sentiments respectueux. Thomas Weiss, service technique || Respectfully yours, Thomas Weiss, technical department
+> P.-S. Si je peux me permettre une question qui n'a rien d'administratif : il a dit quoi, exactement ? || P.S. If I may be allowed a question that has nothing administrative about it: what did he say, exactly?
+> Cher monsieur Weiss, || Dear Mr. Weiss,
+> Presque rien. Il avait préparé un discours, et il l'a oublié. Il a regardé le banc et il a demandé : « On reste là ? » || Almost nothing. He had prepared a speech, and he forgot it. He looked at the bench and asked: "Shall we stay here?"
+> Nous y sommes restés cinquante-six ans. || We stayed there for fifty-six years.
+> Venez donc lundi. J'apporterai du café. Odette Garnier || Do come on Monday. I'll bring some coffee. Odette Garnier
+q: Que demande Odette Garnier dans sa première lettre ? | Qu'on remette le banc en place | Qu'on repeigne le banc / Qu'on lui rende une photographie / Qu'on ferme la rue
+q: Pourquoi la mairie refuse-t-elle d'abord ? | D'après ses archives, le banc n'a jamais existé | Le banc coûte trop cher / La lettre est arrivée trop tard / La rue est en travaux
+q: Que montre la photographie de 1961 ? | Un jeune homme assis sur le banc | La mairie / Le marché / Une clôture
+q: Où était le banc ? | Dans le dépôt de la ville | Chez une voisine / Dans une autre rue / Il avait été vendu
+q: Pourquoi la dernière lettre commence-t-elle par « Cher monsieur » ? | Le ton est devenu amical | Odette est en colère / C'est la règle pour un maire / Elle ne connaît pas son nom
+talk: Your landlord has kept your deposit for three months. You are at the office of the rental agency: explain the matter in formal French, ask for a written answer by a date, and stay perfectly polite while the employee looks for excuses.
+ok: Objet, agréer, salutations, distinguées, distingués, ci-joint, ci-jointe, Tilleuls, Odette, Garnier, Weiss, Thomas, P.-S, Bises, CV, recommandée, accusé

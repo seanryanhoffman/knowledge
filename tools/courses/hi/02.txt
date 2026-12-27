@@ -1,0 +1,71 @@
+name: The other vowels, and what is this?
+goal: Read every vowel, ask what something is, and say what it is and isn't
+words: यह, वह, वो, ये, वे, होना, नहीं, जी, और, या, पानी, पिता, पति, दादी, नानी, मामी, दीदी, आदमी, औरत, लोग, परिवार, दिन, सुबह, दोपहर, महीना, सूरज, नदी, दुनिया, किताब, दुकान, दीवार, साइकिल, रसोई, गिलास, आलू, दही, पनीर, दिल, सिर, जूता, नीला, पीला, पुराना, बुरा, सही, एक, दो, तीन, नौ, बहुत, लेकिन, मौसम, कहानी, बिजली, साबुन, बीवी, राजा, रानी, मोर, पूरा
+- Seven more vowel signs | You know *ा*, *े* and *ै*. These are the rest, and then you can write every vowel after a consonant. They come in pairs, a short one and a long one. The long ī stands to the right of its letter, and the long ū has the longer tail.
+t: sign | sound | with क | example
+t: ि | i as in "bit" | कि = ki | दिन = din, day
+t: ी | ī as in "machine" | की = kī | पानी = pānī, water
+t: ु | u as in "put" | कु = ku | सुबह = subah, morning
+t: ू | ū as in "rule" | कू = kū | जूता = jūtā, shoe
+t: ो | o as in "go", but it does not glide | को = ko | लोग = log, people
+t: ौ | au, like the aw in "saw" | कौ = kau | मौसम = mausam, weather
+t: ृ | ri as in "rip" (rare) | कृ = kri | अमृत = amrit, nectar
+- The sign that stands too early | The short *ि* is written before its consonant but said after it. *दिन* looks like i-d-n and is read din. *किताब* (kitāb; book) and *दिल* (dil; heart) work the same way. When you see a hook to the left of a letter, say the letter first. One more surprise: with र the u signs sit at its side, *रु* (ru) and *रू* (rū).
+- Vowels without a consonant | At the start of a word, or right after another vowel, there is no letter to hang a sign on. Then the vowel has a letter of its own. *रसोई* (rasoī; kitchen) ends in two vowels, so the second is a full *ई*. Several of them are built from one another: *आ*, *ओ* and *औ* are *अ* with the signs that you know.
+t: letter | the same sound as | example
+t: आ | ा | आज = āj, today
+t: इ | ि | साइकिल = sāikil, bicycle
+t: ई | ी | रसोई = rasoī, kitchen
+t: उ | ु | उदास = udās, sad
+t: ऊ | ू | ऊपर = ūpar, above
+t: ए | े | एक = ek, one
+t: ऐ | ै | ऐसा = aisā, like this
+t: ओ | ो | आओ = āo, come!
+t: औ | ौ | औरत = aurat, woman
+- Vowels that look alike | *इ* and *ई* differ by the small hook on top, and *उ* and *ऊ* by the curl on the right. *ए* has nothing above the line, *ऐ* has one stroke. After a consonant, one stroke is e and two are ai; one stroke on a pole is o and two are au. So *दो* (do; two) has one stroke and *नौ* (nau; nine) has two.
+- The dot above: through the nose | A dot over the line sends the vowel through your nose, as in French "bon". Don't close your mouth to say a real n. In brackets it is written ṅ. You need it in three very common words: *नहीं* (nahīṅ; no, not), *मैं* (maiṅ; I) and *हैं* (haiṅ; are).
+- This, that, he, she, it | *यह* (yah) is "this" and *वह* (vah) is "that". They are also "he", "she" and "it": *यह* for someone right here, *वह* for someone over there or not present. Hindi makes no difference between he and she in these words. In speech *यह* sounds like ye and *वह* like vo. Many people also write *वो* (vo), but for one thing always write *यह*. Ask *यह क्या है?* (yah kyā hai; What is this?) and answer *यह किताब है।* (yah kitāb hai; This is a book).
+- Is and are | For one thing use *है*, for several *हैं*, with the dot. "These" is *ये* (ye) and "those" is *वे* (ve), though most people say vo for that too. Someone you respect also gets *हैं*, as if they were several: *पिता जी बाहर हैं।* (pitā jī bāhar haiṅ; Father is outside). The little word *जी* (jī) after a name or a title adds respect.
+t: | one | several
+t: this, these | यह आम है। (This is a mango.) | ये आम हैं। (These are mangoes.)
+t: that, those | वह सेब है। (That is an apple.) | वे सेब हैं। (Those are apples.)
+- Not, and, or, but | "Not" is *नहीं*, and it stands just before the verb: *यह पानी नहीं है।* (yah pānī nahīṅ hai; This is not water). Alone it means "no", and *जी नहीं* (jī nahīṅ) is a polite "no". *और* (aur) is "and", *या* (yā) is "or" and *लेकिन* (lekin) is "but".
+d: Which of these words is "day": दिल or दिन? | दिन | dil is the heart
+d: Which of these words is "two": दो or नौ? | दो | one stroke is o, two are au
+d: Which of these words is "queen": राजा or रानी? | रानी | rājā is the king
+d: How does सुबह sound? Write it in Latin letters. | subah | the sign under स is a short u
+d: How does किताब sound? Write it in Latin letters. | kitāb | the i is written first and said second
+d: What does पानी mean? (one word) | water | pānī
+d: What does आलू mean? (one word) | potato / potatoes | ālū
+d: यह ___ है? (what) | क्या | -
+d: यह पानी ___ है। (not) | नहीं | just before the verb
+d: एक सेब ___ तीन आम (and) | और | -
+d: ये दो सेब ___। (are) | हैं | several: with the dot
+d: पिता जी बाहर ___। (is; about your father) | हैं | respect takes the form for several
+d: वह आदमी नहीं, ___ है। (a woman) | औरत | -
+d: What is that? (over there) | वह क्या है / वो क्या है | -
+d: This is a book. | यह किताब है / यह एक किताब है | no word needed for "a"
+d: That is not soap. | वह साबुन नहीं है / वो साबुन नहीं है | -
+d: This is my shoe. | यह मेरा जूता है | -
+d: The sun is yellow. | सूरज पीला है | -
+ok: राजू, रु, रू
+read: बिजली नहीं है
+> रात है। बिजली नहीं है। राजू और दीदी रसोई में हैं। || It is night. There is no electricity. Raju and his big sister are in the kitchen.
+> राजू: दीदी, यह क्या है? || Raju: Didi, what is this?
+> दीदी: यह गिलास है। || Didi: This is a glass.
+> राजू: और यह? यह पानी है? || Raju: And this? Is this water?
+> दीदी: नहीं, यह पानी नहीं है। यह तेल है! || Didi: No, this is not water. This is oil!
+> राजू: दीदी, वह आदमी! || Raju: Didi, that man!
+> दीदी: वह आदमी नहीं है, राजू। वह दीवार है। || Didi: That is not a man, Raju. That is the wall.
+> राजू: और यह पनीर है? || Raju: And is this paneer?
+> दीदी: नहीं, नहीं! यह पनीर नहीं है, यह साबुन है! || Didi: No, no! This is not paneer, this is soap!
+> अब बिजली है। || Now there is electricity.
+> राजू: दीदी, यह साबुन नहीं है। यह पनीर है! || Raju: Didi, this is not soap. This is paneer!
+> दीदी: और वह आलू? || Didi: And that potato?
+> राजू: वह आलू नहीं है। वह साबुन है! || Raju: That is not a potato. That is the soap!
+q: What is the problem that night? | There is no electricity | There is no water / Raju is lost / The shop is closed
+q: What does Raju take for water? | Oil | Milk / Tea / Soap
+q: What does Raju take for a man? | The wall | A book / His father / The river
+q: What does Didi think the paneer is? | Soap | A potato / A shoe / Yogurt
+q: What was the soap mistaken for? | A potato | Paneer / A glass / An apple
+talk: You are in an Indian kitchen where you don't know half of the things. Point at them, ask what this and that is, guess wrong a few times, and say what it is not.

@@ -3,6 +3,7 @@ name: Ancient Greek
 native: Ἑλληνική
 lang: grc
 speech: it-IT
+how: the Attic of Plato and Xenophon with all accents
 english first: 0
 goal: From the alphabet to reading Xenophon, Plato, Sophocles and a taste of Homer in their own words.
 time: 3,000 words in 40 units. Greek has more forms than Latin, so it takes longer: at an hour a day, expect about two years to the first real texts, and four or more to read Plato easily.

@@ -1,0 +1,58 @@
+name: Comparing
+goal: Say what is bigger, better, just the same and the best of all
+words: 不如, 更加, 年龄, 身高, 体重, 厚, 薄, 深, 公斤, 温度, 气候, 季节, 农村, 差不多, 区别, 不同, 相同, 最好, 大小, 优秀, 兄弟, 平时, 班, 东北, 普通
+- 比: A than B | Say A, then *比* and B, then a bare adjective: *他 比 我 高。* (He is taller than me.) There is no "is", no "-er", and the comparison comes before the adjective, not after it. Don't put *很* in: *他 比 我 很 高* is wrong, because *很* is for describing one thing, not for comparing two.
+- By how much | The difference comes after the adjective: *她 比 我 大 三 岁。* (She is three years older than me.) *这个 比 那个 贵 十 块。* (This one is ten kuai more expensive than that one.)
+t: difference | example | meaning
+t: 一点 | 今天 比 昨天 冷 一点。 | a little colder
+t: 多 了 | 今天 比 昨天 冷 多 了。 | much colder
+t: 三 岁 | 他 比 我 小 三 岁。 | three years younger
+t: 一 倍 | 这个 房间 比 那个 大 一 倍。 | twice as big: one more of the same on top
+- Even more: 更 | *更* and *还* put one thing on top of another that is already so: *昨天 很 热，今天 比 昨天 更 热。* (Yesterday was hot, today is even hotter.) Without *比* you can only use *更*: *我 更 喜欢 茶。* (I like tea better.)
+- Not as ... as | The opposite of *比* is *没有*, often with *那么* (that) or *这么* (this): *我 没有 他 那么 高。* (I'm not as tall as he is.) This is the natural way to say no. *我 不 比 他 高* exists, but it means "I'm no taller than him", as an objection. *不如* alone says "not as good as": *我 的 中文 不如 你。* (My Chinese isn't as good as yours.)
+- Just the same: 跟 ... 一样 | "The same as" is *跟 ... 一样*, and an adjective may follow: *这个 跟 那个 一样。* (This one is the same as that one.) *我 跟 我 哥哥 一样 高。* (I'm as tall as my brother.) *和* works too. *不 一样* is "different", and *差不多* is "about the same".
+- The most: 最 | *最* goes before the adjective or the verb: *她 最 高。* (She is the tallest.) *最 高 的 山* is "the highest mountain". It goes with liking and wanting too: *我 最 喜欢 春天。* (I like spring best.)
+- A bare adjective already compares | You have learned to say *这个 很 大* for "This one is big". Here is why: without *很* people hear a comparison. *哪个 大？这个 大。* means "Which one is bigger? This one." So with two things in front of you, a plain *这个 便宜* is all you need for "This one is cheaper".
+- Characters: people next to people | The person *人* stands in many characters more than once, and the way the figures stand tells the story. In *比* two people stand side by side, facing the same way, so that you can see who is taller. In *北* they stand back to back. It first meant "back". Chinese houses and rulers faced the sun in the south, so the back was toward the north.
+t: character | meaning | the people in it
+t: 从 cóng | from | one follows the other
+t: 众 zhòng | crowd (观众, audience) | three of them
+t: 比 bǐ | to compare, than | two side by side
+t: 北 běi | north | two back to back
+t: 化 huà | to change (变化, a change) | one upright, one upside down
+d: 上海 ___ 北京 大。 (than) | 比 | -
+d: 我 姐姐 比 我 大 三 ___。 (years) | 岁 | the difference comes last
+d: 今天 ___ 昨天 那么 冷。 (is not as ... as) | 没有 / 没 | -
+d: 这 件 衣服 比 那 件 贵 ___。 (a little) | 一点 / 一点儿 / 一些 | -
+d: 坐 地铁 比 开车 快 多 ___。 (much faster) | 了 | -
+d: 北京 的 冬天 很 冷，哈尔滨 的 冬天 ___ 冷。 (even) | 更 / 更加 | -
+d: 我 的 手机 ___ 你 的 一样。 (as, with) | 跟 / 和 / 同 / 与 | -
+d: 她 是 我们 班 ___ 聪明 的 学生。 (the most) | 最 | -
+d: 我 弟弟 比 我 ___。 (taller) | 高 | the bare adjective, no 很
+d: She is taller than me. | 她 比 我 高 | -
+d: Tea is cheaper than coffee. | 茶 比 咖啡 便宜 | -
+d: I'm not as tall as my father. (没有) | 我 没有 爸爸 高 / 我 没有 爸爸 那么 高 / 我 没有 我 爸爸 高 / 我 没有 我 爸爸 那么 高 / 我 没有 父亲 高 / 我 没有 父亲 那么 高 / 我 没有 我 父亲 高 / 我 没有 我 父亲 那么 高 | -
+d: This book is ten kuai more expensive than that one. (本) | 这 本 书 比 那 本 贵 十 块 / 这 本 书 比 那 本 书 贵 十 块 / 这 本 书 比 那 本 贵 十 块 钱 / 这 本 书 比 那 本 书 贵 十 块 钱 / 这 本 书 比 那 本 贵 十 元 / 这 本 书 比 那 本 书 贵 十 元 | -
+d: These two characters are not the same. (字) | 这 两 个 字 不 一样 / 这 两 个 字 不同 / 这 两 个 字 不 相同 | -
+d: I'm as old as he is. (大) | 我 跟 他 一样 大 / 我 和 他 一样 大 / 我 跟 他 是 一样 大 的 / 他 跟 我 一样 大 / 他 和 我 一样 大 | -
+d: Which one is the best? (哪个) | 哪个 最 好？ / 哪个 是 最 好 的？ | -
+d: I like autumn best. | 我 最 喜欢 秋天 / 秋天 我 最 喜欢 | -
+f: measure words : 山, 城市, 毛衣, 机票
+f: pinyin : 比, 北, 聪明, 暖和, 舒服
+read: 冷 和 热
+ok: 一点儿[yīdiǎnr], 哈尔滨[Hā’ěrbīn], 三亚[Sānyà], 小雪[Xiǎoxuě], 小海[Xiǎohǎi]
+> 小雪 住 在 哈尔滨，小海 住 在 三亚。她们 是 大学 同学。 || Xiaoxue lives in Harbin and Xiaohai in Sanya. They went to college together.
+> 哈尔滨 在 中国 的 东北，三亚 在 最 南边。 || Harbin is in the northeast of China, Sanya at its southern tip.
+> 一月，哈尔滨 零下 二十 度，三亚 二十五 度。 || In January it is twenty below zero in Harbin and twenty-five degrees in Sanya.
+> 小雪: 你 那儿 比 我 这儿 暖和 多 了。我 最 想 看 海！ || Xiaoxue: It's so much warmer where you are. What I want most is to see the sea!
+> 小海: 我们 的 冬天 跟 夏天 差不多，没意思。我 最 想 看 雪！ || Xiaohai: Our winter is about the same as our summer, it's boring. What I want most is to see snow!
+> 小海 买 了 一 张 机票，没 告诉 小雪。这 是 她 第一次 去 哈尔滨。 || Xiaohai bought a plane ticket and didn't tell Xiaoxue. It was her first trip to Harbin.
+> 那儿 比 她 想 的 更 冷。她 穿 着 三 件 毛衣，给 小雪 打电话。 || It was even colder there than she had thought. Wearing three sweaters, she called Xiaoxue.
+> 小海: 你 猜，我 在 哪儿？我 在 你 家 楼下！ || Xiaohai: Guess where I am! Outside your building!
+> 小雪: 真的 吗？我 在 你 家 楼下 呢！这儿 真 暖和！ || Xiaoxue: Really? I'm outside yours! It's so warm here!
+q: Which city is warmer? | Sanya | Harbin / Both are the same / Neither, both have snow
+q: What does Xiaohai want to see most? | Snow | The sea / Her family / Beijing
+q: What does Xiaohai say about winter in Sanya? | It is much like the summer | It is colder than in Harbin / It is the best season / It is very long
+q: How is the weather when she arrives? | Colder than she thought | Warmer than she thought / Rainy / Just like at home
+q: What is the surprise at the end? | Each has flown to the other's city | Xiaoxue has moved away / Xiaohai is in the wrong city / They live in the same building
+talk: You and a Chinese friend compare where you live: the weather, the size, prices and food in your two cities. Say what is better, what is much more expensive, what is the same, and which place you like best.

@@ -1,0 +1,62 @@
+name: The last signs, and "the"
+goal: Read any word that has its vowel signs, and say "the"
+words: اَلْ, رَأْس, سُؤَال, مَاء, مَسَاء, عَشَاء, غَدَاء, عَائِلَة, جَائِع, طَائِرَة, قَائِمَة, آسِف, شَيْء, كَأْس, خَطَأ, دَوَاء, ضَوْء, سَمَاء, قَمَر, مَتَى, عَلَى, إِلَى, حَلْوَى, مُوسِيقَى, كُلّ, أُمّ, جَدّ, جَدَّة, عَمّ, عَمَّة, مُدَرِّس, مُدَرِّسَة, سُكَّر, رُزّ, تُفَّاح, مَالِح, حُلْو, حَارّ, جَوّ, حَمَّام, حَمَام, سَيَّارَة, دَرَّاجَة, دُكَّان, شَقَّة, ثَلَّاجَة, نَظَّارَة, كُرْسِيّ, طَاوِلَة, قِطَّة, صِحَّة, سِرّ, مَرَّة, جِدًّا, أَيْضًا, طَبْعًا, مَثَلًا, عَفْوًا, أَهْلًا, أَوَّل
+- Hamza, the catch in the throat | Say "uh-oh". The short stop in the middle is a consonant in Arabic, called hamza, and it can stand anywhere in a word. In brackets it is written ʾ, but not at the start, where you make it without thinking. Don't mix it up with *ع*: ʾ is a clean break, ʿ is a squeeze with voice. Compare *سَأَلَ* (saʾala; he asked) with *سَعَلَ* (saʿala; he coughed).
+- Where the hamza sits | Hamza is small and usually rides on another letter, which then has no sound of its own. Which letter it is depends on the vowels around it. You don't need the rule to read: just say the stop. *آ* is a hamza with a long ā after it.
+t: written | example | meaning
+t: أ | رَأْس = raʾs | head
+t: إ | إِلَى = ilā | to
+t: ؤ | سُؤَال = suʾāl | question
+t: ئ | عَائِلَة = ʿāʾila | family
+t: ء | مَاء = māʾ | water
+t: آ | آسِف = āsif | sorry
+- A yāʾ without dots | At the end of some words ā is written *ى*, like a *ي* without its dots: *عَلَى* (ʿalā; on), *إِلَى* (ilā; to), *مَتَى* (matā; when?), *حَلْوَى* (ḥalwā; sweets). Look at the vowel sign before it: a stroke above means ā. In Egypt people often leave out the dots of a final *ي* too, so there only the word itself tells you.
+- Shadda, the double letter | The sign *ّ*, a tiny w, doubles a consonant. English writes double letters but says one; Arabic says both. Hold the sound, as in "book-case" or "hot tea". It changes the meaning: *حَمَام* (ḥamām) are pigeons, *حَمَّام* (ḥammām) is a bathroom. The vowel sign sits on the shadda, and a kasra often stands right under it.
+t: with shadda | sound | meaning
+t: سُكَّر | sukkar | sugar
+t: سَيَّارَة | sayyāra | car
+t: مُدَرِّس | mudarris | teacher
+t: أُمِّي | ummī | my mother
+- A vowel with an n | A doubled sign at the end of a word adds an n: *ً* is an, *ٍ* is in, *ٌ* is un. The an usually comes with an *ا* that you don't say. For now you need it only in set words, many of them the kind that end in "-ly" in English: *شُكْرًا* (shukran; thanks), *جِدًّا* (jiddan; very), *أَيْضًا* (ayḍan; also), *طَبْعًا* (ṭabʿan; of course), *مَثَلًا* (mathalan; for example), *بِخَيْرٍ* (bi-khayrin; fine).
+- "The" | "The" is *الْ* (al) and is written together with its word: *بَيْت* (a house), *الْبَيْت* (al-bayt; the house). It never changes, for he, she or many. The place of "the" decides what you say: *الْبَيْت كَبِير* (al-bayt kabīr) is a whole sentence, "The house is big", while *بَيْت كَبِير* is only "a big house". Arabic also says "the" where English doesn't, when you mean a thing in general: *الشَّاي لَذِيذ* (Tea is delicious).
+- Sun letters | Before half of the letters the l of "the" is not said. It turns into the next sound, which becomes double: *الشَّمْس* is ash-shams, never "al-shams". These are the letters made with the tip of the tongue, where l itself is made, so the tongue takes a short cut. The *ل* is still written, and the shadda shows you what to do. They are named after the sun, *شَمْس*, the others after the moon, *قَمَر*.
+t: | letters | example
+t: sun letters | ت ث د ذ ر ز س ش ص ض ط ظ ل ن | الشَّمْس = ash-shams, the sun; السُّكَّر = as-sukkar, the sugar
+t: moon letters | ا ب ج ح خ ع غ ف ق ك م ه و ي | الْقَمَر = al-qamar, the moon; الْمَاء = al-māʾ, the water
+- The alif that falls silent | The *ا* of "the" is only a run-up. After a vowel you skip it: *فِي الْبَيْت* is fī l-bayt, *وَالْأُمّ* is wa-l-umm. After a consonant a small helping vowel comes in: *مِنَ الْبَيْت* (mina l-bayt; from the house). *بِـ* (bi; in, at, with) joins its word, *بِالْبَاب* (bi-l-bāb; at the door), and after *لِـ* (li; for, to) even the alif disappears in writing: *لِلْبَيْت* (li-l-bayt; for the house).
+- The alphabet in order | This is the order of dictionaries, from the right: *ا ب ت ث ج ح خ د ذ ر ز س ش ص ض ط ظ ع غ ف ق ك ل م ن ه و ي*. Most letters stand next to the ones that look like them. You can now read everything in this course. Read it aloud, slowly, and trust the signs.
+d: How does الشَّمْس sound? Write it in Latin letters. | ash-shams | sh is a sun letter
+d: How does الْقَمَر sound? Write it in Latin letters. | al-qamar | q is a moon letter
+d: How does السَّيَّارَة sound? Write it in Latin letters. | as-sayyāra | the car
+d: What does حَمَّام mean, with its shadda? (one word) | bathroom / bath | ḥamām, without it, are pigeons
+d: What does سُؤَال mean? (one word) | question | suʾāl
+d: What does عَائِلَة mean? (one word) | family | ʿāʾila
+d: ___ جَدِيد. (the house) | الْبَيْت | -
+d: ___ حَارّ. (the tea) | الشَّاي | ash-shāy
+d: أَيْنَ ___؟ (the car) | السَّيَّارَة | -
+d: أُمِّي فِي ___. (the kitchen) | الْمَطْبَخ | fī l-maṭbakh
+d: الْمَاء بَارِد ___. (very) | جِدًّا | after the word it belongs to
+d: أَنَا ___ مُدَرِّس. (also) | أَيْضًا | -
+d: The sugar is here. | السُّكَّر هُنَا | -
+d: Where is the bathroom? | أَيْنَ الْحَمَّام / أَيْنَ الْمِرْحَاض | -
+d: The sun is beautiful. | الشَّمْس جَمِيلَة | the sun is a "she"
+d: The cat is on the chair. | الْقِطَّة عَلَى الْكُرْسِيّ / الْقِطّ عَلَى الْكُرْسِيّ | ʿalā l-kursī
+d: The teacher is in the school. (a man) | الْمُدَرِّس فِي الْمَدْرَسَة / الْمُعَلِّم فِي الْمَدْرَسَة | -
+ok: جَزِيلًا
+read: أَيْنَ السُّكَّر؟
+> الْجَدَّة فِي الْمَطْبَخ، وَالْعَائِلَة عَلَى الطَّاوِلَة. || Grandmother is in the kitchen, and the family is at the table.
+> الشَّاي حَارّ وَالْخُبْز حَارّ. || The tea is hot and the bread is hot.
+> الْأَب: صَبَاح جَمِيل! أَيْنَ الشَّاي؟ || Father: A beautiful morning! Where is the tea?
+> الْجَدَّة: الشَّاي هُنَا، وَهُنَا الْخُبْز وَالْبَيْض وَالتُّفَّاح. || Grandmother: The tea is here, and here are the bread, the eggs and the apples.
+> الْأُمّ: شُكْرًا. وَأَيْنَ السُّكَّر؟ || Mother: Thank you. And where is the sugar?
+> الْجَدَّة: السُّكَّر هُنَاكَ، مَعَ الْمِلْح. || Grandmother: The sugar is over there, with the salt.
+> الْأَب: شُكْرًا جَزِيلًا... آه! الشَّاي مَالِح! || Father: Thank you very much... Ah! The tea is salty!
+> الْأُمّ: وَالْبَيْض حُلْو جِدًّا! || Mother: And the eggs are very sweet!
+> الْجَدَّة: أَنَا آسِفَة! السُّكَّر... الْمِلْح... أَيْنَ النَّظَّارَة؟ || Grandmother: I'm sorry! The sugar... the salt... Where are my glasses?
+> الْبِنْت: النَّظَّارَة عَلَى رَأْسِكِ، يَا جَدَّتِي! || The girl: The glasses are on your head, Grandma!
+> الْأَب: طَبْعًا. شَاي مَالِح وَبَيْض حُلْو: صَبَاح جَمِيل جِدًّا! || Father: Of course. Salty tea and sweet eggs: a very beautiful morning!
+q: Where is the grandmother? | In the kitchen | In the garden / In the car / In the bathroom
+q: What is wrong with the tea? | There is salt in it | It is cold / It is too sweet / There is no water
+q: What is wrong with the eggs? | They are sweet | They are salty / They are cold / They are missing
+q: Where are the glasses? | On the grandmother's head | On the table / With the salt / In the car
+talk: You are a guest at a family breakfast in Amman. Ask where the tea, the sugar and the bathroom are, say what is hot, cold, sweet or delicious, and thank everyone.

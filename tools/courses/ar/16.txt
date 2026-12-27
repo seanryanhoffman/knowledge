@@ -1,0 +1,77 @@
+name: What will happen
+goal: Talk about plans, promises, appointments and tomorrow's weather
+words: خُطَّة, مُسْتَقْبَل, رِحْلَة, سَفَر, مُرْشِد, تَأْشِيرَة, أَمْتِعَة, مُغَادَرَة, وُصُول, حَجْز, حَجَزَ, قَرِيبًا, لَاحِقًا, بَعْدَ غَدٍ, اَللَّيْلَةَ, قَادِم, عَاصِفَة, غَيْمَة, غَائِم, مُشْمِس, دَرَجَة, حَرَارَة, بَرْد, اِنْتَهَى, تَخَرَّجَ, عِيَادَة, عَرِيس, بَقِيَ, مِينَاء, اِسْتِرَاحَة
+- One letter makes the future | Put *سَـ* in front of the present and you have the future: *أَذْهَبُ* (I go), *سَأَذْهَبُ* (I will go). It is glued to the verb, and the verb itself does not change. The full word is *سَوْفَ*, written apart: *سَوْفَ أَذْهَبُ*. It sounds a little more formal, and often further away. Use one or the other, never both.
+t: person | will write
+t: أَنَا | سَأَكْتُبُ
+t: أَنْتَ | سَتَكْتُبُ
+t: أَنْتِ | سَتَكْتُبِينَ
+t: هُوَ | سَيَكْتُبُ
+t: هِيَ | سَتَكْتُبُ
+t: نَحْنُ | سَنَكْتُبُ
+t: أَنْتُمْ | سَتَكْتُبُونَ
+t: هُمْ | سَيَكْتُبُونَ
+- Will not | There is a special word for it, *لَنْ*, and it already contains the future. So it takes the plain verb without *سَـ*: *لَنْ أَذْهَبَ* (I will not go). The final *-u* becomes *-a*. *لَا سَأَذْهَبُ* and *لَنْ سَأَذْهَبُ* are both wrong.
+- The -na and -ni fall off | Forms that end in *-īna* and *-ūna* lose their *-na* after *لَنْ*, just as after *لَمْ*. Forms for two lose *-ni*. In writing, an alif that nobody says is added after *-ū*.
+t: person | will | will not
+t: أَنْتِ | سَتَذْهَبِينَ | لَنْ تَذْهَبِي
+t: أَنْتُمْ | سَتَذْهَبُونَ | لَنْ تَذْهَبُوا
+t: هُمْ | سَيَذْهَبُونَ | لَنْ يَذْهَبُوا
+t: هُمَا | سَيَذْهَبَانِ | لَنْ يَذْهَبَا
+- Three ways to say not | The time is in the little word, so a verb needs the right one. Compare them side by side.
+t: time | sentence | meaning
+t: now, or always | لَا يَعْمَلُ | he doesn't work
+t: past | لَمْ يَعْمَلْ | he didn't work
+t: future | لَنْ يَعْمَلَ | he won't work
+- Will be | *كَانَ* has a present form, *يَكُونُ*, and you need it for the future: *سَيَكُونُ الطَّقْس حَارًّا* (The weather will be hot). The description takes *-an* as after *كَانَ*. "There will be" is *سَيَكُونُ هُنَاكَ*, "I will have" is *سَيَكُونُ عِنْدِي*, and "it will not be" is *لَنْ يَكُونَ*.
+- When: tomorrow, next week, in an hour | *غَدًا* is tomorrow and *بَعْدَ غَدٍ* the day after. "Next" is *قَادِم* after the noun: *الْأُسْبُوع الْقَادِم*, *السَّنَة الْقَادِمَة*. For "in an hour" Arabic says "after an hour": *بَعْدَ سَاعَة*. *فِي سَاعَة* would mean that something takes one hour.
+- God willing | People add *إِنْ شَاءَ اللَّهُ* to almost any sentence about the future, whatever their religion. It can be a firm yes, a hope or a polite "we'll see", and the tone tells you which. It is good manners to use it yourself.
+- In Cairo: ḥa- for tomorrow | The future is *حَـ* in front of the verb, and many people say *هَـ*. "Will not" is simply *مِش* before it. Tomorrow is *بُكْرَة*.
+t: Egyptian | sound | meaning
+t: حَارُوح بُكْرَة | ḥarūḥ bukra | I'll go tomorrow
+t: مِش حَارُوح | mish ḥarūḥ | I won't go
+t: حَتِعْمِل إِيه؟ | ḥatiʿmil ēh? | What will you do? (to a man)
+t: إِنْ شَاءَ اللَّه | in shāʾ allāh | God willing
+d: أَنَا ___ غَدًا. (سَافَرَ: أُسَافِرُ; one word) | سَأُسَافِرُ | سَـ is glued on
+d: ___ أُخْتِي بَعْدَ سَاعَة. (وَصَلَ: تَصِلُ; one word) | سَتَصِلُ | -
+d: نَحْنُ ___ نَكْتُبُ لَكُمْ قَرِيبًا. (will) | سَوْفَ | the separate word
+d: الطُّلَّاب ___ الدَّرْس غَدًا. (كَتَبَ; one word) | سَيَكْتُبُونَ | after the noun: they
+d: أَنَا ___ أَذْهَبَ إِلَى الْحَفْلَة. (will not) | لَنْ | -
+d: هُمْ لَنْ ___ غَدًا. (عَمِلَ) | يَعْمَلُوا | -ūna becomes -ū
+d: أَنْتِ لَنْ ___ الْقَهْوَة. (شَرِبَ) | تَشْرَبِي | -īna becomes -ī
+d: أَمْسِ ___ يَعْمَلْ أَبِي. (not) | لَمْ | past
+d: غَدًا ___ يَعْمَلَ أَبِي. (not) | لَنْ | future
+d: سَيَكُونُ الْجَوّ ___. (بَارِد) | بَارِدًا | -an after "will be"
+d: سَنَزُورُ جَدَّتِي الْأُسْبُوع ___. (next) | الْقَادِم / الْمُقْبِل | after the noun, with الـ
+d: I will write the letter tomorrow. | سَأَكْتُبُ الرِّسَالَة غَدًا / سَوْفَ أَكْتُبُ الرِّسَالَة غَدًا / غَدًا سَأَكْتُبُ الرِّسَالَة / غَدًا سَوْفَ أَكْتُبُ الرِّسَالَة | -
+d: We will not go to the market. | لَنْ نَذْهَبَ إِلَى السُّوق / نَحْنُ لَنْ نَذْهَبَ إِلَى السُّوق | -
+d: What will you do tomorrow? (to a woman; فَعَلَ) | مَاذَا سَتَفْعَلِينَ غَدًا / مَاذَا سَوْفَ تَفْعَلِينَ غَدًا | -
+d: The train will arrive in an hour. (وَصَلَ: يَصِلُ) | سَيَصِلُ الْقِطَار بَعْدَ سَاعَة / الْقِطَار سَيَصِلُ بَعْدَ سَاعَة / سَوْفَ يَصِلُ الْقِطَار بَعْدَ سَاعَة / الْقِطَار سَوْفَ يَصِلُ بَعْدَ سَاعَة | "after an hour"
+d: The weather will be hot. | سَيَكُونُ الطَّقْس حَارًّا / سَيَكُونُ الْجَوّ حَارًّا / الطَّقْس سَيَكُونُ حَارًّا / الْجَوّ سَيَكُونُ حَارًّا / سَوْفَ يَكُونُ الطَّقْس حَارًّا / سَوْفَ يَكُونُ الْجَوّ حَارًّا / الطَّقْس سَوْفَ يَكُونُ حَارًّا / الْجَوّ سَوْفَ يَكُونُ حَارًّا | -
+d: I will not forget. (نَسِيَ: أَنْسَى) | لَنْ أَنْسَى / أَنَا لَنْ أَنْسَى | -ā cannot change
+d: She will visit us next week, God willing. (زَارَ: تَزُورُ) | سَتَزُورُنَا الْأُسْبُوع الْقَادِم إِنْ شَاءَ اللَّهُ / سَوْفَ تَزُورُنَا الْأُسْبُوع الْقَادِم إِنْ شَاءَ اللَّهُ / هِيَ سَتَزُورُنَا الْأُسْبُوع الْقَادِم إِنْ شَاءَ اللَّهُ / سَتَزُورُنَا فِي الْأُسْبُوع الْقَادِم إِنْ شَاءَ اللَّهُ | -
+f: present : كَانَ, وَصَلَ, زَارَ, ذَهَبَ
+ok: الْعَرِيس
+read: الْقَهْوَة تَعْرِفُ كُلّ شَيْء
+> فِي مَقْهًى قَدِيم فِي الْقَاهِرَة شَرِبَتْ مُنَى قَهْوَتَهَا. أَخَذَتِ امْرَأَة عَجُوز الْفِنْجَان وَنَظَرَتْ فِيهِ طَوِيلًا. || In an old café in Cairo Mona drank her coffee. An old woman took the cup and looked into it for a long time.
+> الْعَجُوز: أَرَى طَرِيقًا. غَدًا سَتَخْرُجِينَ مِنْ بَيْتِكِ فِي الصَّبَاح. || The old woman: I see a road. Tomorrow you will leave your house in the morning.
+> مُنَى: هَلْ هُوَ طَرِيق طَوِيل؟ هَلْ سَأُسَافِرُ؟ || Mona: Is it a long road? Will I travel?
+> الْعَجُوز: لَا، لَنْ تُسَافِرِي. سَتَدْخُلِينَ غُرْفَة بَيْضَاء، وَسَتُقَابِلِينَ رَجُلًا. || The old woman: No, you will not travel. You will enter a white room, and you will meet a man.
+> مُنَى: رَجُلًا؟ مَاذَا سَيَلْبَسُ؟ || Mona: A man? What will he be wearing?
+> الْعَجُوز: سَيَلْبَسُ مَلَابِس بَيْضَاء، وَسَيَنْظُرُ إِلَيْكِ وَقْتًا طَوِيلًا. || The old woman: He will be wearing white clothes, and he will look at you for a long time.
+> مُنَى: مَلَابِس بَيْضَاء! وَهَلْ هُوَ غَنِيّ؟ || Mona: White clothes! And is he rich?
+> الْعَجُوز: نَعَمْ، عِنْدَهُ بَيْت كَبِير وَسَيَّارَة جَدِيدَة. || The old woman: Yes, he has a big house and a new car.
+> مُنَى: هَلْ هُوَ الْعَرِيس؟ مَاذَا سَأَقُولُ لَهُ؟ || Mona: Is he the bridegroom? What will I say to him?
+> الْعَجُوز: لَنْ تَقُولِي كَلِمَة. سَيَكُونُ فَمُكِ مَفْتُوحًا. || The old woman: You will not say a word. Your mouth will be open.
+> مُنَى: هٰذَا هُوَ الْحُبّ! وَبَعْدَ ذٰلِكَ؟ || Mona: That's love! And after that?
+> الْعَجُوز: سَتَدْفَعِينَ مَالًا كَثِيرًا، وَلَنْ تَأْكُلِي شَيْئًا قَبْلَ الْمَسَاء. || The old woman: You will pay a lot of money, and you will eat nothing before evening.
+> مُنَى: لِمَاذَا؟ هَلْ سَأَكُونُ حَزِينَة؟ || Mona: Why? Will I be sad?
+> الْعَجُوز: لَا، سَتَكُونِينَ سَعِيدَة، لٰكِنَّ وَجْهَكِ سَيَكُونُ كَبِيرًا. || The old woman: No, you will be happy, but your face will be big.
+> مُنَى: هٰذَا غَرِيب. مَنْ هٰذَا الرَّجُل؟ || Mona: That's strange. Who is this man?
+> الْعَجُوز: طَبِيب الْأَسْنَان. أَنَا أَعْمَلُ فِي عِيَادَتِهِ، وَعِنْدَكِ مَوْعِد غَدًا فِي السَّاعَة التَّاسِعَة. || The old woman: The dentist. I work in his clinic, and you have an appointment tomorrow at nine o'clock.
+q: What does the old woman look at? | A coffee cup | A photo / A letter / Mona's hand
+q: What will the man wear? | White clothes | A black coat / A red shirt / A hat
+q: Whom does Mona hope to meet? | A bridegroom | A doctor / Her brother / A friend from school
+q: Why will Mona say nothing? | Her mouth will be open | She will be asleep / She is afraid of him / She doesn't know his language
+q: How does the old woman know all this? | She works at the dentist's | She is Mona's mother / She reads the newspaper / The man told her in the café
+talk: You and a friend are planning a trip to Jordan next month. Say when you will leave, where you will stay, what you will see and eat, what the weather will be like, and two things you will not do.

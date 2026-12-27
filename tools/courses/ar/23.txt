@@ -1,0 +1,80 @@
+name: Roots, and the first three verb patterns
+goal: Take a word apart into its root and its pattern, and use the patterns of دَرَسَ, دَرَّسَ and سَاعَدَ
+words: جَذْر, كَبُرَ, مَكْتُوب, دَرَّسَ, نَظَّفَ, رَتَّبَ, سَخَّنَ, صَوَّرَ, سَجَّلَ, وَقَّعَ, رَحَّبَ, حَضَّرَ, حَسَّنَ, ذَكَّرَ, رَكَّزَ, وَضَّحَ, فَتَّشَ, نَاقَشَ, وَافَقَ, غَادَرَ, ضَايَقَ, تَابَعَ, وَاجَهَ, عَالَجَ, رَاجَعَ, طَارَ, جَنَاح, طَيْر, زُجَاج, حَرَّكَ, قَفَزَ, رَاقَبَ
+- Three consonants, one idea | Nearly every Arabic word is built on a root of three consonants that carries the basic idea. *k-t-b* is about writing, *d-r-s* about studying. The vowels and a few extra letters around the root, the pattern, turn the idea into a particular word. So a new word is often half known: find the root, then the pattern.
+t: word | pattern | meaning
+t: كَتَبَ | the plain verb | he wrote
+t: كَاتِب | ā after the first consonant: the one who does it | writer
+t: مَكْتُوب | ma- and ū: what it is done to | written, letter
+t: مَكْتَب | ma-: the place | office, desk
+t: مَكْتَبَة | ma- and ة: the place | library, bookstore
+- Where to look a word up | Printed dictionaries are ordered by root, so *مَكْتَبَة* stands under *ك*, not under *م*. To find the root, take away the usual additions: *الـ*, *مـ*, *تـ*, *يـ*, *ة*, long vowels and endings. *مُدَرِّسُونَ* without its extras is *d-r-s*.
+- Ten shapes for verbs | One root can make several verbs, each with its own shape and a related meaning: *دَرَسَ* (to study), *دَرَّسَ* (to teach). Books in English number these shapes from I to X, and dictionaries use the numbers. No root has all ten, and you cannot always guess the meaning. But the shape always tells you how to form the present, so it is worth recognizing.
+- Form I: the plain verb | The only form whose vowels you must learn verb by verb. The present has *a*, *i* or *u* in the middle, and the past helps a little: past *i* usually gives present *a*, and past *u* stays *u*.
+t: past | present | meaning
+t: فَتَحَ | يَفْتَحُ | to open
+t: كَتَبَ | يَكْتُبُ | to write
+t: جَلَسَ | يَجْلِسُ | to sit
+t: شَرِبَ | يَشْرَبُ | to drink
+t: كَبُرَ | يَكْبُرُ | to grow up, to get big
+- Form II: double the middle | The middle consonant is doubled: *فَعَّلَ*. It often means to make someone or something do what Form I says. With *عَلَّمَ* (to teach) both the person and the thing follow without "to": *عَلَّمَنِي أَبِي السِّبَاحَة* (My father taught me to swim). Say the double consonant clearly, because it is the whole difference between *دَرَسَ* and *دَرَّسَ*.
+t: Form I | meaning | Form II | meaning
+t: دَرَسَ | to study | دَرَّسَ | to teach
+t: ذَكَرَ | to mention | ذَكَّرَ | to remind
+t: وَصَلَ | to arrive | وَصَّلَ | to take someone somewhere
+t: كَسَرَ | to break | كَسَّرَ | to smash to pieces
+t: نَظِيف | clean | نَظَّفَ | to clean
+- Form III: a long ā | A long *ā* follows the first consonant: *فَاعَلَ*. It is often something you do with or toward another person, and that person follows directly, with no "with": *قَابَلْتُ الْمُدِيرَ أَمْسِ* (I met with the manager yesterday), *نُنَاقِشُ الْخُطَّة* (We are discussing the plan). *قَابَلْتُ مَعَ* is an English sentence in Arabic words.
+- The present begins with yu- | Forms II and III, and Form IV in the next unit, have *u* in the first syllable of the present and *i* in the last: *يُدَرِّسُ*, *يُسَاعِدُ*. Form I has *a* at the start: *يَدْرُسُ*. The endings are the ones you know.
+t: person | II, past | II, present | III, past | III, present
+t: أَنَا | دَرَّسْتُ | أُدَرِّسُ | سَاعَدْتُ | أُسَاعِدُ
+t: أَنْتِ | دَرَّسْتِ | تُدَرِّسِينَ | سَاعَدْتِ | تُسَاعِدِينَ
+t: هُوَ | دَرَّسَ | يُدَرِّسُ | سَاعَدَ | يُسَاعِدُ
+t: هِيَ | دَرَّسَتْ | تُدَرِّسُ | سَاعَدَتْ | تُسَاعِدُ
+t: نَحْنُ | دَرَّسْنَا | نُدَرِّسُ | سَاعَدْنَا | نُسَاعِدُ
+t: هُمْ | دَرَّسُوا | يُدَرِّسُونَ | سَاعَدُوا | يُسَاعِدُونَ
+- In Cairo | The shapes are the same, but the present has *i* where the standard has *u*, after the *b-* of everyday speech. Form II is a favorite and makes words the standard says differently.
+t: Cairo | sound | meaning
+t: بِيِدَرِّس عَرَبِي | biydarris ʿarabi | He teaches Arabic
+t: مُمْكِن تِوَصَّلْنِي؟ | mumkin tiwaṣṣalni? | Can you give me a ride? (to a man)
+t: صَحِّينِي بَدْرِي | ṣaḥḥīni badri | Wake me up early (to a woman)
+d: أَبِي ___ الْعَرَبِيَّةَ فِي الْجَامِعَة. (دَرَّسَ, present) | يُدَرِّسُ | Form II: yu-, and i before the last consonant
+d: أَخِي طَالِب. هُوَ ___ الطِّبَّ فِي بَيْرُوت. (دَرَسَ, present) | يَدْرُسُ | Form I: ya-
+d: أَنَا ___ غُرْفَتِي كُلَّ أُسْبُوع. (نَظَّفَ) | أُنَظِّفُ | -
+d: أُمِّي ___ الْعَشَاءَ الْآنَ. (حَضَّرَ) | تُحَضِّرُ | -
+d: هَلْ ___ أُمَّكِ فِي الْبَيْت؟ (سَاعَدَ, present, to a woman) | تُسَاعِدِينَ | -
+d: أَمْسِ ___ الْمُدِيرَةَ الْجَدِيدَة. (قَابَلَ, we) | قَابَلْنَا | nothing for "with"
+d: الْعُمَّالُ ___ الْمُشْكِلَةَ الْآنَ. (نَاقَشَ) | يُنَاقِشُونَ | -
+d: يُرِيدُ الْمُدَرِّسُ أَنْ ___ الدَّرْس. (رَاجَعَ, we) | نُرَاجِعَ | -a after أَنْ
+d: لَمْ ___ أَحَدٌ عَلَى الْخُطَّة. (وَافَقَ) | يُوَافِقْ | no last vowel after لَمْ
+d: ___ أُخْتِي بِالْمَوْعِد. (ذَكَّرَ + me: she reminded me) | ذَكَّرَتْنِي | -
+d: I am trying to understand. (حَاوَلَ, فَهِمَ) | أُحَاوِلُ أَنْ أَفْهَمَ / أَنَا أُحَاوِلُ أَنْ أَفْهَمَ | -
+d: They left the hotel early. (غَادَرَ) | غَادَرُوا الْفُنْدُقَ مُبَكِّرًا / هُمْ غَادَرُوا الْفُنْدُقَ مُبَكِّرًا | no "from"
+d: She is cleaning the kitchen. (نَظَّفَ) | تُنَظِّفُ الْمَطْبَخ / هِيَ تُنَظِّفُ الْمَطْبَخ | -
+d: We met him at the airport. (قَابَلَ) | قَابَلْنَاهُ فِي الْمَطَار / نَحْنُ قَابَلْنَاهُ فِي الْمَطَار | -
+d: He thinks about his work a lot. (عَمَل) | يُفَكِّرُ فِي عَمَلِهِ كَثِيرًا / يُفَكِّرُ كَثِيرًا فِي عَمَلِهِ / هُوَ يُفَكِّرُ فِي عَمَلِهِ كَثِيرًا / هُوَ يُفَكِّرُ كَثِيرًا فِي عَمَلِهِ | "about" is فِي here
+d: The doctor treated my father. (a man; عَالَجَ; verb first) | عَالَجَ الطَّبِيبُ أَبِي | -
+d: My mother taught me Arabic. (عَلَّمَ; verb first) | عَلَّمَتْنِي أُمِّي الْعَرَبِيَّة / عَلَّمَتْنِي أُمِّي اللُّغَةَ الْعَرَبِيَّة | the person, then the thing
+f: present : دَرَّسَ, نَظَّفَ, فَكَّرَ, سَاعَدَ, حَاوَلَ
+f: past : صَوَّرَ, غَادَرَ, نَاقَشَ
+ok: فِرْنَاس, فِرْنَاسٍ, قُرْطُبَة, قُرْطُبَةَ, الْأَنْدَلُس, عَبَّاس, عَبَّاسُ
+read: عَبَّاسُ بْنُ فِرْنَاس
+> قَبْلَ أَكْثَرَ مِنْ 1100 سَنَةٍ كَانَ عَبَّاسُ بْنُ فِرْنَاسٍ يَعِيشُ فِي قُرْطُبَةَ فِي الْأَنْدَلُس. || More than 1,100 years ago Abbas ibn Firnas lived in Cordoba, in Muslim Spain.
+> كَانَ شَاعِرًا وَعَالِمًا، وَكَانَ يُجَرِّبُ كُلَّ شَيْء. صَنَعَ الزُّجَاجَ مِنَ الْحِجَارَة، وَصَنَعَ سَاعَةً تَعْمَلُ بِالْمَاء. || He was a poet and a scholar, and he tried everything out. He made glass from stones, and he made a clock that ran on water.
+> كَانَ النَّاسُ يَزُورُونَهُ لِيَرَوْا أَشْيَاءَهُ الْغَرِيبَة. وَفِي غُرْفَةٍ فِي بَيْتِهِ شَاهَدَ الضُّيُوفُ نُجُومًا وَغُيُومًا، وَسَمِعُوا صَوْتَ الْعَاصِفَة! || People used to visit him to see his strange things. And in a room of his house the guests saw stars and clouds, and heard the sound of a storm!
+> كَانَ يُرَاقِبُ الطُّيُورَ سَاعَاتٍ طَوِيلَة، وَيُفَكِّرُ: كَيْفَ تُحَرِّكُ أَجْنِحَتَهَا؟ هَلْ يُمْكِنُ أَنْ يَطِيرَ الْإِنْسَانُ أَيْضًا؟ || He used to watch the birds for hours and think: How do they move their wings? Is it possible for a human being to fly as well?
+> ضَحِكَ النَّاس، وَحَاوَلَ أَصْدِقَاؤُهُ أَنْ يَمْنَعُوهُ، لٰكِنَّهُ لَمْ يُوَافِقْ. || People laughed, and his friends tried to stop him, but he did not agree.
+> قَالَ لَهُ أَحَدُهُمْ: «الطُّيُورُ تَطِيرُ، وَالنَّاسُ يَمْشُونَ. لِمَاذَا تُرِيدُ أَنْ تُغَيِّرَ هٰذَا؟» أَجَابَ: «أُحَاوِلُ لِأَعْرِفَ.» || One of them said to him: "Birds fly, and people walk. Why do you want to change that?" He answered: "I am trying in order to know."
+> كَانَ عُمْرُهُ نَحْوَ 65 سَنَةً عِنْدَمَا صَنَعَ جَنَاحَيْنِ كَبِيرَيْنِ مِنَ الْحَرِيرِ وَالرِّيش، وَصَعِدَ إِلَى مَكَانٍ عَالٍ قَرِيبٍ مِنَ الْمَدِينَة. || He was about 65 years old when he made two big wings of silk and feathers and climbed to a high place near the city.
+> جَاءَ نَاسٌ كَثِيرُونَ لِيُشَاهِدُوهُ. قَفَزَ ابْنُ فِرْنَاس، وَحَرَّكَ الْجَنَاحَيْنِ، وَطَارَ! وَقَفَ النَّاسُ يَنْظُرُونَ إِلَى السَّمَاءِ وَلَا يُصَدِّقُونَ. || Many people came to watch him. Ibn Firnas jumped, moved the wings and flew! The people stood looking at the sky and could not believe it.
+> بَقِيَ فِي الْهَوَاءِ وَقْتًا طَوِيلًا، ثُمَّ حَاوَلَ أَنْ يَنْزِلَ، فَسَقَطَ عَلَى الْأَرْضِ وَآلَمَهُ ظَهْرُهُ كَثِيرًا. || He stayed in the air for a long time, then he tried to come down, and he fell to the ground and his back hurt badly.
+> رَاجَعَ كُلَّ شَيْءٍ بَعْدَ ذٰلِكَ وَفَهِمَ الْمُشْكِلَة: عِنْدَمَا يَنْزِلُ الطَّائِرُ يَسْتَخْدِمُ ذَيْلَهُ، وَابْنُ فِرْنَاسٍ نَسِيَ الذَّيْل! || Afterward he went over everything and understood the problem: when a bird comes down it uses its tail, and Ibn Firnas had forgotten the tail!
+> لَمْ يُحَاوِلْ مَرَّةً أُخْرَى، لٰكِنَّ النَّاسَ لَمْ يَنْسَوْهُ. لَقَدْ طَارَ قَبْلَ أَوَّلِ طَائِرَةٍ بِأَكْثَرَ مِنْ أَلْفِ سَنَة! || He did not try again, but people did not forget him. He flew more than a thousand years before the first airplane!
+> الْيَوْمَ يَحْمِلُ اسْمَهُ مَطَارٌ صَغِيرٌ قَرِيبٌ مِنْ بَغْدَاد، وَجِسْرٌ فِي قُرْطُبَة، وَمَكَانٌ عَلَى الْقَمَر. || Today a small airport near Baghdad, a bridge in Cordoba and a place on the moon bear his name.
+q: What did Ibn Firnas make from stones? | Glass | Wings / A bridge / Paper
+q: What could guests see in his house? | Stars and clouds | Birds in cages / A flying machine / A big library
+q: What were his wings made of? | Silk and feathers | Paper and wood / Glass / Leather and iron
+q: What did his friends try to do? | Stop him | Fly with him / Sell the wings / Catch him
+q: What had he forgotten? | A tail | The wind / His glasses / The clock
+q: Where can you find his name today? | At an airport, on a bridge and on the moon | On a coin and a stamp / At a hospital / On a ship
+talk: You are starting as a language teacher at a school in Amman. Tell the director what you studied, what you teach, how you prepare your lessons and help your students, and what you are trying to improve.

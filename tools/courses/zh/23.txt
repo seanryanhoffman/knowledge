@@ -1,0 +1,71 @@
+name: Can and can't: 听得懂, 听不懂
+goal: Say that something can or can't be done: seen, understood, afforded, finished in time
+words: 来不及, 来得及, 受不了, 不了, 睡着, 舍不得, 听力, 声音, 赶, 支, 句, 餐馆, 房租, 重复, 熟, 喊, 辣椒, 清
+ok: 小文[Xiǎowén], 温州[Wēnzhōu], 温州话[Wēnzhōuhuà], 温州人[Wēnzhōurén]
+- *得* or *不* in the middle | In unit 21 you put a result behind the verb: *听懂*. Now open the pair and put one syllable inside. *得* means the result can be reached, *不* means it can't: *听 得 懂* (can understand), *听 不 懂* (can't understand). It works with results and with directions.
+t: verb + result | can | can't | English
+t: 看见 | 看 得 见 | 看 不 见 | (can, can't) see
+t: 找到 | 找 得 到 | 找 不 到 | find
+t: 做 完 | 做 得 完 | 做 不 完 | finish
+t: 看 清楚 | 看 得 清楚 | 看 不 清楚 | see clearly
+t: 进去 | 进 得 去 | 进 不 去 | get in
+t: 回来 | 回 得 来 | 回 不 来 | get back
+- Not *不能* | English speakers want to say *我 不 能 听懂*. Chinese says *我 听 不 懂*. *不 能* is about permission and circumstances, the pattern with *不* in the middle is about whether the action succeeds. Compare *你 不 能 进去* (You can't go in: it isn't allowed) with *我 进 不 去* (I can't get in: the door is locked).
+- Can't or didn't | *我 没 听懂* is about one time: I didn't understand what you just said. *我 听 不 懂* says it is out of my reach: too fast, too hard, a language I don't know. On a bad phone line you say *我 听 不 见* (I can't hear you) or *我 听 不 清楚* (I can't hear you clearly).
+- Questions, and the plain "can" | Ask with *吗* or with both halves: *你 听 得 懂 吗？* or *你 听 得 懂 听 不 懂？* Answer with *听 得 懂* or *听 不 懂*. In statements the version with *不* is far more common. For a plain "I can" people often say *我 能 听懂*, or add *能* on top: *我 能 听 得 懂*.
+- Results that live in this pattern | Some endings hardly occur anywhere else. Learn them with *不* first, because that is how you will hear them. The *了[liǎo]* here is said liǎo, and *着[zháo]* is said zháo.
+t: ending | idea | example | English
+t: 不 了[liǎo] | can't manage, can't be done | 明天 我 去 不 了[liǎo]。 | I can't make it tomorrow.
+t: 不 动 | can't move it, no strength | 我 走 不 动 了。 | I can't walk any further.
+t: 不 起 | can't afford | 这 个 太 贵， 我 买 不 起。 | It's too expensive, I can't afford it.
+t: 不 着[zháo] | can't get there | 我 睡 不 着[zháo]。 | I can't fall asleep.
+t: 不 下 | no room for it | 车 里 坐 不 下 六 个 人。 | Six people won't fit in the car.
+- Whole phrases to know | *来不及* (there isn't enough time) and *来得及* (there is still time), *受不了* (can't stand it), *舍不得* (hate to part with something). *对不起* is one of them too: "I can't face you". They take *了* when the situation is new: *快 走， 来不及 了！* (Hurry, we're running out of time!).
+- Two uses of *得* | In unit 18 *得* led to a judgment: *他 写 得 很 清楚* (He writes clearly). Here it means "can": *他 看 得 清楚* (He can see it clearly). The negatives show the difference: *他 写 得 不 清楚* (He writes unclearly) but *他 看 不 清楚* (He can't see it clearly). The object goes after the whole group or to the front, never inside: *我 听 不 懂 上海话*, or *上海话 我 听 不 懂*.
+- Characters: one sound, five meanings | *青* (qīng, green or blue) lends its sound to a whole family. The part on the left tells you which one you are looking at. About four characters in five are built this way: one part for the meaning, one for the sound.
+t: character | left side | meaning | word
+t: 清 | water | clear | 清楚
+t: 晴 | sun | clear sky | 晴天
+t: 情 | heart | feeling, situation | 事情
+t: 请 | speech | to ask, to invite | 请客
+t: 睛 | eye | (only in the word for eye) | 眼睛
+d: 你 说 得 太 快 了， 我 听 ___ 懂。 (can't) | 不 | -
+d: 坐 在 最 后面， 你 看 ___ 见 吗？ (can you) | 得 | -
+d: 我 的 钥匙 找 不 ___ 了。 (can't find them) | 到 / 着[zháo] | -
+d: 这么 多 菜， 我们 两 个 人 吃 不 ___。 (can't finish it all) | 完 / 了[liǎo] | -
+d: 这 个 箱子 太 重 了， 我 拿 不 ___。 (can't lift it, can't move it) | 动 / 起来 | -
+d: 我 晚上 喝 了 咖啡， 现在 睡 不 ___。 (can't fall asleep) | 着[zháo] | the same 着 as in 睡着
+d: 上海 的 房子 太 贵 了， 我们 买 不 ___。 (can't afford) | 起 | -
+d: 门 锁 了， 我 没有 钥匙， 进 ___。 (can't get in) | 不 去 | 不 能 进去 would mean "not allowed"
+d: 昨天 老师 说 的 话， 我 ___ 听懂。 (didn't, that one time) | 没 / 没有 | one time in the past: 没
+d: 飞机 十 点 起飞， 现在 已经 九 点 半 了， ___ 了！ (there isn't enough time) | 来不及 | -
+d: I can't stand it any more! | 我 受不了 了 / 受不了 了 / 我 真 受不了 了 / 真 受不了 了 / 我 真 的 受不了 了 | -
+d: I can't find my glasses. (眼镜) | 我 找 不 到 我 的 眼镜 / 我 找 不 到 我 的 眼镜 了 / 我 找 不 到 眼镜 / 我 找 不 到 眼镜 了 / 我 的 眼镜 找 不 到 了 / 眼镜 找 不 到 了 / 我 找 不 着[zháo] 我 的 眼镜 了 / 我 的 眼镜 找 不 着[zháo] 了 | -
+d: I can't come tomorrow. (来, with 了) | 我 明天 来 不 了[liǎo] / 明天 我 来 不 了[liǎo] / 我 明天 来 不 了[liǎo] 了 / 明天 我 来 不 了[liǎo] 了 | -
+d: Can you understand Shanghainese? (听, 上海话, 吗) | 你 听 得 懂 上海话 吗？ / 上海话 你 听 得 懂 吗？ / 你 能 听懂 上海话 吗？ / 你 能 听 得 懂 上海话 吗？ | -
+d: I can't see it clearly. | 我 看 不 清楚 / 看 不 清楚 / 我 看 不 清 / 看 不 清 | -
+d: The child can't walk any further. (走) | 孩子 走 不 动 了 / 孩子 走 不 动 / 那 个 孩子 走 不 动 了 / 这 个 孩子 走 不 动 了 | -
+d: He can't get back today. (回来) | 他 今天 回 不 来 / 今天 他 回 不 来 / 他 今天 回 不 来 了 / 今天 他 回 不 来 了 | -
+f: pinyin : 受不了, 来不及, 睡着, 重复, 熟, 声音, 春节
+read: 奶奶 的 话
+> 中国人 常常 开玩笑 说， 温州话 最 难 懂， 外国人 听 不 懂， 中国人 也 听 不 懂。 || Chinese people like to joke that the speech of Wenzhou is the hardest to understand: foreigners can't understand it, and Chinese people can't either.
+> 我 的 女朋友 小文 是 温州人。 今年 春节， 我 第一次 去 她 家。 || My girlfriend Xiaowen is from Wenzhou. This Chinese New Year I went to her home for the first time.
+> 她 父母 会 说 普通话， 可是 奶奶 只 会 说 温州话。 || Her parents speak Mandarin, but Grandma only speaks the Wenzhou dialect.
+> 我 学 了 四 年 中文， 奶奶 的 话 还是 听 不 懂。 || I have studied Chinese for four years, and I still couldn't understand Grandma.
+> 奶奶 也 听 不 懂 我 的 普通话。 我们 坐 在 一起， 只 能 笑。 || Grandma couldn't understand my Mandarin either. We sat together, and all we could do was smile.
+> 吃饭 的 时候， 奶奶 一直 给 我 夹 菜。 “谢谢， 我 吃 不 了[liǎo] 了！” || At dinner Grandma kept putting food in my bowl. "Thank you, I can't eat any more!"
+> 奶奶 听 不 懂， 又 给 了 我 一 个 鸡腿。 || Grandma didn't understand and gave me another chicken leg.
+> 那 天 晚上 我 太 饱 了， 睡 不 着[zháo]， 就 去 客厅 坐坐。 || That night I was too full and couldn't sleep, so I went to sit in the living room.
+> 奶奶 也 睡 不 着[zháo]， 正 坐 在 那儿 喝 茶。 || Grandma couldn't sleep either, and was sitting there drinking tea.
+> 她 想 了 想， 拿出 一 支 笔， 在 纸 上 写： “你 吃饱 了 吗？” || She thought for a moment, took out a pen and wrote on a piece of paper: "Have you had enough to eat?"
+> 我 看 得 懂！ 我 马上 写： “太 饱 了， 所以 睡 不 着[zháo]。” || I could read it! I wrote at once: "Too much, that's why I can't sleep."
+> 她 笑 了， 又 写： “小文 小时候 睡 不 着[zháo]， 我 就 给 她 做 面条。” || She laughed and wrote: "When Xiaowen was little and couldn't sleep, I made her noodles."
+> 她 站 起来， 走 进 厨房。 我 想 写 “不用 了”， 可是 来不及 了。 || She stood up and walked into the kitchen. I wanted to write "No need", but it was too late.
+> 第二 天 早上， 小文 看见 了 桌子 上 的 五 张 纸。 “现在 你 听 得 懂 奶奶 的 话 了？” || The next morning Xiaowen saw the five sheets of paper on the table. "So now you can understand Grandma?"
+> “听 不 懂，” 我 说， “可是 看 得 懂。” || "I can't understand her when I hear her," I said, "but I can when I read her."
+q: Why can't he understand Xiaowen's grandmother? | She only speaks the Wenzhou dialect | She can't hear well / She speaks too fast / She never talks to him
+q: Why couldn't he sleep? | He had eaten too much | It was too noisy / He was sad / He had drunk coffee
+q: How do the two of them manage to talk? | They write to each other | Xiaowen translates / They use a phone / They draw pictures
+q: What does Grandma make for him that night? | Noodles | Tea with milk / A chicken leg / Rice soup
+q: Why does writing work? | The characters are the same, though the speech differs | Grandma studied English / He knows some Wenzhou dialect / She writes pinyin
+talk: You are in a noisy, expensive restaurant with a friend. You can't hear, can't read the menu, can't afford the fish, and there is far too much food. Say so, and ask your friend what he or she can and can't manage.

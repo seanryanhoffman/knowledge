@@ -1,0 +1,76 @@
+name: The weak middle: قَالَ, بَاعَ, نَامَ
+goal: Say I said, I sold, I slept, and use the many everyday verbs built like them
+words: عَادَ, قَادَ, قَامَ, غَابَ, ضَاعَ, ذَاقَ, جَاعَ, صَامَ, قَاسَ, فَازَ, خَانَ, نَالَ, اِخْتَارَ, اِرْتَاحَ, اِشْتَاقَ, اِسْتَعَارَ, اِسْتَفَادَ, أَصَابَ, أَقَامَ, سَاوَمَ, خَسِرَ, رِبْح, بِضَاعَة, مَسَافَة, أَشْبَهَ
+- A letter that turns into ā | Some roots have *w* or *y* in the middle, and these two are too weak to stand between short vowels. In the past they melt into a long *ā*: the root *q-w-l* gives *قَالَ* (he said), *b-y-ʿ* gives *بَاعَ* (he sold). There are only a few dozen such verbs in daily use, but they are among the most common of all: to be, to say, to visit, to live, to sleep, to be afraid.
+- The past: long or short | Arabic does not like a long vowel before two consonants. So the *ā* stays with "he", "she" and "they", whose endings begin with a vowel, and becomes short before *-tu*, *-ta*, *-nā*. The short vowel is *u* for *w* verbs and *i* for the others. The typical mistake is *قَالْتُ*; say *قُلْتُ*.
+t: person | قَالَ | بَاعَ | نَامَ
+t: أَنَا | قُلْتُ | بِعْتُ | نِمْتُ
+t: أَنْتَ | قُلْتَ | بِعْتَ | نِمْتَ
+t: أَنْتِ | قُلْتِ | بِعْتِ | نِمْتِ
+t: هُوَ | قَالَ | بَاعَ | نَامَ
+t: هِيَ | قَالَتْ | بَاعَتْ | نَامَتْ
+t: نَحْنُ | قُلْنَا | بِعْنَا | نِمْنَا
+t: أَنْتُمْ | قُلْتُمْ | بِعْتُمْ | نِمْتُمْ
+t: هُمْ | قَالُوا | بَاعُوا | نَامُوا
+- The present shows the group | Here the vowel is long all the way through, and it is *ū*, *ī* or *ā*. That is why the word list always gives both forms: *قَالَ، يَقُولُ*. If you know the present, you know the short vowel of the past as well.
+t: vowel | verbs | I, in the past
+t: ū | يَقُولُ، يَزُورُ، يَعُودُ، يَقُودُ، يَذُوقُ | قُلْتُ، زُرْتُ، عُدْتُ، قُدْتُ، ذُقْتُ
+t: ī | يَبِيعُ، يَعِيشُ، يَضِيعُ، يَغِيبُ | بِعْتُ، عِشْتُ، ضِعْتُ، غِبْتُ
+t: ā | يَنَامُ، يَخَافُ، يَنَالُ | نِمْتُ، خِفْتُ، نِلْتُ
+- After the little words | After *أَنْ* and *لَنْ* only the last vowel changes: *أُرِيدُ أَنْ أَنَامَ* (I want to sleep). After *لَمْ* the last vowel is gone, two consonants would meet, and the long vowel becomes short again: *لَمْ أَقُلْ* (I did not say), *لَمْ يَبِعْ* (he did not sell), *لَمْ أَنَمْ* (I did not sleep). With "they" the ending is a vowel, so it stays long: *لَمْ يَقُولُوا* (they did not say).
+- Longer verbs do it too | Forms IV, VII, VIII and X follow the same rule, and their short vowel in the past is always *a*. Forms II, III, V and VI are not weak at all: *غَيَّرْتُ* (I changed), *حَاوَلْتُ* (I tried).
+t: form | he, past | I, past | he, present | meaning
+t: IV | أَرَادَ | أَرَدْتُ | يُرِيدُ | to want
+t: IV | أَعَادَ | أَعَدْتُ | يُعِيدُ | to give back
+t: VIII | اِخْتَارَ | اِخْتَرْتُ | يَخْتَارُ | to choose
+t: VIII | اِحْتَاجَ | اِحْتَجْتُ | يَحْتَاجُ | to need
+t: X | اِسْتَطَاعَ | اِسْتَطَعْتُ | يَسْتَطِيعُ | to be able to
+- "No longer" | *عَادَ* means to come back. After *لَمْ* and before a second verb it says that something has stopped: *لَمْ أَعُدْ أُدَخِّنُ* (I no longer smoke), *لَمْ يَعُدْ يَعْمَلُ هُنَا* (He doesn't work here any more). Both verbs change with the person.
+- In Cairo | The pattern is the same, and three verbs that you need every hour belong to it: *رَاح* (to go), *شَاف* (to see), *جَاب* (to bring). They stand for *ذَهَبَ*, *رَأَى* and *أَحْضَرَ*.
+t: Cairo | sound | meaning
+t: رُحْت السُّوق وْجِبْت عِيش | ruḥt is-sūʾ wi-gibt ʿēsh | I went to the market and got bread
+t: شُفْتُه إِمْبَارِح | shuftu mbāriḥ | I saw him yesterday
+t: مَنِمْتِش كُوَيِّس | manimtish kuwayyis | I didn't sleep well
+d: أَنَا ___ لَكَ ذٰلِكَ أَمْسِ. (قَالَ) | قُلْتُ | short u
+d: نَحْنُ ___ السَّيَّارَةَ الْقَدِيمَة. (بَاعَ, past) | بِعْنَا | short i
+d: هِيَ ___ مُبَكِّرًا أَمْسِ. (نَامَ) | نَامَتْ | the ending begins with a vowel: long
+d: هَلْ ___ جَدَّتَكِ أَمْسِ؟ (زَارَ, to a woman) | زُرْتِ | يَزُورُ: short u
+d: هُمْ ___ فِي دِمَشْقَ عَشْرَ سَنَوَات. (عَاشَ, past) | عَاشُوا | -
+d: كُنْتُ وَحْدِي فِي الْبَيْتِ لَيْلًا، فَ___. (خَافَ) | خِفْتُ | يَخَافُ: short i
+d: جَارِي ___ الْفَاكِهَةَ فِي السُّوقِ كُلَّ يَوْم. (بَاعَ, present) | يَبِيعُ | -
+d: أُمِّي ___ السَّيَّارَةَ بِبُطْء. (قَادَ, present) | تَقُودُ | -
+d: يُرِيدُ الطِّفْلُ أَنْ ___. (نَامَ) | يَنَامَ | after أَنْ it stays long
+d: لَمْ ___ أَحَدٌ شَيْئًا. (قَالَ) | يَقُلْ | short after لَمْ
+d: أَنَا ___ اللَّوْنَ الْأَزْرَق. (اِخْتَارَ, past) | اِخْتَرْتُ | short a in the longer verbs
+d: لَمْ ___ أَبِي يَعْمَلُ. (no longer) | يَعُدْ | from عَادَ
+d: I slept well. (جَيِّدًا) | نِمْتُ جَيِّدًا / أَنَا نِمْتُ جَيِّدًا | -
+d: What did you say? (to a man) | مَاذَا قُلْتَ | -
+d: We returned to the hotel at night. (عَادَ; لَيْلًا) | عُدْنَا إِلَى الْفُنْدُقِ لَيْلًا / نَحْنُ عُدْنَا إِلَى الْفُنْدُقِ لَيْلًا / عُدْنَا لَيْلًا إِلَى الْفُنْدُق | -
+d: I wanted to visit you. (to a man) | أَرَدْتُ أَنْ أَزُورَكَ / أَنَا أَرَدْتُ أَنْ أَزُورَكَ / كُنْتُ أُرِيدُ أَنْ أَزُورَكَ | -
+d: She did not sleep. (لَمْ) | لَمْ تَنَمْ / هِيَ لَمْ تَنَمْ | -
+d: I no longer live here. (سَكَنَ) | لَمْ أَعُدْ أَسْكُنُ هُنَا / أَنَا لَمْ أَعُدْ أَسْكُنُ هُنَا | both verbs say "I"
+f: past : قَالَ, بَاعَ, نَامَ, زَارَ, عَاشَ, أَرَادَ, اِخْتَارَ
+f: present : قَالَ, بَاعَ, نَامَ, عَادَ, اِحْتَاجَ
+f: jussive : قَالَ, بَاعَ, نَامَ, كَانَ
+ok: قَالْتُ, يُشْبِهُ, حُنَيْن, حُنَيْنٌ, حُنَيْنٍ, الْحِيرَة, الْحِيرَةِ, خُفّ, خُفًّا, خُفَّ, الْخُفَّ, الْخُفَّانِ, الْخُفَّيْنِ, خُفَّيْنِ, خُفَّيْ, خُفَّا, بِخُفَّيْ, بِخُفٍّ, الْخُفِّ
+read: خُفَّا حُنَيْن
+> كَانَ حُنَيْنٌ يَعِيشُ فِي مَدِينَةِ الْحِيرَةِ فِي الْعِرَاق، وَكَانَ يَبِيعُ الْأَحْذِيَةَ فِي دُكَّانٍ صَغِيرٍ فِي السُّوق. || Hunayn lived in the city of al-Hira in Iraq, and he sold shoes in a small shop in the market.
+> فِي يَوْمٍ مِنَ الْأَيَّامِ جَاءَ رَجُلٌ مِنَ الصَّحْرَاءِ عَلَى جَمَلِهِ، وَأَشَارَ إِلَى خُفَّيْنِ جَمِيلَيْنِ. || One day a man came from the desert on his camel, and he pointed to two fine slippers.
+> قَالَ الرَّجُل: «بِكَمْ هٰذَانِ الْخُفَّانِ؟» قَالَ حُنَيْن: «بِعَشَرَةِ دَرَاهِم.» || The man said: "How much are these two slippers?" Hunayn said: "Ten dirhams."
+> سَاوَمَ الرَّجُلُ سَاعَةً كَامِلَة. قَالَ إِنَّ الْخُفَّيْنِ صَغِيرَانِ، ثُمَّ قَالَ إِنَّهُمَا قَدِيمَانِ، ثُمَّ قَالَ: «لَمْ أَعُدْ أُرِيدُهُمَا»، وَعَادَ إِلَى جَمَلِهِ. || The man haggled for a whole hour. He said the slippers were small, then he said they were old, then he said: "I don't want them any more," and went back to his camel.
+> غَضِبَ حُنَيْنٌ وَقَالَ: «ضَاعَتْ سَاعَةٌ كَامِلَةٌ وَلَمْ أَبِعْ شَيْئًا!» وَفَكَّرَ فِي حِيلَة. أَخَذَ الْخُفَّيْنِ وَرَكِبَ حِصَانَهُ، وَسَارَ فِي طَرِيقٍ قَصِيرٍ إِلَى الصَّحْرَاء. || Hunayn got angry and said: "A whole hour is lost, and I haven't sold anything!" And he thought of a trick. He took the slippers, got on his horse and went by a short road to the desert.
+> وَضَعَ خُفًّا عَلَى الطَّرِيق، وَبَعْدَ مَسَافَةٍ طَوِيلَةٍ وَضَعَ الْخُفَّ الثَّانِي، وَجَلَسَ وَرَاءَ حَجَرٍ كَبِير. || He put one slipper on the road, and after a long distance he put down the second slipper, and he sat behind a big rock.
+> رَأَى الرَّجُلُ الْخُفَّ الْأَوَّلَ فَقَالَ: «هٰذَا يُشْبِهُ خُفَّ حُنَيْن! لٰكِنْ مَاذَا أَفْعَلُ بِخُفٍّ وَاحِد؟» وَتَرَكَهُ. || The man saw the first slipper and said: "This looks like Hunayn's slipper! But what do I do with one slipper?" And he left it.
+> بَعْدَ سَاعَةٍ رَأَى الْخُفَّ الثَّانِي. قَالَ: «لَيْتَنِي أَخَذْتُ الْأَوَّل! سَأَعُودُ إِلَيْهِ، فَلَيْسَ الْمَكَانُ بَعِيدًا.» || An hour later he saw the second slipper. He said: "If only I had taken the first one! I will go back for it, the place is not far."
+> كَانَ الْجَمَلُ مُتْعَبًا، فَتَرَكَهُ الرَّجُلُ هُنَاكَ مَعَ كُلِّ بِضَاعَتِهِ، وَعَادَ يَمْشِي. || The camel was tired, so the man left it there with all his goods and went back on foot.
+> وَجَدَ الْخُفَّ الْأَوَّلَ وَكَانَ سَعِيدًا جِدًّا. لٰكِنَّهُ عِنْدَمَا رَجَعَ لَمْ يَجِدِ الْجَمَل. غَابَ الْجَمَل، وَغَابَ حُنَيْنٌ مَعَهُ! || He found the first slipper and was very happy. But when he returned he did not find the camel. The camel was gone, and Hunayn was gone with it!
+> وَصَلَ الرَّجُلُ إِلَى أَهْلِهِ بَعْدَ يَوْمَيْنِ. سَأَلُوهُ: «أَيْنَ الْجَمَل؟ وَبِمَاذَا عُدْتَ مِنَ الْمَدِينَة؟» || The man reached his people after two days. They asked him: "Where is the camel? And what have you brought back from the city?"
+> قَالَ: «عُدْتُ بِخُفَّيْ حُنَيْن.» || He said: "I have come back with Hunayn's two slippers."
+> وَحَتَّى الْيَوْمَ يَقُولُ الْعَرَبُ عَنْ إِنْسَانٍ تَعِبَ كَثِيرًا وَلَمْ يَنَلْ شَيْئًا: «عَادَ بِخُفَّيْ حُنَيْن.» || And to this day the Arabs say of a person who worked hard and got nothing: "He came back with Hunayn's two slippers."
+q: مَاذَا كَانَ حُنَيْنٌ يَبِيعُ؟ | الْأَحْذِيَة | الْجِمَال / الْمَلَابِس / الْخُبْز
+q: لِمَاذَا غَضِبَ حُنَيْن؟ | سَاوَمَ الرَّجُلُ طَوِيلًا وَلَمْ يَشْتَرِ شَيْئًا | سَرَقَ الرَّجُلُ الْخُفَّيْنِ / نَامَ الْجَمَلُ أَمَامَ الدُّكَّان / خَسِرَ حُنَيْنٌ حِصَانَهُ
+q: لِمَاذَا تَرَكَ الرَّجُلُ الْخُفَّ الْأَوَّل؟ | لِأَنَّهُ خُفٌّ وَاحِدٌ فَقَطْ | لِأَنَّهُ قَدِيم / لِأَنَّهُ صَغِير / لِأَنَّهُ خَافَ
+q: أَيْنَ تَرَكَ الرَّجُلُ جَمَلَهُ؟ | عِنْدَ الْخُفِّ الثَّانِي | عِنْدَ الْخُفِّ الْأَوَّل / أَمَامَ الدُّكَّان / عِنْدَ أَهْلِهِ
+q: مَنْ أَخَذَ الْجَمَل؟ | حُنَيْن | أَهْلُ الرَّجُل / تَاجِرٌ آخَر / لَا أَحَدَ
+q: بِمَاذَا عَادَ الرَّجُلُ إِلَى أَهْلِهِ؟ | بِخُفَّيْنِ فَقَطْ | بِجَمَلَيْنِ / بِمَالٍ كَثِير / بِحِصَانِ حُنَيْن
+talk: You bought something at a market and it turned out to be a bad deal. Tell a friend what you wanted, what the seller said and what you said, what you chose, how much you lost, and what you no longer do since then.

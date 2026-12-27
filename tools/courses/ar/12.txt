@@ -1,0 +1,76 @@
+name: What happened
+goal: Say what you did yesterday and tell a simple story
+words: تَرَكَ, كَسَرَ, رَسَمَ, صَنَعَ, شَرَحَ, بَحَثَ, سَرَقَ, وُلِدَ, حَدَثَ, ظَهَرَ, ذَكَرَ, حَمَلَ, نَزَلَ, صَعِدَ, سَقَطَ, بَكَى, سَلَّمَ, مَاتَ, ثُمَّ, فَـ, فَجْأَةً, أَخِيرًا, اَلْبَارِحَة, قِصَّة, لَحْظَة, مُسَافِر, اَلصِّين, اَلْهِنْد, غَضِبَ
+- The ending says who | In the present the front of the verb changes: *أَكْتُبُ*, *تَكْتُبُ*. In the past the front stays and the end changes: *كَتَبْتُ* (I wrote), *كَتَبْنَا* (we wrote). One form covers "I wrote" and "I have written". Because the ending names the person, you leave *أَنَا* and *نَحْنُ* out unless you stress them.
+t: person | كَتَبَ | meaning
+t: أَنَا | كَتَبْتُ | I wrote
+t: أَنْتَ | كَتَبْتَ | you wrote (a man)
+t: أَنْتِ | كَتَبْتِ | you wrote (a woman)
+t: هُوَ | كَتَبَ | he wrote
+t: هِيَ | كَتَبَتْ | she wrote
+t: نَحْنُ | كَتَبْنَا | we wrote
+t: أَنْتُمْ | كَتَبْتُمْ | you wrote (several)
+t: هُمْ | كَتَبُوا | they wrote
+- The dictionary form is "he wrote" | Word lists give an Arabic verb as *كَتَبَ*, "he wrote", because that is its shortest form. Take off the last *-a* and add the endings. The middle vowel can be *a* or *i*, and it stays: *شَرِبَ* (he drank), *شَرِبْتُ* (I drank). Longer verbs take the same endings: *سَافَرْتُ* (I traveled), *تَكَلَّمْنَا* (we spoke), *شَاهَدُوا* (they watched).
+- Four words that look alike | Without vowel signs *كَتَبْتُ*, *كَتَبْتَ*, *كَتَبْتِ* and *كَتَبَتْ* are all written the same way. Readers tell them apart by the sentence, so in speech say the last vowel clearly. *كَتَبُوا* ends in an alif that nobody pronounces.
+- Verb first, and then it is singular | A story likes to start with the verb: *وَصَلَ الْقِطَار* (The train arrived). A verb that stands before its subject only shows he or she, even for a crowd: *خَرَجَ النَّاس* (The people went out). After the subject it agrees in full: *النَّاس خَرَجُوا*. Before *الـ*, *-at* gets a helping vowel: *وَصَلَتِ الطَّائِرَة* (The plane arrived).
+- Verbs that lose a letter | Some of the most common verbs are shorter with "I", "you" and "we". The rule comes in units 26 and 27. For now learn "he" and "I" together, like two words.
+t: he | I | meaning of "I"
+t: قَالَ | قُلْتُ | I said
+t: زَارَ | زُرْتُ | I visited
+t: نَامَ | نِمْتُ | I slept
+t: جَاءَ | جِئْتُ | I came
+t: رَأَى | رَأَيْتُ | I saw
+t: اِشْتَرَى | اِشْتَرَيْتُ | I bought
+- Did not | To say what did not happen, use *لَمْ* and the verb in the present, not the past. The *-u* at the end drops: *أَكْتُبُ*, *لَمْ أَكْتُبْ* (I didn't write). The *-na* of "they" drops too: *يَكْتُبُونَ*, *لَمْ يَكْتُبُوا*. *لَمْ كَتَبْتُ* is wrong. You will also hear *مَا كَتَبْتُ*, which means the same and does take the past.
+t: did | did not
+t: أَكَلْتُ | لَمْ آكُلْ
+t: ذَهَبَ | لَمْ يَذْهَبْ
+t: فَهِمَتْ | لَمْ تَفْهَمْ
+t: وَجَدْنَا | لَمْ نَجِدْ
+t: خَرَجُوا | لَمْ يَخْرُجُوا
+- When, and what came next | *أَمْسِ* is yesterday, *اَلْبَارِحَة* last night. "Ago" is *قَبْلَ* and stands before the time: *قَبْلَ سَاعَة* (an hour ago). *مُنْذُ سَاعَة* is heard as well. String events together with *وَ*, with *ثُمَّ* (then, after that) or with *فَـ* (and so, right after), which is glued to the next word: *سَقَطَ فَبَكَى* (He fell and so he cried).
+- In Cairo: what did you do? | The endings are nearly the same, but the last short vowels fall off, so "I" and "you" (a man) sound alike. "Not" is again *مَـ* before and *ـش* after.
+t: Egyptian | sound | meaning
+t: كَتَبْت | katabt | I wrote; you wrote (a man)
+t: كَتَبِت | katabit | she wrote
+t: كَتَبُوا | katabu | they wrote
+t: رُحْت فِين إِمْبَارِح؟ | ruḥt fēn imbāriḥ? | Where did you go yesterday? (to a man)
+t: مَفْهِمْتِش | mafhimtish | I didn't understand
+d: أَنَا ___ رِسَالَة. (كَتَبَ) | كَتَبْتُ | I: -tu
+d: سَارَة ___ إِلَى السُّوق. (ذَهَبَ) | ذَهَبَتْ | she: -at
+d: نَحْنُ ___ الْقَهْوَة. (شَرِبَ) | شَرِبْنَا | we: -nā
+d: هَلْ ___ الْبَاب يَا أَحْمَد؟ (فَتَحَ) | فَتَحْتَ | to a man: -ta
+d: هَلْ ___ الدَّرْس يَا لَيْلَى؟ (فَهِمَ) | فَهِمْتِ | to a woman: -ti
+d: النَّاس ___ مِنَ الْمَطْعَم. (خَرَجَ) | خَرَجُوا | after the subject: they
+d: ___ النَّاس مِنَ الْمَطْعَم. (خَرَجَ) | خَرَجَ | before the subject: singular
+d: ___ الطَّائِرَة قَبْلَ سَاعَة. (وَصَلَ) | وَصَلَتِ | feminine, with a helping vowel before الـ
+d: أَنَا لَمْ ___ فِيلْمًا أَمْسِ. (شَاهَدَ) | أُشَاهِدْ | after لَمْ the present without -u
+d: هُمْ لَمْ ___ إِلَى الْمَدْرَسَة. (ذَهَبَ) | يَذْهَبُوا | -ūna becomes -ū
+d: ___ سَاعَة شَرِبْتُ الشَّاي. (ago) | قَبْلَ / مُنْذُ | stands before the time
+d: I drank coffee. | شَرِبْتُ الْقَهْوَة / شَرِبْتُ قَهْوَة / أَنَا شَرِبْتُ الْقَهْوَة / أَنَا شَرِبْتُ قَهْوَة | -
+d: She opened the window. | فَتَحَتِ النَّافِذَة / هِيَ فَتَحَتِ النَّافِذَة / فَتَحَتِ الشُّبَّاك / هِيَ فَتَحَتِ الشُّبَّاك | helping vowel before الـ
+d: I didn't understand the question. (لَمْ) | لَمْ أَفْهَمِ السُّؤَال / أَنَا لَمْ أَفْهَمِ السُّؤَال | helping vowel before الـ
+d: We traveled to Egypt a month ago. | سَافَرْنَا إِلَى مِصْر قَبْلَ شَهْر / قَبْلَ شَهْر سَافَرْنَا إِلَى مِصْر / سَافَرْنَا إِلَى مِصْر مُنْذُ شَهْر / نَحْنُ سَافَرْنَا إِلَى مِصْر قَبْلَ شَهْر | -
+d: What did you do yesterday? (to a man) | مَاذَا فَعَلْتَ أَمْسِ / مَاذَا عَمِلْتَ أَمْسِ | -
+d: I saw your sister yesterday. (to a woman) | رَأَيْتُ أُخْتَكِ أَمْسِ / أَمْسِ رَأَيْتُ أُخْتَكِ / شَاهَدْتُ أُخْتَكِ أَمْسِ / أَمْسِ شَاهَدْتُ أُخْتَكِ | -
+d: He didn't write the letter. (لَمْ) | لَمْ يَكْتُبِ الرِّسَالَة / هُوَ لَمْ يَكْتُبِ الرِّسَالَة | -
+f: past : كَتَبَ, شَرِبَ, خَرَجَ, سَافَرَ, تَكَلَّمَ
+ok: بَطُّوطَة
+read: اِبْن بَطُّوطَة
+> وُلِدَ اِبْن بَطُّوطَة فِي مَدِينَة طَنْجَة فِي الْمَغْرِب. فِي سَنَة 1325 تَرَكَ أُسْرَتَهُ وَخَرَجَ مِنْ بَيْتِهِ وَحْدَهُ. || Ibn Battuta was born in the city of Tangier in Morocco. In the year 1325 he left his family and set out from his home alone.
+> كَانَ عُمْرُهُ 21 سَنَة، وَأَرَادَ السَّفَر إِلَى مَكَّة. || He was 21 years old and wanted to travel to Mecca.
+> فِي الطَّرِيق وَصَلَ إِلَى مَدِينَة تُونِس مَعَ نَاس كَثِير. || On the way he arrived at the city of Tunis with many people.
+> خَرَجَ أَهْل الْمَدِينَة، وَسَلَّمُوا عَلَى الْمُسَافِرِينَ وَسَأَلُوا عَنْ حَالِهِمْ. || The people of the city came out, greeted the travelers and asked how they were.
+> لٰكِنْ لَمْ يُسَلِّمْ أَحَد عَلَى اِبْن بَطُّوطَة، وَلَمْ يَعْرِفْ أَحَد اسْمَهُ. فَبَكَى. || But nobody greeted Ibn Battuta, and nobody knew his name. So he cried.
+> نَظَرَ إِلَيْهِ رَجُل وَفَهِمَ، فَسَلَّمَ عَلَيْهِ وَتَكَلَّمَ مَعَهُ وَدَخَلَ مَعَهُ الْمَدِينَة. || A man looked at him and understood, so he greeted him, talked with him and entered the city with him.
+> بَعْدَ مَكَّة لَمْ يَرْجِعْ إِلَى بَيْتِهِ. زَارَ الْعِرَاق وَالْيَمَن، ثُمَّ سَافَرَ إِلَى الْهِنْد. عَمِلَ هُنَاكَ قَاضِيًا عِنْدَ الْمَلِك. وَزَارَ الصِّين أَيْضًا. || After Mecca he did not go back home. He visited Iraq and Yemen, then he traveled to India. He worked there as a judge for the king. And he visited China too.
+> رَجَعَ إِلَى الْمَغْرِب أَخِيرًا بَعْدَ 24 سَنَة، لٰكِنَّهُ لَمْ يَجِدْ أُمَّهُ. مَاتَتْ قَبْلَ وَقْت قَصِير. || He finally returned to Morocco after 24 years, but he did not find his mother. She had died a short time before.
+> ثُمَّ جَلَسَ مَعَ كَاتِب وَتَكَلَّمَ عَنْ رِحْلَتِهِ، وَكَتَبَ الْكَاتِب كُلّ شَيْء. || Then he sat down with a writer and talked about his journey, and the writer wrote everything down.
+> فِي تُونِس لَمْ يَعْرِفْ أَحَد اسْمَهُ. وَالْيَوْمَ يَعْرِفُ كُلّ الْعَرَب اِبْن بَطُّوطَة. || In Tunis nobody knew his name. And today all Arabs know Ibn Battuta.
+q: Where did Ibn Battuta want to go at first? | To Mecca | To China / To India / To Tunis
+q: Why did he cry in Tunis? | Nobody greeted him | He was sick / He lost his money / His mother died
+q: How long was it before he came back to Morocco? | 24 years | A few months / A year / 21 years
+q: Whom did he not find when he came home? | His mother | His brother / His friend / The writer
+q: How did his journey become a book? | He told it to a writer | He wrote it in China / His mother wrote it / The man in Tunis wrote it
+talk: A friend calls and asks about your weekend. Tell the friend, step by step, where you went, what you ate and whom you saw, and two things you planned but did not do.

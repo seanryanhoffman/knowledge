@@ -1,0 +1,64 @@
+name: Saying no and asking questions
+goal: Say no, never and nothing, and ask who, what, where, when and why
+words: ne, pas, plus, jamais, rien, personne, pas du tout, que, qui, quoi, quel, quand, pourquoi, parce, combien, est-ce que, si, peut-être, alors, encore, déjà, chose, quelque chose, quelqu'un, mot, réponse, argent, noir, vrai, sûr, dos, prénom, numéro, adresse, clair, dictionnaire, donc, ouvert, fermé, quelque, chaque, phrase, page, article, information
+- Not: ne ... pas | "Not" has two parts that wrap around the verb: *Je ne parle pas allemand* (I don't speak German). Before a vowel *ne* becomes *n'*: *Il n'est pas ici*. There is no "don't" or "doesn't". When people talk, they usually drop the *ne* and keep the *pas*: *Je parle pas allemand*. Expect to hear that all day, but write both parts.
+- Not a: pas de | After a negative, *un*, *une* and *des* all turn into *de*, or *d'* before a vowel: *J'ai un chien*, but *Je n'ai pas de chien* (I don't have a dog). *Il y a des enfants* becomes *Il n'y a pas d'enfants*. *Le*, *la* and *les* stay: *Je n'écoute pas la radio*. So does everything after *être*: *Ce n'est pas un problème*.
+- Never, nothing, nobody | These words take the place of *pas*, so don't add it. "Je ne mange pas rien" is wrong. *Personne* and *rien* can also start the sentence, and *ne* stays: *Personne ne travaille ici*. *Encore* (still) goes with *ne ... plus*: *Tu habites encore à Lyon ? Non, je n'habite plus à Lyon.* This *plus* is said (plü), without the s.
+t: French | English | example
+t: ne ... pas | not | Je ne mange pas.
+t: ne ... jamais | never | Je ne mange jamais ici.
+t: ne ... plus | not anymore | Je n'ai plus faim.
+t: ne ... rien | nothing | Je ne mange rien.
+t: ne ... personne | nobody | Il n'y a personne.
+t: pas encore | not yet | Je ne mange pas encore.
+- Three ways to ask | All three mean "Do you speak English?" The first is the most common in conversation. The second, with *est-ce que* (es-kuh) in front of an ordinary sentence, is right everywhere, so use it when in doubt. The third turns verb and pronoun around and belongs to careful speech and writing. There, *il*, *elle* and *on* get a *-t-* after a vowel, only for the sound: *Parle-t-il anglais ?*
+t: how | example
+t: with your voice | Vous parlez anglais ?
+t: with est-ce que | Est-ce que vous parlez anglais ?
+t: turned around | Parlez-vous anglais ?
+- Question words | They stand in front of *est-ce que*: *Où est-ce que tu habites ?* Among friends they often go to the end instead: *Tu habites où ?* In writing you will meet *Où habites-tu ?* The noun after *combien* needs *de*: *Combien d'enfants avez-vous ?* In *quand est-ce que* the d is said as a t: (kahⁿ-tes-kuh).
+t: French | English | example
+t: où | where | Où est-ce que tu travailles ?
+t: quand | when | Quand est-ce que tu arrives ?
+t: comment | how | Comment est-ce que tu voyages ?
+t: pourquoi | why | Pourquoi est-ce que tu chantes ?
+t: combien | how much, how many | Combien de frères as-tu ?
+t: qui | who | Qui parle ?
+- What: qu'est-ce que or quoi | "What" at the start of a question is *qu'est-ce que* (kes-kuh): *Qu'est-ce que tu cherches ?* (What are you looking for?) At the end of a casual question it is *quoi*: *Tu cherches quoi ?* Before a noun, "what" or "which" is *quel*, and it agrees: *quel livre*, *quelle maison*, *quels livres*, *quelles maisons*. All four sound the same (kel). *Quel* also goes with *être*: *Quel est votre nom ?*
+- Answers | *Pourquoi ?* is answered with *parce que* (because), or *parce qu'* before a vowel. When someone asks you a question with "not" in it and you disagree, "yes" is not *oui* but *si*: *Tu n'as pas faim ? Si !* (You're not hungry? Yes, I am!) "I don't know" is *Je ne sais pas*, which in quick speech shrinks to something like (shay pah).
+d: Je ___ parle pas allemand. (not, first part) | ne | -
+d: Il n'est ___ français. (not, second part) | pas | -
+d: Nous n'avons pas ___ chien. (a) | de | un becomes de after pas
+d: Elle n'a pas ___ enfants. (any) | d' | de before a vowel
+d: Ce n'est pas ___ problème. (a) | un | after être nothing changes
+d: Il ne travaille ___. (never) | jamais | jamais takes the place of pas
+d: Je ne mange ___. (nothing) | rien | -
+d: Il n'y a ___ dans la maison. (nobody) | personne | -
+d: ___ est-ce que tu habites ? (where) | Où | -
+d: ___ âge avez-vous ? (what) | Quel | âge is masculine
+d: ___ d'enfants ont-ils ? (how many) | Combien | -
+d: Tu n'as pas faim ? — ___, j'ai très faim ! (yes) | Si | yes after a question with not
+d: I don't have a car. | Je n'ai pas de voiture / J'ai pas de voiture | -
+d: I don't know. | Je ne sais pas / Je sais pas / J'sais pas | -
+d: Do you speak English? (to a stranger, with est-ce que) | Est-ce que vous parlez anglais ? | -
+d: What are you looking for? (to a friend) | Qu'est-ce que tu cherches ? / Tu cherches quoi ? / Que cherches-tu ? | "for" is inside chercher
+d: Why are you sad? (to a friend, with est-ce que) | Pourquoi est-ce que tu es triste ? | -
+d: She doesn't work anymore. | Elle ne travaille plus / Elle travaille plus | plus takes the place of pas
+read: Aux objets trouvés
+> Employée: Bonjour, monsieur. Qu'est-ce que vous cherchez ? || Clerk: Good morning, sir. What are you looking for?
+> Homme: Bonjour. Je ne trouve pas mon sac. || Man: Good morning. I can't find my bag.
+> Employée: Est-ce qu'il est grand ? || Clerk: Is it big?
+> Homme: Non, il n'est pas très grand. Il est noir. || Man: No, it isn't very big. It's black.
+> Employée: Et qu'est-ce qu'il y a dans votre sac ? || Clerk: And what is there in your bag?
+> Homme: Il y a un livre et des clés. || Man: There is a book and some keys.
+> Employée: Il n'y a pas d'argent ? || Clerk: Is there no money?
+> Homme: Non, je n'ai jamais d'argent dans mon sac. || Man: No, I never have any money in my bag.
+> Employée: Vous n'avez pas de téléphone ? || Clerk: You don't have a phone?
+> Homme: Si, mais il est dans le sac ! || Man: Yes, I do, but it's in the bag!
+> Employée: Une question, monsieur. Qu'est-ce que vous avez sur le dos ? || Clerk: One question, sir. What do you have on your back?
+> Homme: Sur le dos ? Rien... Oh ! C'est mon sac ! || Man: On my back? Nothing... Oh! It's my bag!
+q: What is the man looking for? | His bag | His phone / His book / His keys
+q: What does he never carry in it? | Money | Keys / A book / A phone
+q: What does he answer when she asks if he has no phone? | Yes, he has one | No, he hasn't / He doesn't know / He never answers
+q: Where is the bag? | On his back | On the bus / On a chair / With the clerk
+talk: You have lost something in Paris and go to the lost-and-found office. Say what you don't have anymore, answer the clerk's questions, say no several times, and ask at least three questions yourself.

@@ -1,0 +1,63 @@
+name: The subjunctive: feelings, doubt and bien que
+goal: React to news, doubt things, and say what for and in spite of what
+words: bien que, afin, doute, surprendre, surpris, étonner, étonné, étrange, incroyable, honte, craindre, évident, évidemment, malheureusement, heureusement, sentiment, émotion, stupide, inscrire, inscription, chiffre, supprimer, fermeture, maire, ministère, manifester, scolaire, moyen, primaire, faute, humour, officiellement, naturellement
+- Reacting to something | When you say how you feel about what someone else does, that thing takes the subjunctive: *Je suis content que tu sois là* (I'm glad you're here). It is a fact, but you are not reporting it, you are reacting to it. The same with *triste*, *désolé*, *surpris*, *avoir peur* and *ça m'étonne* (it surprises me): *J'ai peur qu'il pleuve* (I'm afraid it will rain).
+- Same person: *de* | If you react to something you do yourself, use *de* and the infinitive: *Je suis content de te voir* (I'm glad to see you), *J'ai peur de tomber* (I'm afraid of falling).
+- Judging or stating | *C'est* and an adjective takes the subjunctive when it judges or calls something only possible. When it says "this is so", the verb stays normal. Watch the pair at the bottom: French treats "probable" as nearly certain.
+t: judging: subjunctive | stating: indicative
+t: c'est dommage que | c'est vrai que
+t: c'est normal que | c'est sûr que
+t: c'est bizarre que | il est clair que
+t: il est possible que | il est probable que
+- I think, I don't think | *Croire* and *penser* say what you hold to be true, so no subjunctive: *Je crois qu'elle a raison* (I think she's right). Put them in the negative and it appears: *Je ne crois pas qu'elle ait raison*. *Douter* (to doubt) always takes it: *Je doute qu'il vienne* (I doubt he'll come). But *se douter* means "to suspect" and does not: *Je me doute qu'il ment* (I suspect he's lying).
+- Small words that need it | After these the verb is always in the subjunctive. They speak of a goal, a limit, or something that does not stop you.
+t: word | meaning | example
+t: pour que | so that | Je l'écris pour que tu le saches.
+t: bien que | although | Bien qu'il soit tard, je reste.
+t: avant que | before | Rentre avant qu'il pleuve.
+t: sans que | without | Il est parti sans que je le voie.
+t: jusqu'à ce que | until | Attends jusqu'à ce que je revienne.
+t: à condition que | provided that | Je viens à condition que tu viennes aussi.
+- Small words that don't | *Parce que*, *pendant que*, *dès que*, *depuis que* and *après que* tell what is or was so, and take normal tenses. *Même si* (even if, even though) does too. It is an easy way around *bien que*: *Même s'il est tard, je reste*.
+- Pairs with and without *que* | When both halves have the same subject, use the short partner and an infinitive: *pour que* and *pour*, *avant que* and *avant de*, *sans que* and *sans*. *Il est parti sans dire au revoir* (He left without saying goodbye), *Lave-toi les mains avant de manger* (Wash your hands before eating).
+- A *ne* that means nothing | In careful French you will meet *avant qu'il ne parte* or *j'ai peur qu'il ne tombe*. This *ne* does not say "not". You can always leave it out.
+d: Je suis content que tu ___ là. (être) | sois | a reaction
+d: C'est dommage que vous ___ si tôt. (partir) | partiez | -
+d: J'ai peur qu'il ne ___ pas venir. (pouvoir) | puisse | -
+d: Je crois que Léa ___ raison. (avoir) | a | positive croire: no subjunctive
+d: Je ne crois pas que Léa ___ raison. (avoir) | ait | now the subjunctive
+d: C'est vrai qu'il ___ froid ici. (faire) | fait | stating a fact
+d: Ça m'étonne qu'elle ne ___ pas la réponse. (savoir) | sache | -
+d: Bien qu'elle ___ malade, elle travaille. (être) | soit | always after bien que
+d: Range ta chambre avant que ta mère ___. (revenir) | revienne | -
+d: Je suis désolé ___ être en retard. (link word) | d' | same person: de
+d: Il est parti sans ___ au revoir. (dire) | dire | same subject: infinitive
+d: Même s'il ___ tard, on continue. (être) | est | même si: normal tense
+d: I'm glad to see you. (tu, content, a man speaking) | Je suis content de te voir | -
+d: I don't think it's possible. (penser, ce) | Je ne pense pas que ce soit possible / Je ne pense pas que ça soit possible | -
+d: It's a shame he doesn't want to come. | C'est dommage qu'il ne veuille pas venir | -
+d: I doubt that she knows him. | Je doute qu'elle le connaisse | -
+d: I'm speaking slowly so that you understand. (vous, lentement) | Je parle lentement pour que vous compreniez / Je parle lentement afin que vous compreniez | -
+d: It's possible that he is at home. (il est, à la maison) | Il est possible qu'il soit à la maison | possible takes it, probable does not
+f: present subjunctive : pouvoir, savoir, vouloir, connaître, dire, partir, voir, mettre
+ok: Crêts, Belledonne, Dolly, Grenoble
+read: Quinze nouveaux élèves
+> Crêts-en-Belledonne est un village des Alpes, près de Grenoble. || Crêts-en-Belledonne is a village in the Alps, near Grenoble.
+> En mars 2019, les parents d'élèves apprennent une mauvaise nouvelle : il est probable que l'école va perdre une de ses onze classes. || In March 2019, the pupils' parents get some bad news: the school will probably lose one of its eleven classes.
+> Pourquoi ? Il y avait 266 élèves, et maintenant il n'y en a plus que 261. || Why? There used to be 266 pupils, and now there are only 261.
+> Les parents ont peur que les autres classes soient trop pleines. Ils parlent, ils écrivent, mais ils doutent qu'on les écoute. || The parents are afraid that the other classes will be too full. They talk, they write, but they doubt that anyone is listening.
+> Alors, un mardi matin de mai, un paysan arrive à l'école avec son chien et une cinquantaine de moutons. || So, one Tuesday morning in May, a farmer arrives at the school with his dog and about fifty sheep.
+> Les enfants sont ravis qu'il y ait une fête. Mais ce n'est pas une fête, c'est une inscription. || The children are delighted that there is a party. But it isn't a party, it's an enrollment.
+> Devant tout le monde, quinze moutons deviennent « officiellement » des élèves. || In front of everyone, fifteen sheep "officially" become pupils.
+> Ils ont même leur papier de naissance, pour que tout soit en ordre. Sur la liste, on lit par exemple le nom de Dolly. || They even have their birth certificates, so that everything is in order. On the list you can read, for instance, the name of Dolly.
+> Pour le ministère, disent les parents, il n'y a que les chiffres qui comptent. Eh bien, voilà des chiffres : quinze élèves de plus ! || For the ministry, the parents say, only the numbers count. Well, here are some numbers: fifteen more pupils!
+> Le maire trouve que c'est une bonne idée. || The mayor thinks it's a good idea.
+> Bien que l'histoire fasse rire, la question est sérieuse. Dans un village, quand une classe ferme, les familles partent, et les magasins ferment aussi. || Although the story makes people laugh, the question is serious. In a village, when a class closes, families leave, and the stores close too.
+> Des journaux du monde entier en ont parlé. || Newspapers all over the world wrote about it.
+> Il n'est pas sûr que Dolly sache lire un jour. Mais, ce matin-là, ce sont les moutons qui ont donné la leçon. || It isn't certain that Dolly will ever know how to read. But that morning it was the sheep who gave the lesson.
+q: Quelle est la mauvaise nouvelle de mars ? | L'école va perdre une classe | Le maire quitte le village / Les moutons sont malades / Une classe est trop bruyante
+q: Pourquoi les parents ont-ils peur ? | Les classes seront trop pleines | Leurs enfants n'aiment pas les animaux / L'école est loin / Le chien est dangereux
+q: Que font les moutons à l'école ? | On les inscrit comme élèves | Ils mangent les livres / Ils dorment dans la cour / Ils jouent dans un film
+q: Combien de moutons sont sur la liste ? | Quinze | Onze / Cinquante / 261
+q: Pourquoi la question est-elle sérieuse ? | Sans école, un village perd ses familles | Les moutons coûtent cher / Les enfants ne savent pas lire / Les journaux racontent des histoires
+talk: A friend tells you three surprising pieces of news: a new job, a move abroad and a wedding. React to each one, say what makes you happy, what you are afraid of and what you don't believe, and say what you will do so that you don't lose touch.

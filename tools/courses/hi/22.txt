@@ -1,0 +1,58 @@
+name: I have to, you should
+goal: Say what you have to do, should do and were forced to do
+words: नियम, क़ानून, कर्तव्य, मजबूरी, ज़िम्मेदार, लाइसेंस, फ़ीस, रसीद, हस्ताक्षर, फ़ाइल, बैठक, मीटिंग, बॉस, वेतन, कर्मचारी, अनुमति, सख़्त, अनिवार्य, आवश्यक, सफ़ाई, बीमा, टैक्स, सूची, चेतावनी, सरकारी, ज़िंदा, साबित, अधिकार, पेंशन, विधवा, के ख़िलाफ़, कम से कम, चुनाव, अधिकारी, उधार
+- Something to do: मुझे जाना है | When there is something to do, the person takes *को* and the verb stays in its dictionary form with *है*: *मुझे जाना है* is "I have to go", word for word "to me going is". It covers "have to", "need to" and often "want to": it is on your list. *मैं जाना है* is the typical mistake, because in English "I" is the subject.
+- The verb looks at the thing | If there is an object, *-ना* changes with it like an adjective, and *है* follows too. Without an object it stays *-ना है*. You will also hear people who always say *-ना*, but the standard is this:
+t: thing | sentence | English
+t: masculine, one | मुझे फ़ॉर्म भरना है। | I have to fill in the form.
+t: masculine, several | मुझे दो फ़ॉर्म भरने हैं। | I have to fill in two forms.
+t: feminine, one | मुझे चिट्ठी लिखनी है। | I have to write a letter.
+t: feminine, several | मुझे दो चिट्ठियाँ लिखनी हैं। | I have to write two letters.
+- You should: चाहिए | You know *मुझे चाय चाहिए* (I want tea). After a verb *चाहिए* means "should": *आपको आराम करना चाहिए* (You should rest). It is for advice and duty. *चाहिए* has no other forms for persons; for several things some people write *चाहिएँ*, most leave it as it is.
+- You should have | Add *था*, and it means that the thing did not happen: *तुम्हें मुझे बताना चाहिए था* (You should have told me). It follows the object: *मुझे रसीद लानी चाहिए थी* (I should have brought the receipt).
+- No choice: पड़ना | *पड़ना* (to fall) says that circumstances force you, whether you like it or not. In the past it also tells you that the thing was really done: *मुझे वापस जाना पड़ा* (I had to go back, and I did).
+t: when | example | English
+t: always | मुझे पाँच बजे उठना पड़ता है। | I have to get up at five.
+t: it happened | मुझे इंतज़ार करना पड़ा। | I had to wait.
+t: it will | आपको फ़ीस देनी पड़ेगी। | You will have to pay a fee.
+- Was supposed to | *मुझे जाना था* says what the plan was, and leaves open what came of it: *मुझे कल मीटिंग में जाना था, लेकिन मैं भूल गया* (I was supposed to go to the meeting yesterday, but I forgot). For the future there is *होगा*, a little calmer than *पड़ेगा*: *आपको कल आना होगा* (You will have to come tomorrow).
+- Not | *नहीं जाना चाहिए* is "should not go". *मुझे नहीं जाना* is firm: "I don't want to go, I'm not going". English "don't have to" is something else again: *जाना ज़रूरी नहीं है* or *जाने की ज़रूरत नहीं है* (There is no need to go).
+d: ___ कल बहुत जल्दी उठना है। (मैं) | मुझे / मुझको | the person takes को
+d: बॉस ___ एक मीटिंग में जाना है। (the small word) | को | -
+d: मीना को एक चिट्ठी ___ है। (लिखना) | लिखनी | चिट्ठी is feminine
+d: आज मुझे तीन फ़ॉर्म ___ हैं। (भरना) | भरने | masculine, several
+d: आपको ज़्यादा पानी ___ चाहिए। (पीना) | पीना | पानी is masculine
+d: तुम्हें झूठ नहीं बोलना ___। (should) | चाहिए | advice
+d: तुम्हें मुझे पहले बताना चाहिए ___। (should have) | था | it didn't happen
+d: राहुल को रोज़ पाँच बजे उठना ___ है। (पड़ना) | पड़ता | he has no choice
+d: बस नहीं आई, इसलिए हमें पैदल जाना ___। (पड़ना: and we did) | पड़ा | it really happened
+d: लाइसेंस के लिए आपको फ़ीस देनी ___। (पड़ना: will have to) | पड़ेगी | फ़ीस is feminine
+d: छुट्टी के लिए बॉस से अनुमति ___ पड़ती है। (लेना) | लेनी | अनुमति is feminine
+d: मुझे कल बैंक जाना ___, लेकिन मैं भूल गया। (was supposed to) | था | the plan only
+d: You should rest. (आप, आराम करना) | आपको आराम करना चाहिए | -
+d: I had to wait. (इंतज़ार करना, पड़ना) | मुझे इंतज़ार करना पड़ा | -
+d: Meena has to buy two books. (है) | मीना को दो किताबें ख़रीदनी हैं | feminine, several
+d: The children shouldn't play here. | बच्चों को यहाँ नहीं खेलना चाहिए / बच्चों को यहाँ खेलना नहीं चाहिए / यहाँ बच्चों को नहीं खेलना चाहिए / यहाँ बच्चों को खेलना नहीं चाहिए | बच्चों before को
+d: You will have to come tomorrow. (आप, होगा) | आपको कल आना होगा / कल आपको आना होगा | -
+d: I have to go now. (अब, है) | मुझे अब जाना है / अब मुझे जाना है | no object, so -ना है
+f: present : पड़ना, भरना, लिखना
+ok: चाहिएँ, बिहारी, राजीव, गांधी, मृतक, मरे
+read: काग़ज़ पर मरा हुआ आदमी
+> लाल बिहारी उत्तर प्रदेश के एक गाँव के किसान थे। क़रीब 1975 में उन्हें बैंक से उधार लेना था। || Lal Bihari was a farmer from a village in Uttar Pradesh. Around 1975 he needed to take a loan from the bank.
+> इसके लिए उन्हें एक सरकारी काग़ज़ लाना था। || For this he had to bring a government paper.
+> दफ़्तर में एक अधिकारी ने पुरानी फ़ाइल खोली। उसमें लिखा था कि लाल बिहारी मर चुके हैं! || In the office an official opened an old file. It said there that Lal Bihari was dead!
+> लाल बिहारी के अनुसार, उनके एक रिश्तेदार को उनकी ज़मीन चाहिए थी, और उसने किसी को पैसे दिए थे। || By Lal Bihari's account, one of his relatives had wanted his land and had given someone money.
+> अब लाल बिहारी को साबित करना था कि वे ज़िंदा हैं। लेकिन दफ़्तर में फ़ाइल आदमी से ज़्यादा सच्ची थी। || Now Lal Bihari had to prove that he was alive. But in the office the file was truer than the man.
+> उन्होंने सोचा: "सरकार को मेरा नाम दोबारा लिखना पड़ेगा।" || He thought: "The government will have to write my name again."
+> पहले उन्होंने अपनी पत्नी के लिए पेंशन माँगी, क्योंकि काग़ज़ पर वे विधवा थीं। || First he asked for a pension for his wife, because on paper she was a widow.
+> 1980 में उन्होंने अपने नाम में एक शब्द जोड़ा: "मृतक", यानी मरा हुआ आदमी। || In 1980 he added a word to his name: "Mritak", that is, dead man.
+> 1989 में उन्होंने प्रधानमंत्री राजीव गांधी के ख़िलाफ़ चुनाव लड़ा। वे हार गए, लेकिन उन्हें जीतना नहीं था। उन्हें बस सूची में अपना नाम देखना था। || In 1989 he ran for election against Prime Minister Rajiv Gandhi. He lost, but he didn't need to win. He only needed to see his name on the list.
+> इस बीच उन्हें कम से कम सौ और लोग मिले। वे भी ज़िंदा थे, लेकिन काग़ज़ पर नहीं। लाल बिहारी ने उनके साथ एक संघ बनाया: मृतक संघ। || In the meantime he found at least a hundred more people. They too were alive, but not on paper. With them Lal Bihari made an association: the Association of the Dead.
+> आख़िर 1994 में सरकार को मानना पड़ा कि लाल बिहारी ज़िंदा हैं। || Finally, in 1994, the government had to admit that Lal Bihari was alive.
+> उन्हें लगभग बीस साल इंतज़ार करना पड़ा था। फिर भी उन्होंने अपना नाम नहीं बदला। वे आज भी लाल बिहारी मृतक हैं। || He had had to wait for almost twenty years. Even so he did not change his name. He is still Lal Bihari Mritak today.
+q: Why did Lal Bihari go to the office? | He needed a paper for a loan | He wanted to sell his land / He was looking for a job / His wife was sick
+q: What did the old file say? | That he was dead | That he had no land / That he was in prison / That he had left the village
+q: Why did he ask for a pension for his wife? | On paper she was a widow | She was very old / She worked for the government / She had lost her land
+q: Why did he run in the election? | To get his name on an official list | To become prime minister / To help his relative / To earn money
+q: What did he do with his name in the end? | He kept "dead man" in it | He gave it to the association / He took his wife's name / He changed it back
+talk: You start a new job in an office in Delhi. Ask your boss what you have to do every day, what you should and shouldn't do, and which papers you will have to bring. Explain one thing you were supposed to do yesterday and didn't.

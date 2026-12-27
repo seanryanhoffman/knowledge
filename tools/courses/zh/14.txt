@@ -1,0 +1,58 @@
+name: Have you ever ...? 过
+goal: Talk about what you have and haven't done in your life
+words: 从来, 曾经, 经历, 经验, 国外, 出国, 德国, 香港, 台湾, 北方, 南方, 爬山, 海, 海边, 小说, 作家, 历史, 文化, 听说, 有名, 味道, 遍, 机会, 各种, 长城, 不过, 脱
+- 过: at least once | Put *过* right after the verb and it says that you have had the experience at some time, no matter when: *我 去 过 北京。* (I have been to Beijing.) *你 吃 过 饺子 吗？* (Have you ever eaten dumplings?) English does the same with "have ever" and "have been to".
+- Never have | The opposite is *没* or *没有* before the verb, and this time the little word stays: *我 没 去 过 上海。* (I've never been to Shanghai.) Compare *我 没 去*, "I didn't go". For "never in my life" add *从来*: *我 从来 没 见 过 熊猫。* (I have never seen a panda.)
+t: what you say | what it means
+t: 我 吃 过 豆腐。 | I have eaten tofu before.
+t: 我 没 吃 过 豆腐。 | I have never eaten tofu.
+t: 我 从来 没 吃 过 豆腐。 | I have never in my life eaten tofu.
+t: 你 吃 过 豆腐 吗？ | Have you ever eaten tofu?
+t: 你 吃 过 豆腐 没有？ | Have you ever eaten tofu or not?
+- 过 or 了 | *了* reports one event that was carried out, *过* looks back at your life and says that something is on the list. *他 去 了 中国* tells you that he went, and he may well still be there. *他 去 过 中国* tells you that he has been there and is back. When you say what you did on a certain day, use *了*: *去年 我 去 了 香港。* (Last year I went to Hong Kong.)
+- How often | *次* (time) counts how often you have done something: *这 部 电影 我 看 过 两 次。* (I've seen this movie twice.) With a word such as *我* or *他* the number comes last: *我 见 过 他 一 次。* (I've met him once.) *第一次* is "the first time", and it goes without *过*: *这 是 我 第一次 来 中国。* (This is my first time in China.)
+- 听说 过, 见 过 | *听说 过* is "to have heard of": *你 听说 过 这个 作家 吗？* (Have you heard of this writer?) *见 过* is "to have seen or met", *看 过* is "to have watched or read". *这 本 书 我 看 过* means that I have read it.
+- 吃 过 了: that's been taken care of | *过* together with *了* has a second job, for things you do every day anyway. *你 吃 过 饭 了 吗？* doesn't ask whether you have ever eaten, but whether you have had your meal today. It is also a friendly way to say hello. The answer is *吃 过 了* (yes, I have) or *还 没 呢* (not yet).
+- Characters: the 包 family | *包* (bāo) is something wrapped up: a bag, a package, a filled bun. As a part of other characters it lends them its sound, with the tone free to change, and the left side tells you what it is about. Learn one such family and you have half a dozen characters almost for free.
+t: character | sound | left side + 包
+t: 饱 | bǎo | food 饣: full, having eaten enough
+t: 抱 | bào | hand 扌: to hug, to hold in your arms
+t: 跑 | pǎo | foot: to run
+t: 泡 | pào | water 氵: to soak, to make tea
+t: 炮 | pào | fire 火: a cannon
+d: 你 坐 ___ 高铁 吗？ (ever) | 过 | an experience
+d: 我 没 去 ___ 上海。 (never have) | 过 | 过 stays after 没
+d: 我 ___ 见 过 熊猫。 (have not) | 没 / 没有 / 从来 没 / 从来 没有 / 还 没 / 还 没有 | -
+d: 他 ___ 没 坐 过 飞机。 (never in his life) | 从来 | -
+d: 昨天 晚上 我 看 ___ 一 部 电影。 (了 or 过) | 了 | one event at a certain time
+d: 小王 去 ___ 北京，下 个 月 回来。 (了 or 过) | 了 | he is still there
+d: 这 本 小说 我 看 过 两 ___。 (times) | 次 / 遍 / 回 | -
+d: 这 是 我 ___ 吃 火锅。 (the first time) | 第一次 / 头 一 次 | no 过 with it
+d: 你 去 过 长城 ___？ (makes it a question) | 吗 / 没有 / 没 | -
+d: Have you ever been to China? (to a friend; you are in New York) | 你 去 过 中国 吗？ / 你 去 过 中国 没有？ / 你 有没有 去 过 中国？ | -
+d: I have never eaten this dish. (菜) | 我 没 吃 过 这个 菜 / 我 没有 吃 过 这个 菜 / 我 从来 没 吃 过 这个 菜 / 我 从来 没有 吃 过 这个 菜 / 这个 菜 我 没 吃 过 / 这个 菜 我 没有 吃 过 / 这个 菜 我 从来 没 吃 过 / 我 没 吃 过 这 道 菜 / 我 从来 没 吃 过 这 道 菜 / 这 道 菜 我 没 吃 过 / 这 道 菜 我 从来 没 吃 过 | -
+d: I have seen this movie. (部) | 我 看 过 这 部 电影 / 这 部 电影 我 看 过 / 我 看 过 这 部 电影 了 / 这 部 电影 我 看 过 了 | -
+d: She has never seen the sea. (从来, 见) | 她 从来 没 见 过 海 / 她 从来 没有 见 过 海 / 她 从来 没 见 过 大海 / 她 从来 没有 见 过 大海 | -
+d: I have met him twice. (见) | 我 见 过 他 两 次 / 我 见 过 他 两 回 | the number comes after 他
+d: I have heard of this place. | 我 听说 过 这个 地方 / 这个 地方 我 听说 过 | -
+d: Last year I went to Beijing. (one trip, with 了) | 去年 我 去 了 北京 / 我 去年 去 了 北京 / 去年 我 去 北京 了 / 我 去年 去 北京 了 | 了 for one event
+d: Have you had your meal yet? (吃饭 with 过 and 了) | 你 吃 过 饭 了 吗？ / 你 吃 过 饭 了 没有？ / 吃 过 饭 了 吗？ / 你 吃饭 吃 过 了 吗？ / 你 吃 过 饭 了 没？ / 吃 过 饭 了 没有？ | -
+f: measure words : 电影, 书, 菜, 山
+f: pinyin : 跑, 抱, 饱, 历史, 日本
+ok: 能不能[néngbunéng], 四川[Sìchuān], 小王[Xiǎo Wáng]
+read: 奶奶 和 大海
+> 我 去 过 日本、法国 和 英国。我 奶奶 八十 岁，从来 没 离开 过 四川。 || I have been to Japan, France and England. My grandma is eighty and has never left Sichuan.
+> 去年 夏天，我 问 她：“奶奶，您 见 过 海 吗？” || Last summer I asked her: "Grandma, have you ever seen the sea?"
+> 奶奶: 没 见 过，不过 我 吃 过 海 里 的 鱼。 || Grandma: No, but I've eaten fish from the sea.
+> 那 是 她 第一次 坐 飞机。她 不 怕，只 问 了 一 个 问题：“能不能 打开 窗户？” || It was her first time on a plane. She wasn't afraid and asked just one question: "Can we open the window?"
+> 到 了 海边，奶奶 没 说话。她 脱 了 鞋，走 到 水 里，喝 了 一点 海水。 || When we got to the shore, Grandma said nothing. She took off her shoes, walked into the water and drank a little of it.
+> 我: 奶奶！好喝 吗？ || Me: Grandma! Does it taste good?
+> 奶奶: 太 咸 了！不过 这个 味道 我 喝 过。 || Grandma: Much too salty! But I have tasted this before.
+> 我: 您 在 哪儿 喝 过？ || Me: Where?
+> 奶奶 笑 了：“你 第一次 给 我 做 的 汤，就是 这个 味道！” || Grandma laughed: "The first soup you ever made me tasted just like this!"
+q: Where had Grandma been before that summer? | Only in Sichuan | In Japan and France / By the sea / In Beijing
+q: What does she say when she is asked about the sea? | She has eaten fish from it | She has seen it on television / She is afraid of it / She was there as a child
+q: What does she ask on the plane? | Whether they can open the window | How long it takes / Whether there is fish / Where the sea is
+q: What does she think of the sea water? | It is too salty | It is too cold / It is delicious / It is too dirty
+q: What does the water remind her of? | A soup her grandchild once made | Her favorite fish / Tea from Sichuan / Her own cooking
+talk: You meet another traveler on a train in China. Find out where each of you has been, what you have eaten, seen and never done, and tell them about the first time you did something.

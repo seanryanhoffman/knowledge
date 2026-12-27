@@ -1,0 +1,65 @@
+name: More and more
+goal: Describe how things change step by step, and two things that are true or happen at once
+words: 上涨, 下降, 降低, 涨, 增强, 迅速, 加快, 趋势, 成本, 气温, 倍, 热闹, 市区, 队员, 队长, 老年, 舞蹈, 好听, 吵, 闹, 忍不住, 健身, 增长, 有的, 首, 逐步, 亮, 极了
+ok: 小周[Xiǎo Zhōu], 百分之[bǎifēnzhī], 糊涂[hútu]
+- *越来越*: more and more | English repeats the word: "hotter and hotter", "more and more expensive". Chinese puts *越来越* in front of it once: *天气 越来越 热 了* (It's getting hotter and hotter). The degree is already inside, so *很* has no place: *越来越 很 热* is wrong. It works with adjectives and with verbs of feeling, such as *喜欢* and *想*. With other verbs, say how it is done: not *他 越来越 说*, but *他 说 得 越来越 快* (He speaks faster and faster).
+- *越 … 越 …*: the more, the more | The first *越* sets the pace, the second follows it: *越 快 越 好* (the sooner the better). With two different people, each stands before its own *越*. *越 我 吃* is the English order and wrong.
+t: Chinese | English
+t: 雨 越 下 越 大。 | It's raining harder and harder.
+t: 我 越 吃 越 想 吃。 | The more I eat, the more I want to eat.
+t: 你 越 说， 我 越 糊涂。 | The more you say, the more confused I get.
+t: 钱 越 多 越 好 吗？ | Is it true that the more money, the better?
+- *又 … 又 …*: both | Two qualities of one person or thing: *这 家 饭馆 又 便宜 又 好吃* (This restaurant is both cheap and good). Again there is no *很*. Both must point the same way, two good things or two bad ones: *又 贵 又 难吃*. If one is good and one is bad, you need "but": *虽然 贵， 但是 好吃*. With nouns say *既 是 … 又 是 …*: *他 既 是 老师， 又 是 作家* (He is both a teacher and a writer).
+- *一边 … 一边 …*: two things at once | *他 一边 做饭 一边 听 音乐* (He listens to music while he cooks). One *一边* before each verb, and normally the same person does both. In speech and in fixed pairs it shrinks to *边 … 边 …*: *边 走 边 聊* (to chat while walking). It also covers years of your life: *她 一边 工作 一边 学习*. Both verbs must be real activities. For a posture use *着*, as in unit 15: *坐 着 看书*.
+- Day by day: *一 天 比 一 天* | The same measure word twice, with *比* in between, shows change that goes in steps: *天气 一 天 比 一 天 冷* (It gets colder every day), *他 说 得 一 次 比 一 次 好* (He says it better each time). It can also run down a row of things: *他 的 孩子 一 个 比 一 个 高* (His children are each taller than the last).
+- By how much, or to how much | After words such as *上涨*, *提高*, *增加*, *下降* and *降低*, a single character decides: *了* tells you the difference, *到* the end point. *房租 涨 了 一千* means it is 1,000 more; *房租 涨 到 一千* means it is 1,000 now. *百分之 十* is ten percent, with the "percent" first. And *增加 了 一 倍* is "doubled": one time as much was added.
+- Characters: the right hand | *又* was a picture of a right hand. You see it at work in *取* (to take), *受* (to receive) and *友* (friend), which was two hands side by side. *双* is a pair. When the characters were simplified in the 1950s, *又* also got a second job: it stands in for parts that were too complicated to write, and there it means nothing.
+t: a real hand | only a stand-in
+t: 友 yǒu, friend | 汉 hàn, Chinese
+t: 取 qǔ, to take, fetch | 难 nán, difficult
+t: 受 shòu, to receive, suffer | 欢 huān, joy
+t: 反 fǎn, to turn over | 对 duì, right, toward
+t: 支 zhī, to support | 鸡 jī, chicken
+d: 秋天 到 了， 天气 ___ 冷 了。 (more and more) | 越来越 | no 很 after it
+d: 你 ___ 解释， 我 越 不 明白。 (the more) | 越 | -
+d: 他 一边 开车 ___ 唱歌。 (at the same time) | 一边 | -
+d: 这 家 饭馆 的 菜 又 便宜 ___ 好吃。 (both ... and) | 又 | two good things
+d: 他 的 中文 一 天 ___ 一 天 好。 (day by day) | 比 | -
+d: 今年 的 房租 上涨 ___ 百分之 十。 (by ten percent) | 了 | 了: the difference
+d: 公司 的 成本 从 一百万 降 ___ 了 八十万。 (to 800,000) | 到 / 至 | 到: the end point
+d: 她 ___ 是 医生， 又 是 作家。 (both; with nouns) | 既 / 又 | -
+d: It's getting hotter and hotter. (天气) | 天气 越来越 热 了 / 天气 越来越 热 | -
+d: The sooner the better. (快) | 越 快 越 好 | -
+d: The more I eat, the more I want to eat. (想) | 我 越 吃 越 想 吃 / 越 吃 越 想 吃 | -
+d: I listen to music while I cook. (一边, 做饭, 听 音乐) | 我 一边 做饭 一边 听 音乐 / 我 一边 听 音乐 一边 做饭 / 我 边 做饭 边 听 音乐 / 我 边 听 音乐 边 做饭 | -
+d: This room is both big and bright. (又, 房间, 亮) | 这 个 房间 又 大 又 亮 / 这 间 房间 又 大 又 亮 / 这 房间 又 大 又 亮 | no 很
+d: I like this city more and more. (喜欢) | 我 越来越 喜欢 这 个 城市 了 / 我 越来越 喜欢 这 个 城市 / 我 越来越 喜欢 这 座 城市 了 / 我 越来越 喜欢 这 座 城市 | -
+d: He speaks faster and faster. (说 得) | 他 说 得 越来越 快 / 他 说 得 越来越 快 了 / 他 越 说 越 快 / 他 说话 说 得 越来越 快 / 他 说话 越来越 快 / 他 说话 越来越 快 了 | -
+d: More and more people are learning Chinese. (学 中文 的 人 first) | 学 中文 的 人 越来越 多 / 学 中文 的 人 越来越 多 了 | -
+d: The rain is getting heavier and heavier. (越, 下) | 雨 越 下 越 大 / 雨 越 下 越 大 了 | -
+f: pinyin : 热闹, 迅速, 趋势, 降低, 增长, 舞蹈
+f: measure words : 队员, 歌, 趋势
+read: 安静 的 广场舞
+> 小周 在 家里 写 歌， 工作 的 时候 需要 安静。 || Xiao Zhou writes songs at home, and he needs quiet when he works.
+> 可是 每天 晚上 七 点， 楼下 的 广场 就 越来越 热闹： 四十 多 位 奶奶 一边 听 音乐， 一边 跳舞。 || But every evening at seven the square below gets livelier and livelier: more than forty grandmothers dance while they listen to music.
+> 音乐 又 快 又 响。 他 关上 窗户， 还是 听 得 很 清楚。 || The music is fast and loud. Even with the window shut he hears it clearly.
+> 他 越 听 越 烦， 一 个 字 也 写 不 出来。 || The more he listened, the more annoyed he got, and he couldn't write a single word.
+> 他 试 着 大声 唱 自己 的 歌， 可是 越 唱 越 像 楼下 的 那 首。 || He tried singing his own song out loud, but the longer he sang, the more it sounded like the one downstairs.
+> 有 一 天， 他 忍不住 下楼 去 找 队长 王[Wáng] 奶奶。 王[Wáng] 奶奶 又 矮 又 瘦， 声音 却 比 谁 都 大。 || One day he couldn't stand it any more and went down to see the leader, Granny Wang. Granny Wang was short and thin, but her voice was louder than anyone's.
+> “奶奶， 音乐 能 不 能 小 一点？” || "Granny, could you turn the music down a little?"
+> “小 一点？ 我们 的 耳朵 一 年 比 一 年 差， 小 了 就 听 不 见 了！” || "Down? Our ears get worse every year. If it's any lower we can't hear it!"
+> 两 个 人 越 说 越 生气， 最后 谁 也 不 理 谁 了。 || The longer the two of them talked, the angrier they got, and in the end neither would speak to the other.
+> 小周 回 家 想 了 一 夜。 第二 天， 他 从 朋友 的 公司 借 来 了 四十 多 副 无线 耳机， 送 到 广场 上。 || Xiao Zhou went home and thought about it all night. The next day he borrowed more than forty pairs of wireless headphones from a friend's company and took them to the square.
+> “戴 上 试试。 你们 想 放 多 大 声， 就 放 多 大 声。” || "Put them on and try. You can play it as loud as you like."
+> 那 天 晚上， 广场 上 安静 极了。 奶奶 们 戴 着 耳机， 一边 笑 一边 跳。 || That evening the square was perfectly quiet. The grandmothers wore their headphones and laughed as they danced.
+> 路过 的 人 停 下来 看， 越 看 越 奇怪： 怎么 没有 音乐？ || Passers-by stopped to watch, and the longer they watched, the stranger it seemed: why was there no music?
+> 照片 传 到 网上 以后， 来 看 的 人 越来越 多， 有的 人 也 想 试试。 队伍 一 天 比 一 天 长。 || Once the photos were on the internet, more and more people came to watch, and some wanted to try it too. The line of dancers got longer every day.
+> 只有 一 个 问题： 王[Wáng] 奶奶 总是 跟 大家 不 一样。 别人 往 左， 她 往 右； 别人 越 跳 越 快， 她 越 跳 越 慢。 || There was only one problem: Granny Wang was always different from the rest. The others went left, she went right; the others danced faster and faster, she danced slower and slower.
+> 小周 拿 过[guò] 她 的 耳机 一 听， 笑 了。 里面 放 的 是 京剧。 || Xiao Zhou took her headphones, listened, and laughed. They were playing Peking opera.
+> “那 首 歌 我 早就 听 烦 了，” 王[Wáng] 奶奶 说， “可是 一 个 人 跳， 多 没意思 啊。” || "I've been sick of that song for ages," said Granny Wang, "but dancing alone is no fun."
+q: 小周 为什么 觉得 烦？ | 楼下 的 音乐 太 响， 他 不 能 工作 | 他 的 歌 没有 人 听 / 他 的 房间 太 小 / 他 不 会 跳舞
+q: 王[Wáng] 奶奶 为什么 不 想 把 音乐 放 小？ | 因为 她们 的 耳朵 不 好 | 因为 她 不 喜欢 小周 / 因为 广场 太 小 / 因为 年轻人 喜欢 大声
+q: 小周 想 了 什么 办法？ | 他 借 来 了 很 多 耳机 | 他 搬家 了 / 他 换 了 窗户 / 他 给 她们 写 了 一 首 歌
+q: 路过 的 人 为什么 觉得 奇怪？ | 因为 有人 跳舞， 却 听 不 到 音乐 | 因为 跳舞 的 都 是 年轻人 / 因为 音乐 太 慢 / 因为 奶奶 们 在 唱歌
+q: 王[Wáng] 奶奶 为什么 跟 大家 跳 得 不 一样？ | 她 听 的 是 别的 音乐 | 她 太 累 了 / 她 的 耳机 坏 了 / 她 刚 学会 跳舞
+talk: You meet a friend who left your town ten years ago. Tell your friend what has become more and more, better or worse, what is both good and bad about living there now, and what people do at the same time these days.

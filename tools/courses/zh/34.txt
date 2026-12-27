@@ -1,0 +1,75 @@
+name: Feelings, and the little words at the end
+goal: Say how you feel about somebody, and use 吧, 呢, 啊 and 嘛 to sound friendly and natural
+words: 情感, 激动, 失望, 伤心, 孤单, 骄傲, 讨厌, 烦恼, 恨, 后悔, 尴尬, 遗憾, 得意, 亲爱, 亲密, 原谅, 珍惜, 想念, 温暖, 情绪, 温柔, 好友, 脾气, 感兴趣, 啦, 嘛, 哦, 哇, 唉, 嗯, 没事儿, 呀, 爱人, 抱怨
+ok: 小杰[Xiǎojié], 爱上[àishang], 排骨[páigǔ], 感人[gǎnrén], 一点儿[yīdiǎnr], 点儿[diǎnr], 哎呀[āiyā]
+- Tone of voice is a word | English shows feeling with the melody of the sentence: "Come ON!", "You're coming, right?" In Chinese the melody is busy with the tones. So the feeling goes into a small word at the end. Leave it out and you aren't wrong, but you sound cold or like a textbook. Compare what one sentence becomes:
+t: Chinese | how it sounds
+t: 你 来。 | You come. (flat, almost an order)
+t: 你 来 吗？ | Are you coming? (a real question)
+t: 你 来 吧。 | Why don't you come. (a suggestion)
+t: 你 来 呀！ | Come on over! (warm, lively)
+t: 你 来 嘛！ | Oh, come on, do come! (coaxing)
+- *吧*: I leave it to you | *吧* takes the edge off. It makes a suggestion: *我们 走 吧* (Let's go). It turns a statement into a guess you want confirmed: *你 是 北京人 吧？* (You're from Beijing, aren't you?). And after *好* or *行* it is a yes without joy: *好 吧* (All right, then). So if someone invites you and you are happy, don't answer *好 吧*. Say *好 啊！*
+- *呢*: I'm still on it | *呢* asks back, *我 很 好， 你 呢？*, and it lets you wonder aloud: *他 去 哪儿 了 呢？* (Now where has he gone?). In a statement it says "look, it is still so": *还 早 呢* (It's still early), *他 在 睡觉 呢*. It never makes a yes-or-no question. That is always *吗*.
+- *啊* and its disguises | *啊* adds warmth or surprise: *多 好看 啊！* (How pretty!), *你 是 谁 啊？* is friendlier than *你 是 谁？* It runs together with the sound before it. After a, e, i, o and ü people say and write *呀*: *你 快 来 呀*. After u and ao it can become *哇*, after n *哪*. And *了* + *啊* is *啦*: *我 回来 啦！* (I'm home!)
+- *嘛*: that's obvious | *嘛* says "you know that as well as I do": *别 客气， 我们 是 朋友 嘛* (Don't be so polite, we're friends, after all). Behind a request it coaxes, the way children and lovers do. Don't mix it up with *吗*, which sounds the same but asks a question. To your boss, leave *嘛* at home: it can sound as if they were slow.
+- Feeling something about someone | English puts the person after the feeling: angry with, proud of. In Chinese the little word and the person come first. No *是* before the feeling: *我 很 高兴*, not *我 是 高兴*.
+t: pattern | example | English
+t: 对 … 失望 | 我 对 他 很 失望。 | I'm disappointed in him.
+t: 对 … 感兴趣 | 她 对 历史 感兴趣。 | She is interested in history.
+t: 为 … 骄傲 | 我们 为 你 骄傲。 | We're proud of you.
+t: 生 … 的 气 | 别 生 我 的 气。 | Don't be angry with me.
+t: … 让 我 很 … | 你 的 信 让 我 很 感动。 | Your letter moved me.
+- *喜欢* and *爱* | *我 喜欢 你*, said to one person in a quiet voice, is already a declaration of love. *我 爱 你* is far stronger, and many couples and parents rarely say it aloud. Love shows in what people ask and do: *吃饭 了 吗？*, *多 穿 点儿*, *到 家 了 告诉 我 一声*. When a Chinese friend tells you to put on a coat, you have been told something nice.
+- Characters: an open mouth | *欠* began as a person with the mouth wide open, yawning. (Today it means "to owe".) On the right side of a character it still has to do with breath, voice and mouth, and so with feelings.
+t: character | meaning | how it is built
+t: 歌 gē | song | 哥 gē for the sound
+t: 吹 chuī | to blow | 口, a mouth, beside it
+t: 饮 yǐn | to drink (饮料, drinks) | 饣, food and drink
+t: 欢 huān | joy (喜欢, 欢迎) | 又 stands in for a longer part
+t: 歉 qiàn | sorry (道歉, 抱歉) | 兼 jiān, roughly the sound
+d: 天 黑 了， 我们 回 家 ___。 (a suggestion) | 吧 | -
+d: 你 是 北京人 ___？ (you're almost sure) | 吧 | a guess; 吗 would be an open question
+d: 我 很 好， 你 ___？ (and you?) | 呢 | -
+d: 别 急， 时间 还 早 ___。 (still) | 呢 / 着 呢 | -
+d: 别 客气， 我们 是 老 朋友 ___。 (you know that yourself) | 嘛 | -
+d: 她 的 画 得 了 第一， 我们 ___ 她 骄傲。 (proud of her) | 为 / 替 | -
+d: 他 又 没 来， 我 ___ 他 很 失望。 (disappointed in him) | 对 | -
+d: 对不起， 你 别 ___ 我 的 气。 (don't be angry with me) | 生 | -
+d: 我 妹妹 ___ 音乐 很 感兴趣。 (interested in) | 对 | -
+d: Let's go! (吧, no "we" needed) | 走 吧 / 我们 走 吧 / 咱们 走 吧 | -
+d: Now where has he gone? (哪儿, wondering) | 他 去 哪儿 了 呢？ / 他 去 哪里 了 呢？ / 他 上 哪儿 去 了 呢？ / 他 到 哪儿 去 了 呢？ / 他 到 哪里 去 了 呢？ | 呢: I'm wondering
+d: You're tired, aren't you? (累; you can see it) | 你 累 了 吧？ / 你 很 累 吧？ / 你 是 不 是 累 了？ / 累 了 吧？ | -
+d: Your letter moved me. (让, 感动) | 你 的 信 让 我 很 感动 / 你 的 信 让 我 感动 / 你 的 信 让 我 感动 了 / 你 的 信 让 我 非常 感动 / 你 的 信 使 我 很 感动 | -
+d: Don't be nervous. (别; to a friend) | 别 紧张 / 你 别 紧张 / 别 紧张 嘛 / 别 紧张 啊 / 你 别 紧张 啊 | -
+d: Are you still angry? (还 在; to a friend) | 你 还 在 生气 吗？ / 你 还 在 生气 呀？ / 你 还 在 生气 啊？ / 还 在 生气 吗？ / 还 在 生气 呢？ / 你 还 在 生气 呢？ | -
+d: Is she interested in you? (感兴趣) | 她 对 你 感兴趣 吗？ / 她 对 你 感 不 感兴趣？ / 她 是 不 是 对 你 感兴趣？ | -
+d: All right then, I'll go. (you don't really want to; 我 去) | 好 吧， 我 去 / 好 吧， 我 去 吧 / 好 吧， 那 我 去 / 好 吧， 那 我 去 吧 / 行 吧， 我 去 / 好 吧， 我 就 去 吧 / 好 吧， 那 我 就 去 吧 | 好 吧: not a happy yes
+f: pinyin : 骄傲, 尴尬, 激动, 原谅, 珍惜, 温柔, 遗憾
+read: 没事儿
+> 春节 前 三 天， 晚上 九 点， 小杰 给 妈妈 打 电话。 || Three days before Chinese New Year, at nine in the evening, Xiaojie calls his mother.
+> 小杰: 妈， 是 我 呀。 你 还 没 睡 吧？ || Xiaojie: Mom, it's me. You're not asleep yet, are you?
+> 妈妈: 没 呢， 我 在 看 电视。 你 吃饭 了 吗？ || Mom: Not yet, I'm watching TV. Have you eaten?
+> 小杰: 吃 了。 妈， 我 跟 你 说 一 件 事， 你 别 难过 啊。 今年 公司 特别 忙， 我 可能 不 能 回 家 过年 了。 || Xiaojie: Yes. Mom, there's something I have to tell you, and don't be sad, OK? It's really busy at work this year. I may not be able to come home for New Year.
+> 妈妈: 哦…… 没事儿， 没事儿。 工作 重要 嘛。 || Mom: Oh ... That's all right, that's all right. Work is important, of course.
+> 小杰: 你 真 的 不 生气 吗？ || Xiaojie: You're really not angry?
+> 妈妈: 我 生 什么 气 呀！ 就 我 跟 你 爸 两 个 人 过年， 多 安静 啊！ || Mom: Why would I be angry! New Year with just your dad and me, how peaceful!
+> 小杰: 那 就 好。 你们 准备 了 什么 菜 呢？ || Xiaojie: That's good, then. So what food have you prepared?
+> 妈妈: 没 准备 什么。 就 做 了 一 条 鱼， 还有 你 爱 吃 的 排骨。 你 爸 包 了 一百 多 个 饺子， 我 说 两 个 人 哪儿 吃 得 完 哪！ 他 不 听 嘛。 || Mom: Nothing much. Just a fish, and the spare ribs you love. Your dad made over a hundred dumplings. I told him the two of us could never eat all that! But he just won't listen.
+> 小杰: 爸爸 在 干什么 呢？ || Xiaojie: What's Dad doing?
+> 妈妈: 在 收拾 你 的 房间 呢， 被子 都 换 成 新 的 了。 哎呀， 我 早就 跟 他 说 了， 你 可能 不 回来…… || Mom: He's tidying your room. He's even put new covers on the bed. Oh dear, I told him long ago that you might not come ...
+> 小杰: 妈， 你 哭 了 吧？ || Xiaojie: Mom, you're crying, aren't you?
+> 妈妈: 没有 啊！ 是 电视 里 的 故事 太 感人 了。 你 那儿 冷 不 冷？ 多 穿 一点儿 啊。 || Mom: No, I'm not! It's just that the story on TV is so touching. Is it cold where you are? Put on something warm.
+> 小杰: 有点 冷， 我 在 外面 站 了 十 分钟 了。 || Xiaojie: A bit cold. I've been standing outside for ten minutes.
+> 妈妈: 这么 晚 了， 你 站 在 外面 干什么 呀？ 快 回 家 吧！ || Mom: It's so late, what are you standing outside for? Hurry up and go home!
+> 小杰: 我 也 想 回 家 啊， 可是 没 带 钥匙 嘛。 妈， 你 给 我 开 一下 门 吧。 || Xiaojie: I'd like to go home too, but I haven't got my key. Mom, open the door for me, will you?
+> 妈妈: 哪 个 门？ || Mom: Which door?
+> 小杰: 你 家 的 门 呀！ || Xiaojie: Your door!
+> 电话 里 什么 声音 也 没有 了。 过[guò] 了 几 秒， 门 开 了。 || There was no more sound on the phone. A few seconds later the door opened.
+> 妈妈 手里 还 拿 着 电话， 眼睛 红红 的， 第一 句 话 是： “怎么 穿 得 这么 少 啊！” || Mom was still holding the phone, her eyes were red, and the first thing she said was: "Why are you wearing so little!"
+q: 小杰 在 电话 里 先 说 了 什么 事？ | 他 可能 不 能 回 家 过年 | 他 换 了 工作 / 他 要 结婚 了 / 他 的 钥匙 丢 了
+q: 听 了 这 件 事， 妈妈 心里 怎么样？ | 她 很 难过， 可是 不 说 | 她 很 高兴 / 她 对 爸爸 很 失望 / 她 一点 感觉 也 没有
+q: 爸爸 为什么 收拾 小杰 的 房间？ | 因为 他 希望 小杰 回来 | 因为 客人 要 来 住 / 因为 妈妈 让 他 收拾 / 因为 房间 要 租 给 别人
+q: 打 电话 的 时候， 小杰 在 哪儿？ | 在 妈妈 家 门口 | 在 公司 / 在 火车 上 / 在 自己 家 的 沙发 上
+q: 妈妈 最后 那 句 话 是 什么 意思？ | 她 很 关心 小杰 | 她 生 小杰 的 气 / 小杰 的 衣服 不 好看 / 她 不 想 让 他 进来
+talk: Your best friend has forgotten to invite you to a birthday party and calls to apologize. You are hurt, but you don't say so directly. Let it show, make your friend coax you a little, and make up in the end.

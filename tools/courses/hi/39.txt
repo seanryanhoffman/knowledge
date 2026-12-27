@@ -1,0 +1,69 @@
+name: Office, metro, money
+goal: Get around the working world and the trains in the mixed Hindi of the city
+words: भुगतान, मासिक, तनख़्वाह, सैलरी, सहकर्मी, प्रोजेक्ट, डेडलाइन, प्रेज़ेंटेशन, इंटर्नशिप, करियर, फ़्लैट, किराया, एटीएम, नौकरीपेशा, यातायात, इंटरव्यू, बुकिंग, कैश, चालान, कमीशन, लेन-देन, मॉल, व्यवसाय, बेरोज़गार, भागदौड़, घाटा, तय करना, जॉब, प्लान, किराये पर, जमा करना, भाड़ा, योग्यता, आवेदन
+- English inside Hindi | In the cities half the words of an office are English, but the grammar stays Hindi: *मेरी मीटिंग कैंसल हो गई* (My meeting was canceled). Say them the Indian way, with a clear *ट* and *ड* and every vowel full. An American *स्टेशन* is often not understood.
+- They have a gender | Every English noun gets a gender, mostly that of the Hindi word it stands for. *ट्रेन* and *बस* are feminine like *गाड़ी*, *ऑफ़िस* is masculine like *दफ़्तर*. For some words, such as *टिकट* or *ईमेल*, people disagree. Learn the common ones with an adjective.
+t: masculine | feminine
+t: नया फ़ोन | नई फ़ाइल
+t: बड़ा ऑफ़िस | लंबी मीटिंग
+t: पुराना कंप्यूटर | आख़िरी ट्रेन
+t: अच्छा प्रोजेक्ट | नई नौकरी
+- They take Hindi endings | The plural is not *-s*: *ट्रेनें लेट हैं* (The trains are late), *दो फ़ाइलें* (two files), *ऑफ़िसों में* (in offices). Masculine ones don't change: *तीन फ़ोन*, *दो प्रोजेक्ट*.
+- English verbs need करना or होना | An English verb comes in as a bare word, and *करना* does the grammar: *बुक करना*, *चेक करना*, *कैंसल करना*, *डाउनलोड करना*. *होना* makes it happen by itself: *मैंने टिकट बुक किया*, *टिकट बुक हो गया*. Never put Hindi endings on the English verb.
+- On the train | You will hear *यात्रीगण कृपया ध्यान दें* (Attention, passengers) before every announcement. These words get you to your seat.
+t: Hindi | English
+t: आरक्षण, रिज़र्वेशन | reservation
+t: वेटिंग | on the waiting list
+t: आरएसी | two people share one berth for now
+t: नीचे वाली सीट | lower berth
+t: टीटी | the ticket inspector
+t: ट्रेन दो घंटे लेट है। | The train is two hours late.
+t: दिल्ली की ट्रेन किस प्लेटफ़ॉर्म पर आएगी? | Which platform does the Delhi train come to?
+- Work | You get a job with *लगना* or *मिलना*: *उसकी नौकरी लग गई* (He got a job). You take leave with *छुट्टी लेना*, and *छुट्टी पर होना* is to be on leave. *तनख़्वाह* and *सैलरी* are the same. "What do you do?" is *आप क्या काम करते हैं?*
+- Money | *पैसे निकालना* is to take money out, *जमा करना* to pay it in, *भुगतान* payment on forms and screens. In a store they ask *कैश या ऑनलाइन?* Big numbers go by *लाख* (100,000) and *करोड़* (10,000,000), and the commas follow: 1,00,000.
+- A room and a ride | *यह फ़्लैट किराये पर है?* asks whether it is for rent, *किराया कितना है?* how much. *किराया* is also the fare, *भाड़ा* the fare in simpler talk. To an auto driver say *मीटर से चलिए* (Please go by the meter), or settle the price first: *पहले किराया तय कर लें*.
+d: क्या ___ मीटिंग ख़त्म हो गई? (तुम्हारा) | तुम्हारी | मीटिंग is feminine
+d: कोहरे की वजह से आज सारी ___ लेट हैं। (ट्रेन) | ट्रेनें | a Hindi plural
+d: मैंने होटल में एक कमरा बुक ___। (करना, past) | किया / कर लिया / कर दिया | -
+d: आज की फ़्लाइट कैंसल हो ___। (जाना, past) | गई | फ़्लाइट is feminine
+d: मुझे एटीएम से पैसे ___ हैं। (निकालना, have to) | निकालने | पैसे is plural
+d: भैया, मीटर ___ चलिए। (by) | से | -
+d: राहुल की नई नौकरी ___ गई। (लगना, he got it) | लग | -
+d: एक लाख में ___ हज़ार होते हैं। (how many) | सौ / एक सौ | 100,000
+d: मीना आज छुट्टी ___ है। (on) | पर | -
+d: क्या यह फ़्लैट ___ पर है? (किराया, for rent) | किराये / किराए | before पर
+d: I work in an office. (a man speaking, ऑफ़िस) | मैं ऑफ़िस में काम करता हूँ / मैं एक ऑफ़िस में काम करता हूँ | -
+d: The train is two hours late. (लेट) | ट्रेन दो घंटे लेट है | -
+d: Which platform will the train come to? (किस) | ट्रेन किस प्लेटफ़ॉर्म पर आएगी? / किस प्लेटफ़ॉर्म पर ट्रेन आएगी? | -
+d: I took two days off. (छुट्टी, लेना) | मैंने दो दिन की छुट्टी ली / मैंने दो दिन की छुट्टी ले ली | छुट्टी is feminine
+d: How much is the rent? | किराया कितना है? / कितना किराया है? | -
+d: The ATM is not working. (काम करना) | एटीएम काम नहीं कर रहा है / एटीएम काम नहीं कर रहा | right now
+d: What do you do? (आप, to a man, काम) | आप क्या काम करते हैं? / आप काम क्या करते हैं? | -
+f: cases : किराया, नौकरी, फ़्लैट, व्यवसाय
+ok: ऑनलाइन, कोहरे, फ़्लाइट, पराँठे, आरएसी, टीटी, यात्रीगण, कैंसल, नेहा, भोपाल, मालती
+read: आधी सीट
+> नेहा भोपाल से दिल्ली जा रही थी। अगली सुबह उसका एक बड़ी कंपनी में इंटरव्यू था। || Neha was traveling from Bhopal to Delhi. The next morning she had an interview at a big company.
+> टिकट आरएसी था, यानी एक सीट और दो यात्री। दूसरी यात्री एक बूढ़ी औरत थीं, सफ़ेद सूती साड़ी में। || Her ticket was RAC, that is, one berth and two passengers. The other passenger was an old woman in a white cotton sari.
+> "बैठो, बेटी," उन्होंने कहा। "मैं पतली हूँ। हम दोनों आ जाएँगे।" || "Sit down, dear," she said. "I'm thin. We'll both fit."
+> उनका नाम मालती था। उन्होंने पराँठे निकाले और आधे नेहा को दे दिए। || Her name was Malti. She took out some parathas and gave half of them to Neha.
+> रात को नेहा लैपटॉप खोलकर अपने जवाब याद करने लगी। वह बहुत घबराई हुई थी। || At night Neha opened her laptop and began to memorize her answers. She was very nervous.
+> "क्या पढ़ रही हो?" मालती जी ने पूछा। || "What are you studying?" asked Malti.
+> "कल मेरा इंटरव्यू है, अंग्रेज़ी में। मेरा हर दूसरा वाक्य ग़लत हो जाता है। अगर यह जॉब नहीं मिली, तो पता नहीं क्या होगा।" || "I have an interview tomorrow, in English. Every second sentence of mine comes out wrong. If I don't get this job, I don't know what will happen."
+> नेहा ने एक गहरी साँस ली। "पर आपको अंग्रेज़ी की बातों से बोर नहीं करूँगी।" || Neha took a deep breath. "But I won't bore you with talk about English."
+> मालती जी मुस्कुराईं। फिर उन्होंने साफ़, सुंदर अंग्रेज़ी में पूछा कि नेहा यह नौकरी क्यों चाहती है। || Malti smiled. Then, in clear, beautiful English, she asked why Neha wanted this job.
+> नेहा दंग रह गई। "आपको अंग्रेज़ी आती है?" || Neha was stunned. "You know English?"
+> "मैंने चालीस साल स्कूल में अंग्रेज़ी पढ़ाई है। तुमने पूछा ही नहीं।" || "I taught English in a school for forty years. You never asked."
+> रात के दो बजे तक मालती जी सवाल पूछती रहीं और नेहा जवाब देती रही। || Until two in the morning Malti kept asking questions and Neha kept answering.
+> "रटे हुए जवाब मत दो," वे बार-बार कहती थीं। "मुझे वही बताओ जो तुम सोचती हो।" || "Don't give answers you learned by heart," she kept saying. "Tell me what you think."
+> धीरे-धीरे नेहा का डर कम होता गया। अब उसे बोलने में मज़ा आ रहा था। || Little by little Neha's fear grew smaller. Now she was enjoying speaking.
+> इस बीच टीटी आया। "मैडम, एक सीट ख़ाली हो गई है। आप में से एक वहाँ आराम से सो सकती है।" || Meanwhile the ticket inspector came. "Madam, a berth has become free. One of you can sleep there comfortably."
+> दोनों ने एक साथ कहा: "नहीं, धन्यवाद।" || Both said at once: "No, thank you."
+> सुबह ट्रेन दो घंटे लेट दिल्ली पहुँची। नेहा भागते-भागते ऑफ़िस पहुँची। || In the morning the train reached Delhi two hours late. Neha got to the office at a run.
+> मैनेजर ने अंग्रेज़ी में पूछा, "क्या सफ़र में नींद आई?" || The manager asked in English, "Did you get any sleep on the journey?"
+> "नहीं," नेहा ने हँसकर कहा। "मेरा इंटरव्यू रात में ही हो चुका है।" || "No," said Neha with a laugh. "I already had my interview during the night."
+q: नेहा दिल्ली क्यों जा रही थी? | इंटरव्यू देने | अंग्रेज़ी पढ़ाने / रिश्तेदारों से मिलने / फ़्लैट देखने
+q: आरएसी टिकट का क्या मतलब है? | दो यात्रियों के लिए एक सीट | टिकट मुफ़्त है / ट्रेन लेट है / सीट सबसे महँगी है
+q: मालती जी क्या काम करती थीं? | वे अंग्रेज़ी पढ़ाती थीं | वे टीटी थीं / वे मैनेजर थीं / वे साड़ियाँ बेचती थीं
+q: मालती जी ने नेहा को क्या सलाह दी? | अपनी बात ख़ुद सोचकर बोलो | जवाब रट लो / सो जाओ / हिंदी में जवाब दो
+q: ख़ाली सीट के बारे में दोनों ने क्या कहा? | उन्हें वह नहीं चाहिए | वह बहुत छोटी है / मालती जी वहाँ सोएँगी / वह बहुत महँगी है
+talk: You have a new job in Delhi and call a landlord. Ask about the flat, the rent and the way to the office, explain what you do and what you earn in a month, and tell them why you will be late today.

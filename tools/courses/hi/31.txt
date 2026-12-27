@@ -1,0 +1,77 @@
+name: Having it done
+goal: Say that you make, get or have someone do something
+words: बनवाना, लगवाना, करवाना, मनवाना, भिजवाना, सुलाना, हँसाना, छापना, छपना, कटना, धुलना, बिकना, मरम्मत, ठेकेदार, मिस्त्री, बढ़ई, सुनार, नौकरानी, फ़र्नीचर, चमड़ा, जीन्स, इस्त्री, रूमाल, पोशाक, लहँगा, ढक्कन, औज़ार, मजबूर, सेठ, पंप, पोंछा, कड़ाके की ठंड, के मारे
+- Three verbs from one root | English says "the shirt gets sewn, I sew it, I have it sewn". Hindi changes the verb itself. The first verb of each row below says that something happens, the second that you do it with your own hands, the third that you have someone else do it. The third one, with *-वा-*, is the one English speakers forget.
+t: it happens | you do it | you have it done
+t: बनना, get made | बनाना, make | बनवाना
+t: खुलना, open | खोलना, open | खुलवाना
+t: कटना, get cut | काटना, cut | कटवाना
+t: धुलना, get washed | धोना, wash | धुलवाना
+t: छपना, get printed | छापना, print | छपवाना
+t: बिकना, get sold | बेचना, sell | बिकवाना
+- Don't cut your own hair | *मैंने बाल काटे* means that you took the scissors yourself. At the barber's you say *मैंने बाल कटवाए*. In the same way *मैं घर बना रहा हूँ* sounds as if you were laying the bricks, and *मैं घर बनवा रहा हूँ* is what a person with a contractor says.
+- The one who does the work gets से | The worker is only the means and takes *से*: *मैंने दर्ज़ी से कुर्ता सिलवाया* (I had the tailor sew a kurta). These verbs always have an object, so in the past they take *ने* and agree with the object: *हमने बढ़ई से मेज़ बनवाई* (We had the carpenter make a table).
+- Feeding, showing, teaching | The simple step with *-आ-* means that you help or make someone do it, and that person gets *को*: *माँ ने बच्चे को खाना खिलाया* (Mother fed the child). You know most of these already. Look at them once as a family.
+t: they do it | you make them, help them | English
+t: खाना | खिलाना | to feed
+t: पीना | पिलाना | to give to drink
+t: सोना | सुलाना | to put to bed
+t: रोना | रुलाना | to make cry
+t: हँसना | हँसाना | to make laugh
+t: समझना | समझाना | to explain
+t: सीखना | सिखाना | to teach
+- How the root changes | A long vowel gets short before *-आ-* and *-वा-*: *काटना* gives *कटवाना*, *सीखना* gives *सिखाना*, *बोलना* gives *बुलवाना*. A root that ends in a vowel puts *ल* in between: *सो*, *सुला*; *दे*, *दिला*; *धो*, *धुला*. Once you know this you can recognize verbs that you have never seen.
+- करना, कराना, करवाना | *कराना* and *करवाना* both mean "to have done", and most people use them side by side: *गाड़ी ठीक कराना*, *गाड़ी ठीक करवाना*. Because so many verbs are a noun or adjective plus *करना*, this one word gives you dozens: *साफ़ करवाना* (to have cleaned), *बुक करवाना* (to have booked), *मरम्मत करवाना* (to have repaired).
+- Errands | These are the phrases you need in a new city. "To force" is stronger: *किसी को मजबूर करना*. "To let" someone do something is yet another construction, in unit 38.
+t: Hindi | English
+t: बाल कटवाना | to get a haircut
+t: खाता खुलवाना | to open a bank account
+t: चाबी बनवाना | to have a key made
+t: फ़ोटो खिंचवाना | to have your picture taken
+t: टिकट बुक करवाना | to have a ticket booked
+t: ख़ून की जाँच करवाना | to have your blood tested
+t: सामान घर भिजवाना | to have things sent home
+d: मैंने दर्ज़ी से नया कुर्ता ___। (सिलना, had it sewn) | सिलवाया / सिलाया | -
+d: कल मैं बाल ___ जाऊँगा। (काटना, to have them cut) | कटवाने / कटाने | the barber cuts
+d: माँ बच्चे को दूध ___ रही है। (पीना, is giving) | पिला | -
+d: हमने मिस्त्री ___ नल ठीक करवाया। (the small word) | से | the one who does the work
+d: दरवाज़ा अपने आप ___ गया। (खोलना, opened) | खुल | it happens by itself
+d: नौकर ने मेरे लिए दरवाज़ा ___। (खुलना, opened) | खोला / खोल दिया | he does it himself
+d: दादी ने बच्चे को ___। (सोना, put to sleep) | सुलाया / सुला दिया | को, so the verb stands still
+d: उस फ़िल्म ने मुझे ___। (रोना, made me cry) | रुलाया / रुला दिया | -
+d: राहुल ने बैंक में खाता ___। (खुलना, had one opened) | खुलवाया / खुलवा लिया | -
+d: ये कार्ड हमने दिल्ली में ___। (छपना, had them printed) | छपवाए / छपाए | कार्ड, several
+d: I got a haircut. (बाल) | मैंने बाल कटवाए / मैंने अपने बाल कटवाए / मैंने बाल कटाए / मैंने अपने बाल कटाए / मैंने बाल कटवा लिए | बाल is plural
+d: Who taught you Hindi? (तुम, सिखाना) | तुम्हें हिंदी किसने सिखाई? / तुमको हिंदी किसने सिखाई? / किसने तुम्हें हिंदी सिखाई? / किसने तुमको हिंदी सिखाई? | हिंदी is feminine
+d: We are having a house built. (a family speaking) | हम घर बनवा रहे हैं / हम एक घर बनवा रहे हैं / हम मकान बनवा रहे हैं / हम एक मकान बनवा रहे हैं | -
+d: I will have Rahul do this work. (a woman speaking) | मैं राहुल से यह काम करवाऊँगी / मैं यह काम राहुल से करवाऊँगी / मैं राहुल से यह काम कराऊँगी / मैं यह काम राहुल से कराऊँगी / यह काम मैं राहुल से करवाऊँगी / यह काम मैं राहुल से कराऊँगी | Rahul gets से
+d: She made everyone laugh. (सब, हँसाना) | उसने सबको हँसाया / उसने सब को हँसाया / उसने सबको हँसा दिया / उसने सब को हँसा दिया | -
+d: Grandmother told us a story. (दादी, सुनाना) | दादी ने हमें कहानी सुनाई / दादी ने हमें एक कहानी सुनाई / दादी ने हमको कहानी सुनाई / दादी ने हमको एक कहानी सुनाई | -
+f: simple past : बनवाना, खिलाना, दिलाना, सुलाना
+f: commands : करवाना, भिजवाना, समझाना
+ok: कटवाए, कटवाना, कटवाने, कटवा, कटाने, कटाए, छपवाए, छपाए, रामू, कड़ाके
+read: राय साहब की चाय
+> राय साहब बहुत अमीर थे। वे अपने हाथ से कोई काम नहीं करते थे, सब कुछ दूसरों से करवाते थे। || Rai Sahab was very rich. He did no work with his own hands; he had everything done by others.
+> वे नौकर रामू से परदे खुलवाते थे, नाई से दाढ़ी बनवाते थे और ड्राइवर से जूते साफ़ करवाते थे। || He had the servant Ramu open the curtains, the barber shave him and the driver clean his shoes.
+> अख़बार भी वे ख़ुद नहीं पढ़ते थे। मुंशी जी उन्हें रोज़ ख़बरें पढ़कर सुनाते थे। || He didn't even read the newspaper himself. Every day his clerk read the news aloud to him.
+> "मैं सोचता हूँ और दूसरे करते हैं," राय साहब कहते थे। "दुनिया ऐसे ही चलती है।" || "I think and others do," Rai Sahab used to say. "That is just how the world works."
+> जनवरी में रामू अपनी बेटी की शादी के लिए गाँव गया। उसी रात कड़ाके की ठंड पड़ी और ज़ोर की बारिश हुई। || In January Ramu went to his village for his daughter's wedding. That very night it was bitterly cold and it rained hard.
+> सुबह कोई नहीं आया। राय साहब को चाय चाहिए थी। उन्होंने घंटी बजाई, लेकिन घर में कोई नहीं था। || In the morning nobody came. Rai Sahab wanted tea. He rang the bell, but there was no one in the house.
+> उन्होंने मुंशी जी को फ़ोन किया: "किसी से चाय बनवाकर भिजवा दीजिए।" || He phoned his clerk: "Have someone make tea and send it over."
+> "सड़क बंद है, साहब," मुंशी जी बोले। "आज चाय आपको ख़ुद बनानी पड़ेगी।" || "The road is closed, sir," said the clerk. "Today you will have to make the tea yourself."
+> राय साहब पहली बार अपनी रसोई में गए। उन्हें यह भी नहीं पता था कि चीनी कहाँ है। || Rai Sahab went into his own kitchen for the first time. He didn't even know where the sugar was.
+> उन्होंने दूध गिराया, उँगली जलाई और दो कप तोड़े। आधे घंटे बाद एक कप चाय तैयार थी, काली और ठंडी। || He spilled the milk, burned a finger and broke two cups. Half an hour later one cup of tea was ready, black and cold.
+> उन्होंने उसे धीरे-धीरे पिया। उन्हें लगा कि इतनी अच्छी चाय उन्होंने कभी नहीं पी। || He drank it slowly. It seemed to him that he had never had such good tea.
+> तीन दिन बाद रामू लौटा। रसोई से धुआँ निकल रहा था। वह घबराकर अंदर भागा। || Three days later Ramu came back. Smoke was coming out of the kitchen. He ran inside in alarm.
+> "साहब, आप रहने दीजिए! चाय मैं बनाता हूँ।" || "Sir, please leave it! I'll make the tea."
+> "बैठो," राय साहब बोले। "आज मैं तुम्हें चाय पिलाऊँगा।" || "Sit down," said Rai Sahab. "Today I will serve you tea."
+> रामू ने डरते हुए कप उठाया। चाय में चीनी की जगह नमक था। || Ramu lifted the cup fearfully. In the tea there was salt instead of sugar.
+> उसने पूरा कप पी लिया और कहा, "साहब, ऐसी चाय तो मैंने कभी नहीं पी!" || He drank the whole cup and said, "Sir, I have never had tea like this!"
+> राय साहब बहुत ख़ुश हुए। अब वे हर सुबह अपने हाथ से पूरे घर के लिए चाय बनाते हैं। || Rai Sahab was very pleased. Now he makes tea with his own hands for the whole house every morning.
+> लेकिन अजीब बात है: नाई, ड्राइवर, मुंशी जी और रामू, सब कहते हैं कि डॉक्टर ने उन्हें चाय पीने से मना किया है। || But it is a strange thing: the barber, the driver, the clerk and Ramu all say that the doctor has forbidden them to drink tea.
+q: राय साहब अपना काम कैसे करते थे? | वे सब कुछ दूसरों से करवाते थे | वे सब कुछ ख़ुद करते थे / वे सिर्फ़ रात को काम करते थे / वे कोई काम पूरा नहीं करते थे
+q: रामू गाँव क्यों गया? | उसकी बेटी की शादी थी | वह बीमार था / राय साहब ने उसे निकाल दिया / वह चाय लाने गया
+q: मुंशी जी चाय क्यों नहीं भिजवा सके? | सड़क बंद थी | चीनी नहीं थी / फ़ोन ख़राब था / वे भी शादी में थे
+q: रामू की चाय में क्या था? | नमक | बहुत चीनी / मिर्च / बर्फ़
+q: अब सब लोग चाय पीने से इनकार क्यों करते हैं? | क्योंकि राय साहब की चाय अच्छी नहीं होती | क्योंकि सब बीमार हैं / क्योंकि चाय महँगी हो गई है / क्योंकि रामू चाय नहीं बनाता
+talk: You have just moved to Delhi. Tell a friend what you did yourself in the new apartment and what you had done by others, and ask where you can get a haircut, a key and a kurta made.

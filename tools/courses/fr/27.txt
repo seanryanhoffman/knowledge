@@ -1,0 +1,58 @@
+name: Since, for, ago: how long and when
+goal: Say how long something has lasted, when it happened and what has just happened
+words: durée, durer, période, décennie, instant, récemment, actuellement, régulièrement, désormais, auparavant, rarement, quelquefois, contrat, signer, logement, vivant, âgé, veuve, record, constater, paiement, prévu, retard, projet, dette, immeuble, résidence, affaire, excellent
+- *Depuis*: it is still going on | For something that began in the past and goes on now, French uses the present: *J'habite ici depuis dix ans* (I have lived here for ten years). For a French ear *J'ai habité ici* means that you have moved away. *Depuis* covers both "for" and "since": *depuis 2015*, *depuis lundi*. With "not" it is usually the *passé composé*: *Je ne l'ai pas vu depuis lundi* (I haven't seen him since Monday).
+- The same in the past | If it was still going on when something else happened, take the *imparfait*: *J'attendais depuis une heure quand elle est arrivée* (I had been waiting for an hour when she arrived).
+- *Ça fait dix ans que* | In conversation you can put the time first: *Ça fait dix ans que j'habite ici* or *Il y a dix ans que j'habite ici*. The tense stays the same. To ask, use *Depuis quand ?* (Since when?) or *Depuis combien de temps ?* (For how long?).
+- Which little word? | English "for" and "in" each split into several French words. Ask yourself: is it over, is it still going on, or is it still to come?
+t: word | tells you | example
+t: depuis | it is still going on | Je travaille ici depuis un an.
+t: pendant | how long it lasted | J'ai travaillé ici pendant un an.
+t: il y a | how long ago | J'ai commencé il y a un an.
+t: dans | how long from now | Je pars dans un an.
+t: en | how long it takes | J'ai appris le français en un an.
+t: pour | how long it is planned | Je pars pour un an.
+- To have just done it | *Venir de* and the infinitive says that something happened a moment ago: *Je viens de manger* (I have just eaten), *Ils viennent de partir* (They have just left). In the past it is the *imparfait*: *Je venais de m'endormir quand le téléphone a sonné* (I had just fallen asleep when the phone rang).
+- In the middle of it | *Être en train de* and the infinitive stresses that you are busy with it at this very moment: *Je suis en train de travailler* (I'm in the middle of working). Don't use it for every English "-ing". *Je travaille* is usually enough. It has nothing to do with trains.
+- From, until, as early as | *À partir de lundi* is "from Monday on", *jusqu'à lundi* is "until Monday", *dès lundi* is "as early as Monday". Before a whole sentence use *depuis que* and *pendant que*: *Depuis qu'il est parti, elle ne dort plus* (Since he left, she doesn't sleep anymore).
+d: J'apprends le français ___ deux ans. (for, and I still do) | depuis | still going on
+d: Il a dormi ___ dix heures. (for, and then he woke up) | pendant | over
+d: Nous nous sommes mariés ___ vingt ans. (ago) | il y a | -
+d: Le film commence ___ dix minutes. (in) | dans | from now
+d: Elle a lu ce gros livre ___ deux jours. (in: it took her) | en | time needed
+d: J'___ à Lyon depuis 2015. (habiter) | habite | present with depuis
+d: On ___ depuis vingt minutes quand le bus est arrivé. (attendre) | attendait | had been waiting
+d: Je n'___ pas vu Anne depuis Noël. (avoir) | ai | with "not": passé composé
+d: Ça fait trois ans ___ je travaille ici. (link word) | que | -
+d: Chut ! Le bébé ___ de s'endormir. (has just) | vient | venir de
+d: Je ne peux pas te parler, je suis en ___ de cuisiner. (in the middle) | train | -
+d: Le musée sera ouvert à ___ de lundi. (from Monday on) | partir | -
+d: Since when have you known him? (tu, with quand) | Depuis quand tu le connais ? / Tu le connais depuis quand ? / Depuis quand le connais-tu ? / Depuis quand est-ce que tu le connais ? | present
+d: I've been waiting for an hour. (depuis) | J'attends depuis une heure | -
+d: They have just left. (ils, partir) | Ils viennent de partir | -
+d: I lived in Rome for a year. (habiter à, pendant) | J'ai habité à Rome pendant un an / J'ai habité pendant un an à Rome / Pendant un an, j'ai habité à Rome | I don't anymore
+d: He called two days ago. (appeler) | Il a appelé il y a deux jours / Il y a deux jours, il a appelé | -
+d: We are in the middle of eating. (on) | On est en train de manger | -
+f: present : venir, tenir, vivre, connaître
+f: imperfect : attendre, venir, connaître, vivre
+ok: Raffray, Calment, Gogh, Arles
+read: Une mauvaise affaire
+> En 1965, à Arles, maître Raffray, notaire, cherche un appartement pour ses vieux jours. || In 1965, in Arles, Mr. Raffray, a notary, is looking for an apartment for his old age.
+> Il vient d'en trouver un. Il appartient à Jeanne Calment, une veuve de quatre-vingt-dix ans qui n'a plus d'enfants. || He has just found one. It belongs to Jeanne Calment, a widow of ninety who has no children left.
+> Ils signent un contrat qui existe encore en France, le « viager ». || They sign a contract that still exists in France, the "viager".
+> Le notaire donnera 2 500 francs par mois à la vieille dame jusqu'à sa mort. Après, l'appartement sera à lui. || The notary will give the old lady 2,500 francs a month until her death. After that, the apartment will be his.
+> L'affaire a l'air excellente. Combien de temps est-ce qu'on vit encore, à quatre-vingt-dix ans ? || It looks like an excellent deal. How much longer does a person live at ninety?
+> Mais madame Calment est en forme. Elle adore le chocolat et, à cent ans, elle fait encore du vélo. || But Mrs. Calment is in good shape. She loves chocolate and, at a hundred, she still rides a bike.
+> En 1975, maître Raffray paie depuis dix ans. En 1985, il paie depuis vingt ans. || In 1975, Mr. Raffray has been paying for ten years. In 1985, he has been paying for twenty years.
+> En 1988, des journalistes viennent la voir. Elle leur parle de Van Gogh, qui habitait à Arles il y a cent ans : il n'était pas aimable du tout, dit-elle. || In 1988, journalists come to see her. She tells them about Van Gogh, who lived in Arles a hundred years before: he was not at all friendly, she says.
+> Le jour de Noël 1995, le notaire meurt. Il avait soixante-dix-sept ans et il payait depuis trente ans. || On Christmas Day 1995, the notary dies. He was seventy-seven and had been paying for thirty years.
+> Il a donné plus de deux fois le prix de l'appartement, et il n'y a jamais habité. || He paid more than twice the price of the apartment, and he never lived in it.
+> Et ce n'est pas fini : sa veuve doit continuer. || And it isn't over: his widow has to go on.
+> Jeanne Calment meurt en août 1997. Elle a vécu pendant cent vingt-deux ans. Depuis, personne n'a fait mieux. || Jeanne Calment dies in August 1997. She lived for a hundred and twenty-two years. No one has done better since.
+> On raconte qu'elle disait en souriant : « Dans la vie, on fait parfois de mauvaises affaires. » || The story goes that she used to say with a smile: "In life, one sometimes makes bad deals."
+q: Qu'est-ce que le notaire veut avoir ? | L'appartement de madame Calment | Un vélo / Un tableau de Van Gogh / Une maison de retraite
+q: Jusqu'à quand doit-il payer ? | Jusqu'à la mort de madame Calment | Jusqu'à Noël / Pendant dix ans / Jusqu'à sa retraite
+q: Pourquoi l'affaire avait-elle l'air excellente ? | La dame avait déjà quatre-vingt-dix ans | L'appartement était gratuit / La dame voulait partir / Le notaire était très jeune
+q: Qui meurt le premier ? | Le notaire | Madame Calment / La femme du notaire / Un journaliste
+q: Depuis combien de temps payait-il en 1995 ? | Depuis trente ans | Depuis dix ans / Depuis cent ans / Depuis un mois
+talk: You run into an old classmate you haven't seen for years. Say how long you have been living and working where you are, what you did before and for how long, what you have just done, and what you will do in a few months.

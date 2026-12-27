@@ -1,0 +1,78 @@
+name: Numbers, time and shopping
+goal: Count, tell the time, say the day and your age, and ask for what you want in a shop
+words: ग्यारह, बारह, तेरह, चौदह, पंद्रह, सोलह, सत्रह, अठारह, उन्नीस, बीस, पच्चीस, तीस, चालीस, पचास, साठ, सत्तर, अस्सी, नब्बे, सौ, हज़ार, लाख, सोमवार, मंगलवार, बुधवार, गुरुवार, शुक्रवार, शनिवार, रविवार, बजे, मिनट, हफ़्ता, डेढ़, ढाई, साढ़े, सवा, पौने, चाहिए, मुझे, तुम्हें, उसे, हमें, उन्हें, रुपया, किलो, लीटर, दर्जन, कम, क़ीमत, नोट, सिक्का, बाक़ी, ग्राहक, तारीख़, जन्मदिन, छुट्टी, वक़्त, पहला, दूसरा, तीसरा, चलो
+- One to twenty | You know one to ten: *एक, दो, तीन, चार, पाँच, छह, सात, आठ, नौ, दस*. The next ten are single words, and you can hear the small number at the start of most of them. "Nineteen" is an odd one: *उन्नीस* (unnīs) means "one less than twenty".
+t: number | word | number | word
+t: 11 | ग्यारह = gyārah | 16 | सोलह = solah
+t: 12 | बारह = bārah | 17 | सत्रह = satrah
+t: 13 | तेरह = terah | 18 | अठारह = aṭhārah
+t: 14 | चौदह = chaudah | 19 | उन्नीस = unnīs
+t: 15 | पंद्रह = pandrah | 20 | बीस = bīs
+- Tens, hundreds, thousands | The numbers from 21 to 99 all have words of their own, such as *पच्चीस* (pachchīs; 25), and even Indians hesitate over some. Learn the tens now and pick up the others little by little. "Hundred" is *सौ* (sau) and "thousand" *हज़ार* (hazār): *तीन सौ पचास* (tīn sau pachās) is 350. A hundred thousand is one *लाख* (lākh).
+t: number | word | number | word
+t: 30 | तीस = tīs | 70 | सत्तर = sattar
+t: 40 | चालीस = chālīs | 80 | अस्सी = assī
+t: 50 | पचास = pachās | 90 | नब्बे = nabbe
+t: 60 | साठ = sāṭh | 100 | सौ = sau
+- What time is it? | Ask *कितने बजे हैं?* (kitne baje haiṅ) and answer with *बजे*: *चार बजे हैं।* (chār baje haiṅ; It is four o'clock). Only one o'clock is different: *एक बजा है* (ek bajā hai). "At four" is just *चार बजे*, without any other word. For quarters and halves Hindi has special words. *साढ़े* means "plus a half", but not with one and two, which have *डेढ़* and *ढाई*.
+t: time | Hindi | how it works
+t: 4:15 | सवा चार = savā chār | four and a quarter
+t: 4:30 | साढ़े चार = sāṛhe chār | four and a half
+t: 4:45 | पौने पाँच = paune pāṅch | a quarter less than five
+t: 1:30 | डेढ़ = ḍeṛh | one and a half
+t: 2:30 | ढाई = ḍhāī | two and a half
+- Days, and from ... to | The days end in *-वार* (vār). "On Monday" is *सोमवार को* (somvār ko). *कल* is both "tomorrow" and "yesterday"; the verb tells you which. "From ... to" is *से ... तक*: *दुकान नौ बजे से पाँच बजे तक खुली है।* (The shop is open from nine to five).
+t: day | Hindi | day | Hindi
+t: Monday | सोमवार = somvār | Friday | शुक्रवार = shukravār
+t: Tuesday | मंगलवार = maṅgalvār | Saturday | शनिवार = shanivār
+t: Wednesday | बुधवार = budhvār | Sunday | रविवार = ravivār
+t: Thursday | गुरुवार = guruvār | today | आज = āj
+- I want, I need: चाहिए | *मुझे चाय चाहिए।* (mujhe chāy chāhie) is what you say in every shop: "I want tea" or "I need tea". Word by word it is "to me tea is needed", so don't start with *मैं*. The word *चाहिए* does not change with the person. A noun takes *को*: *बच्चे को दूध चाहिए।* (bachche ko dūdh chāhie; The child needs milk).
+t: who | to whom | example
+t: मैं | मुझे = mujhe | मुझे पानी चाहिए। (I want water.)
+t: तुम | तुम्हें = tumheṅ | तुम्हें क्या चाहिए? (What do you want?)
+t: आप | आपको = āpko | आपको क्या चाहिए? (What would you like?)
+t: वह | उसे = use | उसे कमरा चाहिए। (She needs a room.)
+t: हम | हमें = hameṅ | हमें टिकट चाहिए। (We need tickets.)
+t: वे | उन्हें = unheṅ | उन्हें मदद चाहिए। (They need help.)
+- Prices | *रुपया* (rupyā) becomes *रुपए* (rupae) from two on. The price takes *का*, and it follows the thing: *यह कुर्ता पाँच सौ रुपए का है।* (yah kurtā pāṅch sau rupae kā hai; This kurta is 500 rupees), but *यह साड़ी हज़ार रुपए की है*. By weight you ask *आलू कितने रुपए किलो हैं?* (How much are potatoes a kilo?). To bargain, say *कम कीजिए* (kam kījie; Make it less), with a smile.
+- How old are you? | Age also works with *का*: a man says *मैं तीस साल का हूँ।* (maiṅ tīs sāl kā hūṅ; I am thirty years old), a woman *मैं तीस साल की हूँ।* The date needs no "of": *आज पाँच मई है।* (āj pāṅch maī hai; Today is May 5). The first of the month is *पहली तारीख़* (pahlī tārīkh).
+d: एक साल में ___ महीने हैं। (12) | बारह | -
+d: कमरे में ___ लोग हैं। (15) | पंद्रह / पन्द्रह | -
+d: ट्रेन ___ बजे है। (4:30) | साढ़े चार | four plus a half
+d: फ़िल्म ___ बजे है। (2:30) | ढाई | never sāṛhe do
+d: बस ___ बजे है। (5:45) | पौने छह / पौने छः | a quarter less than six
+d: छुट्टी रविवार ___ है। (on) | को | -
+d: बैंक दस बजे से चार बजे ___ खुला है। (until) | तक | -
+d: ___ एक कप चाय चाहिए। (मैं) | मुझे | "to me", not maiṅ
+d: आपको क्या ___? (want, need) | चाहिए | -
+d: ___ बच्चे को दूध चाहिए। (यह) | इस | before a noun with को
+d: यह कुर्ता चार ___ रुपए का है। (hundred) | सौ | -
+d: मेरी बेटी आठ साल ___ है। (years old) | की | a girl: kī
+d: What time is it? (बजे) | कितने बजे हैं / अभी कितने बजे हैं / कितना बजा है / क्या बजा है | -
+d: It is three o'clock. | तीन बजे हैं / अभी तीन बजे हैं | -
+d: I want two kilos of potatoes. | मुझे दो किलो आलू चाहिए | no word for "of"
+d: We need a room. | हमें एक कमरा चाहिए / हमें कमरा चाहिए | -
+d: Today is Tuesday. | आज मंगलवार है | -
+d: This bag is five hundred rupees. | यह बैग पाँच सौ रुपए का है | kā follows baig
+f: cases : रुपया, महीना, दिन, रात
+f: present : आना, लेना
+ok: छः, मीरा, मैडम
+read: लाल साड़ी
+> शनिवार है, और शाम के साढ़े पाँच बजे हैं। बाज़ार में बहुत भीड़ है। || It is Saturday, half past five in the evening. The market is very crowded.
+> मीरा: नमस्ते, भैया। यह लाल साड़ी कितने की है? || Meera: Hello, brother. How much is this red sari?
+> आदमी: हज़ार रुपए की। || Man: A thousand rupees.
+> मीरा: हज़ार? यह बहुत ज़्यादा है। पाँच सौ! || Meera: A thousand? That's too much. Five hundred!
+> आदमी: लेकिन यह साड़ी बहुत सुंदर है। आठ सौ। || Man: But this sari is very beautiful. Eight hundred.
+> मीरा: मुझे दो साड़ियाँ चाहिए, एक अपने लिए और एक माँ के लिए। दो साड़ियाँ, बारह सौ रुपए। || Meera: I want two saris, one for myself and one for my mother. Two saris, twelve hundred rupees.
+> आदमी: बारह सौ? ठीक है! || Man: Twelve hundred? All right!
+> मीरा: शुक्रिया, भैया। ये बारह सौ रुपए हैं। || Meera: Thank you, brother. Here are twelve hundred rupees.
+> आदमी: लेकिन मुझे रुपए नहीं चाहिए। || Man: But I don't want any money.
+> मीरा: क्यों नहीं? || Meera: Why not?
+> आदमी: यह दुकान मेरी नहीं है। मैं भी ग्राहक हूँ! दुकानदार छह बजे आता है। || Man: This shop isn't mine. I'm a customer too! The shopkeeper comes at six.
+q: What time is it at the start? | 5:30 | 4:30 / 6:00 / 6:30
+q: What is the first price for the sari? | 1,000 rupees | 500 rupees / 800 rupees / 1,200 rupees
+q: Who are the two saris for? | Meera and her mother | Meera's sisters / The man's wife / Meera and her daughter
+q: What price do they agree on for two? | 1,200 rupees | 1,000 rupees / 1,600 rupees / 800 rupees
+q: Why does the man not take the money? | It isn't his shop | It is too little / The shop is closed / He only takes cards
+talk: You are at a market stall in Delhi. Say what you need and how much of it, ask the price, bargain, ask what time the shop closes, and tell the seller which day you will need the rest.

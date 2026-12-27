@@ -1,0 +1,66 @@
+name: Coming in, going out
+goal: Say which way people and things move: in here, out there, up, down and back
+words: 上去, 下去, 上来, 出门, 爬, 追, 步, 院子, 桥, 那边, 这边, 猴子, 拿出, 走进, 尾巴, 风景, 抢, 提, 客人, 森林, 石头, 这时
+ok: 大卫[Dàwèi], 小梅[Xiǎoméi], 峨眉山[Éméi Shān], 四川[Sìchuān]
+- Toward me or away from me | "Come in!" and "Go in!" differ only in where the speaker stands, and Chinese marks this almost every time somebody moves. *来* points to the speaker, *去* points away. If you are in the room, you call *进来！* If you are outside with your friend, you say *进去 吧！* Before you speak, ask yourself: am I there, or am I here?
+t: way | toward the speaker | away from the speaker
+t: up | 上来 | 上去
+t: down | 下来 | 下去
+t: in | 进来 | 进去
+t: out | 出来 | 出去
+t: back | 回来 | 回去
+t: over, across | 过来 | 过去
+t: up from a seat or bed | 起来 | (none)
+- How you move, then which way | Put any verb of moving or carrying in front of these pairs, as in English "run out" or "take down". The verb says how, the pair says which way.
+t: Chinese | English
+t: 他 跑 出去 了。 | He ran out (and I'm still inside).
+t: 猫 从 树 上 跳 下来 了。 | The cat jumped down from the tree (to where I am).
+t: 请 站 起来。 | Please stand up.
+t: 我 走 上去， 你 坐 电梯。 | I'll walk up, you take the elevator.
+t: 他 买 回来 了 很 多 水果。 | He brought back a lot of fruit from the store.
+- The place goes in the middle | If you name the place, it stands before *来* or *去*: *他 回 中国 去 了* (He went back to China), *她 走 进 教室 来 了* (She walked into the classroom, where I am). Putting it at the end, like English "go back to China", is the classic mistake: *回去 中国* is wrong. You can also leave out *来* and *去* when the place is there: *她 走 进 教室*.
+- Things: before or after | A thing you carry can stand after the whole group or in front of *来*: *他 拿 出来 一 本 书* and *他 拿出 一 本 书 来* both mean "He took out a book". When the thing still has to be brought, it goes in the middle: *带 一 瓶 水 来！* (Bring a bottle of water!). When it has arrived, both are fine: *他 带 来 了 一 瓶 水*.
+- *了* and *没* | *了* comes after the direction, often at the end of the sentence: *孩子 们 都 跑 出去 了* (The children have all run out). For "not" use *没* and drop *了*: *爸爸 还 没 回来* (Dad isn't back yet). For orders use *别*: *别 上去！* (Don't go up!).
+- *过来* and *过去* every day | *你 过来 一下* is "Come here a moment". On the phone you can say *我 马上 过去* (I'll be right over), seen from where you are, or *我 马上 过来*, seen from where the listener is. The second sounds a little warmer. Both are said all the time.
+- Characters: the walking radical | *辶* is a road with a foot on it. It is written last and carries the rest of the character on its back. You see it wherever something moves or has to do with a way: *进* (in), *过[guò]* (across), *送* (to deliver, to see off), *追* (to chase), *道* (way), *远* (far), *近* (near), *边* (side). In *远* the part on top gives the sound: *元* is yuán, *远* is yuǎn. In *近* it does too: *斤* is jīn, *近* is jìn.
+d: 外面 很 冷， 快 进___！ (I'm inside, you're outside) | 来 | toward the speaker
+d: 小[Xiǎo] 王[Wáng] 在 楼上。 我们 上___ 找 他 吧。 (we are both downstairs) | 去 | away from the speaker
+d: 老师 来 了， 学生 们 都 站 ___ 了。 (up from their seats) | 起来 | 起 has only 来
+d: 猫 从 桌子 上 跳 ___ 了。 (down, to the floor where I am) | 下来 | -
+d: 房间 里 太 热 了， 她 跑 ___ 了。 (out; I'm still inside) | 出去 | -
+d: 她 走 ___ 教室， 大家 都 不 说话 了。 (into) | 进 | the place follows, so 来 can be left out
+d: 晚上 冷， 你 多 带 一 件 衣服 ___ 吧。 (I'm already here: bring it to me) | 来 / 过来 | the thing stands before 来
+d: 九 点 了， 爸爸 还 ___ 回来。 (isn't back yet) | 没 / 没有 | -
+d: 他 昨天 ___ 美国 去 了。 (back; one word) | 回 | place between 回 and 去
+d: Come in! (you are in the room) | 进来！ / 进来 吧！ / 请 进来！ / 你 进来！ / 快 进来！ / 请进！ | -
+d: He went back to China. (回) | 他 回 中国 去 了 / 他 回 中国 了 | 回去 中国 is wrong
+d: She ran out. (I'm in the room) | 她 跑 出去 了 | -
+d: Come over here a moment. (to a friend, 一下) | 你 过来 一下 / 过来 一下 / 你 过来 一下 吧 / 过来 一下 吧 / 你 来 一下 / 请 过来 一下 / 请 你 过来 一下 | -
+d: The child climbed down. (to where I am, 爬) | 孩子 爬 下来 了 / 那 个 孩子 爬 下来 了 / 这 个 孩子 爬 下来 了 | -
+d: He took out his phone. (拿) | 他 拿出 手机 / 他 拿出 手机 来 / 他 拿出 了 手机 / 他 拿 出来 手机 / 他 拿出 手机 来 了 / 他 把 手机 拿 出来 了 / 他 拿出 他 的 手机 / 他 拿出 了 他 的 手机 / 他 拿出 自己 的 手机 / 他 拿出 了 自己 的 手机 | -
+d: My friend brought a cake. (here, 带) | 我 朋友 带 来 了 一 个 蛋糕 / 我 的 朋友 带 来 了 一 个 蛋糕 / 我 朋友 带 了 一 个 蛋糕 来 / 我 的 朋友 带 了 一 个 蛋糕 来 / 我 朋友 带 来 一 个 蛋糕 / 我 的 朋友 带 来 一 个 蛋糕 / 朋友 带 来 了 一 个 蛋糕 | -
+d: Don't go out! (to a friend; you are both inside, 别) | 别 出去！ / 你 别 出去！ / 别 出去 了！ / 你 别 出去 了！ | -
+f: measure words : 桥, 猴子, 石头
+f: pinyin : 追, 桥, 出去, 院子, 抢, 石头
+read: 山 上 的 猴子
+> 四川 的 峨眉山 有 三千 多 米 高。 山 上 风景 很 美， 也 有 很 多 猴子。 || Mount Emei in Sichuan is more than three thousand meters high. The scenery up there is beautiful, and there are a lot of monkeys too.
+> 去年 夏天， 大卫 和 小梅 一起 去 爬山。 || Last summer David and Xiaomei went climbing there together.
+> 他们 走 了 三 个 小时， 就 坐 下来 休息。 || They walked for three hours, then sat down to rest.
+> 大卫 从 包 里 拿出 一 个 苹果 来。 || David took an apple out of his bag.
+> “快 放 回去！” 小梅 说， “猴子 看见 了， 就 会 过来。” || "Quick, put it back!" said Xiaomei. "If the monkeys see it, they'll come over."
+> 她 还 没 说 完， 一 只[zhī] 大 猴子 就 从 树 上 跳 下来 了。 || Before she had finished, a big monkey jumped down from a tree.
+> 它 没有 拿 苹果。 它 拿 走 大卫 的 帽子， 爬 上 树 去 了。 || It didn't take the apple. It took David's hat away and climbed up the tree.
+> “下来！ 你 下来！” 大卫 站 起来 喊。 || "Come down! You come down!" David stood up and shouted.
+> 猴子 坐 在 上面， 戴 着 帽子， 往 下 看。 || The monkey sat up there with the hat on, looking down.
+> 这时， 一 个 卖 水 的 奶奶 走 过来 了。 “给 我 那 个 苹果。” 她 说。 || Then an old lady who sold water walked over. "Give me that apple," she said.
+> 她 拿 着 苹果 走 过去， 放 在 一 块 石头 上， 往 后 走 了 几 步。 || She walked over with the apple, put it on a stone and took a few steps back.
+> 猴子 跑 下来， 放下 帽子， 拿 走 了 苹果。 || The monkey ran down, put the hat down and took the apple away.
+> “谢谢 您！ 您 怎么 知道 它 会 下来？” || "Thank you! How did you know it would come down?"
+> “它 每天 都 这样。 拿 了 帽子， 就 有人 给 它 苹果。” || "It does this every day. When it takes a hat, somebody gives it an apple."
+> 大卫 笑 了： “我 明白 了。 它 不 是 小偷， 它 是 来 买 东西 的。” || David laughed. "I see. It isn't a thief. It has come to do its shopping."
+q: What did the monkey take first? | David's hat | The apple / A bottle of water / Xiaomei's bag
+q: What did Xiaomei tell David to do with the apple? | Put it back in the bag | Eat it quickly / Give it to the monkey / Throw it away
+q: How did the old lady get the hat back? | She left the apple on a stone | She climbed the tree / She shouted at the monkey / She threw a stone
+q: Why does the monkey take hats? | It gets an apple for them | It is cold on the mountain / It plays with them / The old lady sells them
+q: What does David say at the end? | That the monkey is shopping | That he wants a new hat / That he will never come back / That the old lady is a thief
+talk: You are on the second floor of a new apartment, and friends are helping you carry things in from the street. Call down and up to them: who should come up, go down, bring what over, and who has already gone out or come back.

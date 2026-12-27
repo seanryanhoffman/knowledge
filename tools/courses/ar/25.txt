@@ -1,0 +1,84 @@
+name: The verbs that begin with i-: patterns VII, VIII, X
+goal: Use the verbs built like اِنْكَسَرَ, اِجْتَمَعَ and اِسْتَعْمَلَ, and recognize all ten patterns
+words: اِنْكَسَرَ, اِنْقَطَعَ, اِنْتَقَلَ, اِنْتَبَهَ, اِنْتَشَرَ, اِنْزَعَجَ, اِسْتَعْمَلَ, اِسْتَمْتَعَ, اِسْتَأْجَرَ, اِسْتَقْبَلَ, اِسْتَمَعَ, اِعْتَذَرَ, اِتَّصَلَ, اِعْتَقَدَ, اِحْتَفَلَ, اِرْتَفَعَ, اِكْتَشَفَ, اِتَّفَقَ, اِعْتَمَدَ, اِخْتَلَفَ, اِبْتَسَمَ, اِقْتَرَحَ, اِحْتَرَمَ, اِحْمَرَّ, ظَلَام, بَطَّارِيَّة, ضَجِيج, جَرَس, خَدَمَ
+- A joined alif | These three patterns begin with *اِ*. It is only there to help you start, so after another word its vowel is silent: *اِسْتَيْقَظَ* alone, *وَاسْتَيْقَظَ* (*wa-stayqaẓa*, and he woke up) in a sentence. In the present the alif is gone: *يَسْتَيْقِظُ*. This is the opposite of Form IV, whose *أَ* always stays.
+- Form VII: it happens by itself | Put *اِنْـ* before the root and nobody needs to be named who did it: *كَسَرْتُ الْكُوب* (I broke the cup), *اِنْكَسَرَ الْكُوب* (The cup broke). A Form VII verb never acts on a second noun. It is a comfortable way not to say who is to blame.
+t: Form I | meaning | Form VII | meaning
+t: كَسَرَ | to break something | اِنْكَسَرَ | to break
+t: قَطَعَ | to cut | اِنْقَطَعَ | to be cut off
+t: فَتَحَ | to open something | اِنْفَتَحَ | to open
+t: قَلَبَ | to turn over | اِنْقَلَبَ | to tip over
+- Form VIII: a t inside | Here the *t* stands after the first consonant of the root: *جَمَعَ* (to gather things), *اِجْتَمَعَ* (to gather, to meet). This is the most common of the longer patterns. Its meaning is hard to guess, so learn each verb. A root that begins with *n* looks like Form VII, but the *t* after it gives it away: *اِنْتَقَلَ* (to move), *اِنْتَظَرَ* (to wait for).
+- The t adapts | A root that begins with *w* doubles the *t*: *وَصَلَ* gives *اِتَّصَلَ* (to call), *اِتَّفَقَ* (to agree). After *z* it becomes *d*, and after the heavy letters a heavy *ṭ*: *اِزْدَحَمَ* (to be crowded), *اِصْطَادَ* (to catch, to hunt).
+- Form X: ista- | *اِسْتَـ* often means to seek something, to put it to use or to find it so. *أَجْر* is pay, *اِسْتَأْجَرَ* to rent. *خَدَمَ* is to serve, *اِسْتَخْدَمَ* to make something serve you, to use. *عَمِلَ* gives *اِسْتَعْمَلَ*, which also means to use.
+- One way to form them all | In the present the three patterns are alike: *ya-* at the start and *i* before the last consonant.
+t: person | VII, past | VII, present | VIII, present | X, present
+t: أَنَا | اِنْتَبَهْتُ | أَنْتَبِهُ | أَنْتَظِرُ | أَسْتَعْمِلُ
+t: أَنْتِ | اِنْتَبَهْتِ | تَنْتَبِهِينَ | تَنْتَظِرِينَ | تَسْتَعْمِلِينَ
+t: هُوَ | اِنْتَبَهَ | يَنْتَبِهُ | يَنْتَظِرُ | يَسْتَعْمِلُ
+t: هِيَ | اِنْتَبَهَتْ | تَنْتَبِهُ | تَنْتَظِرُ | تَسْتَعْمِلُ
+t: نَحْنُ | اِنْتَبَهْنَا | نَنْتَبِهُ | نَنْتَظِرُ | نَسْتَعْمِلُ
+t: هُمْ | اِنْتَبَهُوا | يَنْتَبِهُونَ | يَنْتَظِرُونَ | يَسْتَعْمِلُونَ
+- All ten at a glance | Keep this table at hand. When you meet a new verb, find its shape first. Form IX is only for turning a color.
+t: form | past | present | the usual idea
+t: I | كَتَبَ | يَكْتُبُ | the plain verb
+t: II | دَرَّسَ | يُدَرِّسُ | make someone do it
+t: III | قَابَلَ | يُقَابِلُ | do it with someone
+t: IV | أَرْسَلَ | يُرْسِلُ | make it happen
+t: V | تَعَلَّمَ | يَتَعَلَّمُ | II, back to oneself
+t: VI | تَعَاوَنَ | يَتَعَاوَنُ | III, each other
+t: VII | اِنْكَسَرَ | يَنْكَسِرُ | by itself
+t: VIII | اِجْتَمَعَ | يَجْتَمِعُ | often: for or among oneself
+t: IX | اِحْمَرَّ | يَحْمَرُّ | turn red
+t: X | اِسْتَعْمَلَ | يَسْتَعْمِلُ | seek, use, find so
+- In Cairo | "By itself" is made with *اِتْـ* in place of *اِنْـ*. "To wait" is *اِسْتَنَّى*, and you will hear it all day long.
+t: Cairo | sound | meaning
+t: الْكُبَّايَة اِتْكَسَرِت | ik-kubbāya tkasarit | The glass broke
+t: النُّور اِتْقَطَع | in-nūr itʾaṭaʿ | The power went out
+t: اِسْتَنَّى شْوَيَّة | istanna shwayya | Wait a little (to a man)
+d: ___ الْكُوبُ عَلَى الْأَرْض. (broke: كَسَرَ in Form VII) | اِنْكَسَرَ | by itself
+d: أَنَا ___ الْحَافِلَةَ مُنْذُ نِصْفِ سَاعَة. (اِنْتَظَرَ) | أَنْتَظِرُ | still waiting: present
+d: أُخْتِي ___ فِي السَّاعَةِ السَّابِعَةِ كُلَّ يَوْم. (اِسْتَيْقَظَ) | تَسْتَيْقِظُ | -
+d: نَحْنُ ___ إِلَى الْمُوسِيقَى فِي السَّيَّارَةِ دَائِمًا. (اِسْتَمَعَ) | نَسْتَمِعُ | -
+d: الْمُهَنْدِسُونَ ___ كُلَّ أُسْبُوع. (اِجْتَمَعَ) | يَجْتَمِعُونَ | -
+d: ___ الْكَهْرَبَاءُ أَمْسِ. (اِنْقَطَعَ) | اِنْقَطَعَتِ | الْكَهْرَبَاء is feminine; helping i before الـ
+d: غَدًا ___ إِلَى شَقَّةٍ جَدِيدَة. (اِنْتَقَلَ, we, with سَـ) | سَنَنْتَقِلُ | -
+d: يُرِيدُ السَّائِحُ أَنْ ___ سَيَّارَة. (اِسْتَأْجَرَ) | يَسْتَأْجِرَ | -a after أَنْ
+d: لَمْ ___ أَحَدٌ مِنْهُمْ. (اِعْتَذَرَ) | يَعْتَذِرْ | -
+d: ___ بِأُمِّي أَمْسِ. (اِتَّصَلَ, I) | اِتَّصَلْتُ | with بِـ
+d: I am waiting for you. (to a woman) | أَنْتَظِرُكِ / أَنَا أَنْتَظِرُكِ | no word for "for"
+d: The window broke. (verb first) | اِنْكَسَرَتِ النَّافِذَة / اِنْكَسَرَ الشُّبَّاك | -
+d: She apologized to me. (with لِـ) | اِعْتَذَرَتْ لِي / هِيَ اعْتَذَرَتْ لِي | -
+d: We enjoyed the party. | اِسْتَمْتَعْنَا بِالْحَفْلَة / نَحْنُ اسْتَمْتَعْنَا بِالْحَفْلَة | with بِـ
+d: I use the computer every day. (الْكَمْبْيُوتَر) | أَسْتَعْمِلُ الْكَمْبْيُوتَرَ كُلَّ يَوْم / أَسْتَخْدِمُ الْكَمْبْيُوتَرَ كُلَّ يَوْم / أَنَا أَسْتَعْمِلُ الْكَمْبْيُوتَرَ كُلَّ يَوْم / أَنَا أَسْتَخْدِمُ الْكَمْبْيُوتَرَ كُلَّ يَوْم | both verbs mean "use"
+d: They agreed with the manager. (men; the manager is a man) | اِتَّفَقُوا مَعَ الْمُدِير / هُمُ اتَّفَقُوا مَعَ الْمُدِير | -
+d: I believe that he is at home. (اِعْتَقَدَ) | أَعْتَقِدُ أَنَّهُ فِي الْبَيْت / أَنَا أَعْتَقِدُ أَنَّهُ فِي الْبَيْت | أَنَّ before a pronoun
+f: present : اِنْتَظَرَ, اِسْتَعْمَلَ, اِسْتَيْقَظَ, اِجْتَمَعَ, اِنْتَقَلَ
+f: past : اِنْكَسَرَ, اِعْتَذَرَ, اِتَّصَلَ
+ok: أَقْرَؤُهُ, نَادِيَة, نَادِيَةُ, نَادِيَةَ, سَلِيم, فَيْرُوز, فَيْرُوزَ, الطَّابِقِ, طَابِقَيْنِ, نَتَعَارَفْ
+read: بَيْنَ طَابِقَيْنِ
+> فِي عِمَارَةٍ فِي بَيْرُوتَ يَسْكُنُ الْجِيرَانُ مَعًا مُنْذُ سَنَوَات، لٰكِنَّهُمْ لَا يَتَحَدَّثُونَ أَبَدًا. يَنْتَظِرُونَ الْمِصْعَدَ وَيَنْظُرُونَ إِلَى هَوَاتِفِهِمْ. || In a building in Beirut the neighbors have been living together for years, but they never talk. They wait for the elevator and look at their phones.
+> فِي مَسَاءٍ حَارٍّ دَخَلَتْ نَادِيَةُ الْمِصْعَدَ مَعَ رَجُلٍ مِنَ الطَّابِقِ الْخَامِس. كَانَتْ تَحْمِلُ كَعْكَةً كَبِيرَة. اِبْتَسَمَ الرَّجُلُ وَلَمْ يَقُلْ شَيْئًا. || One hot evening Nadia got into the elevator with a man from the fifth floor. She was carrying a big cake. The man smiled and said nothing.
+> وَفَجْأَةً انْقَطَعَتِ الْكَهْرَبَاء، وَتَوَقَّفَ الْمِصْعَدُ بَيْنَ طَابِقَيْنِ. || And suddenly the power went out, and the elevator stopped between two floors.
+> نَادِيَة: هَلْ يُمْكِنُ أَنْ تَتَّصِلَ بِالْحَارِس؟ هَاتِفِي فِي الْبَيْت. || Nadia: Can you call the guard? My phone is at home.
+> الرَّجُل: آسِف، الْبَطَّارِيَّةُ فَارِغَة. يَجِبُ أَنْ نَنْتَظِرَ. || The man: Sorry, the battery is empty. We have to wait.
+> اِنْتَظَرَا فِي الظَّلَامِ عَشْرَ دَقَائِق، ثُمَّ عِشْرِينَ. || They waited in the dark for ten minutes, then twenty.
+> نَادِيَة: أَعْتَذِرُ، لٰكِنَّنِي لَا أَعْرِفُ اسْمَكَ. || Nadia: I apologize, but I don't know your name.
+> الرَّجُل: اِسْمِي سَلِيم، وَأَعْرِفُ أَنَّ اسْمَكِ نَادِيَة. أَقْرَؤُهُ كُلَّ يَوْمٍ عَلَى صُنْدُوقِ الْبَرِيد. || The man: My name is Salim, and I know that your name is Nadia. I read it every day on the mailbox.
+> نَادِيَة: مُنْذُ مَتَى تَسْكُنُ هُنَا؟ || Nadia: How long have you been living here?
+> سَلِيم: مُنْذُ سِتِّ سَنَوَات. أَنَا أَسْكُنُ فَوْقَكِ. تَسْتَمِعِينَ إِلَى فَيْرُوزَ كُلَّ صَبَاح، أَلَيْسَ كَذٰلِكَ؟ || Salim: For six years. I live above you. You listen to Fairuz every morning, don't you?
+> نَادِيَة: نَعَمْ! هَلْ تُزْعِجُكَ الْمُوسِيقَى؟ || Nadia: Yes! Does the music bother you?
+> سَلِيم: لَا، أَنَا أَسْتَيْقِظُ عَلَيْهَا، فَلَا أَحْتَاجُ إِلَى سَاعَة! وَهٰذِهِ الْكَعْكَة؟ هَلْ تَحْتَفِلِينَ بِشَيْء؟ || Salim: No, I wake up to it, so I don't need a clock! And this cake? Are you celebrating something?
+> نَادِيَة: الْيَوْمَ عِيدُ مِيلَادِي، لٰكِنَّ أُسْرَتِي بَعِيدَة. اِشْتَرَيْتُ الْكَعْكَة، وَأَرَدْتُ أَنْ أَحْتَفِلَ وَحْدِي. || Nadia: Today is my birthday, but my family is far away. I bought the cake, and I wanted to celebrate by myself.
+> سَلِيم: لَنْ تَحْتَفِلِي وَحْدَكِ. هَلْ عِنْدَكِ سِكِّين؟ || Salim: You won't celebrate by yourself. Do you have a knife?
+> بَعْدَ سَاعَةٍ سَمِعَ الْجِيرَانُ صَوْتَيْهِمَا. اِجْتَمَعُوا أَمَامَ الْمِصْعَدِ وَفَتَحُوا الْبَابَ بِأَيْدِيهِمْ. || An hour later the neighbors heard their voices. They gathered in front of the elevator and opened the door with their hands.
+> وَجَدُوهُمَا عَلَى الْأَرْضِ يَضْحَكَانِ. الْكَعْكَةُ انْكَسَرَتْ، لٰكِنَّهَا كَانَتْ لَذِيذَة. || They found the two of them on the floor, laughing. The cake had broken, but it was delicious.
+> جَلَسَ الْجَمِيعُ عَلَى الدَّرَجِ وَأَكَلُوا مِنْهَا، وَتَعَرَّفَ كُلُّ جَارٍ عَلَى جِيرَانِهِ. || Everyone sat down on the stairs and ate from it, and each neighbor got to know the others.
+> وَعِنْدَمَا رَجَعَتِ الْكَهْرَبَاء، لَمْ يَنْتَبِهْ أَحَد. || And when the power came back, nobody noticed.
+q: What do the neighbors usually do in the elevator? | Look at their phones | Talk about the weather / Listen to music / Eat cake
+q: Why can't the man call the guard? | His battery is empty | He left his phone at home / He doesn't know the number / The guard is asleep
+q: How does Salim know what music Nadia listens to? | He lives above her | She told him / He is a musician / He saw her at a concert
+q: Why does Nadia have a cake? | It is her birthday | She sells cakes / Salim is getting married / Her family is visiting
+q: How did they get out? | The neighbors opened the door by hand | The power came back / The guard had a key / They climbed out
+q: What happened when the power came back? | Nobody noticed | Everyone went home / The music started / The elevator fell
+talk: The power goes out in your building and nothing works. Call the building manager: say what stopped, what broke, how long you have been waiting, whom you called, and agree on what will happen next.

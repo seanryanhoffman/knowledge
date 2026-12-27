@@ -1,0 +1,80 @@
+name: At the office, at the doctor's
+goal: Deal with offices, doctors, job interviews and forms in polite standard Arabic
+words: طِبِّيّ, تَقْرِير, عَانَى, مُتَقَاعِد, تَوْقِيع, اِسْتِمَارَة, عَقْد, جَدَّدَ, رَسْمِيًّا, مَلَأَ, وَدَّ, آلَمَ, لَافِتَة, أَرْمَلَة, أَعْرَاض, تَشْخِيص, مُؤَهِّلَات, سِيرَة ذَاتِيَّة, تَقَاعُد, إِذْن, تَأْمِين, تَخَصُّص, شَكْوَى, اِسْتَقَالَ, قُرْص, شَفَى, شِفَاء, عَضَلَة, تَوَتُّر, صَلَاحِيَّة, مُهْلَة, صُدَاع, تَرْقِيَة, حَصَلَ, فَحَصَ, مِلَفّ
+- Asking politely | "I want" sounds blunt at a counter. Use *أَوَدُّ أَنْ* (I would like to), *هَلْ مِنَ الْمُمْكِنِ أَنْ* (would it be possible to) or *أَرْجُو أَنْ* (I ask, I hope that), all with the subjunctive: *أَوَدُّ أَنْ أُجَدِّدَ جَوَازَ سَفَرِي* (I'd like to renew my passport). To an office or a person of rank you can speak in the plural: *أَرْجُو مِنْكُمُ الْمُسَاعَدَة* (I ask you for help). *حَضْرَتُكَ*, to a woman *حَضْرَتُكِ*, is the polite "you", close to "sir" and "ma'am".
+- Papers | Every office wants some of these. The verbs that go with them: *مَلَأَ اسْتِمَارَةً* (to fill out a form), *وَقَّعَ* (to sign), *قَدَّمَ طَلَبًا* (to submit an application), *جَدَّدَ بِطَاقَةً* (to renew a card).
+t: Arabic | meaning
+t: اِسْتِمَارَة | form
+t: طَلَب | application, request
+t: شَهَادَةُ مِيلَاد | birth certificate
+t: عَقْد | contract
+t: تَوْقِيع | signature
+t: خَتْم | stamp
+t: صُورَةٌ عَنِ الْجَوَاز | a copy of the passport
+- At the doctor's | In Arabic the head hurts you: *يُؤْلِمُنِي رَأْسِي*, and with a feminine part *تُؤْلِمُنِي مَعِدَتِي* (my stomach hurts). For a complaint with a name use *عِنْدِي*: *عِنْدِي صُدَاع* (a headache), *عِنْدِي حَرَارَة* (a fever). *أَشْعُرُ بِـ* is "I feel": *أَشْعُرُ بِأَلَمٍ فِي صَدْرِي*. For how long, use the present with *مُنْذُ*: *أَسْعُلُ مُنْذُ ثَلَاثَةِ أَيَّام* (I've been coughing for three days).
+- What the doctor says | "To take medicine" is *تَنَاوَلَ*, not *أَخَذَ*, in careful Arabic: *تَنَاوَلْ قُرْصًا وَاحِدًا قَبْلَ الْأَكْل* (Take one pill before eating). *عَلَيْكَ أَنْ* is "you have to": *عَلَيْكَ أَنْ تَرْتَاحَ* (You have to rest). At the end come good wishes: *سَلَامَتُكَ* and *بِالشِّفَاء*.
+- Verbs and their little words | Office Arabic is full of verbs that need a fixed preposition. Learn the two as one word.
+t: verb | meaning | example
+t: حَصَلَ عَلَى | to get, obtain | حَصَلْتُ عَلَى الْوَظِيفَة
+t: وَافَقَ عَلَى | to agree to, approve | وَافَقَ الْمُدِيرُ عَلَى الطَّلَب
+t: تَقَدَّمَ بِـ | to submit | تَقَدَّمَتْ بِطَلَب
+t: عَانَى مِنْ | to suffer from | يُعَانِي مِنَ الرَّبْو
+t: اِعْتَذَرَ عَنْ | to apologize for | نَعْتَذِرُ عَنِ التَّأْخِير
+t: تَخَرَّجَ فِي، مِنْ | to graduate from | تَخَرَّجْتُ مِنَ الْجَامِعَة
+- Work and study | In an interview you can say most of it with *لَدَيَّ* (I have) and *حَاصِلٌ عَلَى* (holder of): *لَدَيَّ خِبْرَةُ خَمْسِ سَنَوَاتٍ فِي التَّدْرِيس* (I have five years of teaching experience), *أَنَا حَاصِلَةٌ عَلَى شَهَادَةٍ فِي الْهَنْدَسَة* (I hold a degree in engineering, a woman). "I'm good at" a language is *أُجِيدُ*: *أُجِيدُ الْعَرَبِيَّةَ وَالْإِنْجِلِيزِيَّة*.
+- The voice of the sign on the wall | Notices avoid "you". "Please" is *يُرْجَى* plus a verbal noun: *يُرْجَى الِانْتِظَار* (Please wait). "It is forbidden" is *يُمْنَعُ* or *مَمْنُوع*: *يُمْنَعُ التَّصْوِير* (No photography). Officials also like *قَامَ بِـ* (to carry out) plus a verbal noun for a simple verb: *قَامَ بِمُرَاجَعَةِ الْمِلَفّ* is only a heavier *رَاجَعَ الْمِلَفّ*. Understand it, and write the simple verb.
+- In Cairo | The most famous sentence of the Egyptian office is an invitation to come back another day.
+t: Cairo | sound | meaning
+t: فُوت عَلِينَا بُكْرَة | fūt ʿalēna bukra | Come by tomorrow (to a man)
+t: مُمْكِن تِمْضِي هِنَا؟ | mumkin timḍi hina? | Could you sign here? (to a man)
+t: عَنْدِي صُدَاع | ʿandi ṣudāʿ | I have a headache
+t: بَطْنِي بِتِوْجَعْنِي | baṭni bitiwgaʿni | My stomach hurts
+d: أَوَدُّ ___ أُجَدِّدَ جَوَازَ سَفَرِي. (to) | أَنْ | -
+d: يُؤْلِمُنِي ___ مُنْذُ الصَّبَاح. (رَأْس: my) | رَأْسِي | the head hurts me
+d: ___ مَعِدَتِي بَعْدَ الْأَكْل. (آلَمَ: hurts me) | تُؤْلِمُنِي | the stomach is a she
+d: حَصَلْتُ ___ الشَّهَادَةِ قَبْلَ سَنَتَيْنِ. (little word) | عَلَى | حَصَلَ عَلَى
+d: تَقَدَّمَتْ هُدَى ___ إِلَى الْجَامِعَة. (طَلَب: an application, with its little word) | بِطَلَبٍ | تَقَدَّمَ بِـ
+d: وَافَقَ الْمُدِيرُ ___ الْإِجَازَة. (little word) | عَلَى | وَافَقَ عَلَى
+d: نَعْتَذِرُ ___ هٰذَا الْخَطَأ. (little word) | عَنْ | اِعْتَذَرَ عَنْ
+d: يُرْجَى ___ هُنَا. (اِنْتَظَرَ: waiting) | الِانْتِظَارُ | verbal noun
+d: يُمْنَعُ ___ فِي الْمُسْتَشْفَى. (دَخَّنَ: smoking) | التَّدْخِينُ | verbal noun
+d: أَعْمَلُ مُحَاسِبَةً ___ ثَلَاثِ سَنَوَات. (for, since) | مُنْذُ | present + مُنْذُ
+d: عَلَيْكَ أَنْ ___ هٰذِهِ الِاسْتِمَارَة. (مَلَأَ: fill out) | تَمْلَأَ | subjunctive after أَنْ
+d: I have a headache. (صُدَاع) | عِنْدِي صُدَاع / لَدَيَّ صُدَاع / أَشْعُرُ بِصُدَاع | -
+d: My back hurts. (ظَهْر, آلَمَ) | يُؤْلِمُنِي ظَهْرِي / ظَهْرِي يُؤْلِمُنِي | -
+d: I would like to make an appointment. (أَوَدُّ, حَجَزَ) | أَوَدُّ أَنْ أَحْجِزَ مَوْعِدًا / أَوَدُّ حَجْزَ مَوْعِد | -
+d: Where do I sign? (وَقَّعَ) | أَيْنَ أُوَقِّعُ؟ | -
+d: Take this medicine twice a day. (to a man; تَنَاوَلَ, فِي الْيَوْم) | تَنَاوَلْ هٰذَا الدَّوَاءَ مَرَّتَيْنِ فِي الْيَوْم | -
+d: I graduated from the university last year. (تَخَرَّجَ مِنْ, اَلسَّنَة الْمَاضِيَة) | تَخَرَّجْتُ مِنَ الْجَامِعَةِ السَّنَةَ الْمَاضِيَة / تَخَرَّجْتُ مِنَ الْجَامِعَةِ فِي السَّنَةِ الْمَاضِيَة / تَخَرَّجْتُ السَّنَةَ الْمَاضِيَةَ مِنَ الْجَامِعَة | when: -a without a preposition
+f: subjunctive : مَلَأَ, وَقَّعَ, حَصَلَ
+f: commands : تَنَاوَلَ, اِنْتَظَرَ, وَقَّعَ
+read: شَهَادَةُ حَيَاة
+> ذَهَبَ السَّيِّدُ عَادِل، وَهُوَ مُدَرِّسٌ مُتَقَاعِد، إِلَى مَكْتَبِ الْحُكُومَةِ لِيُجَدِّدَ بِطَاقَتَهُ. || Mr. Adel, a retired teacher, went to the government office to renew his ID card.
+> اِنْتَظَرَ سَاعَتَيْنِ تَحْتَ لَافِتَةٍ تَقُولُ: «يُرْجَى الِانْتِظَار». ثُمَّ جَاءَ دَوْرُهُ. || He waited for two hours under a sign that said: "Please wait". Then his turn came.
+> كَتَبَ الْمُوَظَّفُ الِاسْمَ فِي الْحَاسُوب، ثُمَّ نَظَرَ إِلَيْهِ بِحُزْن: «يُؤْسِفُنِي أَنْ أُخْبِرَكَ بِأَنَّ السَّيِّدَ عَادِلًا تُوُفِّيَ فِي شَهْرِ مَارِس.» || The clerk typed the name into the computer, then looked at him sadly: "I'm sorry to inform you that Mr. Adel passed away in March."
+> «لٰكِنَّنِي أَنَا عَادِل! وَأَنَا وَاقِفٌ أَمَامَكَ!» || "But I am Adel! And I'm standing in front of you!"
+> «هَلْ لَدَيْكَ وَثِيقَةٌ تُثْبِتُ ذٰلِكَ؟» || "Do you have a document that proves it?"
+> «أَنَا الْوَثِيقَة! اِسْأَلْ جِيرَانِي، اِسْأَلْ زَوْجَتِي!» «زَوْجَةُ حَضْرَتِكَ أَرْمَلَةٌ فِي الْحَاسُوب.» || "I am the document! Ask my neighbors, ask my wife!" "In the computer, sir, your wife is a widow."
+> «لَدَيَّ هٰذِهِ الْبِطَاقَة.» «آسِف، إِنَّهَا قَدِيمَة، وَلَا يُمْكِنُ أَنْ نُجَدِّدَ بِطَاقَةَ رَجُلٍ مَيِّت.» || "I have this card." "Sorry, it has expired, and we can't renew the card of a dead man."
+> نَصَحَهُ الْمُوَظَّفُ بِأَنْ يَتَقَدَّمَ بِطَلَبٍ لِلْحُصُولِ عَلَى «شَهَادَةِ حَيَاة»، وَأَعْطَاهُ اسْتِمَارَةً مِنْ أَرْبَعِ صَفَحَات. || The clerk advised him to apply for a "certificate of life" and gave him a four-page form.
+> كَانَ عَلَيْهِ أَنْ يَكْتُبَ فِيهَا اسْمَهُ وَعُنْوَانَهُ، وَأَنْ يُوَقِّعَ فِي آخِرِ كُلِّ صَفْحَة. || He had to write his name and address on it and sign at the end of every page.
+> كَانَ السُّؤَالُ الْأَوَّلُ فِيهَا: «تَارِيخُ الْوَفَاة؟» || The first question on it was: "Date of death?"
+> كَتَبَ عَادِل: «لَا أَعْرِفُهُ حَتَّى الْآنَ.» || Adel wrote: "I don't know it yet."
+> ذَهَبَ عَادِلٌ بَعْدَ ذٰلِكَ إِلَى الطَّبِيب، لِأَنَّ الطَّلَبَ يَحْتَاجُ إِلَى تَقْرِيرٍ طِبِّيّ. قَالَ لَهُ: «يُؤْلِمُنِي رَأْسِي مُنْذُ الصَّبَاح.» || After that Adel went to the doctor, because the application needed a medical report. He told him: "My head has been hurting since this morning."
+> فَحَصَهُ الطَّبِيبُ وَقَالَ: «أَنْتَ فِي صِحَّةٍ مُمْتَازَة. عَلَيْكَ أَنْ تَبْتَعِدَ عَنِ الْمَكَاتِبِ الْحُكُومِيَّة.» || The doctor examined him and said: "You are in excellent health. You have to stay away from government offices."
+> «وَرَأْسِي؟» «سَيَتَوَقَّفُ الْأَلَمُ عِنْدَمَا تَتَوَقَّفُ الِاسْتِمَارَات.» || "And my head?" "The pain will stop when the forms stop."
+> كَانَتْ أَيَّامًا صَعْبَة: الْبَنْكُ لَا يَدْفَعُ لِلْأَمْوَات، وَالْمَكْتَبَةُ تُرِيدُ كُتُبَهَا فَوْرًا. || Those were hard days: the bank doesn't pay the dead, and the library wanted its books back at once.
+> بَعْدَ ثَلَاثَةِ أَشْهُرٍ مِنَ التَّوْقِيعَاتِ وَالْخُتُومِ عَادَ إِلَى الْمُوَظَّفِ نَفْسِهِ. || After three months of signatures and stamps he returned to the same clerk.
+> اِبْتَسَمَ الْمُوَظَّف: «مَبْرُوك! وَافَقَتِ الْإِدَارَةُ عَلَى طَلَبِ حَضْرَتِكَ. سَتَعُودُ إِلَى الْحَيَاةِ يَوْمَ الْأَحَد.» || The clerk smiled: "Congratulations! The administration has approved your application, sir. You will return to life on Sunday."
+> «وَالْيَوْمُ هُوَ الْخَمِيس. مَاذَا أَفْعَلُ حَتَّى يَوْمِ الْأَحَد؟» «اِسْتَرِحْ!» || "Today is Thursday. What do I do until Sunday?" "Rest!"
+> عِنْدَمَا وَصَلَ عَادِلٌ إِلَى بَيْتِهِ وَجَدَ فِي صُنْدُوقِ الْبَرِيدِ رِسَالَةً مِنْ شَرِكَةِ الْكَهْرَبَاء: || When Adel got home, he found a letter from the electricity company in the mailbox:
+> «نَرْجُو مِنْ حَضْرَتِكُمْ دَفْعَ ثَلَاثِ فَوَاتِيرَ قَبْلَ يَوْمِ السَّبْت.» || "We ask you to pay three bills before Saturday."
+> جَلَسَ عَادِلٌ وَكَتَبَ بِخَطٍّ جَمِيل: «يُؤْسِفُنِي أَنْ أُخْبِرَكُمْ بِأَنَّ السَّيِّدَ عَادِلًا تُوُفِّيَ فِي شَهْرِ مَارِس. وَتَجِدُونَ مَعَ هٰذِهِ الرِّسَالَةِ وَثِيقَةً رَسْمِيَّةً تُثْبِتُ ذٰلِكَ.» || Adel sat down and wrote in beautiful handwriting: "I am sorry to inform you that Mr. Adel passed away in March. You will find with this letter an official document that proves it."
+> فَكَّرَ لَحْظَة، ثُمَّ أَضَافَ بِأَدَب: «أَمَّا إِذَا كَانَ الْأَمْرُ مُهِمًّا، فَيُرْجَى الِاتِّصَالُ بِهِ بَعْدَ يَوْمِ الْأَحَد.» || He thought for a moment, then added politely: "If the matter is important, however, please call him after Sunday."
+q: لِمَاذَا ذَهَبَ عَادِلٌ إِلَى مَكْتَبِ الْحُكُومَة؟ | لِيُجَدِّدَ بِطَاقَتَهُ | لِيَبْحَثَ عَنْ عَمَل / لِيَدْفَعَ فَاتُورَة / لِيَحْجِزَ مَوْعِدًا مَعَ الطَّبِيب
+q: مَاذَا كَانَ مَكْتُوبًا فِي الْحَاسُوب؟ | أَنَّ عَادِلًا مَيِّت | أَنَّ عَادِلًا مُسَافِر / أَنَّ عَادِلًا مَرِيض / أَنَّ عَادِلًا مُوَظَّف
+q: مَاذَا قَالَ الطَّبِيب؟ | إِنَّ عَادِلًا فِي صِحَّةٍ مُمْتَازَة | إِنَّهُ يَحْتَاجُ إِلَى دَوَاء / إِنَّ رَأْسَهُ كَبِير / إِنَّهُ يَجِبُ أَنْ يَنَامَ فِي الْمُسْتَشْفَى
+q: مَتَى يَعُودُ عَادِلٌ إِلَى الْحَيَاةِ رَسْمِيًّا؟ | يَوْمَ الْأَحَد | يَوْمَ الْخَمِيس / يَوْمَ السَّبْت / فِي شَهْرِ مَارِس
+q: لِمَاذَا يَكْتُبُ عَادِلٌ أَنَّهُ مَيِّت؟ | حَتَّى لَا يَدْفَعَ الْفَوَاتِيرَ الْآنَ | حَتَّى يَزُورَهُ الطَّبِيب / لِأَنَّهُ يُرِيدُ وَظِيفَة / لِأَنَّ الْمُوَظَّفَ طَلَبَ ذٰلِكَ
+talk: You have an interview for a job at a hospital in Amman. Introduce yourself, say where you studied, what experience you have and which languages you speak well, and ask politely about the contract, the hours and the next step.
+ok: عَادِل, الِاسْتِمَارَات, هُدَى, اِسْتِمَارَة, وَالْخُتُومِ

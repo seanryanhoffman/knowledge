@@ -1,0 +1,64 @@
+name: She said that
+goal: Tell others what people said, asked, promised, thought and forbade
+words: अफ़वाह, पुजारी, पड़ोसन, गप, गपशप, अंधविश्वास, चमत्कार, मूर्ति, सतह, प्रयोगशाला, श्रद्धालु, ख़ुलासा, पुष्टि, चुप्पी, फुसफुसाना, चीख़ना, बड़बड़ाना, टोकना, झूठा, स्वीकार, आश्वासन, विनती, मेरे ख़याल से, मना करना, गणेश, गवाह, इल्ज़ाम, तर्क, नकारना
+- Hindi keeps what was said | English moves the tense back: "She said that she *was* ill". Hindi leaves the tense of the real words: *उसने कहा कि वह बीमार है*. She said "I am ill", so it stays *है*. If you say *थी*, she was talking about an earlier illness. This is the habit English speakers need longest to lose.
+t: the words | reported | English
+t: "मैं थकी हूँ।" | उसने कहा कि वह थकी है। | She said she was tired.
+t: "मैं आऊँगी।" | उसने कहा कि वह आएगी। | She said she would come.
+t: "मैं गई थी।" | उसने कहा कि वह गई थी। | She said she had gone.
+- "He" or "I" | After *कि* you may even keep the person: *राहुल ने कहा कि मैं कल आऊँगा* can mean that Rahul himself will come, as if the quotation marks were spoken. In careful speech and writing people change it as in English: *राहुल ने कहा कि वह कल आएगा*. When you listen, let the situation decide who *मैं* is.
+- Questions inside a sentence | Take the question as it is and put *कि* before it. The order doesn't change: *उसने पूछा कि स्टेशन कहाँ है* (He asked where the station was). "Whether" is *कि क्या*, often with *या नहीं* at the end: *मैंने पूछा कि क्या वह आएगी* or *मैंने पूछा कि वह आएगी या नहीं*. Never use *अगर* for this "if".
+- Told to do it, told not to | For "to tell someone to do something", use the form in *-ने* with *को कहना*: *माँ ने मुझे सोने को कहा* (Mother told me to sleep). *के लिए* works too. Or use *कि* with the subjunctive: *माँ ने कहा कि मैं सो जाऊँ*. "To tell not to, to forbid" is one idea in Hindi, *मना करना*: *डॉक्टर ने मुझे चाय पीने से मना किया*.
+- Who gets को, who gets से | The verbs of speaking differ in how they treat the listener.
+t: verb | the listener | example
+t: कहना, to say | से | उसने मुझसे कहा
+t: पूछना, to ask | से | उसने मुझसे पूछा
+t: वादा करना, to promise | से | उसने मुझसे वादा किया
+t: बताना, to tell | को | उसने मुझे बताया
+t: जवाब देना, to answer | को | उसने मुझे जवाब दिया
+t: चेतावनी देना, to warn | को | उसने मुझे चेतावनी दी
+- What I thought | *मुझे लगा कि* is "it seemed to me", *मैंने सोचा कि* "I thought to myself". The tense stays here as well: *मुझे लगा कि तुम सो रहे हो* (I thought you were sleeping). If it turned out wrong, *मैं समझा कि* says so without another word: *मैं समझा कि आज छुट्टी है* (I was under the impression that today was a holiday). It has no *ने*, and a woman says *मैं समझी*.
+- They say, I hear | For news without a source, Hindi says *कहते हैं कि* or *लोग कहते हैं कि* (they say that), *सुना है कि* (I hear that) and *पता चला कि* (it turned out that). *बोलना* takes no *ने*: *वह बोला, "चलो"*. In writing, the words come first and the speaker after them.
+d: मीना ने फ़ोन पर कहा कि वह बीमार ___। (होना, was) | है | she said "I am ill"
+d: मैंने मीना ___ पूछा कि वह कब आएगी। (the small word) | से | पूछना wants से
+d: उसने पूछा कि ___ मैं हिंदी बोलता हूँ। (whether) | क्या | never अगर
+d: माँ ने मुझे घर जल्दी ___ को कहा। (आना) | आने | the form in -ने
+d: डॉक्टर ने उसे बाहर जाने ___ मना किया। (from) | से / के लिए | -
+d: उसने मुझसे कहा कि मैं कल फिर ___। (आना, should come) | आऊँ | the subjunctive
+d: मुझे ___ कि आज सोमवार है, पर आज तो मंगलवार है। (लगना, I thought) | लगा / लगा था | -
+d: ___ है कि वह दिल्ली छोड़ रहा है। (सुनना, I hear) | सुना / सुनने में आया | -
+d: राहुल ने वादा किया था कि वह रोज़ फ़ोन ___। (करना, would) | करेगा | he said "I will"
+d: उसने ___ बताया कि दुकान बंद है। (मैं) | मुझे / मुझको | बताना wants को
+d: She asked me where the station was. | उसने मुझसे पूछा कि स्टेशन कहाँ है / उसने मुझसे पूछा स्टेशन कहाँ है | है stays
+d: I asked Meena whether Rahul would come. (क्या) | मैंने मीना से पूछा कि क्या राहुल आएगा / मैंने मीना से पूछा कि क्या राहुल आएगा या नहीं / मैंने मीना से पूछा कि राहुल आएगा क्या / मैंने मीना से पूछा कि राहुल आएगा या नहीं | -
+d: Meena said that she would come tomorrow. (वह) | मीना ने कहा कि वह कल आएगी / मीना ने कहा कि वो कल आएगी / मीना ने कहा वह कल आएगी / मीना ने कहा वो कल आएगी | -
+d: They say that Rahul is very rich. (कहना, अमीर) | कहते हैं कि राहुल बहुत अमीर है / लोग कहते हैं कि राहुल बहुत अमीर है / कहते हैं राहुल बहुत अमीर है / लोग कहते हैं राहुल बहुत अमीर है | -
+d: I told Rahul not to go. (जाना, मना करना) | मैंने राहुल को जाने से मना किया / मैंने राहुल को जाने के लिए मना किया / मैंने राहुल को जाने से मना कर दिया | -
+d: Mother told me to sleep. (सोना, को कहना) | माँ ने मुझे सोने को कहा / माँ ने मुझसे सोने को कहा / माँ ने मुझको सोने को कहा | -
+d: I thought that you were sleeping. (लगना, तुम, to a man) | मुझे लगा कि तुम सो रहे हो / मुझे लगा तुम सो रहे हो / मुझको लगा कि तुम सो रहे हो / मुझे लगा था कि तुम सो रहे हो | not थे
+f: simple past : कहना, पूछना, बताना, समझना
+ok: सबके, वालों, खिंच
+read: जिस दिन गणेश जी ने दूध पिया
+> 21 सितंबर 1995 की सुबह दिल्ली के एक मंदिर से एक अजीब ख़बर निकली। || On the morning of September 21, 1995, a strange piece of news came out of a temple in Delhi.
+> किसी ने कहा कि उसने गणेश जी की मूर्ति के सामने चम्मच में दूध रखा और मूर्ति ने दूध पी लिया। || Someone said that he had held milk in a spoon before a statue of Ganesha, and the statue had drunk it.
+> कुछ ही घंटों में पूरा देश यही बात कर रहा था। || Within only a few hours the whole country was talking about it.
+> लोगों ने अपने रिश्तेदारों को फ़ोन किया और पूछा कि क्या उनके शहर में भी ऐसा हो रहा है। || People phoned their relatives and asked whether the same was happening in their city too.
+> जवाब मिला कि हाँ, यहाँ भी हो रहा है। || The answer came that yes, it was happening here too.
+> मंदिरों के सामने लंबी कतारें लग गईं। सबके हाथ में दूध था। || Long lines formed in front of the temples. Everyone had milk in their hands.
+> दूध वालों ने बताया कि दूध ख़त्म हो गया है। कई जगह उसकी क़ीमत बहुत बढ़ गई। || The milkmen said that the milk had run out. In many places its price rose a lot.
+> शाम तक लंदन और दूसरे शहरों से भी ख़बर आई कि वहाँ के मंदिरों में मूर्तियाँ दूध पी रही हैं। || By evening news came from London and other cities too that the statues in the temples there were drinking milk.
+> बहुत लोगों ने कहा कि यह चमत्कार है। कुछ ने कहा कि यह सिर्फ़ अंधविश्वास है। || Many people said that it was a miracle. Some said that it was only superstition.
+> सरकार ने वैज्ञानिकों से कहा कि वे ख़ुद जाकर देखें। || The government told scientists to go and see for themselves.
+> वैज्ञानिकों ने दूध में रंग मिलाया और उसे मूर्ति के पास रखा। || The scientists mixed color into the milk and held it close to the statue.
+> सबने देखा कि दूध मूर्ति के अंदर नहीं जाता। वह पत्थर की सतह पर एक पतली परत बनाकर नीचे बहता है। || Everyone saw that the milk does not go into the statue. It forms a thin layer on the surface of the stone and flows down.
+> उन्होंने समझाया कि दूध या पानी की बूँद पत्थर को छूते ही चम्मच से बाहर खिंच जाती है। || They explained that a drop of milk or water is pulled out of the spoon as soon as it touches the stone.
+> सफ़ेद पत्थर पर सफ़ेद दूध किसी को दिखाई नहीं दिया था। || On the white stone nobody had noticed the white milk.
+> अगले दिन तक भीड़ कम हो गई। पर बहस ख़त्म नहीं हुई। || By the next day the crowds had grown smaller. But the argument was not over.
+> आज भी कुछ लोग कहते हैं कि उन्होंने अपनी आँखों से देखा था। दूसरे कहते हैं कि चमत्कार दूध में नहीं, टेलीफ़ोन में था। || Even today some people say that they saw it with their own eyes. Others say that the miracle was not in the milk but in the telephone.
+> एक सुबह में एक ख़बर दुनिया के दूसरे कोने तक पहुँच गई, और तब इंटरनेट कम ही लोगों के पास था। || In one morning a piece of news reached the other end of the world, and at that time only few people had the internet.
+q: लोग क्या कह रहे थे? | मूर्ति दूध पी रही है | मंदिर बंद है / मूर्ति रो रही है / दूध ख़राब है
+q: लोगों ने अपने रिश्तेदारों से क्या पूछा? | क्या वहाँ भी ऐसा हो रहा है | दूध कितने का है / वे कब आएँगे / मंदिर कहाँ है
+q: वैज्ञानिकों ने दूध में रंग क्यों मिलाया? | ताकि दिखे कि दूध कहाँ जाता है | ताकि दूध सुंदर लगे / ताकि कोई उसे न पिए / क्योंकि दूध कम था
+q: दूध असल में कहाँ गया? | वह पत्थर पर नीचे बहा | मूर्ति के अंदर / वापस चम्मच में / पुजारी के घर
+q: कुछ लोगों के लिए असली चमत्कार क्या था? | ख़बर इतनी जल्दी फैली | दूध मुफ़्त था / मूर्ति बोली / भीड़ चुप थी
+talk: There is a rumor in your building. Tell a neighbor who said what, what you asked, what you were told to do and what you thought at first, and find out what they have heard.

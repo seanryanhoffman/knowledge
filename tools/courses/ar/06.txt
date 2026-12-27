@@ -1,0 +1,67 @@
+name: The big house, the house is big
+goal: Describe people, things and places
+words: جَيِّد, سَيِّئ, طَوِيل, قَصِير, سَرِيع, بَطِيء, رَخِيص, غَالٍ, ثَقِيل, خَفِيف, وَاسِع, ضَيِّق, نَظِيف, وَسِخ, قَوِيّ, هَادِئ, لَطِيف, ذَكِيّ, مُهِمّ, مَفْتُوح, مُغْلَق, مَشْغُول, تَعْبَان, جَاهِز, غَرِيب, مُمْتَاز, قَلِيل, قَلِيلًا, طَقْس, شِتَاء, نَافِذَة, حَدِيقَة, شُرْفَة, عِمَارَة, مِصْعَد, قَمِيص, حِذَاء, مِعْطَف, إِيجَار, مَحَطَّة
+- The adjective comes second | Say the thing first and then what it is like: *بَيْت كَبِير* (bayt kabīr; a big house), *رَجُل لَطِيف* (rajul laṭīf; a kind man). The adjective takes *ة* after a feminine noun: *غُرْفَة كَبِيرَة* (ghurfa kabīra; a big room). With several adjectives, put them one after the other or join them with *وَ*: *بَيْت كَبِير وَجَمِيل*.
+- "The" twice | When the noun has "the", its adjective has it too: *الْبَيْت الْكَبِير* (al-bayt al-kabīr) is "the big house", word by word "the house the big". The two words must match. If only the noun has *الْ*, you have made a sentence with "is". This is the most important small difference of the first ten units.
+t: Arabic | sound | meaning
+t: بَيْت كَبِير | bayt kabīr | a big house
+t: الْبَيْت الْكَبِير | al-bayt al-kabīr | the big house
+t: الْبَيْت كَبِير | al-bayt kabīr | The house is big.
+t: الْغُرْفَة الْكَبِيرَة | al-ghurfa l-kabīra | the big room
+t: الْغُرْفَة كَبِيرَة | al-ghurfa kabīra | The room is big.
+- A whole sentence | Now you can put the pieces together: *الْبَيْت الْكَبِير قَدِيم* (al-bayt al-kabīr qadīm; The big house is old). The words with "the" are what you talk about, and the first word without it is the news. "This" fits in front: *هٰذِهِ الْغُرْفَة الصَّغِيرَة هَادِئَة* (This small room is quiet).
+- My new house | A noun with "my" is as definite as one with "the", so its adjective needs *الْ*: *بَيْتِي الْجَدِيد* (baytī l-jadīd; my new house). Without it you say something else: *بَيْتِي جَدِيد* is "My house is new".
+- Opposites | Learn adjectives in pairs. The feminine form just adds *ة*. A final hamza changes its seat: *بَطِيء* (baṭīʾ; slow), *بَطِيئَة*. *غَالٍ* (expensive) belongs to a small group that shows its *ي* only when something follows: *غَالِيَة* and *الْغَالِي*.
+t: masculine, feminine | sound | meaning
+t: طَوِيل، طَوِيلَة | ṭawīl, ṭawīla | long, tall
+t: قَصِير، قَصِيرَة | qaṣīr, qaṣīra | short
+t: سَرِيع، سَرِيعَة | sarīʿ, sarīʿa | fast
+t: بَطِيء، بَطِيئَة | baṭīʾ, baṭīʾa | slow
+t: ثَقِيل، ثَقِيلَة | thaqīl, thaqīla | heavy
+t: خَفِيف، خَفِيفَة | khafīf, khafīfa | light
+t: غَالٍ، غَالِيَة | ghālin, ghāliya | expensive
+t: رَخِيص، رَخِيصَة | rakhīṣ, rakhīṣa | cheap
+t: مَفْتُوح، مَفْتُوحَة | maftūḥ, maftūḥa | open
+t: مُغْلَق، مُغْلَقَة | mughlaq, mughlaqa | closed
+- Very, a little, how | *جِدًّا* (jiddan; very) and *قَلِيلًا* (qalīlan; a little) stand after the adjective: *الشَّارِع طَوِيل جِدًّا* (The street is very long). To ask what something is like, use *كَيْفَ* (kayfa; how): *كَيْفَ الطَّقْس؟* (kayfa ṭ-ṭaqs; How is the weather?). Old for people is *كَبِير*, for things *قَدِيم*. Don't use *قَدِيم* for your grandmother.
+- In Cairo: a very big house | The order is the same, but the sounds change. *ق* becomes a hamza in most words, and the ay of *بَيْت* turns into a long ē, as in "bed" held long. "Very" is *أَوِي*. "This" stands after its noun: *دَه* for a he, *دِي* for a she.
+t: Egyptian | sound | meaning
+t: بِيت كِبِير | bēt kibīr | a big house
+t: الْبِيت دَه كِبِير أَوِي. | il-bēt da kibīr ʾawi | This house is very big.
+t: الشَّقَّة دِي قَدِيمَة. | ish-shaʾʾa di ʾadīma | This apartment is old.
+t: الْأَكْل حِلْو أَوِي. | il-akl ḥilw ʾawi | The food is very good.
+d: هٰذِهِ غُرْفَة ___. (وَاسِع) | وَاسِعَة | ghurfa is feminine
+d: الْبَيْت ___ جَمِيل. (small) | الصَّغِير | the small house: "the" twice
+d: السَّيَّارَة ___ بَطِيئَة. (old) | الْقَدِيمَة | feminine, with "the"
+d: أَيْنَ الْحَقِيبَة ___؟ (heavy) | الثَّقِيلَة | "the heavy bag"
+d: بَيْتِي ___ هُنَا. (new) | الْجَدِيد | "my house" counts as definite
+d: النَّافِذَة ___. (open) | مَفْتُوحَة | a sentence: no "the"
+d: هٰذِهِ الشَّقَّة ___. (غَالٍ) | غَالِيَة | the ي comes out
+d: الدَّرْس سَهْل ___. (very) | جِدًّا | -
+d: هٰذَا الْمِعْطَف ثَقِيل، وَذٰلِكَ ___. (light) | خَفِيف | -
+d: the big house (not a sentence) | الْبَيْت الْكَبِير | -
+d: The house is big. | الْبَيْت كَبِير | only one "the"
+d: a small garden | حَدِيقَة صَغِيرَة | -
+d: The street is long. | الشَّارِع طَوِيل / الطَّرِيق طَوِيل | -
+d: My old car is slow. | سَيَّارَتِي الْقَدِيمَة بَطِيئَة | -
+d: The cold water is here. | الْمَاء الْبَارِد هُنَا | -
+d: The new teacher is very kind. (a woman) | الْمُدَرِّسَة الْجَدِيدَة لَطِيفَة جِدًّا / الْمُعَلِّمَة الْجَدِيدَة لَطِيفَة جِدًّا / الْأُسْتَاذَة الْجَدِيدَة لَطِيفَة جِدًّا | -
+d: This room is quiet. | هٰذِهِ الْغُرْفَة هَادِئَة | -
+ok: هُدَى, فُؤَاد
+read: شَقَّة جَمِيلَة جِدًّا
+> فُؤَاد: تَفَضَّلِي، يَا سَيِّدَتِي! هٰذِهِ شَقَّة جَمِيلَة جِدًّا. || Fuad: Come in, madam! This is a very beautiful apartment.
+> هُدَى: هِيَ قَدِيمَة قَلِيلًا. || Huda: It's a little old.
+> فُؤَاد: قَدِيمَة وَقَوِيَّة! وَهُنَا الْغُرْفَة الْكَبِيرَة. || Fuad: Old and strong! And here is the big room.
+> هُدَى: الْكَبِيرَة؟ هٰذِهِ الْغُرْفَة ضَيِّقَة جِدًّا! || Huda: The big one? This room is very narrow!
+> فُؤَاد: ضَيِّقَة وَدَافِئَة. وَهُنَا الْمَطْبَخ الْجَدِيد. || Fuad: Narrow and warm. And here is the new kitchen.
+> هُدَى: وَمَا هٰذَا الصَّوْت الْقَوِيّ؟ || Huda: And what is this loud noise?
+> فُؤَاد: الْقِطَار. الْمَحَطَّة قَرِيبَة جِدًّا! || Fuad: The train. The station is very near!
+> هُدَى: وَالْجَار؟ كَيْفَ هُوَ؟ || Huda: And the neighbor? What is he like?
+> فُؤَاد: الْجَار رَجُل مُمْتَاز: لَطِيف وَذَكِيّ وَهَادِئ. || Fuad: The neighbor is an excellent man: kind, smart and quiet.
+> هُدَى: جَيِّد. وَمَا اسْمُهُ؟ || Huda: Good. And what's his name?
+> فُؤَاد: اِسْمُهُ فُؤَاد. أَهْلًا بِكِ، يَا جَارَتِي الْجَدِيدَة! || Fuad: His name is Fuad. Welcome, my new neighbor!
+q: What does Huda think of the big room? | It is very narrow | It is too warm / It is beautiful / It is dirty
+q: What is new in the apartment? | The kitchen | The window / The big room / The elevator
+q: Where does the noise come from? | A train | The kitchen / The neighbor / A car
+q: Who is the neighbor? | Fuad himself | A quiet old lady / Huda's brother / Nobody knows
+talk: You call a friend from your new apartment. Describe it room by room: what is big, small, old, new, clean or quiet, what the street and the neighbors are like, and whether it is expensive.

@@ -1,0 +1,58 @@
+name: Can, manage, already, begin
+goal: Say what you can do, what you managed, what is already done and what is starting
+words: सकना, पाना, चुकना, मैच, टीम, खिलाड़ी, गेंद, फ़ुटबॉल, हॉकी, जीतना, हारना, ताली, सीटी, बारी, मेहनत, मेहनती, सफल, सफलता, होमवर्क, गणित, विज्ञान, इतिहास, कॉलेज, क्लास, लैपटॉप, पासवर्ड, ऐप, वीडियो, मशीन, पेट्रोल, आउट, रन, हिम्मत, दिमाग़, फ़ोटो, राज्य, कमज़ोर
+- Four helpers | English says "can", "manage to", "already" and "begin to" with four different constructions. Hindi puts a helping verb after the main verb, and only the helper changes. Three of them follow the bare verb, the fourth follows the form in *-ने*.
+t: helper | example | English
+t: सकना | मैं आ सकता हूँ। | I can come.
+t: पाना | मैं नहीं आ पाया। | I didn't manage to come.
+t: चुकना | मैं खा चुका हूँ। | I have already eaten.
+t: लगना | मैं खाने लगा। | I began to eat.
+- Can: सकना | The main verb loses its *-ना*, then *सकना* takes the endings of any verb: *मीना तेज़ दौड़ सकती है* (Meena can run fast). "Could" as an ability of those days is *सकता था*, "will be able to" is *सकेगा*, and for one occasion that failed there is *सका*: *मैं कल नहीं आ सका* (I couldn't come yesterday). The usual mistake is *मैं आना सकता हूँ*, with *-ना*.
+- May I? | *सकना* also asks for permission and help, as "can" does: *क्या मैं यहाँ बैठ सकता हूँ?* (Can I sit here?), *क्या आप मेरी मदद कर सकते हैं?* (Can you help me?). This is the polite way to ask a stranger for something bigger than the salt.
+- Can or know how | For a skill you have learned, *मुझे ... आता है* is more natural: *मुझे तैरना आता है* (I can swim, I learned it). *मैं आज नहीं तैर सकता* means that today it isn't possible, perhaps because you have a cold.
+- Manage: पाना | *पाना* says that something works out in spite of difficulties, and mostly it is used with *नहीं*: *मैं रात को सो नहीं पाई* (I couldn't get to sleep at night). *सका* and *पाया* are close, but *पाया* tells the listener that you tried. *नहीं* may stand before both verbs or between them: *नहीं सो पाई*, *सो नहीं पाई*.
+- Already: चुकना | For something that is over and done with, use the bare verb and *चुका है*: *ट्रेन जा चुकी है* (The train has already left), *हम खाना खा चुके हैं* (We have already eaten). With *था* it is "had already": *ट्रेन जा चुकी थी*. It does not go with *नहीं*; "not yet" is another sentence.
+- Begin: लगना | Here the main verb takes *-ने*, and *लगना* follows the doer: *बारिश होने लगी* (It began to rain), *बच्चा रोने लगा* (The child began to cry). It is for things that start by themselves or suddenly. To start a job on purpose is *काम शुरू करना*.
+- No ने with these | None of the four helpers takes *ने*, even if the main verb would: *मैंने खाना खाया*, but *मैं खाना खा चुका हूँ*, *मैं खाना नहीं खा सका*, *मैं खाना खाने लगा*. The helper follows the doer.
+d: मैं हिंदी ___ सकता हूँ। (बोलना) | बोल | the bare verb
+d: मीना बहुत तेज़ दौड़ ___ है। (सकना) | सकती | -
+d: क्या मैं यहाँ बैठ ___? (सकना, a woman speaking) | सकती हूँ | asking permission
+d: अगले साल राहुल भारत जा ___। (सकना, will be able to) | सकेगा | the future of सकना
+d: शोर बहुत था। मैं रात को सो नहीं ___। (पाना, a woman speaking) | पाई | tried, but it didn't work
+d: हम खाना खा ___ हैं। (चुकना, men speaking) | चुके | -
+d: जल्दी मत करो, ट्रेन ___ चुकी है। (जाना) | जा | the bare verb
+d: छाता लो, बारिश ___ लगी है। (होना) | होने | लगना wants -ने
+d: बच्चा अचानक ___ लगा। (रोना) | रोने | लगना wants -ने
+d: मैच के बाद सब लोग ताली बजाने ___। (लगना) | लगे | several
+d: ___ तैरना आता है, पर आज मैं नहीं तैर सकता। (मैं) | मुझे / मुझको | a skill comes to me
+d: कल ___ दरवाज़ा नहीं खोल पाया। (I) | मैं | no ने with पाना
+d: Can you help me? (आप) | क्या आप मेरी मदद कर सकते हैं? / क्या आप मेरी मदद कर सकती हैं? / आप मेरी मदद कर सकते हैं? / आप मेरी मदद कर सकती हैं? | -
+d: I can't come today. (a man speaking) | मैं आज नहीं आ सकता / मैं आज नहीं आ सकता हूँ / मैं आज आ नहीं सकता / मैं आज आ नहीं सकता हूँ / आज मैं नहीं आ सकता / आज मैं नहीं आ सकता हूँ / आज मैं आ नहीं सकता / आज मैं आ नहीं सकता हूँ | हूँ may go after नहीं
+d: The train has already left. (जाना) | ट्रेन जा चुकी है | ट्रेन is feminine
+d: He suddenly began to laugh. (लगना) | वह अचानक हँसने लगा / अचानक वह हँसने लगा / वो अचानक हँसने लगा / अचानक वो हँसने लगा | -
+d: I couldn't open the door. (पाना, a man speaking) | मैं दरवाज़ा नहीं खोल पाया / मैं दरवाज़ा खोल नहीं पाया | no ने
+d: Can we win? (men speaking) | क्या हम जीत सकते हैं? / हम जीत सकते हैं? | -
+f: simple past : पाना, चुकना, लगना, हारना
+f: future : जीतना, हारना, सकना
+ok: पाएँगी
+read: दादी की गेंद
+> रविवार को मोहल्ले में क्रिकेट का मैच था, लेकिन राहुल की टीम में सिर्फ़ दस खिलाड़ी थे। || On Sunday there was a cricket match in the neighborhood, but there were only ten players on Rahul's team.
+> राहुल: हम दस लोग नहीं जीत सकते! || Rahul: The ten of us can't win!
+> दादी छत से देख रही थीं। वे नीचे आईं। "मैं खेल सकती हूँ," वे बोलीं। || Grandma was watching from the roof. She came down. "I can play," she said.
+> सब लड़के हँसने लगे। दादी साड़ी और चप्पल में थीं। || All the boys began to laugh. Grandma was in a sari and slippers.
+> राहुल: दादी, आप दौड़ नहीं पाएँगी। || Rahul: Grandma, you won't manage to run.
+> दादी: दौड़ना ज़रूरी नहीं है। मुझे गेंद दो। || Grandma: Running isn't necessary. Give me the ball.
+> दूसरी टीम बहुत अच्छा खेल रही थी। वह सौ रन बना चुकी थी। || The other team was playing very well. It had already made a hundred runs.
+> फिर दादी ने गेंद फेंकी। लड़का उसे देख भी नहीं पाया। आउट! अगली गेंद, और फिर आउट! || Then Grandma threw the ball. The boy couldn't even see it. Out! The next ball, and out again!
+> दस मिनट में चार खिलाड़ी आउट हो चुके थे। अब कोई नहीं हँस रहा था। सब लोग ताली बजाने लगे। || In ten minutes four players were already out. Now nobody was laughing. Everyone began to clap.
+> मैच के बाद राहुल ने पूछा: "दादी, आप इतनी तेज़ गेंद कैसे फेंक सकती हैं?" || After the match Rahul asked: "Grandma, how can you throw the ball so fast?"
+> दादी ने अलमारी से एक पुरानी फ़ोटो निकाली। फ़ोटो में ग्यारह लड़कियाँ थीं। || Grandma took an old photo out of the closet. There were eleven girls in the photo.
+> "1976 में मैं अपने राज्य की टीम में खेलती थी," वे बोलीं। || "In 1976 I used to play on my state's team," she said.
+> राहुल: आपने हमें कभी क्यों नहीं बताया? || Rahul: Why did you never tell us?
+> दादी: तुमने कभी नहीं पूछा। || Grandma: You never asked.
+q: What is the problem before the match? | One player is missing | There is no ball / It begins to rain / The other team doesn't come
+q: Why do the boys laugh? | Grandma wants to play in a sari and slippers | Grandma falls / Rahul can't throw / The other team is bad
+q: What had the other team already done? | Made a hundred runs | Won the match / Lost four players / Gone home
+q: What does the old photo show? | Grandma's state team | Grandma's wedding / Rahul's team / Her school class
+q: Why did the family know nothing? | They never asked | Grandma was ashamed / Grandma had forgotten / The photo was lost
+talk: You want to join a sports club or a class in Delhi. Tell them what you can and can't do, what you know how to do, what you have already done, and what you tried but didn't manage. Ask when you can start.

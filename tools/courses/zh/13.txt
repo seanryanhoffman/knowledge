@@ -1,0 +1,65 @@
+name: Can, may, should, must
+goal: Say what you can do, ask permission, give advice and turn things down
+words: 得2, 必须, 允许, 愿意, 注意, 小心, 危险, 请假, 加班, 迟到, 排队, 抽烟, 借, 付, 开会, 密码, 身份证, 签证, 收费, 紧急, 帮忙, 当然, 湖, 掉, 救, 救命, 腿, 换, 敢
+- 会: you have learned how | English "can" covers several things that Chinese keeps apart. *会* is for skills you had to learn: *我 会 游泳。* (I can swim.) *你 会 说 中文 吗？* (Can you speak Chinese?) A baby *还 不会 说话*. For a language alone *会* is enough: *她 会 英语。* (She knows English.)
+- 能: it is possible right now | *能* is for what your body, your time or the circumstances let you do: *我 今天 很 忙，不能 来。* (I'm busy today, I can't come.) Compare the two: *我 不会 开车* means that you never learned, *我 不能 开车* that something stops you today, for example the beer you drank. *能* is also the word for asking a favor: *你 能 帮 我 吗？* (Can you help me?)
+- 可以: it is allowed | *可以* is "may": *这儿 可以 停车 吗？* (May I park here?) A yes is *可以*, a no is *不行* or *不 可以*. On signs and in rules "not allowed" is very often *不能*: *这儿 不能 抽烟。* (You can't smoke here.)
+t: word | the question it answers | example
+t: 会 | Have you learned it? | 我 会 游泳。 I know how to swim.
+t: 能 | Is it possible now? | 我 感冒 了，不能 游泳。 I have a cold, I can't swim.
+t: 可以 | Is it allowed? | 这儿 可以 游泳 吗？ May I swim here?
+- 会 for what will happen | *会* also says that something is going to happen or is likely to: *明天 会 下雨。* (It will rain tomorrow.) *他 不会 来。* (He won't come.) You need it for predictions. For a simple plan use *要* or just the time word: *我 明天 去 北京。*
+- 应该: should | *应该* works like English "should": *你 应该 多 休息。* (You should rest more.) It also stands for a good guess: *他 应该 到 了。* (He should be there by now.) No is *不 应该*.
+- 得 and 必须: have to | In conversation "have to" is *得*, and then it is said děi, not de: *我 得[děi] 走 了。* (I have to go.) *必须* is stricter, the word of rules and doctors. Now the trap: *得[děi]* has no negative. "Don't have to" is *不用*: *你 不用 来。* (You don't have to come.) *你 不能 来* and *你 别 来* mean something quite different.
+t: English | Chinese
+t: I have to go. | 我 得[děi] 走。
+t: You must bring your passport. | 你 必须 带 护照。
+t: You don't have to go. | 你 不用 去。
+t: You must not go in. | 你 不能 进去。
+- How these words behave | They stand before the verb and never change. No is *不*, also about the past, and they take no *了* for a finished action: *昨天 我 不能 来。* (I couldn't come yesterday.) To ask, use *吗* or the word twice: *你 能不能 来？* *可以 不 可以？* People shorten the second one to *可不可以？*
+- Characters: strength | *力* is strength. It began as the picture of a plow, the tool that takes strength to use. You find it in characters about effort and work, at the right, below or on the left. In *男* (man) it stands under a field, *田*. Don't confuse it with *刀*, a knife: in *力* the long stroke sticks out at the top. The knife is in *切* (to cut) and *分* (to divide).
+t: character | meaning | the other part
+t: 动 dòng | to move (运动, sports) | 云, only a shape today
+t: 助 zhù | to help (帮助) | 且, a rough sound once
+t: 加 jiā | to add (加班, to work overtime) | 口, a mouth
+t: 努 nǔ | to exert (努力, to work hard) | 奴 (nú), the sound
+t: 办 bàn | to deal with (办法, a way) | two dots
+t: 男 nán | man, male | 田 (tián), a field
+d: 你 ___ 游泳 吗？ (know how to) | 会 | a skill
+d: 我 喝 了 酒，今天 ___ 开车。 (can't) | 不能 / 不 可以 | he knows how, but not now
+d: 请问，这儿 ___ 停车 吗？ (is it allowed) | 可以 / 能 / 可不可以 | -
+d: 我 儿子 一 岁，还 ___ 说话。 (can't) | 不会 | he hasn't learned it yet
+d: 十一 点 了，我 ___ 走 了。 (have to; one character) | 得[děi] | said děi
+d: 明天 是 星期天，你 ___ 上班。 (don't have to) | 不用 / 不 需要 / 不必 | 得 has no negative
+d: 你 生病 了，___ 去 医院。 (should) | 应该 / 该 | -
+d: 今天 晚上 ___ 下雪。 (will, a prediction) | 会 / 可能 会 | -
+d: 这儿 是 医院，你 ___ 抽烟。 (not allowed, with 能) | 不能 | -
+d: I can speak a little Chinese. (中文) | 我 会 说 一点 中文 / 我 会 说 一点儿 中文 / 我 会 一点 中文 / 我 会 一点儿 中文 / 我 能 说 一点 中文 / 我 能 说 一点儿 中文 | -
+d: Can you help me? (to a friend, 能) | 你 能 帮 我 吗？ / 你 能 帮助 我 吗？ / 你 能 帮 我 一下 吗？ / 你 能不能 帮 我？ / 你 能不能 帮 我 一下？ / 你 能 帮帮 我 吗？ / 你 能 帮 我 个 忙 吗？ / 你 能 帮 我 一 个 忙 吗？ | -
+d: May I take photos here? (可以, 拍照) | 这儿 可以 拍照 吗？ / 这里 可以 拍照 吗？ / 我 可以 在 这儿 拍照 吗？ / 我 可以 在 这里 拍照 吗？ / 可以 在 这儿 拍照 吗？ / 可以 在 这里 拍照 吗？ / 在 这儿 可以 拍照 吗？ / 在 这里 可以 拍照 吗？ / 这儿 可不可以 拍照？ / 这里 可不可以 拍照？ | -
+d: You should rest a little. (一下) | 你 应该 休息 一下 / 你 该 休息 一下 / 你 应该 休息 一下 了 / 你 该 休息 一下 了 | -
+d: He can't come today. | 他 今天 不能 来 / 今天 他 不能 来 / 他 今天 来 不 了[liǎo] / 今天 他 来 不 了[liǎo] | something stops him
+d: It won't snow tomorrow. | 明天 不会 下雪 | a prediction
+d: You don't have to wait for me. | 你 不用 等 我 / 不用 等 我 / 你 不 需要 等 我 / 你 不必 等 我 / 你们 不用 等 我 | -
+d: I have to go home now. (得) | 我 现在 得[děi] 回家 / 现在 我 得[děi] 回家 / 我 得[děi] 回家 了 / 我 现在 得[děi] 回家 了 / 现在 我 得[děi] 回家 了 | said děi
+f: pinyin : 能, 应该, 注意, 运动, 办法
+read: 湖 里 的 人
+ok: 一点儿[yīdiǎnr], 能不能[néngbunéng], 可不可以[kě bù kěyǐ], 老李[Lǎo Lǐ], 保安[bǎo’ān]
+> 星期天，老李 去 公园 玩。公园 里 有 一 个 湖。 || On Sunday Lao Li goes to the park. There is a lake in the park.
+> 湖 边 有 一 个 牌子：“危险！不 可以 游泳！” || By the lake there is a sign: "Danger! No swimming!"
+> 老李 要 给 花 拍照。他 一直 往 后 走，掉 到 了 水 里。 || Lao Li wants to take a picture of the flowers. He keeps walking backward and falls into the water.
+> 老李: 救命！救命！ || Lao Li: Help! Help!
+> 一 个 年轻 的 保安 马上 跑 来 了。 || A young security guard comes running at once.
+> 保安: 先生，您 不 认识 字 吗？这儿 不能 游泳！ || Guard: Sir, can't you read? You can't swim here!
+> 老李: 我 不会 游泳！ || Lao Li: I can't swim!
+> 保安: 那 您 为什么 在 水 里？ || Guard: Then why are you in the water?
+> 老李: 你 能不能 先 救 我？ || Lao Li: Can you save me first?
+> 保安 笑 了：“您 应该 站 起来 啊。” || The guard laughs: "You should just stand up."
+> 老李 站 起来 了。水 只 到 他 的 腿。 || Lao Li stands up. The water only comes up to his legs.
+> 保安: 您 得[děi] 回家 换 衣服 了。不用 谢！ || Guard: Now you have to go home and change your clothes. No need to thank me!
+q: What does the sign say? | No swimming | No photos / No dogs / No fishing
+q: Why does Lao Li fall into the water? | He walks backward to take a picture | He wants to swim / Someone pushes him / He runs after a dog
+q: What is Lao Li's problem? | He doesn't know how to swim | He isn't allowed to take photos / He can't read / He has lost his phone
+q: What does the guard tell him to do? | Stand up | Pay money / Call the police / Swim to the other side
+q: What does Lao Li have to do now? | Go home and change | Thank the guard / Learn to swim / Go to the hospital
+talk: You have just moved into an apartment in Shanghai and ask your landlord about the rules: what you may do, what you can't do, and what you have to do. Then say what you know how to do and offer to help with something.

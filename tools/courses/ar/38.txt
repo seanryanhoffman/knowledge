@@ -1,0 +1,104 @@
+name: Cairo speaks: the whole system
+goal: Speak everyday Egyptian: now, later, before, not, want, must
+words: عَامِّيّ, لَهْجَة, بَوَّاب, زَحْمَة, حِوَار, نَعْسَان, مُزْعِج, فُضُولِيّ, فُضُول, مِزَاج, لَفَظَ, اِشْتَغَلَ, قَفَّلَ, مَلَّ, هَمَسَ, مُتْعِب, شَحَنَ, نَقَرَ, تَصَفَّحَ, عُطْل, حُفْرَة, تَثَاءَبَ, يَعْنِي, جَنْب, لَائِق, مَاشٍ
+- In Cairo: how the sounds shift | Until now you have met Egyptian in small bites. This unit puts it together, and from here to the end of the unit everything is Cairo. Start with the sounds. Most words are the ones you know, moved a little: say *ق* as a hamza, *ج* as a hard g, *ث* as t (in learned words s), *ذ* as d (or z). The ay of *بَيْت* becomes a long ē and the aw of *يَوْم* a long ō. Case endings do not exist.
+t: standard | Cairo | sound | meaning
+t: قَلْب | قَلْب | ʾalb | heart
+t: جَمِيل | جَمِيل | gamīl | beautiful
+t: ثَلَاثَة | تَلَاتَة | talāta | three
+t: هٰذَا | دَه | da | this
+t: بَيْت | بِيت | bēt | house
+t: يَوْم | يُوم | yōm | day
+- In Cairo: now, will, did | The three tenses are three small moves. For what you do or are doing put *بـ* in front, for the future *حَـ*. Without either, the bare verb follows "want", "must" and "can". There is one plural for men and women.
+t: person | I write | sound | I will write | I wrote
+t: أَنَا | بَكْتِب | baktib | حَاكْتِب | كَتَبْت
+t: إِنْتَ | بِتِكْتِب | bitiktib | حَتِكْتِب | كَتَبْت
+t: إِنْتِي | بِتِكْتِبِي | bitiktibi | حَتِكْتِبِي | كَتَبْتِي
+t: هُوَّ | بِيِكْتِب | biyiktib | حَيِكْتِب | كَتَب
+t: هِيَّ | بِتِكْتِب | bitiktib | حَتِكْتِب | كَتَبِت
+t: إِحْنَا | بِنِكْتِب | biniktib | حَنِكْتِب | كَتَبْنَا
+t: إِنْتُو | بِتِكْتِبُوا | bitiktibu | حَتِكْتِبُوا | كَتَبْتُوا
+t: هُمَّ | بِيِكْتِبُوا | biyiktibu | حَيِكْتِبُوا | كَتَبُوا
+- In Cairo: two ways to say not | Around a verb goes *مَـ ... ـش*, also around *عَنْد* and *فِي*. Everything else takes *مِش*: adjectives, participles, places, and the future. "Don't!" is *مَـ ... ـش* around the "you" form.
+t: Cairo | sound | meaning
+t: مَبَشْرَبْش قَهْوَة | mabashrabsh ʾahwa | I don't drink coffee
+t: مَشُفْتِش حَاجَة | mashuftish ḥāga | I didn't see anything
+t: مَعَنْدِيش وَقْت | maʿandīsh waʾt | I have no time
+t: مِش حَارُوح | mish ḥarūḥ | I won't go
+t: مِش جَعَان | mish gaʿān | not hungry (a man)
+t: مَتِنْسَاش! | matinsāsh | Don't forget! (to a man)
+- In Cairo: asking | The question word usually stays where the answer will stand, so it often comes last: *اِسْمَك إِيه؟* (What's your name?), *رَايِح فِين؟* (Where are you going?). A yes-no question needs no *هَلْ*, only a rising voice.
+t: Cairo | sound | meaning
+t: إِيه | ēh | what
+t: مِين | mīn | who
+t: فِين | fēn | where
+t: إِمْتَى | imta | when
+t: لِيه | lēh | why
+t: إِزَّاي | izzāy | how
+t: كَام | kām | how many
+- In Cairo: want, must, can | *عَايِز* agrees like an adjective: *عَايِز*, *عَايْزَة*, *عَايْزِين*. *لَازِم* and *مُمْكِن* never change. All three stand right before the bare verb: *عَايْزَة أَنَام* (I want to sleep, a woman), *لَازِم أَمْشِي* (I have to go). For the past put *كَان* in front: *كُنْت عَايِز أَقُول لَك* (I wanted to tell you).
+- In Cairo: this, that, who | *دَه*, *دِي* and *دُول* stand after the noun, and the noun keeps *الـ*: *الرَّاجِل دَه* (this man), *الْبِنْت دِي*, *النَّاس دُول*. All of *الَّذِي*, *الَّتِي* and *الَّذِينَ* is one word, *اِلِّي*: *الرَّاجِل اِلِّي قَاعِد هِنَاك* (the man who is sitting there).
+- In Cairo: the small words that make it sound real | Learn these seven and people will answer you in Egyptian and not in English.
+t: Cairo | sound | meaning
+t: دِلْوَقْتِي | dilwaʾti | now
+t: لِسَّه | lissa | still, not yet
+t: بَسّ | bass | but, only, that's enough
+t: خَلَاص | khalāṣ | done, that's it, all right
+t: يَعْنِي | yaʿni | I mean, sort of
+t: طَيِّب | ṭayyib | OK, well
+t: كِدَه | kida | like this, so
+- In Cairo: when to use it | Speak Egyptian with a taxi driver, a neighbor or a friend, and write standard Arabic in a letter. In between lies a wide field where educated people mix the two: standard words with Cairo grammar. Nobody will mind if you mix them as well. There is no fixed spelling for the dialect, so you will see *مَشُفْتِش* and *مَا شُفْتِش*, *حَارُوح* and *هَارُوح*.
+d: أَنَا ___ شَاي كُلّ يُوم الصُّبْح. (شِرِب: I drink) | بَشْرَب | بـ for what you do
+d: أُخْتِي ___ فِي بَنْك. (اِشْتَغَل: works) | بِتِشْتَغَل | بـ + "she"
+d: إِحْنَا ___ إِسْكِنْدِرِيَّة بُكْرَة. (رَاح: will go) | حَنْرُوح / هَنْرُوح | حَـ for the future
+d: أَنَا ___ جَعَان دِلْوَقْتِي. (not) | مِش | before an adjective
+d: أَنَا ___ الْفِيلْم دَه. (شَاف: didn't see) | مَشُفْتِش / مَا شُفْتِش | around the verb
+d: ___ الْمُفْتَاح! (نِسِي: don't forget, to a man) | مَتِنْسَاش / مَا تِنْسَاش | -
+d: إِنْتَ رَايِح ___؟ (where) | فِين | -
+d: اِسْمَك ___؟ (what) | إِيه | -
+d: الْبِنْت ___ أُخْتِي. (this) | دِي | after the noun
+d: الرَّاجِل ___ قَاعِد هِنَاك أَبُويَا. (who) | اِلِّي | the same for everybody
+d: أَنَا تَعْبَانَة، ___ أَنَام. (want: a woman) | عَايْزَة / عَاوْزَة | agrees with the speaker
+d: Say it in Cairo: What are you doing? (to a man; عَمَل) | بِتِعْمِل إِيه؟ / إِنْتَ بِتِعْمِل إِيه؟ | -
+d: Say it in Cairo: I don't know. (a man; عَارِف) | مِش عَارِف / أَنَا مِش عَارِف | participle: مِش
+d: Say it in Cairo: I have no time. (وَقْت) | مَعَنْدِيش وَقْت / مَا عَنْدِيش وَقْت / أَنَا مَعَنْدِيش وَقْت | -
+d: Say it in Cairo: I have to go. (مِشِي) | لَازِم أَمْشِي / أَنَا لَازِم أَمْشِي | bare verb after لَازِم
+d: Say it in Cairo: This house is big. (كِبِير) | الْبِيت دَه كِبِير | دَه after the noun
+d: Say it in Cairo: I won't go tomorrow. (رَاح) | مِش حَارُوح بُكْرَة / مِش هَارُوح بُكْرَة / أَنَا مِش حَارُوح بُكْرَة / بُكْرَة مِش حَارُوح | -
+read: الْمُفْتَاح فِين؟
+> مُنَى: أَلُو؟ كَرِيم! أَنَا وَاقْفَة قُدَّام بَاب الشَّقَّة وْمِش لَاقْيَة الْمُفْتَاح. || Muna: Hello? Karim! I'm standing in front of the apartment door and I can't find the key.
+> كَرِيم: طَيِّب، بِالرَّاحَة. دَوَّرْتِي فِي الشَّنْطَة كُوَيِّس؟ || Karim: OK, take it easy. Have you looked properly in your bag?
+> مُنَى: طَبْعًا دَوَّرْت! لَقِيت كُلّ حَاجَة: فُلُوس، وْمَنَادِيل، وْسَانْدِوِتْش مِن إِمْبَارِح. بَسّ مَفِيش مُفْتَاح. || Muna: Of course I've looked! I found everything: money, tissues, a sandwich from yesterday. But no key.
+> كَرِيم: وْجِيب الْجَاكِيت؟ || Karim: And your jacket pocket?
+> مُنَى: بَصِّيت فِيه. تَذْكِرَة سِينِمَا وْشُوَيِّة وَرَق، بَسّ كِدَه. || Muna: I've looked in it. A movie ticket and some paper, that's all.
+> كَرِيم: شُفْتِيه إِمْتَى آخِر مَرَّة؟ || Karim: When did you last see it?
+> مُنَى: الصُّبْح. كُنْت بَعْمِل الْفِطَار، وِالْمُفْتَاح كَان فِي إِيدِي. وْبَعْدِين مَامَا كَلِّمِتْنِي، وْبَعْدِين... مِش فَاكْرَة. || Muna: This morning. I was making breakfast, and the key was in my hand. Then Mom called me, and then ... I don't remember.
+> كَرِيم: يِبْقَى الْمُفْتَاح جُوَّه الشَّقَّة. || Karim: Then the key is inside the apartment.
+> مُنَى: بَرَافُو! وَأَنَا بَرَّه الشَّقَّة. || Muna: Bravo! And I'm outside the apartment.
+> كَرِيم: وِالْبَوَّاب؟ كَان عَنْدُه نُسْخَة. || Karim: What about the doorman? He used to have a copy.
+> مُنَى: لَأ، أَخَدْتَهَا مِنُّه الشَّهْر اِلِّي فَات، لَمَّا ضَيَّعْت الْمُفْتَاح بِتَاعِي. || Muna: No, I took it from him last month, when I lost my own key.
+> كَرِيم: يَا سَلَام! || Karim: Wonderful!
+> مُنَى: حَتِيجِي إِمْتَى؟ || Muna: When are you coming?
+> كَرِيم: أَنَا لِسَّه فِي الشُّغْل، وِالسِّكَّة زَحْمَة أَوِي. يَعْنِي... سَاعَة وْنُصّ. رُوحِي اُقْعُدِي عَنْد أُمّ حَسَن. || Karim: I'm still at work, and the roads are jammed. So ... an hour and a half. Go sit with Umm Hassan.
+> مُنَى: لَأ، أُمّ حَسَن بِتِسْأَل كِتِير. حَتْقُول لِي: «إِنْتِي مَتْجَوِّزْتِيش لِيه لِحَدّ دِلْوَقْتِي؟» || Muna: No, Umm Hassan asks too many questions. She'll say to me: "Why haven't you gotten married yet?"
+> كَرِيم: خَلَاص، اِسْتَنِّينِي فِي الْقَهْوَة اِلِّي جَنْب الْبِيت. وْمَتِشْرَبِيش قَهْوَة كِتِير! || Karim: All right, wait for me in the café next to the house. And don't drink too much coffee!
+> مُنَى: أَخِيرًا جِيت! أَنَا شِرِبْت تَلَاتَة شَاي وْحَامُوت مِن الْجُوع. اِفْتَح بِسُرْعَة! || Muna: You're here at last! I've had three teas and I'm dying of hunger. Open up, quick!
+> كَرِيم: وْدَفَعْتِي الْحِسَاب؟ || Karim: And did you pay the check?
+> مُنَى: قُلْت لُهُم أَخُويَا جَايّ وْحَيِدْفَع. يَلَّا، اِفْتَح! || Muna: I told them my brother is coming and he'll pay. Come on, open up!
+> كَرِيم: حَاضِر، اِتْفَضَّلِي. أَنَا كَمَان جَعَان. فِيه إِيه فِي التَّلَّاجَة؟ || Karim: Right away, go ahead. I'm hungry too. What's in the fridge?
+> مُنَى: فِيه جِبْنَة وْبِيض. اِسْتَنَّى، حَاشُوف... كَرِيم! || Muna: There's cheese and eggs. Wait, I'll look ... Karim!
+> كَرِيم: إِيه؟ مَفِيش جِبْنَة؟ || Karim: What? No cheese?
+> مُنَى: لَأ، فِيه جِبْنَة. وْفُوق الْجِبْنَة... الْمُفْتَاح. || Muna: No, there is cheese. And on top of the cheese ... the key.
+> كَرِيم: الْمُفْتَاح فِي التَّلَّاجَة؟! إِنْتِي مِش مَعْقُولَة! || Karim: The key is in the fridge?! You're impossible!
+> مُنَى: مَتْقُولْش لِحَدّ يَا كَرِيم. وْخُصُوصًا مَامَا! || Muna: Don't tell anybody, Karim. Especially not Mom!
+> كَرِيم: مِش حَاقُول. بَسّ إِنْتِي اِلِّي حَتِعْمِلِي الشَّاي كُلّ يُوم، لِحَدّ آخِر الشَّهْر. || Karim: I won't tell. But you're the one who'll make the tea every day until the end of the month.
+> مُنَى: مَاشِي. عَايِز كَام مَعْلَقَة سُكَّر؟ || Muna: Deal. How many spoons of sugar do you want?
+> كَرِيم: مَعْلَقْتِين. اِسْتَنِّي... هُوَّ مُوبَايْلِي فِين؟ كَان لِسَّه فِي إِيدِي! || Karim: Two. Wait ... where's my phone? It was in my hand just now!
+> مُنَى: بُصّ فِي التَّلَّاجَة. || Muna: Look in the fridge.
+q: أَيْنَ مُنَى فِي بِدَايَةِ الْحِوَار؟ | أَمَامَ بَابِ الشَّقَّة | فِي الْمَطْبَخ / فِي الْعَمَل / عِنْدَ أُمِّ حَسَن
+q: لِمَاذَا لَا يَأْتِي كَرِيمٌ فَوْرًا؟ | لِأَنَّهُ فِي الْعَمَلِ وَالطَّرِيقُ مُزْدَحِم | لِأَنَّهُ غَاضِبٌ مِنْ مُنَى / لِأَنَّهُ يَشْرَبُ الْقَهْوَة / لِأَنَّهُ لَا يَجِدُ سَيَّارَتَهُ
+q: لِمَاذَا لَا تُرِيدُ مُنَى أَنْ تَجْلِسَ عِنْدَ أُمِّ حَسَن؟ | لِأَنَّهَا تَسْأَلُ كَثِيرًا | لِأَنَّ قَهْوَتَهَا سَيِّئَة / لِأَنَّهَا لَيْسَتْ فِي الْبَيْت / لِأَنَّهَا تَسْكُنُ بَعِيدًا
+q: أَيْنَ كَانَ الْمِفْتَاح؟ | فِي الثَّلَّاجَة | فِي الْحَقِيبَة / عِنْدَ الْأُمّ / فِي الْمَقْهَى
+q: مَاذَا يَطْلُبُ كَرِيمٌ مِنْ مُنَى حَتَّى لَا يَتَكَلَّمَ؟ | أَنْ تَعْمَلَ الشَّايَ كُلَّ يَوْم | أَنْ تَشْتَرِيَ لَهُ هَاتِفًا / أَنْ تَتَّصِلَ بِأُمِّهِمَا / أَنْ تَطْبُخَ الْبَيْض
+talk: Speak Egyptian. You share an apartment in Cairo and you've lost your phone at home. Ask your roommate for help, say where you've looked, what you did this morning, and what you have to do today.
+ok: بَشْرَب, يُوم, بِتِشْتَغَل, حَنْرُوح, هَنْرُوح, إِحْنَا, إِسْكِنْدِرِيَّة, مِش, جَعَان, دِلْوَقْتِي, مَشُفْتِش, شُفْتِش, مَتِنْسَاش, تِنْسَاش, الْمُفْتَاح, رَايِح, أَبُويَا, عَايْزَة, عَاوْزَة, بِتِعْمِل, مَعَنْدِيش, عَنْدِيش, الْبِيت, كِبِير, حَارُوح, هَارُوح, وَاقْفَة, وْمِش, لَاقْيَة, الشَّنْطَة, كُوَيِّس, وْمَنَادِيل, وْسَانْدِوِتْش, إِمْبَارِح, مَفِيش, مُفْتَاح, وْجِيب, بَصِّيت, سِينِمَا, وْشُوَيِّة, شُفْتِيه, إِمْتَى, بَعْمِل, الْفِطَار, وِالْمُفْتَاح, وْبَعْدِين, كَلِّمِتْنِي, فَاكْرَة, يِبْقَى, جُوَّه, بَرَافُو, وِالْبَوَّاب, عَنْدُه, لَأ, أَخَدْتَهَا, بِتَاعِي, حَتِيجِي, لِسَّه, وِالسِّكَّة, وْنُصّ, عَنْد, بِتِسْأَل, كِتِير, حَتْقُول, مَتْجَوِّزْتِيش, وْمَتِشْرَبِيش, جِيت, شِرِبْت, تَلَاتَة, وْحَامُوت, اِتْفَضَّلِي, التَّلَّاجَة, جِبْنَة, وْبِيض, اِسْتَنَّى, حَاشُوف, وْفُوق, الْجِبْنَة, مَتْقُولْش, وْخُصُوصًا, حَاقُول, حَتِعْمِلِي, عَايِز, مَعْلَقَة, مَعْلَقْتِين, مُوبَايْلِي, بُصّ, وْدَفَعْتِي, لُهُم, أَخُويَا, جَايّ, وْحَيِدْفَع

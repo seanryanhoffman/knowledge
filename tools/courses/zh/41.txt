@@ -1,0 +1,84 @@
+name: Chengyu: four characters, one idea
+goal: Recognize the most common four-character sayings, know what lies behind them and use a few where they fit
+words: 半途而废, 画蛇添足, 对牛弹琴, 亡羊补牢, 井底之蛙, 一心一意, 三心二意, 乱七八糟, 马马虎虎, 自言自语, 恍然大悟, 迫不及待, 不知不觉, 莫名其妙, 哭笑不得, 千方百计, 大吃一惊, 目瞪口呆, 手忙脚乱, 粗心大意, 小心翼翼, 胡说八道, 七嘴八舌, 滔滔不绝, 津津有味, 狼吞虎咽, 物美价廉, 白头偕老, 一塌糊涂, 将心比心, 络绎不绝, 喷, 保证
+ok: 马克[Mǎkè], 小雨[Xiǎoyǔ], 小马[Xiǎo Mǎ]
+- What a chengyu is | A *成语* is a fixed phrase, nearly always of four characters, that says in one breath what would otherwise take a sentence. Many come from old books and keep the grammar of classical Chinese. Dictionaries list thousands, but a few hundred do almost all the work in speech and in the news. Chinese people admire a chengyu that hits the mark and smile at one that doesn't, so know many and use few.
+- The story inside | Often the four characters are the title of a story, and without the story they make no sense. Learn the two together and you won't forget either.
+t: chengyu | word for word | what it means today
+t: 画蛇添足 | draw a snake, add feet | spoil a thing by doing too much
+t: 对牛弹琴 | play the lute to a cow | talk to people who can't follow you
+t: 亡羊补牢 | lose a sheep, mend the pen | it isn't too late to put it right
+t: 井底之蛙 | the frog at the bottom of the well | someone who has seen nothing of the world
+t: 塞翁失马 | the old man at the border loses his horse | bad luck may turn out to be good
+- Two and two | Nearly every chengyu falls into two halves, and you say it with a tiny pause in the middle: *千方[qiānfāng] — 百计[bǎijì]* (a thousand ways, a hundred plans). The halves often mirror each other. Numbers are rarely meant as numbers: *七…八…* is confusion, *千…百…* is a great many, *三…两…* is a few.
+t: chengyu | the two halves | meaning
+t: 七嘴八舌 | seven mouths, eight tongues | everybody talking at once
+t: 乱七八糟 | messy seven, eight rotten | in a complete mess
+t: 一心一意 | one heart, one mind | wholeheartedly
+t: 三心二意 | three hearts, two minds | half-heartedly, unable to decide
+t: 手忙脚乱 | hands busy, feet in a tangle | flustered, all thumbs
+- Where it stands in a sentence | A chengyu is a ready-made block. It can be the whole predicate: *房间 里 乱七八糟* (The room is a mess). It can describe a verb, with *地* in front: *他 小心翼翼 地 打开 盒子* (He opened the box very carefully). It can follow *得*: *她 吃 得 津津有味* (She is eating with relish). And with *的* it describes a noun: *一 个 粗心大意 的 人* (a careless person).
+- No *很*, no changes | Most chengyu already contain "very", so *很 乱七八糟* and *非常 津津有味* sound wrong. You can't swap a character for one that means the same, and you can't put *了* inside. If you want to strengthen it, use *真 是* or *简直*: *这 简直 是 胡说八道！* (That is complete nonsense!). Advertisers do play with chengyu by swapping in a character that sounds the same, and teachers complain about it every year.
+- Praise or blame | The dictionary meaning is only half of it. Many chengyu carry a judgment, and here even advanced learners slip.
+t: chengyu | the translation says | but
+t: 滔滔不绝 | to talk on and on | neutral or admiring, though never for one short remark
+t: 千方百计 | by every possible means | for good or bad aims
+t: 一塌糊涂 | in an awful state | bad, or beyond all control: 爱 得 一塌糊涂 (madly in love)
+t: 络绎不绝 | in an endless stream | only people and vehicles, never rain or e-mails
+t: 马马虎虎 | so-so | for your own work it is modest, for another's it is rude
+- How to learn them | Read the story once, say the phrase aloud, then collect one real sentence in which you met it. Start with those you can use every week: *乱七八糟*, *马马虎虎*, *一心一意*, *莫名其妙* (it makes no sense at all), *哭笑不得* (not to know whether to laugh or cry), *入乡随俗* (when in Rome, do as the Romans do).
+- Characters: the classic wrong one | Because chengyu keep old words, even Chinese people write some of them wrong, usually with a character that sounds the same. If you know what each character means here, you will type the right one.
+t: right | wrong | why
+t: 迫不及待 | 急 | 及 is "to reach in time": too pressed to wait
+t: 一如既往 | 继 | 既往 is "what is already past": just as before
+t: 按部就班 | 步 | 部 and 班 were groups in order: step by step
+t: 再接再厉 | 励 | 厉 is "to sharpen", like a rooster its beak before the next fight
+t: 走投无路 | 头 | 投 is "to turn to": nowhere left to go
+d: 他 根本 不 懂 音乐， 你 跟 他 讲 这些， 真 是 对 ___ 弹琴。 (the animal) | 牛 | -
+d: 问题 已经 解决 了， 再 加 一 句 就 是 画 蛇 添 ___。 (what the snake got) | 足 | 足: foot in old Chinese
+d: 他 做事 ___， 一会儿 学 画画， 一会儿 学 跳舞。 (一心一意 or 三心二意) | 三心二意 | -
+d: 他 饿 极 了， 吃 得 ___。 (like a wolf and a tiger) | 狼吞虎咽 | -
+d: 孩子 们 听 故事 听 ___ 津津有味。 (one character) | 得 | what follows describes the listening
+d: 她 小心翼翼 ___ 抱 起 孩子。 (one character) | 地 | before a verb
+d: 他 一边 找 钥匙 一边 ___： “放 哪儿 了 呢？” (talking to himself) | 自言自语 | -
+d: 听 了 她 的 解释， 我 ___： 原来 是 这样！ (suddenly understood everything) | 恍然大悟 | -
+d: 学 外语 最 怕 ___， 学 两 个 月 就 不 学 了。 (giving up halfway) | 半途而废 | -
+d: 我 迫 不 ___ 待[dài] 地 打开 了 信。 (及 or 急) | 及 | 不及: not able to in time
+d: 他 说 自己 什么 都 懂， 其实 只 是 井 底 之 ___。 (the animal) | 蛙 | -
+d: 你 怎么 突然 生气 了？ 真 是 ___！ (it makes no sense at all) | 莫名其妙 | -
+d: The room is a complete mess. (房间 里, a chengyu with two numbers) | 房间 里 乱七八糟 / 房间 里 乱七八糟 的 / 房间 里 真 是 乱七八糟 / 房间 里 简直 乱七八糟 | no 很
+d: She is eating with great relish. (chengyu with 有) | 她 吃 得 津津有味 / 她 正 吃 得 津津有味 / 她 吃 得 津津有味 呢 | -
+d: When in Rome, do as the Romans do. (four characters) | 入乡随俗 | enter the village, follow its customs
+d: Don't talk nonsense! (to a friend, chengyu with a number) | 别 胡说八道！ / 你 别 胡说八道！ / 别 胡说八道 了！ / 你 别 胡说八道 了！ / 不要 胡说八道！ / 你 不要 胡说八道！ | -
+d: I didn't know whether to laugh or cry. (chengyu only, after 我) | 我 哭笑不得 / 我 真 是 哭笑不得 / 我 简直 哭笑不得 | -
+d: The things in this store are cheap and good. (这 家 店 的 东西) | 这 家 店 的 东西 物美价廉 / 这 家 店 的 东西 真 是 物美价廉 / 这 家 店 的 东西 都 物美价廉 | -
+f: pinyin : 津津有味, 狼吞虎咽, 恍然大悟, 滔滔不绝, 塞翁失马, 半途而废
+f: pinyin : 莫名其妙, 小心翼翼, 目瞪口呆, 迫不及待
+read: 三十 个 成语
+> 第一次 去 女朋友 家 之前， 马克 背[bèi] 了 三十 个 成语。 || Before his first visit to his girlfriend's family, Mark learned thirty chengyu by heart.
+> 小雨 劝 他： “我 爸 是 语文 老师， 你 千万 别 乱 用。” || "My dad teaches Chinese," Xiaoyu warned him. "Whatever you do, don't throw them around."
+> 马克 很 有 信心： “放心 吧， 中国人 最 喜欢 成语 了。” || Mark was confident. "Don't worry, there's nothing Chinese people like better than chengyu."
+> 一 进门， 他 就 大吃一惊： 桌子 上 已经 摆 了 十 个 菜。 || As soon as he came in, he got a surprise: there were already ten dishes on the table.
+> 小雨 的 爸爸 从 厨房 里 探 出 头 来： “还有 一 个 汤， 马上 就 好！” || Xiaoyu's father put his head out of the kitchen. "There's one more, a soup. It's almost ready!"
+> 马克 想 说 “您 太 客气 了”， 可是 一 紧张， 说 成 了： “叔叔， 您 真 是 画蛇添足！” || Mark wanted to say "You shouldn't have gone to such trouble", but he was nervous, and it came out as: "Uncle, you really are drawing feet on a snake!"
+> 厨房 里 安静 了 两 秒钟。 || For two seconds there was silence in the kitchen.
+> 吃饭 的 时候， 小雨 的 奶奶、 姑姑 和 表弟 七嘴八舌 地 问 他 问题： “北京 的 冬天 习惯 吗？” “老板 对 你 好 不 好？” “中文 难 不 难？” || At dinner Xiaoyu's grandmother, aunt and cousin all asked him questions at once: "Are you used to the winter in Beijing?" "Is your boss good to you?" "Is Chinese hard?"
+> 马克 手忙脚乱， 把 剩下 的 成语 全 用 上 了。 || Mark got flustered and used up all the chengyu he had left.
+> 他 说， 北京 的 冬天 “物美价廉”， 他 的 老板 “狼吞虎咽”， 学 中文 学 得 他 快要 “白头偕老” 了。 || He said that winter in Beijing was "good value for money", that his boss "wolfed and tigered down his food", and that studying Chinese would soon have him "growing old together in love".
+> 表弟 笑 得 把 汤 都 喷 了 出来。 小雨 真 想 钻 到 桌子 底下 去。 || The cousin laughed so hard that he sprayed soup. Xiaoyu wished she could crawl under the table.
+> 只有 爸爸 没 笑。 他 放下 筷子， 问： “小马， 这些 成语， 你 背[bèi] 了 多久？” || Only her father wasn't laughing. He put down his chopsticks and asked: "Xiao Ma, how long did it take you to learn these chengyu?"
+> “三 个 星期， 每天 晚上 背[bèi] 到 十二 点。” || "Three weeks. Every night until midnight."
+> 爸爸 站 起来， 从 书架 上 拿 下来 一 本 很 旧 的 词典。 || Her father stood up and took a very old dictionary down from the shelf.
+> “我 教 了 三十 年 书， 我 的 学生 里 没有 一 个 肯 为了 一 顿 饭 背[bèi] 三 个 星期 成语。” || "I've been a teacher for thirty years, and not one of my students was ever willing to study chengyu for three weeks for the sake of one dinner."
+> 他 翻开 词典： “来， 先 说说 ‘画蛇添足’。 从前 有 几 个 人 比赛 画 蛇， 谁 先 画 完， 谁 就 喝 那 壶 酒……” || He opened the dictionary. "Come, let's begin with 'drawing feet on a snake'. Once upon a time some men had a contest in drawing snakes, and whoever finished first would get the jug of wine..."
+> 马克 听 得 津津有味， 连 饭 都 忘 了 吃。 || Mark listened with such delight that he even forgot to eat.
+> 两 年 以后， 在 他们 的 婚礼 上， 马克 站 起来 敬酒。 客人 们 都 想 听听 这 个 外国 女婿 会 说 什么。 || Two years later, at their wedding, Mark stood up to make a toast. The guests all wanted to hear what this foreign son-in-law would say.
+> “爸， 妈， 今天 我 只 用 一 个 成语， 而且 保证 没有 用 错。” || "Dad, Mom, today I'll use only one chengyu, and I promise it's the right one."
+> 他 转 过 头 去， 看 着 小雨： “白头偕老。” || He turned his head and looked at Xiaoyu. "May we grow old together."
+> 这 一 次， 第一 个 鼓掌 的 是 他 岳父。 || This time the first to clap was his father-in-law.
+q: 马克 为什么 说 小雨 的 爸爸 “画蛇添足”？ | 他 太 紧张， 说 错 了 | 他 觉得 菜 不 好吃 / 他 想 开玩笑 / 他 不 喜欢 喝 汤
+q: 马克 说 自己 快要 “白头偕老” 了， 他 真正 想 说 的 是 什么？ | 学 中文 学 得 头发 都 白 了 | 他 想 马上 结婚 / 他 的 老板 老 了 / 他 喜欢 北京 的 冬天
+q: 小雨 的 爸爸 为什么 没 笑？ | 他 看 出 马克 花 了 很 多 工夫 | 他 没 听懂 / 他 很 生气 / 他 正在 做饭
+q: 吃饭 的 时候， 爸爸 开始 做 什么？ | 给 马克 讲 成语 故事 | 跟 马克 比赛 喝酒 / 教 马克 画画 / 批评 小雨
+q: 婚礼 上， 马克 的 那 个 成语 用 得 怎么样？ | 正 合适 | 又 用 错 了 / 没有 人 听懂 / 太 难 了
+talk: Tell a friend about a day when everything went wrong at work or while traveling. Use at least four chengyu from this unit, and let your friend ask what one of them means so that you tell the story behind it.

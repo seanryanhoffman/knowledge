@@ -1,0 +1,79 @@
+name: Fluency for life
+goal: Know which Arabic to use when, hunt down your last errors and keep the language without a course
+words: مُثَابَرَة, تَدْرِيجِيّ, تِلْقَائِيّ, أَتْقَنَ, اِسْتِمْرَارِيَّة, مُسَلْسَل, خَجَل, جَرِيء, رَسَخَ, رَسَّخَ, اِسْتِيعَاب, اِسْتَوْعَبَ, تَقَدُّم, إِنْجَاز, حَصِيلَة, ذَاكِرَة, نِسْيَان, تَعَثَّرَ, مُحَادَثَة, حَافِز, دَافِع, إِصْرَار, أَصَرَّ, خَلَطَ, مَزِيج, سِيَاق, تَصْحِيح, اِحْتَفَظَ, مِمْحَاة, فَخْر, وَسِيلَة, تَحَدٍّ
+- Which Arabic when | Arabs move between two kinds of Arabic all day, and so can you. Ask who is listening and whether it is written.
+t: situation | what you use
+t: letter, form, news, book, speech | standard Arabic
+t: lecture, interview, talk with educated people from several countries | standard words, dialect grammar
+t: shop, taxi, friends, family, phone messages | dialect
+t: Qur'an, prayer, poetry | classical, with every ending
+- Pure standard in the street? | Everybody will understand you, and children will giggle, because you sound like a cartoon film: those are dubbed in standard Arabic. Don't let it stop you. Start with *مِنْ فَضْلِكَ* and end with *شُكْرًا*, use the dialect words you are sure of and fill the holes with the standard. Drop the case endings when you talk. Nobody speaks them in daily life, and wrong ones are worse than none.
+- Errors that outlive the beginner | Go through this list once a month with the last thing you wrote.
+t: wrong | right | why
+t: الْبَيْتُ الْجَارِ | بَيْتُ الْجَار | no الـ on the first noun of a chain
+t: الْكُتُبُ جُدُد | الْكُتُبُ جَدِيدَة | things in the plural count as "she"
+t: ثَلَاثُ كُتُب | ثَلَاثَةُ كُتُب | 3 to 10 take the opposite gender of the single thing
+t: الْبَيْتُ كَبِيرٌ الَّذِي | الْبَيْتُ الْكَبِيرُ الَّذِي | الـ on both noun and adjective
+t: الْمَدِينَةُ الَّتِي زُرْتُ | الْمَدِينَةُ الَّتِي زُرْتُهَا | the "it" has to come back
+t: ذَهَبُوا الطُّلَّابُ | ذَهَبَ الطُّلَّاب | a verb in front stays singular
+t: رَجُلٌ الَّذِي يَعْمَلُ | رَجُلٌ يَعْمَلُ | no الَّذِي after "a man"
+- The small words again | The last errors of advanced learners are almost all prepositions. Each verb has its own.
+t: English pull | Arabic | meaning
+t: not مِنْ | يَبْحَثُ عَنْ عَمَل | he looks for work
+t: not لِـ | يَنْتَظِرُ الْحَافِلَة | he waits for the bus (no preposition)
+t: not عَنْ | يُفَكِّرُ فِي السَّفَر | he thinks about traveling
+t: not مِثْل | يُشْبِهُ أَبَاهُ | he looks like his father (no preposition)
+t: not إِلَى | تَزَوَّجَ امْرَأَةً مِنْ حَلَب | he married a woman from Aleppo
+- How long it takes | The language school of the US State Department counts 88 weeks of full-time classes, 2,200 hours, and puts Arabic among the hardest languages for English speakers. So it is not you. But the work gets lighter as you go: new words are more and more often old roots in a pattern you know. From *ك ت ب* alone you have *كِتَاب*, *كَاتِب*, *مَكْتَب*, *مَكْتَبَة*, *مَكْتُوب* and *كِتَابَة*.
+- Read without vowels | Real texts have none, and you know enough to do without them. Read short things you half know: headlines, recipes, the news of the day after you have heard it in English. Read each sentence twice, first for the verb, then aloud. When two readings are possible, the context decides, for Arabs as well: the bare letters m-l-k may be a king (*مَلِك*), an angel (*مَلَك*) or "he owned" (*مَلَكَ*).
+- Listen, speak, keep it | Ten minutes a day beat two hours on Sunday. Take one news broadcast for the standard and one Egyptian series for the dialect, and watch every episode twice. Talk to a person every week, and ask them to correct only one kind of error at a time. Write three lines every evening. A language you use a little every day does not leave you.
+- In Cairo: how to stay in Arabic | When people switch to English to be kind, these bring them back.
+t: Cairo | sound | meaning
+t: مُمْكِن نِتْكَلِّم عَرَبِي؟ | mumkin nitkallim ʿarabi? | Can we speak Arabic?
+t: وَاحْدَة وَاحْدَة، لَوْ سَمَحْت | waḥda waḥda, law samaḥt | Slowly, please (to a man)
+t: يَعْنِي إِيه؟ | yaʿni ēh? | What does that mean?
+t: صَلَّحْ لِي لَوْ غِلِطْت | ṣallaḥ li law ghiliṭt | Correct me if I make a mistake (to a man)
+d: هٰذَا ___ جَارَتِي. (بَيْت, with its ending) | بَيْتُ | first noun of a chain: no الـ, no -un
+d: اِشْتَرَيْتُ ___ كُتُب. ("three", with its ending) | ثَلَاثَةَ | كِتَاب is masculine, so the number has ة
+d: هٰذِهِ هِيَ الْمَدِينَةُ الَّتِي ___. (زَارَ: "I visited", with "it") | زُرْتُهَا | -
+d: ___ الطُّلَّابُ إِلَى الْمَكْتَبَة. (ذَهَبَ, past) | ذَهَبَ | verb first: singular
+d: أَبْحَثُ ___ شَقَّةٍ قُرْبَ الْجَامِعَة. (preposition) | عَنْ | -
+d: الْأَبْوَابُ ___. ("closed", مُغْلَق) | مُغْلَقَة | things in the plural
+d: أَعْرِفُ رَجُلًا ___ خَمْسَ لُغَات. (تَكَلَّمَ: "who speaks") | يَتَكَلَّمُ / يَتَحَدَّثُ | no الَّذِي after an indefinite noun
+d: يَجِبُ أَنْ ___ كُلَّ يَوْمٍ قَلِيلًا. (قَرَأَ, we) | نَقْرَأَ | -a after أَنْ
+d: What does this word mean? (مَعْنَى, كَلِمَة) | مَا مَعْنَى هٰذِهِ الْكَلِمَة / مَاذَا تَعْنِي هٰذِهِ الْكَلِمَة | -
+d: Correct me if I make a mistake. (to a woman; صَحَّحَ, إِذَا, أَخْطَأَ) | صَحِّحِي لِي إِذَا أَخْطَأْتُ / صَحِّحِينِي إِذَا أَخْطَأْتُ | past after إِذَا
+d: I am waiting for my friend (a man). (اِنْتَظَرَ, صَدِيق) | أَنْتَظِرُ صَدِيقِي / أَنَا أَنْتَظِرُ صَدِيقِي | no preposition
+d: The new books are on the table. (جَدِيد, طَاوِلَة) | الْكُتُبُ الْجَدِيدَةُ عَلَى الطَّاوِلَة | -
+d: I have been learning Arabic for two years. (تَعَلَّمَ, مُنْذُ, سَنَة) | أَتَعَلَّمُ الْعَرَبِيَّةَ مُنْذُ سَنَتَيْن / أَنَا أَتَعَلَّمُ الْعَرَبِيَّةَ مُنْذُ سَنَتَيْن / أَتَعَلَّمُ اللُّغَةَ الْعَرَبِيَّةَ مُنْذُ سَنَتَيْن / أَنَا أَتَعَلَّمُ اللُّغَةَ الْعَرَبِيَّةَ مُنْذُ سَنَتَيْن | present tense in Arabic
+d: The more I speak, the less I am afraid. (كُلَّمَا, تَكَلَّمَ, قَلَّ, خَوْف) | كُلَّمَا تَكَلَّمْتُ قَلَّ خَوْفِي / كُلَّمَا تَكَلَّمْتُ، قَلَّ خَوْفِي | two past tenses: "my fear grew less"
+d: I will not stop reading. (تَوَقَّفَ عَنْ, قِرَاءَة) | لَنْ أَتَوَقَّفَ عَنِ الْقِرَاءَة / أَنَا لَنْ أَتَوَقَّفَ عَنِ الْقِرَاءَة | -a after لَنْ
+f: present : أَتْقَنَ, اِسْتَوْعَبَ, اِحْتَفَظَ
+f: jussive : نَسِيَ, أَصَرَّ, خَلَطَ
+f: commands : اِسْتَمَرَّ, صَحَّحَ, اِحْتَفَظَ
+read: قَلْبٌ أَبْيَض
+> فِي أَوَّلِ أُسْبُوعٍ طَلَبَتِ الْمُعَلِّمَةُ مِنْ كُلِّ طَالِبٍ أَنْ يَكْتُبَ رِسَالَةً إِلَى نَفْسِهِ، وَأَنْ يَضَعَهَا فِي ظَرْفٍ وَلَا يَفْتَحَهُ إِلَّا بَعْدَ سَنَتَيْن. || In the first week the teacher asked every student to write a letter to themselves, to put it in an envelope and not to open it until two years later.
+> نَسِيَتْ نُورَا الظَّرْفَ فِي دُرْجِ الْمَكْتَب، بَيْنَ الْفَوَاتِيرِ وَالْمَفَاتِيحِ الْقَدِيمَة، وَوَجَدَتْهُ مَسَاءَ أَمْسِ وَهِيَ تَبْحَثُ عَنْ مِمْحَاة. || Nora forgot the envelope in the desk drawer, among bills and old keys, and found it yesterday evening while she was looking for an eraser.
+> كَانَتِ الرِّسَالَةُ أَرْبَعَةَ أَسْطُرٍ لَا غَيْر، بِحُرُوفٍ كَبِيرَةٍ كَأَنَّ طِفْلًا كَتَبَهَا. أَمْسَكَتْ قَلَمًا أَحْمَرَ وَبَدَأَتْ تَقْرَأُ. || The letter was just four lines, in big letters as if a child had written it. She took a red pen and began to read.
+> قَالَ السَّطْرُ الْأَوَّل: «أَنَا طَالِبٌ جَدِيد.» اِبْتَسَمَتْ وَأَضَافَتْ مَا نَقَصَ: «طَالِبَةٌ جَدِيدَة». لَقَدْ عَاشَتْ أُسْبُوعًا كَامِلًا رَجُلًا وَلَمْ تَعْرِفْ. || The first line said: "I am a new student (a man)." She smiled and added what was missing: "a new student (a woman)". She had lived as a man for a whole week and had not known it.
+> قَالَ السَّطْرُ الثَّانِي: «عِنْدِي ثَلَاثُ كُتُب.» كَتَبَتْ «ثَلَاثَة»، وَنَظَرَتْ إِلَى الرَّفّ. لَمْ تَعُدِ الْكُتُبُ ثَلَاثَة. || The second line said: "I have three books," with the wrong "three". She wrote the right one and looked at the shelf. The books were no longer three.
+> كَانَ بَيْنَهَا دِيوَانُ شِعْرٍ لَمْ تَفْهَمْ مِنْهُ إِلَّا الصَّفْحَةَ الْأُولَى، وَكِتَابُ طَبْخٍ تَعَلَّمَتْ مِنْهُ فِعْلَ الْأَمْرِ وَحَرَقَتْ بِسَبَبِهِ ثَلَاثَ وَجَبَات. || Among them were a book of poems, of which she had understood only the first page, and a cookbook that had taught her the command form and cost her three burned meals.
+> قَالَ السَّطْرُ الثَّالِث: «أَنَا أَنْتَظِرُ لِلْحَافِلَة، وَأَخَافُ أَنْ يَسْأَلَنِي أَحَدٌ شَيْئًا.» || The third line said: "I wait for to the bus, and I am afraid that somebody will ask me something."
+> حَذَفَتِ اللَّامَ الزَّائِدَة. أَمَّا الْخَوْف، فَقَدْ حَذَفَتْهُ امْرَأَةٌ عَجُوزٌ فِي الْحَافِلَةِ رَقْمِ سَبْعَة، سَأَلَتْهَا عَنِ الطَّرِيقِ ثُمَّ حَكَتْ لَهَا قِصَّةَ حَيَاتِهَا. || She deleted the extra letter. As for the fear, that had been deleted by an old woman on bus number seven, who asked her the way and then told her the story of her life.
+> لَمْ تَفْهَمْ نُورَا يَوْمَئِذٍ إِلَّا نِصْفَ الْقِصَّة، وَلٰكِنَّهَا ضَحِكَتْ فِي الْمَوَاضِعِ الصَّحِيحَة، أَوْ هٰكَذَا ظَنَّتْ. || That day Nora understood only half of the story, but she laughed in the right places, or so she thought.
+> وَحِينَ نَزَلَتِ الْعَجُوزُ قَالَتْ لِلسَّائِق: «هٰذِهِ الْبِنْتُ تَتَكَلَّمُ الْعَرَبِيَّةَ أَحْسَنَ مِنْ أَحْفَادِي!» وَلَمْ تَكُنْ نُورَا قَدْ قَالَتْ إِلَّا «نَعَمْ» وَ«وَاللَّهِ؟» || And when the old woman got off, she said to the driver: "This girl speaks Arabic better than my grandchildren!" And Nora had said nothing but "yes" and "really?"
+> ثُمَّ وَصَلَتْ إِلَى السَّطْرِ الْأَخِير: «مُعَلِّمَتِي لَطِيفَة. قَلْبُهَا أَبْيَضُ وَكَبِير، وَيَنَامُ تَحْتَ الطَّاوِلَةِ فِي أَثْنَاءِ الدَّرْس.» || Then she came to the last line: "My teacher is nice. Her heart is white and big, and it sleeps under the table during the lesson."
+> ضَحِكَتْ حَتَّى دَمَعَتْ عَيْنَاهَا. كَانَتْ تَقْصِدُ الْكَلْب، ذٰلِكَ الْكَلْبَ الْأَبْيَضَ الْعَجُوزَ الَّذِي كَانَ يَحْضُرُ كُلَّ الدُّرُوسِ وَلَا يَكْتُبُ الْوَاجِب. || She laughed until her eyes were wet. She had meant the dog, that old white dog who attended all the lessons and never did the homework.
+> رَفَعَتِ الْقَلَمَ الْأَحْمَر، ثُمَّ تَوَقَّفَتْ. تَذَكَّرَتْ كَيْفَ كَانَتِ الْمُعَلِّمَةُ تَنْتَظِرُ دَقِيقَةً كَامِلَةً حَتَّى تَجِدَ نُورَا الْكَلِمَة، وَلَا تَقُولُهَا لَهَا. || She lifted the red pen, and then she stopped. She remembered how the teacher used to wait a full minute until Nora found the word, and did not say it for her.
+> وَالْعَرَبُ يَقُولُونَ عَنِ الْإِنْسَانِ الطَّيِّبِ الَّذِي لَا يَحْمِلُ شَرًّا لِأَحَد: «قَلْبُهُ أَبْيَض.» || And of a good person who bears no one any ill the Arabs say: "His heart is white."
+> وَضَعَتِ الْقَلَم. تَرَكَتِ السَّطْرَ كَمَا هُوَ، وَكَتَبَتْ إِلَى جَانِبِهِ: «هٰذَا لَيْسَ خَطَأ.» || She put down the pen. She left the line as it was and wrote beside it: "This is not a mistake."
+> ثُمَّ أَخَذَتْ وَرَقَةً جَدِيدَة، وَكَتَبَتْ رِسَالَةً ثَانِيَةً إِلَى نَفْسِهَا، لَا تُفْتَحُ إِلَّا بَعْدَ سَنَتَيْن. || Then she took a new sheet of paper and wrote a second letter to herself, not to be opened until two years later.
+> كَتَبَتْ عَنِ الْحَافِلَةِ وَالْوَجَبَاتِ الْمَحْرُوقَة، وَعَنْ أَوَّلِ نُكْتَةٍ فَهِمَتْهَا بِلَا شَرْح، وَعَنْ لَيْلَةٍ حَلَمَتْ فِيهَا بِالْعَرَبِيَّة، وَلَمْ يُصَحِّحْ لَهَا أَحَدٌ فِي الْحُلْم. || She wrote about the bus and the burned meals, about the first joke she had understood without an explanation, and about a night when she had dreamed in Arabic and nobody in the dream had corrected her.
+> كَتَبَتْ صَفْحَةً كَامِلَةً بِلَا تَوَقُّف، وَقَرَأَتْهَا بِعِنَايَة، فَلَمْ تَجِدْ فِيهَا خَطَأً وَاحِدًا. || She wrote a whole page without stopping and read it through carefully, and she did not find a single mistake in it.
+> قَالَتْ لِنَفْسِهَا: «مُمْتَاز. بَعْدَ سَنَتَيْنِ سَأَجِدُ الْكَثِير.» وَوَضَعَتِ الْقَلَمَ الْأَحْمَرَ فِي الظَّرْفِ مَعَ الرِّسَالَة. || She said to herself: "Excellent. In two years I'll find plenty." And she put the red pen in the envelope with the letter.
+q: مَتَى كَانَ عَلَى الطُّلَّابِ أَنْ يَفْتَحُوا الظَّرْف؟ | بَعْدَ سَنَتَيْن | فِي آخِرِ الْأُسْبُوع / بَعْدَ شَهْرَيْن / فِي أَوَّلِ دَرْس
+q: لِمَاذَا كَانَ السَّطْرُ الْأَوَّلُ خَطَأ؟ | لِأَنَّ نُورَا كَتَبَتْ عَنْ نَفْسِهَا كَأَنَّهَا رَجُل | لِأَنَّهَا نَسِيَتِ اسْمَهَا / لِأَنَّهَا لَمْ تَكُنْ جَدِيدَة / لِأَنَّهَا كَتَبَتْهُ بِالْأَحْمَر
+q: مَنْ جَعَلَ نُورَا تَنْسَى خَوْفَهَا؟ | اِمْرَأَةٌ فِي الْحَافِلَة | الْمُعَلِّمَةُ فِي الدَّرْس / كَلْبٌ أَبْيَض / طَالِبٌ آخَر
+q: مَنِ الَّذِي كَانَ يَنَامُ تَحْتَ الطَّاوِلَة؟ | الْكَلْب | الْمُعَلِّمَة / نُورَا / طِفْلٌ صَغِير
+q: لِمَاذَا لَمْ تُصَحِّحِ السَّطْرَ الْأَخِير؟ | لِأَنَّ مَعْنَاهُ صَحِيحٌ أَيْضًا | لِأَنَّ الْقَلَمَ لَمْ يَكْتُبْ / لِأَنَّهَا لَمْ تَفْهَمْهُ / لِأَنَّهُ بِلَا أَخْطَاء
+talk: Tell the tutor, all in Arabic, about your first week with the language, your funniest mistake and what you will do every day from now on. At the end ask the tutor which one error you should work on next.

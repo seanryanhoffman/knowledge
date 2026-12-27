@@ -1,0 +1,60 @@
+name: The one who, the thing that
+goal: Describe a person or a thing with a whole sentence: the man who ..., the house that ...
+words: اَلَّذِي, اَلَّتِي, مِمَّا, زَرَعَ, شَيْخ, مَلَكَ, مِهْنَة, خَيَّاط, حَلَّاق, سَبَّاك, جَزَّار, صُحُفِيّ, مُغَنٍّ, مُحَامٍ, شُرْطِيّ, مُبَرْمِج, قَاضٍ, لَاعِب, سَاكِن, رَئِيس, أَجْدَاد, جِيل, مُفَضَّل, جَائِزَة, مَجْهُول, نَاجِح, عَجِيب, وَطَن
+- Who, which, that: one word | *الَّذِي* does the work of "who", "which" and "that". It is not a question word: "who?" is *مَنْ*, but "the man who" is *الرَّجُلُ الَّذِي*. It behaves like an adjective and agrees with the noun before it. Several things count as "she" again: *الْكُتُبُ الَّتِي* (the books that).
+t: for | word | example
+t: a man, a masculine thing | الَّذِي | الرَّجُلُ الَّذِي يَعْمَلُ هُنَا
+t: a woman, a feminine thing, several things | الَّتِي | الْمَرْأَةُ الَّتِي تَعْمَلُ هُنَا
+t: several people | الَّذِينَ | النَّاسُ الَّذِينَ يَعْمَلُونَ هُنَا
+t: several women | اللَّوَاتِي | النِّسَاءُ اللَّوَاتِي يَعْمَلْنَ هُنَا
+- Two of them | Only the forms for two change with the case, *-āni* and *-ayni*, and only they and *اللَّوَاتِي* are written with two l's: *وَصَلَ الرَّجُلَانِ اللَّذَانِ يَعْمَلَانِ مَعِي* (The two men who work with me arrived), *رَأَيْتُ الرَّجُلَيْنِ اللَّذَيْنِ يَعْمَلَانِ مَعِي* (I saw the two men ...). For two women it is *اللَّتَانِ* and *اللَّتَيْنِ*.
+- After "a", nothing at all | *الَّذِي* contains *الـ*, so it can only follow a definite noun. After an indefinite noun the description simply follows: *أَعْرِفُ رَجُلًا يَعْمَلُ هُنَا* (I know a man who works here), but *أَعْرِفُ الرَّجُلَ الَّذِي يَعْمَلُ هُنَا* (I know the man who works here). *رَجُلٌ الَّذِي* is the mistake that English speakers make most often here.
+- The pronoun comes back | In English a gap stays in the sentence: "the book that I read __". Arabic fills the gap with an ending: *الْكِتَابُ الَّذِي قَرَأْتُهُ* (the book that I read), word for word "the book that I read it". So first build the full sentence, *قَرَأْتُهُ*, then hang it on *الَّذِي*. If the person or thing is the subject, the verb already shows it, and nothing is added.
+- The house I live in | A preposition stays in its place and carries the pronoun: *الْبَيْتُ الَّذِي أَسْكُنُ فِيهِ* (the house I live in), *الْمَرْأَةُ الَّتِي تَكَلَّمْتُ مَعَهَا* (the woman I spoke with). "Whose" works in the same way, with the ending on the thing owned: *الرَّجُلُ الَّذِي سَيَّارَتُهُ زَرْقَاء* (the man whose car is blue).
+- What, whatever, whoever | Without a noun use *مَا* for things and *مَنْ* for people: *هٰذَا مَا أُرِيدُهُ* (This is what I want), *شَكَرْتُ مَنْ سَاعَدَنِي* (I thanked the person who helped me). With *كُلّ* they mean everything and everyone: *كُلُّ مَا عِنْدِي* (all that I have). Here the pronoun at the end may be left out. After *مِنْ* and *عَنْ* the words melt together: *مِمَّا*, *عَمَّا*.
+- In Cairo | One word serves for man, woman and many: *اِللِّي*. The pronoun comes back just as in the standard.
+t: Cairo | sound | meaning
+t: الرَّاجِل اِللِّي هِنَاك | ir-rāgil illi hināk | the man who is there
+t: الْبِنْت اِللِّي شُفْتَهَا | il-bint illi shuftaha | the girl I saw
+t: اِللِّي إِنْت عَايْزُه | illi inta ʿayzu | whatever you want (to a man)
+d: الرَّجُلُ ___ يَعْمَلُ هُنَا هُوَ أَخِي. (who) | الَّذِي | -
+d: الْمَرْأَةُ ___ تَسْكُنُ فَوْقَنَا طَبِيبَة. (who) | الَّتِي | -
+d: النَّاسُ ___ يَعِيشُونَ فِي هٰذِهِ الْقَرْيَةِ فَلَّاحُونَ. (who) | الَّذِينَ | several people
+d: أَيْنَ الْكُتُبُ ___ كَانَتْ عَلَى الطَّاوِلَة؟ (that) | الَّتِي | several things are "she"
+d: وَصَلَ الْمُهَنْدِسَانِ ___ يَعْمَلَانِ مَعِي. (who) | اللَّذَانِ | two, subject
+d: رَأَيْتُ الْوَلَدَيْنِ ___ يَسْكُنَانِ هُنَا. (who) | اللَّذَيْنِ | two, after a verb
+d: هٰذَا هُوَ الْكِتَابُ الَّذِي قَرَأْتُ___ أَمْسِ. (the ending that is missing) | هُ | the pronoun comes back
+d: الْقَهْوَةُ الَّتِي شَرِبْتُ___ كَانَتْ بَارِدَة. (the ending that is missing) | هَا | الْقَهْوَة is feminine
+d: الْفُنْدُقُ الَّذِي نِمْنَا ___ قَرِيبٌ مِنَ الْبَحْر. (in it) | فِيهِ | the preposition keeps its place
+d: الْمُدِيرَةُ الَّتِي تَكَلَّمْتُ ___ مَشْغُولَةٌ الْآنَ. (with her) | مَعَهَا | -
+d: عِنْدِي صَدِيقٌ ___ فِي بَارِيس. (سَكَنَ: who lives) | يَسْكُنُ | after "a friend" no word for "who"
+d: هٰذَا كُلُّ ___ أَعْرِفُهُ. (what, that) | مَا | not الَّذِي
+d: The house I live in is old. (سَكَنَ) | الْبَيْتُ الَّذِي أَسْكُنُ فِيهِ قَدِيم | "in it" at the end
+d: Where is the man who sold the car? (بَاعَ) | أَيْنَ الرَّجُلُ الَّذِي بَاعَ السَّيَّارَة | -
+d: I have a friend who speaks Chinese. (a man; عِنْدَ, تَكَلَّمَ) | عِنْدِي صَدِيقٌ يَتَكَلَّمُ الصِّينِيَّة / عِنْدِي صَدِيقٌ يَتَكَلَّمُ اللُّغَةَ الصِّينِيَّة | indefinite: no الَّذِي
+d: The letter that you wrote is beautiful. (to a man) | الرِّسَالَةُ الَّتِي كَتَبْتَهَا جَمِيلَة | -hā comes back
+d: I know the people who work here. (النَّاس) | أَعْرِفُ النَّاسَ الَّذِينَ يَعْمَلُونَ هُنَا / أَنَا أَعْرِفُ النَّاسَ الَّذِينَ يَعْمَلُونَ هُنَا | -
+d: This is what I want. (with مَا) | هٰذَا مَا أُرِيدُهُ / هٰذَا مَا أُرِيدُ / هٰذَا هُوَ مَا أُرِيدُهُ / هٰذَا هُوَ مَا أُرِيدُ | -
+f: present : زَرَعَ, مَلَكَ, سَكَنَ
+f: plural : شَيْخ, مِهْنَة, لَاعِب, جَائِزَة, رَئِيس
+ok: كِسْرَى, الْفُرْس, أَيُّهَا
+read: شَجَرَةُ الشَّيْخ
+> فِي يَوْمٍ مِنَ الْأَيَّامِ خَرَجَ كِسْرَى، مَلِكُ الْفُرْس، مَعَ الرِّجَالِ الَّذِينَ كَانُوا يُسَافِرُونَ مَعَهُ دَائِمًا. || One day Khosrow, the king of the Persians, rode out with the men who always traveled with him.
+> رَأَى شَيْخًا يَزْرَعُ شَجَرَةَ زَيْتُونٍ صَغِيرَة. وَقَفَ وَنَظَرَ إِلَى الرَّجُلِ الَّذِي كَانَ شَعْرُهُ أَبْيَضَ مِثْلَ الثَّلْج. || He saw an old man who was planting a small olive tree. He stopped and looked at the man, whose hair was as white as snow.
+> قَالَ الْمَلِك: «كَمْ عُمْرُكَ أَيُّهَا الشَّيْخ؟» قَالَ: «عُمْرِي ثَمَانُونَ سَنَة.» || The king said: "How old are you, old man?" He said: "I am eighty years old."
+> قَالَ الْمَلِك: «وَهٰذِهِ الشَّجَرَةُ الَّتِي تَزْرَعُهَا، مَتَى سَتُعْطِي زَيْتُونًا؟» قَالَ: «بَعْدَ عِشْرِينَ سَنَة.» || The king said: "And this tree that you are planting, when will it give olives?" He said: "In twenty years."
+> ضَحِكَ رِجَالُ الْمَلِك، وَقَالَ كِسْرَى: «لِمَاذَا تَتْعَبُ مِنْ أَجْلِ شَجَرَةٍ لَنْ تَأْكُلَ مِنْهَا؟» || The king's men laughed, and Khosrow said: "Why do you tire yourself out for a tree that you will not eat from?"
+> قَالَ الشَّيْخ: «أَكَلْتُ طُولَ حَيَاتِي مِنَ الْأَشْجَارِ الَّتِي زَرَعَهَا النَّاسُ الَّذِينَ عَاشُوا قَبْلِي. لَمْ أَعْرِفْهُمْ وَلَمْ يَعْرِفُونِي، لٰكِنَّنِي شَكَرْتُهُمْ كُلَّ يَوْم. وَالْآنَ أَزْرَعُ لِمَنْ سَيَعِيشُ بَعْدِي.» || The old man said: "All my life I have eaten from the trees planted by the people who lived before me. I did not know them and they did not know me, but I thanked them every day. And now I am planting for those who will live after me."
+> أَعْجَبَ الْمَلِكَ مَا قَالَهُ الشَّيْخ، فَأَعْطَاهُ أَلْفَ دِينَار. || The king liked what the old man said, so he gave him a thousand dinars.
+> اِبْتَسَمَ الشَّيْخُ وَقَالَ: «أَلَيْسَ هٰذَا عَجِيبًا؟ الشَّجَرَةُ الَّتِي زَرَعْتُهَا فِي الصَّبَاحِ أَعْطَتْنِي أَلْفَ دِينَارٍ قَبْلَ الظُّهْر!» || The old man smiled and said: "Isn't that amazing? The tree I planted in the morning has given me a thousand dinars before noon!"
+> ضَحِكَ الْمَلِكُ وَأَعْطَاهُ أَلْفًا ثَانِيًا. || The king laughed and gave him a second thousand.
+> قَالَ الشَّيْخ: «وَهٰذَا أَعْجَب! أَشْجَارُ النَّاسِ تُعْطِي مَرَّةً فِي السَّنَة، وَشَجَرَتِي أَعْطَتْنِي مَرَّتَيْنِ فِي سَاعَةٍ وَاحِدَة!» || The old man said: "And this is even more amazing! Other people's trees give once a year, and my tree has given to me twice in one hour!"
+> أَعْطَاهُ الْمَلِكُ أَلْفًا ثَالِثًا، ثُمَّ قَالَ لِرِجَالِهِ: «لِنَذْهَبْ بِسُرْعَة! كُلُّ مَا أَمْلِكُهُ لَا يَكْفِي هٰذَا الشَّيْخ.» || The king gave him a third thousand, then he said to his men: "Let's go, quickly! All that I own is not enough for this old man."
+> وَبَعْدَ سَنَوَاتٍ أَكَلَ أَوْلَادُ الْقَرْيَةِ زَيْتُونًا لَذِيذًا مِنْ شَجَرَةِ الشَّيْخ. || And years later the children of the village ate delicious olives from the old man's tree.
+> مَاتَ الْمَلِكُ وَمَاتَ الشَّيْخ، لٰكِنَّ الْفِكْرَةَ الَّتِي سَمِعَهَا الْمَلِكُ فِي ذٰلِكَ الْيَوْمِ بَقِيَتْ. وَمَا زَالَ الْعَرَبُ يَقُولُونَ: «زَرَعُوا فَأَكَلْنَا، وَنَزْرَعُ فَيَأْكُلُونَ.» || The king died and the old man died, but the idea that the king heard on that day remained. And the Arabs still say: "They planted, and so we ate; we plant, and so they will eat."
+q: مَا الشَّجَرَةُ الَّتِي كَانَ الشَّيْخُ يَزْرَعُهَا؟ | شَجَرَةُ زَيْتُون | شَجَرَةُ تُفَّاح / شَجَرَةُ لَيْمُون / شَجَرَةُ بُرْتُقَال
+q: لِمَاذَا ضَحِكَ رِجَالُ الْمَلِك؟ | الشَّيْخُ كَبِيرٌ وَالشَّجَرَةُ تَحْتَاجُ إِلَى سَنَوَاتٍ كَثِيرَة | الشَّجَرَةُ قَبِيحَة / الشَّيْخُ سَقَطَ عَلَى الْأَرْض / الْمَلِكُ نَسِيَ مَالَهُ
+q: لِمَنْ يَزْرَعُ الشَّيْخ؟ | لِلنَّاسِ الَّذِينَ سَيَعِيشُونَ بَعْدَهُ | لِلْمَلِك / لِنَفْسِهِ / لِرِجَالِ الْمَلِك
+q: كَمْ دِينَارًا أَخَذَ الشَّيْخ؟ | ثَلَاثَةَ آلَاف | أَلْفًا وَاحِدًا / أَلْفَيْنِ / عِشْرِينَ أَلْفًا
+q: لِمَاذَا أَرَادَ الْمَلِكُ أَنْ يَذْهَبَ بِسُرْعَة؟ | خَافَ أَنْ يَخْسَرَ كُلَّ مَالِهِ | كَانَ جَائِعًا / خَافَ مِنَ اللَّيْل / كَانَ عِنْدَهُ مَوْعِد
+talk: Play a guessing game: describe people, jobs and things without naming them (the person who ..., a place that ..., the thing I ... with), and guess what your tutor describes. Then talk about the teacher or relative who taught you most.

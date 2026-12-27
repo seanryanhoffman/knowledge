@@ -1,0 +1,82 @@
+name: How people really talk
+goal: Follow fast, relaxed talk and chat messages: slang, idioms, fillers and the northern 儿
+words: 咋, 啥, 咱, 哎, 干嘛, 靠谱, 吐槽, 躺平, 内卷, 摸鱼, 社恐, 学霸, 单身狗, 闺蜜, 网红, 刷屏, 拉黑, 表情包, 热搜, 弹幕, 打卡, 拍马屁, 吹牛, 炒鱿鱼, 泼冷水, 背黑锅, 碰钉子, 开夜车, 走后门, 有两下子, 好玩儿, 说道, 压力山大, 不太
+ok: 小周[Xiǎo Zhōu], 老胡[Lǎo Hú], 咋样[zǎyàng], 哈哈哈[hāhāhā], 黑锅[hēiguō], 信儿[xìnr], 一点儿[yīdiǎnr], 小孩儿[xiǎoháir], 怎么着[zěnmezhe]
+- Short forms you hear all day | The Chinese of this course is what educated people speak, but among friends it gets shorter. *咱* (zán) is "you and I". *啥* and *咋* come from the north and are understood everywhere; they sound homely, so not in an interview. People also swallow syllables: *不 知道* becomes something like "bur-dao", and *这样* like "jiang".
+t: relaxed | full form | meaning
+t: 啥 | 什么 | what
+t: 咋 | 怎么 | how, how come
+t: 干嘛 | 干 什么 | doing what, what for
+t: 甭 | 不用 | no need to
+t: 俩 | 两 个 | two, the two (no 个 after it)
+t: 咱 | 咱们 | you and I
+- The northern *儿* | In Beijing and much of the north, words take an r-sound at the end: *好玩儿*, *一点儿*, *没事儿*, *一会儿*. The *儿* is not a syllable of its own; it curls the one before it and swallows a final n or i, so *玩儿* sounds like "wár" and *小孩儿* like "xiǎohár". In the south and in Taiwan most people leave it out: *好玩*, *一点*. You need not imitate it, but you must understand it. Sometimes it makes another word: *头* is the head, *头儿* the boss; *信* is a letter, *信儿* is news.
+- Words that buy time | Every language has them. Chinese uses *那个…*, *就是…*, *然后…*, *怎么 说 呢* (how shall I put it), *反正* (anyway) and *对 吧？* (right?). Note that *那个* is often said "nèige", and people repeat it while thinking: "nèige, nèige". It means "that… um…" and nothing else, whatever it sounds like in English. One or two of these make you sound fluent; a string of them doesn't.
+- Three characters with a picture inside | Spoken Chinese loves short idioms made of a verb and a thing. Unlike chengyu they can be taken apart: *他 被 老板 炒 了 鱿鱼*, *别 泼 我 冷水*, *她 整天 拍 老板 的 马屁*.
+t: idiom | word for word | meaning
+t: 炒鱿鱼 | fry squid (it curls up like bedding being rolled) | to fire someone
+t: 拍马屁 | pat the horse's behind | to flatter, to suck up
+t: 背黑锅 | carry a black pot on your back | to take the blame for others
+t: 泼冷水 | pour cold water | to dampen someone's enthusiasm
+t: 碰钉子 | bump into a nail | to be turned down
+t: 开夜车 | drive the night car | to work far into the night
+t: 走后门 | go in by the back door | to get something through connections
+- Words from the internet | They come fast and age fast, and yesterday's cool word is tomorrow's embarrassment. Understand them all, use those that have lasted.
+t: word | first meaning | now
+t: 卷 (内卷) | to roll inward | everyone outworks everyone and nobody gains
+t: 躺平 | to lie flat | to quit the race and do the minimum
+t: 摸鱼 | to grope for fish | to slack off at work
+t: 吐槽 | (from Japanese comedy by way of Taiwan) | to complain with wit, to mock
+t: 靠谱 | to stick to the score (in music) | reliable, sensible
+t: 社恐 | social phobia | shy, dreading people
+t: 打卡 | to punch the clock | also: to visit a famous spot and post the photo
+- Manners in a chat | *嗯* alone can look curt, *嗯嗯* is friendly. *哦* sounds bored, *呵呵* is a cold laugh. The plain smiling face means "I am not amused" to most people under forty, while older people send it as an honest smile. *666* praises a skill (six sounds like *溜*, smooth), *88* is "bye-bye". Long voice messages are thought selfish; text is polite.
+- How strong is it? | *牛* (awesome) is fine among friends, not with your girlfriend's grandmother. *我去！* and *我靠！* are mild swearwords of surprise: understand them, but leave them to others. The safest slang for a foreigner is the kind that makes fun of oneself: *我 社恐*, *我 又 迷路 了*, *压力山大*. That last one means "under huge pressure" and is a pun on *亚历山大* (Alexander).
+- Characters: two words in one | Some spoken words are two others run together, and a few characters show it. *甭* (béng) is *不* on top of *用*: no need. *孬* (nāo, bad, in the north) is *不* on top of *好*. *歪* (wāi, crooked) is *不* on top of *正* (straight). *俩* (liǎ) is a person beside *两*, *仨* (sā) a person beside *三*: two people, three people. That is why *俩* and *仨* never take *个*: it is already inside.
+d: 老板 炒 了 他 的 ___， 他 现在 在 找 工作。 (he was fired; the animal) | 鱿鱼 | -
+d: 我 刚 有 一 个 好 主意， 你 别 给 我 ___ 冷水。 (one character) | 泼 | to pour, to splash
+d: 明天 考试， 他 今晚 又 要 ___ 了。 (slang: drive the night car) | 开夜车 | -
+d: 事情 是 你 做 的， 为什么 要 我 背[bēi] ___？ (take the blame: the thing on the back) | 黑锅 | -
+d: 他 说 到 做到， 很 ___。 (reliable, slang) | 靠谱 | -
+d: 大家 都 加班 到 十 点， 太 ___ 了！ (everybody outdoing everybody; one character) | 卷 | short for 内卷
+d: 老板 不 在， 大家 都 在 ___。 (slacking off; there is a fish in it) | 摸鱼 | -
+d: 这 是 ___ 东西？ (what; northern, one character) | 啥 | -
+d: 他们 ___ 是 大学 同学。 (the two of them; one character) | 俩 | no 个
+d: 都 是 朋友， 你 ___ 客气。 (不用 in one character) | 甭 | -
+d: 一 有 消息 就 给 我 报 个 ___。 (news, two characters, northern) | 信儿 | 信 without 儿 is a letter
+d: What happened to you? (northern, with 咋) | 你 咋 了？ / 咋 了？ / 你 咋 啦？ / 咋 啦？ / 你 这 是 咋 了？ | -
+d: What are you doing? (to a friend, 干嘛) | 你 干嘛 呢？ / 干嘛 呢？ / 你 在 干嘛？ / 在 干嘛？ / 你 在 干嘛 呢？ / 在 干嘛 呢？ / 你 干嘛？ | -
+d: She blocked me. (把, 拉黑) | 她 把 我 拉黑 了 / 她 把 我 给 拉黑 了 | -
+d: He is bragging again. (吹牛) | 他 又 在 吹牛 / 他 又 在 吹牛 了 / 他 又 吹牛 了 / 他 又 在 吹牛 呢 / 他 又 开始 吹牛 了 | -
+d: I got turned down. (the idiom with the nail) | 我 碰钉子 了 / 我 碰 了 钉子 / 我 碰 了 个 钉子 / 我 碰 了 一 个 钉子 | it can be taken apart
+d: I'm not going to take the blame for him. (不, 替, 背黑锅) | 我 不 替 他 背黑锅 / 我 不会 替 他 背黑锅 / 我 才 不 替 他 背黑锅 / 我 才 不会 替 他 背黑锅 / 我 不 想 替 他 背黑锅 | -
+f: pinyin : 啥, 咋, 靠谱, 吐槽, 弹幕, 泼冷水, 没事儿, 炒鱿鱼
+read: 排队
+> 小周: 在 干嘛 呢？ || Xiao Zhou: What are you up to?
+> 老胡: 躺 着 呢。 你 咋 这么 早？ 今天 不 是 周六 吗？ || Lao Hu: Lying down. How come you're up so early? Isn't it Saturday?
+> 小周: 我 在 排队。 就是 那个， 上 了 热搜 的 那 家 面馆。 || Xiao Zhou: I'm standing in line. You know, that noodle place, the one that was trending.
+> 老胡: 你 一 个 社恐， 跑 去 跟 几百 人 挤？ 有两下子 啊。 || Lao Hu: You, who can't stand crowds, off to squeeze in with hundreds of people? Not bad.
+> 小周: 你 别 泼 我 冷水。 大家 都 来 打卡， 我 朋友圈 都 刷屏 了。 || Xiao Zhou: Don't pour cold water on me. Everybody's been here for a photo, my feed is full of it.
+> 老胡: 排 了 多久 了？ || Lao Hu: How long have you been in line?
+> 小周: 俩 小时。 前面 还 有 八十 多 个 人。 || Xiao Zhou: Two hours. There are still more than eighty people ahead of me.
+> 老胡: 哈哈哈， 吃 碗 面 都 这么 卷！ 旁边 就 没 别的 店 了？ || Lao Hu: Hahaha, now even eating a bowl of noodles is a rat race! Isn't there any other place around?
+> 小周: 隔壁 倒 是 有 一 家 小 面馆， 一 个 客人 也 没有， 老板 坐 在 门口 打瞌睡 呢。 || Xiao Zhou: Well, there is a little noodle shop next door. Not one customer, and the owner's dozing at the door.
+> 老胡: 那 你 去 那儿 吃 呗， 还 等 啥？ || Lao Hu: So go and eat there, what are you waiting for?
+> 小周: 没 人 去 的 店， 能 靠谱 吗？ || Xiao Zhou: A place nobody goes to? Can it be any good?
+> 老胡: 听 我 的， 进去 试试。 不 好吃， 我 给 你 报销。 || Lao Hu: Do as I say, go in and try. If it's no good, I'll pay you back.
+> 小周: 行， 你 说 的 啊！ || Xiao Zhou: Deal, you said it!
+> 老胡: 咋样 了？ 半天 没 信儿， 吃 晕 了？ || Lao Hu: So? No news for ages, did the noodles knock you out?
+> 小周: 太 香 了！ 才 十五 块！ 而且 你 猜 怎么着？ 我 吃 到 一半， 进来 一 个 人， 戴 着 厨师 帽子， 张口 就 要 大 碗。 || Xiao Zhou: So good! And only fifteen yuan! And guess what? I was halfway through when a man came in with a chef's hat on and right away ordered a large bowl.
+> 小周: 我 一 看， 这 不 就 是 隔壁 网红 店 的 厨师 吗？ || Xiao Zhou: I looked, and who was it but the chef of the famous place next door!
+> 老胡: 啥？ 他 自己 做 的 面， 他 自己 不 吃？ || Lao Hu: What? He doesn't eat his own noodles?
+> 小周: 我 也 这么 问 他。 他 说： “我们 店 的 面 是 拿 来 拍照 的， 这儿 的 面 才 是 拿 来 吃 的。” || Xiao Zhou: That's what I asked him. He said: "The noodles at our place are for taking pictures. The ones here are for eating."
+> 老胡: 哈哈哈， 这 人 实在！ 那 你 赶紧 发 个 朋友圈， 替 老板 吹 一 吹。 || Lao Hu: Hahaha, an honest man! Then hurry up and post it, sing the owner's praises a bit.
+> 小周: 照片 我 都 拍 好 了， 可 老板 一 听 就 急 了。 || Xiao Zhou: I had the photos all ready, but when the owner heard that, he got alarmed.
+> 老胡: 干嘛？ 有 生意 还 不 做？ || Lao Hu: What for? He doesn't want the business?
+> 小周: 他 说： “千万 别！ 我 就 想 踏踏实实 睡 个 午觉。” || Xiao Zhou: He said: "Please, anything but that! All I want is to take my nap in peace."
+q: 小周 为什么 要 去 那 家 面馆？ | 那 家 店 在 网上 很 火 | 他 在 那儿 工作 / 老胡 请 他 吃饭 / 那 家 店 离 他 家 很 近
+q: 小周 为什么 一 开始 不 想 去 隔壁 的 小 店？ | 他 觉得 没 人 去 的 店 不 靠谱 | 他 觉得 太 贵 / 他 不 喜欢 老板 / 隔壁 还 没 开门
+q: 谁 也 来 小 店 吃 面？ | 网红 店 的 厨师 | 老胡 / 小周 的 老板 / 排队 的 客人
+q: 那 位 厨师 觉得 自己 店 的 面 怎么样？ | 好看， 但是 不 好吃 | 又 便宜 又 好吃 / 比 隔壁 的 香 / 适合 老人 吃
+q: 小 店 老板 为什么 不 让 小周 发 朋友圈？ | 他 不 想 太 忙 | 他 不 喜欢 照片 / 他 要 关门 了 / 他 跟 隔壁 是 朋友
+talk: You are stuck in an endless line for something everybody online is raving about, and you chat with a close friend who stays home on the sofa and makes fun of you. Keep it relaxed and spoken, use at least three idioms or slang words from this unit, and decide together whether it is worth it.

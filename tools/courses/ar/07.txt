@@ -1,0 +1,68 @@
+name: The door of the house, my house, your house
+goal: Say what belongs to whom
+words: مِفْتَاح, رَقْم, عُنْوَان, رِسَالَة, أُسْرَة, عُمْر, حَارِس, صَاحِب, شَرِكَة, مَرْكَز, مُسْتَشْفًى, مَكْتَبَة, صَيْدَلِيَّة, فُنْدُق, حَفْلَة, عِيد, مِيلَاد, مَبْرُوك, خَاتَم, جَيْب, نِهَايَة, طَابِق, مَدْخَل, جِدَار, أَرْض, فَطُور, حَسَاء, سَلَطَة, طَمَاطِم, بَطَاطَا, وَالِد, وَالِدَة, أَنْتُمْ, هُمْ, نَحْنُ, شَخْص, حَيَاة
+- Two nouns side by side | English says "the door of the house" or "the director's car". Arabic just puts the two nouns next to each other, the thing first and the owner second: *بَاب الْبَيْت* (bāb al-bayt; the door of the house), *كِتَاب الطَّالِب* (kitāb aṭ-ṭālib; the student's book). There is no word for "of". Don't use *مِنْ* for it; that means "from".
+- Only the last word has "the" | The owner makes the whole pair definite, so the first noun never takes *الْ*. *الْبَاب الْبَيْت* is wrong. If the owner has no "the", neither thing is definite: *بَاب بَيْت* (a door of a house). A name or "my friend" at the end is definite by itself: *بَيْت كَرِيم* (Karim's house), *كِتَاب أَخِي* (my brother's book).
+- The round t is heard | A first noun in *ة* is still written with it, but now the t is said, because the two words belong together.
+t: written | said | meaning
+t: سَيَّارَة الْمُدِير | sayyārat al-mudīr | the director's car
+t: مَدِينَة بَيْرُوت | madīnat bayrūt | the city of Beirut
+t: غُرْفَة الْبِنْت | ghurfat al-bint | the girl's room
+t: زَوْجَة أَخِي | zawjat akhī | my brother's wife
+- Longer chains | You can go on, and each word belongs to the next: *بَاب بَيْت الْمُدِير* (bāb bayt al-mudīr) is "the door of the director's house". Still only the last one has "the". An adjective has to wait until the pair is complete: *بَاب الْبَيْت الْجَدِيد* can be the new door of the house or the door of the new house. For *سَيَّارَة الْمُدِير الْجَدِيدَة* the feminine ending tells you that the car is new.
+- My, your, his, her | Instead of a second noun you can add an ending. It takes the place of the owner, so again no *الْ*. You know *-ī* and *-uka*; here is the set. A final *ة* becomes *ت*: *سَيَّارَتُهَا* (sayyāratuhā; her car).
+t: Arabic | sound | meaning
+t: كِتَابِي | kitābī | my book
+t: كِتَابُكَ | kitābuka | your book (to a man)
+t: كِتَابُكِ | kitābuki | your book (to a woman)
+t: كِتَابُهُ | kitābuhu | his book
+t: كِتَابُهَا | kitābuhā | her book
+t: كِتَابُنَا | kitābunā | our book
+t: كِتَابُكُمْ | kitābukum | your book (to several)
+t: كِتَابُهُمْ | kitābuhum | their book
+- The small vowel before the ending | The u in *بَيْتُكَ* is a case ending; unit 21 explains it. For now one thing is enough: after a preposition it is i, and then *-hu* turns into *-hi*. So you say *بَيْتُهُ كَبِير* (baytuhu kabīr; His house is big), but *فِي بَيْتِهِ* (fī baytihi; in his house). The second noun of a pair has this i too: *رَقْم هَاتِفِكَ* (raqm hātifika; your phone number).
+- Father and brother | *أَب* and *أَخ* put a long ū before every ending except "my".
+t: | my | your (to a man) | his | her
+t: father | أَبِي (abī) | أَبُوكَ (abūka) | أَبُوهُ (abūhu) | أَبُوهَا (abūhā)
+t: brother | أَخِي (akhī) | أَخُوكَ (akhūka) | أَخُوهُ (akhūhu) | أَخُوهَا (akhūhā)
+- In Cairo: mine and yours | The endings are shorter, and there is no worry about u and i. For things you can also put *بِتَاع* (belonging to) after a noun with "the"; after a feminine noun it is *بِتَاعِة*. "Car" is *عَرَبِيَّة*.
+t: Egyptian | sound | meaning
+t: كِتَابَك | kitābak | your book (to a man)
+t: كِتَابِك | kitābik | your book (to a woman)
+t: كِتَابُه | kitābu | his book
+t: الْمُفْتَاح بِتَاعِي | il-muftāḥ bitāʿi | my key
+t: الْعَرَبِيَّة بِتَاعْتَك | il-ʿarabiyya btaʿtak | your car (to a man)
+d: بَاب ___ مَفْتُوح. (the house) | الْبَيْت | "the door of the house"
+d: أَيْنَ ___ الْبَيْت؟ (the key of) | مِفْتَاح | the first noun has no "the"
+d: سَيَّارَة ___ جَدِيدَة. (the doctor, a man) | الطَّبِيب / الدُّكْتُور | -
+d: هٰذَا ___. (her book) | كِتَابُهَا | -
+d: أَيْنَ ___، يَا كَرِيم؟ (your car) | سَيَّارَتُكَ | ة becomes ت
+d: هٰذِهِ ___. (his wife) | زَوْجَتُهُ | -
+d: هُوَ فِي ___. (our house) | بَيْتِنَا | after a preposition: i
+d: ___ مُهَنْدِس. (her brother) | أَخُوهَا | long ū
+d: يَا كَرِيم، مَا ___ هَاتِفِكَ؟ (number) | رَقْم | -
+d: His name is Omar. | اِسْمُهُ عُمَر | -
+d: Our house is small. | بَيْتُنَا صَغِير | -
+d: Where is your key? (to a woman) | أَيْنَ مِفْتَاحُكِ | -
+d: This is my brother's book. | هٰذَا كِتَاب أَخِي | -
+d: The door of the school is closed. | بَاب الْمَدْرَسَة مُغْلَق | the door is masculine
+d: Their father is Egyptian. | أَبُوهُمْ مِصْرِيّ / وَالِدُهُمْ مِصْرِيّ | -
+d: Her new house is beautiful. | بَيْتُهَا الْجَدِيد جَمِيل | "her house" counts as definite
+d: The director's office is here. | مَكْتَب الْمُدِير هُنَا | -
+ok: لَيْلَى, عُمَر, سَامِي
+read: سَيَّارَة مَنْ هٰذِهِ؟
+> سَامِي: سَيَّارَة مَنْ هٰذِهِ؟ هِيَ أَمَامَ بَاب بَيْتِي! || Sami: Whose car is this? It's in front of the door of my house!
+> الْحَارِس: هٰذِهِ سَيَّارَة الطَّبِيب، يَا أُسْتَاذ. || Doorman: This is the doctor's car, sir.
+> سَامِي: لَا، سَيَّارَتُهُ صَغِيرَة وَقَدِيمَة. || Sami: No, his car is small and old.
+> الْحَارِس: صَحِيح. هٰذِهِ سَيَّارَة أُخْتِهِ. || Doorman: Right. This is his sister's car.
+> سَامِي: سَيَّارَة أُخْتِهِ هُنَاكَ، فِي الشَّارِع. || Sami: His sister's car is over there, in the street.
+> الْحَارِس: غَرِيب! وَالْمِفْتَاح هُنَا، مَعَ رِسَالَة. || Doorman: Strange! And the key is here, with a letter.
+> سَامِي: مَا هٰذِهِ الرِّسَالَة؟ || Sami: What is this letter?
+> الْحَارِس: «عِيد مِيلَاد سَعِيد! هٰذِهِ سَيَّارَتُكَ الْجَدِيدَة. لَيْلَى.» || Doorman: "Happy birthday! This is your new car. Layla."
+> سَامِي: لَيْلَى زَوْجَتِي! || Sami: Layla is my wife!
+> الْحَارِس: مَبْرُوك، يَا أُسْتَاذ! وَلٰكِنْ سَيَّارَتُكَ أَمَامَ بَاب بَيْتِكَ! || Doorman: Congratulations, sir! But your car is in front of the door of your house!
+q: What bothers Sami at first? | A car stands in front of his door | His key is gone / His car is old / The doorman is not there
+q: What is the doctor's car like? | Small and old | Big and new / Fast and expensive / Slow and dirty
+q: What is with the key? | A letter | A ring / A book / A phone number
+q: Whose car is it? | Sami's | The doctor's / The doorman's / The sister's
+talk: You and a friend look at a photo of a big family party. Ask who everyone is and answer: my brother's wife, her father, their house, his car, and say what the people and things are like.

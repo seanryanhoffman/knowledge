@@ -1,0 +1,72 @@
+name: Who, what and whose
+goal: Ask who and what, say whose something is, and introduce your family
+words: 谁, 的, 这, 那, 这个, 那个, 这些, 那些, 家, 家人, 父母, 哥哥, 姐姐, 弟弟, 妹妹, 爷爷, 奶奶, 外公, 外婆, 儿子, 女儿, 孩子, 男孩, 女孩, 妻子, 丈夫, 老公, 老婆, 太太, 阿姨, 叔叔, 妈, 爸, 亲戚, 男朋友, 女朋友, 书, 笔, 本子, 词典, 手机, 电脑, 照片, 东西, 车, 包, 书包, 杯子, 茶, 狗, 猫, 宠物, 它, 自己, 爱, 漂亮, 好看, 可爱, 帅, 年轻
+- Question words stay in place | English moves "who" and "what" to the front. Chinese leaves the question word exactly where the answer will stand. *他 是 谁？* (tā shì shéi) is "he is who?", and the answer drops into the same spot: *他 是 王 老师* (He is Teacher Wang). *这 是 什么？* (zhè shì shénme) is "this is what?" Don't add *吗*: a sentence with *谁* or *什么* is already a question.
+- This and that | *这* (zhè) is "this" and *那* (nà) is "that". They can stand alone before *是*: *这 是 茶* (zhè shì chá, This is tea). You also use them to introduce people: *这 是 我 朋友* (zhè shì wǒ péngyou, This is my friend). Before a noun, use the longer forms.
+t: Chinese | pinyin | English
+t: 这个 人 | zhège rén | this person
+t: 那个 人 | nàge rén | that person
+t: 这些 书 | zhèxiē shū | these books
+t: 那些 人 | nàxiē rén | those people
+- *的* works like 's | Put *的* (de) between the owner and the thing: *老师 的 书* (lǎoshī de shū, the teacher's book). It also makes my, your and his, so there is nothing new to learn: "I" plus *的* is "my". The owner always comes first, never "the book of the teacher".
+t: Chinese | pinyin | English
+t: 我 的 手机 | wǒ de shǒujī | my cell phone
+t: 你 的 车 | nǐ de chē | your car
+t: 他 的 猫 | tā de māo | his cat
+t: 谁 的 包？ | shéi de bāo | whose bag?
+- When *的* disappears, and when it stays alone | With close family, friends and your home, people leave *的* out: *我 妈妈* (wǒ māma, my mom), *他 哥哥* (tā gēge, his older brother), *我 家* (wǒ jiā, my home). *我 的 妈妈* is also right, just heavier. The other way around, you can leave out the thing when it is clear: *这个 是 我 的* (zhège shì wǒ de) means "This one is mine".
+- Family: older or younger? | Chinese has no plain word for "brother" or "sister". You always say whether the person is older or younger than you. Grandparents have different names on the mother's and the father's side. In the north, the mother's parents are often called *姥姥* (lǎolao) and *姥爷* (lǎoye).
+t: older or male | English | younger or female | English
+t: 哥哥 (gēge) | older brother | 弟弟 (dìdi) | younger brother
+t: 姐姐 (jiějie) | older sister | 妹妹 (mèimei) | younger sister
+t: 爷爷 (yéye) | father's father | 奶奶 (nǎinai) | father's mother
+t: 外公 (wàigōng) | mother's father | 外婆 (wàipó) | mother's mother
+t: 儿子 (érzi) | son | 女儿 (nǚ’ér) | daughter
+- Sound: zh, ch, sh, r | For these four, curl the tip of your tongue up and back a little, toward the roof of your mouth, and leave it there. After them, the letter i is not "ee". It is only the buzz of the consonant going on, so *是* (shì) sounds like "shr" and not like "she".
+t: pinyin | like | example
+t: zh | the j in "jerk" | 这 (zhè), this
+t: ch | the ch in "church", with a puff of air | 车 (chē), car
+t: sh | the sh in "shirt" | 书 (shū), book
+t: r | the r in "run", with a little of the s in "measure" | 人 (rén), person
+- Sound: j, q, x | Now do the opposite. Put the tip of your tongue down behind your lower teeth and smile. *j*, *q* and *x* come only before i and u, and that u is said like "ee" with rounded lips. If you hear yourself say the "sh" of "shirt" in *谢谢*, your tongue is too far back.
+t: pinyin | like | example
+t: j | the j in "jeep" | 姐姐 (jiějie), older sister
+t: q | the ch in "cheap", with a puff of air | 妻子 (qīzi), wife
+t: x | between "s" and "sh", as in "sheep" with a smile | 学生 (xuésheng), student
+- Characters: one part for the meaning, one for the sound | Look at the woman, 女, in *妈*, *姐*, *妹* and *奶*: she tells you that the word is about a woman. The other half often gives a hint at the sound. In *妈* (mā) it is *马* (mǎ, horse), which has nothing to do with mothers except that it sounds like "ma". Most characters are built this way, so half of every new one is often an old friend. Now compare the three words said tā: *他* has a person (he), *她* a woman (she), and *它* (it) is for things and animals.
+d: 他 是 ___？ (who) | 谁 | it stands where the answer will stand
+d: 这 是 ___？ (what) | 什么 | -
+d: 这 是 我 ___ 书。 (my book) | 的 | I + 的 = my
+d: ___ 是 我 妈妈。 (this) | 这 | -
+d: ___ 是 老师 的 车。 (that) | 那 | -
+d: 这 是 ___ 的 手机？ (Whose phone is this?) | 谁 | who + 的 = whose
+d: 她 是 我 ___。 (older sister) | 姐姐 | -
+d: 他 是 我 ___。 (younger brother) | 弟弟 | -
+d: What is this? | 这 是 什么 / 这个 是 什么 | "this is what?", without 吗
+d: Who is she? | 她 是 谁 | "she is who?"
+d: my mom | 我 妈妈 / 我 的 妈妈 / 我 妈 | no 的 needed with family
+d: my cell phone | 我 的 手机 | things need 的
+d: This is my dog. | 这 是 我 的 狗 / 这 是 我 家 的 狗 | -
+d: That is my older brother. | 那 是 我 哥哥 / 那 是 我 的 哥哥 / 那 是 我 哥 | -
+d: This one is mine. | 这个 是 我 的 / 这 是 我 的 | the thing can be left out after 的
+d: Is he your son? | 他 是 你 儿子 吗 / 他 是 你 的 儿子 吗 / 他 是不是 你 儿子 | -
+d: She is not my girlfriend. | 她 不是 我 女朋友 / 她 不是 我 的 女朋友 | -
+f: pinyin : 书, 茶, 姐姐, 照片, 手机, 这个
+read: 他 是 谁？
+> 大卫: 李娜，这 是 什么？ || David: Li Na, what's this?
+> 李娜: 这 是 我 家 的 照片。 || Li Na: This is a photo of my family.
+> 大卫: 他 是 谁？ || David: Who is he?
+> 李娜: 他 是 我 爸爸。 他 是 医生。 || Li Na: He's my dad. He's a doctor.
+> 大卫: 她 呢？ 她 是 你 姐姐 吗？ || David: And her? Is she your older sister?
+> 李娜: 不是，她 是 我 妈妈！ || Li Na: No, she's my mom!
+> 大卫: 你 妈妈 很 年轻！ 那个 孩子 是 谁？ 很 可爱。 || David: Your mom is young! Who is that child? Very cute.
+> 李娜: 谢谢！ 那 是 我。 || Li Na: Thank you! That's me.
+> 大卫: 这 是 你们 的 狗 吗？ 它 叫 什么 名字？ || David: Is this your dog? What's its name?
+> 李娜: 是 我 弟弟 的 狗。 它 … 对不起，它 也 叫 大卫。 || Li Na: It's my younger brother's dog. Its name ... sorry, its name is David too.
+> 大卫: 没关系。 它 很 帅！ || David: That's OK. He's handsome!
+q: What does Li Na's father do? | He is a doctor | He is a teacher / He is a driver / He is a student
+q: Who does David take for Li Na's sister? | Her mother | Her aunt / Her friend / Her grandmother
+q: Who is the cute child? | Li Na herself | Her brother / Her daughter / David
+q: Whose dog is it? | Her younger brother's | Her father's / Li Na's / A neighbor's
+q: Why does Li Na say sorry? | The dog has the same name as David | The photo is old / The dog doesn't like David / She doesn't know the dog's name
+talk: Show a photo of your family on your phone to a Chinese friend. Say who each person is, and answer who, what and whose questions about the people, the pets and the things in the picture.

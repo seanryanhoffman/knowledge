@@ -1,0 +1,55 @@
+name: Because, although, if
+goal: Give reasons, make concessions and set conditions with pairs like 因为…所以
+words: 因此, 由于, 条件, 理由, 失败, 信心, 放弃, 梦想, 实现, 幸运, 意外, 不然, 只好, 战争, 失去, 效果, 要求, 坚强, 勇气, 结论, 等到, 答应, 考虑, 除非, 塞翁失马, 好事, 反对, 只要
+ok: 塞翁[Sàiwēng]
+- Two halves, two words | English links two clauses with one word: "Because it rained, we stayed home". Chinese likes a word in each half: *因为 下雨， 所以 我们 没 出去*. To an English ear it sounds like "because it rained, so we stayed", and it is right. You can leave one of the two out. If you keep only one of "although" and "but", keep the "but".
+t: pair | meaning
+t: 因为 … 所以 … | because
+t: 虽然 … 但是 … | although
+t: 如果 … 就 … | if
+t: 只要 … 就 … | as long as (that is enough)
+t: 只有 … 才 … | only if (nothing else will do)
+- Where the second word stands | *所以* and *但是* open their half and stand before the subject: *所以 我 没 去*. *就* and *才* stand after the subject, right before the verb: *我 就 不 去 了*. *就 我 不 去* for "then I won't go" is the most frequent mistake English speakers make here, because they hear *就* as "then".
+- "But" in several strengths | *但是* and *可是* are the same in meaning, *可是* is a little more spoken. *不过* is softer, "only, though". Written texts often have just *但*. Any of them can answer *虽然*: *虽然 很 贵， 不过 质量 很 好* (It's expensive, but the quality is good).
+- "If" in several forms | *要是* is the spoken twin of *如果*. You can also hang *的话* on the end of the clause, with or without *如果*: *你 有 时间 的话， 我们 就 去* (If you have time, let's go). The "if" half normally comes first. English "I'll go if you go" is turned around: *如果 你 去， 我 就 去*. "Then I ... too" is *也*: *如果 你 不 去， 我 也 不 去*.
+- Enough, or the only way | *只要 你 来， 我 就 高兴* says your coming is enough. *只有 你 来， 我 才 高兴* says nothing else will do. Watch the partners: *只要* goes with *就*, *只有* goes with *才*. Mixing them up changes the meaning or makes the sentence fall apart.
+- Often no word at all | Among friends the link is simply left out, and the listener hears it from the sense: *下雨 我 就 不 去 了* (If it rains, I'm not going), *太 贵 了， 我 不 买* (It's too expensive, so I won't buy it). At the other end, in writing, *由于* stands for *因为* and *因此* for *所以*.
+- Characters: the heart | The heart, *心*, was thought to be the seat of thinking as well as of feeling. It stands at the bottom, as in *想* (to think), *意* (meaning), *急* (anxious), *您* (you, polite), or at the left as *忄*, as in *怕* (to fear), *懂* (to understand), *快* (fast, first "happy"). Now compare *忘* and *忙*. Both are made of *亡* (gone, lost) and a heart. With the heart below it is "to forget", with the heart at the side it is "busy".
+d: 因为 下雨 了， ___ 我们 没 去 公园。 (so) | 所以 / 因此 | -
+d: 虽然 有点 贵， ___ 质量 很 好。 (but) | 但是 / 可是 / 不过 / 但 / 可 | -
+d: 只要 你 努力， 你 ___ 能 学会。 (then) | 就 | 只要 goes with 就
+d: 只有 多 说， 你 ___ 能 说 得 流利。 (only then) | 才 | 只有 goes with 才
+d: ___ 你 给 她 打 一 个 电话， 她 就 会 高兴。 (as long as: that's enough) | 只要 | -
+d: ___ 你 亲自 去 请 他， 他 才 会 来。 (only if) | 只有 / 除非 | the partner is 才
+d: ___ 明天 天气 好， 我们 就 去 爬山。 (if) | 如果 / 要是 / 假如 / 若 / 倘若 | -
+d: 你 有 时间 ___， 就 给 我 打 电话 吧。 (if: hung on at the end) | 的话 | -
+d: ___ 他 很 累， 但是 他 还 在 工作。 (although) | 虽然 / 尽管 | -
+d: Because he was sick, he didn't come. (use both words; 病 了) | 因为 他 病 了， 所以 他 没 来 / 因为 他 病 了， 所以 没 来 / 他 因为 病 了， 所以 没 来 / 因为 他 病 了， 所以 他 没有 来 / 因为 他 病 了， 所以 没有 来 / 他 因为 病 了， 所以 没有 来 / 因为 病 了， 所以 他 没 来 / 因为 病 了， 所以 他 没有 来 | English has one word, Chinese two
+d: If it rains, I won't go. (如果, 就) | 如果 下雨， 我 就 不 去 / 如果 下雨， 我 就 不 去 了 / 如果 下雨 的话， 我 就 不 去 / 如果 下雨 的话， 我 就 不 去 了 | 就 after the subject
+d: If you don't go, I won't go either. (如果, 也; one person) | 如果 你 不 去， 我 也 不 去 / 如果 你 不 去， 我 也 不 去 了 / 如果 你 不 去， 那 我 也 不 去 / 如果 你 不 去， 那 我 也 不 去 了 / 如果 你 不 去 的话， 我 也 不 去 / 你 如果 不 去， 我 也 不 去 / 如果 你 不 去， 我 就 也 不 去 了 | -
+d: Although it's very cold, I still want to go. (虽然, 但是, 还是) | 虽然 很 冷， 但是 我 还是 想 去 / 虽然 天气 很 冷， 但是 我 还是 想 去 / 虽然 非常 冷， 但是 我 还是 想 去 / 虽然 天 很 冷， 但是 我 还是 想 去 / 虽然 外面 很 冷， 但是 我 还是 想 去 / 虽然 很 冷， 但是 我 还是 要 去 / 虽然 天气 非常 冷， 但是 我 还是 想 去 | -
+d: As long as you're happy, that's fine. (只要, 就 好; one person) | 只要 你 高兴 就 好 / 只要 你 开心 就 好 / 只要 你 快乐 就 好 / 你 高兴 就 好 / 你 开心 就 好 / 只要 你 幸福 就 好 | -
+d: If you have time, we'll go together. (如果, 就, 一起; one person) | 如果 你 有 时间， 我们 就 一起 去 / 如果 你 有空， 我们 就 一起 去 / 如果 你 有 时间 的话， 我们 就 一起 去 / 你 如果 有 时间， 我们 就 一起 去 / 如果 你 有 时间， 我们 就 一起 去 吧 | -
+d: It's too expensive, so I'm not buying it. (所以; 不 … 了) | 太 贵 了， 所以 我 不 买 了 / 因为 太 贵 了， 所以 我 不 买 了 / 这 个 太 贵 了， 所以 我 不 买 了 / 太 贵 了， 所以 不 买 了 / 因为 太 贵， 所以 我 不 买 了 | -
+f: pinyin : 虽然, 所以, 只有, 战争, 失去, 条件, 幸运
+f: measure words : 条件, 理由, 机会
+read: 老人 和 马
+> 两千 多 年 以前， 中国 北方 有 一 位 老人， 他 家 有 一 匹 好 马。 || More than two thousand years ago, in the north of China, there was an old man whose family had a good horse.
+> 有 一 天， 马 跑 了， 没有 回来。 邻居 们 都 来 了， 他们 说： “真 可惜！” || One day the horse ran away and didn't come back. The neighbors all came and said: "What a pity!"
+> 可是 老人 不 难过。 “虽然 马 丢 了， 但是 谁 知道 呢？ 这 也许 是 好事。” || But the old man wasn't sad. "The horse is lost, but who knows? Perhaps this is a good thing."
+> 几 个 月 以后， 那 匹 马 回来 了， 还 带 来 了 一 匹 更 好 的 马。 || A few months later the horse came back, and it brought an even better horse with it.
+> 邻居 们 又 来 了： “因为 丢 了 一 匹 马， 所以 你 现在 有 两 匹。 你 真 幸运！” || The neighbors came again: "Because you lost one horse, you now have two. You're so lucky!"
+> 老人 说： “谁 知道 呢？ 这 也许 是 坏事。” || The old man said: "Who knows? Perhaps this is a bad thing."
+> 他 的 儿子 很 喜欢 那 匹 新 马， 只要 有 时间， 就 去 骑马。 有 一 天， 他 从 马背 上 掉 下来， 腿 断 了。 || His son was very fond of the new horse and went riding whenever he had time. One day he fell off the horse's back and broke his leg.
+> 邻居 们 说： “如果 没有 那 匹 马， 他 就 不 会 受伤。” || The neighbors said: "If it weren't for that horse, he wouldn't have been hurt."
+> 老人 还是 说： “谁 知道 呢？ 这 也许 是 好事。” || The old man said again: "Who knows? Perhaps this is a good thing."
+> 第二 年， 北方 有 了 战争， 年轻 的 男人 都 要 去。 很 多 人 没有 回来。 || The next year there was war in the north, and all the young men had to go. Many of them didn't come back.
+> 因为 老人 的 儿子 腿 不 好， 所以 他 留 在 家里， 活 了 下来。 || Because the old man's son had a bad leg, he stayed at home and lived.
+> 今天， 如果 朋友 失去 了 工作， 或者 考试 失败 了， 中国人 就 会 说： “塞翁失马。” 塞翁 就 是 故事 里 的 老人。 || Today, when a friend has lost a job or failed an exam, Chinese people say: "The old man at the border lost his horse." He is the old man of the story.
+> 意思 是： 虽然 现在 是 坏事， 但是 最后 怎么样， 谁 知道 呢？ || It means: it is a bad thing now, but how will it end? Who knows?
+q: 马 丢 了， 老人 觉得 怎么样？ | 他 不 难过 | 他 很 生气 / 他 哭 了 / 他 马上 去 买 新 马
+q: 那 匹 马 是 怎么 回来 的？ | 它 自己 回来 的， 还 带 来 了 一 匹 马 | 邻居 找到 的 / 儿子 骑 回来 的 / 老人 买 回来 的
+q: 老人 的 儿子 为什么 受伤 了？ | 因为 他 从 马背 上 掉 下来 了 | 因为 他 去 打仗 了 / 因为 邻居 打 了 他 / 因为 他 跑 得 太 快
+q: 儿子 为什么 没有 去 打仗？ | 因为 他 的 腿 不 好 | 因为 他 太 老 / 因为 他 害怕 / 因为 他 没有 马
+q: 朋友 考试 失败 了， 你 说 “塞翁失马”， 意思 是 什么？ | 坏事 也许 会 变成 好事 | 你 应该 去 骑马 / 你 不 努力 / 考试 不 重要
+talk: A friend has been offered a good job in another city but doesn't want to leave home. Help your friend think: give reasons, say what will happen if your friend goes or stays, and on what condition you would go yourself.

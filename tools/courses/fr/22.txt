@@ -1,0 +1,65 @@
+name: The future: what will happen
+goal: Make plans, promises and predictions
+words: avenir, futur, prévoir, espoir, promesse, progrès, robot, moteur, électrique, électricité, technologie, science, scientifique, découverte, inventer, transformer, remplacer, disparaître, exister, planète, humain, baleine, probablement, sûrement, lorsque, nuageux, ensoleillé, brouillard, climat, soi, aile, numérique
+- Two futures | You already say *Je vais partir* (I'm going to leave). French has a second future in one word: *Je partirai* (I will leave). For what is planned or about to happen, use *aller*: *Attention, tu vas tomber !* The one-word form is for what is further off, for predictions and for promises: *Un jour, tu comprendras* (One day you will understand). People use both in speech all the time.
+- The whole verb plus an ending | Take the infinitive and add the endings, which are those of *avoir* in the present: *-ai*, *-as*, *-a*, *-ons*, *-ez*, *-ont*. Verbs in *-re* drop their last *e* first: *attendre*, *j'attendrai*. In sound, the *e* of *-er* verbs is swallowed: *je parlerai* is (parl-ray).
+t: person | parler | finir | attendre
+t: je, j' | parlerai | finirai | attendrai
+t: tu | parleras | finiras | attendras
+t: il, elle, on | parlera | finira | attendra
+t: nous | parlerons | finirons | attendrons
+t: vous | parlerez | finirez | attendrez
+t: ils, elles | parleront | finiront | attendront
+- The irregular stems | The endings never change, but the most common verbs have a stem of their own. It always ends in *r*. Learn the *je* form and you have all six. *Il faut* becomes *il faudra*, *il pleut* becomes *il pleuvra*.
+t: verb | future | verb | future
+t: être | je serai | pouvoir | je pourrai
+t: avoir | j'aurai | vouloir | je voudrai
+t: aller | j'irai | devoir | je devrai
+t: faire | je ferai | savoir | je saurai
+t: venir | je viendrai | voir | je verrai
+t: tenir | je tiendrai | envoyer | j'enverrai
+- Small changes in *-er* verbs | Verbs that change in *je* in the present keep that change in all six persons: *j'achète*, *nous achèterons*; *j'appelle*, *vous appellerez*; *je nettoie*, *ils nettoieront*.
+- When I am, "when I will be" | English says "when I arrive, I will call you". French is stricter: both things are in the future, so both verbs are. *Quand j'arriverai, je t'appellerai.* The same goes for *dès que* (as soon as) and *lorsque*, the written word for *quand*: *Dès que je saurai, je te dirai* (As soon as I know, I'll tell you).
+- But *si* takes the present | After *si* (if) there is no future: *S'il pleut, on restera à la maison* (If it rains, we'll stay home). So *si* works as in English and *quand* does not. *Si* loses its *i* only before *il* and *ils*.
+- "In" two days | For the time from now until something starts, use *dans*: *Je pars dans deux jours* (I'm leaving in two days). *En* tells how long something takes: *Je le ferai en deux jours* (I'll do it in two days, that's all I need).
+- Promises and gentle orders | The simple future also softens: *Ce sera tout ?* (Will that be all?), asks the baker. *Tu fermeras la porte* (Close the door, will you) is an order for later. And *On verra* (We'll see) is what French parents say when they mean no.
+d: Demain, il ___ toute la journée. (pleuvoir, simple future) | pleuvra | -
+d: Un jour, tu me ___ merci. (dire, simple future) | diras | dire drops its last e
+d: Elle ___ trente ans en mars. (avoir, simple future) | aura | -
+d: Nous ___ les billets sur place. (acheter, simple future) | achèterons | è in all persons
+d: Vous ___ la mer de votre chambre. (voir, simple future) | verrez | -
+d: Quand tu ___ à Paris, appelle-moi ! (être) | seras | quand with something still to come: future
+d: Dès que je ___ la réponse, je t'écrirai. (savoir) | saurai | dès que works like quand
+d: S'il ___ beau, on ira à la plage. (faire) | fait | after si: present
+d: Ils ne ___ pas venir samedi. (pouvoir, simple future) | pourront | two r's
+d: Le train part ___ dix minutes. (in) | dans | time from now
+d: Il ___ se lever tôt demain. (falloir, simple future) | faudra | -
+d: I'm going to call him tonight. (aller, appeler) | Je vais l'appeler ce soir / Ce soir, je vais l'appeler | the near future you know
+d: We'll see. (on) | On verra | -
+d: When I'm rich, I'll travel. (simple future) | Quand je serai riche, je voyagerai / Je voyagerai quand je serai riche | both verbs in the future
+d: I will come if I can. (simple future) | Je viendrai si je peux / Si je peux, je viendrai | -
+d: You will never forget this day. (tu, jour, simple future) | Tu n'oublieras jamais ce jour | -
+d: They will go to Canada next year. (ils, année, simple future) | Ils iront au Canada l'année prochaine / L'année prochaine, ils iront au Canada | -
+f: future : être, avoir, aller, faire, venir, voir, pouvoir, savoir
+ok: Jean-Marc, Côté
+read: L'an 2000, vu de 1900
+> En 1899, un fabricant de jouets de Lyon a une idée. Un nouveau siècle va commencer, et les gens aimeront sûrement des images de l'avenir. || In 1899, a toy maker in Lyon has an idea. A new century is about to begin, and people will surely like pictures of the future.
+> Le dessinateur Jean-Marc Côté imagine donc la vie en l'an 2000. || So the artist Jean-Marc Côté imagines life in the year 2000.
+> Selon lui, on ne marchera presque plus : chacun aura ses ailes ou sa petite machine volante. || According to him, people will hardly walk anymore: everyone will have wings or a little flying machine.
+> Les pompiers voleront jusqu'au dernier étage, et le facteur apportera les lettres par le balcon. || Firemen will fly up to the top floor, and the mailman will bring letters by way of the balcony.
+> Chez le coiffeur, c'est une machine qui rasera les messieurs. À la maison, une brosse électrique nettoiera le sol toute seule. || At the barber's, a machine will shave the gentlemen. At home, an electric brush will clean the floor all by itself.
+> À l'école, le maître mettra les livres dans une grosse boîte, et les leçons iront directement dans les oreilles des élèves. || At school, the teacher will put the books into a big box, and the lessons will go straight into the pupils' ears.
+> Et sous la mer, une baleine tirera un bus. || And under the sea, a whale will pull a bus.
+> Les images sont prêtes, mais elles restent dans leurs boîtes : on ne les vendra jamais. || The pictures are ready, but they stay in their boxes: they will never be sold.
+> On les découvrira bien plus tard, vers la fin du siècle. || They will be discovered much later, toward the end of the century.
+> Est-ce que Côté s'est trompé ? Pas toujours. Nous avons des robots pour le sol et des leçons dans les oreilles. || Was Côté wrong? Not always. We have robots for the floor and lessons in our ears.
+> Pour la baleine, on attend encore. || As for the whale, we're still waiting.
+> Mais regardez les vêtements. Dans son an 2000, les hommes portent toujours le chapeau de 1900, et les dames de longues robes. || But look at the clothes. In his year 2000, the men still wear the hats of 1900, and the ladies long dresses.
+> Il a pensé aux machines. Il a oublié que les gens changent aussi. || He thought of the machines. He forgot that people change too.
+> Et vous ? Comment est-ce qu'on vivra en 2100 ? Écrivez votre réponse : un jour, quelqu'un la lira et rira. || And you? How will people live in 2100? Write down your answer: one day someone will read it and laugh.
+q: Que voulait le fabricant de jouets ? | Des images de l'avenir | Un robot pour ses enfants / Un nouveau magasin à Paris / Des photos de Lyon
+q: Comment apprend-on à l'école, sur ces images ? | Les leçons vont dans les oreilles | Les élèves lisent sous la mer / Un robot écrit au tableau / Il n'y a plus de maître
+q: Qu'est-ce qui est arrivé aux images ? | On ne les a pas vendues | Elles ont brûlé / Elles ont eu un succès énorme / Le facteur les a perdues
+q: Quelle idée est devenue vraie ? | Une machine nettoie le sol | Une baleine tire un bus / Tout le monde a des ailes / Le facteur passe par le balcon
+q: Qu'est-ce que Côté a oublié ? | Que les gens changent aussi | Que l'école existe / Que la mer est dangereuse / Que les jouets coûtent cher
+talk: You and a friend are talking about your lives ten years from now. Say where you will live, what you will do when you have more time or money, and what you will do if things go wrong; then make each other a promise.

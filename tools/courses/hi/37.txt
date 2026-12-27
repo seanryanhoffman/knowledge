@@ -1,0 +1,62 @@
+name: On and on
+goal: Say that something kept going, keeps growing, used to be or stopped halfway
+words: बीतना, थमना, उगना, दाना, भंडार, इनाम, अनंत, बार-बार, धीरे-धीरे, झपकी, ऊँघना, जम्हाई, खर्राटा, धीरज, टपकना, उम्र भर, बुझना, सतत, तंग आना, गुनगुनाना, हाँफना, बेसब्र, सिलसिला, ज़िद, घूरना, चोंच, कथा, असीम, चहल-पहल
+- Kept doing: करता रहना | The form in *-ता* plus *रहना* says that something went on without a break: *वह रात भर पढ़ता रहा* (He kept studying all night). Both parts follow the doer, and there is no *ने*, even with an object: *मीना गाना गाती रही*. As a command it is encouragement: *चलते रहो* (Keep walking).
+- Was doing or kept doing | *वह पढ़ रहा था* is the picture at one moment, "he was studying". *वह पढ़ता रहा* looks at the whole stretch and how long it lasted. And with *से* for "since, for" use neither, but the present with *रहा है*: *मैं दो घंटे से इंतज़ार कर रहा हूँ* (I have been waiting for two hours).
+t: Hindi | English
+t: जब मैं आया, वह सो रहा था। | When I came, he was sleeping.
+t: वह दस बजे तक सोता रहा। | He slept on until ten.
+t: वह हमेशा सोता रहता है। | He is always sleeping.
+- More and more: करता जाना | With *जाना* the thing moves on and changes step by step: *ठंड बढ़ती गई* (It got colder and colder). For now, use *जा रहा है*: *क़ीमतें बढ़ती जा रही हैं* (Prices keep going up). *रहना* repeats the same, *जाना* gets somewhere.
+- Up to now: करता आना | *हम बचपन से यहाँ रहते आए हैं* (We have been living here since childhood) looks back from today over a long time. You hear it above all about customs: *लोग सदियों से यह कहानी सुनाते आए हैं* (People have been telling this story for centuries).
+- Used to: किया करना | *वह रोज़ आता था* is the plain "used to come". *वह रोज़ आया करता था* has the tone of an old storyteller. The first verb stands still in its *-ā* form, and only *करना* changes: *दादी कहानियाँ सुनाया करती थीं* (Grandmother used to tell stories). *जाना* makes *जाया करता था*.
+- Has taken to: करने लगना | You know *बारिश होने लगी* (It began to rain). About people it can also mean a new habit: *वह अब जल्दी उठने लगा है* (He has started getting up early these days). To stop is *बंद करना* or, for a habit, *छोड़ना*: *उसने बोलना बंद किया* (He stopped talking), *उसने सिगरेट पीना छोड़ दिया* (He quit smoking).
+- Stayed that way | After a past form *रहना* means that a state lasted: *वह बिस्तर पर लेटी रही* (She stayed lying in bed), *दरवाज़ा खुला रहा* (The door stayed open), *सब चुप बैठे रहे* (Everyone kept sitting in silence). English "sitting" hides the difference: *वह बैठ रहा है* means that he is just sitting down, *वह बैठा है* that he is seated.
+- Doubled: while and almost | *पढ़ते-पढ़ते वह सो गई* (While reading she fell asleep): the doubled *-ते* form never changes. With *बचना* it is "almost": *मैं गिरते-गिरते बचा* (I almost fell). And *होते-होते* means "little by little".
+d: बारिश रात भर होती ___। (रहना, kept on) | रही | बारिश is feminine
+d: राहुल दो घंटे तक ___ रहा। (बोलना) | बोलता | -
+d: रुको मत, चलते ___! (रहना, तुम) | रहो | a command
+d: शाम के बाद ठंड बढ़ती ___। (जाना, past) | गई | more and more
+d: यह शहर रोज़ बड़ा होता ___ रहा है। (जाना, getting) | जा | -
+d: मेरे दादा जी रोज़ यहाँ ___ करते थे। (आना, used to) | आया | it stands still
+d: किताब पढ़ते-___ वह सो गई। (पढ़ना) | पढ़ते | doubled, never changes
+d: मैं दो घंटे ___ तुम्हारा इंतज़ार कर रहा हूँ। (for) | से | not over yet
+d: राहुल अब रोज़ सुबह ___ लगा है। (दौड़ना, has taken to) | दौड़ने | -
+d: मीना पूरा दिन बिस्तर पर लेटी ___। (रहना, stayed) | रही | -
+d: हम बचपन से यहीं रहते ___ हैं। (आना, have been, men speaking) | आए | -
+d: Keep trying! (तुम, to a man, कोशिश करना) | कोशिश करते रहो! / तुम कोशिश करते रहो! | -
+d: Meena kept looking at me. (देखना) | मीना मुझे देखती रही / मीना मुझको देखती रही / मीना मेरी तरफ़ देखती रही / मीना मेरी ओर देखती रही | no ने
+d: Prices keep going up. (क़ीमत, बढ़ना, जाना) | क़ीमतें बढ़ती जा रही हैं / क़ीमतें बढ़ती ही जा रही हैं | -
+d: I almost fell. (a man speaking) | मैं गिरते-गिरते बचा / मैं गिरते-गिरते बच गया | -
+d: He stopped talking. (बोलना, बंद करना) | उसने बोलना बंद किया / उसने बोलना बंद कर दिया | बंद करना takes ने
+d: It kept raining all day. (दिन भर) | दिन भर बारिश होती रही / बारिश दिन भर होती रही | -
+f: present : रहना, जाना, बढ़ना
+f: past habit : आना, सुनाना, बैठना
+ok: ते
+read: कहानी जो ख़त्म न हो
+> एक राजा को कहानियाँ सुनने का बहुत शौक़ था। वह सुबह से शाम तक कहानियाँ सुनता रहता था। || A king was very fond of listening to stories. He listened to stories from morning till evening.
+> लेकिन हर कहानी कभी न कभी ख़त्म हो जाती थी, और तब राजा उदास हो जाता था। || But every story came to an end sooner or later, and then the king grew sad.
+> एक दिन उसने कहा, "जो मुझे ऐसी कहानी सुनाए जो कभी ख़त्म न हो, उसे मैं आधा राज्य दूँगा।" || One day he said, "Whoever tells me a story that never ends, I will give half my kingdom."
+> "लेकिन अगर कहानी ख़त्म हो गई, तो वह जेल जाएगा।" || "But if the story ends, he will go to prison."
+> दूर-दूर से लोग आते रहे। कोई दो दिन बोलता रहा, कोई दो महीने। जेल भरती गई। || People kept coming from far and wide. One went on talking for two days, another for two months. The prison grew fuller and fuller.
+> फिर एक दिन एक किसान की बेटी आई। वह राजा के सामने बैठी और बोलने लगी। || Then one day a farmer's daughter came. She sat down before the king and began to speak.
+> "एक राजा ने बहुत बड़ा गोदाम बनवाया और उसे अनाज से भर दिया। लेकिन दीवार में एक छोटा-सा छेद रह गया।" || "A king had a very big storehouse built and filled it with grain. But one tiny hole was left in the wall."
+> "एक चिड़िया उस छेद से अंदर आई, एक दाना उठाया और उड़ गई।" || "A bird came in through that hole, picked up one grain and flew away."
+> "फिर?" राजा ने पूछा। || "And then?" asked the king.
+> "फिर दूसरी चिड़िया आई, एक दाना उठाया और उड़ गई।" || "Then another bird came, picked up one grain and flew away."
+> "फिर?" || "And then?"
+> "फिर तीसरी चिड़िया आई..." || "Then a third bird came ..."
+> "फिर चौथी चिड़िया आई, एक दाना उठाया और उड़ गई।" || "Then a fourth bird came, picked up one grain and flew away."
+> दिन बीतते गए। चिड़ियाँ आती रहीं, दाने जाते रहे, और लड़की धीरज से बोलती रही। || The days went by. The birds kept coming, the grains kept going, and the girl patiently kept talking.
+> मंत्री सुनते-सुनते सो जाते थे। राजा जम्हाई लेता रहता, लेकिन पूछना बंद नहीं करता था। || The ministers would fall asleep listening. The king kept yawning, but he didn't stop asking.
+> एक महीने बाद वह चिल्ला उठा: "ये चिड़ियाँ कब तक आती रहेंगी? आगे क्या हुआ?" || After a month he cried out: "How long will these birds keep coming? What happened next?"
+> "महाराज, आगे की बात मैं अभी कैसे बताऊँ? गोदाम अब तक भरा हुआ है, और बाहर आसमान चिड़ियों से काला है।" || "Your Majesty, how can I tell you what comes next now? The storehouse is still full, and outside the sky is black with birds."
+> राजा बहुत देर तक चुप बैठा रहा। फिर वह हँसने लगा। || The king sat silent for a long time. Then he began to laugh.
+> उसने लड़की को आधा राज्य दिया और जेल के दरवाज़े खुलवा दिए। || He gave the girl half the kingdom and had the doors of the prison opened.
+> उस दिन के बाद राजा को छोटी कहानियाँ अच्छी लगने लगीं। || After that day the king came to like short stories.
+q: राजा क्यों उदास हो जाता था? | क्योंकि हर कहानी ख़त्म हो जाती थी | क्योंकि कहानियाँ लंबी थीं / क्योंकि कोई नहीं आता था / क्योंकि उसका राज्य छोटा था
+q: जिसकी कहानी ख़त्म हो जाती थी, उसका क्या होता था? | वह जेल जाता था | उसे इनाम मिलता था / वह घर लौटता था / वह मंत्री बनता था
+q: लड़की की कहानी में चिड़ियाँ क्या करती रहीं? | वे एक-एक दाना ले जाती रहीं | वे गाना गाती रहीं / वे दीवार तोड़ती रहीं / वे सोती रहीं
+q: एक महीने बाद राजा क्यों चिल्लाया? | वह कहानी से तंग आ गया था | वह कहानी भूल गया था / चिड़ियाँ महल में आ गईं / मंत्री भाग गए थे
+q: आख़िर में क़ैदियों का क्या हुआ? | वे बाहर आ गए | वे जेल में रहे / उन्हें राज्य मिला / उन्होंने कहानियाँ सुनाईं
+talk: Tell an old friend how your town and your life have been changing: what keeps getting better or worse, what you have taken to doing lately, what you used to do as a child, and what you have stopped.

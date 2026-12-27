@@ -1,0 +1,74 @@
+name: The subjunctive: what has to happen
+goal: Say what must happen and what you want others to do
+words: exiger, obliger, obligé, interdire, empêcher, autoriser, ordonner, recommander, volonté, essentiel, indispensable, obligatoire, inutile, insister, champ, planter, récolte, paysan, agriculture, nourriture, nourrir, garde, officier, ennemi, trésor, solution, historien, réclamer, patate
+- What it is for | *Tu viens* states a fact. The subjunctive is the form for what is not stated but wanted, needed or asked for: *Il faut que tu viennes* (You have to come), *Je veux que tu viennes* (I want you to come). English does the same job with "to". French uses *que* and a verb form of its own. It is not fancy: small children use it.
+- The forms | Take the *ils* form of the present, drop *-ent*, and add *-e*, *-es*, *-e*, *-ions*, *-iez*, *-ent*: *ils finissent*, *que je finisse*. For *-er* verbs, *je*, *tu*, *il* and *ils* look just like the present, so you already know most of it.
+t: person | parler | finir | attendre
+t: que je, que j' | parle | finisse | attende
+t: que tu | parles | finisses | attendes
+t: qu'il, qu'elle, qu'on | parle | finisse | attende
+t: que nous | parlions | finissions | attendions
+t: que vous | parliez | finissiez | attendiez
+t: qu'ils, qu'elles | parlent | finissent | attendent
+- *Nous* and *vous* | Apart from the few irregular verbs below, these two look like the *imparfait*. In verbs whose stem changes in the present you see the difference: *ils viennent* gives *que je vienne*, but it is *que nous venions*.
+t: verb | que je | que nous | qu'ils
+t: venir | vienne | venions | viennent
+t: prendre | prenne | prenions | prennent
+t: boire | boive | buvions | boivent
+t: devoir | doive | devions | doivent
+t: voir | voie | voyions | voient
+- The irregular ones | *Être* and *avoir* have no pattern, but you know them from the commands *sois* and *aie*. The other five you simply have to learn.
+t: verb | que je, j' | qu'il | que nous | qu'ils
+t: être | sois | soit | soyons | soient
+t: avoir | aie | ait | ayons | aient
+t: aller | aille | aille | allions | aillent
+t: faire | fasse | fasse | fassions | fassent
+t: pouvoir | puisse | puisse | puissions | puissent
+t: savoir | sache | sache | sachions | sachent
+t: vouloir | veuille | veuille | voulions | veuillent
+- *Il faut que*: who has to? | *Il faut partir* leaves open who has to leave. To name the person, add *que*: *Il faut que je parte* (I have to leave). In conversation you will hear this more than *je dois partir*. In the same way: *Il vaut mieux que tu restes* (You'd better stay), *Il est important que vous lisiez ça* (It's important that you read this).
+- One person or two | "I want you to stay" has two people in it, so *que* and the subjunctive: *Je veux que tu restes*. *Je te veux rester* does not exist. If the same person wants and does, use the infinitive: *Je veux rester* (I want to stay), never *je veux que je reste*.
+- Other verbs that push | *Préférer que*, *demander que*, *exiger que* and *j'aimerais que* work like *vouloir que*. Two do not. *Espérer* takes the ordinary tenses: *J'espère que tu viendras* (I hope you'll come). And after *demander à* and *dire à* someone, use *de* and the infinitive: *Je lui demande d'attendre* (I'm asking him to wait).
+- A wish on its own | *Que* can start the sentence: *Qu'il attende !* (Let him wait!), *Que tout le monde sorte !* (Everybody out!). Old set wishes even do without it: *Vive la France !*
+d: Il faut que je ___ mes clés. (trouver) | trouve | looks like the present
+d: Il faut que vous ___ avant midi. (finir) | finissiez | -
+d: Je veux que tu me ___ la vérité. (dire) | dises | from ils disent
+d: Il vaut mieux que nous ___ le bus. (prendre) | prenions | nous like the imparfait
+d: Elle veut que ses amis ___ dîner. (venir) | viennent | -
+d: Il faut que tu ___ patient. (être) | sois | irregular
+d: Il est important que vous ___ la vérité. (savoir) | sachiez | irregular
+d: Je préfère qu'on y ___ à pied. (aller) | aille | irregular
+d: J'aimerais que tu ___ la vaisselle. (faire) | fasses | irregular
+d: Nous voulons ___ à la maison. (rester) | rester | same person: infinitive
+d: J'espère que tu ___ bientôt. (revenir, simple future) | reviendras | espérer: no subjunctive
+d: Mes parents exigent que j'___ de bonnes notes. (avoir) | aie | irregular
+d: I have to leave. (il faut que) | Il faut que je parte / Il faut que je m'en aille / Il faut que j'y aille | -
+d: I want you to stay. (tu) | Je veux que tu restes | two people
+d: Do you want me to help you? (tu) | Tu veux que je t'aide ? / Veux-tu que je t'aide ? / Est-ce que tu veux que je t'aide ? | -
+d: We want to leave early. (on, partir) | On veut partir tôt / On veut partir de bonne heure | same person: infinitive
+d: He has to do the shopping. (il faut que, faire les courses) | Il faut qu'il fasse les courses | -
+d: I'm asking him to wait. (demander) | Je lui demande d'attendre | demander à quelqu'un de
+f: present subjunctive : parler, finir, venir, prendre, être, avoir, aller, faire
+ok: Parmentier, Lachaise, XVI
+read: Les voleurs de pommes de terre
+> Paris, vers 1785. Le pain est cher et beaucoup de familles ont faim. || Paris, around 1785. Bread is expensive and many families are hungry.
+> Antoine Parmentier, pharmacien de l'armée, a une solution : il veut que les Français mangent des pommes de terre. || Antoine Parmentier, a pharmacist in the army, has a solution: he wants the French to eat potatoes.
+> Il les connaît bien. Prisonnier des Prussiens pendant une guerre, il n'a presque rien mangé d'autre. || He knows them well. As a prisoner of the Prussians during a war, he ate almost nothing else.
+> Mais les gens n'en veulent pas. Pour eux, c'est bon pour les cochons, et on dit même que ça rend malade. || But people don't want any. To them they are good for pigs, and some even say that they make you ill.
+> « Il faut que le roi m'aide », pense Parmentier. || "The king has to help me," thinks Parmentier.
+> Louis XVI lui donne un champ près de Paris. Un jour, le pharmacien apporte au roi un bouquet de fleurs de pommes de terre, et le roi en met une à sa veste. || Louis XVI gives him a field near Paris. One day the pharmacist brings the king a bouquet of potato flowers, and the king puts one on his jacket.
+> C'est joli, mais les Parisiens ne mangent toujours que du pain. || It's pretty, but the people of Paris still eat nothing but bread.
+> Alors, selon l'histoire, Parmentier va voir l'officier qui garde le champ. || So, the story goes, Parmentier goes to see the officer who is guarding the field.
+> « Je veux que vos soldats restent ici toute la journée. Il faut que tout le monde les voie. » || "I want your soldiers to stay here all day. Everybody has to see them."
+> « Et la nuit, monsieur ? » « La nuit, je préfère qu'ils aillent dormir. » || "And at night, sir?" "At night, I prefer that they go to sleep."
+> « Mais les gens vont tout voler ! » « Je l'espère bien. » || "But people will steal everything!" "I certainly hope so."
+> Les voisins regardent les soldats. « Pour des patates ? Non, il y a sûrement un trésor dans ce champ. » || The neighbors look at the soldiers. "For spuds? No, there must be a treasure in that field."
+> La nuit, ils viennent avec des sacs. Bientôt, il y a des pommes de terre dans toutes les cuisines du quartier. || At night they come with bags. Soon there are potatoes in every kitchen in the neighborhood.
+> Est-ce que c'est vraiment arrivé ? Les historiens n'en sont pas sûrs. || Did it really happen? Historians aren't sure.
+> Mais allez au cimetière du Père-Lachaise, à Paris : sur la tombe de Parmentier, des gens posent encore des pommes de terre. || But go to the Père-Lachaise cemetery in Paris: on Parmentier's grave, people still leave potatoes.
+q: Que veut Parmentier ? | Que les Français mangent des pommes de terre | Que le pain soit plus cher / Que le roi achète des fleurs / Que les soldats travaillent aux champs
+q: Où a-t-il appris à connaître les pommes de terre ? | En prison, pendant une guerre | À l'école, avec ses amis / Dans le jardin du roi / Dans un restaurant de Paris
+q: Pourquoi les soldats gardent-ils le champ ? | Pour montrer qu'il a de la valeur | Parce que le roi a peur / Parce que l'ennemi arrive / Pour nourrir les cochons
+q: Que doivent faire les soldats la nuit ? | Aller dormir | Attraper les voleurs / Planter des fleurs / Compter les sacs
+q: Que trouve-t-on aujourd'hui sur la tombe de Parmentier ? | Des pommes de terre | Du pain / Un trésor / Une photo du roi
+talk: You share an apartment and nothing works anymore: dishes, noise, bills, the trash. Tell your roommates what has to happen, who has to do what, what you want them to stop, and listen to what they want you to do.

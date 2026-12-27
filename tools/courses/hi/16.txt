@@ -1,0 +1,65 @@
+name: I ate, she saw: the past with ने
+goal: Say what you did, saw, ate, bought and said
+words: चोरी, चुराना, ताला, अलमारी, पर्स, अँगूठी, सोना2, चाँदी, तोड़ना, पकड़ना, छिपाना, छिपना, ग़लती, सज़ा, सबूत, क़सम, सिपाही, थाना, शिकायत, तारीफ़, निशान, पहचानना, समझाना, चखना, सूँघना, फाड़ना, मूँछ, लड्डू, डिब्बा, बेवक़ूफ़, निकालना, गहना, बेचारा
+- The doer gets ने | In the past, a verb that has an object marks the doer with *ने*, and then the verb no longer looks at the doer but at the object. *राहुल ने चाय पी* (Rahul drank tea): *पी* is feminine because *चाय* is. English has nothing like it, so practice it as a pattern: doer + *ने*, object, verb like the object.
+t: object | sentence | English
+t: masculine, one | मैंने खाना खाया। | I ate the food.
+t: masculine, several | मैंने दो केले खाए। | I ate two bananas.
+t: feminine, one | मैंने मछली खाई। | I ate fish.
+t: feminine, several | मैंने दो रोटियाँ खाईं। | I ate two rotis.
+- Man or woman, it makes no difference | Because the verb follows the object, a man and a woman say exactly the same thing: *मैंने किताब पढ़ी* (I read the book). The same goes for you, him and them. After weeks of *रहा* and *रही* this is a relief.
+- The pronouns with ने | *मैं*, *तुम*, *आप* and *हम* simply add *ने*, written as one word. The others change, as they do before *को*. *उन्होंने* is "they", and also "he" or "she" with respect.
+t: who | with ने
+t: मैं, तुम | मैंने, तुमने
+t: आप, हम | आपने, हमने
+t: यह, वह | इसने, उसने
+t: ये, वे | इन्होंने, उन्होंने
+t: कौन, कोई | किसने, किसी ने
+- Nouns before ने | *ने* is a small word like *में* and *को*, so the noun before it changes: *लड़का*, but *लड़के ने*; *बच्चे*, but *बच्चों ने*. *लड़का ने खाया* is a mistake you will hear corrected at once.
+- Four short pasts | Four of the most common verbs have a past of their own. Notice the long *ī* of the feminine forms.
+t: verb | masculine | several | feminine | several
+t: करना | किया | किए | की | कीं
+t: देना | दिया | दिए | दी | दीं
+t: लेना | लिया | लिए | ली | लीं
+t: पीना | पिया | पिए | पी | पीं
+- When the verb stands still | If the object has *को*, or if there is no object at all, the verb has nothing to follow and stays in the *-ā* form: *मैंने मीना को देखा* (I saw Meena), *उसने कहा कि वह बीमार है* (She said that she was sick). Hindi keeps the *है* of her own words here: she said "I am sick".
+- Without ने | Verbs of going, coming, falling and sleeping never take it, and neither do *लाना* (to bring), *भूलना* (to forget) and normally *बोलना*: *मैं दूध लाया*, *वह बोली*. *कहना*, *पूछना* and *बताना* do take it: *उसने कहा*, *मैंने पूछा*. And *ने* belongs to the finished past only: *मैं खाता था* and *मैं खा रहा था* have none.
+d: मैंने खाना ___। (खाना) | खाया | खाना is masculine
+d: मीना ने चाय ___। (पीना) | पी | चाय is feminine
+d: राहुल ने दो किताबें ___। (ख़रीदना) | ख़रीदीं | several, feminine
+d: चोर ने ताला ___। (तोड़ना) | तोड़ा | ताला is masculine
+d: दादी ने हमें एक कहानी ___। (सुनाना) | सुनाई | it follows the story
+d: ___ यह काम किया? (who) | किसने | कौन + ने
+d: कल मीना आई। ___ मुझे सब बताया। (she) | उसने | वह + ने
+d: दादा जी आए। ___ मुझे मिठाई दी। (he, with respect) | उन्होंने | वे + ने
+d: उस ___ ने खिड़की तोड़ी। (लड़का) | लड़के | it changes before ने
+d: मैंने मीना को बाज़ार में ___। (देखना) | देखा | को, so the verb stands still
+d: सिपाही ने दो चोरों को ___। (पकड़ना) | पकड़ा | को, so the verb stands still
+d: कल मैं दूध ___। (लाना, a man speaking) | लाया | लाना never takes ने
+d: I saw a movie. | मैंने फ़िल्म देखी / मैंने एक फ़िल्म देखी | फ़िल्म is feminine
+d: What did you do yesterday? (तुम) | तुमने कल क्या किया? / कल तुमने क्या किया? | -
+d: The children ate two bananas. | बच्चों ने दो केले खाए | बच्चों before ने
+d: I gave Meena the key. | मैंने मीना को चाबी दी / मैंने चाबी मीना को दी | it follows the key
+d: Did you read this book? (आप) | क्या आपने यह किताब पढ़ी? / क्या आपने ये किताब पढ़ी? / आपने यह किताब पढ़ी? / आपने ये किताब पढ़ी? | -
+d: She said that she is tired. (कहना) | उसने कहा कि वह थकी हुई है / उसने कहा कि वह थकी है / उसने कहा कि वो थकी हुई है / उसने कहा कि वो थकी है / उसने कहा कि मैं थकी हुई हूँ / उसने कहा कि मैं थकी हूँ | her own words stay in the present
+f: simple past : करना, देना, लेना, पीना, खाना, देखना
+ok: खाए, चुराए, खाइए
+read: लड्डू किसने खाए?
+> दीवाली की सुबह दादी ने रसोई से आवाज़ दी: "कल मैंने बीस लड्डू बनाए। अब डिब्बे में सिर्फ़ बारह हैं!" || On the morning of Diwali Grandma called from the kitchen: "Yesterday I made twenty laddus. Now there are only twelve in the box!"
+> दादा जी ने तुरंत सबको बुलाया। उन्होंने अपना चश्मा पहना और एक क़लम ली। || Grandpa called everyone at once. He put on his glasses and took a pen.
+> दादा जी: घर में चोर है! राहुल, लड्डू तुमने खाए? || Grandpa: There is a thief in the house! Rahul, did you eat the laddus?
+> राहुल: नहीं, दादा जी! मैंने सिर्फ़ एक खाया। || Rahul: No, Grandpa! I only ate one.
+> मीना: मैंने दो खाए। लेकिन दादी ने ख़ुद मुझे दिए! || Meena: I ate two. But Grandma gave them to me herself!
+> पिता जी: मैंने कुछ नहीं खाया। मैंने रात को बस एक गिलास दूध पिया। || Father: I didn't eat anything. I only drank a glass of milk at night.
+> दादा जी ने लिखा: "तीन।" फिर उन्होंने पूछा: "और बाक़ी पाँच लड्डू किसने चुराए?" || Grandpa wrote: "Three." Then he asked: "And who stole the other five laddus?"
+> सब चुप थे। तब छोटी गुड़िया हँसी। || Everyone was silent. Then little Gudiya laughed.
+> गुड़िया: दादा जी, मैंने चोर को देखा! उसकी सफ़ेद मूँछें हैं, और मूँछों में अभी भी लड्डू है। || Gudiya: Grandpa, I saw the thief! He has a white mustache, and there is still laddu in it.
+> दादी ने दादा जी का चेहरा देखा। दादा जी ने जल्दी से मुँह साफ़ किया। || Grandma looked at Grandpa's face. Grandpa quickly wiped his mouth.
+> दादी: डॉक्टर ने आपसे क्या कहा? "मीठा मत खाइए!" || Grandma: What did the doctor tell you? "Don't eat sweets!"
+> दादा जी: मैंने... मैंने बस चखा। || Grandpa: I ... I only tasted them.
+q: How many laddus are missing? | Eight | Three / Five / Twelve
+q: Who gave Meena her two laddus? | Grandma | Grandpa / Rahul / She took them herself
+q: What did Father have at night? | A glass of milk | Two laddus / Tea / Nothing at all
+q: How does Gudiya know the thief? | There is laddu in his mustache | He is wearing glasses / He is laughing / He has the box
+q: Why should Grandpa not have eaten them? | The doctor forbade sweets | They were for the guests / They were too old / He doesn't like them
+talk: Something has disappeared from your kitchen, and you are the detective. Ask the tutor what they did last night, what they ate, saw and heard, and tell what you did yourself. Find out who took it.

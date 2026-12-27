@@ -1,0 +1,62 @@
+name: How well you do it: 得
+goal: Say how someone does something, give praise and take it politely
+words: 水平, 努力, 认真, 清楚, 厉害, 棒, 成绩, 进步, 作文, 语法, 声调, 表演, 演员, 歌手, 厨师, 准确, 正确, 紧张, 踢, 跳, 鸭子, 句子, 生词, 复习
+- Verb + 得 + how | To say how someone does something, put *得* (here said de) after the verb and then the description: *她 说 得 很 好。* (She speaks well.) *他 跑 得 很 快。* (He runs fast.) English puts "well" and "fast" straight after the verb, Chinese needs *得* as a hook. It judges something that you have seen or that is always so: *他 每天 起 得 很 早。* (He gets up early every day.)
+- With an object, say the verb twice | *得* has to stand right behind a verb. If there is an object in the way, repeat the verb: *他 说 中文 说 得 很 好。* (He speaks Chinese well.) Or put the object first and use the verb once: *他 中文 说 得 很 好。* What you can't say is *他 说 中文 得 很 好*, the classic mistake. Verbs such as *唱歌* and *做饭* have their object inside: *她 唱歌 唱 得 很 好。*
+- No and questions | The *不* goes to the description, not to the verb, because you do speak, just not well.
+t: pattern | example | meaning
+t: yes | 他 写 得 很 快。 | He writes fast.
+t: no | 他 写 得 不 快。 | He doesn't write fast.
+t: question | 他 写 得 快 吗？ | Does he write fast?
+t: question | 他 写 得 快 不 快？ | Does he write fast or not?
+t: open question | 他 写 得 怎么样？ | How does he write?
+- Better than someone else | *比* and the person can stand before the verb or after *得*: *他 比 我 跑 得 快* and *他 跑 得 比 我 快* both mean "He runs faster than me". "Not as fast as" is *没有*: *我 跑 得 没有 他 快。*
+- So ... that | After an adjective *得* can lead to a result: *我 累 得 不 想 说话。* (I'm so tired that I don't feel like talking.) *他 高兴 得 跳 了 起来。* (He was so happy that he jumped up.)
+- The three de | In speech they sound the same, in writing they are three characters. Chinese people mix them up too, but you will read better if you know which is which.
+t: character | job | example
+t: 的 | describes a thing: before a noun | 我 的 书, my book
+t: 地 | says in what way: before a verb | 慢慢 地 走, to walk slowly
+t: 得 | says how well: after a verb | 走 得 很 慢, walks slowly
+- Praise, and what to say to it | *你 说 得 真 好！* You will hear this after your first two sentences of Chinese. A plain *谢谢* is fine today. The traditional answer plays it down: *哪里 哪里*, literally "where, where?", or *还 差 得 远 呢* (I still have a long way to go). It isn't false modesty, just good manners.
+- Characters: the 艮 family | *艮* (gèn) gives several common characters their sound, more or less, and the left side gives the meaning. Look at the left first, or you will read *很* for *跟*. A stroke makes the difference with *良* (liáng, good), which has a dot on top: it is in *娘* (niáng, mother).
+t: character | sound | left side + 艮
+t: 很 | hěn | 彳, a step: once "to resist", today "very"
+t: 跟 | gēn | foot: to follow at someone's heels, with
+t: 根 | gēn | tree 木: root
+t: 恨 | hèn | heart 忄: to hate
+t: 银 | yín | metal 钅: silver, as in 银行
+d: 她 唱 ___ 很 好。 (the hook between the verb and "how") | 得 | -
+d: 他 说 中文 ___ 得 很 好。 (one more word is missing) | 说 | the verb again, 得 needs one right before it
+d: 你 昨天 睡 得 ___？ (how was it) | 怎么样 / 好 吗 / 好 不 好 | -
+d: 我 写 得 ___ 快。 (don't write fast) | 不 / 不 太 / 不 是 很 | no goes to the description
+d: 弟弟 跑 得 ___ 我 快。 (than) | 比 | -
+d: 她 慢慢 ___ 打开 了 门。 (的, 地 or 得) | 地 | before a verb
+d: 这 是 我 ___ 书。 (的, 地 or 得) | 的 | before a noun
+d: 他 累 ___ 不 想 说话。 (的, 地 or 得) | 得 | so ... that
+d: 妈妈 每天 六 点 起床，起 得 很 ___。 (early) | 早 | -
+d: You speak very well. (to a friend, 很) | 你 说 得 很 好 | -
+d: He runs very fast. (很) | 他 跑 得 很 快 / 他 跑步 跑 得 很 快 | -
+d: I don't sing well. (唱) | 我 唱 得 不 好 / 我 唱歌 唱 得 不 好 / 我 歌 唱 得 不 好 / 我 唱 得 不 太 好 / 我 唱歌 唱 得 不 太 好 | -
+d: She cooks very well. (做饭, 很 好) | 她 做饭 做 得 很 好 / 她 饭 做 得 很 好 | the object is inside 做饭, so repeat 做
+d: Did you sleep well? | 你 睡 得 好 吗？ / 你 睡 得 好 不 好？ / 睡 得 好 吗？ / 你 睡 得 怎么样？ | -
+d: He drives faster than me. (开) | 他 开 得 比 我 快 / 他 比 我 开 得 快 / 他 开车 开 得 比 我 快 / 他 开车 比 我 开 得 快 / 他 车 开 得 比 我 快 / 他 开车 比 我 快 | -
+d: I got up very late today. (起, 很) | 我 今天 起 得 很 晚 / 今天 我 起 得 很 晚 / 我 今天 起床 起 得 很 晚 / 今天 我 起床 起 得 很 晚 | -
+d: We are so tired that we don't want to eat. (吃饭) | 我们 累 得 不 想 吃饭 / 我们 累 得 都 不 想 吃饭 了 / 我们 累 得 不 想 吃饭 了 | -
+f: pinyin : 很, 跟, 认真, 声调, 练习
+read: 爸爸 的 歌
+> 爸爸 很 喜欢 唱歌，可是 他 唱 得 不 好。 || Dad loves to sing, but he doesn't sing well.
+> 他 每天 早上 六 点 在 洗手间 里 唱，唱 得 很 高兴，声音 也 很 大。 || Every morning at six he sings in the bathroom, very happily and very loudly.
+> 妈妈: 你 唱 得 比 鸭子 还 难听！ || Mom: You sound worse than a duck!
+> 爸爸: 我 唱 得 没有 歌手 好，可是 比 你 唱 得 好。 || Dad: I don't sing as well as a professional, but better than you.
+> 昨天 爸爸 感冒 了，没 唱歌。早上 家里 很 安静。 || Yesterday Dad had a cold and didn't sing. In the morning it was very quiet at home.
+> 晚上，楼上 的 邻居 来 了。妈妈 紧张 得 脸 都 红 了。 || In the evening the neighbor from upstairs came. Mom was so nervous that she turned red.
+> 妈妈: 真 对不起，他 唱 得 太 难听 了…… || Mom: I'm so sorry, his singing is terrible ...
+> 邻居: 没关系！我 没有 闹钟，每天 听到 他 唱歌 就 起床。 || Neighbor: No, it's fine! I don't have an alarm clock. Every day I get up when I hear him sing.
+> 邻居: 今天 他 没 唱，我 起 得 太 晚，上班 迟到 了！ || Neighbor: Today he didn't sing, I got up too late, and I was late for work!
+> 爸爸 高兴 得 跳 了 起来：“没问题！你 明天 想 几 点 起床？” || Dad was so happy that he jumped up: "No problem! What time would you like to get up tomorrow?"
+q: How does Dad sing? | Badly but happily | Very well / Quietly / Like a professional
+q: What does Mom say about his singing? | Even a duck sounds better | He sings better than her / He should sing at night / He should become a singer
+q: Why was it quiet yesterday morning? | Dad had a cold | Dad had left early / Mom was angry / The neighbor had complained
+q: Why does the neighbor need Dad's singing? | It wakes him up in time | He wants to learn to sing / It helps him fall asleep / He is a music teacher
+q: What happened to the neighbor that morning? | He was late for work | He lost his alarm clock / He caught a cold / He sang himself
+talk: You and a Chinese friend talk about what each of you does well and badly: singing, cooking, driving, sports, languages. Praise your friend, be modest about yourself, and compare yourselves with someone in your family.

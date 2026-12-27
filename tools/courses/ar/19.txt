@@ -1,0 +1,92 @@
+name: Numbers, dates and prices
+goal: Count to a thousand and beyond, give a date and bargain in a market
+words: يَنَايِر, فِبْرَايِر, مَارِس, أَبْرِيل, مَايُو, يُونْيُو, يُولْيُو, أَغُسْطُس, سِبْتِمْبِر, أُكْتُوبَر, نُوفِمْبِر, دِيسَمْبَر, تَارِيخ, مِئَتَانِ, خَمْسُمِئَة, مِلْيُون, زَبُون, خَصْم, تَخْفِيض, مَقَاس, نُقُود, فَاتُورَة, بِطَاقَة, عُمْلَة, ثَمَن, كَلَّفَ, كِيلُوغْرَام, عَدَد, مُنْتَصَف, وَزَنَ
+- Eleven to nineteen | The unit comes first, then *عَشَرَ*, like "four-teen". Both parts always end in *-a*, except for the *اِثْنَا* of twelve. The forms below go with masculine words such as *دُولَار*, *دِينَار* and *جُنَيْه*, so they work in every shop. Feminine words need another set (*خَمْسَ عَشْرَةَ سَيَّارَة*, 15 cars), which unit 34 explains in full.
+t: number | in Arabic print | word
+t: 11 | ١١ | أَحَدَ عَشَرَ
+t: 12 | ١٢ | اِثْنَا عَشَرَ
+t: 13 | ١٣ | ثَلَاثَةَ عَشَرَ
+t: 14 | ١٤ | أَرْبَعَةَ عَشَرَ
+t: 15 | ١٥ | خَمْسَةَ عَشَرَ
+t: 16 | ١٦ | سِتَّةَ عَشَرَ
+t: 17 | ١٧ | سَبْعَةَ عَشَرَ
+t: 18 | ١٨ | ثَمَانِيَةَ عَشَرَ
+t: 19 | ١٩ | تِسْعَةَ عَشَرَ
+- The tens, and five-and-twenty | *عِشْرُونَ*, *ثَلَاثُونَ*, *أَرْبَعُونَ* and so on behave like *مُدَرِّسُونَ*: *-ūna* as subject, *-īna* elsewhere. Between them the small number goes first, as in the nursery rhyme with four and twenty blackbirds: *خَمْسَة وَعِشْرُونَ* is 25, *اِثْنَانِ وَأَرْبَعُونَ* is 42. In print the digits still run from left to right: ٢٥.
+- Hundreds and thousands | 200 and 2,000 are duals. From 300 on the number and "hundred" are written as one word. *مِئَة* is also spelled *مِائَة*, with an alif that nobody says. Between groups put *وَ*: *مِئَة وَخَمْسَة وَعِشْرُونَ* (125).
+t: number | word
+t: 100 | مِئَة
+t: 200 | مِئَتَانِ
+t: 300 | ثَلَاثُمِائَة
+t: 400 | أَرْبَعُمِائَة
+t: 500 | خَمْسُمِئَة
+t: 800 | ثَمَانِمِائَة
+t: 1,000 | أَلْف
+t: 2,000 | أَلْفَانِ
+t: 3,000 | ثَلَاثَة آلَاف
+- What stands after the number | Only 3 to 10 take a plural: *خَمْسَة كُتُب*. From 11 to 99 the noun is singular with *-an*: *خَمْسَةَ عَشَرَ كِتَابًا* (15 books), *ثَلَاثُونَ دُولَارًا* (30 dollars). After *مِئَة* and *أَلْف* it is singular with nothing: *مِئَة دُولَار*, *أَلْف كِتَاب*. "Fifteen books" with a plural is the mistake to avoid.
+- Dates | Say the day as "the fifth of": *الْخَامِس مِنْ مَارِس* (March 5). In everyday speech *خَمْسَة مَارِس* is common. A year follows *عَام* (year): 2026 is *عَام أَلْفَيْنِ وَسِتَّة وَعِشْرِينَ*, with *-ayni* and *-īna*, because it depends on *عَام*. In print you will see *سَنَة 2026* just as often.
+- Two sets of months | Egypt, the Gulf and the international press use names like ours. Syria, Lebanon, Jordan, Palestine and Iraq use old local ones. Newspapers often print both.
+t: month | Egypt, Gulf | Syria to Iraq
+t: 1 | يَنَايِر | كَانُون الثَّانِي
+t: 2 | فِبْرَايِر | شُبَاط
+t: 3 | مَارِس | آذَار
+t: 4 | أَبْرِيل | نِيسَان
+t: 5 | مَايُو | أَيَّار
+t: 6 | يُونْيُو | حَزِيرَان
+t: 7 | يُولْيُو | تَمُّوز
+t: 8 | أَغُسْطُس | آب
+t: 9 | سِبْتِمْبِر | أَيْلُول
+t: 10 | أُكْتُوبَر | تِشْرِين الْأَوَّل
+t: 11 | نُوفِمْبِر | تِشْرِين الثَّانِي
+t: 12 | دِيسَمْبَر | كَانُون الْأَوَّل
+- In the shop | Besides *بِكَمْ هٰذَا؟* you can ask *كَمْ سِعْر هٰذَا الْقَمِيص؟* (What is the price of this shirt?). The answer often comes with *بِـ*: *بِخَمْسِينَ جُنَيْهًا* (for fifty pounds). To bargain, say *هٰذَا كَثِير* (That's a lot), ask *هَلْ هُنَاكَ خَصْم؟* (Is there a discount?) and name your own price: *سَأَدْفَعُ ثَلَاثِينَ* (I'll pay thirty).
+- In Cairo: what is your last price? | The numbers from 11 to 19 melt into one word, the tens always end in *-īn*, and nobody worries about gender.
+t: Egyptian | sound | meaning
+t: حِدَاشَر، اِتْنَاشَر، تَلَتَّاشَر | ḥidāshar, itnāshar, talattāshar | 11, 12, 13
+t: خَمْسَة وْعِشْرِين | khamsa w-ʿishrīn | 25
+t: مِيَّة، مِيتِين | miyya, mitēn | 100, 200
+t: بِكَام دَه؟ | bi-kām da? | How much is this?
+t: آخِر كَلَام؟ | ākhir kalām? | Your last price?
+d: سَأَدْفَعُ ___ دُولَارًا. (15) | خَمْسَةَ عَشَرَ | both parts end in -a
+d: فِي الْحَقِيبَة ___ كِتَابًا. (12) | اِثْنَا عَشَرَ | only twelve has this اِثْنَا
+d: عِنْدِي ___ دِينَارًا. (25) | خَمْسَة وَعِشْرُونَ | the small number goes first
+d: ثَمَن الْقَمِيص ___ جُنَيْه. (100) | مِئَة / مِائَة | two spellings
+d: ثَمَن الْمِعْطَف ___ جُنَيْه. (300) | ثَلَاثُمِائَة / ثَلَاثُمِئَة / ثَلَاث مِئَة / ثَلَاث مِائَة | usually one word
+d: عِنْدَنَا عِشْرُونَ ___. (كُرْسِيّ) | كُرْسِيًّا | 11 to 99: singular with -an
+d: قَرَأْتُ خَمْسَة ___. (كِتَاب) | كُتُب | 3 to 10: plural
+d: فِي الْمَكْتَبَة أَلْف ___. (كِتَاب) | كِتَاب | after 1,000: singular with nothing
+d: وُلِدْتُ ___ سَنَة 1990. (in) | فِي | -
+d: عِيد مِيلَادِي فِي ___ مِنْ مَايُو. (the 7th) | السَّابِع | "the seventh of"
+d: How much is this shirt? | بِكَمْ هٰذَا الْقَمِيص / كَمْ سِعْر هٰذَا الْقَمِيص / كَمْ ثَمَن هٰذَا الْقَمِيص / كَمْ يُكَلِّفُ هٰذَا الْقَمِيص | -
+d: I have fourteen books. (write the number as a word) | عِنْدِي أَرْبَعَةَ عَشَرَ كِتَابًا / لَدَيَّ أَرْبَعَةَ عَشَرَ كِتَابًا | -
+d: The book is thirty dollars. (say: the price of the book) | سِعْر الْكِتَاب ثَلَاثُونَ دُولَارًا / ثَمَن الْكِتَاب ثَلَاثُونَ دُولَارًا | -
+d: I will pay two hundred pounds. (جُنَيْه) | سَأَدْفَعُ مِئَتَيْ جُنَيْه / سَوْفَ أَدْفَعُ مِئَتَيْ جُنَيْه / سَأَدْفَعُ مِائَتَيْ جُنَيْه | the -ni falls off before the noun
+d: There are fifty students in the class. (صَفّ) | هُنَاكَ خَمْسُونَ طَالِبًا فِي الصَّفّ / فِي الصَّفّ خَمْسُونَ طَالِبًا / يُوجَدُ خَمْسُونَ طَالِبًا فِي الصَّفّ / يُوجَدُ فِي الصَّفّ خَمْسُونَ طَالِبًا | singular with -an
+d: I traveled on the third of June. (Egyptian name) | سَافَرْتُ فِي الثَّالِث مِنْ يُونْيُو / أَنَا سَافَرْتُ فِي الثَّالِث مِنْ يُونْيُو | -
+d: This is very expensive. | هٰذَا غَالٍ جِدًّا | -
+ok: ثَمَانِمِائَة, مِائَة, مِائَتَيْ, الْخَلِيلِيّ
+read: مِصْبَاح عُمْرُهُ مِئَة سَنَة
+> فِي خَان الْخَلِيلِيّ فِي الْقَاهِرَة رَأَى جُون مِصْبَاحًا جَمِيلًا. || In Khan el-Khalili in Cairo John saw a beautiful lamp.
+> جُون: بِكَمْ هٰذَا الْمِصْبَاح؟ || John: How much is this lamp?
+> الْبَائِع: لَكَ يَا صَدِيقِي؟ ثَمَانِمِائَة جُنَيْه. || The seller: For you, my friend? Eight hundred pounds.
+> جُون: هٰذَا كَثِير! سَأَدْفَعُ مِئَتَيْنِ. || John: That's a lot! I'll pay two hundred.
+> الْبَائِع: مِئَتَيْنِ؟! عُمْر هٰذَا الْمِصْبَاح مِئَة سَنَة! كَانَ عِنْدَ جَدِّي. سَبْعُمِائَة. || The seller: Two hundred?! This lamp is a hundred years old! It belonged to my grandfather. Seven hundred.
+> جُون: ثَلَاثُمِائَة. || John: Three hundred.
+> الْبَائِع: سِتُّمِائَة، لِأَنَّكَ صَدِيقِي. || The seller: Six hundred, because you are my friend.
+> جُون: لَيْسَ عِنْدِي مَال كَثِير. عِنْدِي سِتَّة أَوْلَاد. || John: I don't have much money. I have six children.
+> الْبَائِع: سِتَّة أَوْلَاد! مَا شَاءَ اللَّهُ! طَيِّب، خَمْسُمِئَة جُنَيْه لَكَ وَلِأَوْلَادِكَ. || The seller: Six children! How wonderful! All right, five hundred pounds for you and your children.
+> دَفَعَ جُون، وَأَخَذَ الْمِصْبَاح إِلَى الْفُنْدُق، وَكَانَ سَعِيدًا جِدًّا. || John paid, took the lamp to the hotel and was very happy.
+> فِي الْفُنْدُق نَظَرَ إِلَى الْمِصْبَاح جَيِّدًا. تَحْتَهُ وَجَدَ وَرَقَة صَغِيرَة: «مَصْنُوع فِي الصِّين، 2024». || At the hotel he looked at the lamp closely. Under it he found a small piece of paper: "Made in China, 2024".
+> فِي الْيَوْم التَّالِي رَجَعَ إِلَى الدُّكَّان. || The next day he went back to the shop.
+> الْبَائِع: أَهْلًا يَا صَدِيقِي! كَيْفَ حَال الْأَوْلَاد؟ || The seller: Hello, my friend! How are the children?
+> جُون: عُمْر الْمِصْبَاح لَيْسَ مِئَة سَنَة! || John: The lamp is not a hundred years old!
+> الْبَائِع: صَحِيح. وَأَنْتَ، هَلْ عِنْدَكَ سِتَّة أَوْلَاد؟ || The seller: True. And you, do you have six children?
+> ضَحِكَ جُون: لَا، لَيْسَ عِنْدِي أَوْلَاد. || John laughed: No, I have no children.
+> الْبَائِع: إِذًا تَفَضَّلْ يَا صَدِيقِي. الشَّاي جَاهِز، وَهُوَ مَجَّانًا! || The seller: Then come in, my friend. The tea is ready, and it's free!
+q: How much did the seller ask at first? | 800 pounds | 200 pounds / 500 pounds / 700 pounds
+q: How much did John pay? | 500 pounds | 800 pounds / 600 pounds / 200 pounds
+q: What did the paper under the lamp say? | The lamp was made in China | The lamp is a hundred years old / The price is 200 pounds / The name of the seller's grandfather
+q: How many children does John have? | None | Two / Five / Six
+q: How does the story end? | The seller invites him for tea | John gets his money back / John buys a second lamp / The seller calls the police
+talk: You are at the market in Aswan and want a scarf, two shirts and a kilo of dates. Ask the prices, say they are too high, bargain with exact numbers, and tell the seller the date you leave.

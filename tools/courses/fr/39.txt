@@ -1,0 +1,70 @@
+name: One language, many countries
+goal: Understand the French of Quebec, Belgium, Switzerland and West Africa without being lost
+words: francophone, accent, prononciation, souper, malentendu, continent, colonie, variété, expression, minorité, familier, char, québécois, belge, suisse, drapeau, voyageur, originaire, officiel, africain, courriel, vocabulaire, bagnole, plat, emménager
+- Five continents | More than 300 million people speak French, and Kinshasa, in the Democratic Republic of the Congo, is a bigger French-speaking city than Paris. Written French is almost the same everywhere, and news broadcasts are easy to follow from Dakar to Montreal. What changes is the accent, the everyday words and some small habits. None of it is wrong French. You will be understood everywhere with what you know. This unit is about understanding the answers.
+- Numbers in Belgium and Switzerland | Many learners wish that all of France would copy this. *Septante-cinq* is far quicker than *soixante-quinze*. If you say *soixante-dix* in Brussels, everyone understands. *Huitante* belongs to a few Swiss cantons, such as Vaud. In Geneva they say *quatre-vingts*.
+t: number | France, Quebec | Belgium | Switzerland
+t: 70 | soixante-dix | septante | septante
+t: 80 | quatre-vingts | quatre-vingts | huitante, quatre-vingts
+t: 90 | quatre-vingt-dix | nonante | nonante
+- Come for *dîner*: when? | In Paris *le dîner* is in the evening. In Quebec, Belgium and Switzerland it is the meal at noon, as it once was in France. So before you say yes to an invitation, ask what time.
+t: meal | France | Quebec, Belgium, Switzerland
+t: morning | le petit déjeuner | le déjeuner
+t: noon | le déjeuner | le dîner
+t: evening | le dîner | le souper
+- Quebec: the words | Living beside English, Quebec has invented French words where Paris simply borrows: *courriel*, *fin de semaine*, *magasiner*, *stationnement*. Stop signs say *ARRÊT*, while in France they say *STOP*. Two words cause smiles: *ma blonde* is my girlfriend, whatever the color of her hair, and *Bienvenue !* is the answer to *merci*.
+t: Quebec | France | English
+t: un char | une voiture | a car
+t: ma blonde, mon chum | ma copine, mon copain | my girlfriend, my boyfriend
+t: magasiner | faire du shopping | to go shopping
+t: la fin de semaine | le week-end | the weekend
+t: un courriel | un e-mail, un mail | an email
+t: des patates | des pommes de terre | potatoes
+- Quebec: the sound | Before *i* and *u*, *t* and *d* get a little hiss: *tu dis* sounds like "tsu dzi". People say *tu* sooner than in France. And in everyday speech a second *-tu* after the verb makes a yes-or-no question, with every person: *C'est-tu loin ?* (Is it far?), *Il vient-tu ?* It has nothing to do with "you".
+- Belgium and Switzerland | A Belgian may ask *Tu sais me passer le sel ?*, with *savoir* where France uses *pouvoir*. *Une drache* is a downpour, *à tantôt* means "see you later", and a waiter says *s'il vous plaît* as he puts down your coffee. In Switzerland *un natel* is a cell phone, *un cornet* is a plastic or paper bag (in France it holds ice cream), and the answer to *merci* is often *Service !*
+- West Africa | French is the language of school and office there, beside Wolof, Bambara, Baoulé and many others, and it has grown its own words. In Dakar you fill up at *l'essencerie*. In Abidjan you eat at *un maquis*, a simple open-air restaurant, and a car that has broken down *est gâtée*. *Bonne arrivée !* welcomes you, and nobody gets down to business before asking about your health and family. *S'enjailler*, to have fun, started in Abidjan and is now slang in Paris too.
+d: En Belgique, 90 se dit ___. (number in words) | nonante | -
+d: À Lausanne, dans le canton de Vaud, 80 se dit ___. (number in words) | huitante | -
+d: À Québec, le repas du soir s'appelle le ___. (evening meal) | souper | -
+d: À Bruxelles, si on t'invite à dîner, viens à ___. (what time of day?) | midi | -
+d: À Montréal, on n'envoie pas un mail, on envoie un ___. (email) | courriel | -
+d: « Bon week-end ! » se dit au Québec : « Bonne ___ de semaine ! » (end) | fin | -
+d: « Tu sais me passer le sel ? » En France, on dirait : « Tu ___ me passer le sel ? » (pouvoir, present) | peux | -
+d: À Dakar, on achète de l'essence à l'___. (gas station) | essencerie | -
+d: Bien que l'accent ___ différent, on se comprend. (être) | soit | bien que + subjunctive
+d: Le mot ___ tu parles n'existe pas en France. (relative) | dont | parler de
+d: Ninety-five. (as in Brussels) | nonante-cinq | -
+d: Seventy-one. (as in Paris) | soixante et onze / soixante-et-onze | 60 and 11
+d: My girlfriend has a new car. (as in Montreal: blonde, char) | Ma blonde a un nouveau char / Ma blonde a un char neuf | -
+d: The car has broken down. (as in Abidjan: gâter) | La voiture est gâtée / La voiture s'est gâtée | -
+d: Is it far? (as in Montreal, with -tu) | C'est-tu loin | -
+d: French is spoken on five continents. (on, sur) | On parle français sur cinq continents / On parle le français sur cinq continents / Sur cinq continents, on parle français | -
+d: It's the city where I learned French. (ville) | C'est la ville où j'ai appris le français | -
+d: I didn't understand what he was saying. (comprendre, dire) | Je n'ai pas compris ce qu'il disait | -
+f: present : savoir, pouvoir, recevoir
+f: conditional : dire, comprendre, venir
+read: À quelle heure, le dîner ?
+> Léa vient d'emménager à Lyon. Elle a envoyé un message à quatre collègues : « Dîner chez moi samedi ! » || Léa has just moved to Lyon. She has sent a message to four colleagues: "Dîner at my place on Saturday!"
+> Samedi, à midi, elle est encore en pyjama quand on sonne à la porte. || On Saturday, at noon, she is still in her pajamas when the doorbell rings.
+> C'est Mathieu, de Québec, une tarte au sucre à la main. « Salut ! J'arrive-tu trop tôt ? » || It's Mathieu, from Quebec City, with a sugar pie in his hand. "Hi! Am I too early?"
+> Derrière lui, il y a Anne, de Liège, et Luc, de Lausanne. || Behind him there are Anne, from Liège, and Luc, from Lausanne.
+> « Tu avais écrit dîner, dit Anne. Chez nous, on dîne à midi. » || "You wrote dîner," says Anne. "Where we come from, that's at noon."
+> Les deux autres font oui de la tête. « Le soir, on soupe », ajoute Luc. || The two others nod. "In the evening we have souper," adds Luc.
+> Léa ouvre le frigo : six œufs, une salade et un vieux fromage. Heureusement, personne ne se fâche. || Léa opens the fridge: six eggs, a lettuce and an old cheese. Luckily, nobody gets angry.
+> « Tu sais me donner une grande assiette ? » demande Anne. Bien sûr que je sais, pense Léa, ce n'est pas difficile. || "Can you give me a big plate?" asks Anne. Of course I know how to, thinks Léa, it isn't difficult.
+> Luc descend acheter du pain. « Quatre euros nonante, dit-il en revenant, et on m'a même donné un cornet ! » || Luc goes down to buy bread. "Four euros ninety," he says when he comes back, "and they even gave me a cornet!"
+> Léa cherche la glace. Il n'y en a pas : le cornet, c'est le sac. || Léa looks for the ice cream. There isn't any: the cornet is the bag.
+> Mathieu raconte que sa blonde est restée à Montréal. « Elle est blonde comment ? » demande Léa. « Elle est brune. Pourquoi ? » || Mathieu says that his blonde has stayed in Montreal. "What kind of blonde is she?" asks Léa. "She's dark-haired. Why?"
+> Ils rient tellement que l'après-midi passe sans qu'ils s'en aperçoivent. || They laugh so much that the afternoon goes by without their noticing.
+> À vingt heures, on sonne de nouveau. C'est Awa, de Dakar, avec un énorme plat de riz au poisson. || At eight in the evening the bell rings again. It's Awa, from Dakar, with an enormous dish of rice and fish.
+> « Désolée, j'ai dû m'arrêter à l'essencerie. » || "Sorry, I had to stop at the gas station."
+> Elle regarde les assiettes sales et les trois invités à moitié endormis. « J'ai raté quelque chose ? » || She looks at the dirty plates and the three guests, half asleep. "Did I miss something?"
+> « Non, répond Léa. Tu arrives juste à temps pour le souper. » || "No," answers Léa. "You're just in time for souper."
+> Elle hésite un instant. « Enfin, je veux dire le dîner. Ou le déjeuner. Je ne sais plus ! » || She hesitates for a moment. "I mean dîner. Or déjeuner. I don't know any more!"
+q: Pourquoi trois invités arrivent-ils à midi ? | Chez eux, le dîner est à midi | Ils se sont trompés de jour / Léa a écrit « midi » / Ils ont très faim
+q: Que veut dire la question d'Anne sur l'assiette ? | Peux-tu m'en donner une ? | Sais-tu où elles sont ? / As-tu appris à cuisiner ? / Sont-elles chères ?
+q: Qu'est-ce que le cornet de Luc ? | Un sac | Une glace / Un pain / Un téléphone
+q: De quelle couleur sont les cheveux de l'amie de Mathieu ? | Bruns | Blonds / Roux / On ne sait pas
+q: Qui arrive le soir ? | Awa | Anne / Luc / Mathieu
+talk: You are spending a week with a family in Montreal. They invite you to dîner, talk about their chars and ask you questions with -tu. Ask what you don't understand and explain how people say it in France.
+ok: week, end, Kinshasa, Bruxelles, Vaud, Québec, Dakar, Montréal, Lausanne, Abidjan, Léa, Lyon, Mathieu, Anne, Luc, Liège, Awa, septante, huitante, nonante, natel, drache, essencerie, enjailler, chum, magasiner, tsu, dzi, STOP, ARRÊT, gâtée, maquis, blonde

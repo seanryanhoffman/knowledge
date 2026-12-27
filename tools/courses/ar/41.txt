@@ -1,0 +1,86 @@
+name: The news
+goal: Read headlines and reports about politics and the economy, and hear how sure the writer is
+words: عَاجِل, نَبَأ, تَصْرِيح, تَصْعِيد, هُدْنَة, أَعْرَبَ, أَدَانَ, أَفَادَ, مُرَاسِل, نَاطِق, اِنْدَلَعَ, اِحْتِجَاج, إِضْرَاب, اِئْتِلَاف, رِئَاسِيّ, مُرَشَّح, مُوجَز, نَشْرَة, كَسَاد, اِنْكِمَاش, أَسْفَرَ, جَرَّاء, إِثْرَ, فِي غُضُونِ, بَيَان, بُورْصَة, وَفْد, مُفَاوَضَة, تَدَاعِيَات, ذُعْر, زَعَمَ, نَفَى, اِسْتِقَالَة, مَأْلُوف, مُسْتَوْدَع, أُنْبُوب, اِنْخِفَاض, تَمْدِيد, اِنْقَرَضَ
+- Headlines turn things around | A report starts with its verb, in the past: *زَارَ الرَّئِيسُ أَمْسِ بَيْرُوت* (The president visited Beirut yesterday). The headline over it puts the subject first and uses the present for what is already over: *الرَّئِيسُ يَزُورُ بَيْرُوت*. Very often it has no verb at all, only a verbal noun: *اِرْتِفَاعُ أَسْعَارِ النَّفْط* (Rise in oil prices), *مَقْتَلُ جُنْدِيَّيْن* (Two soldiers killed). When you read a headline aloud as a sentence, turn the noun back into its verb: *اِرْتَفَعَتْ أَسْعَارُ النَّفْط*.
+- The first sentence of a report | It packs in everything: verb, who, when, what. *أَعْلَنَتْ وِزَارَةُ الصِّحَّةِ أَمْسِ الثُّلَاثَاءَ أَنَّ الْمُسْتَشْفَى سَيُفْتَحُ قَرِيبًا* (The Ministry of Health announced yesterday, Tuesday, that the hospital will open soon). The verb stands before its doer, so it stays singular even when many people act: *تَظَاهَرَ الْعُمَّال* (The workers demonstrated). Look for the first verb and the first noun in *-u*, and the sentence falls open.
+- Who said it, and how sure the writer is | The verb of saying tells you whether the paper believes the speaker. *أَفَادَ* and *ذَكَرَ* are neutral, *أَكَّدَ* is firm, *زَعَمَ* and *اِدَّعَى* mean "claims, and we doubt it". Each has its own preposition, so learn them in pairs.
+t: verb | goes with | meaning
+t: أَعْلَنَ، أَكَّدَ | أَنَّ، or a noun in -a | to announce, to confirm
+t: أَفَادَ | بِأَنَّ، بِـ | to report
+t: صَرَّحَ | بِأَنَّ، بِـ | to state officially
+t: أَعْرَبَ | عَنْ | to express (regret, hope)
+t: نَدَّدَ | بِـ | to denounce
+t: أَدَانَ | a noun in -a | to condemn
+t: نَفَى | a noun in -a, أَنْ | to deny
+t: زَعَمَ | أَنَّ | to claim
+- Keeping a safe distance | Arabic papers hang doubt on small phrases: *وَفْقًا لِمَصْدَرٍ رَسْمِيّ* (according to an official source), *نَقْلًا عَنْ شُهُود* (quoting witnesses), *بِحَسَبِ الشُّرْطَة* (according to the police). *قَدْ* with the present means "may": *قَدْ يَسْتَقِيلُ الْوَزِير* (The minister may resign), while *قَدْ* with the past means "already, in fact". English speakers who miss this read a rumor as a fact.
+- What led to what | A few prepositions carry the whole logic of a report. They all take *-i* on the noun after them. *أَسْفَرَ عَنْ* and *أَدَّى إِلَى* both mean "resulted in".
+t: Arabic | meaning | example
+t: إِثْرَ، عَقِبَ | right after | إِثْرَ الِانْفِجَار (after the explosion)
+t: مِنْ جَرَّاءِ | as a result of | مِنْ جَرَّاءِ الْحَرْب (as a result of the war)
+t: فِي غُضُونِ | within | فِي غُضُونِ أُسْبُوع (within a week)
+t: وَسْطَ | amid | وَسْطَ احْتِجَاجَات (amid protests)
+t: فِي ظِلِّ | under, given | فِي ظِلِّ الْأَزْمَة (given the crisis)
+t: تَمْهِيدًا لِـ | in preparation for | تَمْهِيدًا لِلِانْتِخَابَات (ahead of the elections)
+- The economy moves by a ratio | Prices go up or down *بِنِسْبَةِ* (at a ratio of): *اِنْخَفَضَتِ الْأَسْعَارُ بِنِسْبَةِ خَمْسَةٍ فِي الْمِئَة* (Prices went down by five percent). "Reached" with a number is *بَلَغَ*, with no preposition: *بَلَغَ التَّضَخُّمُ عَشَرَةً فِي الْمِئَة* (Inflation reached ten percent). Growth is *نُمُوّ*, a contraction *اِنْكِمَاش*, a slump *كَسَاد*.
+- Politics in pairs | Learn the words by their opposites: *الْحُكُومَة* and *الْمُعَارَضَة* (government, opposition), *تَصْعِيد* and *تَهْدِئَة* (escalation, calming down), *حَرْب* and *هُدْنَة* (war, truce). Elections are *اِنْتِخَابَات*, always plural: *اِنْتِخَابَاتٌ رِئَاسِيَّة* (presidential), *بَرْلَمَانِيَّة* (parliamentary). A country's foreign ministry is simply *الْخَارِجِيَّة*, its interior ministry *الدَّاخِلِيَّة*.
+- In Cairo: talking about the news | At the coffeehouse the same news sounds like this.
+t: Cairo | sound | meaning
+t: سِمِعْت آخِر الْأَخْبَار؟ | simiʿt ākhir il-akhbār? | Did you hear the latest news? (to a man)
+t: بِيْقُولُوا الْأَسْعَار حَتِغْلَى تَانِي | biyʾūlu l-asʿār ḥa-tighla tāni | They say prices will go up again
+t: دَه كَلَام جَرَايِد | da kalām garāyid | That's just newspaper talk (don't believe it)
+d: عُنْوَانُ الْجَرِيدَة: الرَّئِيسُ ___ بَيْرُوت. (زَارَ, the way a headline says it) | يَزُورُ | present for what is over
+d: ___ الرَّئِيسُ أَمْسِ بَيْرُوت. (زَارَ, the way the report says it) | زَارَ | past, verb first
+d: أَسْفَرَ الْحَادِثُ ___ إِصَابَةِ خَمْسَةِ أَشْخَاص. (its preposition) | عَنْ | أَسْفَرَ عَنْ
+d: أَعْرَبَ السَّفِيرُ ___ أَمَلِهِ فِي السَّلَام. (its preposition) | عَنْ | أَعْرَبَ عَنْ
+d: اِرْتَفَعَتِ الْأَسْعَارُ ___ عِشْرِينَ فِي الْمِئَة. (by, "at a ratio of") | بِنِسْبَةِ | -
+d: ___ الْعُمَّالُ أَمَامَ الْوِزَارَةِ أَمْس. (تَظَاهَرَ) | تَظَاهَرَ | before its doer the verb stays singular
+d: ___ لِمَصْدَرٍ رَسْمِيٍّ، سَيَصِلُ الْوَفْدُ غَدًا. (according) | وَفْقًا | وَفْقًا لِـ
+d: نَفَتِ الْحُكُومَةُ ___ هٰذَا الْخَبَر. (صِحَّة) | صِحَّةَ | the object: -a
+d: الْوَزِيرُ ___ يَسْتَقِيلُ غَدًا، لٰكِنَّ أَحَدًا لَا يَعْرِفُ. (may) | قَدْ | قَدْ + present
+d: Rise in oil prices (a headline without a verb) | اِرْتِفَاعُ أَسْعَارِ النَّفْط / اِرْتِفَاعٌ فِي أَسْعَارِ النَّفْط | the verbal noun does the work
+d: The minister denied the news. (a man; verb first; الْخَبَر) | نَفَى الْوَزِيرُ الْخَبَر | -
+d: The opposition denounced the attack. (نَدَّدَ, verb first) | نَدَّدَتِ الْمُعَارَضَةُ بِالْهُجُوم | نَدَّدَ بِـ
+d: The president announced his resignation. (a man; أَعْلَنَ, verb first) | أَعْلَنَ الرَّئِيسُ اسْتِقَالَتَهُ | -
+d: Inflation reached ten percent. (verb first) | بَلَغَ التَّضَخُّمُ عَشَرَةً فِي الْمِئَة | no preposition after بَلَغَ
+d: The negotiations will begin within two days. (سَـ, verb first) | سَتَبْدَأُ الْمُفَاوَضَاتُ فِي غُضُونِ يَوْمَيْن | -
+d: Protests broke out right after the elections. (اِنْدَلَعَ, verb first; إِثْرَ) | اِنْدَلَعَتِ احْتِجَاجَاتٌ إِثْرَ الِانْتِخَابَات / اِنْدَلَعَتِ الِاحْتِجَاجَاتُ إِثْرَ الِانْتِخَابَات | -
+f: past : نَفَى, أَعْرَبَ, اِدَّعَى
+f: present : نَفَى, أَدَانَ, اِرْتَفَعَ
+f: participles : نَدَّدَ, رَاسَلَ, تَظَاهَرَ
+read: وَحْشُ الْمِينَاء
+> يَوْمَ السَّبْتِ نَشَرَتْ جَرِيدَةُ الْمَدِينَةِ خَبَرًا عَاجِلًا: «صَوْتٌ غَرِيبٌ يُثِيرُ الذُّعْرَ فِي الْمِينَاء». || On Saturday the city newspaper published some breaking news: "Strange noise causes panic in the harbor".
+> أَفَادَ شُهُودٌ بِأَنَّهُمْ سَمِعُوا لَيْلًا صَوْتًا غَيْرَ مَأْلُوفٍ قُرْبَ أَحَدِ الْمُسْتَوْدَعَات. || Witnesses reported that they had heard an unfamiliar sound at night near one of the warehouses.
+> وَقَالَ حَارِسٌ رَفَضَ الْكَشْفَ عَنِ اسْمِهِ إِنَّ «هٰذَا لَيْسَ صَوْتَ إِنْسَان». || And a guard who declined to be named said that "this is not the voice of a human being".
+> يَوْمَ الْأَحَدِ انْتَقَلَ الْخَبَرُ إِلَى الصَّفْحَةِ الْأُولَى: «وَحْشُ الْمِينَاء... أَيْنَ السُّلُطَات؟» || On Sunday the story moved to the front page: "The beast of the harbor ... where are the authorities?"
+> ذَكَرَتِ الْجَرِيدَة، نَقْلًا عَنْ مَصْدَرٍ مُطَّلِع، أَنَّ طُولَ الْحَيَوَانِ يَبْلُغُ ثَلَاثَةَ أَمْتَار. || The paper said, quoting an informed source, that the length of the animal was three meters.
+> وَنَشَرَتْ مَعَ الْخَبَرِ رَسْمًا لِلْوَحْشِ بِثَلَاثَةِ رُؤُوس، وَكَتَبَتْ تَحْتَهُ بِخَطٍّ صَغِيرٍ جِدًّا: «صُورَةٌ تَقْرِيبِيَّة». || With the story it published a drawing of the beast with three heads, and wrote under it in very small print: "approximate picture".
+> وَنَفَتِ الْبَلَدِيَّةُ هٰذِهِ الْأَنْبَاء، مُؤَكِّدَةً أَنَّ الْوَضْعَ «تَحْتَ السَّيْطَرَة». || The city government denied these reports, stressing that the situation was "under control".
+> يَوْمَ الِاثْنَيْنِ ارْتَفَعَتْ أَسْعَارُ السَّمَكِ بِنِسْبَةِ عِشْرِينَ فِي الْمِئَة، بَعْدَ أَنِ امْتَنَعَ الصَّيَّادُونَ عَنِ الْخُرُوجِ لَيْلًا. || On Monday fish prices went up by twenty percent, after the fishermen refused to go out at night.
+> وَتَرَاجَعَتْ أَسْهُمُ شَرِكَةِ الصَّيْدِ فِي الْبُورْصَةِ إِلَى أَدْنَى مُسْتَوًى لَهَا مُنْذُ عَامَيْن، فِي حِينِ ارْتَفَعَتْ مَبِيعَاتُ الْأَقْفَال. || The shares of the fishing company fell on the stock exchange to their lowest level in two years, while sales of locks went up.
+> وَنَدَّدَتِ الْمُعَارَضَةُ بِصَمْتِ رَئِيسِ الْبَلَدِيَّة، وَطَالَبَتْهُ بِالِاسْتِقَالَةِ فَوْرًا. || The opposition denounced the mayor's silence and demanded that he resign at once.
+> يَوْمَ الثُّلَاثَاءِ أَعْلَنَ رَئِيسُ الْبَلَدِيَّةِ تَشْكِيلَ لَجْنَةِ تَحْقِيقٍ تُقَدِّمُ تَقْرِيرَهَا فِي غُضُونِ شَهْر. || On Tuesday the mayor announced the formation of a committee of inquiry that would present its report within a month.
+> وَأَعْرَبَ عَنْ أَمَلِهِ فِي أَنْ تَظْهَرَ الْحَقِيقَةُ «قَبْلَ الِانْتِخَابَاتِ أَوْ بَعْدَهَا». || And he expressed his hope that the truth would come out "before the elections or after them".
+> وَلَمَّا سُئِلَ هَلْ رَأَى أَحَدٌ الْوَحْش، أَجَابَ بِأَنَّهُ لَا يُعَلِّقُ عَلَى تَفَاصِيلِ التَّحْقِيق. || When he was asked whether anybody had seen the beast, he answered that he did not comment on details of the inquiry.
+> وَأَكَّدَ نَاطِقٌ بِاسْمِ الشُّرْطَةِ أَنَّ رِجَالَهَا يُرَاقِبُونَ الْمُسْتَوْدَعَ «عَنْ بُعْد»، وَفُهِمَ مِنْ ذٰلِكَ أَنَّ أَحَدًا مِنْهُمْ لَمْ يَدْخُلْهُ. || A police spokesman confirmed that his men were watching the warehouse "from a distance", and it was understood from this that none of them had gone in.
+> يَوْمَ الْأَرْبِعَاءِ خَرَجَ مِئَاتُ الْمُتَظَاهِرِينَ إِلَى الشَّوَارِعِ وَهُمْ يَهْتِفُونَ: «نَعَمْ لِلسَّمَك، لَا لِلْخَوْف!» || On Wednesday hundreds of demonstrators took to the streets, chanting: "Yes to fish, no to fear!"
+> وَلَمْ تُسْفِرِ الْمُظَاهَرَةُ عَنْ إِصَابَات، بِحَسَبِ الشُّرْطَة. || The demonstration did not result in any injuries, according to the police.
+> وَوَصَلَ إِلَى الْمَدِينَةِ ثَلَاثُونَ مُرَاسِلًا أَجْنَبِيًّا. لَمْ يَرَ أَحَدٌ مِنْهُمْ شَيْئًا، وَكَتَبُوا جَمِيعًا عَنْ ذٰلِكَ. || Thirty foreign correspondents arrived in the city. Not one of them saw anything, and they all wrote about it.
+> وَفِي الْمَسَاءِ زَعَمَ خَبِيرٌ عَلَى شَاشَةِ التِّلْفَازِ أَنَّ الْوَحْشَ قَدْ يَكُونُ مِنْ نَوْعٍ انْقَرَضَ قَبْلَ آلَافِ السِّنِين. || And in the evening an expert claimed on television that the beast might belong to a species that had died out thousands of years ago.
+> يَوْمَ الْخَمِيسِ دَخَلَتْ طِفْلَةٌ اسْمُهَا لِينَا الْمُسْتَوْدَعَ وَحْدَهَا، وَمَعَهَا عُلْبَةُ سَرْدِين. || On Thursday a little girl named Lina walked into the warehouse alone, with a can of sardines.
+> وَبَعْدَ عَشْرِ دَقَائِقَ خَرَجَتْ وَهِيَ تَحْمِلُ قِطًّا بُرْتُقَالِيًّا نَحِيفًا. || Ten minutes later she came out carrying a skinny orange cat.
+> كَانَ الْمِسْكِينُ عَالِقًا فِي أُنْبُوبٍ طَوِيلٍ مِنَ الْمَعْدِن، فَكَانَ صَوْتُهُ يَخْرُجُ مِنَ الطَّرَفِ الْآخَرِ كَأَنَّهُ صَوْتُ أَسَد. || The poor thing had been stuck in a long metal pipe, and so his voice came out of the other end as if it were the voice of a lion.
+> سَأَلَهَا الْمُرَاسِلُونَ كَيْفَ اكْتَشَفَتِ الْحَقِيقَة، فَقَالَتْ: «سَمِعْتُ الصَّوْت، فَذَهَبْتُ وَنَظَرْتُ.» || The correspondents asked her how she had discovered the truth. She said: "I heard the noise, so I went and looked."
+> وَلَمْ يَكُنْ ذٰلِكَ قَدْ خَطَرَ بِبَالِ أَحَد. || That had not occurred to anyone.
+> أَخَذَتْ لِينَا الْقِطَّ إِلَى بَيْتِهَا، وَسَمَّتْهُ «عَاجِل». || Lina took the cat home and named him "Breaking News".
+> يَوْمَ الْجُمُعَةِ ظَهَرَ فِي أَسْفَلِ الصَّفْحَةِ الْأَخِيرَة، بَيْنَ إِعْلَانٍ عَنْ شَقَّةٍ لِلْإِيجَارِ وَأَخْبَارِ الطَّقْس، سَطْرٌ وَاحِد: || On Friday, at the bottom of the last page, between an ad for an apartment to rent and the weather, there appeared a single line:
+> «نَعْتَذِرُ لِلْقُرَّاءِ عَنْ خَطَإٍ صَغِيرٍ فِي الْأَعْدَادِ السَّابِقَة. وَحْشُ الْمِينَاءِ قِطّ.» || "We apologize to our readers for a small mistake in previous issues: the beast of the harbor is a cat."
+> عَادَتْ أَسْعَارُ السَّمَكِ إِلَى مَا كَانَتْ عَلَيْهِ، وَعَادَ الْمُرَاسِلُونَ إِلَى بِلَادِهِمْ، وَلَمْ يَسْتَقِلْ أَحَد. || Fish prices went back to what they had been, the correspondents went back to their countries, and nobody resigned.
+> أَمَّا الصَّفْحَةُ الْأُولَى فَكَانَ عُنْوَانُهَا الْكَبِير: «لَجْنَةُ التَّحْقِيقِ تَطْلُبُ تَمْدِيدَ عَمَلِهَا سِتَّةَ أَشْهُر». || As for the front page, its big headline was: "Committee of inquiry asks for its work to be extended by six months".
+q: مَاذَا سَمِعَ الشُّهُودُ فِي الْمِينَاءِ لَيْلًا؟ | صَوْتًا غَرِيبًا | صَوْتَ سَفِينَة / صَوْتَ انْفِجَار / صَوْتَ طِفْلَة
+q: لِمَاذَا ارْتَفَعَتْ أَسْعَارُ السَّمَك؟ | لِأَنَّ الصَّيَّادِينَ لَمْ يَخْرُجُوا لَيْلًا | لِأَنَّ الْوَحْشَ أَكَلَ السَّمَك / لِأَنَّ الْمِينَاءَ أُغْلِقَ / لِأَنَّ الْعُمَّالَ أَضْرَبُوا
+q: مَاذَا فَعَلَ رَئِيسُ الْبَلَدِيَّة؟ | شَكَّلَ لَجْنَة | اِسْتَقَالَ / دَخَلَ الْمُسْتَوْدَع / سَافَرَ إِلَى الْخَارِج
+q: مَا هُوَ «الْوَحْشُ» فِي الْحَقِيقَة؟ | قِطٌّ فِي أُنْبُوب | أَسَدٌ هَارِب / حَيَوَانٌ مُنْقَرِض / حَارِسٌ نَائِم
+q: أَيْنَ نَشَرَتِ الْجَرِيدَةُ التَّصْحِيح؟ | فِي أَسْفَلِ الصَّفْحَةِ الْأَخِيرَة | فِي الصَّفْحَةِ الْأُولَى / فِي عَدَدٍ خَاصّ / لَمْ تَنْشُرْهُ
+talk: You read the evening news on a small radio station. Report three things that happened today in your city, one about politics, one about prices and one strange story, and say each time who told you and how certain it is.
+ok: الْأَقْفَال, تَقْرِيبِيَّة, مُؤَكِّدَةً, سَرْدِين, طِفْلَةٌ, لِينَا

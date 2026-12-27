@@ -1,0 +1,68 @@
+name: Living in the city
+goal: Pay, order, rent and get around with your phone, and get help when something doesn't work
+words: 租, 租房, 合租, 室友, 房东, 水电费, 中介, 注册, 登录, 验证码, 充电宝, 共享单车, 网约车, 外卖员, 快递员, 支付宝, 余额, 付款, 刷卡, 转账, 退款, 退货, 网购, 下单, 优惠, 优惠券, 包邮, 差评, 导航, 截图, 便利店, 停车场, 预约, 公寓, 社区, 用户, 换乘, 微信, 二维码, 单元, 删除, 搜索
+ok: 纸条[zhǐtiáo], 孙[Sūn], 幸福路[Xìngfú Lù], 押金[yājīn], 中介费[zhōngjièfèi], 整租[zhěngzū], 退掉[tuìdiào], 人民广场[Rénmín Guǎngchǎng]
+- Everything runs through the phone | Many people in Chinese cities haven't touched cash for years. You pay with *微信* or *支付宝* by scanning a square code, *二维码*. There are two ways to do it, so the seller asks: *你 扫 我， 还是 我 扫 你？* (Will you scan me, or shall I scan you?). You can also say *我 扫 你 吧*. It sounds strange only the first time.
+- What it says on the buttons | Apps use a small set of words, and once you know these you can find your way in all of them.
+t: button | meaning | button | meaning
+t: 注册 | sign up | 确认 | confirm
+t: 登录 | log in | 取消 | cancel
+t: 下载 | download | 提交 | submit
+t: 搜索 | search | 返回 | back
+t: 下 一 步 | next | 删除 | delete
+- The thing first: *钱 我 付 了* | What you are talking about can go to the very front, then comes what you say about it: *钱 我 已经 付 了* (The money? I've already paid it), *快递 你 拿 了 吗？* (Did you pick up the package?). English does this only for emphasis. In Chinese it is the normal way when both of you know what it is about, and it is what makes everyday speech sound Chinese.
+- *就 行*: that will do | *… 就 行* or *… 就 可以 了* at the end means "that's all it takes": *放 门口 就 行* (Just leave it at the door), *扫 一下 就 行* (Just scan it). You will need the first one daily, because the courier calls: *您 的 快递 到 了， 放 哪儿？*
+- When it doesn't work | The "can't" form from unit 23 describes almost every technical problem.
+t: Chinese | English
+t: 网页 打 不 开。 | The page won't open.
+t: 我 付 不 了 款。 | I can't pay.
+t: 我 收 不 到 验证码。 | I'm not getting the code.
+t: 手机 连 不 上 网。 | The phone can't connect to the internet.
+t: 我 的 手机 没 电 了。 | My phone is out of battery.
+- Renting | *整租* is a whole apartment, *合租* means sharing one with others. An apartment is measured in *室* (bedrooms) and *厅* (living rooms): *两 室 一 厅*. Usually you pay one month's deposit and three months' rent in advance, *押 一 付 三*. Ask before you sign: *房租 包括 水电费 吗？* (Does the rent include utilities?), *中介费 多少 钱？* (How much is the agent's fee?), *押金 什么 时候 退？* (When do I get the deposit back?).
+- Finding each other | *我 到 了* is what you say when you arrive, although you have been there a while. Subway stations have exits with letters, so you ask *你 在 哪 个 口？* and hear *A 口*. *换乘* on signs, *换* in speech, is changing lines: *在 人民广场 换 二 号 线*. And when you order a car, the driver asks for *手机 尾号*, the last four digits of your number.
+- Characters: buildings | A roof with one long side, *广*, is a building open to the front, and a door on one hinge, *户*, belongs to a house. Without the dot on top it is *厂*, a cliff and today a factory. Inside stands the sound.
+t: character | meaning | the sound part
+t: 店 diàn | store | 占 zhàn
+t: 府 fǔ | mansion, government office | 付 fù
+t: 座 zuò | seat | 坐 zuò
+t: 房 fáng | house, room | 方 fāng
+t: 厅 tīng | hall | 丁 dīng
+d: 手机 没 电 了， 我 付 ___ 了 款。 (I can't pay) | 不 | -
+d: 快递 放 在 门口 ___ 行。 (that will do) | 就 | -
+d: 付款 的 时候， 请 ___ 一下 这 个 二维码。 (scan) | 扫 / 扫描 | -
+d: 我 没 收到 ___， 请 再 发 一 次。 (the number they text you to log in: three characters) | 验证码 | -
+d: 这 个 网页 怎么 打 不 ___？ (it won't open) | 开 | -
+d: 你 是 一 个 人 住， 还是 跟 别人 ___？ (share an apartment: two characters) | 合租 | -
+d: 衣服 太 小 了， 我 想 ___。 (send it back to the store: two characters) | 退货 / 退掉 | -
+d: 我们 在 下 一 站 ___ 二 号 线。 (change to) | 换 / 换乘 / 转 / 倒[dǎo] | -
+d: 您 的 快递 到 了， ___ 哪儿？ (where shall I put it: one character) | 放 / 搁 | -
+d: Can I pay with my phone? (可以, 用 手机 付款) | 可以 用 手机 付款 吗？ / 我 可以 用 手机 付款 吗？ / 可 不 可以 用 手机 付款？ / 我 可 不 可以 用 手机 付款？ | -
+d: Just leave it at the door. (放, 就 行) | 放 门口 就 行 / 放 在 门口 就 行 / 你 放 门口 就 行 / 你 放 在 门口 就 行 / 放 门口 就 行 了 / 放 在 门口 就 行 了 / 把 它 放 在 门口 就 行 | -
+d: How much is the rent per month? (房租 first) | 房租 一 个 月 多少 钱？ / 房租 每 个 月 多少 钱？ / 房租 多少 钱 一 个 月？ / 房租 是 一 个 月 多少 钱？ | -
+d: I've already paid the money. (钱 first, 付) | 钱 我 已经 付 了 / 钱 我 已经 付 过 了 / 钱 已经 付 了 / 钱 已经 付 过 了 | what it's about comes first
+d: My phone is out of battery. (电) | 我 的 手机 没 电 了 / 我 手机 没 电 了 / 手机 没 电 了 | -
+d: I'm not getting the code. (收, 验证码) | 我 收 不 到 验证码 / 收 不 到 验证码 / 验证码 我 收 不 到 | -
+d: Which exit are you at? (in the subway; 哪 个) | 你 在 哪 个 口？ / 你 在 哪 个 出口？ / 你 在 地铁站 哪 个 口？ | -
+d: Does the rent include utilities? (包括) | 房租 包括 水电费 吗？ / 房租 包 不 包括 水电费？ / 房租 包括 不 包括 水电费？ / 房租 里 包括 水电费 吗？ | -
+f: pinyin : 注册, 登录, 支付宝, 优惠, 转账, 预约, 便利店
+f: measure words : 二维码, 公寓, 共享单车
+read: 没 见 过 面 的 室友
+> 来 上海 的 第一 个 月， 我 通过 中介 租 了 一 间 房。 两 室 一 厅， 跟 一 个 姓 孙 的 男人 合租。 || In my first month in Shanghai I rented a room through an agent. It was a two-bedroom place that I shared with a man called Sun.
+> 奇怪 的 是， 我 从来 没 见 过 他。 我 早上 八 点 出门， 他 八 点 半 才 回来； 我 晚上 七 点 到 家， 他 六 点 就 走 了。 || The strange thing was that I never saw him. I left at eight in the morning, he didn't get back until half past eight; I got home at seven in the evening, he had already left at six.
+> 我们 只能 在 冰箱 上 贴 纸条。 他 写： “水电费 我 付 了， 你 转 给 我 八十 块 就 行。” 我 写： “钱 转 了。 牛奶 是 我 的， 你 想 喝 就 喝。” || All we could do was stick notes on the fridge. He wrote: "I've paid the utilities. Just send me 80 yuan." I wrote: "Money sent. The milk is mine, have some if you like."
+> 慢慢 地， 纸条 越来越 长。 我 感冒 的 时候， 他 在 我 门口 放 了 一 盒 药； 他 过生日， 我 给 他 留 了 一 块 蛋糕。 || Little by little the notes got longer. When I had a cold, he left a box of medicine at my door; on his birthday I kept him a piece of cake.
+> 有 一 次 我 写： “你 是 做 什么 工作 的？” 他 回答： “我 一 晚上 都 在 路上。” 我 想， 他 大概 是 外卖员 吧。 || Once I wrote: "What do you do for a living?" He answered: "I'm on the road all night." I thought he was probably a delivery rider.
+> 冬天 的 一 个 晚上， 我 加班 到 十二 点， 外面 下 着 大雨。 我 用 手机 叫 车， 等 了 二十 分钟， 终于 有 一 个 司机 接 了 单。 || One night in winter I worked until midnight, and it was pouring outside. I ordered a car on my phone, waited for twenty minutes, and at last a driver accepted.
+> 上车 以后， 司机 看 了 看 导航， 突然 不 说话 了。 || After I got in, the driver looked at his navigation and suddenly stopped talking.
+> “您 住 幸福路 十八 号？” 他 问， “三 号 楼？” “对 啊， 怎么 了？” “502？” || "You live at 18 Xingfu Road?" he asked. "Building 3?" "That's right, why?" "Apartment 502?"
+> 我 有点 害怕， 手 已经 放 在 车门 上 了。 “你 怎么 知道？” || I was a little scared. My hand was already on the car door. "How do you know?"
+> 他 笑 了： “牛奶 我 昨天 喝 完 了， 刚才 又 买 了 一 瓶。” || He laughed. "I finished the milk yesterday. I've just bought another bottle."
+> 那 天 晚上， 我们 聊 了 一 路。 下车 的 时候 我 要 付 钱， 他 说 不用， 可是 手机 已经 自动 付款 了。 || That night we talked the whole way. When I got out I wanted to pay. He said there was no need, but the phone had already paid by itself.
+> 第二 天 早上， 冰箱 上 有 一 张 新 纸条： “三十六 块 我 转 给 你 了。 给 我 一 个 好评 就 行。” || The next morning there was a new note on the fridge: "I've sent you back the 36 yuan. Just give me a good review."
+q: “我” 为什么 一直 没 见 过 室友？ | 他们 工作 的 时间 不 一样 | 室友 常常 出国 / 他们 不 想 见面 / 室友 没有 搬 进来
+q: 他们 是 怎么 联系 的？ | 在 冰箱 上 贴 纸条 | 打 电话 / 通过 中介 / 发 微信
+q: 室友 做 什么 工作？ | 他 是 网约车 司机 | 他 是 外卖员 / 他 是 医生 / 他 是 房东
+q: 司机 是 怎么 知道 “我” 是 谁 的？ | 他 看见 了 地址 | 他 认识 “我” 的 声音 / 他 见 过 “我” 的 照片 / “我” 告诉 他 的
+q: 最后 室友 想 要 什么？ | 一 个 好评 | 三十六 块 钱 / 一 瓶 牛奶 / 一 块 蛋糕
+talk: You are looking for a room in a shared apartment and call the person who offers one. Ask about the rent, the deposit, the utilities, the subway and the other people living there, and agree on when and where to meet.

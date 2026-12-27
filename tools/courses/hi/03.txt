@@ -1,0 +1,74 @@
+name: The rest of the letters
+goal: Read all the basic letters, hear the puff and the curled tongue, and tell masculine from feminine nouns
+words: घर, चाय, चावल, खाना2, रोटी, दूध, चीनी, मछली, फल, फूल, टमाटर, मिठाई, भूख, चाबी, टोपी, छाता, टिकट, घी, शहर, देश, भाषा, शाम, छत, होटल, टीवी, बाथरूम, साथ, हाथ, पेट, चेहरा, शरीर, हाथी, शेर, चूहा, चोर, शोर, बेटा, बेटी, भाई, चाचा, चाची, भैया, चार, छह, आठ, छोटा, मीठा, तीखा, भारी, कुछ, भी, ठीक, ठीक है, झील, शादी, थाली, धूप, बारिश, चाकू, आधा
+- Letters with a puff of air | Hold your hand before your mouth and say "kite" and "sky". The k of "kite" has a puff of air, the k of "sky" has none. English doesn't care, but in Hindi they are two letters and make different words: *काल* (kāl) is "time", *खाल* (khāl) is "hide, skin". In brackets the puff is written h. So *थ* is t with a puff, never the th of "this", and *फ* is p with a puff.
+t: plain | with a puff | example
+t: क = k | ख = kh | भूख = bhūkh, hunger
+t: ग = g | घ = gh | घर = ghar, house
+t: च = ch as in "teach", without a puff | छ = chh | छत = chhat, roof
+t: ज = j | झ = jh | झील = jhīl, lake
+t: त = t | थ = th | हाथ = hāth, hand
+t: द = d | ध = dh | दूध = dūdh, milk
+t: प = p | फ = ph | फल = phal, fruit
+t: ब = b | भ = bh | भाई = bhāī, brother
+- The curled tongue | For these letters curl the tip of your tongue up and back and touch the roof of your mouth. In brackets they have a dot below. To an Indian ear the English t and d sound like these, so English words are written with them: *टिकट* (ṭikaṭ; ticket), *टीवी* (ṭīvī; TV). Compare *टीन* (ṭīn; tin) with *तीन* (tīn; three), where the tongue is on the teeth.
+t: letter | sound | example
+t: ट | ṭ, a curled t | टमाटर = ṭamāṭar, tomato
+t: ठ | ṭh, a curled t with a puff | ठीक = ṭhīk, fine, OK
+t: ड | ḍ, a curled d | डर = ḍar, fear
+t: ढ | ḍh, a curled d with a puff | ढोल = ḍhol, big drum
+t: ण | ṇ, a curled n | गणित = gaṇit, math
+- The last letters | *श* and *ष* are both sh: *शहर* (shahar; city), *भाषा* (bhāshā; language). *ष* is found only in words from Sanskrit, so for a sound sh you hear, *श* is the better guess. *ङ* and *ञ* are two more kinds of n; you will hardly ever see them alone. That is the whole alphabet. In a dictionary the letters stand in the order in which the mouth makes them, from the throat to the lips: क ख ग घ, च छ ज झ, ट ठ ड ढ, त थ द ध, प फ ब भ.
+- Letters that look alike | These are the pairs that beginners mix up most. Find the one detail that decides, and look for it every time you read.
+t: letters | how to tell them apart | words
+t: घ, ध | the line on top runs over the whole घ; ध has a gap and a small curl | घर = ghar, house / धन = dhan, wealth
+t: भ, म | भ has a gap and a curl at the top left; म is closed | भाई = bhāī, brother / माल = māl, goods
+t: थ, य | थ has a gap and a curl on top; य does not | थाली = thālī, metal plate / यार = yār, buddy
+t: ट, ठ, ढ | ट is open at the right; ठ is a closed circle; ढ curls in at its end | टोपी = ṭopī, cap / ठीक = ṭhīk, fine
+t: प, फ, ष | फ is a प with a curl on the right; ष is a प with a slash | पल = pal, moment / फल = phal, fruit
+t: ड, इ | the letter इ hangs from a longer neck and ends in a small tail | डाक = ḍāk, mail / इधर = idhar, over here
+- A short a beside h | Before *ह* the short a changes its color in everyday speech and sounds like the e of "bed": *शहर* is said sheher, *बहन* (bahan; sister) sounds like behen, *पहला* (pahlā; first) like pehlā and *छह* (chhah; six) like chhe. The spelling and our brackets keep the a. Copy the sound you hear.
+- Every noun is masculine or feminine | There is no "it" group. Many nouns in *-ā* are masculine and most in *-ī* are feminine, but others show nothing, so learn each noun with its gender. The word list marks it: (m) or (f).
+t: ending | masculine | feminine
+t: -ा | कमरा = kamrā, room; छाता = chhātā, umbrella | भाषा = bhāshā, language (few)
+t: -ी | पानी = pānī, water; हाथी = hāthī, elephant (few) | रोटी = roṭī, bread; चाबी = chābī, key
+t: a consonant | घर = ghar, house; फल = phal, fruit | किताब = kitāb, book; छत = chhat, roof
+t: another vowel | आलू = ālū, potato | चाय = chāy, tea
+- My tea, my house | The gender shows in the words around the noun. *मेरा*, *आपका* and adjectives in *-ā* change to *-ī* before or about a feminine noun: *मेरा घर छोटा है।* (merā ghar chhoṭā hai; My house is small), but *मेरी चाय मीठी है।* (merī chāy mīṭhī hai; My tea is sweet). Adjectives with another ending, such as *लाल* and *ठीक*, never change. *नया* becomes *नई* (naī). *मेरी* tells you about the thing, not about you: a man also says *मेरी चाय*.
+- Also, and OK | *भी* (bhī) is "also, too" and stands right after the word it belongs to: *दूध भी मीठा है।* (dūdh bhī mīṭhā hai) means "The milk is sweet too". *ठीक है* (ṭhīk hai) is the most useful phrase of all: "OK", "all right", "fine".
+d: Which of these words is "tea": चार or चाय? | चाय | chār is four
+d: Which of these words is "hand": साथ or हाथ? | हाथ | sāth is "with"
+d: Which of these words begins with a puff of air: पल or फल? | फल | फ is ph
+d: How does भाषा sound? Write it in Latin letters. | bhāshā | ष is sh
+d: How does शाम sound? Write it in Latin letters. | shām | evening
+d: What does दूध mean? (one word) | milk | dūdh
+d: What does मछली mean? (one word) | fish | machhlī
+d: यह ___ बेटी है। (मेरा) | मेरी | beṭī is feminine
+d: ___ घर छोटा है। (your, polite) | आपका | ghar is masculine
+d: चाबी बहुत ___ है। (छोटा) | छोटी | chābī is feminine
+d: मिठाई ___ है। (मीठा) | मीठी | miṭhāī is feminine
+d: टोपी ___ है। (नया) | नई | nayā becomes naī
+d: चाय मीठी है और दूध ___ मीठा है। (also) | भी | after the word it belongs to
+d: The house is small. | घर छोटा है | -
+d: My tea is sweet. | मेरी चाय मीठी है | both words agree with chāy
+d: This is your key. (polite) | यह आपकी चाबी है | -
+d: That is not my umbrella. | वह मेरा छाता नहीं है / वो मेरा छाता नहीं है | chhātā is masculine
+d: OK, brother. (भैया) | ठीक है, भैया | -
+ok: आशा, दीपक, टीन
+read: चोर!
+> शाम है। घर छोटा है। चाची रसोई में हैं। || It is evening. The house is small. Auntie is in the kitchen.
+> चाची: आशा! दीपक! मेरी मिठाई नहीं है! चोर! || Auntie: Asha! Deepak! My sweets are gone! Thief!
+> आशा: चाची, यह क्या है? यह रोटी आधी है! || Asha: Auntie, what is this? This bread is half gone!
+> चाची: और मेरा केला? केला भी नहीं है! || Auntie: And my banana? The banana is gone too!
+> दीपक: चोर चूहा है, चाची। || Deepak: The thief is a mouse, Auntie.
+> आशा: नहीं भैया, चूहा बहुत छोटा है। || Asha: No, brother, a mouse is very small.
+> चाची: ठीक है, चूहा नहीं। लेकिन यह शोर क्या है? || Auntie: OK, not a mouse. But what is this noise?
+> दीपक: चाची, वह... वह हाथ है? || Deepak: Auntie, that... is that a hand?
+> आशा: वह हाथ नहीं है, वह नाक है! चाची, बाहर हाथी है! || Asha: That is not a hand, that is a nose! Auntie, there's an elephant outside!
+> चाची: हाथी? ठीक है। मेरी मिठाई मीठी है, और हाथी भी मीठा है। || Auntie: An elephant? All right. My sweets are sweet, and the elephant is sweet too.
+q: What is missing? | Sweets and a banana | Milk and tea / A key and a cap / Rice and fish
+q: Who does Deepak suspect first? | A mouse | An elephant / His sister / A lion
+q: Why does Asha not agree? | A mouse is too small | A mouse doesn't like sweets / The door is closed / She saw the thief
+q: What does Deepak take for a hand? | A trunk | A key / A flower / A knife
+q: How does Auntie feel about the thief in the end? | She finds it sweet | She is afraid / She calls the police / She is angry with Asha
+talk: You show a friend around your home. Say what is small, new or old, whose tea, key and umbrella is whose, and get the feminine words right: my tea, my key, your bread.

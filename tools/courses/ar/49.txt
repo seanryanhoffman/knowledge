@@ -1,0 +1,86 @@
+name: A poem and a piece of prose
+goal: Read verses by al-Mutanabbi and a page by Gibran, and say in Arabic how a text works on you
+words: شِعْر, وَصَفَ, وَصْف, خَيَال, اِسْتِعَارَة, مَجَاز, رَمْزِيّ, أُسْلُوب, مَدَحَ, غَزَل, شَوْق, دَمْعَة, اِبْتِسَامَة, يَأْس, مَلَل, عَاطِفَة, وِجْدَان, بَطَل, مَعْرَكَة, هَزِيمَة, نَصْر, سَيْف, جَمَال, تَشْبِيه, نَاقِد, نَقْد, أَدِيب, دِيوَان, تَلَاشَى, طُمُوح, مَجْد, فَارِس, عَزَمَ, مَوْج, لُؤْلُؤ
+- Two voices, a thousand years apart | *الْمُتَنَبِّي* (died 965) is for many readers the greatest Arab poet. He praised princes and never forgot to praise himself. The poem here celebrates *سَيْفُ الدَّوْلَة*, the ruler of Aleppo, who rebuilt the border fortress of al-Hadath in 954 and beat a Byzantine army there. *جُبْرَان خَلِيل جُبْرَان* (1883-1931) left Lebanon for America as a boy. Before he wrote *The Prophet* in English, he gave Arabic prose a new, soft voice.
+- How a verse is built | A classical verse, *بَيْت* (the word for "house"), has two halves with a short pause between them, shown here by a slash. Each verse of a poem ends on the same rhyme, however long the poem is. Here it is *-ā-i-mu*: *الْمَكَارِمُ*, *الْعَظَائِمُ*, *نَائِمُ*. The last vowel is not dropped in verse but drawn out: *al-makārimū*. That is why it is written below.
+- The beat | Arabic meter counts long and short syllables, not stresses as English does. This poem is in *الطَّوِيل* (the long one). Speak the first half slowly, with the long syllables twice as long as the short ones: *ʿa-lā-qad-ri-ah-lil-ʿaz-mi-taʾ-til-ʿa-zā-ʾi-mū*. Now you hear why a poet cares about every case ending: without it the beat breaks.
+- Finding the subject | Verse moves the parts of a sentence around, and the endings tell you who does what. In *تَأْتِي الْعَزَائِمُ* the subject waits until the end, and the measure stands first: "In proportion to the resolute come the resolves." A line that seems to make no sense usually has its subject, the noun in *-u*, last. Look for it first.
+- One root, two sides | Al-Mutanabbi likes to set words of one root against each other. In English this has to be paraphrased; in Arabic you hear it at once.
+t: person | what comes from them | root
+t: أَهْلُ الْعَزْم (the resolute) | الْعَزَائِم (great resolves) | ع ز م
+t: الْكِرَام (the noble) | الْمَكَارِم (noble deeds) | ك ر م
+t: الصَّغِير (the small man) | صِغَارُهَا (the small ones of them) | ص غ ر
+t: الْعَظِيم (the great man) | الْعَظَائِم (great things) | ع ظ م
+- Words for the poem | They are rare today, but every Arab reader has met them in poems.
+t: word | meaning | word | meaning
+t: الْخَضَارِم | great, vast (armies) | الْحَدَث | al-Hadath, the fortress
+t: الْغَمَام | clouds | الْغُرّ | bright, white
+t: الْجَمَاجِم | skulls | الْجَوَازِم | words like لَمْ that cut the verb short
+t: الرَّدَى | death | جَفْن | eyelid
+t: كَلْمَى | wounded | وَضَّاح | radiant
+t: ثَغْر | mouth | الْأُحَيْدِب | name of a hill
+t: الْقَنَا | lances | الْمَنَايَا | deaths
+t: الْبِيض | swords ("the white ones") | الصَّوَارِم | the sharp ones
+- Words for the prose | Gibran builds with pairs: tear and smile, parting and meeting, each sentence a scale with two pans. He lets nature act like a person: the flower hugs, the cloud weeps.
+t: word | meaning | word | meaning
+t: الْكَآبَة | gloom | الْجَوَارِح | the limbs, the whole body
+t: أَبْنَاءُ بَجْدَتِي | people of my own kind | مُنْسَحِقُو الْقَلْب | the broken-hearted
+t: الْمُسْتَكْفُونَ | those who want nothing more | تَنَهُّدَة | sigh
+t: الْمَثَانِي وَالْمَثَالِث | strings of the lute | وِصَال | union of lovers
+t: الطُّلُول | hills (his use; else: ruins) | جَدْوَل، جَدَاوِل | brook
+- In Cairo: calling out | At a poetry evening or a concert the audience answers. Silence would mean that nobody was moved.
+t: Cairo | sound | meaning
+t: اللَّه! | aḷḷāāh! | How beautiful! (with a long *ā*, after a good line)
+t: يَا سَلَام! | ya salām! | Wonderful! (dry: Oh, really?)
+t: كَمَان مَرَّة! | kamān marra! | Once more!
+t: عَظَمَة عَلَى عَظَمَة! | ʿaẓama ʿala ʿaẓama! | Greatness upon greatness!
+d: عَلَى قَدْرِ أَهْلِ الْعَزْمِ تَأْتِي ___. (the subject, with its ending: "the resolves") | الْعَزَائِمُ / الْعَزَائِم | the noun in -u comes last
+d: وَتَصْغُرُ فِي عَيْنِ الْعَظِيمِ ___. (root ع ظ م: "the great things") | الْعَظَائِمُ / الْعَظَائِم | -
+d: وَقَفْتَ وَمَا فِي الْمَوْتِ ___ لِوَاقِفٍ. ("doubt") | شَكٌّ | -
+d: كَأَنَّكَ فِي جَفْنِ الرَّدَى وَهْوَ ___. ("asleep") | نَائِمُ / نَائِم | the image: death has closed its eye on him
+d: دَمْعَةٌ تُطَهِّرُ قَلْبِي، وَابْتِسَامَةٌ ___ مِنَ النَّاس. (أَدْنَى, present: "brings me closer") | تُدْنِينِي | -
+d: تَنَامُ الزَّهْرَةُ ___ شَوْقَهَا. (عَانَقَ, participle: "hugging") | مُعَانِقَةً | how she sleeps: -an
+d: اِسْتَخْدَمَ الشَّاعِرُ ___ جَمِيلًا. ("a simile", with its ending) | تَشْبِيهًا | the object: -an
+d: حَيَاةُ الْغُيُومِ فِرَاقٌ وَ___. ("meeting") | لِقَاء | -
+d: The poet praises the prince. (مَدَحَ, أَمِير; verb first) | يَمْدَحُ الشَّاعِرُ الْأَمِير | -
+d: This image moved me. (صُورَة, أَثَّرَ فِي) | أَثَّرَتْ فِيَّ هٰذِهِ الصُّورَة / هٰذِهِ الصُّورَةُ أَثَّرَتْ فِيَّ | فِي + ي = فِيَّ
+d: The cloud weeps like a human being. (بَكَى, مِثْل, إِنْسَان) | تَبْكِي الْغَيْمَةُ مِثْلَ إِنْسَان / الْغَيْمَةُ تَبْكِي مِثْلَ إِنْسَان / تَبْكِي الْغَيْمَةُ مِثْلَ الْإِنْسَان / الْغَيْمَةُ تَبْكِي مِثْلَ الْإِنْسَان | -
+d: I read the poem as if I heard music. (قَصِيدَة, كَأَنَّ, سَمِعَ, مُوسِيقَى) | قَرَأْتُ الْقَصِيدَةَ كَأَنَّنِي أَسْمَعُ مُوسِيقَى / قَرَأْتُ الْقَصِيدَةَ كَأَنِّي أَسْمَعُ مُوسِيقَى | -
+d: What does the smile symbolize? (رَمَزَ إِلَى) | إِلَى مَاذَا تَرْمُزُ الِابْتِسَامَة / إِلَامَ تَرْمُزُ الِابْتِسَامَة | the preposition moves to the front
+d: The style is simple, but the meaning is deep. (وَلٰكِنَّ) | الْأُسْلُوبُ بَسِيط، وَلٰكِنَّ الْمَعْنَى عَمِيق / الْأُسْلُوبُ بَسِيطٌ وَلٰكِنَّ الْمَعْنَى عَمِيق | -
+d: I want to live, not to be bored. (عَاشَ, لَا أَنْ, شَعَرَ بِـ, مَلَل) | أُرِيدُ أَنْ أَعِيشَ لَا أَنْ أَشْعُرَ بِالْمَلَل | -
+f: past : مَدَحَ, عَانَقَ, وَصَفَ
+f: present : بَكَى, ضَمَّ, وَصَفَ
+f: passive past : عَرَفَ, وَصَفَ, مَدَحَ
+read: سَيْفٌ، ثُمَّ غَيْمَة
+src: al-Mutanabbi (died 965), twelve verses from "ʿAlā qadri ahli l-ʿazm"; Gibran Khalil Gibran, preface to "A Tear and a Smile" (1914), complete; vowel signs added to the prose
+> عَلَى قَدْرِ أَهْلِ الْعَزْمِ تَأْتِي الْعَزَائِمُ / وَتَأْتِي عَلَى قَدْرِ الْكِرَامِ الْمَكَارِمُ || Resolves are as great as those who resolve, / and noble deeds are as great as the noble.
+> وَتَعْظُمُ فِي عَيْنِ الصَّغِيرِ صِغَارُهَا / وَتَصْغُرُ فِي عَيْنِ الْعَظِيمِ الْعَظَائِمُ || In a small man's eye the small ones are great, / and in a great man's eye the great ones are small.
+> يُكَلِّفُ سَيْفُ الدَّوْلَةِ الْجَيْشَ هَمَّهُ / وَقَدْ عَجَزَتْ عَنْهُ الْجُيُوشُ الْخَضَارِمُ || Sayf al-Dawla asks of his army what he himself aims at, / and vast armies have failed at that.
+> هَلِ الْحَدَثُ الْحَمْرَاءُ تَعْرِفُ لَوْنَهَا / وَتَعْلَمُ أَيُّ السَّاقِيَيْنِ الْغَمَائِمُ || Does al-Hadath, the red, still know its own color, / and know which of the two that watered it was the clouds?
+> سَقَتْهَا الْغَمَامُ الْغُرُّ قَبْلَ نُزُولِهِ / فَلَمَّا دَنَا مِنْهَا سَقَتْهَا الْجَمَاجِمُ || White clouds had watered it before he came; / when he drew near, it was watered by skulls.
+> بَنَاهَا فَأَعْلَى وَالْقَنَا يَقْرَعُ الْقَنَا / وَمَوْجُ الْمَنَايَا حَوْلَهَا مُتَلَاطِمُ || He built it, and built it high, while lance beat on lance, / and the waves of death clashed around it.
+> إِذَا كَانَ مَا تَنْوِيهِ فِعْلًا مُضَارِعًا / مَضَى قَبْلَ أَنْ تُلْقَى عَلَيْهِ الْجَوَازِمُ || If what you intend is a verb in the present, / it is past before a "not" can be put in front of it.
+> وَقَفْتَ وَمَا فِي الْمَوْتِ شَكٌّ لِوَاقِفٍ / كَأَنَّكَ فِي جَفْنِ الرَّدَى وَهْوَ نَائِمُ || You stood, when no one standing could doubt that he would die, / as if you were in the eyelid of death, and death asleep.
+> تَمُرُّ بِكَ الْأَبْطَالُ كَلْمَى هَزِيمَةً / وَوَجْهُكَ وَضَّاحٌ وَثَغْرُكَ بَاسِمُ || The heroes pass by you, wounded, beaten, / and your face is radiant, and your mouth smiles.
+> وَمَنْ طَلَبَ الْفَتْحَ الْجَلِيلَ فَإِنَّمَا / مَفَاتِيحُهُ الْبِيضُ الْخِفَافُ الصَّوَارِمُ || Whoever seeks a glorious conquest: / its keys are only the swords, white, light and sharp.
+> نَثَرْتَهُمُ فَوْقَ الْأُحَيْدِبِ كُلِّهِ / كَمَا نُثِرَتْ فَوْقَ الْعَرُوسِ الدَّرَاهِمُ || You scattered them over the whole of al-Uhaydib / as coins are scattered over a bride.
+> لَكَ الْحَمْدُ فِي الدُّرِّ الَّذِي لِيَ لَفْظُهُ / فَإِنَّكَ مُعْطِيهِ وَإِنِّيَ نَاظِمُ || Yours is the praise for these pearls, whose words are mine: / you are the one who gives them, and I only string them.
+> هٰكَذَا مَدَحَ الْمُتَنَبِّي أَمِيرَهُ. وَبَعْدَ أَلْفِ سَنَةٍ تَقْرِيبًا كَتَبَ جُبْرَانُ فِي أَمْرِيكَا هٰذِهِ الصَّفْحَة. لَا سَيْفَ فِيهَا وَلَا أَمِير، وَلٰكِنَّ الزَّهْرَةَ وَالْغَيْمَةَ تَشْعُرَانِ فِيهَا كَمَا يَشْعُرُ الْإِنْسَان. || That is how al-Mutanabbi praised his prince. Almost a thousand years later Gibran wrote this page in America. There is no sword in it and no prince, but in it the flower and the cloud feel as a human being feels.
+> أَنَا لَا أُبَدِّلُ أَحْزَانَ قَلْبِي بِأَفْرَاحِ النَّاس، وَلَا أَرْضَى أَنْ تَنْقَلِبَ الدُّمُوعُ الَّتِي تَسْتَدِرُّهَا الْكَآبَةُ مِنْ جَوَارِحِي وَتَصِيرَ ضَحِكًا. أَتَمَنَّى أَنْ تَبْقَى حَيَاتِي دَمْعَةً وَابْتِسَامَة: || I would not exchange the sorrows of my heart for the joys of the crowd, nor would I have the tears that sadness draws from every part of me turn into laughter. I wish my life to remain a tear and a smile:
+> دَمْعَةٌ تُطَهِّرُ قَلْبِي وَتُفْهِمُنِي أَسْرَارَ الْحَيَاةِ وَغَوَامِضَهَا، وَابْتِسَامَةٌ تُدْنِينِي مِنْ أَبْنَاءِ بَجْدَتِي وَتَكُونُ رَمْزَ تَمْجِيدِي الْآلِهَة؛ || a tear that cleanses my heart and makes me understand the secrets and riddles of life, and a smile that brings me closer to my own kind and is a sign of my praise of the gods;
+> دَمْعَةٌ أُشَارِكُ بِهَا مُنْسَحِقِي الْقَلْب، وَابْتِسَامَةٌ تَكُونُ عُنْوَانَ فَرَحِي بِوُجُودِي. || a tear with which I join those of broken heart, and a smile that is a sign of my joy in being alive.
+> أُرِيدُ أَنْ أَمُوتَ شَوْقًا وَلَا أَحْيَا مَلَلًا. أُرِيدُ أَنْ تَكُونَ فِي أَعْمَاقِ نَفْسِي مَجَاعَةٌ لِلْحُبِّ وَالْجَمَال؛ || I would rather die of longing than live in boredom. I want there to be in the depths of my soul a hunger for love and beauty;
+> لِأَنِّي نَظَرْتُ فَرَأَيْتُ الْمُسْتَكْفِينَ أَشْقَى النَّاسِ وَأَقْرَبَهُمْ مِنَ الْمَادَّة، وَأَصْغَيْتُ فَسَمِعْتُ تَنَهُّدَاتِ الْمُشْتَاقِ الْمُتَمَنِّي أَعْذَبَ مِنْ رَنَّاتِ الْمَثَانِي وَالْمَثَالِث. || for I looked and saw that those who want nothing more are the most wretched of people and the closest to mere matter, and I listened and heard that the sighs of one who longs and wishes are sweeter than the notes of the lute.
+> يَأْتِي الْمَسَاءُ فَتَضُمُّ الزَّهْرَةُ أَوْرَاقَهَا وَتَنَامُ مُعَانِقَةً شَوْقَهَا، وَعِنْدَمَا يَأْتِي الصَّبَاحُ تَفْتَحُ شَفَتَيْهَا لِاقْتِبَالِ قُبْلَةِ الشَّمْس. فَحَيَاةُ الْأَزْهَارِ شَوْقٌ وَوِصَال، دَمْعَةٌ وَابْتِسَامَة. || Evening comes, and the flower folds its petals and sleeps, hugging its longing, and when morning comes it opens its lips to receive the kiss of the sun. So the life of flowers is longing and union, a tear and a smile.
+> تَتَبَخَّرُ مِيَاهُ الْبَحْرِ وَتَتَصَاعَدُ ثُمَّ تَجْتَمِعُ وَتَصِيرُ غَيْمَة، وَتَسِيرُ فَوْقَ الطُّلُولِ وَالْأَوْدِيَةِ حَتَّى إِذَا مَا لَاقَتْ نَسَمَاتٍ لَطِيفَةً تَسَاقَطَتْ بَاكِيَةً نَحْوَ الْحُقُول، || The waters of the sea evaporate and rise, then gather and become a cloud, and it travels over hills and valleys until it meets gentle breezes and falls weeping toward the fields,
+> وَانْضَمَّتْ إِلَى الْجَدَاوِلِ وَرَجَعَتْ إِلَى الْبَحْرِ مَوْطِنِهَا. حَيَاةُ الْغُيُومِ فِرَاقٌ وَلِقَاء، دَمْعَةٌ وَابْتِسَامَة. || joins the brooks and returns to the sea, its home. The life of clouds is parting and meeting, a tear and a smile.
+> كَذَا النَّفْسُ تَنْفَصِلُ عَنِ الرُّوحِ الْعَامِّ وَتَسِيرُ فِي عَالَمِ الْمَادَّة، وَتَمُرُّ كَغَيْمَةٍ فَوْقَ جِبَالِ الْأَحْزَانِ وَسُهُولِ الْأَفْرَاح، فَتَلْتَقِي بِنُسَيْمَاتِ الْمَوْتِ فَتَرْجِعُ إِلَى حَيْثُ كَانَتْ، || So too the soul parts from the spirit of all things and travels in the world of matter, and passes like a cloud over the mountains of sorrow and the plains of joy, until it meets the breezes of death and returns to where it was,
+> إِلَى بَحْرِ الْمَحَبَّةِ وَالْجَمَال، إِلَى اللَّه. || to the sea of love and beauty, to God.
+q: مَاذَا يَقُولُ الْبَيْتُ الثَّانِي عَنِ الرَّجُلِ الْعَظِيم؟ | تَبْدُو لَهُ الْأُمُورُ الْعَظِيمَةُ صَغِيرَة | يَخَافُ مِنَ الْأُمُورِ الصَّغِيرَة / لَا يَرَى الْأُمُورَ الصَّغِيرَة / يُحِبُّ أَنْ يَكُونَ صَغِيرًا
+q: بِمَاذَا يُشَبِّهُ الْمُتَنَبِّي مَا يَنْوِيهِ الْأَمِير؟ | بِفِعْلٍ مُضَارِع | بِغَيْمَةٍ بَيْضَاء / بِعَرُوس / بِجَيْشٍ نَائِم
+q: كَيْفَ كَانَ وَجْهُ الْأَمِيرِ فِي الْمَعْرَكَة؟ | كَانَ يَبْتَسِمُ | كَانَ حَزِينًا / كَانَ خَائِفًا / كَانَ نَائِمًا
+q: مَنْ هُمْ أَشْقَى النَّاسِ فِي رَأْيِ جُبْرَان؟ | مَنْ لَا يَتَمَنَّوْنَ شَيْئًا | مَنْ يَبْكُونَ كَثِيرًا / مَنْ يَمُوتُونَ شَوْقًا / مَنْ يَعِيشُونَ قُرْبَ الْبَحْر
+q: إِلَى أَيْنَ تَرْجِعُ الْغَيْمَةُ فِي النِّهَايَة؟ | إِلَى الْبَحْر | إِلَى الْجَبَل / إِلَى السَّمَاء / إِلَى الصَّحْرَاء
+talk: Choose one image from the poem or the prose, read it aloud and tell the tutor what you see, what it means and why it does or does not move you. Then translate it into English together and talk about what gets lost.
+ok: الْمُتَنَبِّي, وَهْوَ, تُدْنِينِي, مُعَانِقَةً, بِالْمَلَل, الْخَضَارِمُ, الْجَوَازِمُ, نَثَرْتَهُمُ, الْأُحَيْدِبِ, جَوَارِحِي, بَجْدَتِي, مَلَلًا, الْمُسْتَكْفِينَ, تَنَهُّدَاتِ, الْمُتَمَنِّي, وَالْمَثَالِث, بِنُسَيْمَاتِ, مُتَلَاطِمُ

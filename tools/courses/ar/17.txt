@@ -1,0 +1,68 @@
+name: Wanting to, having to
+goal: Say what you want to do, must do and can do, and why
+words: نَوَى, فَضَّلَ, رَفَضَ, سَمَحَ, وَجَبَ, لَا بُدَّ, قَرَّرَ, تَمَنَّى, خَافَ, حُلْم, نَصِيحَة, رَغْبَة, لِكَيْ, كَيْ, لَازِم, مُسَاعَدَة, فُرْصَة, وَظِيفَة, شَهَادَة, أَمَلَ2, اِسْتَمَرَّ, تَوَقَّفَ, كَرِهَ, حِمَار, حَاجَة, نَجَحَ, فَشِلَ, صَرَخَ, دَخَّنَ, مِسْكِين
+- "To go" is "that I go" | English says "I want to go". Arabic has no such "to" form; it says "I want that I go": *أُرِيدُ أَنْ أَذْهَبَ*. After *أَنْ* comes a verb in the present that names its own person, so both verbs change together: *نُرِيدُ أَنْ نَذْهَبَ* (we want to go), *يُرِيدُ أَنْ يَذْهَبَ* (he wants to go). *أُرِيدُ أَذْهَبُ* without *أَنْ* is a dialect sentence, not standard.
+- The verb after أَنْ | You know these forms already: they are the ones after *لَنْ*. The final *-u* becomes *-a*, and *-na* falls off. The name for this form is the subjunctive.
+t: person | he writes, normally | after أَنْ
+t: أَنَا | أَكْتُبُ | أَنْ أَكْتُبَ
+t: أَنْتَ | تَكْتُبُ | أَنْ تَكْتُبَ
+t: أَنْتِ | تَكْتُبِينَ | أَنْ تَكْتُبِي
+t: هُوَ | يَكْتُبُ | أَنْ يَكْتُبَ
+t: نَحْنُ | نَكْتُبُ | أَنْ نَكْتُبَ
+t: أَنْتُمْ | تَكْتُبُونَ | أَنْ تَكْتُبُوا
+t: هُمْ | يَكْتُبُونَ | أَنْ يَكْتُبُوا
+- Wanting something from others | Here Arabic is easier than English. Change the person of the second verb and you are done: *أُرِيدُ أَنْ تَذْهَبَ* (I want you to go), *تُرِيدُ أُمِّي أَنْ أَدْرُسَ* (My mother wants me to study). There is no "me" or "you" between the two verbs.
+- Must | *يَجِبُ أَنْ* means "it is necessary that" and never changes; the person is in the second verb: *يَجِبُ أَنْ أَعْمَلَ* (I must work), *يَجِبُ أَنْ تَعْمَلِي* (you must work, to a woman). *لَا بُدَّ أَنْ* is a stronger "there is no way around it". "Not to" melts into *أَلَّا*: *يَجِبُ أَلَّا تَخَافَ* (You must not be afraid). For "don't have to" say *لَيْسَ ضَرُورِيًّا أَنْ*.
+- Can | *أَسْتَطِيعُ أَنْ* is "I am able to" and changes with the person. *يُمْكِنُ أَنْ* is "it is possible to", and an ending on it says for whom: *يُمْكِنُنِي أَنْ أُسَاعِدَكَ* (I can help you). A polite request is *هَلْ يُمْكِنُ أَنْ تُسَاعِدَنِي؟* (Can you help me?, to a man).
+t: person | can
+t: أَنَا | أَسْتَطِيعُ
+t: أَنْتَ، هِيَ | تَسْتَطِيعُ
+t: أَنْتِ | تَسْتَطِيعِينَ
+t: هُوَ | يَسْتَطِيعُ
+t: نَحْنُ | نَسْتَطِيعُ
+t: هُمْ | يَسْتَطِيعُونَ
+- Many verbs open this door | Liking, trying, deciding, preferring, hoping and refusing all take *أَنْ*: *أُحِبُّ أَنْ أَطْبُخَ* (I like to cook), *حَاوَلْنَا أَنْ نَنَامَ* (We tried to sleep), *قَرَّرَتْ أَنْ تُسَافِرَ* (She decided to travel). So do *قَبْلَ أَنْ* (before) and *بَعْدَ أَنْ* (after), but *بَعْدَ أَنْ* likes the past: *بَعْدَ أَنْ أَكَلْنَا* (after we ate).
+- In order to | "To" with a purpose is another word: *لِـ*, *كَيْ* or *لِكَيْ*, with the same verb form and no *أَنْ*: *أَدْرُسُ لِأَنْجَحَ* (I study in order to succeed), *جَاءَ لِيَرَانَا* (He came to see us), *ذَهَبْتُ إِلَى السُّوق لِكَيْ أَشْتَرِيَ خُبْزًا* (I went to the market to buy bread).
+- In Cairo: I want, I must, can I | There is no *أَنْ* at all; the two verbs stand side by side. "I want" is *عَايِز* for a man and *عَايْزَة* for a woman, "must" is *لَازِم*, "can" is *مُمْكِن*.
+t: Egyptian | sound | meaning
+t: عَايِز أَرُوح | ʿāyiz arūḥ | I want to go (a man)
+t: عَايْزَة أَرُوح | ʿayza arūḥ | I want to go (a woman)
+t: لَازِم أَمْشِي | lāzim amshi | I have to leave
+t: مُمْكِن تِسَاعِدْنِي؟ | mumkin tisaʿidni? | Can you help me? (to a man)
+d: أُرِيدُ ___ أَشْرَبَ الْمَاء. (to) | أَنْ | -
+d: أُرِيدُ أَنْ ___ إِلَى الْبَيْت. (ذَهَبَ, I) | أَذْهَبَ | the second verb names the person too
+d: يُرِيدُ أَخِي أَنْ ___ الطِّبّ. (دَرَسَ) | يَدْرُسَ | he ... he
+d: هَلْ تُرِيدِينَ أَنْ ___ مَعَنَا؟ (أَكَلَ) | تَأْكُلِي | -īna loses its -na
+d: يُرِيدُونَ أَنْ ___ الدَّرْس. (فَهِمَ) | يَفْهَمُوا | -ūna loses its -na
+d: أُرِيدُ أَنْ ___ الْبَاب يَا سَمِير. (فَتَحَ, you) | تَفْتَحَ | wanting it from someone else
+d: ___ أَنْ أَعْمَلَ الْيَوْمَ. (must) | يَجِبُ | never changes
+d: يَجِبُ أَنْ ___ مُبَكِّرًا، يَا لَيْلَى. (نَامَ: تَنَامِينَ) | تَنَامِي | -
+d: نَحْنُ لَا ___ أَنْ نَسْمَعَ شَيْئًا. (can: اِسْتَطَاعَ) | نَسْتَطِيعُ | -
+d: يَجِبُ ___ تَخَافَ. (not to) | أَلَّا | أَنْ + لَا
+d: أَدْرُسُ الْعَرَبِيَّة لِكَيْ ___ مَعَ النَّاس. (تَكَلَّمَ) | أَتَكَلَّمَ | purpose
+d: غَسَلْنَا أَيْدِيَنَا قَبْلَ أَنْ ___. (أَكَلَ) | نَأْكُلَ | قَبْلَ أَنْ + the same form
+d: I want to sleep. | أُرِيدُ أَنْ أَنَامَ / أَنَا أُرِيدُ أَنْ أَنَامَ | -
+d: I want you to help me. (to a man) | أُرِيدُ أَنْ تُسَاعِدَنِي / أَنَا أُرِيدُ أَنْ تُسَاعِدَنِي / أُرِيدُكَ أَنْ تُسَاعِدَنِي | -
+d: We must go now. (يَجِبُ) | يَجِبُ أَنْ نَذْهَبَ الْآنَ / الْآنَ يَجِبُ أَنْ نَذْهَبَ / يَجِبُ عَلَيْنَا أَنْ نَذْهَبَ الْآنَ | -
+d: She decided to live in Beirut. (سَكَنَ) | قَرَّرَتْ أَنْ تَسْكُنَ فِي بَيْرُوت / هِيَ قَرَّرَتْ أَنْ تَسْكُنَ فِي بَيْرُوت | -
+d: I can't open the window. (اِسْتَطَاعَ) | لَا أَسْتَطِيعُ أَنْ أَفْتَحَ النَّافِذَة / أَنَا لَا أَسْتَطِيعُ أَنْ أَفْتَحَ النَّافِذَة / لَا أَسْتَطِيعُ أَنْ أَفْتَحَ الشُّبَّاك | -
+d: They like to play soccer. (أَحَبَّ: يُحِبُّونَ) | يُحِبُّونَ أَنْ يَلْعَبُوا كُرَة الْقَدَم / هُمْ يُحِبُّونَ أَنْ يَلْعَبُوا كُرَة الْقَدَم | -
+f: subjunctive : كَتَبَ, ذَهَبَ, فَهِمَ, سَاعَدَ, نَامَ
+read: جُحَا وَالْحِمَار
+> كَانَ جُحَا وَابْنُهُ فِي الطَّرِيق إِلَى السُّوق. كَانَ جُحَا يَرْكَبُ الْحِمَار، وَالِابْن يَمْشِي وَرَاءَهُ. || Juha and his son were on the way to the market. Juha was riding the donkey, and the son was walking behind him.
+> قَالَتِ امْرَأَة: «يَا رَجُل، الْوَلَد تَعْبَان! يَجِبُ أَنْ يَرْكَبَ هُوَ!» || A woman said: "Man, the boy is tired! He should be the one to ride!"
+> فَنَزَلَ جُحَا وَرَكِبَ الْوَلَد. بَعْدَ قَلِيل قَالَ رَجُل عَجُوز: «يَا وَلَد، كَيْفَ تَرْكَبُ وَأَبُوكَ يَمْشِي؟ يَجِبُ أَنْ تَنْزِلَ!» || So Juha got off and the boy got on. A little later an old man said: "Boy, how can you ride while your father walks? You must get off!"
+> قَالَ جُحَا: «لَا بَأْسَ. يُمْكِنُ أَنْ نَرْكَبَ مَعًا.» فَرَكِبَا مَعًا. || Juha said: "No problem. We can ride together." So they rode together.
+> صَرَخَ رَجُل فِي الشَّارِع: «مِسْكِين هٰذَا الْحِمَار! هَلْ تُرِيدَانِ أَنْ يَمُوتَ؟» || A man in the street shouted: "This poor donkey! Do you two want it to die?"
+> فَنَزَلَا وَقَرَّرَا أَنْ يَمْشِيَا وَرَاءَ الْحِمَار. || So they got off and decided to walk behind the donkey.
+> ضَحِكَ الْأَوْلَاد: «عِنْدَهُمَا حِمَار، وَلَا يُرِيدَانِ أَنْ يَرْكَبَا!» || The children laughed: "They have a donkey, and they don't want to ride!"
+> قَالَ الِابْن: «مَاذَا يُمْكِنُ أَنْ نَفْعَلَ الْآنَ يَا أَبِي؟ هَلْ يَجِبُ أَنْ نَحْمِلَ الْحِمَار؟» || The son said: "What can we do now, Father? Do we have to carry the donkey?"
+> قَالَ جُحَا: «لَا يَا ابْنِي. أَرَدْتُ أَنْ تَتَعَلَّمَ دَرْسًا: لَا نَسْتَطِيعُ أَنْ نَفْعَلَ مَا يُرِيدُ كُلّ النَّاس.» || Juha said: "No, my son. I wanted you to learn a lesson: we can't do what everybody wants."
+> ثُمَّ رَكِبَ جُحَا الْحِمَار وَذَهَبَا إِلَى السُّوق. || Then Juha got on the donkey and the two of them went to the market.
+> وَيَقُولُ الْعَرَب: «رِضَا النَّاس غَايَة لَا تُدْرَكُ.» || And the Arabs say: "Pleasing people is a goal that is never reached."
+q: Who rides the donkey at the start? | Juha | The son / Both of them / Nobody
+q: Why does the old man complain? | The father walks while the boy rides | The donkey is tired / The boy is singing / They are going too fast
+q: What does the man in the street say? | The donkey will die | The boy must walk / The market is closed / The donkey is too expensive
+q: Why do the children laugh? | Nobody is riding the donkey | Juha fell down / Juha is carrying the donkey / The donkey ran away
+q: What does the son learn? | You can't please everyone | Donkeys are strong / Never go to the market / Old men are always right
+talk: You have two free days in Cairo, and your friend has different ideas. Say what you want to do, what you must do before you travel home, and what you can't do, and agree on a plan.

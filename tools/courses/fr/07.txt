@@ -1,0 +1,70 @@
+name: Going places
+goal: Say where you are going and how, what you are going to do, and ask the way
+words: aller, venir, revenir, visiter, tourner, continuer, à, du, en, gare, aéroport, train, avion, métro, bus, vélo, bateau, taxi, pied, billet, voyage, valise, vacances, église, musée, cinéma, plage, mer, montagne, campagne, banque, pharmacie, place, pont, coin, rue, gauche, droite, droit, loin, près, côté, devant, derrière, entre, là-bas, village, plan, parc, toilettes, supermarché, en face de, jusqu'à, entrer, partir
+- To go: aller | It ends in *-er* but follows no rule. It answers "I go" and "I'm going" alike: *Je vais à Paris*. You already know it from *Comment allez-vous ?*, because French "goes" well where English "is" well: *Je vais bien*.
+t: person | aller | sound | meaning
+t: je | vais | veh | I go
+t: tu | vas | va | you go (one friend)
+t: il, elle, on | va | va | he, she goes; we go
+t: nous | allons | noo-za-lohⁿ | we go
+t: vous | allez | voo-za-lay | you go (polite, or several)
+t: ils, elles | vont | vohⁿ | they go
+- To the: au, à la, à l', aux | *À* is "to" and also "at". Together with *le* it always becomes *au*, and with *les* it becomes *aux*, both said (oh). *À la* and *à l'* stay as they are. To a person's home or business it is *chez*: *chez Paul* (to Paul's place), *chez le médecin* (to the doctor's), *chez moi* (home).
+t: noun | to the | from the
+t: le marché | au marché | du marché
+t: la plage | à la plage | de la plage
+t: l'école | à l'école | de l'école
+t: les toilettes | aux toilettes | des toilettes
+- What you are going to do | *Aller* plus the plain verb is the everyday future, just like English "going to": *Je vais manger* (I'm going to eat). There is no extra word between the two; English speakers like to add *à*. To say no, wrap *ne ... pas* around *aller* only: *Je ne vais pas manger*. "Let's go!" is *On y va !* (oh-nee-va).
+- To come: venir | *Je viens de Chicago* (zhuh vyaⁿ) means "I come from Chicago" and is the usual way to say where you are from. *De* melts with *le* and *les* here too: *Elle vient du Canada*, *Il vient des États-Unis*. With a feminine country there is no article: *Je viens de France*. *Revenir* (to come back) goes the same way.
+t: person | venir | sound
+t: je | viens | vyaⁿ
+t: tu | viens | vyaⁿ
+t: il, elle, on | vient | vyaⁿ
+t: nous | venons | vuh-nohⁿ
+t: vous | venez | vuh-nay
+t: ils, elles | viennent | vyen
+- How you travel | If you sit inside, use *en*: *en train*, *en voiture*, *en avion*, *en métro*. If your own legs do the work, use *à*: *à pied* (on foot), *à vélo*. French has no special verb for "to fly" somewhere or "to drive" somewhere. You go there: *Je vais à Nice en avion* (I'm flying to Nice).
+- Where is it? | Some of these words need *de*, and then *de* melts as usual: *à côté du cinéma*, *en face de la gare*. Others stand alone: *devant la gare*.
+t: with de | English | without de | English
+t: à côté de | next to | devant | in front of
+t: en face de | across from | derrière | behind
+t: près de | near | entre | between
+t: loin de | far from | sur, sous | on, under
+- Asking the way | Start with *Pardon, madame*, then *Où est la gare ?* or *Pour aller à la gare, s'il vous plaît ?* The answer may be *Vous continuez tout droit, vous tournez à gauche au coin de la rue, et c'est à droite.* Mind one pair: *tout droit* (too drwa) is "straight ahead", but *à droite* (a drwat) is "to the right". The t you hear sends you around the corner.
+d: Je ___ à la gare. (aller) | vais | -
+d: Où est-ce que tu ___ ? (aller) | vas | -
+d: Nous ___ au cinéma. (aller) | allons | -
+d: Mes amis ___ à la plage. (aller) | vont | -
+d: Elle va ___ marché. (to the) | au | à + le
+d: Les enfants vont ___ école à pied. (to the) | à l' | before a vowel
+d: Je reviens ___ bureau. (from the) | du | de + le
+d: Vous ___ d'où ? (venir) | venez | -
+d: Mes parents ___ demain. (venir) | viennent | now you hear the n
+d: Ce soir, je vais ___ Paul. (to Paul's place) | chez | a person: chez
+d: L'hôtel est à côté ___ cinéma. (of the) | du | -
+d: Tu vas au travail ___ vélo ? (by) | à / en | your own legs: à
+d: We're going to eat. (use on) | On va manger | nothing between the two verbs
+d: I'm going to Paris by train. | Je vais à Paris en train / Je vais en train à Paris / Je vais à Paris par le train / Je prends le train pour Paris | -
+d: I'm not going to work tomorrow. (the verb) | Je ne vais pas travailler demain / Demain, je ne vais pas travailler / Je vais pas travailler demain | ne ... pas around aller only
+d: She comes from Canada. | Elle vient du Canada | le Canada, so du
+d: You turn left. (to a stranger) | Vous tournez à gauche | -
+d: The bank is across from the church. | La banque est en face de l'église | -
+f: present : aller, venir, revenir
+ok: Karim
+read: À Rome en métro
+> Camille: Karim, où est-ce que tu vas samedi ? || Camille: Karim, where are you going on Saturday?
+> Karim: Le matin, je vais à Rome. || Karim: In the morning I'm going to Rome.
+> Camille: À Rome ? En avion ? || Camille: To Rome? By plane?
+> Karim: Non ! Après, je vais à Liège et à Anvers. || Karim: No! Afterwards I'm going to Liège and Anvers (Antwerp).
+> Camille: En Belgique ? Mais c'est très loin de Rome ! || Camille: To Belgium? But that's very far from Rome!
+> Karim: Non, Anvers est tout près. Et le soir, je vais à Danube. || Karim: No, Antwerp is very close. And in the evening I'm going to Danube.
+> Camille: Mais tu n'as pas de voiture ! || Camille: But you don't have a car!
+> Karim: Je vais voyager en métro. Rome, Liège, Anvers et Danube sont des stations de métro à Paris ! || Karim: I'm going to travel by metro. Rome, Liège, Anvers and Danube are metro stations in Paris!
+> Camille: Ah, d'accord ! Et dimanche, où est-ce que tu vas ? || Camille: Oh, okay! And where are you going on Sunday?
+> Karim: Dimanche, on va à Europe, toi et moi. C'est à côté de la gare Saint-Lazare. || Karim: On Sunday we're going to Europe, you and I. It's next to the Saint-Lazare train station.
+q: How does Karim travel? | By metro | By plane / By car / On foot
+q: Why is Camille surprised at first? | The places are far from each other | Karim hates trips / Rome is closed on Saturday / Karim has no money
+q: What do Rome, Liège, Anvers and Danube have in common? | They are metro stations in Paris | They are in Italy / They are hotels / They are rivers
+q: What is Europe in the last line? | A station near Saint-Lazare | A museum / A travel agency / The continent
+talk: You are planning a weekend with a friend. Say where you are going, how you are getting there and three things you are going to do; then stop a stranger in the street and ask the way to the train station.

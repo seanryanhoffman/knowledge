@@ -1,0 +1,67 @@
+name: Where the stress goes: c'est ... qui
+goal: Put the weight on the right word, and build sentences the way French people really speak them
+words: vedette, cinéaste, scénariste, méconnu, filmer, hommage, notoriété, injustice, comédien, archives, décor, tournage, réalisateur, attribuer, studio, muet, chou, fée, oubli, oublié, rétablir, talentueux, initiative, projeter, projection, naturel, assistant, dater, mademoiselle, légende
+- French can't raise its voice | English stresses whatever word it likes: "MY brother did it", "I did it YESTERDAY". French can't, because its stress always falls on the last syllable of a group. So it moves the word instead, or builds a frame around it: *C'est mon frère qui l'a fait, C'est hier que je l'ai fait*. If you only say *mon frère* louder, you sound foreign.
+- The frame | *C'est ... qui* holds the subject, *c'est ... que* holds everything else. A preposition moves into the frame with its word: *C'est à toi que je parle*, not *c'est toi que je parle à*. After *qui* the verb agrees with the person in the frame, as you saw in unit 24.
+t: plain sentence | what is stressed | the frame
+t: Marie a gagné. | Marie | C'est Marie qui a gagné.
+t: J'ai vu Paul. | Paul | C'est Paul que j'ai vu.
+t: Je parle à Léa. | à Léa | C'est à Léa que je parle.
+t: Nous partons demain. | demain | C'est demain que nous partons.
+t: Je suis resté pour ça. | pour ça | C'est pour ça que je suis resté.
+t: Vous avez raison. | vous | C'est vous qui avez raison.
+- What I like is ... | *Ce qui* and *ce que* open the frame for a whole idea, and *c'est* comes back after the comma: *Ce que j'aime, c'est le silence* (What I like is the silence), *Ce qui m'énerve, c'est qu'il ne répond jamais* (What annoys me is that he never answers). With *de* it is *ce dont*: *Ce dont j'ai besoin, c'est de dormir*. English says "is" once. French needs *c'est*, with its *ce*.
+- First the topic, then the news | Listen to any conversation in a café: *Ton frère, il est où ? Moi, le café, j'adore ça. Ces clés, elles sont à qui ?* The speaker names the topic, stops for a moment, and then says something about it, with a pronoun that points back. It is not sloppy. It is how spoken French is built, and you will sound far more natural once you do it.
+- Or the topic at the end | The pronoun can come first and the noun afterward, as a reminder: *Je le connais, ce type* (I know that guy), *Il est bon, ton gâteau* (Your cake is good), *C'est cher, Paris*. For a thing in general the pronoun is *ça* or *ce*: *C'est beau, la mer*. In a letter, go back to the plain order.
+- *Moi, je* and *moi-même* | *Moi, je pense que...* sounds boastful in English ("me, I think") but is normal in French. It only says "for my part". *Lui* and *eux* can even replace *il* and *ils*: *Lui sait tout, eux ne savent rien*. For "myself, himself" as a stress use *-même*: *Le directeur a répondu lui-même*. Compare *même le directeur a répondu* (even the director answered).
+- What good writers do | In writing the weight often falls on the end, so the subject is held back: *Dans la cour jouaient trois enfants*. After *peut-être* and *sans doute* at the head of a sentence, verb and pronoun change places: *Peut-être viendra-t-elle*. After *aussi* they do the same, and then *aussi* means "and so": *Il pleuvait. Aussi sommes-nous restés*. In speech you say *Peut-être qu'elle viendra*.
+- Only, and the very | *Ne ... que* puts all the weight on what follows *que*: *Je n'aime que toi* (I love only you). *Il n'y a que lui qui sache* says that nobody else knows. And *si* can set up a reason: *Si je suis venu, c'est pour te voir* (The reason I came is to see you). No doubt is meant here at all.
+d: C'est moi qui ___ raison. (avoir, present) | ai | agrees with moi
+d: C'est ___ toi que je parle. (parler à) | à | the preposition moves into the frame
+d: C'est demain ___ nous partons. (link word) | que | not the subject
+d: Ce ___ m'énerve, c'est le bruit. (what) | qui | subject
+d: Ce ___ j'ai besoin, c'est de dormir. (avoir besoin de) | dont | -
+d: Ce que j'aime ici, ___ le silence. (is) | c'est | -
+d: Ton frère, je ___ connais bien. (pronoun) | le | points back
+d: Moi, le fromage, j'adore ___. (in general) | ça | -
+d: Peut-être ___-t-elle demain. (venir, future) | viendra | peut-être first: inversion
+d: Le ministre a répondu lui-___. (himself) | même | -
+d: Si je suis venu, c'est ___ te voir. (in order to) | pour | -
+d: It was Marie who won. (c'est, gagner, passé composé) | C'est Marie qui a gagné | -
+d: It's you I'm waiting for. (tu, attendre) | C'est toi que j'attends | attendre takes no pour
+d: That's why I stayed. (a man speaking; pour ça, rester) | C'est pour ça que je suis resté | -
+d: What I like is the sea. (ce que, aimer) | Ce que j'aime, c'est la mer | -
+d: I know that guy. (ce type at the end, after a comma) | Je le connais, ce type | -
+d: Where is your car? (tu; put "ta voiture" first, end with où) | Ta voiture, elle est où ? | -
+d: You're the one who decides. (vous, décider) | C'est vous qui décidez | -
+f: present : décider, projeter, attribuer, rétablir
+f: passé composé : disparaître, découvrir, obtenir
+read: C'est elle qui tournait
+> Demandez à un ami qui a inventé le cinéma. C'est aux frères Lumière qu'il pensera, ou peut-être à Méliès. || Ask a friend who invented the movies. It's the Lumière brothers he will think of, or perhaps Méliès.
+> Ce qu'il ne vous dira sans doute pas, c'est le nom d'Alice Guy. || What he probably won't tell you is the name of Alice Guy.
+> En 1894, elle a vingt et un ans, et c'est comme secrétaire qu'elle entre dans une maison qui vend des appareils photo. Un des employés s'appelle Léon Gaumont. || In 1894 she is twenty-one, and it is as a secretary that she joins a firm that sells cameras. One of the employees is named Léon Gaumont.
+> L'année suivante, Gaumont devient le patron, et les images commencent à bouger. || The following year Gaumont becomes the boss, and pictures begin to move.
+> On filme alors des trains, des soldats, des ouvriers. Tout cela, Alice le trouve un peu ennuyeux. || At that time people film trains, soldiers, workers. All of that Alice finds a little boring.
+> Ce qu'elle voudrait, elle, c'est raconter des histoires. Elle demande la permission d'essayer. || What she would like is to tell stories. She asks permission to try.
+> Son patron la lui donne, à condition que le courrier n'en souffre pas. || Her boss gives it to her, on condition that the mail doesn't suffer.
+> C'est ainsi qu'en 1896, avec un décor peint et de faux choux, elle tourne « La Fée aux choux » : une fée y découvre des bébés dans un jardin. || And so it is that in 1896, with a painted set and fake cabbages, she shoots "The Cabbage Fairy": in it a fairy discovers babies in a garden.
+> Le courrier, lui, a dû attendre. || As for the mail, it must have had to wait.
+> Pendant dix ans, c'est elle qui dirige la production de Gaumont : des drames, des comédies, des poursuites, et même des films sonores, bien avant le parlant. || For ten years she is the one who runs production at Gaumont: dramas, comedies, chases, and even films with sound, long before the talkies.
+> En 1907, elle se marie et part pour les États-Unis. Là-bas, elle crée son propre studio. || In 1907 she marries and leaves for the United States. There she creates her own studio.
+> Au mur, pour les comédiens, un grand panneau de deux mots : « Be Natural ». Soyez naturels. || On the wall, for the actors, a big sign of two words: "Be Natural".
+> Puis tout s'écroule : les dettes, le divorce, le studio vendu. En 1922, elle rentre en France avec ses deux enfants. || Then everything collapses: debts, divorce, the studio sold. In 1922 she returns to France with her two children.
+> Du travail, elle en cherche partout. Personne ne se souvient d'elle. || Work she looks for everywhere. Nobody remembers her.
+> Mais le pire, ce n'est pas l'oubli. Le pire, c'est qu'on écrit l'histoire du cinéma, et que ses films y sont, sous d'autres noms. || But the worst thing is not being forgotten. The worst thing is that the history of cinema is being written, and that her films are in it, under other names.
+> « La Fée aux choux » ? C'est un employé de Gaumont qui l'aurait tournée. « La Vie du Christ », avec ses décors immenses ? On l'attribue à l'un de ses assistants. || "The Cabbage Fairy"? It was supposedly an employee of Gaumont's who shot it. "The Life of Christ", with its immense sets? It is credited to one of her assistants.
+> Alors, à plus de soixante-dix ans, elle se remet au courrier. Des lettres, elle en écrit à des historiens, à des musées, à tous ceux qui conservent des films. || So, at over seventy, she goes back to the mail. Letters she writes to historians, to museums, to everyone who preserves films.
+> Un historien accepte de la recevoir. Elle lui montre ses papiers, et il corrige son livre, en partie. || A historian agrees to see her. She shows him her papers, and he corrects his book, in part.
+> En 1955, la France lui donne la Légion d'honneur. Elle meurt en 1968, dans le New Jersey, à quatre-vingt-quatorze ans. || In 1955 France gives her the Legion of Honor. She dies in 1968, in New Jersey, at ninety-four.
+> Ses films, elle les a cherchés jusqu'au bout. C'est après sa mort qu'on en a retrouvé beaucoup, dans des archives du monde entier. || Her films she looked for to the end. It was after her death that many of them were found, in archives all over the world.
+> Il ne leur manquait qu'une chose : son nom. || They lacked only one thing: her name.
+q: Que faisait Alice Guy quand elle a commencé chez Gaumont ? | Elle était secrétaire | Elle était comédienne / Elle vendait des choux / Elle peignait des décors
+q: À quelle condition a-t-elle pu tourner ? | Que le courrier soit fait | Qu'elle paie les décors / Qu'elle filme des trains / Qu'elle change de nom
+q: Que lisait-on sur le panneau de son studio ? | Soyez naturels | Silence, on tourne / Interdit d'entrer / La Fée aux choux
+q: Qu'est-ce qui était pire que l'oubli ? | On attribuait ses films à d'autres | Ses films étaient trop courts / Elle n'aimait plus le cinéma / On avait détruit son studio
+q: Quand a-t-on retrouvé beaucoup de ses films ? | Après sa mort | En 1922 / En 1896 / Quand elle dirigeait son studio
+talk: You and a friend cooked a dinner that everyone praised, and your friend is taking all the credit. Set the record straight: say who did what, what annoys you, and what you want now.
+ok: Lumière, Méliès, Alice, Guy, Léon, Gaumont, États-Unis, Be, Natural, Christ, Légion, New, Jersey, Léa

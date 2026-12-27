@@ -1,0 +1,65 @@
+name: What it's like
+goal: Describe people, things and the weather
+words: 太, 非常, 真, 有点, 比较, 特别, 怎么样, 高, 低, 矮, 长, 短, 新, 旧, 老, 快, 慢, 多, 少, 重, 轻, 胖, 瘦, 美, 不错, 坏, 干净, 脏, 舒服, 开心, 快乐, 方便, 简单, 安静, 天气, 热, 冷, 暖和, 凉快, 度, 太阳, 晴天, 阴天, 下雨, 下雪, 刮风, 雨, 雪, 风, 云, 春天, 夏天, 秋天, 冬天, 山, 树, 冰淇淋, 难过, 奇怪, 安全
+- An adjective is its own verb | *我 很 累* (wǒ hěn lèi) is "I'm tired": "tired" itself does the work of the verb, and *是* stays out. The *很* (hěn) is hardly "very" here; it fills the empty place before the adjective. Without it, a short sentence sounds like a comparison: *哥哥 高，弟弟 矮* (gēge gāo, dìdi ǎi, the older one is tall, the younger one is short). "Not" replaces *很*: *我 不 累*.
+- How much? | Take out *很* and you can turn the volume up or down. *太* (tài) needs *了* (le) at the end: *太 贵 了！* (tài guì le, too expensive!). It is also used for praise: *太 好 了！* (tài hǎo le, Great!) *有点* (yǒudiǎn, "a bit") is for things you don't like: *有点 冷* (yǒudiǎn lěng), but not "a bit beautiful".
+t: Chinese | pinyin | meaning
+t: 不 冷 | bù lěng | not cold
+t: 不 太 冷 | bù tài lěng | not very cold
+t: 有点 冷 | yǒudiǎn lěng | a bit cold (unpleasant)
+t: 很 冷 | hěn lěng | cold
+t: 真 冷！ | zhēn lěng | really cold!
+t: 非常 冷 | fēicháng lěng | very, extremely cold
+t: 太 冷 了！ | tài lěng le | too cold!
+- Ask with yes and no side by side | Besides *吗* there is a second kind of question: say the word, then *不* and the word again. *冷 不 冷？* (lěng bù lěng) is "cold, not cold?", that is, "Is it cold?" It works with verbs as well: *你 去 不 去？* (nǐ qù bù qù, Are you going?). With *有* it is *有没有*. Never add *吗* to such a question. In the middle, *不* is short and light.
+- What's it like? | *怎么样* (zěnmeyàng) at the end asks for an opinion: *北京 怎么样？* (Běijīng zěnmeyàng, What's Beijing like?). *今天 天气 怎么样？* (jīntiān tiānqì zěnmeyàng, What's the weather like today?) It is also a friendly way to suggest something: *我们 一起 吃饭，怎么样？* (How about eating together?)
+- The weather | *天气* (tiānqì) is the weather, and it is a thing you can describe: *今天 天气 很 好* (The weather is good today). For rain, snow and wind use verbs, with no "it": *下雨* (xiàyǔ, "falls rain"), *下雪* (xiàxuě, "falls snow"), *刮风* (guāfēng, "blows wind"). *北京 冬天 常常 刮风* (Běijīng dōngtiān chángcháng guāfēng, It's often windy in Beijing in winter). Temperatures are in Celsius: *三十 度* (sānshí dù) is 86 °F, and *零下 五 度* (língxià wǔ dù, five below zero) is 23 °F.
+- Adjectives before a noun | A short adjective goes straight before its noun: *新 手机* (xīn shǒujī, a new phone), *大 房子* (dà fángzi, a big house). With two syllables, or with a word like *很* in front, it needs *的*: *漂亮 的 花* (piàoliang de huā, beautiful flowers), *很 大 的 房子* (hěn dà de fángzi, a very big house). *多* (duō) and *少* (shǎo) are special: "many people" is *很 多 人* (hěn duō rén), and you can also turn it around: *人 很 多*.
+- Sound: learn the melody of the whole word | Most words have two syllables, so there are only about twenty melodies in the whole language. Learn one word for each and say new words like it. A word with tones 1 and 4 always goes like *天气*: hold, then fall.
+t: tones | word | pinyin | meaning
+t: 1 + 1 | 春天 | chūntiān | spring
+t: 1 + 4 | 天气 | tiānqì | weather
+t: 2 + 1 | 晴天 | qíngtiān | sunny day
+t: 2 + 4 | 学校 | xuéxiào | school
+t: 3 + 1 | 北京 | Běijīng | Beijing
+t: 3 + 4 | 好看 | hǎokàn | good-looking
+t: 4 + 1 | 夏天 | xiàtiān | summer
+t: 4 + 3 | 下雨 | xiàyǔ | to rain
+t: 4 + 4 | 现在 | xiànzài | now
+- Characters: water, ice, fire and rain | Three drops at the left, 氵, mean water: *河* (hé, river), *海* (hǎi, sea), *洗* (xǐ, to wash). Two drops, 冫, mean ice: *冷* (cold), *凉* in *凉快* (cool), *冰* (bīng, ice). Four little flames at the foot, 灬, are a fire, as in *热* (rè, hot). *雨* (rain) shows drops falling from a cloud, and it sits on top of *雪* (snow). And look closely at three relatives: *大* (big), *太* (too, with one dot more), *天* (sky, with one line more).
+d: 今天 ___ 热。 (It's hot today: the word that usually stands here) | 很 | no 是 before an adjective
+d: 这个 太 贵 ___！ (This is too expensive!) | 了 | 太 ... 了
+d: 今天 冷 ___ 冷？ (Is it cold today?) | 不 | the word, 不, the word
+d: 北京 的 冬天 ___？ (what's it like) | 怎么样 | -
+d: 这个 房间 ___ 大。 (not very; two words) | 不 太 | -
+d: 我 哥哥 很 ___。 (tall) | 高 | -
+d: 今天 ___ 冷，我 不 舒服。 (a bit) | 有点 / 有点儿 / 有 一点 | for things you don't like
+d: 她 有 很 漂亮 ___ 花。 (She has very beautiful flowers.) | 的 | 很 + adjective + 的 + noun
+d: I'm tired. | 我 很 累 / 我 累 / 我 累 了 / 我 好 累 | -
+d: The weather is good today. | 今天 天气 很 好 / 今天 的 天气 很 好 / 今天 天气 不错 / 今天 天气 很 不错 / 今天 天气 好 | -
+d: It's too hot! | 太 热 了 / 今天 太 热 了 / 天气 太 热 了 | -
+d: Chinese isn't hard. | 中文 不 难 / 汉语 不 难 | 不 replaces 很
+d: Is your room big? (to a friend; without 吗) | 你 的 房间 大 不 大 / 你 房间 大 不 大 | -
+d: I have a new phone. | 我 有 一 个 新 手机 / 我 有 一 部 新 手机 / 我 有 新 手机 / 我 有 个 新 手机 / 我 有 一 个 新 的 手机 | short adjective, no 的
+d: What's the weather like tomorrow? | 明天 天气 怎么样 / 明天 的 天气 怎么样 / 明天 天气 如何 | -
+d: There are many people here. | 这儿 人 很 多 / 这里 人 很 多 / 这儿 有 很 多 人 / 这里 有 很 多 人 / 这儿 的 人 很 多 / 这里 的 人 很 多 | -
+d: She is extremely pretty. (use 非常) | 她 非常 漂亮 / 她 非常 好看 / 她 非常 美 | -
+f: pinyin : 天气, 冷, 热, 暖和, 下雪, 舒服
+ok: 哈尔滨[Hā’ěrbīn], 暖气[nuǎnqì]
+read: 上海 和 哈尔滨
+> 王明 的 妈妈 住 在 哈尔滨。 冬天，她 常常 打电话 找 儿子。 || Wang Ming's mother lives in Harbin. In winter she often calls her son.
+> 妈妈: 上海 的 天气 怎么样？ 冷 不 冷？ || Mom: What's the weather like in Shanghai? Is it cold?
+> 王明: 有点 冷，今天 六 度。 哈尔滨 呢？ || Wang Ming: A bit cold, it's six degrees today. And in Harbin?
+> 妈妈: 零下 二十 度，外面 下雪，风 也 很 大。 || Mom: Twenty below, it's snowing outside, and there's a strong wind too.
+> 王明: 太 冷 了！ 妈妈，你 冷 不 冷？ || Wang Ming: That's too cold! Mom, are you cold?
+> 妈妈: 不 冷！ 家里 有 暖气，二十五 度，非常 暖和。 我 现在 吃 冰淇淋。 || Mom: No! There's heating at home, it's twenty-five degrees, really warm. I'm eating ice cream right now.
+> 王明: 冰淇淋？ 我 在 家 穿 三 件 毛衣！ || Wang Ming: Ice cream? I'm wearing three sweaters at home!
+> 妈妈: 你 家里 多少 度？ || Mom: How many degrees is it in your home?
+> 王明: 八 度。 上海 的 老 房子 没有 暖气。 || Wang Ming: Eight. Old apartments in Shanghai have no heating.
+> 妈妈: 太 冷 了！ 你 来 哈尔滨，怎么样？ 这儿 暖和！ || Mom: That's too cold! How about coming to Harbin? It's warm here!
+q: How cold is it outside in Harbin? | Twenty below zero | Six degrees / Eight degrees / Five below zero
+q: Why isn't the mother cold? | Her home is well heated | She is wearing three sweaters / It is summer / She lives in Shanghai
+q: What is she doing during the call? | Eating ice cream | Cooking / Playing in the snow / Drinking tea
+q: Why is Wang Ming cold at home? | His building has no heating | His window is broken / He is sick / It is snowing in Shanghai
+q: What does the mother suggest? | That he comes to the warm north | That he buys a sweater / That she comes to Shanghai / That he eats something hot
+talk: A friend from a very different climate calls you on video. Compare the weather and the temperature where you both are, describe your home, and say what is too hot, too cold or just right.

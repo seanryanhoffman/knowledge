@@ -3,6 +3,7 @@ name: Latin
 native: Latīna
 lang: la
 speech: it-IT
+how: the classical Latin of Cicero’s time
 english first: 0
 goal: From your first word to reading Caesar, Cicero, Vergil and Ovid in their own words, and saying things yourself.
 time: 3,000 words in 40 units. Those words cover about four in five words of the Roman authors. At an hour a day, expect one to two years to the first real texts and three or more to read easily.

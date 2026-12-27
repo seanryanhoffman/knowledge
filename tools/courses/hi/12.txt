@@ -1,0 +1,63 @@
+name: To me it is pleasing
+goal: Say what you like, want, know and feel
+words: शौक़, पसंदीदा, मज़ा, डर, नींद, ग़ुस्सा, चिंता, उम्मीद, शर्म, अफ़सोस, इच्छा, ज़ुकाम, खाँसी, तबीयत, तैरना, शतरंज, कविता, उर्दू, पंजाबी, बंगाली, दिलचस्प, बोर, मुझे नहीं पता, कला, शाकाहारी, सादा, सहेली, मुलाक़ात, चाहना, ठंड
+- Things come to you | In English "I" like, know and feel. In Hindi many of these things happen to you, so the person takes *को*: *मुझे चाय पसंद है* is word for word "to me tea pleasing is". The person is not the subject any more, and the verb does not look at the person. Saying *मैं चाय पसंद है* is the most common beginner's mistake.
+t: who | to that person
+t: मैं | मुझे
+t: तुम | तुम्हें
+t: आप | आपको
+t: यह, वह | इसे, उसे
+t: हम | हमें
+t: ये, वे | इन्हें, उन्हें
+t: राहुल, मीना | राहुल को, मीना को
+- Liking | The thing you like is the subject, so the verb follows it: *मुझे यह गाना पसंद है*, but *मुझे ये जूते पसंद हैं* (I like these shoes). For something you like doing, put the plain verb: *मुझे तैरना पसंद है* (I like swimming). *अच्छा लगना* says nearly the same, a little warmer, and here *अच्छा* and *लगता* follow the thing: *मुझे दिल्ली अच्छी लगती है*, *मुझे ये फूल अच्छे लगते हैं*.
+- Hunger, cold and fear with लगना | *लगना* means that something touches you. *मुझे भूख लगी है* is "I'm hungry", *मुझे प्यास लगी है* "I'm thirsty", *मुझे ठंड लग रही है* "I'm cold". What you are afraid of takes *से*: *मुझे कुत्तों से डर लगता है* (I'm afraid of dogs). With *कि* it gives an opinion: *मुझे लगता है कि वह बीमार है* (I think he is sick).
+- What comes to you: आना | A skill is something that comes to you: *मुझे हिंदी आती है* (I know Hindi), *उसे तैरना आता है* (He knows how to swim). Many feelings come as well: *मुझे नींद आ रही है* (I'm sleepy), *मुझे ग़ुस्सा आता है* (I get angry), *बहुत मज़ा आ रहा है* (This is a lot of fun). *मुझे तुम्हारी याद आती है* means "I miss you": your memory comes to me.
+- Four ways to know | English has one "know". Hindi asks what kind of knowing it is, and only knowing a person has *मैं* as the subject.
+t: what you know | Hindi | English
+t: a fact | मुझे पता है। मुझे मालूम है। | I know.
+t: a person, a place | मैं मीना को जानता हूँ। | I know Meena.
+t: a skill, a language | मुझे उर्दू आती है। | I know Urdu.
+t: what you remember | मुझे उसका नाम याद है। | I remember his name.
+- Wanting | For a thing you want, use *मुझे ... चाहिए*: *मुझे पानी चाहिए*. For something you want to do, use the plain verb with *चाहना*, and *मैं* is the subject again: *मैं उर्दू सीखना चाहती हूँ* (I want to learn Urdu). *मैं चाय चाहता हूँ* is understood, but nobody orders tea that way.
+- Fevers, worries and hopes | What you cannot hold in your hand is also "to you", with a simple *है*: *मुझे बुख़ार है* (I have a fever), *उसे ज़ुकाम है* (She has a cold), *माँ को चिंता है* (Mother is worried), *मुझे उम्मीद है कि तुम ठीक हो* (I hope that you are well). Compare *मेरे पास फ़ोन है* for things you own and carry.
+d: ___ चाय पसंद है। (मैं) | मुझे / मुझको | to me
+d: ___ क्रिकेट बहुत पसंद है। (वह) | उसे / उसको | to him, to her
+d: मुझे ये जूते पसंद ___। (होना) | हैं | the shoes are the subject
+d: सीता ___ ठंड लग रही है। (to) | को | -
+d: राहुल को उर्दू ___ है। (आना) | आती | उर्दू is feminine
+d: मुझे दिल्ली बहुत अच्छी ___ है। (लगना) | लगती | दिल्ली is feminine
+d: मुझे कुत्तों ___ डर लगता है। (of) | से | -
+d: मुझे नींद ___ है। (आना, right now) | आ रही | नींद is feminine
+d: मैं मीना को ___। (know, a woman speaking) | जानती हूँ | a person: मैं and जानना
+d: हमें ___ आता है। (how to swim) | तैरना | the plain verb
+d: I'm hungry. (भूख) | मुझे भूख लगी है / मुझे भूख लग रही है | -
+d: I don't know. (पता) | मुझे नहीं पता / मुझे नहीं पता है / मुझे पता नहीं / मुझे पता नहीं है | a fact
+d: Do you like Indian food? (आप, पसंद) | क्या आपको भारतीय खाना पसंद है? / क्या आपको हिंदुस्तानी खाना पसंद है? / आपको भारतीय खाना पसंद है? / आपको हिंदुस्तानी खाना पसंद है? | -
+d: I think that he is sick. (लगना) | मुझे लगता है कि वह बीमार है / मुझे लगता है कि वो बीमार है / मुझे लगता है वह बीमार है / मुझे लगता है वो बीमार है | -
+d: I want tea. | मुझे चाय चाहिए | a thing: चाहिए
+d: I want to learn Urdu. (a man speaking) | मैं उर्दू सीखना चाहता हूँ | something to do: चाहना
+d: I have a fever. | मुझे बुख़ार है | not मेरे पास
+d: We are having fun. (मज़ा) | हमें मज़ा आ रहा है | मज़ा is masculine
+f: present : जानना, चाहना, समझना, सोचना
+ok: माँएँ
+read: पहली मुलाक़ात
+> अनिल और निशा एक रेस्तराँ में बैठे हैं। यह उनकी पहली मुलाक़ात है। उनकी माँएँ सहेलियाँ हैं। || Anil and Nisha are sitting in a restaurant. This is their first meeting. Their mothers are friends.
+> निशा: मेरी माँ कहती हैं कि आपको पुराना संगीत बहुत पसंद है। || Nisha: My mother says that you like old music very much.
+> अनिल: जी... हाँ। और आपको? || Anil: Well ... yes. And you?
+> निशा: मुझे भी। और मुझे मालूम है कि आपको सादा खाना अच्छा लगता है। || Nisha: Me too. And I know that you like plain food.
+> अनिल: अच्छा? जी, बिल्कुल। || Anil: Really? Yes, absolutely.
+> खाना आता है: दाल और सलाद। अनिल को नींद आ रही है। निशा को भूख लगी है, लेकिन उसे दाल पसंद नहीं है। || The food comes: lentils and salad. Anil is sleepy. Nisha is hungry, but she doesn't like lentils.
+> अचानक अनिल हँसता है। || Suddenly Anil laughs.
+> अनिल: मुझे लगता है कि हमारी माँएँ हमें नहीं जानतीं। मुझे पुराना संगीत पसंद नहीं है। मुझे सादा खाना भी अच्छा नहीं लगता! || Anil: I think that our mothers don't know us. I don't like old music. I don't like plain food either!
+> निशा: सच? मुझे भी नहीं! मुझे कबाब चाहिए। || Nisha: Really? Me neither! I want kebabs.
+> अनिल: मुझे एक जगह मालूम है। क्या आपको तीखा खाना पसंद है? || Anil: I know a place. Do you like spicy food?
+> अब दोनों सड़क पर खड़े हैं और कबाब खा रहे हैं। उन्हें बहुत मज़ा आ रहा है। || Now both are standing in the street and eating kebabs. They are having a lot of fun.
+> रात को माँ पूछती हैं: "तुम्हें लड़का कैसा लगता है?" || At night Mother asks: "How do you like the boy?"
+> निशा हँसती है: "माँ, अब मुझे पुराना संगीत बहुत पसंद है।" || Nisha laughs: "Mom, now I like old music very much."
+q: How do Anil and Nisha come to meet? | Their mothers are friends | They work together / They like the same music / They are neighbors
+q: What does Nisha feel while the food is on the table? | She is hungry, but doesn't like it | She is sleepy / She is cold / She is afraid
+q: What does Anil think about the mothers? | They don't know their children | They cook badly / They love old music / They are angry
+q: Where do the two have fun? | In the street, eating kebabs | At a concert / At Nisha's house / In the restaurant
+q: What does Nisha really mean at the end? | She likes Anil | She wants to learn music / She is angry with her mother / She doesn't want to meet him again
+talk: You are at dinner with a new friend. Find out what each of you likes and doesn't like, what you know how to do, what you are afraid of, and what you want to learn this year.

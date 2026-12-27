@@ -1,0 +1,60 @@
+name: Burst out, blurt out, finish off
+goal: Color a verb with पड़ना, उठना, बैठना, डालना and रखना
+words: चौंकना, भड़कना, उखाड़ना, कबाड़, फ़ालतू, गड्ढा, लड़खड़ाना, झपटना, बिखरना, पिटना, दंग, शर्मिंदा, शर्मिंदगी, पागलपन, चीरना, कुचलना, घबराहट, सिसकना, बिलखना, उलटना, भगाना, निगलना, झुँझलाना, मिटना, खंडहर, सदमा, राज़, जुआ, ज़ोर से, डराना, तबाह, बिखेरना, थप्पड़
+- Second verbs with a feeling | *जाना*, *लेना* and *देना* after a verb say how an action ends (*आ गया*, *खा लिया*, *भेज दिया*). Five more say how it feels: sudden, foolish, violent, on purpose. The first verb is bare, the second is conjugated and loses its own meaning: *वह रो पड़ी* has nothing to do with falling.
+t: second verb | what it adds | example
+t: पड़ना | it bursts out | वह रो पड़ी।
+t: उठना | it flares up | वह चिल्ला उठा।
+t: बैठना | foolishly, with regret | मैं कह बैठा।
+t: डालना | thoroughly, ruthlessly | उसने पढ़ डाला।
+t: रखना | done and kept that way | मैंने कह रखा है।
+- पड़ना: it bursts out | It goes with laughing, crying and setting out: *सब हँस पड़े* (Everyone burst out laughing), *बच्चा रो पड़ा* (The child burst into tears), *हम सुबह निकल पड़े* (We set out in the morning). You didn't plan it; it came over you. *किसी पर टूट पड़ना* is "to fall upon someone, attack".
+- उठना: it flares up | It goes with cries, fear, light and joy, often with *अचानक*: *वह बोल उठी* (She spoke up suddenly), *उसका चेहरा चमक उठा* (His face lit up), *सारा शहर जाग उठा* (The whole city came awake). *रो पड़ना* is tears that break through, *चिल्ला उठना* a cry that shoots up.
+- बैठना: what have I done | Use it for things done without thinking and regretted at once: *मैं उसे सच बता बैठा* (I went and told him the truth), *वह अपनी नौकरी खो बैठा* (He managed to lose his job), *यह तुम क्या कर बैठे!* (What have you gone and done!). It is a gentle way to admit a mistake.
+- डालना: finish it off | Something is done completely, with force or in one go: *उसने एक रात में पूरी किताब पढ़ डाली* (He tore through the whole book in one night), *उन्होंने सारे पेड़ काट डाले* (They cut down all the trees), *मार डालना* (to kill). It can sound cruel, so don't use it for small, friendly things.
+- रखना: done and still so | *मैंने टिकट ख़रीद रखे हैं* says that you bought the tickets and have them ready. *किसने तुम्हें यह बता रखा है?* is "Who has put that into your head?" Use it with *है* or *था* for things arranged in advance.
+- With or without ने | *डालना* and *रखना* take *ने* and follow the object: *मैंने सारे ख़त फाड़ डाले*. *पड़ना*, *उठना* and *बैठना* take none, even with an object: *वह सब कुछ खो बैठा*. All of these fall away when nothing happened: *उसने नहीं पढ़ा*, not *पढ़ डाला* with *नहीं*.
+d: चुटकुला सुनकर सब लोग ___ पड़े। (हँसना) | हँस | the bare verb
+d: यह ख़बर सुनकर माँ रो ___। (पड़ना) | पड़ीं / पड़ी | पड़ीं shows respect
+d: ग़ुस्से में मैं कुछ ग़लत कह ___। (I regret it, a man speaking) | बैठा | -
+d: उसने एक रात में पूरी किताब पढ़ ___। (डालना) | डाली | like किताब
+d: डर के मारे बच्चा चिल्ला ___। (उठना) | उठा | -
+d: हम सुबह पाँच बजे घर से ___ पड़े। (निकलना) | निकल | -
+d: मैंने सारे पुराने ख़त फाड़ ___। (डालना) | डाले | like ख़त, several
+d: राहुल जुए में सारे पैसे खो ___। (foolishly) | बैठा | no ने: like राहुल
+d: ___ सारे पेड़ काट डाले। (वे) | उन्होंने | डालना takes ने
+d: रात को सारा शहर चमक ___। (उठना) | उठा | -
+d: मैंने सबको पहले से बता ___ है। (I keep it that way) | रखा | -
+d: The child burst into tears. (बच्चा, पड़ना) | बच्चा रो पड़ा | -
+d: I burst out laughing. (पड़ना, a woman speaking) | मैं हँस पड़ी / मैं ज़ोर से हँस पड़ी | no ने
+d: What have you done! (तुम, यह, करना, बैठना, to a man) | यह तुम क्या कर बैठे! / तुम यह क्या कर बैठे! | -
+d: Suddenly Meena spoke up. (बोलना, उठना) | अचानक मीना बोल उठी / मीना अचानक बोल उठी | -
+d: They killed the snake. (साँप, डालना) | उन्होंने साँप को मार डाला / उन्होंने साँप मार डाला | -
+d: I have bought two tickets already. (ख़रीदना, रखना) | मैंने दो टिकट ख़रीद रखे हैं / मैंने पहले से दो टिकट ख़रीद रखे हैं / मैंने दो टिकट पहले से ख़रीद रखे हैं | -
+f: simple past : पड़ना, उठना, बैठना, डालना
+ok: विक्रम, कबाड़ी
+read: पुराना रेडियो
+> दादा जी के कमरे में एक पुराना रेडियो पड़ा था, जो बीस साल से नहीं बजा था। || In Grandfather's room lay an old radio that hadn't played for twenty years.
+> दीवाली से पहले विक्रम ने पूरे घर की सफ़ाई कर डाली। गली में एक कबाड़ी आवाज़ दे रहा था। || Before Diwali Vikram cleaned the whole house from top to bottom. In the lane a junk dealer was calling.
+> विक्रम ने सारी फ़ालतू चीज़ें निकालीं और दो सौ रुपये में बेच डालीं, रेडियो भी। || Vikram took out all the useless things and sold them off for two hundred rupees, the radio too.
+> शाम को दादा जी ने पूछा, "मेरा रेडियो कहाँ है?" || In the evening Grandfather asked, "Where is my radio?"
+> "वह कबाड़? मैंने उसे बेच दिया," विक्रम हँसकर बोला। || "That junk? I sold it," said Vikram, laughing.
+> दादा जी का चेहरा सफ़ेद पड़ गया। "यह तू क्या कर बैठा!" वे चिल्ला उठे। "उसमें मेरे पचास हज़ार रुपये थे!" || Grandfather's face turned white. "What have you gone and done!" he cried out. "My fifty thousand rupees were in it!"
+> दादी चौंक पड़ीं। "कौन-से पचास हज़ार? मुझे तो आपने कभी नहीं बताया!" || Grandmother was startled. "Which fifty thousand? You never told me!"
+> दादा जी चुप हो गए। ग़ुस्से में वे अपना सबसे पुराना राज़ खोल बैठे थे। || Grandfather fell silent. In his anger he had gone and given away his oldest secret.
+> विक्रम जूते पहने बिना ही निकल पड़ा। बारिश हो रही थी, और वह दो बार गिरते-गिरते बचा। || Vikram rushed out without even putting on shoes. It was raining, and twice he almost fell.
+> आख़िर में उसे चौराहे पर कबाड़ी मिला। रेडियो खुला पड़ा था। || At last he found the junk dealer at the crossroads. The radio lay open.
+> "मैंने इसे खोल डाला," कबाड़ी ने कहा, "और इसमें से यह निकला। मैं आप ही के घर आ रहा था।" || "I took it apart," said the junk dealer, "and this came out of it. I was just on my way to your house."
+> उसने विक्रम के हाथ में एक थैली रख दी। विक्रम ख़ुशी से रो पड़ा और उसे घर ले आया। || He put a small bag into Vikram's hand. Vikram burst into tears of joy and brought him home.
+> दादा जी ने थैली खोली। अंदर पाँच-पाँच सौ के नोट थे, सब पूरे। || Grandfather opened the bag. Inside there were five-hundred notes, none missing.
+> दादी ने एक नोट उठाया, उसे ध्यान से देखा और हँस पड़ीं। || Grandmother picked up a note, looked at it carefully and burst out laughing.
+> "ये पुराने नोट हैं! ये तो 2016 में ही बंद हो गए थे। अब इनसे एक चाय भी नहीं मिलेगी।" || "These are old notes! They were withdrawn back in 2016. Now they won't even buy you one tea."
+> एक पल के लिए सब चुप रहे। फिर दादा जी भी हँस पड़े। || For a moment everyone was silent. Then Grandfather burst out laughing too.
+> "और रेडियो?" कबाड़ी ने पूछा। "इसे मैं ठीक कर सकता हूँ।" || "And the radio?" asked the junk dealer. "I can repair it."
+> "कर दो," दादी बोलीं। "अब इसमें से कम से कम गाने तो निकलेंगे।" || "Do that," said Grandmother. "Now at least songs will come out of it."
+q: विक्रम ने रेडियो क्यों बेचा? | उसे लगा कि वह कबाड़ है | उसे पैसे चाहिए थे / दादा जी ने कहा था / दादी को रेडियो पसंद नहीं था
+q: दादी क्यों चौंक पड़ीं? | उन्हें पैसों के बारे में पता नहीं था | रेडियो बजने लगा / विक्रम गिर गया / कबाड़ी घर में था
+q: कबाड़ी ने थैली का क्या किया? | उसने वह लौटा दी | उसने वह बेच दी / उसने वह छिपा ली / उसने वह फेंक दी
+q: पैसे बेकार क्यों थे? | वे नोट बंद हो चुके थे | वे फट गए थे / वे नक़ली थे / वे भीग गए थे
+q: आख़िर में रेडियो का क्या होगा? | कबाड़ी उसे ठीक करेगा | दादा जी उसे तोड़ेंगे / विक्रम उसे फिर बेचेगा / दादी उसे छिपाएँगी
+talk: Tell a friend about a terrible day on which you said something foolish, lost something, and suddenly had to laugh or cry. Your friend asks what you went and did next.

@@ -1,0 +1,81 @@
+name: Making your case
+goal: Give a short talk, build an argument, grant a point, disagree politely and draw a conclusion
+words: بُرْهَان, اِفْتِرَاض, فَرَضِيَّة, اِسْتَنْتَجَ, اِسْتِنْتَاج, إِقْنَاع, جَدَل, جَدَلِيّ, جَادَلَ, اِعْتَرَضَ, اِعْتِرَاض, مُتَنَاقِض, نَقِيض, خُلَاصَة, بَدِيهِيّ, مَنْطِقِيّ, مَوْضُوعِيّ, مَوْضُوعِيَّة, مُحَايِد, تَحَيُّز, مُتَعَصِّب, مِعْيَار, جَوْهَرِيّ, سَطْحِيّ, وُضُوح, مُبَرِّر, بَرَّرَ, دَحَضَ, أَيَّدَ, تَأْيِيد, مِنَصَّة, مِحْوَر, تَطَرَّقَ, مُقَارَنَة, عَلَى صَعِيدِ, قَنَاعَة, حَمَاس, إِحْصَائِيّ, مُقْتَنِع
+- Opening | Say what you will talk about and into how many parts it falls. Listeners expect this map. *أَوَدُّ أَنْ أَتَحَدَّثَ الْيَوْمَ عَنْ* (I would like to talk today about), *سَأَتَطَرَّقُ إِلَى ثَلَاثِ نِقَاط* (I will touch on three points). Then number them: *أَوَّلًا*, *ثَانِيًا*, *ثَالِثًا*, *أَخِيرًا*. They all end in *-an*, because they say how you proceed.
+- How sure are you? | Pick the phrase that matches your certainty. After *أَنَّ* comes a noun in *-a* or a pronoun, never a verb. That is the most common slip of English speakers: not *أَعْتَقِدُ أَنَّ يَجِبُ* but *أَعْتَقِدُ أَنَّهُ يَجِبُ*.
+t: strength | Arabic | meaning
+t: certain | لَا شَكَّ فِي أَنَّ | there is no doubt that
+t: firm | أَنَا مُقْتَنِعٌ بِأَنَّ | I am convinced that (a man)
+t: normal | أَرَى أَنَّ، فِي رَأْيِي | I think that, in my opinion
+t: careful | يَبْدُو لِي أَنَّ | it seems to me that
+t: open | مِنَ الْمُحْتَمَلِ أَنْ | it is possible that (+ verb in -a)
+- Giving proof | *وَالدَّلِيلُ عَلَى ذٰلِكَ أَنَّ* (the proof of this is that) is the hinge between a claim and a fact. An example starts with *عَلَى سَبِيلِ الْمِثَال* or simply *مَثَلًا*. Numbers "point": *تُشِيرُ الْأَرْقَامُ إِلَى أَنَّ* (the figures show that). A reason you give later in the sentence starts with *لِأَنَّ* or *إِذْ*.
+- Grant it, then turn | The most convincing arguers first admit what is right on the other side. Arabic has ready pairs for this, and the second half is where your point goes.
+t: first half | second half | meaning
+t: صَحِيحٌ أَنَّ ... | وَلٰكِنَّ ... | It is true that ..., but ...
+t: قَدْ يَكُونُ ... | غَيْرَ أَنَّ ... | It may be ..., except that ...
+t: أَتَّفِقُ مَعَكَ فِي ... | إِلَّا أَنَّ ... | I agree with you on ..., only ...
+t: مَعَ أَنَّ ... | فَإِنَّ ... | Although ..., still ...
+- Disagreeing without a fight | *أَخْتَلِفُ مَعَكَ فِي هٰذِهِ النُّقْطَة* (I disagree with you on this point) is polite, because it is about the point. *لَا أُوَافِقُكَ* is stronger, *هٰذَا غَيْرُ صَحِيح* (that is not true) nearly rude. Soften it with *مَعَ احْتِرَامِي لِرَأْيِكَ* (with respect for your opinion). Everybody knows the saying that a difference of opinion need not spoil a friendship: *اِخْتِلَافُ الرَّأْيِ لَا يُفْسِدُ لِلْوُدِّ قَضِيَّة*.
+- Sentences with two arms | They make an argument easy to follow and easy to remember.
+t: pattern | example | meaning
+t: لَيْسَ ... فَحَسْبُ، بَلْ | لَيْسَ غَالِيًا فَحَسْبُ، بَلْ هُوَ خَطِرٌ أَيْضًا | It is not only expensive but dangerous too
+t: إِمَّا ... وَإِمَّا | إِمَّا أَنْ نَدْفَعَ وَإِمَّا أَنْ نُغْلِقَ | Either we pay or we close
+t: كُلَّمَا + past, past | كُلَّمَا قَرَأْتُ فَهِمْتُ أَكْثَر | The more I read, the more I understand
+t: سَوَاءٌ أَ ... أَمْ | سَوَاءٌ أَوَافَقْتَ أَمْ رَفَضْتَ | whether you agree or refuse
+- Holding the floor and closing | When you are interrupted: *دَعْنِي أُكْمِلْ مِنْ فَضْلِكَ* (Let me finish, please). To win time: *هٰذَا سُؤَالٌ مُهِمّ* (That is an important question), *بِعِبَارَةٍ أُخْرَى* (in other words). To close: *نَسْتَنْتِجُ مِنْ ذٰلِكَ أَنَّ* (we conclude from this that), *وَخُلَاصَةُ الْقَوْل* (the gist of it). Stop there. A talk that ends twice has not ended.
+- In Cairo | Arguments are loud and friendly there. These three keep them friendly.
+t: Cairo | sound | meaning
+t: مَعَاك حَقّ، بَسّ... | maʿāk ḥaʾʾ, bass ... | You're right, but ... (to a man)
+t: بِالْعَكْس! | bi-l-ʿaks! | On the contrary!
+t: مَا تِزْعَلْش مِنِّي | ma tizʿalsh minni | Don't be upset with me (before you contradict a man)
+d: ___ أَنَّ الْكُتُبَ غَالِيَة، وَلٰكِنَّهَا ضَرُورِيَّة. ("it is true") | صَحِيحٌ | the pair with وَلٰكِنَّ
+d: لَيْسَ الطَّرِيقُ طَوِيلًا فَحَسْبُ، ___ هُوَ خَطِرٌ أَيْضًا. ("but") | بَلْ | not only ... but
+d: وَالدَّلِيلُ ___ ذٰلِكَ أَنَّ الْأَسْعَارَ ارْتَفَعَتْ. (preposition) | عَلَى | proof of
+d: كُلَّمَا فَكَّرْتُ فِي الْأَمْر، ___ أَنَّكَ عَلَى حَقّ. (فَهِمَ, I) | فَهِمْتُ | كُلَّمَا with two past tenses
+d: أَعْتَقِدُ ___ يَجِبُ أَنْ نَنْتَظِر. (أَنَّ in the right form) | أَنَّهُ | no verb right after أَنَّ
+d: تُشِيرُ الْأَرْقَامُ ___ أَنَّ الْمَدِينَةَ تَكْبُرُ. (preposition) | إِلَى | أَشَارَ إِلَى
+d: إِمَّا أَنْ نُسَافِرَ الْيَوْمَ ___ أَنْ نَبْقَى هُنَا. ("or") | وَإِمَّا / أَوْ | either ... or
+d: زَمِيلِي مَعَ الْمَشْرُوع، أَمَّا أَنَا فَإِنَّنِي ___. ("against it") | ضِدَّهُ | -
+d: I would like to talk about three points. (وَدَّ, تَحَدَّثَ, نُقْطَة) | أَوَدُّ أَنْ أَتَحَدَّثَ عَنْ ثَلَاثِ نِقَاط / أَنَا أَوَدُّ أَنْ أَتَحَدَّثَ عَنْ ثَلَاثِ نِقَاط | -
+d: In my opinion this is wrong. (رَأْي, خَطَأ) | فِي رَأْيِي هٰذَا خَطَأ / هٰذَا خَطَأٌ فِي رَأْيِي | -
+d: I disagree with you on this point. (to a woman; اِخْتَلَفَ, نُقْطَة) | أَخْتَلِفُ مَعَكِ فِي هٰذِهِ النُّقْطَة / أَنَا أَخْتَلِفُ مَعَكِ فِي هٰذِهِ النُّقْطَة | -
+d: Let me finish. (to a man; دَعْ, أَكْمَلَ) | دَعْنِي أُكْمِلْ | the second verb is jussive
+d: What is your proof of that? (to a man; دَلِيل) | مَا دَلِيلُكَ عَلَى ذٰلِكَ / مَا هُوَ دَلِيلُكَ عَلَى ذٰلِكَ | -
+d: You are right, but the problem is bigger. (to a man; عَلَى حَقّ, وَلٰكِنَّ) | أَنْتَ عَلَى حَقّ، وَلٰكِنَّ الْمُشْكِلَةَ أَكْبَر / أَنْتَ عَلَى حَقٍّ وَلٰكِنَّ الْمُشْكِلَةَ أَكْبَر | -a after لٰكِنَّ
+d: We conclude from this that the plan failed. (اِسْتَنْتَجَ, خُطَّة) | نَسْتَنْتِجُ مِنْ ذٰلِكَ أَنَّ الْخُطَّةَ فَشِلَتْ / نَسْتَنْتِجُ مِنْ هٰذَا أَنَّ الْخُطَّةَ فَشِلَتْ | -
+d: I am convinced that he is honest. (a woman speaking; صَادِق) | أَنَا مُقْتَنِعَةٌ بِأَنَّهُ صَادِق / أَنَا مُقْتَنِعَةٌ أَنَّهُ صَادِق | -
+f: present : اِسْتَنْتَجَ, جَادَلَ, أَيَّدَ
+f: jussive : اِعْتَرَضَ, أَكْمَلَ, رَدَّ
+f: participles : أَقْنَعَ, أَيَّدَ, اِعْتَرَضَ
+read: الدِّفَاعُ عَنِ الْخَصْم
+> قَبْلَ الْمُنَاظَرَةِ بِيَوْمٍ وَاحِدٍ سَحَبَتْ رِيمُ وَرَقَةً مِنَ الصُّنْدُوق، وَقَرَأَتْ: «يَجِبُ إِغْلَاقُ مَكْتَبَةِ الْحَيّ. أَنْتِ مَعَ.» || One day before the debate Reem drew a piece of paper from the box and read: "The neighborhood library must be closed. You are for."
+> ظَنَّتْ أَنَّ فِي الْأَمْرِ خَطَأ. فَقَدْ تَعَلَّمَتِ الْقِرَاءَةَ فِي تِلْكَ الْمَكْتَبَة، وَكَانَتْ تَذْهَبُ إِلَيْهَا كُلَّ يَوْمِ سَبْت. || She thought there was some mistake. She had learned to read in that library, and she went there every Saturday.
+> قَالَتْ لِمُدَرِّبِ الْفَرِيق: «لَا أَسْتَطِيعُ أَنْ أُدَافِعَ عَنْ رَأْيٍ أَكْرَهُهُ.» || She said to the team's coach: "I can't defend an opinion that I hate."
+> أَجَابَهَا مُبْتَسِمًا: «بَلْ هٰذَا هُوَ الْمَطْلُوب. مَنْ لَا يَعْرِفُ حُجَجَ خَصْمِهِ لَا يَعْرِفُ رَأْيَهُ هُوَ.» || He answered her with a smile: "But that is just the point. Whoever doesn't know the arguments of his opponent doesn't know his own opinion."
+> سَهِرَتْ رِيمُ حَتَّى مُنْتَصَفِ اللَّيْل. جَمَعَتِ الْأَرْقَام، وَكَتَبَتْ ثَلَاثَ حُجَج، وَكَانَتْ كُلُّ حُجَّةٍ تُؤْلِمُهَا أَكْثَرَ مِنَ الَّتِي قَبْلَهَا. || Reem stayed up until midnight. She collected the figures and wrote three arguments, and each argument hurt her more than the one before.
+> وَعَلَّقَتْ عَلَى بَابِ غُرْفَتِهَا وَرَقَةً كَتَبَتْ عَلَيْهَا: «لَا تَدْخُلُوا! أَنَا أَتَعَلَّمُ الْخِيَانَة.» || And on the door of her room she hung a piece of paper that said: "Do not enter! I am learning treason."
+> وَفِي الْيَوْمِ التَّالِي وَقَفَتْ عَلَى الْمِنَصَّةِ وَقَالَتْ: «صَحِيحٌ أَنَّنَا جَمِيعًا نُحِبُّ هٰذَا الْمَكَان، وَلٰكِنَّ الْحُبَّ لَيْسَ مِيزَانِيَّة. || The next day she stood on the stage and said: "It is true that we all love this place, but love is not a budget.
+> أَوَّلًا، تُشِيرُ الْأَرْقَامُ إِلَى أَنَّ عَدَدَ الزُّوَّارِ انْخَفَضَ إِلَى النِّصْفِ فِي خَمْسِ سَنَوَات. || First, the figures show that the number of visitors has fallen by half in five years.
+> ثَانِيًا، تَدْفَعُ الْمَدِينَةُ لِلتَّدْفِئَةِ أَكْثَرَ مِمَّا تَدْفَعُ لِلْكُتُب. نَحْنُ إِذَنْ نُدَفِّئُ الرُّفُوفَ لَا الْقُرَّاء. || Second, the city pays more for the heating than it pays for the books. So we are warming shelves, not readers.
+> ثَالِثًا، لَا يَحْتَاجُ الْحَيُّ إِلَى الْكُتُبِ فَحَسْبُ، بَلْ إِلَى مَكَانٍ يَلْتَقِي فِيهِ النَّاس. وَهٰذِهِ الْمَكْتَبَةُ لَا تَطْلُبُ مِنْهُمْ إِلَّا الصَّمْت.» || Third, the neighborhood does not only need books but a place where people meet. And this library asks nothing of them but silence."
+> أَمَّا زَمِيلُهَا عُمَر، الَّذِي كَانَ عَلَيْهِ أَنْ يُدَافِعَ عَنِ الْمَكْتَبَة، فَلَمْ يَدْخُلْ مَكْتَبَةً فِي حَيَاتِهِ. قَالَ بِحَمَاسٍ كَبِير: «الْكِتَابُ صَدِيق!» ثُمَّ لَمْ يَجِدْ مَا يُضِيفُهُ. || As for her classmate Omar, who had to defend the library, he had never been inside one in his life. He said with great enthusiasm: "A book is a friend!" and then found nothing to add.
+> صَفَّقَ الْجُمْهُورُ طَوِيلًا، وَفَازَتْ رِيم. لَمْ تَحْمِلْ كَأْسًا فِي حَيَاتِهَا وَهِيَ حَزِينَةٌ هٰكَذَا. || The audience clapped for a long time, and Reem won. Never in her life had she held a cup and been so sad.
+> وَبَعْدَ أُسْبُوعٍ وَصَلَتْهَا رِسَالَةٌ مِنْ عُضْوٍ فِي مَجْلِسِ الْمَدِينَة: «كُنْتُ بَيْنَ الْجُمْهُور. نَحْنُ نُفَكِّرُ فِعْلًا فِي إِغْلَاقِ الْمَكْتَبَة، وَنَرْجُو أَنْ تُقَدِّمِي حُجَجَكِ أَمَامَنَا.» || A week later a letter reached her from a member of the city council: "I was in the audience. We are really considering closing the library, and we would like you to present your arguments to us."
+> ذَهَبَتْ رِيم، وَأَعَادَتِ الْحُجَجَ الثَّلَاثَ كَلِمَةً كَلِمَة. هَزَّ الْجَمِيعُ رُؤُوسَهُمْ مُوَافِقِين. || Reem went, and repeated the three arguments word for word. Everybody nodded in agreement.
+> ثُمَّ قَلَبَتِ الْوَرَقَةَ وَقَالَتْ: «هٰذِهِ أَقْوَى حُجَجِ الْإِغْلَاق، وَلَا أَحَدَ يَعْرِفُهَا أَفْضَلَ مِنِّي. وَالْآنَ اسْمَحُوا لِي أَنْ أَرُدَّ عَلَيْهَا. || Then she turned the paper over and said: "These are the strongest arguments for closing, and nobody knows them better than I do. Now allow me to answer them.
+> الزُّوَّارُ قَلِيلُونَ لِأَنَّ الْمَكْتَبَةَ تُغْلِقُ أَبْوَابَهَا فِي الْخَامِسَة، قَبْلَ أَنْ يَخْرُجَ النَّاسُ مِنْ أَعْمَالِهِمْ. || The visitors are few because the library closes its doors at five, before people get off work.
+> وَالتَّدْفِئَةُ غَالِيَةٌ لِأَنَّ النَّوَافِذَ قَدِيمَة، وَثَمَنُ نَوَافِذَ جَدِيدَةٍ أَقَلُّ مِنْ تَدْفِئَةِ سَنَتَيْن. || The heating is expensive because the windows are old, and the price of new windows is less than two years of heating.
+> أَمَّا الْحُجَّةُ الثَّالِثَة، فَأَنَا مُقْتَنِعَةٌ بِهَا. فَلْنَجْعَلِ الطَّابِقَ الْأَرْضِيَّ لِمَنْ يُرِيدُ أَنْ يَتَكَلَّمَ، وَالطَّابِقَ الْأَوَّلَ لِمَنْ يُرِيدُ أَنْ يَقْرَأَ.» || As for the third argument, I am convinced of it. So let us make the ground floor for those who want to talk and the first floor for those who want to read."
+> سَأَلَهَا رَئِيسُ الْمَجْلِس: «لَا أَفْهَم. أَأَنْتِ مَعَ الْإِغْلَاقِ أَمْ ضِدَّهُ؟» || The head of the council asked her: "I don't understand. Are you for closing it or against it?"
+> قَالَتْ لَهُ رِيم: «قَبْلَ الْمُنَاظَرَةِ كُنْتُ ضِدَّهُ لِأَنَّنِي أُحِبُّ الْمَكْتَبَة. وَأَنَا الْيَوْمَ ضِدَّهُ لِأَنَّنِي أَعْرِفُ لِمَاذَا.» || Reem said to him: "Before the debate I was against it because I love the library. Today I am against it because I know why."
+> ضَحِكَ الرَّجُلُ لِأَوَّلِ مَرَّةٍ فِي ذٰلِكَ الِاجْتِمَاعِ الطَّوِيل، وَطَلَبَ نُسْخَةً مِنَ الْوَرَقَة، مِنَ الْوَجْهَيْن. || The man laughed for the first time in that long meeting, and asked for a copy of the paper, of both sides.
+> بَقِيَتِ الْمَكْتَبَةُ مَفْتُوحَة، حَتَّى التَّاسِعَةِ مَسَاءً. وَفِي الطَّابِقِ الْأَرْضِيِّ يَتَدَرَّبُ فَرِيقُ الْمُنَاظَرَاتِ كُلَّ سَبْت، بِصَوْتٍ عَالٍ. || The library stayed open, until nine in the evening. And on the ground floor the debate team practices every Saturday, out loud.
+q: لِمَاذَا لَمْ تَفْرَحْ رِيمُ بِالْمَوْضُوع؟ | لِأَنَّهَا تُحِبُّ الْمَكْتَبَة | لِأَنَّهَا لَا تُحِبُّ الْكَلَام / لِأَنَّ الْمَوْضُوعَ سَهْل / لِأَنَّ عُمَرَ اخْتَارَهُ
+q: مَاذَا أَرَادَ الْمُدَرِّبُ مِنْهَا؟ | أَنْ تَفْهَمَ رَأْيَ الطَّرَفِ الْآخَر | أَنْ تَخْسَرَ الْمُنَاظَرَة / أَنْ تَكْتُبَ كِتَابًا / أَنْ تُغَيِّرَ فَرِيقَهَا
+q: لِمَاذَا دَعَاهَا مَجْلِسُ الْمَدِينَة؟ | لِتُقَدِّمَ حُجَجَ الْإِغْلَاق | لِتُدَافِعَ عَنْ عُمَر / لِتَعْمَلَ فِي الْمَكْتَبَة / لِتَأْخُذَ كَأْسًا
+q: لِمَاذَا كَانَ عَدَدُ الزُّوَّارِ قَلِيلًا، فِي رَأْيِ رِيم؟ | لِأَنَّ الْمَكْتَبَةَ تُغْلِقُ مُبَكِّرًا | لِأَنَّ الْكُتُبَ قَدِيمَة / لِأَنَّ الطَّرِيقَ بَعِيد / لِأَنَّ النَّاسَ لَا يَقْرَؤُونَ
+q: مَاذَا حَدَثَ لِلْمَكْتَبَةِ فِي النِّهَايَة؟ | بَقِيَتْ مَفْتُوحَة | أُغْلِقَتْ / صَارَتْ مَدْرَسَة / اِنْتَقَلَتْ إِلَى حَيٍّ آخَر
+talk: Your town wants to turn its last park into a parking garage. Speak for one minute with an opening, three points and a conclusion, then let the tutor attack your weakest point, grant what is right in it and turn it around.
+ok: فَلْنَجْعَلِ, الطَّابِقَ, يَتَدَرَّبُ, رِيم
+ok: وَالطَّابِقَ

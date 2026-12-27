@@ -1,0 +1,80 @@
+name: Cairo and its neighbors
+goal: Get through a day in Cairo, and recognize who comes from Beirut, Kuwait or Fez
+words: خَلِيجِيّ, خَلِيج, شَعْبِيّ, مِشْوَار, أُجْرَة, تَقَالِيد, مُنْتَشِر, جَوْلَة, بَلَدِيّ, فَلَافِل, عَدَس, فُول, مَا شَاءَ اللَّهُ, ضَاحِيَة, مُرُور, رَاكِب, اِسْتَضَافَ, مُجَاوِر, نُكْتَة, تَقْلِيدِيّ, سَاحِل, اِنْطَلَقَ, مُتَنَوِّع, بَحْرِيّ, سَلِيم, مَرَح, مَرِح, حَيَّا
+- In Cairo: in the taxi | Say where you are going, then steer with left, right and straight on. You address the driver as *يَا أُسْطَى* (yāsṭa; "boss", for drivers and craftsmen), and a woman alone usually sits in the back. To get out, say *عَلَى جَنْب* (at the side).
+t: Cairo | sound | meaning
+t: التَّحْرِير لَو سَمَحْت | it-taḥrīr law samaḥt | Tahrir, please
+t: عَلَى طُول | ʿala ṭūl | straight on
+t: خُشّ يِمِين | khushsh yimīn | turn right
+t: هِنَا كُوَيِّس | hina kuwayyis | here is fine
+t: عَلَى جَنْب لَو سَمَحْت | ʿala gamb law samaḥt | pull over, please
+- In Cairo: eating and paying | You order with *عَايِز* or simply with the number: *وَاحِد كُشَرِي*, a bowl of rice, lentils, pasta, onions and tomato sauce that costs little and fills you for a day. "With" is *بِـ*, "without" is *مِن غِير*.
+t: Cairo | sound | meaning
+t: اِتْنِين فُول وْوَاحِد طَعْمِيَّة | itnēn fūl w-wāḥid ṭaʿmiyya | two beans and one falafel
+t: مِن غِير شَطَّة | min ghēr shaṭṭa | without hot sauce
+t: كَمَان عِيش لَو سَمَحْت | kamān ʿēsh law samaḥt | more bread, please
+t: الْحِسَاب كَام؟ | il-ḥisāb kām? | How much is the check?
+t: خَلِّي الْبَاقِي عَشَانَك | khalli l-bāʾi ʿashānak | Keep the change (to a man)
+- In Cairo: the polite answer | Many phrases come in pairs, and the second half is expected of you. If you don't know it, a smile and *رَبِّنَا يِخَلِّيك* (God keep you) saves almost any situation. *مَعْلِشّ* means "sorry", "never mind" and "poor you", all in one.
+t: you hear | sound | when | you answer
+t: حَمْدِ اللَّه عَلَى السَّلَامَة | ḥamdilla ʿa s-salāma | after a trip or an illness | اللَّه يِسَلِّمَك (allāh yisallimak)
+t: كُلّ سَنَة وِانْتَ طَيِّب | kull sana w-inta ṭayyib | holidays, birthdays (to a man) | وِانْتَ طَيِّب (w-inta ṭayyib)
+t: نَعِيمًا | naʿīman | after a shower or a haircut | اللَّه يِنْعِم عَلِيك (allāh yinʿim ʿalēk)
+t: سَلَامْتَك | salamtak | when you are sick | اللَّه يِسَلِّمَك (allāh yisallimak)
+- In Cairo and beyond: four groups | From Morocco to Iraq people speak many dialects, and neighbors understand each other well. The further apart, the harder it gets. Roughly there are Egypt, the Levant (Syria, Lebanon, Jordan, Palestine), the Gulf, and the Maghreb (Morocco, Algeria, Tunisia). A handful of words is enough to tell where someone is from.
+t: meaning | Cairo | Beirut, Damascus | Kuwait | Morocco
+t: now | دِلْوَقْتِي dilwaʾti | هَلَّق hallaʾ | الْحِين il-ḥīn | دَابَا dāba
+t: what? | إِيه ēh | شُو shū | شِنُو shinu | شْنُو shnu
+t: I want | عَايِز ʿāyiz | بَدِّي baddi | أَبِي abi | بْغِيت bghīt
+t: very | أَوِي ʾawi | كْتِير ktīr | وَايِد wāyid | بَزَّاف bazzāf
+t: good | كُوَيِّس kuwayyis | مْنِيح mnīḥ | زِين zēn | مْزْيَان mezyān
+t: how are you? | إِزَّيَّك izzayyak | كِيفَك kīfak | شْلُونَك shlōnak | لَابَاس la-bās
+- In Cairo and beyond: the Levant | If you know Egyptian, Beirut and Damascus are close. The present also has *بـ*, but "right now" adds *عَم*: *عَم بِكْتُب* (I'm writing). The future is *رَح*. "Not" is *مَا* alone before a verb and *مُو* or *مِش* elsewhere. *ق* is a hamza here too, but *ج* is soft, as in "measure".
+- In Cairo and beyond: the Gulf | The Gulf sounds nearer to the standard. *ث* and *ذ* are kept, there is no *بـ* for the present, and *ق* is a hard g: *قَهْوَة* is gahwa. In Kuwait and along the coast *ج* often becomes y, so *رَجُل*, there *رَيَّال*, is rayyāl. "What" has several forms: *شِنُو* in Kuwait and Iraq, *وِش* in Riyadh.
+- In Cairo and beyond: the Maghreb | Moroccan is the hardest for other Arabs. Short vowels almost vanish, many words are French or Berber, and "I" and "we" are different: *نْكْتَب* means "I write" in Tunis, but in Cairo it sounds like "we". Moroccans say *كَنْكْتَب*. When it gets difficult they switch to the standard or to Egyptian, and so can you.
+- In Cairo and beyond: which one should you speak? | Speak one, understand several. Egyptian is understood nearly everywhere, thanks to a hundred years of films and songs. If you live in Amman or Dubai, learn what is said there. Among people from different countries, use simple standard Arabic with an everyday word here and there. That is what educated Arabs do with one another.
+d: عَلَى ___ لَو سَمَحْت، هِنَا كُوَيِّس. (at the side: pull over) | جَنْب | -
+d: وَاحِد كُشَرِي مِن ___ شَطَّة، لَو سَمَحْت. (without) | غِير | مِن غِير
+d: كَمَان ___ لَو سَمَحْت! (bread) | عِيش | in Cairo the word is "life"
+d: ___ كَام؟ (the check) | الْحِسَاب | -
+d: حَمْدِ اللَّه عَلَى السَّلَامَة! اللَّه ___. (the answer, to a man) | يِسَلِّمَك | -
+d: كُلّ سَنَة وِانْتَ ___! (holiday wish to a man) | طَيِّب | -
+d: خَلِّي ___ عَشَانَك. (the change) | الْبَاقِي | "the rest"
+d: Beirut says هَلَّق, Cairo says ___. (now) | دِلْوَقْتِي | -
+d: Beirut says بَدِّي, a man in Cairo says ___. (I want) | عَايِز / عَاوِز | -
+d: Morocco says بَزَّاف, Cairo says ___. (very) | أَوِي / قَوِي | -
+d: Kuwait says شْلُونَك, Cairo says ___. (how are you, to a man) | إِزَّيَّك | -
+d: Damascus says مْنِيح, Cairo says ___. (good) | كُوَيِّس | -
+d: Say it in Cairo: Straight on, please. (to a man; طُول) | عَلَى طُول لَو سَمَحْت / لَو سَمَحْت عَلَى طُول | -
+d: Say it in Cairo: I want tea without sugar. (a man; غِير) | عَايِز شَاي مِن غِير سُكَّر / عَاوِز شَاي مِن غِير سُكَّر / أَنَا عَايِز شَاي مِن غِير سُكَّر | -
+d: Say it in Cairo: Where are you going? (to a woman; رَايْحَة) | رَايْحَة فِين؟ / إِنْتِي رَايْحَة فِين؟ | question word last
+d: Say it in Cairo: Never mind. | مَعْلِشّ / مَعْلِش | -
+read: أَرْبَع كِلْمَات
+> أَنَا اِسْمِي سَيِّد، وْبَقَالِي تَلَاتِين سَنَة بَسُوق تَاكْسِي فِي الْقَاهِرَة. || My name is Sayyid, and I've been driving a taxi in Cairo for thirty years.
+> كُلّ الْعَرَب بِيِفْهَمُونِي، عَشَان بِيِتْفَرَّجُوا عَلَى الْأَفْلَام بِتَاعِتْنَا. بَسّ أَنَا مِش دَايْمًا بَفْهَمْهُم! || All the Arabs understand me, because they watch our films. But I don't always understand them!
+> إِمْبَارِح رِكِب مَعَايَا أَرْبَع صُحَاب مِن الْمَطَار: نُور مِن بِيرُوت، وْفَهْد مِن الْكُوِيت، وْيُوسِف مِن فَاس، وْوَاحِد أَمْرِيكَانِي اِسْمُه دَان. || Yesterday four friends got in with me at the airport: Nour from Beirut, Fahd from Kuwait, Yusuf from Fez, and an American named Dan.
+> قُلْت لُهُم: «حَمْدِ اللَّه عَلَى السَّلَامَة! عَايْزِين تِرُوحُوا فِين؟» || I said to them: "Welcome! Where do you want to go?"
+> نُور قَالِت: «بَدِّي رُوح عَ الْأُوتِيل هَلَّق.» دِي سَهْلَة، أَنَا عَارِف الْمُسَلْسَلَات. || Nour said: "I want to go to the hotel now." That one's easy, I know the TV series.
+> سَأَلْتَهَا: «أَنْهِي أُوتِيل؟» قَالِت: «يَلِّي حَدّ النِّيل.» يَعْنِي اِلِّي جَنْب النِّيل. || I asked her: "Which hotel?" She said: "The one yalli ḥadd the Nile." That is, the one next to the Nile.
+> فَهْد قَال: «لَا، أَبِي آكِل الْحِين.» فِكَّرْت شُوَيَّة، وْفِهِمْتَهَا هِيَّ كَمَان. || Fahd said: "No, I want to eat now." I thought for a bit, and I got that one too.
+> وْيُوسِف قَال: «أَنَا بْغِيت قَهْوَة، دَابَا.» || And Yusuf said: "I want coffee, now."
+> بَصِّيت لُه فِي الْمِرَايَة: «دَابَا؟ مِين دَابَا؟ وَاحِد صَاحِبْكُم؟» || I looked at him in the mirror: "Dāba? Who's Dāba? A friend of yours?"
+> ضِحِك وْقَال: «دَابَا يَعْنِي الْآن!» قُلْت لُه: «آه، دِلْوَقْتِي!» || He laughed and said: "Dāba means now!" I said to him: "Oh, dilwaʾti!"
+> يَعْنِي التَّلَاتَة قَالُوا نَفْس الْكِلْمَة: هَلَّق، الْحِين، دَابَا. || So the three of them had said the same word: hallaʾ, il-ḥīn, dāba.
+> كُلُّهُم عَايْزِين كُلّ حَاجَة دِلْوَقْتِي، وِاحْنَا وَاقْفِين فِي الزَّحْمَة فُوق كُوبْرِي أُكْتُوبَر! || They all want everything now, and we're stuck in traffic on the October Bridge!
+> وَاحِد فِي الْعَرَبِيَّة اِلِّي جَنْبِنَا كَان سَامِعْنَا، وْقَال: «إِيه دَه؟ جَامِعَة الدُّوَل الْعَرَبِيَّة؟» || A man in the car next to us could hear us, and he said: "What's this? The Arab League?"
+> قُلْت لُهُم: «يَا جَمَاعَة، هِنَا مَفِيش دِلْوَقْتِي. هِنَا فِيه إِنْ شَاءَ اللَّه.» || I told them: "Folks, there's no 'now' here. Here there's 'God willing'."
+> فِضِلْنَا وَاقْفِين سَاعَة. فَهْد عَلِّمْنِي «شْلُونَك»، وْيُوسِف عَلِّمْنِي «بَزَّاف»، وْنُور غَنِّت لِفِيرُوز، وِاحْنَا غَنِّينَا مَعَاهَا. || We stood there for an hour. Fahd taught me "shlōnak", Yusuf taught me "bazzāf", Nour sang Fairuz, and we sang along.
+> وَأَنَا عَلِّمْتُهُم أَهَمّ كِلْمَة فِي الْقَاهِرَة: مَعْلِشّ. || And I taught them the most important word in Cairo: maʿlish.
+> الْأَمْرِيكَانِي كَان سَاكِت طُول الطَّرِيق. سَأَلْتُه: «وِانْتَ، بِتِفْهَم عَرَبِي؟» || The American had been silent the whole way. I asked him: "And you, do you understand Arabic?"
+> قَال بِالْفُصْحَى، زَيّ نَشْرِة الْأَخْبَار: «نَعَمْ، دَرَسْتُ الْعَرَبِيَّةَ خَمْسَ سَنَوَات. وَلٰكِنْ، مَاذَا كُنْتُمْ تَقُولُونَ؟» || He said in standard Arabic, like the evening news: "Yes, I have studied Arabic for five years. But what were you saying?"
+> ضِحِكْنَا لِحَدّ مَا عَيَّطْنَا. قُلْت لُه: «مَتِزْعَلْش يَا دَان! إِنْتَ الْوَحِيد اِلِّي كُلِّنَا فِهِمْنَاه.» || We laughed until we cried. I said to him: "Don't be upset, Dan! You're the only one that all of us understood."
+> دَان ضِحِك، وْكَتَب فِي الْكَرَّاسَة بِتَاعْتُه أَرْبَع كِلْمَات: هَلَّق، الْحِين، دَابَا، دِلْوَقْتِي. || Dan laughed, and wrote four words in his notebook: hallaʾ, il-ḥīn, dāba, dilwaʾti.
+> وْفِي الْآخِر شِرِبْنَا الْقَهْوَة كُلِّنَا سَوَا. مِش دِلْوَقْتِي، طَبْعًا... بَعْد سَاعَتِين. || And in the end we all drank the coffee together. Not now, of course ... two hours later.
+q: لِمَاذَا يَفْهَمُ الْعَرَبُ كَلَامَ سَيِّد؟ | بِسَبَبِ الْأَفْلَامِ الْمِصْرِيَّة | لِأَنَّهُ يَتَكَلَّمُ الْفُصْحَى / لِأَنَّهُ عَاشَ فِي الْمَغْرِب / لِأَنَّهُ يَتَكَلَّمُ بِبُطْء
+q: مَاذَا تَعْنِي كَلِمَةُ «دَابَا»؟ | الْآنَ | قَهْوَة / صَدِيق / فُنْدُق
+q: مَنْ يُرِيدُ أَنْ يَأْكُلَ؟ | فَهْد | نُور / يُوسِف / دَان
+q: أَيْنَ وَقَفَتِ السَّيَّارَةُ سَاعَة؟ | عَلَى جِسْر | فِي الْمَطَار / أَمَامَ الْفُنْدُق / عِنْدَ مَقْهًى
+q: لِمَاذَا فَهِمَ الْجَمِيعُ كَلَامَ دَان؟ | لِأَنَّهُ تَكَلَّمَ بِالْفُصْحَى | لِأَنَّهُ لَمْ يَقُلْ شَيْئًا / لِأَنَّهُ تَكَلَّمَ بِالْإِنْجِلِيزِيَّة / لِأَنَّهُ يَسْكُنُ فِي الْقَاهِرَة
+talk: Speak Egyptian. You land in Cairo and take a taxi. Tell the driver where you want to go, ask about the price, answer his questions about where you come from and how you learned Arabic, and stop for koshari on the way.
+ok: كُوَيِّس, كُشَرِي, عِيش, يِسَلِّمَك, وِانْتَ, عَشَانَك, دِلْوَقْتِي, هَلَّق, عَايِز, عَاوِز, بَزَّاف, إِزَّيَّك, شْلُونَك, مْنِيح, رَايْحَة, مَعْلِشّ, مَعْلِش, وْبَقَالِي, تَلَاتِين, بَسُوق, بِيِفْهَمُونِي, عَشَان, بِيِتْفَرَّجُوا, بِتَاعِتْنَا, مِش, دَايْمًا, بَفْهَمْهُم, إِمْبَارِح, رِكِب, مَعَايَا, صُحَاب, بِيرُوت, وْفَهْد, الْكُوِيت, وْيُوسِف, وْوَاحِد, عَايْزِين, تِرُوحُوا, عَ, قَالِت, فِكَّرْت, شُوَيَّة, وْفِهِمْتَهَا, بْغِيت, بَصِّيت, لُه, الْمِرَايَة, مِين, التَّلَاتَة, الْكِلْمَة, وِاحْنَا, وَاقْفِين, فُوق, وْقَال, مَفِيش, فِضِلْنَا, وْنُور, غَنِّت, عَلِّمْتُهُم, كِلْمَة, الْأَمْرِيكَانِي, بِتِفْهَم, نَشْرِة, ضِحِكْنَا, مَتِزْعَلْش, فِهِمْنَاه, وْفِي, شِرِبْنَا, سَاعَتِين, وْكَتَب, الْكَرَّاسَة, بِتَاعْتُه, كِلْمَات

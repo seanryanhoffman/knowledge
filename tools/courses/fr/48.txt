@@ -1,0 +1,81 @@
+name: Reading literature 1: Maupassant
+goal: Read the last pages of one of the most famous French stories, exactly as they were written
+words: diamant, collier, perle, bal, misère, orgueil, misérable, bourgeois, émouvoir, émouvant, rude, éblouir, élégance, élégant, épouse, égarer, cruel, ironique, ironie, dénouement, charmant, séduire, illusion, modeste, richesse, pauvreté, valoir, ruiner, pathétique, poignant, nouvelle, aisé
+- The writer | Guy de Maupassant was born in Normandy in 1850 and learned his craft from Flaubert, who corrected him for years. Between 1880 and 1890 he wrote some three hundred stories, along with six novels. He died in 1893, at 42. His sentences are short and clear, so he is the first great French writer whom a learner can read with pleasure. *La Parure* appeared in a newspaper in 1884.
+- What has happened so far | Mathilde Loisel is pretty, poor and married to a clerk, and she dreams of luxury. For one evening at the Ministry she borrows a diamond necklace from her rich friend Jeanne Forestier. She is the queen of the ball, and on the way home she loses the necklace. The couple tell no one. They find one just like it for 36,000 francs, borrow right and left to buy it, and give it back. Then they pay. Here the last pages begin.
+- Three tenses, three jobs | Watch how cleanly Maupassant divides them. What Mathilde had become and used to do is in the *imparfait*: *elle parlait haut, elle songeait*. What happens that Sunday is in the *passé simple*: *elle aperçut, elle s'approcha*. When the two women open their mouths, it is the *passé composé*, the past of speech: *je l'ai perdue*. Three tenses in half a page, and never by chance.
+- Whose voice is that? | *Allait-elle lui parler ? Oui, certes. Et maintenant qu'elle avait payé, elle lui dirait tout.* No "she thought", no quotation marks, and yet these are Mathilde's own thoughts, moved into the third person and the past. Flaubert made this device famous, and Maupassant had it from him. The conditional *dirait* is the future seen from that moment: "she would tell her everything".
+- Old ways of saying no | *Ne ... point* is a slightly solemn *ne ... pas*: *elle ne la reconnaissait point*. After *depuis que* the *ne* stands alone in *depuis que je ne t'ai vue* (since I last saw you), where people now say *depuis que je ne t'ai pas vue*. And *Voilà dix ans que nous la payons* keeps the present, as with *depuis*, because it has gone on until now.
+- "How" at the head of a sentence | *Comme* opens an exclamation and leaves the word order alone: *Comme la vie est singulière !* (How strange life is!), *Comme tu es changée !* (How you've changed!). Do not move the adjective forward as English does.
+- Words for these pages | Learn to recognize them. Only a few belong in conversation.
+t: in the text | meaning here
+t: restituer | to give back
+t: le taux de l'usure | the interest rate of moneylenders
+t: mal peigné | with untidy hair
+t: haut | loudly
+t: une besogne | a chore, a piece of work
+t: une parure | a set of jewels
+t: singulier, singulière | strange
+t: se délasser | to relax
+t: balbutier | to stammer
+t: une rivière de diamants | a diamond necklace ("a river")
+t: rudement | awfully, very (familiar)
+t: fort émue | deeply moved
+d: Tout à coup, elle ___ une femme. (apercevoir, passé simple) | aperçut | the event
+d: Le soir, elle s'___ près de la fenêtre et pensait au bal. (asseoir, imparfait) | asseyait / assoyait | the habit
+d: Allait-elle lui parler ? Oui, elle lui ___ tout. (dire: she would) | dirait | future seen from the past
+d: ___ dix ans que nous payons. (for ten years now; one word) | Voilà | then the present
+d: Si elle n'avait pas perdu ce collier, que ___-il arrivé ? (être: would have) | serait | unit 31
+d: Je te rends la robe que tu m'as ___. (prêter) | prêtée | agrees with la robe
+d: Son amie ___ un cri. (pousser, passé simple) | poussa | -
+d: Le collier ne ___ que cinq cents francs. (valoir, imparfait) | valait | -
+d: Les diamants étaient ___. (faux) | faux | plural and singular look the same
+d: Elle a changé : personne ne la ___. (reconnaître, imparfait) | reconnaissait | -
+d: You must be mistaken. (vous, devoir, se tromper) | Vous devez vous tromper | -
+d: How strange life is! (comme, étrange) | Comme la vie est étrange ! | adjective stays at the end
+d: I lost it. (it: la bague; perdre) | Je l'ai perdue | agrees with l'
+d: You hadn't noticed? (to a woman: tu, s'en apercevoir, pluperfect) | Tu ne t'en étais pas aperçue ? / Tu t'en étais pas aperçue ? | -
+d: We have been paying for ten years. (voilà, nous) | Voilà dix ans que nous payons | -
+d: It takes so little to be happy! (comme, falloir, peu de chose) | Comme il faut peu de chose pour être heureux ! / Comme il faut peu de chose pour être heureuse ! | -
+f: passé simple : apercevoir, prendre, perdre, dire
+f: imperfect : valoir, reconnaître, songer, asseoir
+read: La Parure : dix ans après
+src: Guy de Maupassant, La Parure (1884), in Contes du jour et de la nuit, Flammarion 1885 (Wikisource)
+> Et cette vie dura dix ans. || And this life lasted ten years.
+> Au bout de dix ans, ils avaient tout restitué, tout, avec le taux de l'usure, et l'accumulation des intérêts superposés. || At the end of ten years they had paid back everything, everything, with the moneylenders' rates and the piled-up compound interest.
+> Mme Loisel semblait vieille, maintenant. Elle était devenue la femme forte, et dure, et rude, des ménages pauvres. || Mme Loisel looked old now. She had become the strong, hard, rough woman of poor households.
+> Mal peignée, avec les jupes de travers et les mains rouges, elle parlait haut, lavait à grande eau les planchers. || With her hair untidy, her skirts crooked and her hands red, she talked loudly and washed the floors with buckets of water.
+> Mais parfois, lorsque son mari était au bureau, elle s'asseyait auprès de la fenêtre, et elle songeait à cette soirée d'autrefois, à ce bal, où elle avait été si belle et si fêtée. || But sometimes, when her husband was at the office, she would sit down by the window and think of that evening long ago, of that ball where she had been so beautiful and so admired.
+> Que serait-il arrivé si elle n'avait point perdu cette parure ? Qui sait ? qui sait ? || What would have happened if she had not lost those jewels? Who knows? Who knows?
+> Comme la vie est singulière, changeante ! Comme il faut peu de chose pour vous perdre ou vous sauver ! || How strange life is, how changeable! How little it takes to ruin you or to save you!
+> Or, un dimanche, comme elle était allée faire un tour aux Champs-Élysées pour se délasser des besognes de la semaine, elle aperçut tout à coup une femme qui promenait un enfant. || Now one Sunday, when she had gone for a stroll on the Champs-Élysées to rest from the chores of the week, she suddenly noticed a woman who was taking a child for a walk.
+> C'était Mme Forestier, toujours jeune, toujours belle, toujours séduisante. || It was Mme Forestier, still young, still beautiful, still attractive.
+> Mme Loisel se sentit émue. Allait-elle lui parler ? Oui, certes. Et maintenant qu'elle avait payé, elle lui dirait tout. Pourquoi pas ? || Mme Loisel felt moved. Was she going to speak to her? Yes, certainly. And now that she had paid, she would tell her everything. Why not?
+> Elle s'approcha. || She went up to her.
+> — Bonjour, Jeanne. || "Hello, Jeanne."
+> L'autre ne la reconnaissait point, s'étonnant d'être appelée ainsi familièrement par cette bourgeoise. Elle balbutia : || The other did not recognize her, and was surprised to be addressed so familiarly by this common woman. She stammered:
+> — Mais... madame !... Je ne sais... Vous devez vous tromper. || "But... madame!... I don't know... You must be mistaken."
+> — Non. Je suis Mathilde Loisel. || "No. I am Mathilde Loisel."
+> Son amie poussa un cri. || Her friend gave a cry.
+> — Oh !... ma pauvre Mathilde, comme tu es changée !... || "Oh!... my poor Mathilde, how you've changed!..."
+> — Oui, j'ai eu des jours bien durs, depuis que je ne t'ai vue ; et bien des misères... et cela à cause de toi !... || "Yes, I've had some very hard days since I last saw you; and many troubles... and all because of you!..."
+> — De moi... Comment ça ? || "Of me... How so?"
+> — Tu te rappelles bien cette rivière de diamants que tu m'as prêtée pour aller à la fête du Ministère. || "You do remember that diamond necklace you lent me to go to the party at the Ministry."
+> — Oui. Eh bien ? || "Yes. Well?"
+> — Eh bien, je l'ai perdue. || "Well, I lost it."
+> — Comment ! puisque tu me l'as rapportée. || "What! But you brought it back to me."
+> — Je t'en ai rapporté une autre toute pareille. Et voilà dix ans que nous la payons. || "I brought you back another one just like it. And we've been paying for it for ten years."
+> Tu comprends que ça n'était pas aisé pour nous, qui n'avions rien... Enfin c'est fini, et je suis rudement contente. || "You understand that it wasn't easy for us, who had nothing... Well, it's over, and I'm awfully glad."
+> Mme Forestier s'était arrêtée. || Mme Forestier had stopped.
+> — Tu dis que tu as acheté une rivière de diamants pour remplacer la mienne ? || "You say that you bought a diamond necklace to replace mine?"
+> — Oui. Tu ne t'en étais pas aperçue, hein ? Elles étaient bien pareilles. || "Yes. You hadn't noticed, had you? They were very much alike."
+> Et elle souriait d'une joie orgueilleuse et naïve. || And she smiled with a proud and naive joy.
+> Mme Forestier, fort émue, lui prit les deux mains. || Mme Forestier, deeply moved, took both her hands.
+> — Oh ! ma pauvre Mathilde ! Mais la mienne était fausse. Elle valait au plus cinq cents francs !... || "Oh! My poor Mathilde! But mine was fake. It was worth five hundred francs at the most!..."
+q: Comment Mathilde a-t-elle changé en dix ans ? | Elle est devenue dure et paraît vieille | Elle est devenue riche / Elle est restée belle / Elle ne parle plus
+q: À quoi pense-t-elle près de la fenêtre ? | Au bal où on l'admirait | À ses enfants / À son mari / À la maison de Jeanne
+q: Pourquoi Jeanne est-elle surprise quand on lui parle ? | Elle ne reconnaît pas son amie | Elle attendait quelqu'un / Elle a peur pour l'enfant / Elle a perdu son collier
+q: Qu'est-ce que Mathilde avait rendu à son amie ? | Un autre collier, tout pareil | Le même collier / De l'argent / Rien du tout
+q: Qu'apprend-on à la dernière ligne ? | Le collier prêté n'avait presque aucune valeur | Jeanne savait tout / Le collier a été retrouvé / Mathilde a payé trop peu
+talk: You are Mathilde, one minute after the last line. Tell Jeanne what those ten years were like, what you should have done and what you want from her now. The tutor plays Jeanne.
+ok: Guy, Maupassant, Mathilde, Loisel, Jeanne, Forestier, Parure, Flaubert, Champs-Élysées, Mme

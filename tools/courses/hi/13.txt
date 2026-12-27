@@ -1,0 +1,60 @@
+name: Do this, please don't do that
+goal: Ask, invite, warn and give directions, politely or among friends
+words: इजाज़त, माफ़ी, माफ़, प्लीज़, सॉरी, ज़रा, तुरंत, नक़्शा, चौक, चौराहा, मोड़, पुल, इधर, उधर, किधर, उत्तर, दक्षिण, पूर्व, पश्चिम, पैदल, टैक्सी, ड्राइवर, ध्यान, परवाह, दबाना, हटना, हटाना, उतारना, सँभालना, चलो, सलाह, इशारा, दूरी, पर्यटक, लस्सी
+- Three kinds of you, three commands | The command fits the "you" you use. For *तुम* add *-ओ* to the bare verb, for *आप* add *-इए*. The bare verb alone belongs to *तू* and sounds rude to anyone but a small child or a very close friend. The word for "you" is normally left out.
+t: verb | तुम | आप | meaning
+t: बैठना | बैठो | बैठिए | sit down
+t: सुनना | सुनो | सुनिए | listen
+t: आना | आओ | आइए | come
+t: जाना | जाओ | जाइए | go
+t: बताना | बताओ | बताइए | tell
+- Four polite forms to learn | Four very common verbs put a *ज* into the polite form, and *लेना* and *देना* are short with *तुम*. You will hear *कीजिए* all day long. You may also hear *करिए*, but learn *कीजिए*.
+t: verb | तुम | आप
+t: करना | करो | कीजिए
+t: लेना | लो | लीजिए
+t: देना | दो | दीजिए
+t: पीना | पियो | पीजिए
+- Don't | *मत* before the verb is a clear "don't": *यहाँ मत बैठो* (Don't sit here), *चिंता मत करो* (Don't worry). *न* is softer and goes well with *आप*: *चिंता न कीजिए*. *नहीं* does not go with these forms: *नहीं जाओ* is wrong.
+- The plain verb as a request | The dictionary form is also a command, for something to be done later or in general: *कल मुझे फ़ोन करना* (Call me tomorrow), *यह बात किसी को मत बताना* (Don't tell anyone about this). It is friendly and goes with *तुम*. For *आप* there is an extra soft form with *-गा*: *कल आइएगा* (Do come tomorrow).
+- Softer | The ending *-इए* is already polite, so Indians don't add "please" to every request as Americans do. *ज़रा* (just, a little) makes it friendlier: *ज़रा सुनिए* (Excuse me, listen a moment), *ज़रा नमक दीजिए* (Pass the salt, would you). *कृपया* belongs on signs and announcements, *प्लीज़* in everyday talk.
+- To me, to him | The small words you know from *मुझे* come back here: *मुझे बताइए* (Tell me), *उसे बुलाओ* (Call him), *हमें नक़्शा दिखाइए* (Show us the map). Your own things are *अपना*, never *आपका*: *अपना नाम लिखिए* (Write your name).
+- Finding the way | *सीधे जाइए* is "go straight", *बाएँ मुड़िए* "turn left", *दाएँ मुड़िए* "turn right". The place where you turn takes *से*: *चौराहे से दाएँ मुड़िए* (Turn right at the crossing). *पुल पार कीजिए* means "cross the bridge", and *यहीं रोकिए* tells the driver "Stop right here".
+- Come on, let's go | *चलो* and the polite *चलिए* are used for "come on", "let's go" and "all right then": *चलो, चाय पीते हैं* (Come on, let's have tea). The *तुम* form makes a friend move, the *आप* form a guest. *रहने दो* or *रहने दीजिए* means "leave it, never mind".
+d: राहुल, यहाँ ___! (बैठना, तुम) | बैठो | तुम: -ओ
+d: आप यहाँ ___। (बैठना) | बैठिए | आप: -इए
+d: कृपया धीरे ___। (बोलना, आप) | बोलिए | -
+d: बेटा, यह काम जल्दी ___। (करना, तुम) | करो | -
+d: सर्दी है, गर्म चाय ___। (पीना, आप) | पीजिए | one of the four with ज
+d: ज़रा नमक ___। (देना, आप) | दीजिए | one of the four with ज
+d: मीना, मुझे चाबी ___। (देना, तुम) | दो | short, not देओ
+d: यह दवा सुबह और शाम को ___। (लेना, आप) | लीजिए | one of the four with ज
+d: अगले चौराहे से बाएँ ___। (मुड़ना, आप) | मुड़िए | -
+d: यहाँ गाड़ी ___ रोको! (don't) | मत / न | not नहीं
+d: ___ नाम यहाँ लिखिए। (your) | अपना | the doer's own: not आपका
+d: Listen! (आप) | सुनिए / ज़रा सुनिए | also "excuse me"
+d: Come inside. (आप) | अंदर आइए / आप अंदर आइए | -
+d: Don't worry. (तुम, चिंता) | चिंता मत करो / चिंता न करो / तुम चिंता मत करो / तुम चिंता न करो | -
+d: Go straight. (आप) | सीधे जाइए / सीधा जाइए / आप सीधे जाइए / आप सीधा जाइए | -
+d: Give me that map. (तुम) | मुझे वह नक़्शा दो / मुझे वो नक़्शा दो / वह नक़्शा मुझे दो / वो नक़्शा मुझे दो | -
+d: Don't open the window. (आप) | खिड़की मत खोलिए / खिड़की न खोलिए | -
+d: Call me tomorrow. (तुम, for later: the plain verb) | कल मुझे फ़ोन करना / मुझे कल फ़ोन करना | -
+f: commands : बैठना, आना, करना, लेना, देना, पीना, बताना
+ok: इए, आइएगा, सुनिए, बताइए, दिखाइए, जाइए, मुड़िए, रोकिए, बैठिए, पीजिए, खोलिए
+read: शर्मा जी की चाय
+> एक पर्यटक पुरानी दिल्ली में घूम रहा है। वह एक मशहूर चाय की दुकान ढूँढ रहा है। एक बूढ़ा आदमी दीवार के पास बैठा है। || A tourist is walking around in Old Delhi. He is looking for a famous tea shop. An old man is sitting near a wall.
+> पर्यटक: ज़रा सुनिए, शर्मा जी की दुकान किधर है? || Tourist: Excuse me, which way is Mr. Sharma's shop?
+> बूढ़ा: आओ, बेटा। नक़्शा मत देखो, मेरी बात सुनो। पहले सीधे जाओ, फिर चौराहे से बाएँ मुड़ो। || Old man: Come here, son. Don't look at the map, listen to me. First go straight, then turn left at the crossing.
+> बूढ़ा: मंदिर देखो, एक लस्सी पियो और फिर पुल पार करो। जल्दी मत करो! || Old man: Look at the temple, drink a lassi and then cross the bridge. Don't hurry!
+> पर्यटक सीधे जाता है और बाएँ मुड़ता है। वह मंदिर देखता है, एक मीठी लस्सी पीता है और पुल पार करता है। || The tourist goes straight and turns left. He looks at the temple, drinks a sweet lassi and crosses the bridge.
+> वहाँ वह एक औरत से पूछता है। || There he asks a woman.
+> पर्यटक: मुझे बताइए, शर्मा जी की दुकान कहाँ है? || Tourist: Tell me, where is Mr. Sharma's shop?
+> औरत: दाएँ मुड़िए और इस गली में जाइए। || Woman: Turn right and go into this lane.
+> गली के बाद एक दीवार है। दीवार के पास वही बूढ़ा आदमी बैठा है! || After the lane there is a wall. Near the wall that same old man is sitting!
+> पर्यटक: यह क्या है? यह तो वही जगह है! || Tourist: What is this? This is the same place!
+> बूढ़ा: बैठो, बेटा, चाय लो। मैं ही शर्मा हूँ। अच्छी चाय में बीस मिनट लगते हैं, और हमारा मोहल्ला बहुत सुंदर है। || Old man: Sit down, son, have some tea. I'm Sharma. Good tea takes twenty minutes, and our neighborhood is very beautiful.
+q: What is the tourist looking for? | A famous tea shop | A temple / A hotel / A bridge
+q: What should he not do, according to the old man? | Look at the map | Drink a lassi / Cross the bridge / Talk to people
+q: Where should he turn left? | At the crossing | At the temple / After the bridge / At the wall
+q: Who is the old man? | Mr. Sharma himself | A driver / The woman's father / A tourist
+q: Why does he send the tourist around? | The tea needs time and the area is beautiful | He doesn't know the way / He doesn't like tourists / The shop is closed today
+talk: A visitor stops you near your home and doesn't know the way to the station. Tell them politely where to go, where to turn and what not to do, and offer them some tea. Then do it again with a friend, using तुम.

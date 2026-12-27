@@ -1,0 +1,56 @@
+name: Telling a story
+goal: Tell what happened, in order and with a surprise, so that people keep listening
+words: 从前, 最初, 当初, 最终, 接着, 接下来, 于是, 忽然, 立刻, 那时, 之前, 从此, 果然, 渐渐, 当年, 年代, 回忆, 传说, 费, 秘密, 去世, 大声, 传, 似乎, 必要, 没想到, 命运, 打工
+- Set the scene | A story starts with the time, then the place, then the people. *从前* (once upon a time) opens fairy tales. For true stories use *有 一 天* (one day), *小时候* (when I was little), *那时* or *那 时候* (at that time), *三 年 以前* (three years ago). New people enter with *有*: *从前 有 一 个 老人* (Once there was an old man). *一 个 老人 从前…* is English order.
+- *以前*, *以后*, *的 时候* come last | English says "before I came", "when I came". Chinese puts the word at the end of its half: *我 来 以前*, *我 来 以后*, *我 来 的 时候*. So *睡觉 以前 要 刷牙* (Before you go to bed you should brush your teeth). In writing you also see *之前* and *之后*.
+- What came next | These words carry a story along. Two or three are enough; not every sentence needs one.
+t: word | what it does | example
+t: 先 … 再 … | first, then (plans and instructions) | 先 洗手， 再 吃饭。
+t: 先 … 然后 … | first, then | 我们 先 看 了 电影， 然后 去 吃饭。
+t: 接着 | right after that | 他 看 了 我 一下， 接着 笑 了。
+t: 于是 | and so | 没有 车 了， 于是 我们 走路 回家。
+t: 最后 | in the end | 最后， 大家 都 走 了。
+- *后来* or *然后* | *然后* is the next step in a row. *后来* means "later on", after some time has passed, and only for the past: *他 以前 是 老师， 后来 当 了 医生* (He used to be a teacher and later became a doctor). For the future or after a fixed time you need *以后*: *三 年 以后*. "Later I will tell you" is never *后来*.
+- As soon as: *一 … 就* | *一* before the first verb and *就* before the second mean that one thing follows on the heels of the other: *我 一 到 家 就 睡 了* (I went to sleep as soon as I got home). *一* has nothing to do with "one" here. It works for habits as well: *他 一 喝酒 就 脸 红* (His face turns red whenever he drinks).
+- The turn | A story lives from the moment things change. *忽然* and *突然* (suddenly), *没想到* (nobody expected it), *原来* (it turned out that), *果然* (just as expected), *终于* (at last, after a long wait). Compare *原来 他 是 老师* (So he was a teacher! I didn't know) with *他 果然 是 老师* (He was a teacher, as I'd thought).
+- Keep it moving | Once we know who it is about, drop the "he" and "she". Then put the actions one after the other, with *了* only where something is completed, often only at the last one: *他 站 起来， 拿 起 包， 走 了* (He stood up, picked up his bag and left). *了* is not a past tense: background needs none, as in *那时 我们 住 在 农村* (We lived in the country then).
+- Characters: the speech radical | *讠* on the left is the squeezed form of *言* (speech), and it marks what you do with your voice: *说* (to speak), *话* (words), *讲* (to tell), *语[yǔ]* (language), *读* (to read aloud), *请* (to ask), *谢* (to thank). In *话* you see the tongue, *舌[shé]*, on the right. In *认识* (to know a person) the radical stands twice, and the right sides are there for the sound: *人* (rén) in *认*, *只* (zhǐ) in *识*.
+d: 我们 ___ 吃饭， 然后 去 看 电影。 (first) | 先 | -
+d: 我 来 中国 ___， 不 会 说 中文。 (before) | 以前 / 之前 / 前 | at the end of its half
+d: 三 年 ___， 他 又 回来 了。 (after) | 以后 / 之后 / 后 | -
+d: 他 以前 是 老师， ___ 当 了 医生。 (later on, in the past) | 后来 | -
+d: 我 ___ 到 家 就 给 你 打 电话。 (as soon as) | 一 | -
+d: ___ 有 一 个 老人， 他 住 在 山 上。 (once upon a time) | 从前 / 以前 / 很 久 以前 | -
+d: 我 等 了 一 个 小时， 公交车 ___ 来 了。 (at last) | 终于 / 总算 | -
+d: 我们 正在 公园 里 散步， ___ 下雨 了。 (suddenly) | 忽然 / 突然 / 忽然 就 / 突然 就 | -
+d: 我 以为 她 是 学生， ___ 她 是 老师！ (it turned out; two characters) | 原来 | -
+d: 我 觉得 今天 会 下雨。 下午 ___ 下雨 了。 (just as expected) | 果然 | -
+d: When I was little, I lived in Beijing. (小时候, 住) | 小时候 我 住 在 北京 / 我 小时候 住 在 北京 / 小时候， 我 在 北京 住 / 我 小时候 在 北京 住 / 我 小 的 时候 住 在 北京 | no 了: background
+d: First wash your hands, then eat. (先, 再, 吃饭) | 先 洗手， 再 吃饭 / 你 先 洗手， 再 吃饭 / 先 洗手 再 吃饭 / 先 去 洗手， 再 吃饭 / 先 洗 洗手， 再 吃饭 | -
+d: One day he didn't come. (有 一 天) | 有 一 天， 他 没 来 / 有 一 天 他 没有 来 | -
+d: As soon as he saw me, he laughed. (一, 就, 看见) | 他 一 看见 我 就 笑 了 / 他 一 看见 我， 他 就 笑 了 / 一 看见 我， 他 就 笑 了 | -
+d: Later they got married. (结婚) | 后来 他们 结婚 了 / 他们 后来 结婚 了 / 后来 他们 结 了 婚 / 他们 后来 结 了 婚 / 后来 他们 就 结婚 了 | -
+d: Call me before you come. (来 以前, 给 我; one person) | 来 以前 给 我 打 电话 / 你 来 以前 给 我 打 电话 / 来 以前 给 我 打 个 电话 / 你 来 以前 给 我 打 个 电话 / 来 以前 给 我 打 一 个 电话 / 你 来 以前 给 我 打 一 个 电话 / 你 来 以前， 先 给 我 打 电话 / 你 来 以前， 先 给 我 打 个 电话 / 来 以前 先 给 我 打 电话 / 来 以前 先 给 我 打 个 电话 | 以前 closes the first half
+d: When I got home, he was cooking. (到 家 的 时候, 在 做饭) | 我 到 家 的 时候， 他 在 做饭 / 我 到 家 的 时候， 他 正在 做饭 / 我 到 家 的 时候 他 正 在 做饭 呢 | -
+f: pinyin : 忽然, 接着, 从前, 果然, 似乎, 传说, 去世
+read: 村 里 的 电话
+> 我 小时候， 村 里 只有 一 部 电话， 就 在 爷爷 的 小 商店 里。 || When I was little, there was only one telephone in the village, and it was in my grandfather's small store.
+> 那时， 很 多 年轻人 在 南方 打工， 一 个 月 给 家里 打 一 次 电话。 || In those days many young people worked in the south and called home once a month.
+> 电话 一 响， 爷爷 先 问 “找 谁？”， 然后 跑 到 门口 大声 喊： “老 李[Lǐ]， 你 儿子 来 电话 了！” || As soon as the phone rang, Grandpa first asked "Who do you want?", then ran to the door and shouted: "Old Li, your son's on the phone!"
+> 老 李[Lǐ] 立刻 放下 碗 跑 过来。 爷爷 把 电话 交给 他， 接着 走 到 外面 去 抽烟。 || Old Li put down his bowl at once and ran over. Grandpa handed him the phone, then went outside to smoke.
+> “下雨 的 时候， 你 为什么 也 要 出去？” 我 问。 || "Why do you go out even when it's raining?" I asked.
+> 他 说： “别人 家 的 事， 我 不 应该 听。” || He said: "Other people's family matters are not for me to hear."
+> 后来， 每 个 人 都 有 了 手机。 || Later everyone got a cell phone.
+> 那 部 旧 电话 渐渐 不 响 了， 可是 爷爷 每 个 月 还是 去 交 费。 他 只 说： “号码 不 能 变。” || Little by little the old phone stopped ringing, but Grandpa still went to pay the bill every month. All he said was: "The number mustn't change."
+> 去年 春节， 我们 正在 吃饭， 电话 忽然 响 了。 || Last Chinese New Year we were just having dinner when suddenly the phone rang.
+> 爷爷 站 起来， 走 过去， 像 当年 一样 问： “找 谁？” || Grandpa stood up, walked over and asked, just as he used to: "Who do you want?"
+> 是 一 个 女人： “我 也 不 知道 找 谁。 二十 年 以前， 我 每 个 月 打 这 个 号码 找 我 妈。 她 去世 以后， 我 就 没 再 打 过。 今天 过年， 我 想 听听 这 个 电话 还 响 不 响。” || It was a woman: "I don't know who I want myself. Twenty years ago I called this number every month to talk to my mom. After she died I never called again. Today is New Year, and I wanted to hear whether this phone still rings."
+> 爷爷 听 出 了 她 的 声音。 他 走 到 门口， 大声 喊 了 她 妈妈 的 名字。 || Grandpa recognized her voice. He went to the door and shouted her mother's name out loud.
+> 然后 他 回来 说： “她 听见 了。 你 说 吧。” || Then he came back and said: "She heard. Go ahead and talk."
+> 他 放下 电话， 穿 上 外套， 走 到 外面 去 了。 || He laid the receiver on the table, put on his coat and went outside.
+q: 从前， 村 里 的 电话 在 哪儿？ | 在 爷爷 的 商店 里 | 在 老 李[Lǐ] 的 家 里 / 在 学校 里 / 在 火车站
+q: 别人 打 电话 的 时候， 爷爷 为什么 出去？ | 他 不 想 听 别人 家 的 事 | 他 要 去 买 东西 / 他 不 喜欢 老 李[Lǐ] / 他 要 去 吃饭
+q: 后来 那 部 电话 为什么 不 响 了？ | 因为 大家 都 有 手机 了 | 因为 爷爷 没 交 费 / 因为 号码 变 了 / 因为 电话 坏 了
+q: 去年 春节， 是 谁 打 的 电话？ | 一 个 以前 常常 打 这 个 号码 的 女人 | 老 李[Lǐ] 的 儿子 / 爷爷 的 妈妈 / 一 个 打错 了 的 人
+q: 爷爷 听 出 她 的 声音 以后， 先 做 了 什么？ | 他 走 到 门口， 喊 了 她 妈妈 的 名字 | 他 放下 电话， 接着 吃饭 / 他 说 “你 打错 了” / 他 给 老 李[Lǐ] 打 了 电话
+talk: Tell a friend about a day when something unexpected happened to you: when and where it was, what you did first and next, what suddenly happened and how it ended. Your friend keeps asking "And then?"

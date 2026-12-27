@@ -1,0 +1,64 @@
+name: Asking questions
+goal: Ask who, where, when, why and how, and read quickly enough to follow a line
+words: कौन, कहाँ, कब, क्यों, कैसा, कैसे, कितना, कौनसा, किसका, कितने का, क्योंकि, इसलिए, कोई, कोई बात नहीं, है ना, अभी, शायद, बिल्कुल, सिर्फ़, ज़्यादा, इतना, काफ़ी, उम्र, नंबर, कृपया, हेलो, अरे, तो, फिर मिलेंगे, आवाज़, चश्मा, चप्पल, तस्वीर, पैंट, सामान, स्वाद, स्वादिष्ट, मांस, मज़ेदार, मुश्किल, बंद, खुला, ख़ाली, सच, झूठ, वजह, नाराज़, मोटा, पतला, गोल, ऊपर, नीचे, अंदर, दूर, अमीर, ग़रीब, होशियार, मशहूर, अजीब, ख़ास
+- Yes or no? Put क्या in front | To turn a sentence into a yes-no question, put *क्या* (kyā) at the very beginning and change nothing else: *आप डॉक्टर हैं।* (āp ḍŏkṭar haiṅ; You are a doctor), *क्या आप डॉक्टर हैं?* (Are you a doctor?). Never turn the verb around as in English. In speech many people leave this *क्या* out and only let the voice rise at the end.
+- Two jobs for one word | At the start of a sentence *क्या* only announces a question. Just before the verb it means "what": *यह क्या है?* (yah kyā hai; What is this?). Compare *क्या यह चाय है?* (kyā yah chāy hai; Is this tea?). Answer with *जी हाँ* (jī hāṅ; yes) or *जी नहीं* (jī nahīṅ; no). At the end of a sentence *है ना?* (hai nā) means "right?", "isn't it?": *चाय अच्छी है, है ना?*
+- Question words stay where the answer goes | English pulls "where" and "who" to the front. Hindi leaves them just before the verb, exactly where the answer will stand: *स्टेशन कहाँ है?* (sṭeshan kahāṅ hai; Where is the station?), *स्टेशन वहाँ है।* (sṭeshan vahāṅ hai; The station is there). Starting with *कहाँ* is a typical beginner's mistake. Almost all of these words begin with k.
+t: word | meaning | example
+t: कौन = kaun | who | वह कौन है? (Who is that?)
+t: क्या = kyā | what | वह क्या है? (What is that?)
+t: कहाँ = kahāṅ | where | आप कहाँ हैं? (Where are you?)
+t: कब = kab | when | परीक्षा कब है? (When is the exam?)
+t: क्यों = kyoṅ | why | तुम उदास क्यों हो? (Why are you sad?)
+t: कैसे = kaise | how | आप कैसे हैं? (How are you?)
+- Question words that agree | *कैसा* (kaisā; what kind of, how), *कितना* (kitnā; how much, how many), *कौनसा* (kaunsā; which) and *किसका* (kiskā; whose) are adjectives and follow their noun: *कितने बच्चे?* (kitne bachche; How many children?), *कितनी किताबें?* (kitnī kitābeṅ; How many books?). So you ask a man *आप कैसे हैं?* and a woman *आप कैसी हैं?* (āp kaisī haiṅ). *कौनसा* is also written as two words, *कौन सा*.
+- The price and the age | *यह कितने का है?* (yah kitne kā hai) is "How much is this?" For something feminine say *की*: *यह साड़ी कितने की है?* (yah sāṛī kitne kī hai). For age ask *आपकी उम्र क्या है?* (āpkī umra kyā hai). The numbers for the answers come in unit 10.
+- Why and because | *क्यों* asks, *क्योंकि* (kyoṅki; because) answers: *मैं ख़ुश हूँ क्योंकि मौसम अच्छा है।* (I'm happy because the weather is nice). *इसलिए* (islie) is "so, that's why": *मौसम अच्छा है, इसलिए मैं ख़ुश हूँ।* Both stand at the start of their part, as in English.
+- There is, there are | Hindi has no "there is". Start with the place and put the new thing just before the verb: *यहाँ एक मंदिर है।* (yahāṅ ek mandir hai; There is a temple here). Turn it around and it means something else: *मंदिर यहाँ है।* is "The temple is here". What stands just before the verb is the news. That is also why question words stand there.
+- Read faster | Now you know every letter. Three habits help. First, the a in the middle of a longer word is often silent too, when a vowel follows after the next consonant: *समझना* is samajhnā, and *उसका* is uskā. Second, some words have two spellings: *हिंदी* and *हिन्दी*, *गए* (gae; went) and *गये*. Third, learn the Hindi digits. You will see 1, 2, 3 more often, but signs, buses and temples have the old ones.
+t: digit | number | digit | number
+t: १ | 1 | ६ | 6
+t: २ | 2 | ७ | 7
+t: ३ | 3 | ८ | 8
+t: ४ | 4 | ९ | 9
+t: ५ | 5 | ० | 0
+d: How does समझना sound? Write it in Latin letters. | samajhnā | the a after jh is silent
+d: Which number is ७? | 7 / seven / सात | -
+d: What does झूठ mean? (one word) | lie / lies | jhūṭh
+d: ___ आप भारतीय हैं? (makes it a yes-no question) | क्या | at the very start
+d: आपका घर ___ है? (where) | कहाँ | just before the verb
+d: वह आदमी ___ है? (who) | कौन | -
+d: फ़िल्म ___ है? (when) | कब | -
+d: आपकी माँ ___ हैं? (how) | कैसी | kaisā agrees: feminine
+d: बाहर ___ बच्चे हैं? (how many) | कितने | several, masculine
+d: ये चप्पलें ___ हैं? (whose) | किसकी | chappal is feminine
+d: मैं थका हूँ, ___ काम बहुत है। (because) | क्योंकि | -
+d: फ़िल्म अच्छी है, ___? (right?) | है ना / है न | -
+d: Is this shop open? | क्या यह दुकान खुली है / यह दुकान खुली है | dukān is feminine
+d: Where is the station? | स्टेशन कहाँ है | not kahāṅ first
+d: How much is this? (यह) | यह कितने का है / यह कितने की है | -
+d: Why are you sad? (to a friend) | तुम उदास क्यों हो / तुम क्यों उदास हो | -
+d: Who are you? (polite) | आप कौन हैं | -
+d: There are three rooms here. | यहाँ तीन कमरे हैं | the place first, the news before the verb
+ok: अमित, किसकी
+read: फ़ोन कहाँ है?
+> दादा जी: हेलो? अमित? || Grandpa: Hello? Amit?
+> अमित: नमस्ते, दादा जी! आप कैसे हैं? || Amit: Hello, Grandpa! How are you?
+> दादा जी: मैं ठीक हूँ, लेकिन परेशान हूँ। मेरा फ़ोन कहाँ है? || Grandpa: I'm fine, but I'm worried. Where is my phone?
+> अमित: क्या वह मेज़ पर है? || Amit: Is it on the table?
+> दादा जी: नहीं, मेज़ पर सिर्फ़ मेरा चश्मा है। || Grandpa: No, there are only my glasses on the table.
+> अमित: क्या वह रसोई में है? || Amit: Is it in the kitchen?
+> दादा जी: नहीं, रसोई में सिर्फ़ दादी हैं। || Grandpa: No, there's only Grandma in the kitchen.
+> अमित: आपका फ़ोन कैसा है? बड़ा या छोटा? || Amit: What is your phone like? Big or small?
+> दादा जी: छोटा और काला। क्यों? || Grandpa: Small and black. Why?
+> अमित: दादा जी, आप अभी फ़ोन पर हैं, है ना? || Amit: Grandpa, you're on the phone right now, aren't you?
+> दादा जी: हाँ, बिल्कुल। || Grandpa: Yes, of course.
+> अमित: तो वह फ़ोन किसका है? || Amit: So whose phone is that?
+> दादा जी: यह? छोटा, काला... अरे! यह मेरा है! || Grandpa: This? Small, black... Oh! It's mine!
+> अमित: कोई बात नहीं, दादा जी। || Amit: Never mind, Grandpa.
+q: Why is Grandpa worried? | He can't find his phone | He is sick / Grandma isn't home / His glasses are broken
+q: What is on the table? | His glasses | His phone / His tea / A picture
+q: Who is in the kitchen? | Grandma | Amit / A guest / Nobody
+q: What is the phone like? | Small and black | Big and new / Small and white / Old and big
+q: Where is the phone? | In Grandpa's hand | In the kitchen / Under the table / At Amit's place
+talk: A friend shows you a photo of people you don't know. Ask who they are, how they are, where this is, whose house it is, why someone looks sad, and how many children there are.

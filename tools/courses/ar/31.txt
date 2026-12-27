@@ -1,0 +1,76 @@
+name: Writing and written: the participles
+goal: Name who does something and what it is done to, and describe people in the middle of an action
+words: مَسْؤُول, مُسْتَخْدِم, مُسَاعِد, مُحْتَرَم, مَحْبُوب, مَقْبُول, مُنْتَج, مُشْتَرَك, مُسْتَقِلّ, مَحْدُود, مُعَقَّد, مُمَيَّز, مُعَيَّن, مُخْتَار, مَوْثُوق, مُشَاهِد, مُؤَلِّف, مُسْتَهْلِك, مَخْفِيّ, مُشَارِك, مُتَوَفِّر, طَرْد, مَقْعَد, غَائِب, مُضِيف, مُنْدَهِش, مُثَقَّف, نَائِم, قَارِئ, مَشْبُوه, مُرَاقِب, مُحْتَوًى
+- One verb gives two describing words | From every verb Arabic makes a word for the one who does it and a word for what it is done to: *كَاتِب* (writing, writer) and *مَكْتُوب* (written). English does the same with "-ing", "-er" and "-ed". You have known many of them since your first week as plain vocabulary: *طَالِب* is "seeking", *مَفْتُوح* is "opened", *مُدَرِّس* is "teaching". Both kinds behave like adjectives. They take *ة*, the plural, *الـ* and the case endings.
+- The plain verb: *فَاعِل* and *مَفْعُول* | For the basic verb of three letters the doer has a long *ā* after the first letter, and the other one starts with *مَـ* and has a long *ū*. Verbs like *قَالَ* and *بَاعَ* put a hamza in the middle of the doer: *قَائِل*, *بَائِع*. Verbs with a weak end lose it before the n: *دَاعٍ*, but *الدَّاعِي*.
+t: verb | who does it | what it is done to
+t: كَتَبَ | كَاتِب writing, writer | مَكْتُوب written
+t: عَرَفَ | عَارِف knowing | مَعْرُوف well-known
+t: حَجَزَ | حَاجِز reserving | مَحْجُوز reserved
+t: سَأَلَ | سَائِل asking | مَسْؤُول responsible ("asked")
+t: بَاعَ | بَائِع seller | مَبِيع sold
+t: دَعَا | دَاعٍ inviting | مَدْعُوّ invited
+- The longer verbs: *مُـ* | Every other pattern starts with *مُـ*. Only one short vowel separates the two people: *i* before the last letter for the doer, *a* for the other one. So *مُسْتَخْدِم* is a user and *مُسْتَخْدَم* is something used. In print without vowel signs they look the same, and the sentence has to tell you. In *مُخْتَار*, from *اِخْتَارَ*, even that vowel is gone, and the word means both "choosing" and "chosen".
+t: verb | who does it | what it is done to
+t: دَرَّسَ | مُدَرِّس teacher | مُدَرَّس taught
+t: سَاعَدَ | مُسَاعِد assistant | مُسَاعَد helped
+t: أَرْسَلَ | مُرْسِل sender | مُرْسَل sent
+t: اِحْتَرَمَ | مُحْتَرِم respecting | مُحْتَرَم respected
+t: اِسْتَخْدَمَ | مُسْتَخْدِم user | مُسْتَخْدَم used
+- Sitting, going, sleeping | With verbs of moving, resting and wearing, the doer's word says what someone is in the middle of: *هُوَ جَالِسٌ قُرْبَ النَّافِذَة* (He is sitting by the window), *أَنَا ذَاهِبٌ إِلَى الْعَمَل* (I'm on my way to work), *الطِّفْلُ نَائِم* (The child is asleep). For other actions use the verb. "I'm reading" is *أَقْرَأُ*, because *قَارِئ* is a reader.
+- It can still have an object | *رَأَيْتُ رَجُلًا حَامِلًا حَقِيبَةً* (I saw a man carrying a bag): the participle agrees with the man, and the bag takes *-a*, as after a verb. The other way is a pair with "of": *حَامِلُ الْحَقِيبَة* (the one carrying the bag). With the pair the n of the plural falls off: *مُسْتَخْدِمُو الْإِنْتَرْنِت* (internet users).
+- Verbs that need a little word | If the verb takes a preposition, the participle keeps it, and the pronoun after it shows the gender. The participle itself stays masculine: *نَتِيجَةٌ مَشْكُوكٌ فِيهَا* (a doubtful result, "doubted in it"), *أَشْيَاءُ غَيْرُ مَسْمُوحٍ بِهَا* (things that are not allowed).
+- When it has become a noun | Many participles are now names of people or things, and then they often have a broken plural of their own: *كَاتِب*, *كُتَّاب* (writers); *طَالِب*, *طُلَّاب* (students); *مَشْرُوع*, *مَشَارِيع* (projects); *مَوْضُوع*, *مَوَاضِيع* (topics). As a description the same word takes the regular one: *هُمْ جَالِسُونَ هُنَا* (They are sitting here).
+- In Cairo | Cairo uses these words even more than the standard does. They replace the verb for "going", "knowing", "understanding" and "wanting", and with some verbs they mean "have done".
+t: Cairo | sound | meaning
+t: أَنَا رَايِح الشُّغْل | ana rāyiḥ ish-shughl | I'm going to work (a man)
+t: مِش عَارْفَة | mish ʿarfa | I don't know (a woman)
+t: إِنْتَ فَاهِم؟ | inta fāhim? | Do you understand? (to a man)
+t: أَنَا لِسَّه وَاكِل | ana lissa wākil | I've just eaten (a man)
+d: الْبَابُ ___ مُنْذُ الصَّبَاح. (فَتَحَ: opened) | مَفْتُوحٌ | done to it: مَفْعُول
+d: أَنَا ___ إِلَى الْمَكْتَبِ الْآنَ. (ذَهَبَ: a man on his way) | ذَاهِبٌ | the doer: فَاعِل
+d: الرِّسَالَةُ ___ بِالْعَرَبِيَّة. (كَتَبَ: written) | مَكْتُوبَةٌ | ة for the letter
+d: مَنْ ___ هٰذِهِ الرِّوَايَة؟ (كَتَبَ: the writer of) | كَاتِبُ | first word of a pair: no n
+d: هِيَ كَاتِبَةٌ ___ فِي كُلِّ الْعَالَم. (عَرَفَ: known) | مَعْرُوفَةٌ | -
+d: هٰذِهِ سَيَّارَةٌ ___ وَلَيْسَتْ جَدِيدَة. (اِسْتَعْمَلَ: used) | مُسْتَعْمَلَةٌ | a before the last letter: done to it
+d: ___ الرِّسَالَةِ مَجْهُول. (أَرْسَلَ: the sender of) | مُرْسِلُ | i before the last letter: the doer
+d: أَنَا ___ عَنْ هٰذَا الْمَشْرُوع. (سَأَلَ: a man, responsible) | مَسْؤُولٌ | "asked about it"
+d: أُخْتِي ___ إِلَى الْعُرْس. (دَعَا: invited) | مَدْعُوَّةٌ | weak end: مَدْعُوّ
+d: رَأَيْتُ امْرَأَةً ___ طِفْلًا. (حَمَلَ: carrying) | حَامِلَةً | agrees with the woman: ة and -an
+d: كُلُّ ___ هٰذَا التَّطْبِيقِ شَبَاب. (اِسْتَخْدَمَ: users of) | مُسْتَخْدِمِي | plural in a pair: the n falls off
+d: She is sitting by the window. (participle; قُرْبَ) | هِيَ جَالِسَةٌ قُرْبَ النَّافِذَة | -
+d: Is this seat reserved? (مَقْعَد, حَجَزَ) | هَلْ هٰذَا الْمَقْعَدُ مَحْجُوز؟ | -
+d: Smoking is forbidden here. (اَلتَّدْخِين, مَنَعَ) | التَّدْخِينُ مَمْنُوعٌ هُنَا / التَّدْخِينُ هُنَا مَمْنُوع / مَمْنُوعٌ التَّدْخِينُ هُنَا | -
+d: He is a respected man. (اِحْتَرَمَ) | هُوَ رَجُلٌ مُحْتَرَم / إِنَّهُ رَجُلٌ مُحْتَرَم | a: others respect him
+d: The children are asleep. (اَلْأَطْفَال, participle of نَامَ) | الْأَطْفَالُ نَائِمُون | hamza in the middle, as in بَائِع
+f: participles : كَتَبَ, فَتَحَ, أَرْسَلَ, اِسْتَخْدَمَ, اِحْتَرَمَ
+f: plural : كَاتِب, مَشْرُوع, مَوْضُوع, مُسْتَخْدِم
+read: فِنْجَانَان
+> كَانَ سَمِيرٌ يَعْمَلُ نَادِلًا فِي مَقْهًى مَعْرُوفٍ فِي وَسَطِ الْمَدِينَة. || Samir worked as a waiter in a well-known café in the center of the city.
+> كُلَّ يَوْمٍ فِي السَّاعَةِ الْعَاشِرَةِ كَانَ يَدْخُلُ رَجُلٌ لَابِسٌ مِعْطَفًا رَمَادِيًّا، وَيَجْلِسُ إِلَى الطَّاوِلَةِ نَفْسِهَا قُرْبَ النَّافِذَة. || Every day at ten o'clock a man wearing a gray coat came in and sat at the same table by the window.
+> وَكَانَ طَلَبُهُ غَرِيبًا: فِنْجَانَا قَهْوَةٍ لِشَخْصٍ وَاحِد. || His order was strange: two cups of coffee for one person.
+> كَانَ يَشْرَبُ الْفِنْجَانَ الْأَوَّلَ بِبُطْء، وَيَبْقَى الثَّانِي أَمَامَ الْكُرْسِيِّ الْفَارِغِ حَتَّى يَبْرُدَ. || He drank the first cup slowly, and the second stayed in front of the empty chair until it got cold.
+> وَكَانَ أَمَامَهُ دَائِمًا دَفْتَرٌ مَفْتُوح. يَكْتُبُ فِيهِ قَلِيلًا، ثُمَّ يَنْظُرُ إِلَى الشَّارِعِ أَوْ إِلَى سَمِير. || There was always an open notebook in front of him. He would write in it a little, then look at the street or at Samir.
+> سَأَلَهُ سَمِيرٌ يَوْمًا بِأَدَب: «هَلْ هٰذَا الْكُرْسِيُّ مَحْجُوزٌ لِأَحَد؟» فَأَجَابَ الرَّجُل: «نَعَمْ، لِشَخْصٍ مَشْغُولٍ جِدًّا.» || One day Samir asked him politely: "Is this chair reserved for someone?" The man answered: "Yes, for a very busy person."
+> قَالَ سَمِيرٌ لِنَفْسِهِ: «مِسْكِين! زَوْجَتُهُ مَيِّتَة، وَهُوَ يَنْتَظِرُهَا حَتَّى الْآنَ.» || Samir said to himself: "Poor man! His wife is dead, and he is still waiting for her."
+> وَلِذٰلِكَ كَانَ يَضَعُ أَمَامَهُ كُلَّ صَبَاحٍ قِطْعَةَ كَعْكٍ غَيْرَ مَطْلُوبَة، وَلَا يَكْتُبُهَا فِي الْفَاتُورَة. || So every morning he put in front of him a piece of cake that he hadn't ordered, and did not write it on the bill.
+> سَأَلَهُ صَاحِبُ الْمَقْهَى: «مَنْ يَدْفَعُ ثَمَنَ هٰذَا الْكَعْك؟» فَقَالَ سَمِير: «أَنَا. هٰذَا الرَّجُلُ لَيْسَ لَهُ أَحَد.» || The owner of the café asked him: "Who pays for this cake?" Samir said: "I do. This man has nobody."
+> لَمْ يَقُلِ الرَّجُلُ شَيْئًا عَنِ الْكَعْك، لٰكِنَّهُ كَانَ يَأْكُلُهُ وَهُوَ يَبْتَسِمُ. || The man said nothing about the cake, but he smiled as he ate it.
+> وَمَرَّةً سَمِعَهُ سَمِيرٌ يُكَلِّمُ الْكُرْسِيَّ الْفَارِغَ بِصَوْتٍ هَادِئ، ثُمَّ يَكْتُبُ شَيْئًا فِي الدَّفْتَر. || And once Samir heard him talking quietly to the empty chair, then writing something in the notebook.
+> ثُمَّ غَابَ. مَرَّ أُسْبُوع، وَمَرَّ شَهْر، وَالطَّاوِلَةُ فَارِغَة. || Then he stopped coming. A week went by, a month went by, and the table was empty.
+> سَأَلَ سَمِيرٌ زُمَلَاءَهُ وَالْجِيرَان، لٰكِنَّ اسْمَ الرَّجُلِ كَانَ مَجْهُولًا عِنْدَ الْجَمِيع. || Samir asked his colleagues and the neighbors, but nobody knew the man's name.
+> وَلَمْ يَسْمَحْ لِأَحَدٍ بِالْجُلُوسِ فِي ذٰلِكَ الْمَكَان. وَضَعَ عَلَى الطَّاوِلَةِ وَرَقَةً صَغِيرَةً مَكْتُوبًا عَلَيْهَا كَلِمَةٌ وَاحِدَة: «مَحْجُوز». || And he did not let anyone sit in that place. He put a small piece of paper on the table with one word written on it: "Reserved".
+> وَفِي صَبَاحٍ مُمْطِرٍ وَصَلَ إِلَى الْمَقْهَى طَرْدٌ مُرْسَلٌ إِلَى «النَّادِلِ الْوَاقِفِ دَائِمًا قُرْبَ الْبَاب». || One rainy morning a package arrived at the café, addressed to "the waiter who is always standing by the door".
+> كَانَ فِيهِ كِتَابٌ جَدِيدٌ عُنْوَانُهُ «فِنْجَانَان». فَتَحَهُ سَمِيرٌ فَوَجَدَ عَلَى الصَّفْحَةِ الْأُولَى كَلَامًا مَكْتُوبًا بِالْيَد: || In it was a new book with the title "Two Cups". Samir opened it and found something written by hand on the first page:
+> «إِلَى النَّادِلِ الَّذِي ظَنَّنِي حَزِينًا. لَسْتُ أَرْمَلًا، وَزَوْجَتِي تَكْرَهُ الْقَهْوَة.» || "To the waiter who thought I was sad. I am not a widower, and my wife hates coffee."
+> «كَانَ الْفِنْجَانُ الثَّانِي لِبَطَلِ الرِّوَايَة، فَأَنَا لَا أَعْرِفُ كَيْفَ أَكْتُبُ عَنْ رَجُلٍ غَائِب.» || "The second cup was for the hero of the novel, because I don't know how to write about a man who isn't there."
+> «وَشُكْرًا عَلَى الْكَعْك. كَانَ لَذِيذًا، وَهُوَ مَذْكُورٌ فِي الْفَصْلِ الثَّالِث.» || "And thank you for the cake. It was delicious, and it is mentioned in chapter three."
+> كَانَ الْمَقْهَى خَالِيًا فِي تِلْكَ السَّاعَة، وَالْمَطَرُ نَازِلًا فِي الشَّارِع. جَلَسَ سَمِيرٌ إِلَى الطَّاوِلَةِ الْمَحْجُوزَةِ وَبَدَأَ يَقْرَأُ: || The café was empty at that hour, and the rain was falling in the street. Samir sat down at the reserved table and began to read:
+> «كَانَ سَمِيرٌ يَعْمَلُ نَادِلًا فِي مَقْهًى مَعْرُوفٍ فِي وَسَطِ الْمَدِينَة...» || "Samir worked as a waiter in a well-known café in the center of the city ..."
+q: مَاذَا كَانَ الرَّجُلُ يَطْلُبُ كُلَّ يَوْم؟ | فِنْجَانَيْنِ مِنَ الْقَهْوَة | فِنْجَانَ قَهْوَةٍ وَقِطْعَةَ كَعْك / الشَّايَ وَالْحَلِيب / فِنْجَانًا وَاحِدًا فَقَطْ
+q: مَاذَا ظَنَّ سَمِير؟ | أَنَّ زَوْجَةَ الرَّجُلِ مَيِّتَة | أَنَّ الرَّجُلَ كَاتِبٌ مَشْهُور / أَنَّ الرَّجُلَ لَا يُحِبُّ الْكَعْك / أَنَّ الرَّجُلَ فَقِير
+q: مَاذَا فَعَلَ سَمِيرٌ لِلرَّجُل؟ | أَعْطَاهُ كَعْكًا وَلَمْ يَطْلُبْ ثَمَنَهُ | كَتَبَ لَهُ رِسَالَة / اِشْتَرَى لَهُ مِعْطَفًا / جَلَسَ مَعَهُ كُلَّ صَبَاح
+q: لِمَنْ كَانَ الْفِنْجَانُ الثَّانِي؟ | لِبَطَلِ الرِّوَايَة | لِزَوْجَةِ الرَّجُل / لِسَمِير / لِصَدِيقٍ قَدِيم
+q: مَنْ هُوَ بَطَلُ الرِّوَايَة؟ | النَّادِلُ سَمِير | صَاحِبُ الْمَقْهَى / الْكَاتِبُ نَفْسُهُ / أَحَدُ الْجِيرَان
+talk: You are at a party and a friend asks who everybody is. Point people out by what they are doing, wearing or carrying (the man standing by the door, the woman wearing a red coat), and say who is invited and who is responsible for the food.
+ok: سَمِير, مَطْلُوبَة, الْإِنْتَرْنِت

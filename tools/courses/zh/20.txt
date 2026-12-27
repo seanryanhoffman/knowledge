@@ -1,0 +1,61 @@
+name: To, with, for: 给, 跟, 对, 为
+goal: Say who you do things with, to and for
+words: 对2, 为, 为了, 向, 关心, 照顾, 感谢, 寄, 快递, 信封, 邮票, 邮箱, 电子邮件, 短信, 还2, 联系, 吵架, 生气, 开玩笑, 打招呼, 恭喜, 礼貌, 热情, 满意, 抱歉, 解释, 服务, 兴趣, 想起, 翻译, 好处
+- The person comes before the verb | In English the person comes last: I call *you*, I talk *with her*. In Chinese a small word and the person stand before the verb: *我 给 你 打电话。* (I'll call you.) *我 跟 她 聊天。* (I chat with her.) The words for "no", "want" and "can" go before the small word, not before the verb: *我 不 想 跟 他 说话。* (I don't want to talk to him.) *他 没 给 我 打电话。* (He didn't call me.)
+- 给: to give, to, for | As a verb *给* is "to give", with the person first: *给 我 一 杯 水。* (Give me a glass of water.) Before another verb it is "to" or "for" the person who gets something out of it: *妈妈 给 我们 做饭。* (Mom cooks for us.) With sending and giving away it can also stand right after the verb: *送 给 你* (a gift for you), *寄 给 她* (mailed to her).
+- 跟: with | *跟* is "with", the same as *和* but more spoken: *跟 朋友 去 旅行*. Some verbs need it where English has nothing: *我 跟 她 见面。* (I'm meeting her.) *他 跟 一 个 医生 结婚 了。* (He married a doctor.) You can't say *见面 她* or *结婚 她*, because these verbs have their object inside. *跟* is also "from" when you learn or borrow: *跟 老师 学 中文* (to learn Chinese from a teacher), *跟 朋友 借 钱* (to borrow money from a friend).
+- 对: toward | *对* points at the person or thing your feelings and actions are aimed at: *她 对 我 很 好。* (She is very good to me.) It is also how you say good for, bad for: *抽烟 对 身体 不好。* (Smoking is bad for your health.) And interest works the same way: *我 对 历史 很 有 兴趣。* (I'm very interested in history.)
+- 为 and 为了: for the sake of | *为* names the person or thing your feeling is about: *我 为 你 高兴。* (I'm happy for you.) *为了* names a goal, and it often opens the sentence: *为了 学 中文，她 去 了 北京。* (She went to Beijing to learn Chinese.)
+- Which "for"? | English "for" is one word, Chinese has several, and sometimes none at all.
+t: English | Chinese | why
+t: I bought this for you. | 我 给 你 买 了 这个。 | someone gets it
+t: It's good for you. | 这个 对 你 很 好。 | it has an effect on you
+t: I'm happy for you. | 我 为 你 高兴。 | on your account
+t: I'm going there for work. | 我 去 那儿 工作。 | a purpose: just the next verb
+t: I lived there for two years. | 我 在 那儿 住 了 两 年。 | a length of time: nothing
+- 借 and 还: which way does it go? | *借* is both "to borrow" and "to lend". The small word tells you the direction: *我 跟 他 借 了 一 本 书* (I borrowed a book from him), *我 借 给 他 一 本 书* (I lent him a book). To give it back is *还*, and then it is said huán, not hái: *我 还[huán] 给 你。* (I'll give it back to you.)
+- Characters: the shell | *贝* is a cowrie shell. Three thousand years ago such shells were money in China, and *贝* still marks what has to do with value, buying and gifts. It usually stands at the bottom or on the left. Don't confuse it with *见* (to see): *贝* has a short stroke at the end, *见* a leg that bends up into a hook.
+t: character | sound | meaning
+t: 贵 | guì | expensive
+t: 费 | fèi | a fee, to cost
+t: 购 | gòu | to purchase (购物, shopping)
+t: 财 | cái | wealth
+t: 贺 | hè | to congratulate, once with a gift
+t: 赢 | yíng | to win: 贝 is at the bottom, in the middle
+d: 我 晚上 ___ 你 打电话。 (to) | 给 | -
+d: 她 明天 ___ 朋友 见面。 (with) | 跟 / 和 / 与 / 同 | 见面 can't take the person directly
+d: 抽烟 ___ 身体 不好。 (for) | 对 | it has an effect on it
+d: 老师 ___ 我们 很 好。 (toward) | 对 | -
+d: ___ 学 中文，他 去 了 上海。 (in order to) | 为了 / 为 | -
+d: 你 找到 工作 了！我们 都 ___ 你 高兴。 (for) | 为 / 替 | on your account
+d: 这 本 书 送 ___ 你。 (to) | 给 | -
+d: 我 ___ 朋友 借 了 一百 块 钱。 (from) | 跟 / 向 / 找 / 问 / 和 | -
+d: 我 ___ 音乐 很 有 兴趣。 (in) | 对 | -
+d: 昨天 他 ___ 给 我 发 短信。 (didn't) | 没 / 没有 | before 给, not before the verb
+d: Give me a glass of water. (杯) | 给 我 一 杯 水 / 请 给 我 一 杯 水 / 给 我 杯 水 | -
+d: I want to talk with you. (想, 谈谈) | 我 想 跟 你 谈谈 / 我 想 和 你 谈谈 | -
+d: Mom cooks for us every day. (做饭) | 妈妈 每天 给 我们 做饭 / 妈妈 每天 都 给 我们 做饭 / 每天 妈妈 给 我们 做饭 / 每天 妈妈 都 给 我们 做饭 / 妈妈 每天 为 我们 做饭 / 妈妈 每天 都 为 我们 做饭 | -
+d: He married a doctor. (结婚) | 他 跟 一 个 医生 结婚 了 / 他 和 一 个 医生 结婚 了 / 他 跟 一 位 医生 结婚 了 / 他 和 一 位 医生 结婚 了 / 他 跟 医生 结婚 了 / 他 和 医生 结婚 了 | -
+d: I'm learning Chinese from Teacher Wang. (跟, 学, 中文) | 我 跟 王 老师 学 中文 / 我 在 跟 王 老师 学 中文 / 我 正在 跟 王 老师 学 中文 | -
+d: Running is good for your health. (跑步, 身体) | 跑步 对 身体 好 / 跑步 对 身体 很 好 / 跑步 对 身体 有 好处 / 跑步 对 身体 很 有 好处 / 跑步 对 你 的 身体 好 / 跑步 对 你 的 身体 很 好 | -
+d: She didn't call me. (打电话) | 她 没 给 我 打电话 / 她 没有 给 我 打电话 / 她 没 给 我 打 过 电话 | 没 before 给
+f: pinyin : 为了, 寄, 照顾, 感谢, 兴趣
+f: measure words : 信, 礼物, 邮票
+read: 十 年 前 的 信
+ok: 小雪[Xiǎoxuě], 快递员[kuàidìyuán]
+> 昨天，快递员 给 我 送 来 了 一 封 信。信封 很 旧，上面 写 着 我 的 名字。 || Yesterday the courier brought me a letter. The envelope was old, with my name on it.
+> 我 打开 信，觉得 很 奇怪：这 个 人 写 的 字 跟 我 的 一样！ || I opened the letter and found it very strange: this person's handwriting was the same as mine!
+> 信 上 说：“你好！十 年 了，你 身体 怎么样？你 还 抽烟 吗？抽烟 对 身体 不好。 || The letter said: "Hello! It's been ten years. How is your health? Do you still smoke? Smoking is bad for you.
+> 你 常常 给 爸爸 妈妈 打电话 吗？你 跟 小雪 结婚 了 吗？ || Do you call Mom and Dad often? Did you marry Xiaoxue?
+> 她 对 你 很 好，你 也 要 对 她 好。” || She is very good to you. You should be good to her too."
+> 我 想 起来 了！十 年 前，我 去 过 北京 的 一 家 小 店。 || Then I remembered! Ten years ago I went to a little shop in Beijing.
+> 你 在 那儿 写 一 封 信，十 年 以后，他们 寄 给 你。 || You write a letter there, and ten years later they mail it to you.
+> 那 封 信 是 我 给 自己 写 的！ || I had written that letter to myself!
+> 我 笑 着 给 旁边 的 人 看 了 信。 || With a smile I showed the letter to the person next to me.
+> 小雪: 你 对 我 不错。可是 今天 你 还 没 给 我 做 早饭 呢！ || Xiaoxue: You are pretty good to me. But you haven't made me breakfast yet today!
+q: What is strange about the letter? | The handwriting looks like his own | It has no words in it / It is in English / It has no name on it
+q: What does the letter say about smoking? | It is bad for your health | It is too expensive / It is not allowed at home / Xiaoxue doesn't like it
+q: Who wrote the letter? | He himself, ten years ago | Xiaoxue / His father / The owner of the shop
+q: What does the shop in Beijing do? | It mails letters years later | It sells old envelopes / It teaches people to write / It delivers breakfast
+q: Did he marry Xiaoxue? | Yes, she is sitting next to him | No, she lives in Beijing / No, she married a courier / The letter doesn't reach her
+talk: Tell a Chinese friend about the important people in your life: who you call and write to, who you meet up with, who is good to you, who you do things for and why.

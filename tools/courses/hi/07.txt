@@ -1,0 +1,70 @@
+name: In, on, from, to, of
+goal: Say where things are, whose they are and when something is
+words: में, पर, से, को, का, तक, के लिए, पास, सामने, पीछे, बीच, बिना, आगे, तरफ़, आसपास, किनारा, अस्पताल, बैंक, मस्जिद, पार्क, डाकघर, पुलिस, गली, चौक, पुल, मंज़िल, अलमारी, डिब्बा, बोतल, कप, प्लेट, थैला, जेब, तकिया, फ़र्श, आँगन, बाग़, मैदान, जंगल, समुद्र, आसमान, रोशनी, बुख़ार, दवा, भीड़, टैक्सी, ऑटो, मेट्रो, रिक्शा, बत्ती, पंखा, शीशा, बूढ़ा, बर्फ़, कोहरा, धूल, दिशा, दायाँ, बायाँ, सीधा
+- Prepositions that come after | English says "in the room", Hindi says "room in": *कमरे में* (kamre meṅ). These little words stand after their noun, so they are called postpositions. Say the thing first and the relation second, every time.
+t: word | meaning | example
+t: में = meṅ | in | गिलास में (in the glass)
+t: पर = par | on, at | मेज़ पर (on the table)
+t: से = se | from, by, with | दिल्ली से (from Delhi)
+t: तक = tak | up to, until | स्टेशन तक (as far as the station)
+t: को = ko | to, at (a time) | शाम को (in the evening)
+t: का = kā | of, 's | राम का (Ram's)
+- The noun before them changes | Before a postposition a masculine noun in *-ā* turns its ending into *-e*: *लड़का* (laṛkā; boy), but *लड़के को* (laṛke ko; to the boy). *कमरा* becomes *कमरे में*. Other nouns stay the same in the singular: *घर में*, *दिल्ली में*. So *लड़के* alone means "boys", and *लड़के को* means "to the boy". Family words and titles such as *पिता*, *दादा*, *चाचा* and *राजा*, and names such as *अमेरिका*, don't change.
+- Several things: always -oṅ | In the plural the ending before a postposition is *-oṅ* for every noun. The masculine *-ā* gives way to it, and the feminine *-ī* becomes *-iyoṅ*. That is the whole system for anything with a postposition.
+t: one | one, before में, को ... | several | several, before में, को ...
+t: लड़का | लड़के को | लड़के | लड़कों को
+t: घर | घर में | घर | घरों में
+t: लड़की | लड़की को | लड़कियाँ | लड़कियों को
+t: किताब | किताब में | किताबें | किताबों में
+- Words around the noun change too | An adjective in *-ā* takes *-e* before such a noun: *बड़ा कमरा*, but *बड़े कमरे में* (baṛe kamre meṅ; in the big room), and also *बड़े शहर में*, although *शहर* itself shows nothing. The feminine stays *-ī*: *छोटी गली में*. "This" and "that" have special forms: *इस शहर में* (is shahar meṅ; in this city), *उस दुकान में* (us dukān meṅ; in that shop).
+t: word | before में, को ... | meaning
+t: यह | इस = is | this
+t: वह | उस = us | that
+t: ये | इन = in | these
+t: वे | उन = un | those
+t: कौन, क्या | किस = kis | whom, which
+- Whose? का, के, की | *का* works like the English 's: owner first, then *का*, then the thing. But it behaves like an adjective and follows the thing, not the owner: *आशा का भाई* (āshā kā bhāī; Asha's brother), *अमित की बहन* (amit kī bahan; Amit's sister), *बच्चे के जूते* (bachche ke jūte; the child's shoes). If the thing itself stands before a postposition, *का* becomes *के*: *आशा के कमरे में* (in Asha's room).
+- Longer ones with के | Many places are said with *के* and a second word: *घर के सामने* (ghar ke sāmne; in front of the house). Don't forget the *के*. *से* goes with *दूर*: *घर स्टेशन से दूर है।* (The house is far from the station).
+t: postposition | meaning | postposition | meaning
+t: के अंदर | inside | के पास | near
+t: के बाहर | outside | के साथ | with (a person)
+t: के ऊपर | above, on top of | के बीच | between
+t: के नीचे | under | के बाद | after
+t: के सामने | in front of | के लिए | for
+t: के पीछे | behind | के बिना | without
+- को with times and illnesses | *को* marks a time of day or a day: *रात को* (rāt ko; at night), *शाम को* (shām ko). *सुबह*, *आज* and *कल* stand alone. An illness comes to a person: *लड़के को बुख़ार है।* (laṛke ko bukhār hai) is "The boy has a fever", word by word "to the boy fever is". Many feelings work like this too; more about it in unit 12.
+d: किताब मेज़ ___ है। (on) | पर / के ऊपर | -
+d: बच्चे ___ में हैं। (कमरा, one) | कमरे | kamrā becomes kamre
+d: ___ का नाम अमित है। (लड़का, one) | लड़के | -
+d: ___ की माँ कहाँ है? (बच्चा, several) | बच्चों | several: -oṅ
+d: यह आशा ___ भाई है। (of) | का | it follows bhāī
+d: वह दीपक ___ गाड़ी है। (of) | की | gāṛī is feminine
+d: ये अमित ___ जूते हैं। (of) | के | several masculine things
+d: ___ कमरे में कौन है? (यह) | इस | -
+d: वह एक ___ शहर में है। (बड़ा) | बड़े | the adjective changes even if the noun shows nothing
+d: कुत्ता मेज़ के ___ है। (under) | नीचे | -
+d: फ़िल्म शाम ___ है। (in; a time of day) | को | -
+d: The tea is in the cup. | चाय कप में है | the news stands before the verb
+d: The boy has a fever. | लड़के को बुख़ार है | "to the boy fever is"
+d: The bank is near the station. | बैंक स्टेशन के पास है | don't forget ke
+d: My house is far from the city. | मेरा घर शहर से दूर है | -
+d: This is the girl's room. | यह लड़की का कमरा है | kā follows kamrā
+d: The sweets are for the guests. | मिठाई मेहमानों के लिए है / मिठाइयाँ मेहमानों के लिए हैं | -
+d: What is behind the door? | दरवाज़े के पीछे क्या है | darvāzā becomes darvāze
+f: cases : लड़का, कमरा, घर, लड़की, किताब
+ok: अमित, आशा, दीपक, राम, बनारस, गंगा, टाइटैनिक
+read: गंगा पर टाइटैनिक
+> बनारस गंगा के किनारे है। यह भारत का एक बहुत पुराना शहर है। || Banaras lies on the bank of the Ganges. It is a very old city in India.
+> सुबह का समय है। नदी के ऊपर कोहरा है, लेकिन घाट पर लोगों की भीड़ है। || It is morning. There is fog above the river, but on the steps by the water there is a crowd of people.
+> मंदिरों में रोशनी है और हवा में फूलों की ख़ुशबू है। || There is light in the temples and the scent of flowers in the air.
+> पानी के पास एक पुरानी नाव है, और नाव में एक बूढ़ा आदमी है। || Near the water there is an old boat, and in the boat there is an old man.
+> मैं: नमस्ते, बाबा। इस नाव का नाम क्या है? || Me: Hello, sir. What is the name of this boat?
+> बूढ़ा आदमी: टाइटैनिक। || Old man: Titanic.
+> मैं: टाइटैनिक? लेकिन यह नाम नाव के लिए अच्छा नहीं है! || Me: Titanic? But that isn't a good name for a boat!
+> बूढ़ा आदमी: क्यों नहीं, बेटा? यह गंगा है। यहाँ बर्फ़ के पहाड़ नहीं हैं! || Old man: Why not, son? This is the Ganges. There are no mountains of ice here!
+q: Where is Banaras? | On the bank of the Ganges | By the sea / In the mountains / In the middle of a forest
+q: What is above the river in the morning? | Fog | Snow / A bridge / A crowd
+q: Who is in the boat? | An old man | A boy with flowers / A crowd of people / Nobody
+q: What is odd about the boat? | Its name | Its color / It is very big / It has no water under it
+q: Why is the old man not worried? | There are no icebergs on the Ganges | The boat is new / He never goes out / The river is small
+talk: You are describing your street to a visitor from Delhi. Say what is next to, behind and in front of your house, how far the station is, whose shop is where, and what is there in the evening.

@@ -1,0 +1,65 @@
+name: At the doctor's
+goal: Say what is wrong and since when, get through a Chinese hospital, and understand what you are told to do
+words: 医疗, 手术, 中医, 挂号, 患者, 急诊, 诊断, 体检, 过敏, 打针, 药物, 药品, 病毒, 感染, 皮肤, 肌肉, 伤口, 疫苗, 大夫, 心脏, 肩膀, 脑袋, 失眠, 睡眠, 怀孕, 治, 治疗, 全身, 疾病, 住院, 预防, 试验, 实验室, 毒, 咨询, 恶心, 晕, 医学, 营养, 疼, 痛
+ok: 屠呦呦[Tú Yōuyōu], 青蒿[qīnghāo], 疟疾[nüèji], 葛洪[Gě Hóng], 诺贝尔奖[Nuòbèi’ěr Jiǎng], 蚊子[wénzi], 样品[yàngpǐn], 体温[tǐwēn], 拉肚子[lā dùzi], 点儿[diǎnr], 百分之百[bǎifēnzhībǎi], 热水[rèshuǐ], 看病[kànbìng], 中医药[zhōngyīyào], 头晕[tóuyūn], 上火[shànghuǒ], 药方[yàofāng]
+- What hurts | The doctor asks *你 哪儿 不 舒服？* (Where do you feel unwell?). You answer with yourself, the part of the body, and *疼* or *痛*: *我 头 疼*, *我 肚子 疼*. No "my", no "have", no *是*: *我 有 头 疼* is English in disguise. In the north people say *疼*, in the south more often *痛*. Both are understood everywhere.
+t: part | Chinese | part | Chinese
+t: head | 头 | stomach (organ) | 胃
+t: throat | 嗓子 | belly | 肚子
+t: neck | 脖子 | lower back | 腰
+t: shoulder | 肩膀 | knee | 膝盖
+- What you have | Most illnesses are verbs in Chinese, and *了* says that it has started: *我 感冒 了* (I have a cold), *他 发烧 了* (He has a fever). For allergies you need *对*: *我 对 花生 过敏* (I'm allergic to peanuts). Learn that sentence by heart if it is about you.
+t: Chinese | English
+t: 我 发烧 了， 三十八 度 五。 | I have a fever, 38.5 (101.3 °F).
+t: 我 一直 咳嗽。 | I keep coughing.
+t: 我 有点 恶心， 想 吐[tù]。 | I feel a bit sick, like throwing up.
+t: 我 头晕。 | I'm dizzy.
+t: 我 拉肚子 了。 | I have diarrhea.
+t: 我 失眠， 晚上 睡 不 着[zháo]。 | I have insomnia, I can't fall asleep at night.
+- Since when | The doctor will ask *多 长 时间 了？* (How long has it been?). Put the length of time after the complaint and end with *了*: *疼 了 三 天 了* (It has hurt for three days), *我 感冒 一 个 星期 了*. Or name the start: *从 昨天 晚上 开始 疼* (It started hurting last night).
+- How a hospital works | Few people have a family doctor. You go straight to a hospital, or book on your phone, and pick the department yourself. The steps have fixed names: *挂号* (register and get a number), *看 医生*, *做 检查* (have tests), *交费* (pay), *取 药* (pick up the medicine). In an emergency you go to *急诊*. The word for doctor is *医生*; in the north patients say *大夫*, which is read *dàifu*.
+- Medicine | Pills are eaten in Chinese, never "taken": *吃 药*. What it says on the box follows one pattern: how often a day, how many each time, when. *一 天 三 次， 一 次 两 片， 饭 后 吃* means three times a day, two tablets each time, after meals. *打针* is to get a shot, *住院* to stay in the hospital, *做 手术* to have an operation.
+- *多* and *少* before a verb | Advice uses *多* (more) and *少* (less), and they stand before the verb: *多 喝 热水* (Drink plenty of hot water), *少 抽烟*, *多 休息*. *喝 多 水* is the English order and wrong. Hot water is the first advice for almost everything, and it is meant kindly. To ask how someone is getting on: *你 好 点儿 了 吗？* To say goodbye to a patient: *好好 休息， 注意 身体*.
+- Characters: illness and flesh | *疒* shows a sickbed and is found in almost every illness. *月* is the moon, but on the left side or at the foot of a character it is usually *肉* (meat, flesh) in a narrow form, and then you are looking at a part of the body.
+t: with 疒 | sound part | with 月 | sound part
+t: 病 bìng, illness | 丙 bǐng | 肚 dù, belly | 土 tǔ
+t: 疼 téng, to hurt | 冬 dōng | 脑 nǎo, brain | -
+t: 疯 fēng, crazy | 风 fēng | 胖 pàng, fat | 半 bàn
+t: 瘦 shòu, thin | 叟 sǒu | 脏 zàng, organ | 庄 zhuāng
+d: 医生 问： “你 ___ 不 舒服？” (where) | 哪儿 / 哪里 | -
+d: 这 种 药 一 天 吃 三 ___， 一 次 吃 两 片。 (times) | 次 / 回 | -
+d: 我 ___ 牛奶 过敏。 (allergic to) | 对 | -
+d: 我 肚子 疼 了 两 天 ___。 (for two days now) | 了 | the second 了: it still hurts
+d: 你 应该 ___ 喝 水， 少 喝酒。 (more) | 多 | before the verb
+d: 在 中国 看病， 先 要 ___。 (register and get a number: two characters) | 挂号 | -
+d: 他 ___ 了， 体温 三十九 度。 (has a fever) | 发烧 / 发热 | -
+d: 这 种 药 要 饭 ___ 吃。 (after meals) | 后 | -
+d: 他 病 得 很 重， 医生 说 要 ___。 (stay in the hospital: two characters) | 住院 | -
+d: My throat hurts. (嗓子, 疼) | 我 嗓子 疼 / 我 的 嗓子 疼 / 我 嗓子 很 疼 / 我 的 嗓子 很 疼 / 嗓子 疼 / 我 嗓子 痛 / 我 的 嗓子 痛 | -
+d: I have a cold. (感冒) | 我 感冒 了 | a verb, no "have"
+d: I'm allergic to peanuts. (花生) | 我 对 花生 过敏 | -
+d: Take this medicine after meals. (这 种 药 first, 饭 后) | 这 种 药 饭 后 吃 / 这 种 药 要 饭 后 吃 / 这 种 药 在 饭 后 吃 / 这 种 药 要 在 饭 后 吃 | 吃 药: to "eat" it
+d: Are you feeling better? (好 点儿; to a friend) | 你 好 点儿 了 吗？ / 好 点儿 了 吗？ / 你 好 点儿 没有？ / 你 好 点儿 了 没有？ / 你 好 点 了 吗？ / 你 好 一点 了 吗？ / 你 好些 了 吗？ | -
+d: You should go see a doctor. (应该 去; to a friend) | 你 应该 去 看 医生 / 你 应该 去 看病 / 你 应该 去 看看 医生 / 你 应该 去 看 大夫 / 你 应该 去 看 一下 医生 | -
+d: I didn't sleep well last night. (昨天 晚上, 睡 好) | 我 昨天 晚上 没 睡 好 / 昨天 晚上 我 没 睡 好 / 昨天 晚上 没 睡 好 / 我 昨天 晚上 没有 睡 好 / 昨天 晚上 我 没有 睡 好 | -
+d: Do I need an operation? (需要) | 我 需要 做 手术 吗？ / 需要 做 手术 吗？ / 我 需 不 需要 做 手术？ / 我 需要 动 手术 吗？ / 我 需要 手术 吗？ | -
+f: pinyin : 挂号, 过敏, 肩膀, 治疗, 病毒, 失眠, 恶心
+f: measure words : 手术, 医生, 病毒
+read: 一 本 老 书 里 的 一 句 话
+> 疟疾 是 一 种 可怕 的 病。 蚊子 把 它 带 给 人， 病人 一会儿 冷， 一会儿 热， 很 多 人 因此 去世。 || Malaria is a terrible disease. Mosquitoes carry it to people, the sick are cold one moment and hot the next, and many die of it.
+> 一九六九 年， 北京 的 科学家 屠呦呦 接到 一 个 任务： 找到 治 疟疾 的 新 药， 因为 老 的 药 越来越 没有 效果。 那 年 她 三十八 岁。 || In 1969 the Beijing scientist Tu Youyou was given a task: to find a new medicine against malaria, because the old ones worked less and less. She was thirty-eight that year.
+> 屠呦呦 从 古代 的 医学 书 开始 找， 还 去 问 了 很 多 老 中医。 几 个 月 里， 她 记 下 了 两千 多 个 药方。 || Tu Youyou began with ancient medical books, and she also questioned many old doctors of Chinese medicine. Within a few months she had written down more than two thousand remedies.
+> 然后， 她 和 同事 们 一 种 一 种 地 试。 有 一 种 叫 青蒿 的 草， 第一次 效果 不错， 后来 却 不行 了。 谁 也 不 知道 为什么。 || Then she and her colleagues tried them one by one. One plant, called sweet wormwood, worked quite well the first time, but later it no longer did. Nobody knew why.
+> 她 又 打开 了 葛洪 的 书。 葛洪 是 一千六百 多 年 前 的 医生， 他 写 道： 拿 一 把 青蒿， 放 在 水 里， 然后 把 汁[zhī] 喝 下去。 || She opened the book by Ge Hong again. Ge Hong was a doctor who lived more than sixteen hundred years ago. He wrote: take a handful of wormwood, put it in water, then drink the juice.
+> 屠呦呦 忽然 想到： 他 没 说 要 煮！ 中药 一般 都 要 煮， 可是 青蒿 会 不 会 怕 热 呢？ || Suddenly it struck Tu Youyou: he didn't say to boil it! Chinese medicine is usually boiled, but could it be that wormwood can't stand heat?
+> 于是 她 换 了 一 种 温度 比较 低 的 方法。 失败 了 一百九十 次 以后， 一九七一 年 十月， 第一百九十一 号 样品 成功 了： 对 老鼠， 效果 是 百分之百。 || So she changed to a method with lower temperatures. After a hundred and ninety failures, sample number 191 succeeded in October 1971: in mice it worked one hundred percent of the time.
+> 可是 对 人 安全 吗？ 病人 不 能 再 等 了。 屠呦呦 和 两 位 同事 住 进 医院， 自己 先 试 了 这 种 药。 几 天 以后， 三 个 人 都 没 问题。 || But was it safe for people? The sick couldn't wait any longer. Tu Youyou and two colleagues checked into a hospital and tried the drug on themselves first. After some days, all three were fine.
+> 从 那 以后， 这 种 药 救 了 几百万 人 的 命。 || Since then this medicine has saved millions of lives.
+> 2015 年， 八十四 岁 的 屠呦呦 得 了 诺贝尔奖。 她 没有 博士 学位， 也 没有 出国 留 过 学。 || In 2015, at the age of eighty-four, Tu Youyou received the Nobel Prize. She had no doctorate and had never studied abroad.
+> 她 说， 这 种 药 是 中医药 给 世界 的 一 份 礼物。 || She said that this medicine was a gift from Chinese medicine to the world.
+q: 屠呦呦 的 任务 是 什么？ | 找到 治 疟疾 的 新 药 | 写 一 本 医学 书 / 照顾 医院 的 病人 / 学习 怎么 种[zhòng] 青蒿
+q: 青蒿 后来 为什么 没有 效果 了？ | 因为 它 怕 热 | 因为 它 太 老 了 / 因为 水 太 少 / 因为 老鼠 不 喜欢 吃
+q: 葛洪 的 书 帮 她 想到 了 什么？ | 青蒿 不 应该 煮 | 青蒿 应该 跟 别的 药 一起 吃 / 蚊子 怕 青蒿 / 药 要 饭 后 吃
+q: 谁 先 试 了 这 种 药？ | 屠呦呦 和 她 的 两 位 同事 | 医院 里 的 病人 / 几 位 老 中医 / 她 的 家人
+q: 关于 屠呦呦， 哪 句 话 是 对 的？ | 她 没有 在 国外 学习 过 | 她 三十八 岁 得 了 诺贝尔奖 / 她 是 一千六百 年 前 的 医生 / 她 只 试 了 一 次 就 成功 了
+talk: You wake up sick in a Chinese city and go to the hospital. Tell the doctor what hurts, since when, and what you are allergic to, ask how often to take the medicine and whether you have to stay, and say thank you.

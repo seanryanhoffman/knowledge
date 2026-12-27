@@ -1,0 +1,66 @@
+name: He came in smiling: how, when and why
+goal: Add how, in what respect, when and why to a sentence with one ending
+words: صَبْر, ضَحِك2, قَلَّ, اِزْدَادَ, أَثْبَتَ, اِتَّجَهَ, ثُقْب, صَبَاحًا, تَجْرِبَة, نَظَرِيَّة, عَمْدًا, تَدْرِيجِيًّا, نِهَائِيًّا, مُتَحَمِّس, حَذِر, دِقَّة, غَرِقَ, جَاهِل, دَهِشَ, فَيَضَان, صُدْفَةً2, مُسْبَقًا, عَمِيق, تَقْرِيبًا, كِيلُومِتْر, نَظَّمَ, اِعْتِذَار, خَجِلَ, عَصَبِيّ, فَخُور, فَرَح, بُكَاء, شِدَّة
+- One ending, many small answers | English needs "-ly", "in", "at", "out of" and "while" to say how, when and why. Arabic often needs only the ending *-an* on a noun or an adjective without *الـ*: *رَجَعَ مُتْعَبًا* (He came back tired), *سَافَرَ لَيْلًا* (He traveled at night), *سَكَتَ خَوْفًا* (He kept silent out of fear). You have been using some of these since the first units: *شُكْرًا*, *أَهْلًا*, *جِدًّا*.
+- How someone was at that moment | An adjective or participle in *-an* describes the person during the action. It agrees with the person in gender and number, but it never takes *الـ*. If you put *الـ* on it, it becomes part of the name: *الرَّجُلُ الْمُبْتَسِم* is "the smiling man".
+t: who | example | meaning
+t: he | دَخَلَ مُبْتَسِمًا | He came in smiling
+t: she | دَخَلَتْ مُبْتَسِمَةً | She came in smiling
+t: they, two | دَخَلَا مُبْتَسِمَيْنِ | The two came in smiling
+t: they | دَخَلُوا مُبْتَسِمِينَ | They came in smiling
+- The same with a whole sentence | "While" is *وَ* plus a pronoun: *دَخَلَ وَهُوَ يَضْحَكُ* (He came in laughing), *لَا تَتَكَلَّمْ وَأَنْتَ تَأْكُلُ* (Don't talk while you're eating). A verb alone also works if the person stays the same: *جَلَسَتْ تَقْرَأُ* (She sat reading). For what someone did not do: *خَرَجَ وَلَمْ يَقُلْ شَيْئًا* (He left without saying anything).
+- In what respect | After a comparison, a number or *كَمْ*, a noun in *-an* says what you are measuring: *هِيَ أَكْثَرُ مِنِّي صَبْرًا* (She has more patience than I do), *عِشْرُونَ كِتَابًا*, *كَمْ لُغَةً؟* (how many languages?), *اِزْدَادَ الْبَيْتُ جَمَالًا* (The house grew more beautiful, "grew as to beauty"). It is always singular and never has *الـ*.
+- When, where, how long | Times and distances need no preposition: *صَبَاحًا*, *لَيْلًا*, *يَوْمَ الْجُمُعَةِ*, *اِنْتَظَرْتُ سَاعَةً* (I waited an hour), *مَشَيْنَا عَشَرَةَ كِيلُومِتْرَات* (We walked ten kilometers), *اِتَّجَهَ جَنُوبًا* (He headed south). A preposition is possible, *فِي اللَّيْل*, but the short way is just as common.
+- Why | The name of a feeling or a purpose in *-an* gives the reason. It keeps the preposition of its verb: *خَوْفًا مِنَ الْكَلْب* (out of fear of the dog), *خَوْفًا عَلَى ابْنِهِ* (out of fear for his son), *اِحْتِرَامًا لِأَبِيهِ* (out of respect for his father), *بَحْثًا عَنْ عَمَل* (in search of work), *رَغْبَةً فِي النَّجَاح* (out of a wish to succeed).
+- The verb and its own noun | To say "deeply" or "hard", Arabic repeats the verb as a noun and describes that: *نِمْتُ نَوْمًا عَمِيقًا* (I slept deeply, "a deep sleep"), *يُحِبُّهَا حُبًّا كَبِيرًا* (He loves her very much), *فَرِحَ فَرَحًا شَدِيدًا* (He was overjoyed). It sounds heavy in English and quite normal in Arabic. The noun must be the one that belongs to the verb.
+- In Cairo | The endings are gone. "How" is a plain adjective or *وْهُوَّ* plus the verb, and times take *الـ* or *بِـ*. A few words in *-an* live on as fixed adverbs.
+t: Cairo | sound | meaning
+t: دَخَل وْهُوَّ بِيِضْحَك | dakhal w-huwwa biyiḍḥak | He came in laughing
+t: رِجِع تَعْبَان | rigiʿ taʿbān | He came back tired
+t: الصُّبْح ، بِاللِّيل | iṣ-ṣubḥ, bil-lēl | in the morning, at night
+t: طَبْعًا ، دَايْمًا ، تَقْرِيبًا | ṭabʿan, dayman, taʾrīban | of course, always, about
+d: دَخَلَتْ هُدَى ___ وَجَلَسَتْ. (اِبْتَسَمَ: smiling) | مُبْتَسِمَةً | agrees with Huda
+d: وَصَلْتُ إِلَى الْبَيْتِ ___. (مُتْعَب: a man) | مُتْعَبًا | how I was at that moment
+d: رَجَعَ الْأَوْلَادُ ___ مِنَ الْمَدْرَسَة. (رَاكِض: running) | رَاكِضِينَ | several people: -īna
+d: خَرَجَ أَحْمَدُ مِنَ الْبَيْتِ ___ يُغَنِّي. (while he: وَ + pronoun) | وَهُوَ | -
+d: هِيَ أَكْثَرُ مِنِّي ___. (صَبْر) | صَبْرًا | more as to patience
+d: كَمْ ___ قَرَأْتَ هٰذِهِ السَّنَةَ؟ (كِتَاب) | كِتَابًا | singular after كَمْ
+d: نَامَ الطِّفْلُ ___ عَمِيقًا. (نَامَ: its own noun) | نَوْمًا | "slept a deep sleep"
+d: سَكَتَ الْوَلَدُ ___ مِنْ أَبِيهِ. (خَافَ: out of fear) | خَوْفًا | why
+d: وَقَفْنَا جَمِيعًا ___ لِلْأُسْتَاذ. (اِحْتَرَمَ: out of respect) | احْتِرَامًا | why
+d: سَافَرَ إِلَى تُونُسَ ___ عَنْ عَمَل. (بَحَثَ: in search) | بَحْثًا | keeps عَنْ
+d: الْحَارِسُ يَعْمَلُ ___ وَيَنَامُ نَهَارًا. (at night) | لَيْلًا | when
+d: He came in laughing. (دَخَلَ, participle) | دَخَلَ ضَاحِكًا / هُوَ دَخَلَ ضَاحِكًا | -
+d: She sat reading. (جَلَسَ, قَرَأَ: two verbs) | جَلَسَتْ تَقْرَأُ / هِيَ جَلَسَتْ تَقْرَأُ | -
+d: I slept deeply. (نَوْم, عَمِيق) | نِمْتُ نَوْمًا عَمِيقًا / أَنَا نِمْتُ نَوْمًا عَمِيقًا | -
+d: How many languages do you speak? (to a woman; تَكَلَّمَ) | كَمْ لُغَةً تَتَكَلَّمِينَ؟ | كَمْ + singular, -an
+d: They came back happy. (رَجَعَ, سَعِيد; men) | رَجَعُوا سُعَدَاء / رَجَعُوا سَعِيدِين / هُمْ رَجَعُوا سُعَدَاء | plural سُعَدَاء, no n
+d: Don't talk while you're eating. (to a man; تَكَلَّمَ, أَكَلَ) | لَا تَتَكَلَّمْ وَأَنْتَ تَأْكُلُ | وَ + pronoun
+f: participles : اِبْتَسَمَ, ضَحِكَ, وَقَفَ, حَمَلَ
+read: جُنُونُ ابْنِ الْهَيْثَم
+> يَحْكِي الْمُؤَرِّخُونَ الْعَرَبُ قِصَّةً غَرِيبَةً عَنِ ابْنِ الْهَيْثَم، وَهُوَ عَالِمٌ عَاشَ فِي الْبَصْرَةِ قَبْلَ أَلْفِ سَنَة. || Arab historians tell a strange story about Ibn al-Haytham, a scholar who lived in Basra a thousand years ago.
+> قَالَ يَوْمًا وَاثِقًا مِنْ نَفْسِهِ: «لَوْ كُنْتُ فِي مِصْرَ لَنَظَّمْتُ مَاءَ النِّيل، فَلَا يَزِيدُ كَثِيرًا وَلَا يَقِلُّ كَثِيرًا.» || One day he said, sure of himself: "If I were in Egypt, I would regulate the water of the Nile, so that there is never too much and never too little."
+> وَكَانَ النِّيلُ فِي ذٰلِكَ الزَّمَنِ يَرْتَفِعُ كُلَّ صَيْف. إِذَا ارْتَفَعَ كَثِيرًا غَرِقَتِ الْبُيُوت، وَإِذَا ارْتَفَعَ قَلِيلًا جَاعَ النَّاس. || In those days the Nile rose every summer. If it rose a lot, the houses were flooded, and if it rose a little, people went hungry.
+> سَمِعَ خَلِيفَةُ مِصْرَ هٰذَا الْكَلَام، وَكَانَ اسْمُهُ الْحَاكِم، فَدَعَاهُ إِلَى الْقَاهِرَة. || The caliph of Egypt, whose name was al-Hakim, heard of these words and invited him to Cairo.
+> وَكَانَ النَّاسُ يَخَافُونَ الْحَاكِمَ خَوْفًا شَدِيدًا، لِأَنَّهُ كَانَ يَغْضَبُ فَجْأَةً وَيَقْتُلُ فَجْأَة. || People were terribly afraid of al-Hakim, because he would suddenly get angry and suddenly kill.
+> خَرَجَ الْخَلِيفَةُ بِنَفْسِهِ مُرَحِّبًا بِالْعَالِم، وَأَعْطَاهُ مَالًا وَعُمَّالًا. || The caliph came out in person to welcome the scholar, and gave him money and workers.
+> سَافَرَ ابْنُ الْهَيْثَمِ جَنُوبًا مَعَ النِّيل، بَحْثًا عَنِ الْمَكَانِ الْمُنَاسِب. || Ibn al-Haytham traveled south along the Nile in search of the right place.
+> وَفِي الطَّرِيقِ كَانَ يَقِفُ مُنْدَهِشًا أَمَامَ مَعَابِدِ الْمِصْرِيِّينَ الْقُدَمَاء. لَمْ يَرَ فِي حَيَاتِهِ مَبَانِيَ أَكْثَرَ مِنْهَا جَمَالًا. || On the way he would stop in amazement before the temples of the ancient Egyptians. Never in his life had he seen buildings more beautiful.
+> قَالَ لِنَفْسِهِ: «كَانَ هٰؤُلَاءِ أَكْثَرَ مِنَّا عِلْمًا. لَوْ كَانَ هٰذَا الْعَمَلُ مُمْكِنًا لَفَعَلُوهُ.» || He said to himself: "These people knew more than we do. If this work were possible, they would have done it."
+> وَصَلَ إِلَى مَكَانٍ قُرْبَ أَسْوَان، وَوَقَفَ يَنْظُرُ إِلَى النَّهْرِ طَوِيلًا. ثُمَّ فَهِمَ أَنَّ خُطَّتَهُ مُسْتَحِيلَة. || He reached a place near Aswan and stood looking at the river for a long time. Then he understood that his plan was impossible.
+> رَجَعَ إِلَى الْقَاهِرَةِ خَجِلًا وَاعْتَذَرَ. قَبِلَ الْخَلِيفَةُ اعْتِذَارَهُ وَأَعْطَاهُ وَظِيفَة، فَأَخَذَهَا الْعَالِمُ خَوْفًا لَا رَغْبَةً. || He returned to Cairo ashamed and apologized. The caliph accepted his apology and gave him a post, and the scholar took it out of fear, not because he wanted it.
+> لٰكِنَّ ابْنَ الْهَيْثَمِ لَمْ يَنَمْ بَعْدَ ذٰلِكَ نَوْمًا هَادِئًا. مَاذَا لَوْ غَضِبَ الْخَلِيفَةُ غَدًا؟ || But after that Ibn al-Haytham never slept peacefully. What if the caliph got angry tomorrow?
+> خَوْفًا عَلَى حَيَاتِهِ لَعِبَ دَوْرَ الْمَجْنُون. لَعِبَهُ صَابِرًا وَحَذِرًا، يَوْمًا بَعْدَ يَوْم، أَمَامَ كُلِّ النَّاس. || Fearing for his life, he played the part of a madman. He played it patiently and carefully, day after day, in front of everybody.
+> صَدَّقَهُ الْجَمِيع. أُخِذَ مَالُهُ وَأُغْلِقَ عَلَيْهِ بَابُ بَيْتِهِ، وَبَقِيَ فِيهِ حَتَّى مَاتَ الْحَاكِمُ سَنَةَ 1021. || Everybody believed him. His money was taken and the door of his house was locked on him, and he stayed in it until al-Hakim died in 1021.
+> وَيُحِبُّ النَّاسُ أَنْ يَتَخَيَّلُوهُ هُنَاكَ جَالِسًا فِي الظَّلَام، يَنْظُرُ إِلَى الضَّوْءِ وَهُوَ يَدْخُلُ مِنْ ثُقْبٍ صَغِير. || And people like to imagine him there, sitting in the dark, watching the light come in through a small hole.
+> فِي تِلْكَ السَّنَوَات، كَمَا يُقَال، كَتَبَ أَشْهَرَ كُتُبِهِ، «كِتَابَ الْمَنَاظِر». || In those years, it is said, he wrote the most famous of his books, the "Book of Optics".
+> شَرَحَ فِيهِ أَنَّنَا لَا نَرَى لِأَنَّ ضَوْءًا يَخْرُجُ مِنَ الْعَيْنِ بَحْثًا عَنِ الْأَشْيَاء، بَلْ لِأَنَّ الضَّوْءَ يَدْخُلُ إِلَيْهَا. || In it he explained that we see not because a light goes out of the eye in search of things, but because light comes into it.
+> وَكَانَ يُثْبِتُ مَا يَقُولُهُ بِالتَّجْرِبَة، وَلَا يُصَدِّقُ كَلَامًا احْتِرَامًا لِاسْمِ صَاحِبِهِ. || He proved what he said by experiment, and did not believe a statement out of respect for the name of the person who made it.
+> وَعِنْدَمَا مَاتَ الْحَاكِمُ خَرَجَ ابْنُ الْهَيْثَمِ إِلَى الشَّارِعِ عَاقِلًا كَمَا كَان، وَقَرَأَ الْعُلَمَاءُ كِتَابَهُ مِئَاتِ السِّنِين. || And when al-Hakim died, Ibn al-Haytham went out into the street as sane as he had been, and scholars read his book for hundreds of years.
+q: لِمَاذَا دَعَا الْحَاكِمُ ابْنَ الْهَيْثَمِ إِلَى مِصْر؟ | لِيُنَظِّمَ مَاءَ النِّيل | لِيَكْتُبَ كِتَابًا / لِيَبْنِيَ مَعْبَدًا / لِيُدَرِّسَ أَوْلَادَهُ
+q: مَاذَا فَهِمَ ابْنُ الْهَيْثَمِ قُرْبَ أَسْوَان؟ | أَنَّ خُطَّتَهُ مُسْتَحِيلَة | أَنَّ النِّيلَ طَوِيل / أَنَّ الْخَلِيفَةَ مَجْنُون / أَنَّ الْمَعَابِدَ جَدِيدَة
+q: لِمَاذَا لَعِبَ دَوْرَ الْمَجْنُون؟ | خَوْفًا عَلَى حَيَاتِهِ | حُبًّا لِلْعِلْم / رَغْبَةً فِي الْمَال / لِأَنَّهُ مَجْنُونٌ حَقًّا
+q: أَيْنَ بَقِيَ حَتَّى مَاتَ الْحَاكِم؟ | فِي بَيْتِهِ | فِي أَسْوَان / فِي الْبَصْرَة / فِي مَعْبَدٍ قَدِيم
+q: كَيْفَ نَرَى الْأَشْيَاءَ كَمَا شَرَحَ ابْنُ الْهَيْثَم؟ | يَدْخُلُ الضَّوْءُ إِلَى الْعَيْن | يَخْرُجُ الضَّوْءُ مِنَ الْعَيْن / يَصْنَعُ الْقَلْبُ الصُّوَر / لَا أَحَدَ يَعْرِفُ
+talk: You were at a wedding last night. Describe how the guests came in, how they danced, how the bride looked at the groom, how long you stayed, why you left early and in what state you came home.
+ok: الْمُبْتَسِم, مُبْتَسِمَةً, رَاكِضِينَ, مُرَحِّبًا, مُنْدَهِشًا, الْهَيْثَم, هُدَى, أَسْوَان

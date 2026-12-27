@@ -1,0 +1,55 @@
+name: To have and to have not
+goal: Say what you have and don't have, and talk about your home and family as a group
+words: 有, 没有, 有没有, 和, 都, 只, 还有, 但是, 可是, 有些, 一些, 有人, 房子, 房间, 客厅, 卧室, 厨房, 卫生间, 洗手间, 门, 窗户, 床, 桌子, 椅子, 沙发, 灯, 电视, 冰箱, 钥匙, 伞, 手表, 护照, 自行车, 动物, 鸟, 鱼, 兔子, 花, 时间, 问题, 工作, 课, 作业, 考试, 事, 有意思, 没什么, 汽车, 熊猫, 空, 办法, 别人, 其他, 洗衣机, 毛巾, 盘子, 瓶子, 牛, 羊, 猪
+- *有* and *没有* | *有* (yǒu) is "to have": *我 有 时间* (wǒ yǒu shíjiān, I have time). It is the one verb that never takes *不*. Its "no" is *没有* (méiyǒu), often just *没* (méi): *我 没有 车* (wǒ méiyǒu chē, I don't have a car). With "not have", leave out the number: not "I don't have one car", just *没有 车*. Ask with *吗* or with both halves side by side.
+t: Chinese | pinyin | English
+t: 你 有 笔 吗？ | nǐ yǒu bǐ ma | Do you have a pen?
+t: 你 有没有 笔？ | nǐ yǒuméiyǒu bǐ | Do you have a pen?
+t: 有。 | yǒu | Yes, I do.
+t: 没有。 | méiyǒu | No, I don't.
+- *有* also means "there is" | Name the place first, then *有*, then what is there: *我 家 有 一 只[zhī] 狗* (wǒ jiā yǒu yī zhī gǒu, There's a dog at our house). To say "in" a room, add *里* (lǐ) after it: *房间 里 有 一 张 床* (fángjiān lǐ yǒu yī zhāng chuáng, There's a bed in the room). Unit 8 has more words of this kind. For the size of a family use the measure word *口* (kǒu, mouth): *我 家 有 四 口 人* (wǒ jiā yǒu sì kǒu rén, There are four of us).
+- *和* joins things, not sentences | *和* (hé) is "and" between nouns: *爸爸 和 妈妈* (bàba hé māma), *一 张 桌子 和 两 把 椅子* (yī zhāng zhuōzi hé liǎng bǎ yǐzi, a table and two chairs). It can't join two sentences or two verbs the way English "and" does. For "I'm American and I have a dog", use a comma: *我 是 美国人，我 有 一 只[zhī] 狗*.
+- *都* means all, or both | *都* (dōu) looks back at a group you have already named and stands right before the verb: *我们 都 是 学生* (wǒmen dōu shì xuésheng, We are all students). For two people it is "both": *我 爸爸 和 妈妈 都 很 忙* (My dad and mom are both busy). It can't stand in front of the noun as "all" does in English.
+- The order is *也*, *都*, *不* | These little words stand before the verb in a fixed order: "too", then "all", then "not". *他们 也 都 是 老师* (tāmen yě dōu shì lǎoshī, They are all teachers too). Turning *都* and *不* around changes the meaning: *我们 都 不 忙* (none of us is busy), *我们 不 都 忙* (not all of us are busy). *只* (zhǐ, only) stands before the verb as well: *我 只 有 一 个 弟弟* (wǒ zhǐ yǒu yī ge dìdi, I have only one younger brother).
+- Sound: a chain of third tones | *我 也 有* (wǒ yě yǒu, I have one too) is three low tones in a row. Say all but the last as rising tones: wó yé yǒu. In longer sentences, go by the groups you would say in one breath: in *我 有 两 本 书*, say wó yǒu, then liáng běn shū. If you get lost, keep the last one low and the rest will fall into place.
+- Sound: the vowel ü | Say "ee", keep your tongue still and round your lips as if to whistle. That is ü, as in *女儿* (nǚ’ér, daughter) and *绿* (lǜ, green). After j, q, x and y the dots are left out, but the sound is the same: *鱼* (yú, fish), *去* (qù, to go). Compare *路* (lù, road), with a plain "oo", and *绿*.
+- Characters: things made of wood | *木* (mù) is a tree, and as a part it means wood. You find it in *床* (bed), at the foot of 桌 in *桌子* (table), and at the left of 椅 in *椅子* (chair), 杯 in *杯子* (cup) and 机 in *手机*, which first meant a wooden device. Two trees are a wood, *林* (lín), and three are a deep forest, *森* (sēn). A person leaning on a tree, *休* (xiū), is having a rest.
+d: 你 ___ 手机 吗？ (have) | 有 | -
+d: 我 ___ 时间。 (don't have) | 没有 / 没 | 有 never takes 不
+d: 我 有 一 个 哥哥 ___ 两 个 妹妹。 (and) | 和 / 跟 | 和 joins two nouns
+d: 我们 ___ 是 学生。 (all) | 都 | after the group, before the verb
+d: 我 家 有 四 ___ 人。 (the measure word for a family) | 口 | -
+d: 房间 里 有 一 ___ 床。 (the measure word for beds) | 张 | a flat surface
+d: 我 ___ 有 一 个 弟弟。 (only) | 只 | here it is zhǐ, not zhī
+d: 他们 ___ 都 是 老师。 (too) | 也 | 也 before 都
+d: I have a question. | 我 有 一 个 问题 / 我 有 个 问题 / 我 有 问题 | -
+d: I don't have a car. | 我 没有 车 / 我 没 车 / 我 没有 汽车 | no number after 没有
+d: Do you have a pen? (to a friend) | 你 有 笔 吗 / 你 有没有 笔 | -
+d: I have two cats. | 我 有 两 只[zhī] 猫 | 两, and 只 for animals
+d: We're all busy. | 我们 都 很 忙 / 我们 都 忙 | -
+d: My dad and mom are both teachers. | 我 爸爸 和 妈妈 都 是 老师 / 我 爸爸 妈妈 都 是 老师 / 我 爸爸 和 我 妈妈 都 是 老师 / 我 爸 和 我 妈 都 是 老师 | -
+d: None of them are American. (they: a mixed group) | 他们 都 不是 美国人 | 都 不: none
+d: I don't have one either. | 我 也 没有 | -
+d: How many people are there in your family? | 你 家 有 几 口 人 / 你 家 里 有 几 口 人 / 你们 家 有 几 口 人 / 你 家 有 几 个 人 | -
+f: measure words : 床, 桌子, 椅子, 伞, 自行车, 鱼
+f: pinyin : 女儿, 鱼, 没有, 问题, 时间, 椅子
+ok: 多少钱
+read: 房子 很 好，但是 …
+> 大卫: 您 好！ 我 是 学生。 您 的 房子 有 几 个 房间？ || David: Hello! I'm a student. How many rooms does your apartment have?
+> 阿姨: 四 个 卧室，一 个 客厅，还有 厨房 和 卫生间。 || Landlady: Four bedrooms, a living room, and a kitchen and a bathroom.
+> 大卫: 房间 里 有 什么？ || David: What's in the room?
+> 阿姨: 有 一 张 床、一 张 桌子 和 两 把 椅子。 || Landlady: There's a bed, a table and two chairs.
+> 大卫: 有 电视 和 冰箱 吗？ || David: Is there a TV and a refrigerator?
+> 阿姨: 都 有。 || Landlady: There's both.
+> 大卫: 多少钱？ || David: How much is it?
+> 阿姨: 八百 块。 || Landlady: Eight hundred yuan.
+> 大卫: 真的？ 很 便宜！ 有没有 问题？ || David: Really? That's cheap! Is there a problem?
+> 阿姨: 没 问题！ 但是 … 房子 里 还有 三 个 学生、两 只[zhī] 狗 和 五 只[zhī] 猫。 你 呢？ 你 有 宠物 吗？ || Landlady: No problem! But ... there are also three students, two dogs and five cats in the apartment. And you? Do you have pets?
+> 大卫: 没有。 我 没有 狗，也 没有 猫。 || David: No. I don't have a dog, and I don't have a cat either.
+> 阿姨: 很 好！ 我 的 猫 也 是 你 的 猫！ || Landlady: Wonderful! My cats are your cats too!
+q: How many bedrooms does the apartment have? | Four | Two / Three / Five
+q: What is in David's room? | A bed, a table and two chairs | Only a bed / A sofa and a TV / A bed and a refrigerator
+q: What does David think of the price? | It is cheap | It is too high / It is wrong / It is the same everywhere
+q: Who else lives there? | Three students and seven animals | Nobody / The landlady's children / Two students and a bird
+q: What does the landlady mean at the end? | David will have her cats around him | David has to buy a cat / The apartment is taken / The cats are leaving
+talk: You are looking for a room in Shanghai and call the owner. Ask what the apartment has and doesn't have, who lives there, and tell the owner about yourself and your family.

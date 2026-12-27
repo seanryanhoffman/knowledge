@@ -708,7 +708,7 @@ details.info[open]>summary{margin-bottom:10px}
 .chow{margin:4px 0 14px}
 @media (max-width:760px){
   .lmain{padding:22px 16px 80px}.lpick{grid-template-columns:1fr}.lstep:not(.col),.lcur{flex-wrap:wrap}
-  .lsec{flex-direction:column-reverse;gap:12px}.lim{width:100%}.lim img{max-height:230px}
+  .lsec{flex-direction:column-reverse;gap:12px}.lsec>div{width:100%}.lim{width:100%}.lim img{max-height:230px}
   .lsteps a{flex:1;text-align:center;padding:9px 4px}.tmk{grid-template-columns:1fr 1fr}
 }
 .lmain>.crumb{margin-bottom:10px}.dash .empty{padding:8px 0}.wel .wdl{grid-template-columns:88px minmax(0,1fr)}.wel .card{width:min(520px,calc(100vw - 28px));box-sizing:border-box}
@@ -924,3 +924,11 @@ em.lt{font-style:normal;font-family:var(--serif);color:var(--ink);font-size:1.05
 /* Newsreader has no Greek and misplaces some long marks */
 .lnm{font-family:var(--serif)}
 .lgf,[lang=la],[lang=grc]{--serif:'Gentium Book Plus',Newsreader,Georgia,serif}em.lt[lang=la],em.lt[lang=grc],b[lang=la],b[lang=grc]{font-family:var(--serif)}
+/* Chinese, Hindi and Arabic in the language courses */
+bdi[lang=ar],.lrl p[lang=ar],.lkeys[lang=ar],b[lang=ar],.ltype .in[lang=ar]{font-family:'Noto Naskh Arabic','Geeza Pro','Al Bayan','Amiri','Traditional Arabic','Segoe UI',serif}
+bdi[lang=ar]{font-size:1.22em;line-height:1.6}bdi[lang=hi]{font-size:1.06em}em.lt bdi,.lrl bdi{white-space:normal}
+.lrl p[lang=ar]{font-size:26px;line-height:2;text-align:right}.lrl p[lang=hi]{font-size:21px}.lrl p[lang=zh-CN]{font-size:23px;line-height:1.7}
+.lrom{color:var(--mut)}.lrl p.lrom{color:var(--mut);font-family:inherit;font-size:15px;line-height:1.5;margin:0 0 6px}.lread:not(.snd) p.lrom,.lread:not(.snd) rt{display:none}.lread.snd.lr-zh p[lang]{line-height:2.3}.lread rt{font-size:12.5px;color:var(--mut);font-family:var(--sans,inherit);user-select:none;padding:0 2px}
+.lex small.lrom{color:var(--mut);font-size:14px}.lpt{margin:10px 0 0;font-size:14.5px;line-height:1.55;color:var(--ink2)}.lpt b{font-size:19px;font-weight:500;margin-right:4px}.lpt small{color:var(--mut)}
+.lkb{max-width:620px;margin:10px auto 0}.lkb summary{text-align:center;color:var(--mut);font-size:14px;cursor:pointer}.lkb .lkeys{gap:4px}.lkb .ic{min-width:0;width:calc((min(100vw,620px) - 72px)/10);max-width:44px;font-size:18px;padding:5px 0;border-radius:9px}.lkb .ic.lsp{width:150px;max-width:none;font-size:14px}
+.lgq{display:inline-block}.lrb [aria-pressed=true]{color:var(--ink);background:var(--bg3)}

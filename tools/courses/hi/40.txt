@@ -1,0 +1,71 @@
+name: Festivals, weddings and respect
+goal: Congratulate, bless, name every relative and talk politely to elders and guests
+words: रक्षाबंधन, राखी, सगाई, मँगनी, बारात, विदाई, निकाह, दहेज, उपवास, व्रत, आरती, माला, पटाखा, उत्सव, जश्न, धूमधाम, मेहमाननवाज़ी, मेज़बान, पधारना, रमज़ान, नवरात्रि, दीपक, तिलक, मिठास, रिश्तेदारी, सादर, अतिथि, आदर, भेंट, आभार, सजना, प्रथा, आमंत्रित, मेहँदी, गरमागरम
+- One person, many times over | Respect in Hindi is plural. Parents, teachers, in-laws and guests take *हैं*, plural verbs and plural *-ए* forms even when they are alone in the room: *पिता जी आए हैं* (Father has come), *मेरे दादा जी डॉक्टर थे* (My grandfather was a doctor). For a woman the verb is feminine with a nasal at the end: *माँ आई हैं*, *दादी बोलीं*.
+- A finer word for guests | Polite Hindi has its own words for simple things. You need them mostly to understand hosts, waiters and invitations.
+t: everyday | very polite | English
+t: आइए | पधारिए, तशरीफ़ लाइए | please come in
+t: बैठिए | तशरीफ़ रखिए | please sit down
+t: आपका नाम | आपका शुभ नाम | your name
+t: खाना खाइए | भोजन कीजिए | please eat
+t: पत्नी | श्रीमती जी | (your) wife
+- Good wishes | The all-purpose word is *मुबारक*: *दीवाली मुबारक!*, *ईद मुबारक!*, *शादी मुबारक!*, *जन्मदिन मुबारक!* More formal is *की शुभकामनाएँ*: *होली की शुभकामनाएँ!* Answer *आपको भी*. For an achievement, say *बधाई हो!*
+- Blessings | Young people touch the feet of elders (*पैर छूना*) and get a blessing back, which is a subjunctive or a command: *जीते रहो* (May you live long), *ख़ुश रहो* (Be happy), *भगवान करे तुम पास हो जाओ* (God grant that you pass). *अल्लाह करे* works the same way.
+- Whose side? | English has one "uncle" and one "aunt", Hindi asks how you are related. The husband or wife of each has a word too: *चाची*, *मामी*, *मौसा*, *फूफा*. Cousins are simply *भाई* and *बहन*. Older neighbors and friends' parents are *अंकल* and *आंटी*.
+t: who | father's side | mother's side
+t: grandparents | दादा, दादी | नाना, नानी
+t: brother | चाचा, older ताऊ | मामा
+t: sister | बुआ | मौसी
+- The wedding | First comes *सगाई* (engagement), then *मेहँदी*, then *बारात*, the groom's noisy procession. A Hindu couple walks around the fire, *फेरे*; a Muslim couple says yes in the *निकाह*. At the *विदाई* the bride leaves her parents' home. Grammar: *राहुल की शादी मीना से हुई* (Rahul married Meena), with *से*, not *को*. *दहेज*, the dowry, has been against the law since 1961 and is still a sore point.
+- The year | These are the holidays everyone will ask you about. The verb is *मनाना*.
+t: festival | about when | what people do
+t: होली | March | throw colors
+t: रक्षाबंधन | August | a sister ties a राखी on her brother's wrist
+t: नवरात्रि, दशहरा | September, October | fast, dance, burn figures of Ravana
+t: दीवाली | October, November | light lamps, give sweets
+t: ईद | after रमज़ान | pray, visit, eat सेवइयाँ
+- At the table | A host asks again and again: *और लीजिए ना!* One "no" doesn't count. Praise first, then refuse: *बहुत अच्छा बना है, पर पेट भर गया* (It's very good, but I'm full), *बस, थोड़ा-सा* (Just a little). Accept at least a glass of water; that is what counts as *मेहमाननवाज़ी* accepted.
+d: पिता जी अभी दफ़्तर से ___ हैं। (आना, have come) | आए | respect is plural
+d: ___ दादा जी डॉक्टर थे। (मेरा) | मेरे | -
+d: होली ___ शुभकामनाएँ! (the small word) | की | शुभकामनाएँ is feminine
+d: राहुल की शादी मीना ___ हुई। (the small word) | से | not को
+d: माँ के भाई को ___ कहते हैं। (which uncle) | मामा | -
+d: पिता जी की बहन को ___ कहते हैं। (which aunt) | बुआ / बूआ / फूफी | -
+d: भगवान करे तुम हमेशा ख़ुश ___। (रहना) | रहो | subjunctive
+d: दादी मंदिर से अभी लौटी ___। (होना, have) | हैं | one person, with respect
+d: बड़ों के पैर ___ चाहिए। (छूना) | छूने | like पैर, several
+d: हम हर साल धूमधाम से दीवाली ___ हैं। (मनाना, a family speaking) | मनाते | -
+d: Happy Eid! (मुबारक) | ईद मुबारक! / ईद मुबारक हो! / आपको ईद मुबारक! / आपको ईद मुबारक हो! | -
+d: Is Grandfather sleeping? (दादा जी) | क्या दादा जी सो रहे हैं? / दादा जी सो रहे हैं? / दादा जी सो रहे हैं क्या? | -
+d: My sister got married last year. (शादी, होना) | पिछले साल मेरी बहन की शादी हुई / मेरी बहन की शादी पिछले साल हुई / पिछले साल मेरी बहन की शादी हुई थी / मेरी बहन की शादी पिछले साल हुई थी / पिछले साल मेरी बहन की शादी हो गई / मेरी बहन की शादी पिछले साल हो गई | -
+d: My mother is a doctor. | मेरी माँ डॉक्टर हैं / मेरी माँ एक डॉक्टर हैं / मेरी माता जी डॉक्टर हैं | हैं for respect
+d: Please have a little more. (लेना, थोड़ा) | थोड़ा और लीजिए / और थोड़ा लीजिए / थोड़ा-सा और लीजिए / कृपया थोड़ा और लीजिए / थोड़ा और लीजिए ना | -
+d: We celebrate Eid together. (मिलकर, men speaking) | हम मिलकर ईद मनाते हैं / हम ईद मिलकर मनाते हैं / हम सब मिलकर ईद मनाते हैं | -
+d: I am full. (पेट, भरना) | मेरा पेट भर गया / मेरा पेट भर गया है / पेट भर गया / मेरा पेट भर चुका है | -
+f: subjunctive : रहना, आना, मिलना
+f: commands : बैठना, पधारना, लाना
+ok: दशहरा, तशरीफ़, फ़रमाइए, सेवइयाँ, फेरे, सोनपापड़ी, अंकल, आंटी, फूफा, फूफी, बूआ, अल्लाह, कपूर
+read: सोनपापड़ी का सफ़र
+> दीवाली से चार दिन पहले शर्मा जी के घर सोनपापड़ी का एक डिब्बा आया। || Four days before Diwali a box of soan papdi came to the Sharmas' house.
+> शर्मा जी की पत्नी ने उसे देखा और ठंडी साँस ली। घर में किसी को सोनपापड़ी पसंद नहीं थी। || Mrs. Sharma looked at it and sighed. Nobody in the house liked soan papdi.
+> "इसे चाचा जी को दे देते हैं," उन्होंने कहा और डिब्बे पर नया काग़ज़ लगा दिया। || "Let's give it to Uncle," she said, and put new paper on the box.
+> चाचा जी बहुत ख़ुश हुए। "अरे, इसकी क्या ज़रूरत थी! आइए, बैठिए, चाय लीजिए।" || Uncle was delighted. "Oh, there was no need for this! Come, sit down, have some tea."
+> मेहमानों के जाते ही चाची जी ने डिब्बा अलमारी में रख दिया। अगले दिन वह बुआ जी के घर पहुँच गया। || As soon as the guests had left, his wife put the box in the cupboard. The next day it arrived at Father's sister's house.
+> बुआ जी को डॉक्टर ने मीठा खाने से मना किया था, इसलिए उन्होंने उसे अपने पड़ोसी ख़ान साहब को भेंट कर दिया। || The doctor had forbidden her to eat sweets, so she presented it to her neighbor, Khan Sahab.
+> "दीवाली मुबारक!" बुआ जी बोलीं। "आपको भी!" ख़ान साहब ने कहा और उन्हें घर की बनी सेवइयाँ खिलाईं। || "Happy Diwali!" she said. "The same to you!" said Khan Sahab, and served her homemade sweet vermicelli.
+> ख़ान साहब ने डिब्बा अपने दफ़्तर के कपूर साहब को दिया, और कपूर साहब ने अपनी बेटी की टीचर को। || Khan Sahab gave the box to Mr. Kapoor from his office, and Mr. Kapoor to his daughter's teacher.
+> दीवाली की शाम आ गई। शहर में दीपक जल रहे थे और पटाखे छूट रहे थे। || The evening of Diwali came. In the city lamps were burning and firecrackers were going off.
+> शर्मा जी के घर घंटी बजी। दरवाज़े पर उनके बेटे की टीचर खड़ी थीं, हाथ में एक डिब्बा लिए हुए। || At the Sharmas' house the bell rang. At the door stood their son's teacher with a box in her hand.
+> "पधारिए, पधारिए! इसकी क्या ज़रूरत थी!" शर्मा जी की पत्नी ने कहा। || "Come in, come in! There was no need for this!" said Mrs. Sharma.
+> उन्होंने डिब्बे को ग़ौर से देखा। काग़ज़ नया था, लेकिन कोने पर उनकी अपनी चाय का दाग़ था। || She looked closely at the box. The paper was new, but on the corner was a stain from her own tea.
+> पहले वे शरमा गईं। फिर वे इतना हँसीं कि सब लोग दौड़कर आ गए। || At first she was embarrassed. Then she laughed so hard that everyone came running.
+> उस रात उन्होंने चाचा जी, बुआ जी, ख़ान साहब और कपूर साहब, सबको अपने घर बुला लिया। || That night she invited them all to her home, Uncle, Father's sister, Khan Sahab and Mr. Kapoor.
+> बीच में वही डिब्बा रखा गया। शर्मा जी ने उसे पहली बार खोला। || In the middle the same box was placed. For the first time Mr. Sharma opened it.
+> सोनपापड़ी टूटकर चूरा हो चुकी थी, लेकिन किसी ने एक दाना भी नहीं छोड़ा। || The soan papdi had crumbled to powder, but nobody left a single crumb.
+> "मिठास सफ़र करने से बढ़ती है," बुआ जी ने कहा और डॉक्टर को भूलकर थोड़ा और ले लिया। || "Sweetness grows by traveling," said Father's sister, and forgetting the doctor she took a little more.
+q: शर्मा जी के घर डिब्बा क्यों नहीं खोला गया? | किसी को सोनपापड़ी पसंद नहीं थी | वह बहुत पुराना था / डॉक्टर ने मना किया था / वह चाचा जी के लिए आया था
+q: बुआ जी ने डिब्बा क्यों दे दिया? | डॉक्टर ने उन्हें मीठा खाने से मना किया था | उन्हें पैसे चाहिए थे / ख़ान साहब ने माँगा था / उनके पास दो डिब्बे थे
+q: शर्मा जी की पत्नी ने डिब्बे को कैसे पहचाना? | उस पर उनकी चाय का दाग़ था | उस पर उनका नाम था / उसका काग़ज़ पुराना था / वह ख़ाली था
+q: आख़िर में क्या हुआ? | सबने मिलकर उसे खाया | उन्होंने उसे फेंक दिया / टीचर नाराज़ हो गईं / डिब्बा फिर किसी को दे दिया गया
+q: बुआ जी आख़िर में क्या करती हैं? | वे भी मीठा खाती हैं | वे डॉक्टर को बुलाती हैं / वे घर चली जाती हैं / वे सोनपापड़ी बेचती हैं
+talk: You are a guest at a wedding in Delhi and are introduced to the bride's relatives. Greet the elders with respect, congratulate the family, find out who is related to whom and how, and refuse a third helping politely.

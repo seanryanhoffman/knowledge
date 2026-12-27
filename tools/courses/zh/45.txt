@@ -1,0 +1,63 @@
+name: Reading the news
+goal: Get through a headline, a report on the economy and a diplomatic statement, and hear what is said between the lines
+words: 首相, 外交部, 会见, 会谈, 谴责, 制裁, 判决, 起诉, 议会, 竞选, 投票, 候选人, 总裁, 首席, 破产, 亏损, 盈利, 利率, 房价, 股市, 下跌, 零售, 外贸, 关税, 财政, 预算, 债务, 季度, 截至, 发言人, 大幅, 近年来, 众所周知, 供不应求, 示威, 台风, 灾区, 伤亡, 监测, 途中, 返回
+ok: 买到[mǎidào], 喝水[hēshuǐ], 拍下[pāixià], 饿坏[èhuài], 亚洲象[Yàzhōuxiàng], 小象[xiǎoxiàng], 象群[xiàngqún], 公象[gōngxiàng], 野象[yěxiàng], 云南[Yúnnán], 昆明[Kūnmíng], 西双版纳[Xīshuāngbǎnnà], 元江[Yuán Jiāng], 新华社[Xīnhuáshè]
+- Headlines | A headline drops whatever can go: *了*, *的*, measure words, *是*, *在*. Verbs shrink to one character and long names to two. *中 法 元首 会晤 谈 贸易* is "The presidents of China and France meet, trade is discussed". Put the small words back in your head and it is an ordinary sentence. *拟* (nǐ) and *将* mean that something is planned, *已* that it is done.
+t: headline | full sentence | meaning
+t: 台风 致 三 人 受伤 | 台风 导致 三 个 人 受伤 了 | typhoon injures three
+t: 央行 拟 降息 | 中央 银行 打算 降低 利率 | central bank plans to cut rates
+t: 房价 连 跌 三 月 | 房价 连续 下跌 了 三 个 月 | house prices fall for third month
+t: 某 公司 被 诉 | 有 一 家 公司 被 起诉 了 | company sued
+- Short names | Names of countries and offices shrink to one character each: *中* China, *美* the US, *英* Britain, *法* France, *德* Germany, *俄* Russia, *日* Japan, *韩* South Korea. So *中 美 关系* and *日 韩 会谈*. Institutions keep the characters that carry the meaning: *央行* (the central bank), *外长* (foreign minister), *世卫* (the WHO), *高考* (the college entrance exam).
+- Numbers that trip people up | Chinese counts in ten thousands: *万* is 10,000, *亿* is 100 million. So 1.4 billion is *十四 亿*, and a million is *一百 万*. A percentage starts with the whole: *百分之 三*. And watch the little word after the verb: *增长 了 20%* means "grew by 20 percent", *增长 到 20%* "grew to 20 percent". *增加 了 一 倍* is "doubled", since one time the amount was added.
+t: word | meaning
+t: 同比 | compared with the same period last year
+t: 环比 | compared with the month or quarter before
+t: 截至 6 月 底 | as of the end of June
+t: 约， 近， 逾 | about, nearly, more than
+- Who says so? | Chinese reports put the source first: *据 新华社 报道* (Xinhua reports that), *据 了解* (it is understood that). The verb then tells you how close the paper stands. *表示* and *指出* go along with the speaker, and *指出* even says that he or she is right. *称* is cool, *声称* is "claims". *透露* lets something out.
+- Diplomats and their code | Statements use fixed phrases, and each has its strength. That a talk was *坦率* (frank) means that they disagreed. *建设性* (constructive) means that a little was achieved. *表示 关切* (to express concern) is the lowest step, *强烈 谴责* (to condemn strongly) nearly the highest. *有关 部门* (the department concerned) means that someone is in charge but the paper isn't going to say who.
+- Economy in ten words | Things that go up *上涨* or *增长*, things that go down *下跌* or *下降*. Prices and stocks *涨* and *跌*; numbers and rates *上升* and *下降*. A company has *盈利* (profit) or *亏损* (a loss), a state has *债务* (debts). When more is wanted than can be made it is *供不应求*. A rise in English needs "in"; Chinese puts the topic first: *今年 第一 季度， 外贸 增长 了 5%*.
+- How to read an article | Read the headline, then the first sentence, which has the who, when, where and what. Then jump to the numbers. Skip the names of offices: they are long but easy to spot, because they end in *部*, *局*, *委员会* or *办公室*. The most interesting line is often the last, where the reporter allows a person to speak.
+- Characters: the knife | *刂* on the right is a knife, *刀*, set upright. It cuts: *切* has the full knife, *剪* has it at the bottom, *刻* (to carve) and *割* (to cut) on the right. Laws were once carved, so it is in *判* (to judge), *刑* (punishment), *制* (to make, to control) and *则* (rule). Cutting is dividing, *别* and *分*, and the edge is sharp: *利* is grain, *禾*, beside a knife. Harvest brings gain, which is why *利* is both "sharp" and "profit": *利率*, *盈利*.
+d: 央行 ___ 降息。 (is planning to; one character of headline style) | 拟 / 将 / 欲 | -
+d: ___ 新华社 报道， 会谈 将 在 下 个 月 举行。 (according to) | 据 / 根据 | the source comes first
+d: 他 ___ 自己 什么 都 不 知道， 但 没有 人 相信。 (claims; two characters) | 声称 | -
+d: ___ 6 月 底， 已 有 两百 万 人 参观 了 展览。 (as of) | 截至 / 到 | -
+d: 中国 约 有 十四 ___ 人口。 (100 million) | 亿 | 1.4 billion is 14 times 100 million
+d: 去年 一百 家， 今年 两百 家， 数量 增加 了 一 ___。 (times, -fold) | 倍 | was doubled: one more time
+d: 外贸 从 十 亿 增长 ___ 十五 亿。 (to) | 到 / 至 | 增长 了 would be "by"
+d: 新 手机 ___， 要 等 两 个 月 才 能 买到。 (demand is greater than supply; four characters) | 供不应求 | -
+d: 公司 去年 ___ 三千 万， 今年 终于 开始 盈利 了。 (lost money) | 亏损 / 亏 了 / 亏损 了 | -
+d: 双方 进行 了 ___ 的 会谈， 但 没有 达成 协议。 (frank: diplomats' word for disagreeing) | 坦率 | -
+d: House prices have fallen for three months in a row. (full sentence: 房价, 连续, 下跌) | 房价 连续 下跌 了 三 个 月 / 房价 连续 三 个 月 下跌 / 房价 已 连续 三 个 月 下跌 / 房价 已经 连续 三 个 月 下跌 / 房价 连续 下跌 三 个 月 / 房价 已经 连续 下跌 了 三 个 月 / 房价 连续 三 个 月 下跌 了 / 房价 已经 连续 下跌 三 个 月 了 / 房价 连续 下跌 了 三 个 月 了 | -
+d: The typhoon injured five people. (导致, 受伤) | 台风 导致 五 人 受伤 / 台风 导致 五 个 人 受伤 / 台风 导致 五 人 受伤 了 / 台风 导致 了 五 人 受伤 / 台风 导致 五 个 人 受伤 了 / 这 次 台风 导致 五 人 受伤 / 台风 导致 五 名 人员 受伤 | -
+d: Sales grew by twenty percent. (销售额, 增长; words, not digits) | 销售额 增长 了 百分之 二十 / 销售额 增长 百分之 二十 | 了: by
+d: The spokesperson declined to answer this question. (发言人, 拒绝, 回答) | 发言人 拒绝 回答 这 个 问题 / 发言人 拒绝 回答 这 一 问题 / 发言人 拒绝 了 回答 这 个 问题 / 发言人 拒绝 回答 该 问题 | -
+d: The company went bankrupt last year. (那 家 公司) | 那 家 公司 去年 破产 了 / 去年 那 家 公司 破产 了 / 那 家 公司 去年 破 了 产 | -
+d: As everyone knows, water is important. (four characters; 很) | 众所周知， 水 很 重要 / 众所周知 水 很 重要 / 众所周知， 水 是 很 重要 的 | -
+f: pinyin : 谴责, 截至, 亏损, 盈利, 债务, 供不应求, 众所周知
+read: 十五 头 大象 的 旅行
+> 据 新华社 2021 年 8 月 报道， 8 日 晚 八 时 许， 十四 头 野生 亚洲象 走过 云南 元江 上 的 一 座 老 桥， 继续 向 南 返回。 || As Xinhua reported in August 2021, shortly after eight in the evening of the 8th, fourteen wild Asian elephants crossed an old bridge over the Yuan River in Yunnan and continued their way back south.
+> 现场 工作人员 看到 无人机 传 回 的 画面， 忍不住 欢呼 起来。 || Watching the pictures sent back by the drone, the people working at the scene could not help cheering.
+> 此前， 这 群 大象 已 在 路上 走 了 一 年 多。 || By then the herd had been on the road for more than a year.
+> 2020 年 3 月， 它们 离开 位于 云南 南部 的 西双版纳 自然 保护区， 一路 向 北， 最 远 走 到 了 省会 昆明 附近。 || In March 2020 they had left the Xishuangbanna nature reserve in the south of Yunnan and headed north, at the farthest point reaching the area of Kunming, the provincial capital.
+> 途中， 大象 走进 村庄， 吃 光 玉米， 还 用 鼻子 打开 水龙头， 排队 喝水。 || On their way the elephants walked into villages, ate up the corn, and turned on a tap with their trunks and lined up to drink.
+> 无人机 拍下 的 一 幅 画面 传遍 了 世界： 小象 累 了， 紧紧 靠 在 妈妈 身边 睡觉。 || One picture taken by a drone went around the world: a tired calf asleep, pressed close to its mother.
+> 一时间， 这 群 大象 成 了 “网红”， 照片 和 视频 在 网上 刷屏。 || For a time the herd were internet stars, and their photos and videos were everywhere online.
+> 但 专家 担心， 元江 以北 冬天 食物 较 少， 不 适合 大象 长期 生活。 || But experts were worried: north of the Yuan River there is less to eat in winter, and elephants cannot live there for long.
+> 为 避免 人 与 大象 发生 冲突， 当地 出动 两万 五千 多 人次 日夜 监测， 疏散 群众 十五万 多 人次， 并 投放 食物 近 一百 八十 吨。 || To prevent clashes between people and elephants, the authorities sent out staff more than 25,000 times to monitor them day and night, moved residents out of the way more than 150,000 times, and put out nearly 180 tons of food.
+> 截至 8 月 8 日， 保险 公司 共 收到 一千 五百 零 一 件 损失 申报， 金额 约 五百 一十二 万 元。 || As of August 8, the insurance company had received 1,501 claims for damage, for a total of about 5.12 million yuan.
+> 7 月 初， 一 头 离开 象群 单独 行动 的 公象 先 被 送 回 西双版纳。 || At the beginning of July a male that had left the herd and gone his own way had already been taken back to Xishuangbanna.
+> 至此， 十五 头 大象 全部 安全 返回， 沿途 没有 人员 伤亡。 || With that, all fifteen elephants were safely back, and no one had been killed or hurt along the way.
+> 大象 为什么 要 离开 家乡？ || Why did the elephants leave home?
+> 有 专家 指出， 迁移 是 野象 正常 的 习性， 可以 帮助 它们 寻找 新 的 水源 和 住处。 || Experts point out that moving on is normal behavior for wild elephants; it helps them to find new sources of water and places to live.
+> 近年来， 云南 的 野象 数量 不断 增加， 已 从 约 一百 五十 头 增长 到 三百 多 头。 || The number of wild elephants in Yunnan has kept growing and has risen from about 150 to more than 300.
+> 不过， 它们 为何 走 了 这么 远， 至今 没有 确定 的 答案。 || But why they went so far is a question that still has no certain answer.
+> 对于 被 吃掉 的 玉米， 当地 一 位 村民 似乎 并不 在意。 他 对 记者 说， 庄稼 没 了， 明年 还 可以 再 长[zhǎng]； 大象 饿坏 了， 就 没有 了。 || One local villager did not seem to mind about the corn that had been eaten. He told the reporter that a crop can grow again next year; if the elephants starve, they are gone.
+q: 8 月 8 日 晚上 发生 了 什么？ | 象群 过 了 元江， 继续 往 南 走 | 大象 到 了 昆明 / 一 头 大象 受伤 了 / 大象 第一 次 离开 保护区
+q: 当地 为什么 要 疏散 群众？ | 为了 避免 人 和 大象 发生 冲突 | 因为 台风 要 来 了 / 因为 房子 不 安全 / 因为 食物 不够 了
+q: 保险 公司 为什么 收到 很 多 申报？ | 大象 造成 了 损失 | 大象 生病 了 / 无人机 坏 了 / 很 多 人 受伤 了
+q: 大象 为什么 走 了 那么 远？ | 现在 还 不 清楚 | 因为 有人 赶 它们 走 / 因为 它们 找 不 到 玉米 / 因为 它们 想 去 昆明
+q: 那 位 村民 的 态度 怎么样？ | 他 觉得 大象 比 庄稼 重要 | 他 要求 赔偿 / 他 希望 大象 别 再 来 / 他 很 生气
+talk: You are the host of a morning news program. Give the tutor three short news items, one on politics, one on the economy with numbers, and one strange or cheerful. The tutor plays the listener and asks what exactly happened and who says so.

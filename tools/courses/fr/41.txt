@@ -1,0 +1,93 @@
+name: Spoken French: slang, verlan and tone
+goal: Follow friends who talk fast, and tell what is funny, rude or out of date
+words: dingue, marrant, relou, kiffer, taf, thune, ringard, baraque, vachement, fringues, bouffe, resto, appart, nana, machin, crevé, flemme, galère, galérer, bof, engueuler, louper, choper, déconner, ado, piger, fric, ouf, branché, dégueulasse, meuf, bourré, clope, mdr, accro, ciné, râler
+- One thing, two words | French keeps a second set of words for everyday things. The informal ones are not dirty, and a doctor uses them at home as much as a plumber does. They are only wrong in the wrong place: a job interview, a letter, a first meeting.
+t: neutral | informal | meaning
+t: le travail | le boulot, le taf | work
+t: l'argent | le fric, la thune | money
+t: les vêtements | les fringues | clothes
+t: la nourriture | la bouffe | food
+t: la maison | la baraque | house
+t: une fille, une femme | une nana, une meuf | girl, woman
+t: comprendre | piger | to understand
+t: fatigué | crevé | tired, exhausted
+t: se plaindre | râler | to complain
+- Verlan: words turned around | Take a word, swap its halves, and trim what is left: *l'envers* (the reverse) gives *verlan*. *Louche* (shady) becomes *chelou*, *lourd* (heavy) becomes *relou*, *femme* becomes *meuf*, *énervé* becomes *vénère* and *merci* becomes *cimer*. *Fou* gives *ouf*: *C'est un truc de ouf !* (That's crazy!). It was at home in the suburbs of Paris long before films and rap spread it, and today even parents use half a dozen of these words. You can't make up your own; only the ones that everybody knows work.
+- Words cut short | Long words lose their tail: *un appart, un resto, le ciné, un ado, la fac*. Some gain an *-o* that was never there: *apéritif* gives *apéro*. Whole phrases shrink too: *comme d'hab* (as usual), *cet aprèm* (this afternoon), *à plus !* (see you later). In a message you will see *mdr*, *mort de rire*, the French "LOL".
+- Little words that mean little | They buy time and hold the listener. *Du coup* once meant "as a result", and now it links almost anything, like "so". *Genre* is "like": *Il a, genre, cent paires de baskets*. *Quoi* at the end closes the matter: *C'est nul, quoi*. *Tu vois*, *en fait* and *bref* do the rest. One or two make you sound at home. Five in a sentence make you sound sixteen.
+- Louder and softer | To turn it up, people say *trop, hyper, vachement, grave*: *C'est trop bien, Elle est vachement sympa, Il est grave relou*. But French often praises by denying the opposite. *Pas mal* is a real compliment, *pas bête* means "clever", and *C'est pas terrible* means "It's not great", although *terrible* alone can mean "terrific". *Bof* with a shrug is the coolest review of all.
+- When they mean the opposite | Tone does half the work, and these are the lines that English speakers take at face value.
+t: you hear | word for word | what is meant
+t: C'est malin ! | That's clever! | That was really stupid.
+t: Tu m'étonnes ! | You amaze me! | No kidding! I bet.
+t: N'importe quoi ! | No matter what! | Nonsense!
+t: Ça va pas, non ? | It's not going, no? | Are you out of your mind?
+t: C'est du propre ! | That's something clean! | What a disgrace!
+- Pictures everyone knows | These phrases are used by all ages, so they are the safest slang to learn. Say them whole, since one changed word breaks them.
+t: phrase | word for word | meaning
+t: poser un lapin à quelqu'un | to put a rabbit to someone | to stand someone up
+t: tomber dans les pommes | to fall in the apples | to faint
+t: coûter un bras | to cost an arm | to cost a fortune
+t: en avoir marre de | - | to be fed up with
+t: avoir la flemme de | - | to be too lazy to
+t: raconter des salades | to tell salads | to tell tall tales
+t: en faire tout un fromage | to make a whole cheese of it | to make a big fuss
+- How much of it should you use? | Understand all of it and use a little. Slang ages faster than anything else in a language: *chébran* (from *branché*) was the word of 1985 and is now a joke. It is also a question of who is speaking, and a foreigner who says *vachement bien* pleases, while one who says *wesh* to the baker surprises. Above all, slang goes with *tu*. *Vous êtes relou* fits no situation at all.
+d: « Louche » à l'envers, ça donne « ___ ». (verlan) | chelou | -
+d: Il a traversé la France à pied, c'est un truc de ___ ! (fou, in verlan) | ouf | -
+d: Mon frère m'a ___ un lapin, j'ai attendu une heure. (stood me up) | posé | poser un lapin
+d: On se fait un ciné ? Non, j'ai la ___ de sortir. (I'm too lazy) | flemme | -
+d: Je cherche un petit ___ dans le centre. (appartement, cut short) | appart | -
+d: Il a perdu son boulot et sa voiture est en panne, c'est la ___. (a rough time, starts with g) | galère | -
+d: Ce film, c'est pas ___ : j'ai dormi. (not great; the same word as in English) | terrible | pas terrible: not great
+d: J'en ai ___ de cette pluie ! (fed up) | marre / assez / ras le bol / plein le dos | -
+d: Elle est ___ sympa, ta sœur. (really, informal: from vache) | vachement | -
+d: J'ai encore ___ mon bus. (missed, informal: louper) | loupé | -
+d: I'm exhausted. (informal, a woman speaking) | Je suis crevée / J'suis crevée | -
+d: He stood me up. (lapin) | Il m'a posé un lapin | -
+d: It cost me an arm and a leg. (ça, un bras) | Ça m'a coûté un bras | an arm is enough in French
+d: I'm fed up with this job. (marre, taf) | J'en ai marre de ce taf / Moi, j'en ai marre de ce taf | en avoir marre de
+d: She fainted. (pommes) | Elle est tombée dans les pommes | tomber takes être
+d: I'm too lazy to cook. (flemme, cuisiner) | J'ai la flemme de cuisiner | -
+d: Nonsense! (importe) | N'importe quoi ! | -
+f: present : râler, choper, engueuler, galérer
+f: passé composé : louper, piger, déconner
+read: Mamie parle à l'envers
+> Un dimanche chez les Moreau. Léa, seize ans, arrive à table en retard. || A Sunday at the Moreaus'. Léa, sixteen, comes to the table late.
+> Papa: Ah, quand même ! T'étais où ? || Dad: Ah, at last! Where were you?
+> Léa: Avec Samia. Elle est vénère, son mec lui a posé un lapin. || Léa: With Samia. She's mad, her boyfriend stood her up.
+> Papa: Elle est quoi ? || Dad: She's what?
+> Léa: Énervée, quoi. En plus il est trop chelou, ce type. Bref, laisse tomber. || Léa: Mad, you know. Besides, he's so weird, that guy. Anyway, forget it.
+> Papa: « Laisse béton », tu veux dire ! || Dad: "Laisse béton", you mean!
+> Léa: Papa, s'te plaît. Plus personne dit ça. || Léa: Dad, please. Nobody says that anymore.
+> Papa: À ton âge, j'étais hyper branché, moi. On disait « chébran », d'ailleurs. || Dad: At your age I was super cool. We used to say "chébran", as a matter of fact.
+> Léa: Je vais tomber dans les pommes. || Léa: I'm going to faint.
+> Mamie, quatre-vingt-quatre ans, coupe le poulet sans rien dire. || Grandma, eighty-four, is cutting the chicken without a word.
+> Léa: Mamie, tu piges rien à ce qu'on raconte, hein ? || Léa: Grandma, you don't get a thing we're saying, do you?
+> Mamie: Mais si, ma puce. Vous parlez à l'envers. Mon père faisait ça toute la journée. || Grandma: Of course I do, sweetie. You're talking backward. My father did that all day long.
+> Papa: Papi Marcel ? Il était boucher à la Villette ! || Dad: Grandpa Marcel? He was a butcher at La Villette!
+> Mamie: Justement. Les bouchers avaient leur langue à eux, le louchébem. Comme ça, les clients comprenaient rien. || Grandma: Exactly. The butchers had their own language, louchébem. That way the customers didn't understand a thing.
+> Léa: Attends. Genre, du verlan ? || Léa: Wait. Like, verlan?
+> Mamie: Mieux que ça. Tu mets la première lettre à la fin, tu colles un L devant et t'ajoutes un petit bout. « Boucher », ça donne « louchébem ». || Grandma: Better than that. You put the first letter at the end, you stick an L in front and you add a little bit. "Boucher" gives "louchébem".
+> Mamie: Et le patron, c'était « le latronpem ». || Grandma: And the boss, the "patron", was "le latronpem".
+> Léa: Mais c'est un truc de ouf ! Un code secret, quoi ! || Léa: But that's crazy! A secret code, basically!
+> Mamie: De fou, oui. Et « fou », tu sais ce que ça donne ? Le F à la fin, un L devant... || Grandma: Crazy, "fou", yes. And do you know what "fou" gives? The F at the end, an L in front...
+> Léa: L... ou... f... Loufoque ? || Léa: L... ou... f... Loufoque?
+> Mamie: Et voilà. Tu parles la langue des bouchers depuis toujours, ma chérie. || Grandma: There you are. You've been speaking the butchers' language all your life, my dear.
+> Silence. Léa pose son téléphone, ce qui n'arrive jamais. || Silence. Léa puts down her phone, which never happens.
+> Papa: Mais enfin, maman, pourquoi tu nous l'as jamais dit ? || Dad: But come on, Mom, why did you never tell us?
+> Mamie: Vous m'avez jamais demandé. Et puis c'était pratique. Quand la viande était pas terrible, mon père le disait à ma mère devant tout le monde. || Grandma: You never asked me. And besides, it was handy. When the meat wasn't great, my father would tell my mother in front of everyone.
+> Papa: Et le poulet, là, il est comment ? || Dad: And this chicken here, how is it?
+> Mamie: Mange, mon grand. || Grandma: Eat up, my boy.
+> Puis elle se penche vers Léa et lui remplit son assiette. || Then she leans toward Léa and fills her plate.
+> Mamie: Tiens, reprends des frites. En loucedé. || Grandma: Here, have some more fries. En loucedé.
+> Léa: En quoi ? || Léa: En what?
+> Mamie: En douce. || Grandma: En douce. On the sly.
+> Le lendemain, au lycée, la moitié de la classe appelait déjà le directeur « le latronpem ». Lui, il ne pigeait rien. || The next day, at school, half the class was already calling the principal "le latronpem". As for him, he didn't get a thing.
+q: Pourquoi Samia est-elle énervée ? | Son copain n'est pas venu | Elle a raté son bus / Léa est en retard / Elle a perdu son téléphone
+q: Que pense Léa du verlan de son père ? | Il est démodé | Il est très branché / Il est trop difficile / Il est vulgaire
+q: À quoi servait la langue des bouchers ? | À parler sans être compris des clients | À vendre plus cher / À apprendre à lire / À faire rire les enfants
+q: D'où vient le mot « loufoque » ? | Du mot « fou » | Du mot « loup » / D'un nom de famille / De l'anglais
+q: Que répond Mamie à la question sur le poulet ? | Elle ne répond pas vraiment | Elle dit qu'il est excellent / Elle dit qu'il est trop cher / Elle le jette
+talk: A friend calls you, furious: someone stood them up, their job is a hassle and they are exhausted. React the way a French friend would, tell them about your own rotten week, and arrange to eat out.
+ok: verlan, chelou, vénère, cimer, chébran, louchébem, latronpem, loucedé, béton, aprèm, hab, apéro, wesh, Moreau, Léa, Samia, Marcel, Villette, s'te, te, ras, bol, baskets, puce

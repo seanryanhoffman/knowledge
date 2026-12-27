@@ -1,0 +1,69 @@
+name: Me, you, him, her
+goal: Say who saw, asked, helped or gave whom
+words: أَعَادَ, أَرْسَلَ, أَخْبَرَ, كَلَّمَ, شَكَرَ, سَامَحَ, وَدَّعَ, دَعَا, أَعْجَبَ, وَعَدَ, صَدَّقَ, رَدَّ, نَسِيَ, تَذَكَّرَ, حَفِظَ, فَقَدَ, مُفَاجَأَة, مِحْفَظَة, لِصّ, قَدَّمَ, أَرَى, أَيْقَظَ, شُوكُولَاتَة, ضَيْف, عُلْبَة, مُكَالَمَة, هَنَّأَ, أَزْعَجَ, أَحْضَرَ, رَنَّ, وَصَّلَ
+- Glued to the end of the verb | English puts "him" or "me" after the verb as a separate word. Arabic fastens it to the verb: *رَأَيْتُ* (I saw), *رَأَيْتُهُ* (I saw him). The endings are the ones you know from *بَيْتُكَ* and *بَيْتُهُ*, with one difference: "me" on a verb is *-nī*, not *-ī*: *سَأَلَنِي* (he asked me).
+t: person | he asked ... | he helps ...
+t: me | سَأَلَنِي | يُسَاعِدُنِي
+t: you (a man) | سَأَلَكَ | يُسَاعِدُكَ
+t: you (a woman) | سَأَلَكِ | يُسَاعِدُكِ
+t: him, it | سَأَلَهُ | يُسَاعِدُهُ
+t: her, it | سَأَلَهَا | يُسَاعِدُهَا
+t: us | سَأَلَنَا | يُسَاعِدُنَا
+t: you (several) | سَأَلَكُمْ | يُسَاعِدُكُمْ
+t: them | سَأَلَهُمْ | يُسَاعِدُهُمْ
+- It is him or her | There is no word for "it": the ending follows the gender of the thing. *أَيْنَ الْكِتَاب؟ قَرَأْتُهُ* (Where is the book? I read it), *أَيْنَ الرِّسَالَة؟ قَرَأْتُهَا* (... the letter? I read it). Several things count as "she", so *قَرَأْتُ الْكُتُب* becomes *قَرَأْتُهَا*. *هُمْ* is for people only, and two of anything take *هُمَا*.
+- Two verbs inside one word | *رَأَيْتُكَ* has the doer first and the receiver last: raʾay-tu-ka, saw-I-you. Read such words from both ends. *سَأَلْتُهَا* is "I asked her", *سَأَلَتْهُ* is "she asked him", *سَأَلْنَاهُمْ* is "we asked them".
+- Small changes at the seam | The silent alif of *كَتَبُوا* disappears, because it is no longer at the end. A final *ى* becomes a normal alif. After *-tum* a *ū* steps in. And *-hu* sounds *-hi* after an *i* or *y*, as in *إِلَيْهِ*.
+t: without | with "him, it" | meaning
+t: كَتَبُوا | كَتَبُوهُ | they wrote it
+t: أَعْطَى | أَعْطَاهُ | he gave him
+t: رَأَى | رَآهُ | he saw him
+t: رَأَيْتُمْ | رَأَيْتُمُوهُ | you (several) saw him
+t: لَمْ تَكْتُبِي | لَمْ تَكْتُبِيهِ | you (a woman) did not write it
+- The ending comes before the subject | Since the ending is part of the verb, it stands before the doer when the doer is a noun: *سَأَلَنِي الْمُدِير* (The manager asked me), *سَاعَدَتْهُ أُخْتُهُ* (His sister helped him). English speakers tend to hear "He asked me the manager". Look for the noun after the verb: it is usually the one who acts.
+- Giving something to someone | *أَعْطَى* (to give) takes two things with no word for "to": first the person, then the thing: *أَعْطَانِي الْمِفْتَاح* (He gave me the key), *أَعْطَيْتُهَا كِتَابًا* (I gave her a book). *أَخْبَرَ* (to tell) also takes the person directly, but *قَالَ* needs *لِـ*: *أَخْبَرَنِي* (he told me), *قَالَ لِي* (he said to me).
+- The film pleased me | "I liked it" is said the other way around, with *أَعْجَبَ* (to please): *أَعْجَبَنِي الْفِيلْم* (I liked the film), *أَعْجَبَتْنِي الْمَدِينَة* (I liked the city). The thing you like is the subject, and you are the ending. *هَلْ أَعْجَبَكَ الطَّعَام؟* is what a host asks you.
+- In Cairo: I saw you, I missed you | The endings are shorter: "him" is only *-u*, "you" *-ak* for a man and *-ik* for a woman.
+t: Egyptian | sound | meaning
+t: شُفْتُه | shuftu | I saw him
+t: شُفْتَك | shuftak | I saw you (a man)
+t: شُفْتِك | shuftik | I saw you (a woman)
+t: وَحَشْتِنِي | waḥashtini | I missed you (to a man)
+t: اِدِّينِي الْحِسَاب | iddīni l-ḥisāb | Give me the check (to a man)
+d: أَيْنَ أَحْمَد؟ لَمْ ___ الْيَوْمَ. (أَرَ + him) | أَرَهُ | -
+d: سَأَلَ___ الْمُدِير عَنِ اسْمِي. (me) | نِي | "me" on a verb is -nī
+d: هٰذِهِ رِسَالَة. هَلْ قَرَأْتَ___؟ (it) | هَا | رِسَالَة is feminine
+d: اِشْتَرَيْتُ ثَلَاثَة كُتُب وَقَرَأْتُ___ كُلَّهَا. (them) | هَا | several things are "she"
+d: أَصْدِقَائِي هُنَا. رَأَيْتُ___ فِي الْمَقْهَى. (them) | هُمْ | people
+d: يَا سَارَة، أَنَا أَنْتَظِرُ___ أَمَامَ الْبَاب. (you) | كِ | to a woman
+d: هٰذَا هُوَ الدَّرْس. الطُّلَّاب ___ أَمْسِ. (كَتَبُوا + it) | كَتَبُوهُ | the silent alif goes
+d: ___ أَبِي سَاعَة جَدِيدَة. (he gave me) | أَعْطَانِي | ى becomes a normal alif
+d: أُمِّي فِي الْمَطْبَخ، وَأَنَا ___. (I am helping her) | أُسَاعِدُهَا | -
+d: ___ الْفِيلْم كَثِيرًا. (I liked) | أَعْجَبَنِي | the film pleased me
+d: I saw him in the street. | رَأَيْتُهُ فِي الشَّارِع / شَاهَدْتُهُ فِي الشَّارِع / أَنَا رَأَيْتُهُ فِي الشَّارِع | -
+d: She asked me. | سَأَلَتْنِي / هِيَ سَأَلَتْنِي | -
+d: I love you. (to a woman) | أُحِبُّكِ / أَنَا أُحِبُّكِ | -
+d: The doctor helped us. (a man; verb first) | سَاعَدَنَا الطَّبِيب | the ending comes before the doer
+d: We visited them yesterday. (زَارَ: زُرْنَا) | زُرْنَاهُمْ أَمْسِ / أَمْسِ زُرْنَاهُمْ / نَحْنُ زُرْنَاهُمْ أَمْسِ | -
+d: I gave her the key. | أَعْطَيْتُهَا الْمِفْتَاح / أَنَا أَعْطَيْتُهَا الْمِفْتَاح | no word for "to"
+d: Do you know me? (to a man) | هَلْ تَعْرِفُنِي / أَتَعْرِفُنِي / هَلْ أَنْتَ تَعْرِفُنِي | -
+d: He didn't understand me. (لَمْ) | لَمْ يَفْهَمْنِي / هُوَ لَمْ يَفْهَمْنِي | -
+f: past : رَأَى, أَعْطَى, شَكَرَ, نَسِيَ
+f: present : سَاعَدَ, أَحَبَّ, أَرْسَلَ
+read: عُلْبَة تُسَافِرُ
+> فِي الْعِيد أَحْضَرَتْ هَالَة عُلْبَة شُوكُولَاتَة كَبِيرَة، وَوَضَعَتْ فِيهَا بِطَاقَة صَغِيرَة وَعَلَيْهَا اسْمُهَا. || On the feast day Hala brought home a big box of chocolates and put a small card with her name on it inside.
+> زَارَتْهَا جَارَتُهَا سَلْمَى، فَأَعْطَتْهَا هَالَة الْعُلْبَة. شَكَرَتْهَا سَلْمَى وَقَالَتْ لَهَا: «هٰذِهِ هَدِيَّة جَمِيلَة جِدًّا!» || Her neighbor Salma visited her, so Hala gave her the box. Salma thanked her and said to her: "This is a very beautiful present!"
+> لٰكِنَّ سَلْمَى لَا تُحِبُّ الشُّوكُولَاتَة. فِي الْمَكْتَب أَعْطَتْ مُدِيرَهَا الْعُلْبَة. شَكَرَهَا الْمُدِير، لٰكِنَّهُ لَا يَأْكُلُ السُّكَّر. || But Salma doesn't like chocolate. At the office she gave her boss the box. The boss thanked her, but he doesn't eat sugar.
+> فِي الْمَسَاء دَعَاهُ صَدِيقُهُ الطَّبِيب إِلَى الْعَشَاء، فَأَخَذَ الْعُلْبَة مَعَهُ وَقَدَّمَهَا لَهُ. || In the evening his friend the doctor invited him to dinner, so he took the box along and presented it to him.
+> وَضَعَهَا الطَّبِيب فِي مَكْتَبِهِ وَنَسِيَهَا. || The doctor put it in his office and forgot it.
+> بَعْدَ يَوْمَيْنِ زَارَهُ مُدَرِّس شَابّ اسْمُهُ عُمَر. كَانَ عُمَر يُسَاعِدُ ابْنَهُ فِي الرِّيَاضِيَّات. شَكَرَهُ الطَّبِيب وَأَعْطَاهُ الْعُلْبَة. || Two days later a young teacher named Omar visited him. Omar had been helping his son with mathematics. The doctor thanked him and gave him the box.
+> يَوْم الْجُمُعَة ذَهَبَ عُمَر إِلَى أُمِّهِ وَقَالَ: «أَحْضَرْتُ لَكِ هَدِيَّة. أُحِبُّكِ يَا أُمِّي!» || On Friday Omar went to his mother and said: "I brought you a present. I love you, Mom!"
+> أَخَذَتْهَا أُمُّهُ وَفَتَحَتْهَا، وَرَأَتْ بِطَاقَة صَغِيرَة. قَرَأَتْهَا: «عِيد سَعِيد! هَالَة». || His mother took it, opened it and saw a small card. She read it: "Happy feast! Hala".
+> ضَحِكَتْ هَالَة، فَسَأَلَهَا عُمَر: «لِمَاذَا تَضْحَكِينَ؟» || Hala laughed, so Omar asked her: "Why are you laughing?"
+> قَالَتْ: «هٰذِهِ الْعُلْبَة تَعْرِفُنِي!» ثُمَّ أَكَلَا الشُّوكُولَاتَة مَعًا، وَلَمْ تُسَافِرِ الْعُلْبَة بَعْدَ ذٰلِكَ. || She said: "This box knows me!" Then the two of them ate the chocolates together, and the box did not travel after that.
+q: What did Hala put in the box? | A card | Money / A ring / A photo
+q: Why did Salma give the box away? | She doesn't like chocolate | She was sick / The box was too small / She forgot it
+q: Who gave the box to the doctor? | Salma's boss | Hala / Omar / Salma
+q: Why did the doctor give it to Omar? | Omar helped his son | Omar was sick / It was Omar's birthday / Omar asked him for it
+q: Who is Omar's mother? | Hala | Salma / The doctor's wife / A teacher
+talk: Your bag was stolen at the station in Tunis. Tell a police officer what was in it, where you put it, whom you saw, and who helped you, and answer questions about each thing without repeating its name.

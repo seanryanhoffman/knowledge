@@ -1,0 +1,76 @@
+name: The news: headlines, money, debate
+goal: Read a French paper from headline to last line, and hold your own when people argue about it
+words: inflation, hausse, baisse, déficit, pouvoir d'achat, chiffre d'affaires, clientèle, faillite, concurrence, main-d'œuvre, licenciement, investisseur, taxe, épargne, emprunt, relancer, chute, recul, pourcentage, rubrique, polémique, controverse, rejet, austérité, compétitif, rentable, exportation, importation, gérant, bénévole, hebdomadaire, croissance, chômage, presse, embauche, démissionner, provisoire, comptoir
+- Headlines throw words away | Articles go, and so do *être* and often every verb. A colon does the work of a sentence, and a noun does the work of a verb. Put the missing words back and you can read any front page.
+t: headline | in full
+t: Retraites : la réforme adoptée | La réforme des retraites a été adoptée.
+t: Incendie à Lyon : deux blessés | Un incendie à Lyon a fait deux blessés.
+t: Vers une hausse des impôts ? | Les impôts vont peut-être augmenter.
+t: Nantes : le maire aurait démissionné | On dit que le maire de Nantes a démissionné.
+- Up and down | English speakers get the little word wrong. The amount of the change takes *de*: *Les prix ont augmenté de 3 %* (Prices have risen by 3%). From one figure to another it is *passer de ... à*: *Le chômage est passé de 8 à 7 %*. After the noun it is *de* again: *une hausse de 3 %*.
+t: up | down | neither
+t: augmenter, grimper | baisser, reculer | se stabiliser
+t: bondir, s'envoler | chuter, s'effondrer | stagner
+t: une hausse, une croissance | une baisse, un recul, une chute | la stabilité
+- Numbers that fool you | The comma is the decimal point: *2,5 %* is two and a half percent, said *deux virgule cinq*. *Un milliard* is an English billion, and *un billion* is a trillion. "One in five" is *un sur cinq*, "two thirds" *les deux tiers*. After a percentage or *la moitié des* the verb is normally plural: *20 % des Français sont contre*.
+- The words of money | You need about ten to read the business page. Two are traps: *une société* is usually a company, and *l'économie* is the economy, but *des économies* are savings.
+t: French | English
+t: le chiffre d'affaires | revenue, sales
+t: le bénéfice | profit
+t: le pouvoir d'achat | purchasing power
+t: faire faillite | to go bankrupt
+t: embaucher, licencier | to hire, to lay off
+t: un emprunt, prêter | a loan, to lend
+t: la concurrence | the competition
+t: rentable | profitable
+- Houses that speak | In the news an address stands for the people inside. *L'Élysée* is the president, *Matignon* the prime minister, *Bercy* the ministry of finance, *le Quai d'Orsay* the ministry of foreign affairs, *Bruxelles* the European Union. French style also hates to repeat a name, so the same person is *le président*, then *le chef de l'État*, then *le locataire de l'Élysée*. It is still one man.
+- Verbs that take sides | *Dire* is neutral, but few journalists use it. *Affirmer* states, *reconnaître* admits, *déplorer* regrets, *dénoncer* condemns, *démentir* denies a report, *se féliciter de* welcomes. Something that divides people *fait débat*, and if they shout, it *fait polémique*. What is on the front page *fait la une*.
+- Who writes what | *Le Monde* is the paper of record, *Le Figaro* stands on the right, *Libération* on the left, and *Les Échos* follows business. Regional papers matter more than you would think: *Ouest-France* sells more printed copies than any of them. *Un éditorial* gives the paper's view, *une tribune* the view of a guest.
+- In the debate | French talk shows are loud, and to be interrupted there is no insult. You need ways to keep the floor: *Laissez-moi finir* (Let me finish), *Je ne vous ai pas interrompu*, *Vous ne répondez pas à la question*. And ways to change the ground: *Le vrai problème, c'est...*, *C'est un faux débat*, *Soyons sérieux*.
+d: Les prix ont augmenté ___ 3 %. (by) | de | the amount takes de
+d: Le chômage est passé ___ 8 à 7 %. (from) | de | -
+d: L'entreprise ne peut plus payer : elle a fait ___. (went bankrupt) | faillite | no article
+d: Un Français ___ cinq part à l'étranger. (one in five) | sur | -
+d: La nouvelle a fait la ___ de tous les journaux. (front page) | une | -
+d: La ___ des prix inquiète les familles. (the opposite of la baisse) | hausse | -
+d: 20 % des Français ___ contre la réforme. (être, present) | sont | plural
+d: Le maire a donné sa ___. (noun from démissionner) | démission | -
+d: Dix employés ont été ___. (laid off: licencier) | licenciés | -
+d: Cette décision fait ___ : tout le monde crie. (a public row, starts with p) | polémique | -
+d: Le ___ des Affaires étrangères, c'est le Quai d'Orsay. (ministry) | ministère | -
+d: Unemployment is falling. (le chômage, baisser) | Le chômage baisse | -
+d: Prices have risen by ten percent. (augmenter) | Les prix ont augmenté de dix pour cent / Les prix ont augmenté de 10 % | -
+d: One company in three is hiring. (une entreprise, embaucher) | Une entreprise sur trois embauche | -
+d: Let me finish. (vous, finir) | Laissez-moi finir | -
+d: The mayor has reportedly sold the café. (le maire, vendre) | Le maire aurait vendu le café | conditional: unconfirmed
+d: The president denies this news. (démentir, cette nouvelle) | Le président dément cette nouvelle | -
+f: present : démentir, reconnaître, prévoir, vendre
+f: passé composé : interrompre, reprendre, perdre
+read: Le dernier café
+> VALPRÈS : LE DERNIER CAFÉ SAUVÉ PAR SES CLIENTS || VALPRÈS: LAST CAFÉ SAVED BY ITS CUSTOMERS
+> À Valprès, 640 habitants, on ne baissera pas le rideau. Réunis samedi dans la salle des fêtes, 212 d'entre eux ont racheté le seul café du village, en faillite depuis le mois de mars. || In Valprès, population 640, the shutters will not come down. Meeting on Saturday in the village hall, 212 of them bought the only café in the village, bankrupt since March.
+> Prix de l'opération : 84 000 euros, soit environ 400 euros par personne. La banque, elle, avait refusé de prêter un centime. || Price of the operation: 84,000 euros, or about 400 euros per person. As for the bank, it had refused to lend a cent.
+> « Un commerce qui n'est plus rentable », avait répondu le banquier. Avec un chiffre d'affaires en recul de 40 % en cinq ans, il avait ses raisons. || "A business that is no longer profitable," the banker had replied. With sales down 40% in five years, he had his reasons.
+> Le projet a pourtant fait polémique. || And yet the project caused controversy.
+> « Ce n'est pas aux habitants de boucher les trous de l'économie », déplore Henri Lacombe, comptable à la retraite. || "It is not up to the residents to plug the holes in the economy," laments Henri Lacombe, a retired accountant.
+> Nadia Perrin, infirmière, à l'origine de l'idée, lui répond : « Quand l'école a fermé, on a attendu l'État. Quand la poste a fermé, on a attendu l'État. Cette fois, on n'attend plus. » || Nadia Perrin, a nurse, who came up with the idea, answers him: "When the school closed, we waited for the state. When the post office closed, we waited for the state. This time we're not waiting anymore."
+> Un habitant sur cinq a voté contre. M. Lacombe, lui, a exigé que ses calculs soient lus à haute voix. Ils l'ont été, jusqu'à la dernière virgule. || One resident in five voted against. Mr. Lacombe, for his part, demanded that his calculations be read aloud. They were, down to the last decimal.
+> Ils annonçaient une seconde faillite dans les huit mois. || They predicted a second bankruptcy within eight months.
+> UN AN APRÈS || ONE YEAR LATER
+> Le café est ouvert sept jours sur sept. On y achète son pain, on y retire ses colis et, le jeudi, une ancienne secrétaire y aide à remplir les formulaires. || The café is open seven days a week. People buy their bread there, pick up their packages there and, on Thursdays, a former secretary helps with filling in forms.
+> Les ventes ont bondi de 60 %. Le bénéfice reste modeste : 1 900 euros, soit à peine neuf euros par propriétaire. || Sales have jumped by 60%. The profit remains modest: 1,900 euros, or barely nine euros per owner.
+> Personne n'a réclamé son argent. L'assemblée a préféré acheter un four. || Nobody has asked for their money. The meeting preferred to buy an oven.
+> Les économistes parleraient d'un mauvais placement. À Valprès, on parle plutôt du lundi. || Economists would speak of a poor investment. In Valprès they speak of Mondays instead.
+> Le lundi, selon le médecin, était le jour où certains de ses patients âgés ne parlaient à personne. || Monday, according to the doctor, was the day when some of his elderly patients spoke to no one.
+> Depuis un an, il en voit moins dans son cabinet, et davantage au comptoir. || For the past year he has been seeing fewer of them in his office, and more at the bar.
+> Et les comptes ? Ils sont tenus chaque soir, bénévolement, par un monsieur sévère qui refuse qu'on lui offre son café. || And the accounts? They are kept every evening, for free, by a stern gentleman who refuses to be treated to his coffee.
+> « Je ne m'étais pas trompé dans mes chiffres, précise Henri Lacombe sans lever les yeux. J'avais oublié une ligne. » || "I hadn't made a mistake in my figures," Henri Lacombe points out without looking up. "I had forgotten a line."
+> Laquelle ? Il hésite, puis montre la salle, pleine un lundi soir. || Which one? He hesitates, then points to the room, full on a Monday evening.
+> « Celle-là. » || "That one."
+q: Pourquoi la banque n'a-t-elle pas prêté d'argent ? | Le café ne gagnait plus assez | Le village était trop loin / Henri Lacombe avait refusé / Le café était trop cher
+q: Que prévoyaient les calculs de M. Lacombe ? | Une nouvelle faillite | Un gros bénéfice / Une hausse des impôts / L'ouverture d'une école
+q: Qu'a-t-on fait du bénéfice ? | On a acheté un four | On l'a partagé / On a payé la banque / On l'a donné au médecin
+q: Pourquoi le médecin parle-t-il du lundi ? | C'était le jour le plus solitaire pour les personnes âgées | C'était le jour du marché / Le café fermait ce jour-là / Il ne travaillait pas ce jour-là
+q: Quelle « ligne » M. Lacombe avait-il oubliée ? | Les gens qui viennent se retrouver | Le prix du pain / Le salaire du gérant / Les impôts
+talk: You are a guest on a French talk show about whether towns should buy up their last shops. Give figures that go up and down, keep the floor when you are interrupted, and answer the tutor, who takes the other side.
+ok: Lyon, Nantes, Élysée, Matignon, Bercy, Quai, Orsay, Bruxelles, Monde, Figaro, Libération, Échos, Ouest-France, Valprès, Henri, Lacombe, Nadia, Perrin

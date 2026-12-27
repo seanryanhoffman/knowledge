@@ -1,0 +1,78 @@
+name: Making your case
+goal: Give an opinion, disagree without a fight, and lead an audience through a short talk
+words: दलील, तर्कसंगत, तार्किक, निष्कर्ष, असहमति, पूर्वाग्रह, परिप्रेक्ष्य, विरोधाभास, निराधार, मसलन, कुल मिलाकर, संक्षेप में, बहरहाल, निस्संदेह, मेरी राय में, जहाँ तक, प्रासंगिक, वाद-विवाद, श्रोता, रूपरेखा, सारांश, सर्वप्रथम, तथापि, अतिशयोक्ति, विचारणीय, मूलभूत, वाजिब, सहिष्णुता, सहमत, सहमति, छाँव, नीम, पार्किंग, जहाँ तक मुझे पता है, मिसाल के तौर पर, प्रस्ताव, आँकड़ा, सुझाना, निर्णायक
+- From "maybe" to "certainly" | How strongly you put an opinion is part of being polite. In a meeting start near the top of the table. *मुझे लगता है* is safe everywhere.
+t: Hindi | English
+t: हो सकता है कि मैं ग़लत हूँ, लेकिन ... | I may be wrong, but ...
+t: मुझे लगता है कि ... | I think that ...
+t: मेरी राय में ... | In my opinion ...
+t: मेरा मानना है कि ... | It is my belief that ...
+t: मुझे पूरा यक़ीन है कि ... | I am quite sure that ...
+t: इसमें कोई शक नहीं कि ... | There is no doubt that ...
+- Yes and no with manners | "I agree with you" is *मैं आपसे सहमत हूँ*, with *से*. A plain *आप ग़लत हैं* closes the conversation. Hindi speakers agree with something first and then turn: *आपकी बात सही है, लेकिन ...* (You have a point, but ...), *मैं समझता हूँ कि आप क्या कह रहे हैं, फिर भी ...* (I understand what you are saying, still ...). *ऐसी बात नहीं है* (It's not like that) is the softest no.
+- Give a little, take the argument | Grant the other side its best point before you answer it. *माना कि* and *यह सच है कि* open the door, *लेकिन* or *फिर भी* walks through it: *माना कि गाड़ियाँ ज़रूरी हैं, फिर भी पेड़ उनसे ज़्यादा ज़रूरी है* (Granted, cars are necessary, still the tree is more necessary).
+- Weighing | These frames let you put two things side by side.
+t: frame | English
+t: एक ओर ..., दूसरी ओर ... | on the one hand ..., on the other hand ...
+t: जहाँ तक ... का सवाल है, ... | as far as ... is concerned, ...
+t: ... की तुलना में | compared with ...
+t: इसके विपरीत | on the contrary
+t: सवाल यह नहीं है कि ..., सवाल यह है कि ... | the question is not ..., the question is ...
+- Reasons and proof | *मिसाल के तौर पर* and *मसलन* bring an example, *आँकड़े बताते हैं कि* brings numbers. From cause to result go *इसी वजह से* (for just this reason), *यही कारण है कि* (that is the reason why) and *नतीजा यह हुआ कि* (the result was that). *निराधार* (baseless) is a strong word: keep it for claims, not for people.
+- थोड़े ही: as if! | In a lively discussion *थोड़े ही*, right after a word, denies it with a shrug: *मैं डॉक्टर थोड़े ही हूँ!* (It's not as if I were a doctor!), *पेड़ थोड़े ही बोलता है!* (Trees don't talk, you know!). A question can do the same: *यह कौन नहीं जानता?* (Who doesn't know that?). There is no *नहीं* next to *थोड़े ही*, because it is the "not".
+- Leading through a talk | Tell people where they are. Hindi talks do it with *हम* and much courtesy.
+t: moment | you say
+t: opening | नमस्कार। आज मैं आपसे ... के बारे में बात करना चाहता हूँ / चाहती हूँ।
+t: plan | मेरी बात के तीन हिस्से हैं। सबसे पहले ...
+t: next point | अब हम दूसरे सवाल पर आते हैं।
+t: summing up | संक्षेप में, ... / कुल मिलाकर, ...
+t: closing | ध्यान से सुनने के लिए आप सबका धन्यवाद।
+t: questions | क्या किसी का कोई सवाल है?
+- Keeping the floor | People will talk over you, and it isn't meant badly. *ज़रा मुझे बात पूरी करने दीजिए* (Please let me finish) gets the word back. *मेरा मतलब यह नहीं था* (That's not what I meant) corrects, *आप कहना क्या चाहते हैं?* (What are you trying to say?) asks for the point, and *चलिए, इस पर फिर कभी बात करेंगे* ends it as friends.
+d: मैं इस बात में आपसे ___ हूँ। (agreed) | सहमत | सहमत takes से
+d: ___ कि गाड़ियाँ ज़रूरी हैं, फिर भी पेड़ मत काटिए। (granted; मानना) | माना | -
+d: जहाँ ___ क़ीमत का सवाल है, वह बहुत ज़्यादा नहीं है। (as far as) | तक | -
+d: एक ओर समय कम है, ___ ओर काम बहुत है। (on the other) | दूसरी | ओर is feminine
+d: मैं डॉक्टर थोड़े ___ हूँ! (it's not as if I were) | ही | no नहीं next to it
+d: ज़रा मुझे बात पूरी ___ दीजिए। (करना, let me) | करने | infinitive in -ने + देना
+d: आँकड़े ___ हैं कि यहाँ हर साल बारिश कम हो रही है। (बताना, present) | बताते | like आँकड़े
+d: गाँव की ___ में शहर महँगा है। (compared with) | तुलना | -
+d: ध्यान से ___ के लिए आप सबका धन्यवाद। (सुनना) | सुनने | -
+d: यही ___ है कि मैं आज यहाँ आया हूँ। (reason) | कारण / वजह | यही + कारण or वजह
+d: अब हम दूसरे सवाल ___ आते हैं। (small word) | पर | -
+d: In my opinion this proposal is good. (राय, प्रस्ताव, अच्छा) | मेरी राय में यह प्रस्ताव अच्छा है / मेरी राय में ये प्रस्ताव अच्छा है | राय is feminine
+d: That's not what I meant. (मतलब, यह) | मेरा मतलब यह नहीं था / मेरा यह मतलब नहीं था / मेरा मतलब ये नहीं था / मेरा ये मतलब नहीं था | -
+d: You have a point, but I don't agree. (आपकी बात सही है, लेकिन; a woman speaking, सहमत) | आपकी बात सही है, लेकिन मैं सहमत नहीं हूँ / आपकी बात सही है लेकिन मैं सहमत नहीं हूँ / आपकी बात सही है, लेकिन मैं सहमत नहीं / आपकी बात सही है, लेकिन मैं आपसे सहमत नहीं हूँ | सहमत never changes
+d: There is no doubt that the city is changing. (इसमें कोई शक नहीं, शहर, बदलना) | इसमें कोई शक नहीं कि शहर बदल रहा है / इसमें कोई शक नहीं है कि शहर बदल रहा है | -
+d: The question is not how much money we have. (सवाल यह नहीं है कि; हमारे पास, कितना) | सवाल यह नहीं है कि हमारे पास कितना पैसा है / सवाल यह नहीं है कि हमारे पास कितने पैसे हैं / सवाल ये नहीं है कि हमारे पास कितना पैसा है / सवाल ये नहीं है कि हमारे पास कितने पैसे हैं | -
+f: subjunctive : मानना, काटना, सोचना, बचाना
+f: cases : दलील, प्रस्ताव, श्रोता, आँकड़ा
+ok: गरमियों, किसकी, वर्मा, सक्सेना, मुश्ताक़, वोट, अलग-अलग
+read: पेड़ या पार्किंग
+> रविवार की सुबह मोहल्ले की सभा थी। सवाल सिर्फ़ एक था: क्या पुराना नीम काटकर वहाँ पार्किंग बनाई जाए? || On Sunday morning there was a meeting of the neighborhood. There was only one question: should the old neem tree be cut down and a parking lot be made there?
+> वर्मा जी ने प्रस्ताव रखा था, इसलिए वे सबसे पहले बोले। || Mr. Verma had made the proposal, so he spoke first.
+> वर्मा जी: साथियो, मेरी बात के दो हिस्से हैं। पहली बात, हमारे यहाँ तीस गाड़ियाँ हैं और खड़ी करने की जगह सिर्फ़ बीस की है। || Mr. Verma: Friends, there are two parts to what I have to say. First, we have thirty cars here and room to park only twenty.
+> वर्मा जी: दूसरी बात, इसी वजह से रोज़ झगड़ा होता है। माना कि पेड़ सुंदर है, लेकिन पेड़ थोड़े ही झगड़ा सुलझाएगा! || Mr. Verma: Second, for just this reason there is a quarrel every day. Granted, the tree is beautiful, but it's not as if the tree will settle the quarrel!
+> कुछ लोगों ने ताली बजाई। || Some people clapped.
+> शबनम: आपकी बात वाजिब है। लेकिन गरमियों में सारे बच्चे उसी की छाँव में खेलते हैं। वे कहाँ जाएँगे? || Shabnam: Your point is reasonable. But in summer all the children play in its shade. Where will they go?
+> वर्मा जी: बच्चे अब बाहर खेलते कहाँ हैं? सब तो फ़ोन पर लगे रहते हैं। || Mr. Verma: Since when do children play outside anymore? They are all busy with their phones.
+> शबनम: माफ़ कीजिए, यह अतिशयोक्ति है। || Shabnam: Excuse me, that is an exaggeration.
+> सक्सेना जी: लेकिन मेरी गाड़ी रोज़ रात को सड़क पर खड़ी रहती है। पिछले महीने किसी ने उसका शीशा तोड़ दिया। || Mr. Saxena: But my car stands on the street every night. Last month somebody broke its window.
+> शबनम: गाड़ी का शीशा एक दिन में बदल जाता है। इतना बड़ा पेड़ बनने में साठ साल लगते हैं। || Shabnam: A car window is replaced in a day. It takes sixty years to make a tree this big.
+> अब सब एक साथ बोलने लगे। किसी को किसी की बात सुनाई नहीं दे रही थी। || Now everyone began to speak at once. Nobody could hear what anyone was saying.
+> तभी पीछे से मुश्ताक़ साहब उठे। वे रेलवे में हिसाब देखते थे और सभाओं में कभी नहीं बोलते थे। || Just then Mr. Mushtaq got up at the back. He used to keep accounts for the railways and never spoke at meetings.
+> मुश्ताक़ साहब: ज़रा मुझे भी बात पूरी करने दीजिए। दलीलें तो बहुत हुईं, अब कुछ आँकड़े सुन लीजिए। || Mr. Mushtaq: Please let me have my say too. There have been plenty of arguments, now listen to some numbers.
+> मुश्ताक़ साहब: पिछले हफ़्ते मैं सात दिन उस पेड़ के पास बैठा रहा और गिनता रहा। || Mr. Mushtaq: Last week I sat near that tree for seven days and kept counting.
+> मुश्ताक़ साहब: सात दिनों में उसके नीचे दो सौ बारह लोग बैठे। इनमें इकसठ बच्चे थे, और किसी के हाथ में फ़ोन नहीं था। || Mr. Mushtaq: In seven days two hundred and twelve people sat under it. Sixty-one of them were children, and none had a phone in his hand.
+> मुश्ताक़ साहब: एक और दिलचस्प आँकड़ा है। पेड़ काटने से केवल चार गाड़ियों की जगह बनेगी। || Mr. Mushtaq: There is another interesting number. Cutting the tree will make room for only four cars.
+> मुश्ताक़ साहब: और आख़िरी बात। छाँव में एक सफ़ेद गाड़ी रोज़ सुबह से शाम तक खड़ी रहती है। || Mr. Mushtaq: And one last point. A white car stands in the shade every day from morning to evening.
+> सब हँसने लगे, क्योंकि सब जानते थे कि सफ़ेद गाड़ी किसकी है। || Everybody began to laugh, because everybody knew whose the white car was.
+> वर्मा जी कुछ देर चुप रहे। फिर वे खिड़की से बाहर देखने लगे, जहाँ उनकी गाड़ी नीम के नीचे ठंडी खड़ी थी। || Mr. Verma was silent for a while. Then he began to look out of the window, where his car stood cool under the neem.
+> वर्मा जी: कुल मिलाकर... मुझे लगता है कि इस प्रस्ताव पर फिर से विचार करना चाहिए। || Mr. Verma: All in all ... I think that this proposal should be considered again.
+> मुश्ताक़ साहब: मैं आपसे पूरी तरह सहमत हूँ। || Mr. Mushtaq: I agree with you completely.
+q: वर्मा जी पेड़ क्यों काटना चाहते थे? | ताकि गाड़ियों के लिए जगह बने | क्योंकि पेड़ बीमार था / ताकि बच्चों के लिए पार्क बने / क्योंकि पेड़ उनके घर पर गिरने वाला था
+q: शबनम ने क्या दलील दी? | बच्चे पेड़ की छाँव में खेलते हैं | पेड़ सौ साल पुराना है / पार्किंग बहुत महँगी होगी / वर्मा जी के पास गाड़ी नहीं है
+q: मुश्ताक़ साहब को इतने आँकड़े कैसे मिले? | उन्होंने सात दिन बैठकर गिना | उन्होंने अख़बार में पढ़ा / वर्मा जी ने उन्हें बताया / उन्होंने बच्चों से पूछा
+q: पेड़ काटने से कितनी जगह बनती? | चार गाड़ियों की | दस गाड़ियों की / बीस गाड़ियों की / तीस गाड़ियों की
+q: सब लोग क्यों हँसे? | पेड़ की छाँव में वर्मा जी की ही गाड़ी खड़ी रहती थी | मुश्ताक़ साहब की गिनती ग़लत थी / वर्मा जी सभा में सो गए थे / किसी ने एक चुटकुला सुनाया
+talk: Your neighborhood wants to close a street to cars. Give a short talk with an opening, two reasons and a conclusion, and then answer a neighbor who grants you one point and attacks the other.

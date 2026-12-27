@@ -1,0 +1,61 @@
+name: Because, although, whereas
+goal: Join sentences into an argument: reasons, results, contrasts, limits
+words: رَغْمَ, بِالتَّالِي, غَيْرَ أَنَّ, إِلَّا أَنَّ, إِنَّمَا, بِالْإِضَافَةِ إِلَى, نَظَرًا لِ, فَضْلًا عَنْ, لَا سِيَّمَا, عَدَا, إِمَّا, إِذْ, فِيمَا, حِينَمَا, مِنْ ثَمَّ, بِغَضِّ النَّظَرِ عَنْ, حُجَّة, مُنَاقَشَة, قَبْر, مَقْبَرَة, قُبَّة, طِين, سُكَّان, مَنْطِق, تَخْطِيط, إِسْكَان, فِي الْحَقِيقَةِ, أَسَاسًا, أَمَّا, تَنَاقُض, عَائِق, مُعْظَم
+- Because | *لِأَنَّ* belongs to the family of *إِنَّ*, so a noun or a pronoun has to follow it, never a verb: *لِأَنَّ الْجَوَّ بَارِد*, *لِأَنَّنِي كُنْتُ مَرِيضًا*. English speakers like to say *لِأَنَّ كُنْتُ*, and that is the mistake to watch for. Before a noun alone use *بِسَبَبِ*: *بِسَبَبِ الْمَطَر* (because of the rain). A reason that both sides know already can open the sentence: *بِمَا أَنَّ* (since, seeing that).
+- So, therefore | Everyday "so" is *فَـ* or *لِذٰلِكَ*. In writing you also meet *لِذَا*, *وَهٰكَذَا* (and so, in this way) and *بِالتَّالِي* (consequently). A verb can follow these directly: *كُنْتُ مُتْعَبًا، لِذٰلِكَ نِمْتُ مُبَكِّرًا* (I was tired, so I went to bed early).
+- Although | *رَغْمَ* takes a noun with *-i*: *رَغْمَ الْمَطَر* (despite the rain). Before a sentence it needs *أَنَّ*: *رَغْمَ أَنَّهُ غَنِيّ* (although he is rich). *مَعَ أَنَّ* means the same. Modern Arabic likes to answer an "although" with a second signal, *فَـ* or *إِلَّا أَنَّ*. English teachers forbid "although ... but"; in Arabic you will read it every day: *رَغْمَ أَنَّهُ غَنِيٌّ إِلَّا أَنَّهُ يَسْكُنُ فِي شَقَّةٍ صَغِيرَة*.
+- Four ways to say "but" | *لٰكِنَّ* wants a noun in *-a* or a pronoun: *الشَّقَّةُ صَغِيرَةٌ لٰكِنَّ الشُّرْفَةَ جَمِيلَة*. Before a verb the light form *لٰكِنْ* stands. *غَيْرَ أَنَّ* and *إِلَّا أَنَّ* are more formal, like "however". *بَلْ* corrects a "not": *لَيْسَ طَبِيبًا بَلْ مُهَنْدِسًا* (He is not a doctor but an engineer).
+- While and whereas | *بَيْنَمَا* covers both, time and contrast, as "while" does: *هِيَ تَعْمَلُ بَيْنَمَا هُوَ يَنَامُ*. *فِي حِينِ أَنَّ* is only for contrast. To move from one person or topic to the next, use *أَمَّا ... فَـ* (as for ...). The *فَـ* must not be missing: *أَمَّا أَنَا فَأُحِبُّ الرِّيف* (As for me, I love the countryside).
+- One word, three jobs: *حَتَّى* | Before a noun it is "until" with *-i*: *حَتَّى الصَّبَاح*. Before a present verb it is "so that" or "until", with the subjunctive: *اِنْتَظِرْ حَتَّى أَرْجِعَ* (Wait until I come back). Before a past verb it is "until" for what really happened: *مَشَيْنَا حَتَّى تَعِبْنَا*. And in front of any word it can be "even": *حَتَّى أَبِي ضَحِكَ* (Even my father laughed).
+- Building a paragraph | A text needs signposts: *أَوَّلًا*, *ثَانِيًا*; *مِنْ جِهَةٍ ... وَمِنْ جِهَةٍ أُخْرَى* (on the one hand ... on the other); *بِالْإِضَافَةِ إِلَى ذٰلِكَ* (in addition); *وَفِي النِّهَايَة* (and in the end). Do not be afraid of *وَ* at the start of a sentence. English teachers cross it out, but in Arabic it is good style, and a paragraph without it sounds chopped.
+- In Cairo | Three words do nearly all the work: *عَشَان* (because, so that), *بَسّ* (but, only) and *لِغَايِة مَا* (until). "Although" is *مَعَ إِنّ*.
+t: Cairo | sound | meaning
+t: مَجِيتْش عَشَان كُنْت عَيَّان | magetsh ʿashān kunt ʿayyān | I didn't come because I was sick (a man)
+t: حِلْو بَسّ غَالِي | ḥilw bass ghāli | nice but expensive
+t: اِسْتَنَّى لِغَايِة مَا أَرْجَع | istanna li-ghāyit ma argaʿ | Wait until I come back (to a man)
+t: مَعَ إِنُّه غَنِي | maʿa innu ghani | although he's rich
+d: لَمْ أَخْرُجْ ___ كُنْتُ مَرِيضًا. (because I) | لِأَنَّنِي / لِأَنِّي | a pronoun must follow
+d: وَصَلْنَا مُتَأَخِّرِينَ ___ الْمَطَر. (because of) | بِسَبَبِ | before a noun alone
+d: ___ الْبَرْدِ سَبَحْنَا فِي الْبَحْر. (despite, one word) | رَغْمَ | -
+d: ذَهَبَ إِلَى الْعَمَلِ رَغْمَ ___ مَرِيض. (that he) | أَنَّهُ | أَنَّ before a sentence
+d: الشَّقَّةُ صَغِيرَةٌ لٰكِنَّ ___ جَمِيلَةٌ جِدًّا. (اَلشُّرْفَة) | الشُّرْفَةَ | -a after لٰكِنَّ
+d: أَخِي يُحِبُّ الْمَدِينَة، ___ أَنَا فَأُحِبُّ الرِّيف. (as for) | أَمَّا | with فَـ after it
+d: أَمَّا أُخْتِي ___ الْبَحْر. (أَحَبَّ: loves; don't forget the small word) | فَتُحِبُّ | أَمَّا ... فَـ
+d: هُوَ لَيْسَ طَبِيبًا ___ مُهَنْدِسًا. (but rather) | بَلْ | corrects a "not"
+d: اِنْتَظِرْ هُنَا حَتَّى ___ مِنَ السُّوق. (رَجَعَ: I come back) | أَرْجِعَ | not yet real: subjunctive
+d: مَشَيْنَا فِي الْجَبَلِ حَتَّى ___. (تَعِبَ: we got tired) | تَعِبْنَا | it happened: past
+d: هِيَ تَعْمَلُ فِي الْحَدِيقَةِ ___ زَوْجُهَا يَطْبُخُ. (while) | بَيْنَمَا | -
+d: ___ جِهَةٍ هُوَ رَخِيص، وَمِنْ جِهَةٍ أُخْرَى هُوَ بَعِيد. (on) | مِنْ | -
+d: I went to bed early because I was tired. (a man; نَامَ, مُتْعَب) | نِمْتُ مُبَكِّرًا لِأَنَّنِي كُنْتُ مُتْعَبًا / نِمْتُ مُبَكِّرًا لِأَنِّي كُنْتُ مُتْعَبًا | -
+d: He is rich, but he is not happy. (لٰكِنَّ, لَيْسَ) | هُوَ غَنِيٌّ لٰكِنَّهُ لَيْسَ سَعِيدًا / هُوَ غَنِيٌّ وَلٰكِنَّهُ لَيْسَ سَعِيدًا / إِنَّهُ غَنِيٌّ لٰكِنَّهُ لَيْسَ سَعِيدًا | a pronoun after لٰكِنَّ
+d: Even my father laughed. (أَب) | حَتَّى أَبِي ضَحِكَ / ضَحِكَ حَتَّى أَبِي | -
+d: We went out despite the rain. (خَرَجَ, رَغْمَ) | خَرَجْنَا رَغْمَ الْمَطَر / خَرَجْنَا بِالرَّغْمِ مِنَ الْمَطَر | -
+d: Speak slowly so that I understand. (to a man; تَكَلَّمَ, بِبُطْءٍ, حَتَّى) | تَكَلَّمْ بِبُطْءٍ حَتَّى أَفْهَمَ | subjunctive
+f: subjunctive : رَجَعَ, فَهِمَ, وَصَلَ
+read: قَرْيَةٌ مِنَ الطِّين
+> فِي أَرْبَعِينِيَّاتِ الْقَرْنِ الْعِشْرِينَ كَانَ أَهْلُ الْقُرْنَةِ يَسْكُنُونَ فَوْقَ مَقَابِرِ الْمِصْرِيِّينَ الْقُدَمَاء، قُرْبَ مَدِينَةِ الْأُقْصُر. || In the 1940s the people of Gourna lived above the tombs of the ancient Egyptians, near the city of Luxor.
+> وَبِمَا أَنَّ بَعْضَهُمْ كَانَ يَبِيعُ مَا يَجِدُهُ فِي الْمَقَابِر، قَرَّرَتِ الْحُكُومَةُ أَنْ تَنْقُلَهُمْ إِلَى قَرْيَةٍ جَدِيدَة. || Since some of them were selling what they found in the tombs, the government decided to move them to a new village.
+> كَانَتِ الْفِكْرَةُ بَسِيطَة: يَأْخُذُ النَّاسُ قَرْيَةً جَدِيدَة، وَتَأْخُذُ الْحُكُومَةُ الْمَقَابِرَ الَّتِي تَحْتَ بُيُوتِهِمْ. || The idea was simple: the people get a new village, and the government gets the tombs under their houses.
+> وَطَلَبَتْ مِنْ مُهَنْدِسٍ مِصْرِيٍّ اسْمُهُ حَسَن فَتْحِي أَنْ يَبْنِيَهَا. || It asked an Egyptian architect named Hassan Fathy to build it.
+> كَانَ الْمُهَنْدِسُونَ فِي ذٰلِكَ الْوَقْتِ يُحِبُّونَ الْإِسْمَنْت، لِأَنَّهُ حَدِيث. غَيْرَ أَنَّ فَتْحِي اخْتَارَ الطِّين. || Architects at that time loved cement, because it was modern. Fathy, however, chose mud.
+> كَانَتْ أَسْبَابُهُ وَاضِحَة. أَوَّلًا، الطِّينُ رَخِيصٌ وَمَوْجُودٌ تَحْتَ أَقْدَامِنَا. || His reasons were clear. First, mud is cheap and lies under our feet.
+> ثَانِيًا، يَبْقَى بَيْتُ الطِّينِ بَارِدًا فِي الصَّيْف، بَيْنَمَا يَصِيرُ بَيْتُ الْإِسْمَنْتِ مِثْلَ الْفُرْن. || Second, a mud house stays cool in summer, while a cement house becomes like an oven.
+> لِذٰلِكَ يَنَامُ النَّاسُ فِيهِ نَوْمًا هَادِئًا، حَتَّى فِي أَغُسْطُس وَحَتَّى بِلَا كَهْرَبَاء. || That is why people sleep soundly in it, even in August and even without electricity.
+> وَلٰكِنْ كَيْفَ تَبْنِي سَقْفًا مِنَ الطِّينِ وَحْدَهُ؟ كَانَ الْخَشَبُ غَالِيًا جِدًّا بِسَبَبِ الْحَرْب. || But how do you build a roof out of mud alone? Wood was very expensive because of the war.
+> عَرَفَ فَتْحِي أَنَّ بَنَّائِينَ فِي النُّوبَةِ يَبْنُونَ هٰذِهِ السُّقُوفَ مُنْذُ زَمَنٍ طَوِيل، لِذٰلِكَ دَعَاهُمْ لِيُعَلِّمُوا الْعُمَّال. || Fathy knew that masons in Nubia had been building such roofs for a long time, so he invited them to teach the workers.
+> وَهٰكَذَا ظَهَرَتْ بُيُوتٌ وَمَسْجِدٌ وَسُوقٌ وَمَسْرَحٌ وَمَدَارِس. وَلَمْ يَكُنْ أَيُّ بَيْتٍ يُشْبِهُ الْآخَر، لِأَنَّ الْعَائِلَاتِ لَا تَتَشَابَهُ. || And so houses appeared, a mosque, a market, a theater and schools. No house looked like another, because families are not alike.
+> وَرَغْمَ أَنَّ الْقَرْيَةَ كَانَتْ جَمِيلَة، إِلَّا أَنَّ مُعْظَمَ النَّاسِ رَفَضُوا أَنْ يَسْكُنُوا فِيهَا. || And although the village was beautiful, most of the people refused to live in it.
+> مِنْ جِهَة، كَانَ عَمَلُهُمْ وَذِكْرَيَاتُهُمْ فِي الْقَرْيَةِ الْقَدِيمَة. || On the one hand, their work and their memories were in the old village.
+> وَمِنْ جِهَةٍ أُخْرَى، لَمْ تُعْجِبْهُمُ الْقِبَاب، فَالْقُبَّةُ عِنْدَهُمْ لَيْسَتْ لِبَيْتٍ بَلْ لِقَبْر. كَيْفَ يَنَامُ الْإِنْسَانُ فِي غُرْفَةٍ تُشْبِهُ الْقَبْر؟ || On the other hand, they did not like the domes, because for them a dome is not for a house but for a grave. How can a person sleep in a room that looks like a grave?
+> بِالْإِضَافَةِ إِلَى ذٰلِكَ لَا يُحِبُّ أَحَدٌ أَنْ يَخْتَارَ غَيْرُهُ مَكَانَ بَيْتِهِ، حَتَّى إِذَا كَانَ الْبَيْتُ الْجَدِيدُ أَجْمَل. || In addition, nobody likes someone else to choose the place of his house, even if the new house is prettier.
+> تَوَقَّفَ الْعَمَلُ قَبْلَ أَنْ تَنْتَهِيَ الْقَرْيَة، وَرَجَعَ فَتْحِي إِلَى الْقَاهِرَةِ حَزِينًا. || The work stopped before the village was finished, and Fathy went back to Cairo sad.
+> إِلَّا أَنَّهُ كَتَبَ الْقِصَّةَ كُلَّهَا فِي كِتَاب، بِأَحْلَامِهَا وَأَخْطَائِهَا، حَتَّى يَتَعَلَّمَ مِنْهَا غَيْرُهُ. || However, he wrote down the whole story in a book, with its dreams and its mistakes, so that others might learn from it.
+> صَارَ الْكِتَابُ مَشْهُورًا فِي الْعَالَم، وَتَعَلَّمَ مِنْهُ مُهَنْدِسُونَ فِي بِلَادٍ كَثِيرَة. أَمَّا الْقَرْيَةُ فَبَقِيَ أَكْثَرُهَا فَارِغًا سَنَوَاتٍ طَوِيلَة. || The book became famous around the world, and architects in many countries learned from it. As for the village, most of it stayed empty for many years.
+> رُبَّمَا كَانَ يَجِبُ أَنْ يَسْأَلُوا أَهْلَ الْقُرْنَةِ أَوَّلًا، فَالْبَيْتُ لَيْسَ جُدْرَانًا وَسَقْفًا فَقَطْ، بَلْ حَيَاةٌ أَيْضًا. || Perhaps they should have asked the people of Gourna first, for a house is not only walls and a roof, but also a life.
+q: لِمَاذَا أَرَادَتِ الْحُكُومَةُ أَنْ تَنْقُلَ أَهْلَ الْقُرْنَة؟ | لِأَنَّ بَعْضَهُمْ كَانَ يَبِيعُ أَشْيَاءَ مِنَ الْمَقَابِر | لِأَنَّ بُيُوتَهُمْ كَانَتْ مِنَ الْإِسْمَنْت / لِأَنَّهُمْ طَلَبُوا ذٰلِكَ / بِسَبَبِ الْحَرْب
+q: لِمَاذَا اخْتَارَ حَسَن فَتْحِي الطِّين؟ | لِأَنَّهُ رَخِيصٌ وَيَبْقَى بَارِدًا فِي الصَّيْف | لِأَنَّهُ حَدِيث / لِأَنَّ النَّاسَ طَلَبُوهُ / لِأَنَّهُ أَقْوَى مِنَ الْحَجَر
+q: مَاذَا فَعَلَ الْبَنَّاؤُونَ مِنَ النُّوبَة؟ | عَلَّمُوا الْعُمَّالَ كَيْفَ يَبْنُونَ السُّقُوف | بَاعُوا الْخَشَب / كَتَبُوا كِتَابًا / سَكَنُوا فِي الْقَرْيَة
+q: لِمَاذَا لَمْ تُعْجِبِ الْقِبَابُ النَّاس؟ | لِأَنَّ الْقُبَّةَ عِنْدَهُمْ لِلْقُبُور | لِأَنَّهَا كَانَتْ غَالِيَة / لِأَنَّهَا سَقَطَتْ / لِأَنَّهَا مِنَ الْخَشَب
+q: مَا الَّذِي صَارَ مَشْهُورًا فِي الْعَالَم؟ | كِتَابُ فَتْحِي عَنِ الْقَرْيَة | سُوقُ الْقَرْيَة / مَسْرَحُ الْأُقْصُر / مَقَابِرُ الْقُرْنَة
+talk: Your city wants to move the old market to a new building at the edge of town. Argue your side in front of the city council: reasons for and against, what will happen as a result, and what you accept in spite of everything.
+ok: أَرْبَعِينِيَّاتِ, الْإِسْمَنْت, يُشْبِهُ, تُشْبِهُ, تُعْجِبْهُمُ, الْقُرْنَة, الْأُقْصُر, حَسَن, فَتْحِي, النُّوبَةِ

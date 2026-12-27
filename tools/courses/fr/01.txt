@@ -1,0 +1,64 @@
+name: Sounds and first words
+goal: Say French words the way they sound, greet people and give your name
+words: bonjour, bonsoir, salut, merci, oui, non, s'il vous plaît, au revoir, comment, madame, monsieur, ça va, je m'appelle, pardon, d'accord, de rien, enchanté, désolé, bonne nuit, bonne journée, bienvenue, à bientôt, à demain, excusez-moi, moi, toi, je, tu, vous, et, bien, très, aussi, voilà, nom, français, anglais, café, thé, eau, comprendre, répéter, lentement, ou, bien sûr, bon, tout, autre
+- How to read the brackets | French spelling hides the sound, so units 1 to 5 give it in brackets in English spelling, like this: *bonjour* (bohⁿ-zhoor). Three signs are new. ü means: say "ee" and, without moving your tongue, round your lips as if to whistle. zh is the s in "measure". A small ⁿ means that the vowel goes through your nose and that you don't say an n. The French r is made at the back of the throat, like a very soft gargle.
+t: letters | sound | example
+t: u | ü | tu (tü)
+t: ou | the oo in "food" | vous (voo)
+t: oi | wa | moi (mwa)
+t: au, eau, ô | oh, without sliding to "oo" | eau (oh)
+t: é, and -ez at the end | the ay in "day", cut short | café (ka-fay)
+t: è, ê, ai | the e in "met" | très (treh)
+t: e in short words | the a in "about" | je (zhuh)
+t: ch | sh | chat (sha)
+t: j, and g before e or i | zh | bonjour (bohⁿ-zhoor)
+t: ç, and c before e or i | s | français (frahⁿ-seh)
+t: qu | k | qui (kee)
+t: gn | the ny in "canyon" | champagne (shahⁿ-pany)
+- Most final consonants are silent | The last consonant of a word is usually not said: *salut* is (sa-lü) and *très* is (treh). The ones you often do hear are c, r, f and l, the consonants of "careful": *avec* (a-vek), *bonjour* (bohⁿ-zhoor), *hôtel* (oh-tel). The letter h is never said. A final *-e* without an accent is silent too, but it wakes up the consonant before it: *petit* (small) is (puh-tee), and its feminine *petite* is (puh-teet).
+- Vowels through the nose | When a vowel stands before n or m in the same syllable, the two melt into one sound. Your tongue doesn't touch the roof of your mouth, so no n is heard. There are three to learn. If a vowel or a second n or m follows, the nose is out of it and you say a normal n: *bon* is (bohⁿ), but *bonne* is (bon).
+t: letters | sound | example
+t: on, om | oh through the nose | non (nohⁿ)
+t: an, am, en, em | ah through the nose | comment (ko-mahⁿ)
+t: in, im, ain, un, and en after i | the a in "cat" through the nose | demain (duh-maⁿ), bien (byaⁿ)
+- Words lean on each other | A silent final consonant often comes back when the next word starts with a vowel. *Vous* is (voo), but *vous appelez* is (voo-za-play). This is called liaison, and an s then sounds like z. Also, small words such as *je*, *me*, *te*, *de* and *le* lose their *e* before a vowel: *je m'appelle* (zhuh ma-pel), not "me appelle". That is not a shortcut as in "don't". It is required.
+- Bonjour comes first | In a store, on a bus or before any question, say *bonjour* first. Going straight to the question sounds rude. *Bonjour* works all day and *bonsoir* (bohⁿ-swar) from about six in the evening. *Bonne nuit* (bon nwee) is only for bedtime. With people you don't know, add *madame* (ma-dam) or *monsieur* (muh-syuh), without the last name. *Salut* is "hi" and also "bye" among friends. To leave, say *au revoir* (oh ruh-vwar), *à bientôt* (a byaⁿ-toh, see you soon) or *à demain* (a duh-maⁿ, see you tomorrow).
+- Two words for "you" | *Tu* is for friends, family and children, *vous* for strangers, older people and anyone you address as *madame* or *monsieur*. It is also the word for several people. Ask a friend *Ça va ?* (sa va) and answer *Ça va, et toi ?* Ask a stranger *Comment allez-vous ?* (ko-mahⁿ-ta-lay-voo) and answer *Très bien, merci. Et vous ?* In writing, French puts a space before a question mark and an exclamation point.
+- Saying your name | *Je m'appelle Anna* means "My name is Anna"; word by word it is "I call myself Anna", so there is no word for "is". Ask a friend *Tu t'appelles comment ?* (tü ta-pel ko-mahⁿ) and a stranger *Comment vous appelez-vous ?* The answer to a name is *Enchanté* (ahⁿ-shahⁿ-tay, nice to meet you). A woman writes *Enchantée*, with one more e that nobody hears.
+- Phrases that keep a conversation alive | *Je ne comprends pas* (zhuh nuh kohⁿ-prahⁿ pah) is "I don't understand". *Plus lentement, s'il vous plaît* (plü lahⁿt-mahⁿ, seel voo pleh) is "More slowly, please"; to a friend, "please" is *s'il te plaît*. *Vous pouvez répéter ?* asks "Can you repeat that?", and *Comment dit-on* plus the English word plus *en français ?* asks for a word. *Pardon* is a quick "sorry" or "excuse me", *merci beaucoup* (mehr-see boh-koo) is "thank you very much", and the reply to it is *de rien* (duh ryaⁿ).
+d: Au ___ ! (goodbye) | revoir | -
+d: Bonne ___ ! (good night, at bedtime) | nuit | -
+d: Je m'___ Paul. (my name is) | appelle | no word for "is"
+d: Tu t'___ comment ? (what's your name) | appelles | the s is written, not heard
+d: Comment vous ___-vous ? (what's your name) | appelez | vous: -ez, said "ay"
+d: Ça va, et ___ ? (you, to a friend) | toi | -
+d: Comment ___-vous, madame ? (how are you) | allez | -
+d: S'il ___ plaît, Léa. (please, to a friend) | te | te for tu, vous for vous
+d: Plus ___, s'il vous plaît. (slowly) | lentement | -
+d: Merci, monsieur. — De ___. (you're welcome) | rien | -
+d: Hi, my name is Anna. (to a friend) | Salut, je m'appelle Anna / Salut, moi c'est Anna / Bonjour, je m'appelle Anna | -
+d: Good evening, sir. | Bonsoir, monsieur | -
+d: How are you? (to a friend, two words) | Ça va ? | -
+d: Thank you very much. | Merci beaucoup | -
+d: I don't understand. | Je ne comprends pas | no word for "do"
+d: See you tomorrow! | À demain ! | -
+d: Nice to meet you. (a woman is writing) | Enchantée | the second e is for a woman
+read: Une voix à l'hôtel
+> Paul est à l'hôtel. C'est le soir. || Paul is at the hotel. It is evening.
+> Paul: Bonsoir, madame. || Paul: Good evening, ma'am.
+> Une voix: Bonsoir, monsieur. Ça va ? || A voice: Good evening, sir. How are you?
+> Paul: Très bien, merci. Et vous ? || Paul: Very well, thank you. And you?
+> Une voix: Ça va ? || A voice: How are you?
+> Paul: Euh... oui, merci. Je m'appelle Paul Martin. Comment vous appelez-vous ? || Paul: Uh... fine, thank you. My name is Paul Martin. What is your name?
+> Une voix: Coco. || A voice: Coco.
+> Paul: Enchanté, monsieur Coco. Un café, s'il vous plaît. || Paul: Nice to meet you, Mr. Coco. A coffee, please.
+> Une voix: Non, merci. || A voice: No, thank you.
+> Paul: Pardon ? Je ne comprends pas. Plus lentement, s'il vous plaît. || Paul: Sorry? I don't understand. More slowly, please.
+> Madame Morel: Bonsoir, monsieur ! Bienvenue à l'hôtel. Excusez-moi : Coco, c'est le perroquet. || Mrs. Morel: Good evening, sir! Welcome to the hotel. Excuse me: Coco is the parrot.
+> Paul: Le perroquet ? || Paul: The parrot?
+> Coco: Bonne nuit, monsieur ! || Coco: Good night, sir!
+q: What time of day is it? | Evening | Morning / Noon / Afternoon
+q: How does the voice speak to Paul? | Politely, with "monsieur" | Like a friend / Like a child / In English
+q: What does Paul ask for? | A coffee | A tea / A room / Some water
+q: Who is Coco? | A parrot | The owner / A guest / A child
+talk: You arrive at a small hotel in France in the evening. Greet the person at the desk, say your name, ask theirs, and ask them to repeat or to speak more slowly when you don't understand.

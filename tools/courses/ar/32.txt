@@ -1,0 +1,76 @@
+name: It was found: the passive
+goal: Say what was done when nobody knows or cares who did it
+words: عَثَرَ, نَقَلَ, مَنَحَ, دَفَنَ, يُونَانِيّ, قَلْعَة, أَهَمِّيَّة, تِمْثَال, قَرَار, رَسْمِيّ, ضَابِط, حَضَارَة, آثَار, تُرَاث, اِفْتَتَحَ, صَمَّمَ, دَمَّرَ, هَدَمَ, هَزَمَ, فِرْعَوْن, أَثَرِيّ, قَصْر, قِبَلَ, مُؤَرِّخ, ضَرِيبَة, اِخْتَرَعَ, اِخْتِرَاع, بِفَضْلِ, حُدُوث, رَمْز, اِحْتَلَّ
+- Two vowels make it passive | English needs an extra word: "wrote", "was written". Arabic only changes the vowels. In the past the verb gets *u* at the start and *i* before the last letter, and the endings stay the same: *كَتَبَ الرِّسَالَةَ* (He wrote the letter), *كُتِبَتِ الرِّسَالَة* (The letter was written). You have been using one of these since unit 12: *وُلِدْتُ* (I was born).
+t: active | passive | meaning
+t: كَتَبَ | كُتِبَ | was written
+t: دَرَّسَ | دُرِّسَ | was taught
+t: شَاهَدَ | شُوهِدَ | was seen
+t: أَرْسَلَ | أُرْسِلَ | was sent
+t: اِكْتَشَفَ | اُكْتُشِفَ | was discovered
+t: اِسْتَخْدَمَ | اُسْتُخْدِمَ | was used
+t: قَالَ | قِيلَ | was said
+t: بَنَى | بُنِيَ | was built
+- The present: *u* and then *a* | In the present the first letter takes *u*, and the vowel before the last letter becomes *a*: *يَكْتُبُ* (he writes), *يُكْتَبُ* (it is written). *يُوجَدُ* (there is) is simply "it is found". Subjunctive and jussive work as always: *لَنْ يُكْتَبَ*, *لَمْ يُكْتَبْ*.
+t: active | passive | meaning
+t: يَكْتُبُ | يُكْتَبُ | is written
+t: يَبِيعُ | يُبَاعُ | is sold
+t: يَقُولُ | يُقَالُ | is said
+t: يَبْنِي | يُبْنَى | is being built
+t: يَسْتَخْدِمُ | يُسْتَخْدَمُ | is used
+- The receiver moves up | What was the object is now the subject, so it takes *-u*, and the verb agrees with it: *سُرِقَتِ السَّيَّارَةُ أَمْسِ* (The car was stolen yesterday). With a verb that has two objects only the first one moves up, and the second keeps *-a*: *أُعْطِيَ الطَّالِبُ جَائِزَةً* (The student was given a prize).
+- Leave out "by" | The Arabic passive is for cases where you don't know who did it or don't want to say. If you do know, say it with the active verb: "The book was written by my father" is *كَتَبَ أَبِي هٰذَا الْكِتَاب*. Newspapers do write *مِنْ قِبَلِ* (on the part of) for "by", a habit that came with translation. Understand it, and use it sparingly.
+- Verbs with a preposition stay "he" | *عَثَرَ عَلَى* means "to come across, to find". In the passive the preposition stays, and the verb is always *هُوَ*, whatever follows: *عُثِرَ عَلَى الْحَقِيبَة* (The bag was found), never *عُثِرَتْ*. In the same way: *سُمِحَ لَهَا بِالدُّخُول* (She was allowed in).
+- *تَمَّ* plus the name of the action | News and offices like to say "the opening was completed" for "it was opened": *تَمَّ فَتْحُ الْبَاب*. The tense stands on *تَمَّ*: *يَتِمُّ* (is being done), *سَيَتِمُّ* (will be done). The verb agrees with the verbal noun, not with the thing: *تَمَّتْ كِتَابَةُ التَّقْرِير* (The report has been written). It is an easy way out when you are not sure of the vowels.
+- It broke, or it was broken | *كُسِرَ الْكُوب* says that somebody broke the cup. *اِنْكَسَرَ الْكُوب* says only that it broke. Form VII, with its *اِنْـ*, tells what happens to a thing, with nobody to blame: *اِنْقَطَعَ الْحَبْل* (The rope snapped), *اِنْفَتَحَ الْبَاب* (The door came open).
+- In Cairo | Spoken Arabic has lost the change of vowels. It puts *اِتْـ* before the verb, and that covers both "it broke" and "it was broken".
+t: Cairo | sound | meaning
+t: مُوبَايْلِي اِتْسَرَق | mubayli tsaraʾ | My phone was stolen
+t: الْمَحَلّ اِتْقَفَل | il-maḥall itʾafal | The shop has been closed
+t: دِي بْتِتْكِتِب إِزَّاي؟ | di btitkitib izzāy? | How is this written?
+d: ___ هٰذِهِ الرِّسَالَةُ قَبْلَ مِئَةِ سَنَة. (كَتَبَ, past) | كُتِبَتْ | u, then i, and the ending for a she
+d: ___ الْمَسْجِدُ فِي الْقَرْنِ الْعَاشِر. (بَنَى, past) | بُنِيَ | -
+d: ___ الْخُبْزُ هُنَا كُلَّ صَبَاح. (بَاعَ, present) | يُبَاعُ | u, then a long ā
+d: الْعَرَبِيَّةُ ___ مِنَ الْيَمِينِ إِلَى الْيَسَار. (كَتَبَ, present) | تُكْتَبُ | -
+d: ___ سَيَّارَتِي أَمْسِ. (سَرَقَ, past) | سُرِقَتْ | the car is the subject now
+d: ___ إِنَّ الْقَهْوَةَ جَاءَتْ مِنَ الْيَمَن. (قَالَ: it is said) | يُقَالُ | -
+d: ___ عَلَى الْمَفَاتِيحِ فِي الْحَدِيقَة. (عَثَرَ: were found) | عُثِرَ | with a preposition: always "he"
+d: ___ هُدَى إِلَى الْعُرْس. (دَعَا: was invited) | دُعِيَتْ | -
+d: ___ الِاجْتِمَاعُ إِلَى يَوْمِ الْأَحَد. (أَجَّلَ: was postponed) | أُجِّلَ | -
+d: أُعْطِيَتِ الطَّالِبَةُ ___ كَبِيرَةً. (جَائِزَة) | جَائِزَةً | the second object keeps -a
+d: تَمَّ ___ الْمَتْحَفِ صَبَاحَ الْيَوْم. (فَتَحَ: the opening of) | فَتْحُ | تَمَّ + verbal noun
+d: The door was opened. (فَتَحَ, passive) | فُتِحَ الْبَاب / الْبَابُ فُتِحَ | -
+d: Where were you born? (to a woman) | أَيْنَ وُلِدْتِ؟ | -
+d: My phone was stolen. (هَاتِف) | سُرِقَ هَاتِفِي / هَاتِفِي سُرِقَ | -
+d: The letter was sent yesterday. (أَرْسَلَ) | أُرْسِلَتِ الرِّسَالَةُ أَمْسِ / الرِّسَالَةُ أُرْسِلَتْ أَمْسِ / أَمْسِ أُرْسِلَتِ الرِّسَالَة | -
+d: This word is not used today. (اِسْتَخْدَمَ) | لَا تُسْتَخْدَمُ هٰذِهِ الْكَلِمَةُ الْيَوْمَ / هٰذِهِ الْكَلِمَةُ لَا تُسْتَخْدَمُ الْيَوْمَ | -
+d: The report has been written. (تَمَّ, كِتَابَة) | تَمَّتْ كِتَابَةُ التَّقْرِير | تَمَّ agrees with كِتَابَة
+f: passive past : كَتَبَ, أَرْسَلَ, سَأَلَ, دَعَا
+f: passive present : كَتَبَ, اِسْتَخْدَمَ, عَرَفَ, دَرَّسَ
+read: حَجَرُ رَشِيد
+> فِي صَيْفِ سَنَةِ 1799 كَانَ جُنُودٌ فَرَنْسِيُّونَ يَعْمَلُونَ فِي قَلْعَةٍ قَدِيمَةٍ قُرْبَ مَدِينَةِ رَشِيد، فِي شَمَالِ مِصْر. || In the summer of 1799 French soldiers were working on an old fort near the town of Rashid (Rosetta), in the north of Egypt.
+> هُنَاكَ عُثِرَ عَلَى حَجَرٍ كَبِيرٍ غَامِقِ اللَّوْن، مَكْسُورٍ مِنَ الْأَعْلَى. || A large dark stone was found there, broken at the top.
+> لَمْ يَكُنِ الْحَجَرُ فِي مَكَانِهِ الْأَوَّل. فَقَدِ اسْتُخْدِمَ قَبْلَ ذٰلِكَ فِي بِنَاءِ الْقَلْعَة، مِثْلَ أَيِّ حَجَرٍ آخَر. || The stone was not in its first place. It had been used earlier to build the fort, like any other stone.
+> لٰكِنَّ ضَابِطًا لَاحَظَ أَنَّ عَلَيْهِ كِتَابَةً بِثَلَاثَةِ خُطُوطٍ مُخْتَلِفَة. || But an officer noticed that it had writing on it in three different scripts.
+> الْخَطُّ الْأَوَّلُ هُوَ الْهِيرُوغْلِيفِيّ، خَطُّ الْمَعَابِد. وَالثَّانِي خَطٌّ مِصْرِيٌّ كَانَ يُسْتَخْدَمُ فِي الْحَيَاةِ الْيَوْمِيَّة. وَالثَّالِثُ يُونَانِيّ. || The first script is hieroglyphic, the script of the temples. The second is an Egyptian script that was used in daily life. The third is Greek.
+> كَانَتِ الْيُونَانِيَّةُ مَعْرُوفَةً لِلْعُلَمَاء، أَمَّا الْهِيرُوغْلِيفِيَّةُ فَلَمْ تُقْرَأْ مُنْذُ أَرْبَعَةَ عَشَرَ قَرْنًا. || Scholars knew Greek, but hieroglyphs had not been read for fourteen centuries.
+> فُهِمَتْ أَهَمِّيَّةُ الْحَجَرِ بِسُرْعَة: إِذَا قِيلَ الْكَلَامُ نَفْسُهُ ثَلَاثَ مَرَّات، فَقَدْ وُجِدَ الْمِفْتَاح! || The importance of the stone was quickly understood: if the same thing is said three times, the key has been found!
+> نُقِلَ الْحَجَرُ إِلَى الْقَاهِرَة، وَصُنِعَتْ مِنْهُ نُسَخٌ أُرْسِلَتْ إِلَى عُلَمَاءِ أُورُوبَّا. || The stone was moved to Cairo, and copies of it were made and sent to the scholars of Europe.
+> كَيْفَ صُنِعَتِ النُّسَخ؟ وُضِعَ الْحِبْرُ عَلَى الْحَجَرِ نَفْسِهِ، ثُمَّ وُضِعَ الْوَرَقُ فَوْقَهُ، فَخَرَجَتِ الْحُرُوفُ بَيْضَاءَ عَلَى أَسْوَد. || How were the copies made? Ink was put on the stone itself, then paper was laid on top of it, and the letters came out white on black.
+> بَعْدَ سَنَتَيْنِ هُزِمَ الْجَيْشُ الْفَرَنْسِيُّ فِي مِصْر، فَأَخَذَ الْبَرِيطَانِيُّونَ الْحَجَرَ إِلَى لَنْدَن. وَهُوَ يُعْرَضُ فِي الْمَتْحَفِ الْبَرِيطَانِيِّ مُنْذُ سَنَةِ 1802. || Two years later the French army in Egypt was defeated, and the British took the stone to London. It has been on display in the British Museum since 1802.
+> وَلٰكِنَّ الْمُشْكِلَةَ لَمْ تُحَلَّ إِلَّا بَعْدَ عِشْرِينَ سَنَةً أُخْرَى. || But the problem was solved only after another twenty years.
+> كَانَ يُظَنُّ أَنَّ كُلَّ صُورَةٍ فِي الْهِيرُوغْلِيفِيَّةِ كَلِمَةٌ كَامِلَة. وَلَمْ يُعْرَفْ إِلَّا بِبُطْءٍ أَنَّ كَثِيرًا مِنَ الصُّوَرِ حُرُوف. || It was thought that every picture in hieroglyphs was a whole word. Only slowly did it become known that many of the pictures are letters.
+> كَانَ الْفَرَنْسِيُّ شَامْبُولْيُون يَعْرِفُ الْقِبْطِيَّة، وَهِيَ بِنْتُ لُغَةِ الْمِصْرِيِّينَ الْقُدَمَاء، وَتُسْمَعُ حَتَّى الْيَوْمَ فِي كَنَائِسِ مِصْر. || The Frenchman Champollion knew Coptic, the daughter of the language of the ancient Egyptians, which is heard to this day in the churches of Egypt.
+> وَكَانَ يَعْرِفُ أَيْضًا أَنَّ اسْمَ الْمَلِكِ يُكْتَبُ دَائِمًا دَاخِلَ إِطَارٍ طَوِيل. || He also knew that the name of a king is always written inside a long frame.
+> بَدَأَ بِأَسْمَاءِ الْمُلُوك، لِأَنَّ الْأَسْمَاءَ لَا تُتَرْجَمُ. وَفِي سَنَةِ 1822 أُعْلِنَ الْخَبَر: صَارَتِ الْهِيرُوغْلِيفِيَّةُ تُقْرَأُ مِنْ جَدِيد! || He began with the names of the kings, because names are not translated. In 1822 the news was announced: hieroglyphs could be read again!
+> وَمَاذَا كُتِبَ عَلَى أَشْهَرِ حَجَرٍ فِي الْعَالَم؟ هَلْ هِيَ قِصَّةُ حُبّ؟ هَلْ هُوَ سِرٌّ كَبِير؟ || And what was written on the most famous stone in the world? Is it a love story? Is it a great secret?
+> لَا، إِنَّهُ قَرَارٌ رَسْمِيٌّ مِنْ سَنَةِ 196 قَبْلَ الْمِيلَاد. فِيهِ يُشْكَرُ الْمَلِكُ لِأَنَّ الضَّرَائِبَ خُفِّضَتْ، وَيُقَالُ أَيْنَ تُوضَعُ تَمَاثِيلُهُ. || No, it is an official decree from the year 196 BC. In it the king is thanked because taxes were lowered, and it says where his statues are to be placed.
+> وَفِي آخِرِهِ جُمْلَةٌ صَغِيرَة: يُكْتَبُ هٰذَا الْقَرَارُ عَلَى حَجَرٍ بِالْخُطُوطِ الثَّلَاثَة. || And at the end of it there is a small sentence: this decree is to be written on stone in the three scripts.
+> وَبِفَضْلِ هٰذِهِ الْجُمْلَةِ فُتِحَتْ لَنَا ثَلَاثَةُ آلَافِ سَنَةٍ مِنَ الْكَلَام. || Thanks to this sentence, three thousand years of words were opened to us.
+q: أَيْنَ عُثِرَ عَلَى الْحَجَر؟ | فِي قَلْعَةٍ قُرْبَ رَشِيد | فِي مَعْبَدٍ قُرْبَ الْقَاهِرَة / فِي كَنِيسَةٍ قَدِيمَة / فِي مَتْحَفٍ فِي لَنْدَن
+q: لِمَاذَا كَانَ الْحَجَرُ مُهِمًّا لِلْعُلَمَاء؟ | لِأَنَّ الْكَلَامَ نَفْسَهُ كُتِبَ بِثَلَاثَةِ خُطُوط | لِأَنَّهُ كَانَ مِنَ الذَّهَب / لِأَنَّهُ أَكْبَرُ حَجَرٍ فِي مِصْر / لِأَنَّ عَلَيْهِ قِصَّةَ حُبّ
+q: مَاذَا كَانَ شَامْبُولْيُون يَعْرِفُ؟ | اللُّغَةَ الْقِبْطِيَّة | مَكَانَ الْحَجَر / مَلِكَ مِصْر / الضُّبَّاطَ الْبَرِيطَانِيِّين
+q: لِمَاذَا بَدَأَ شَامْبُولْيُون بِأَسْمَاءِ الْمُلُوك؟ | لِأَنَّ الْأَسْمَاءَ لَا تُتَرْجَمُ | لِأَنَّهَا كُتِبَتْ بِالذَّهَب / لِأَنَّهُ أَحَبَّ الْمُلُوك / لِأَنَّهَا كَانَتْ قَصِيرَة
+q: مَاذَا كُتِبَ عَلَى الْحَجَر؟ | قَرَارٌ رَسْمِيّ | قِصَّةُ حُبّ / سِرُّ الْأَهْرَام / قَائِمَةُ أَسْعَار
+talk: You come home and find that somebody has been in your apartment. Tell a police officer what was opened, what was broken, what was stolen and what was found on the floor, without knowing who did it.
+ok: رَشِيد, شَامْبُولْيُون, الْهِيرُوغْلِيفِيّ, الْهِيرُوغْلِيفِيَّةُ, الْقِبْطِيَّةَ, لَنْدَن, عُثِرَتْ

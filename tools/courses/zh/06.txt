@@ -1,0 +1,58 @@
+name: What you do and what you like
+goal: Say what you do, what you like and what you want
+words: 想, 要, 不要, 想要, 喜欢, 希望, 觉得, 为什么, 一起, 吃, 喝, 水, 咖啡, 看, 听, 读, 写, 学, 学习, 做, 用, 玩, 去, 来, 走, 跑, 找, 等, 问, 回答, 教, 帮, 帮助, 说话, 打电话, 看书, 吃饭, 做饭, 睡觉, 休息, 唱歌, 跳舞, 游泳, 跑步, 上网, 旅游, 开车, 电影, 音乐, 歌, 故事, 游戏, 运动, 足球, 篮球, 打球, 画, 笑, 练习, 聊天
+- Who, does, what | The basic order is the same as in English: *我 喝 茶* (wǒ hē chá, I drink tea). The verb has one form for every person, and it covers both "I drink" and "I'm drinking". There is no "do" in questions or in "I don't": *你 喝 咖啡 吗？* (nǐ hē kāfēi ma, Do you drink coffee?), *我 不 喝 咖啡* (wǒ bù hē kāfēi, I don't drink coffee).
+t: who | does | what
+t: 我 | 喝 (hē) | 茶
+t: 她 | 学 (xué) | 中文
+t: 他们 | 看 (kàn) | 电影 (diànyǐng)
+t: 你 | 听 (tīng) | 什么？
+- Everything that colors the verb goes before it | English puts "too" and "together" at the end. In Chinese, words like these stand between the person and the verb: *我 也 去* (wǒ yě qù, I'm going too), *我们 一起 吃饭* (wǒmen yīqǐ chīfàn, We eat together). "Why" goes there too: *你 为什么 学 中文？* (nǐ wèishénme xué Zhōngwén, Why do you study Chinese?).
+- *喜欢*: to like | After *喜欢* (xǐhuan) you can put a thing or an action, with nothing in between: *我 喜欢 猫* (wǒ xǐhuan māo, I like cats), *我 喜欢 游泳* (wǒ xǐhuan yóuyǒng, I like to swim, or I like swimming). *很* makes it stronger: *我 很 喜欢 这 本 书* (I like this book a lot).
+- *想*: would like to, and to miss | *想* (xiǎng) before a verb is a wish: *我 想 去 北京* (wǒ xiǎng qù Běijīng, I'd like to go to Beijing). *不 想* (bù xiǎng) means you don't feel like it. With a person after it, *想* means "to miss": *我 想 你* (wǒ xiǎng nǐ, I miss you). So don't use *想* before a thing you want; that is *要* or *想要*.
+- *要*: want, stronger and more direct | *要* (yào) works before a thing, *我 要 一 杯 水* (wǒ yào yī bēi shuǐ, I want a glass of water), and before a verb, where it means that you have decided: *我 要 学 中文* (I'm going to learn Chinese). Be careful with "no": *不要* (bùyào, said búyào) before a verb is usually an order, "Don't!". For "I don't want to go" say *我 不 想 去*.
+t: Chinese | pinyin | meaning
+t: 我 喜欢 喝 茶。 | wǒ xǐhuan hē chá | I like drinking tea (in general).
+t: 我 想 喝 茶。 | wǒ xiǎng hē chá | I'd like to drink some tea.
+t: 我 要 喝 茶。 | wǒ yào hē chá | I want to drink tea; I'm going to.
+- Verbs that bring their own object | "I'm eating" is *我 吃饭* (wǒ chīfàn), "I eat rice", even if it is pizza. Many everyday verbs carry a general object like this: *睡觉* (shuìjiào, to sleep), *看书* (kànshū, to read), *唱歌* (chànggē, to sing), *做饭* (zuòfàn, to cook). When you name the real object, it takes that place: *吃 鱼* (chī yú, to eat fish), never *吃饭 鱼*. The same *看* serves to look, to watch and to read.
+- Sound: z, c, s against zh, ch, sh | For z, c and s the tongue lies flat, its tip behind the upper teeth: the ds in "kids", the ts in "cats", the s in "sun". For zh, ch and sh it curls back. After z, c and s, the letter i is again just a buzz, so *四* (sì) is close to "szz". Many people in the south say both groups alike, so you will hear "sì" for ten as well.
+t: flat | meaning | curled back | meaning
+t: 早 (zǎo) | early | 找 (zhǎo) | to look for
+t: 次 (cì) | time, as in "three times" | 吃 (chī) | to eat
+t: 四 (sì) | four | 十 (shí) | ten
+- Characters: mouths and words | The little box 口 is a mouth, and it marks what a mouth does: *吃* (to eat), *喝* (to drink), *唱* (to sing), *叫* (to be called, to shout), *吗* and *呢*. The part 讠 at the left means speech. You already know it from *说* (to speak), *谢谢* (thanks), *请* (please), *认识* (to know a person) and *谁* (who). When you see it in a new character, think of words: *读* (dú, to read aloud), *话* (huà, speech), *课* (kè, class).
+d: 我 ___ 茶。 (drink) | 喝 | one form for every person
+d: 我 ___ 去 北京。 (would like to) | 想 | 想 + verb
+d: 你 ___ 喝 咖啡 吗？ (Do you like drinking coffee?) | 喜欢 / 爱 | -
+d: 我 ___ 一 杯 水。 (I want, when you order) | 要 / 想要 / 来 | 想 can't stand before a thing
+d: 我们 ___ 吃饭。 (together) | 一起 | before the verb, not at the end
+d: 我 ___ 想 睡觉。 (I don't feel like sleeping.) | 不 | -
+d: 你 ___ 学 中文？ (why) | 为什么 | -
+d: 我 妹妹 喜欢 ___。 (to sing) | 唱歌 | "sing songs"
+d: 我 不 想 ___ 鱼。 (to eat) | 吃 | 吃饭 loses 饭 when you name the food
+d: I like music. | 我 喜欢 音乐 / 我 喜欢 听 音乐 / 我 很 喜欢 音乐 / 我 爱 音乐 | -
+d: I like cats too. | 我 也 喜欢 猫 / 我 也 很 喜欢 猫 | 也 before the verb
+d: He doesn't drink coffee. | 他 不 喝 咖啡 | no word for "does"
+d: What would you like to eat? (to a friend; use 想) | 你 想 吃 什么 / 你 想 吃 点 什么 | 什么 stays after the verb
+d: I don't want to go. | 我 不 想 去 | 不要 去 would be "Don't go!"
+d: Do you like swimming? (to a friend) | 你 喜欢 游泳 吗 / 你 喜欢 不 喜欢 游泳 / 你 爱 游泳 吗 | -
+d: I miss you. | 我 想 你 / 我 很 想 你 / 我 好 想 你 | -
+d: I want to learn Chinese. (use 想 and 中文) | 我 想 学 中文 / 我 想 学习 中文 | -
+f: pinyin : 吃, 喝, 喜欢, 睡觉, 唱歌, 音乐
+f: measure words : 歌, 电影, 咖啡
+read: 我 的 一 天
+> 我 喜欢 睡觉，也 喜欢 吃 鱼。 || I like to sleep, and I like to eat fish.
+> 我 不 喜欢 狗。 我 也 不 喜欢 运动。 || I don't like dogs. I don't like exercise either.
+> 我 家 有 一 个 人，他 叫 王明。 || There is one human in my home, his name is Wang Ming.
+> 他 工作，他 买 鱼，他 做饭。 他 很 累。 || He works, he buys fish, he cooks. He is tired.
+> 他 想 看 电影，我 也 看。 他 听 音乐，我 也 听。 || He wants to watch a movie, I watch too. He listens to music, I listen too.
+> 他 想 看书，我 想 睡觉。 他 的 书 很 大，我 在 书 上 睡觉。 || He wants to read, I want to sleep. His book is big, I sleep on the book.
+> 他 不 高兴，他 说：“你 不要 睡觉！” 我 不 懂 中文。 || He's not happy, he says: "Don't sleep!" I don't understand Chinese.
+> 王明 觉得 我 是 他 的 猫。 不 对，他 是 我 的 人！ || Wang Ming thinks I'm his cat. Wrong, he is my human!
+q: Who is telling the story? | A cat | A dog / Wang Ming / Wang Ming's son
+q: What does Wang Ming do for the one who tells the story? | He buys fish | He sings / He goes swimming / He plays soccer
+q: What does the storyteller not like? | Dogs and exercise | Fish and music / Movies / Sleeping
+q: Why can't Wang Ming read? | Someone is sleeping on his book | He is too tired / He has no light / He can't find his book
+q: What does the storyteller think in the end? | Wang Ming belongs to me | Wang Ming is a bad cook / I belong to Wang Ming / I should learn Chinese
+talk: You and a new friend want to do something together this weekend. Say what you like and don't like, ask what they would like to do, and agree on one thing.

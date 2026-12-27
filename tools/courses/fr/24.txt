@@ -1,0 +1,58 @@
+name: Who, which, whose: joining sentences
+goal: Say exactly which person, thing, place or day you mean
+words: dont, auteur, écrivain, roman, personnage, poète, lecteur, œuvre, architecte, ingénieur, construction, monument, symbole, horreur, beauté, fer, élever, détruire, publier, sauver, militaire, radio, millier, visiteur, touriste, exposition, lien, admettre, génie, reconnaissance, reine
+- *Qui*: who, which, that | To say more about a person or a thing, hang a second sentence on it. If the person or thing does the action, use *qui*: *J'ai un ami. Il habite à Rome* becomes *J'ai un ami qui habite à Rome*. It makes no difference whether it is alive or not: *le train qui part à midi* (the train that leaves at noon).
+- *Que*: whom, which, that | If someone else does the action, use *que*, or *qu'* before a vowel: *le film que j'ai vu* (the movie that I saw), *la fille qu'il aime* (the girl he loves). English may leave the word out, "the movie I saw". French never can.
+- How to choose | Look at what comes next. If it is a verb, take *qui*. If it is a new subject, take *que*. Little words such as *ne*, *me* or *y* belong to the verb. And *qui* never loses its *i*: *l'homme qui attend*.
+t: next comes | word | example
+t: a verb | qui | la femme qui me regarde (the woman who is looking at me)
+t: a subject | que | la femme que je regarde (the woman I am looking at)
+- *Où*: where, and also when | For a place it is easy: *la ville où je suis née* (the city where I was born). But French uses *où* for time as well: *le jour où on s'est rencontrés* (the day we met), *l'année où il a fait si froid* (the year it was so cold). *Le jour quand* is wrong.
+- *Dont*: of which, about whom | Some verbs need *de*: *parler de*, *avoir besoin de*, *avoir peur de*, *rêver de*, *se souvenir de*. Then neither *qui* nor *que* will do. *De* and the thing melt into *dont*: *le film dont je parle* (the movie I'm talking about).
+t: with de | joined with dont
+t: Il a besoin de ce livre. | C'est le livre dont il a besoin.
+t: Elle rêve de cette maison. | C'est la maison dont elle rêve.
+t: On a peur de ce chien. | C'est le chien dont on a peur.
+- *Dont* is also "whose" | *Le fils de cette femme est médecin* becomes *une femme dont le fils est médecin* (a woman whose son is a doctor). Notice the article: French says "of whom the son". With numbers *dont* means "including": *Il a trois enfants, dont deux filles* (He has three children, two of them girls).
+- No loose ends | English can leave "with" or "for" at the end: "the friend I work with". In French the little word comes first. For people use it with *qui*: *l'ami avec qui je travaille*, *la dame chez qui j'habite* (the lady I live with). For things there is another word, which waits for you in unit 34.
+- Two things to agree | After *c'est moi qui* the verb goes with *moi*: *C'est moi qui ai fait ça* (I'm the one who did that), *C'est vous qui êtes en retard*. And since *que* stands for an object before the verb, the participle agrees with it, as in unit 17: *la lettre que j'ai écrite* (the letter I wrote).
+d: J'ai un ami ___ habite à Genève. (who) | qui | a verb follows
+d: Le film ___ nous avons vu était trop long. (that) | que | a subject follows
+d: Le village ___ mes parents habitent est très calme. (where) | où | -
+d: C'est une chanson ___ tout le monde connaît. (that) | que | tout le monde is the subject
+d: Voilà le dictionnaire ___ j'ai besoin. (that) | dont | avoir besoin de
+d: Le jour ___ elle est partie, il neigeait. (when) | où | où for time too
+d: Le café ___ est sur la table est froid. (that) | qui | -
+d: Je connais une fille ___ le père est pilote. (whose) | dont | -
+d: L'homme avec ___ elle parle est son frère. (whom) | qui | -
+d: Ils ont quatre chats, ___ trois noirs. (including) | dont | -
+d: C'est moi qui ___ fait ce gâteau. (avoir) | ai | the verb goes with moi
+d: The man who is waiting is my neighbor. | L'homme qui attend est mon voisin | -
+d: The cake you made is delicious. (tu, délicieux) | Le gâteau que tu as fait est délicieux | que cannot be left out
+d: It's the movie everybody is talking about. | C'est le film dont tout le monde parle | parler de
+d: I know a restaurant where you can eat well. (on, bien manger) | Je connais un restaurant où on peut bien manger / Je connais un restaurant où l'on peut bien manger | -
+d: She's a woman I admire. (c'est) | C'est une femme que j'admire | -
+d: The book I'm reading is very funny. (drôle) | Le livre que je lis est très drôle / Le livre que je suis en train de lire est très drôle | -
+d: The house she dreams of is by the sea. (au bord de) | La maison dont elle rêve est au bord de la mer | rêver de
+f: passé composé : lire, écrire, recevoir, mettre, ouvrir, naître
+ok: Gustave, Charles, Maupassant
+read: La tour dont personne ne voulait
+> Paris, février 1887. Au bord de la Seine, des ouvriers commencent une tour de fer qui fera trois cents mètres. || Paris, February 1887. On the banks of the Seine, workers are starting an iron tower that will be three hundred meters high.
+> L'homme qui la construit, Gustave Eiffel, est un ingénieur dont les ponts sont déjà connus dans plusieurs pays. || The man who is building it, Gustave Eiffel, is an engineer whose bridges are already well known in several countries.
+> Mais tout le monde n'est pas content. Le 14 février, un journal publie une lettre que des artistes célèbres ont signée. || But not everyone is happy. On February 14, a newspaper publishes a letter that famous artists have signed.
+> Parmi eux, il y a des peintres, des écrivains et Charles Garnier, l'architecte à qui Paris doit son opéra. || Among them are painters, writers and Charles Garnier, the architect to whom Paris owes its opera house.
+> Pour eux, cette tour est une horreur dont même l'Amérique ne voudrait pas. || To them, this tower is a horror that even America would not want.
+> La tour ouvre en 1889, l'année où la France fête les cent ans de la Révolution. Le succès est énorme. || The tower opens in 1889, the year France celebrates the hundredth anniversary of the Revolution. It is a huge success.
+> On raconte que l'écrivain Guy de Maupassant, qui la détestait, y déjeunait souvent. || The story goes that the writer Guy de Maupassant, who hated it, often had lunch there.
+> « C'est le seul endroit de Paris où je ne la vois pas », disait-il. || "It's the only place in Paris where I can't see it," he used to say.
+> Mais il y avait un problème : la ville pouvait détruire la tour au bout de vingt ans. || But there was a problem: the city could tear down the tower after twenty years.
+> Eiffel cherchait donc une idée qui pourrait la sauver. Il a invité des scientifiques, puis des militaires. || So Eiffel was looking for an idea that could save it. He invited scientists, then the military.
+> C'était l'époque où la radio commençait, et l'armée y a trouvé l'antenne dont elle avait besoin. || It was the time when radio was beginning, and there the army found the antenna it needed.
+> En 1910, la tour était toujours debout. Quelques années plus tard, pendant la guerre, c'est elle qui écoutait les messages des Allemands. || In 1910 the tower was still standing. A few years later, during the war, it was the tower that listened to the Germans' messages.
+> Aujourd'hui, la tour dont personne ne voulait reçoit environ six millions de visiteurs par an. || Today the tower that nobody wanted receives about six million visitors a year.
+q: Qui a signé la lettre du 14 février 1887 ? | Des artistes qui n'aimaient pas la tour | Les ouvriers de la tour / Des militaires / Le président de la République
+q: Pourquoi Maupassant déjeunait-il dans la tour ? | Là, il ne la voyait pas | Il aimait la cuisine / Il travaillait pour Eiffel / Il habitait à côté
+q: Quel était le danger pour la tour ? | La ville pouvait la détruire | Elle était trop chère à visiter / Elle tombait / Les Allemands voulaient l'acheter
+q: Qu'est-ce qui l'a sauvée ? | La radio | La lettre des artistes / Une fête / Un roman
+q: Qui était Charles Garnier ? | L'architecte de l'opéra | Le chef des ouvriers / Un général / Le premier visiteur
+talk: You are showing a friend photos of your home town. Explain who the people are, which buildings you like, and tell about the café where you used to meet, the teacher everyone was afraid of and the day when something special happened.

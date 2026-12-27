@@ -1,0 +1,74 @@
+name: Joined letters, and more than one
+goal: Read letters that melt together, hear nasal vowels, and talk about several things
+words: नमस्कार, हाँ, माँ, मम्मी, पाँच, चाँद, गाँव, आँख, मुँह, दाँत, साँप, यहाँ, वहाँ, हिंदी, अंडा, ठंडा, लंबा, गंदा, सुंदर, रंग, मंदिर, बंदर, घंटा, अच्छा, बच्चा, कुत्ता, बिल्ली, पत्नी, पत्ता, स्कूल, दोस्त, नाश्ता, रास्ता, सस्ता, महँगा, ऊँचा, दिल्ली, कुर्सी, कुर्ता, मिर्च, गर्म, गर्मी, सर्दी, दर्द, ट्रेन, स्टेशन, प्यार, प्यास, शब्द, चम्मच, मिट्टी, जल्दी, धन्यवाद, शुक्रिया, छात्र, यात्रा, कक्षा, परीक्षा, बिस्तर, हल्का
+- Two consonants, no vowel between | When two consonants meet with no a between them, the first one is cut in half. Most letters have an upright stroke on the right, and that stroke simply falls off: *स* and *त* become the end of *दोस्त* (dost; friend). So read the half letter, then the whole one, without a break. You don't have to learn a list, because you can see both parts.
+t: joined | made of | example
+t: स्त | स + त | दोस्त = dost, friend
+t: न्य | न + य | धन्यवाद = dhanyavād, thank you
+t: ब्द | ब + द | शब्द = shabd, word
+t: ल्द | ल + द | जल्दी = jaldī, quickly, soon
+t: प्य | प + य | प्यार = pyār, love
+- Letters without a stroke | Letters such as *ट*, *ड*, *द* and *ह* have no upright stroke to lose. They sit on top of the next letter or show a small slanted line at their foot that means "no vowel here": *मिट्टी* (miṭṭī; soil). A few joined letters look like neither of their parts, and these four you have to learn. *ज्ञ* looks like j plus ñ, but in Hindi it is said gy: *ज्ञान* (knowledge) sounds like gyān, though our Latin letters spell it jñān.
+t: joined | sound | example
+t: क्ष | ksh | कक्षा = kakshā, class
+t: त्र | tr | छात्र = chhātra, student
+t: श्र | shr | श्री = shrī, Mr.
+t: ज्ञ | gy | विज्ञान (said vigyān), science
+- The letter र has three disguises | An r before a consonant jumps up and becomes a hook over the next letter. An r after a consonant becomes a small slanted line at its foot, and under *ट* and *ड* a little roof. When you see the hook, say the r before the letter it sits on: *गर्मी* is gar-mī.
+t: where the r is | what it looks like | example
+t: before the consonant | र्म | गर्म = garm, hot
+t: after a letter with a stroke | क्र | शुक्रिया = shukriyā, thanks
+t: after ट or ड | ट्र | ट्रेन = ṭren, train
+- Hold a double letter | English writes double letters but doesn't say them. Hindi does: stay on the consonant for a moment, as in "book-case". It changes the meaning: *पता* (patā) is "address", *पत्ता* (pattā) is "leaf". Say *बच्चा* (bachchā; child), *कुत्ता* (kuttā; dog) and *बिल्ली* (billī; cat) with a small stop in the middle.
+- The moon and the dot | The sign *ँ* is a small moon with a dot, and it sends the vowel through the nose: *हाँ* (hāṅ; yes), *माँ* (māṅ; mother), *पाँच* (pāṅch; five). If the letter already has a sign above the line, there is no room for the moon, and only the dot is written: *नहीं*, *मैं*. Many books and newspapers write the dot everywhere. Before a consonant the dot can also be a real n or m, whichever comes easily before that letter.
+t: the dot before | it sounds like | example
+t: त, थ, द, ध | n | हिंदी = hindī, Hindi
+t: प, फ, ब, भ | m | लंबा = lambā, long, tall
+t: क, ख, ग, घ | ng in "finger" | रंग = raṅg, color
+t: ट, ठ, ड, ढ | a curled n | अंडा = aṇḍā, egg
+- More than one | How a noun makes its plural depends on its gender and its ending. There are only four kinds. Masculine nouns that don't end in *-ā* stay as they are, so *दोस्त* is "friend" and "friends"; the number or the verb shows which: *दो दोस्त यहाँ हैं।* (do dost yahāṅ haiṅ; Two friends are here).
+t: kind | one | several
+t: masculine in -ā | बच्चा = bachchā, child | बच्चे = bachche, children
+t: other masculine | घर = ghar, house | घर = ghar, houses
+t: feminine in -ī | कुर्सी = kursī, chair | कुर्सियाँ = kursiyāṅ, chairs
+t: other feminine | किताब = kitāb, book | किताबें = kitābeṅ, books
+- Adjectives follow the noun | Adjectives in *-ā*, and *मेरा* and *आपका* too, have three forms: *-ā* for one masculine thing, *-e* for several, *-ī* for everything feminine. The *-ī* never gets a plural ending. A person you respect counts as several: *पिता जी अच्छे हैं।* (pitā jī achchhe haiṅ; Father is kind). All other adjectives stay the same: *सुंदर* (sundar; beautiful), *गर्म*, *लाल*.
+t: | one | several
+t: masculine | मेरा छोटा बच्चा | मेरे छोटे बच्चे
+t: feminine | मेरी छोटी बेटी | मेरी छोटी बेटियाँ
+d: Which of these words is "leaf": पता or पत्ता? | पत्ता | hold the double t
+d: How does दोस्त sound? Write it in Latin letters. | dost | no vowel between s and t
+d: How does मिर्च sound? Write it in Latin letters. | mirch | the hook is an r before the ch
+d: How does ट्रेन sound? Write it in Latin letters. | ṭren | the little roof under ṭ is an r
+d: What does कुर्सी mean? (one word) | chair | kursī
+d: What does दाँत mean? (one word) | tooth | dāṅt
+d: दो ___ (कुर्सी) | कुर्सियाँ | feminine in -ī: -iyāṅ
+d: तीन ___ (बच्चा) | बच्चे | masculine in -ā: -e
+d: चार ___ (किताब) | किताबें | other feminine: -eṅ
+d: पाँच ___ (दोस्त) | दोस्त | other masculine: no change
+d: ये कुर्ते ___ हैं। (सस्ता) | सस्ते | several masculine things
+d: ___ बेटियाँ यहाँ हैं। (मेरा) | मेरी | feminine is always -ī
+d: दादा जी बहुत ___ हैं। (अच्छा) | अच्छे | respect counts as several
+d: The children are good. | बच्चे अच्छे हैं | -
+d: The rooms are dirty. | कमरे गंदे हैं | -
+d: My books are here. | मेरी किताबें यहाँ हैं / यहाँ मेरी किताबें हैं | -
+d: The temple is very beautiful. | मंदिर बहुत सुंदर है | sundar never changes
+d: Yes, the tea is hot. | हाँ, चाय गर्म है / जी हाँ, चाय गर्म है | -
+ok: कुर्सियाँ, कुर्ते
+read: लाल कुर्ता
+> दुकान छोटी है, लेकिन कुर्ते बहुत हैं। || The shop is small, but there are a lot of kurtas.
+> औरत: नमस्ते। क्या ये कुर्ते महँगे हैं? || Woman: Hello. Are these kurtas expensive?
+> दुकानदार: जी नहीं, ये कुर्ते सस्ते हैं और बहुत अच्छे हैं। || Shopkeeper: No, these kurtas are cheap and very good.
+> औरत: और वे टोपियाँ? || Woman: And those caps?
+> दुकानदार: वे टोपियाँ भी सस्ती हैं। || Shopkeeper: Those caps are cheap too.
+> औरत: वह लाल कुर्ता बहुत सुंदर है। || Woman: That red kurta is very beautiful.
+> दुकानदार: वह? वह कुर्ता नहीं है। वह बिस्तर है। || Shopkeeper: That one? That isn't a kurta. That's a bed.
+> औरत: बिस्तर? यह बिस्तर बहुत छोटा है! || Woman: A bed? This bed is very small!
+> दुकानदार: जी हाँ। मेरी बिल्ली भी छोटी है। वह लाल कुर्ता अब बिल्ली का बिस्तर है। || Shopkeeper: Yes. My cat is small too. That red kurta is the cat's bed now.
+> औरत: अच्छा! आपकी बिल्ली रानी है! || Woman: I see! Your cat is a queen!
+> दुकानदार: जी हाँ। वह रानी है, और मैं नौकर हूँ। || Shopkeeper: Yes. She is the queen, and I am the servant.
+q: What does the shopkeeper say about the kurtas? | They are cheap and good | They are old / They are expensive but good / They are all red
+q: What does the woman like best? | The red kurta | A cap / A chair / The cat's name
+q: Why can't she have it? | A cat sleeps on it | It is too small / It is sold / It is too expensive
+q: What does the shopkeeper call himself? | The servant | The king / The thief / The guest
+talk: You are at a small stall with kurtas, caps, chairs and books. Ask whether these and those are cheap or expensive, say what is beautiful, and buy several of something.

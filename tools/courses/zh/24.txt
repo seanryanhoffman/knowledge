@@ -1,0 +1,58 @@
+name: 把: what you do to a thing
+goal: Say what you do with something and what becomes of it: put it there, turn it off, give it back
+words: 贴, 枕头, 整理, 垃圾, 擦, 扫, 放下, 空调, 收拾, 切, 锅, 交给, 冰, 盒子, 洋葱, 顺利, 剩下, 剪, 盖, 摆, 抬
+ok: 王[Wáng]
+- What *把* does | *把* takes the thing and puts it in front of the verb. Then you say what you do to it and what becomes of it: *我 把 门 关上 了* (I closed the door; word for word "I took the door and closed it shut"). You use it when a certain thing gets moved, changed, finished or handed over. The order is always the same.
+t: who | 把 | thing | verb + what becomes of it | English
+t: 我 | 把 | 作业 | 做 完 了 | I've finished the homework.
+t: 他 | 把 | 车 | 停 在 门口 了 | He parked the car at the entrance.
+t: 她 | 把 | 杯子 | 拿 走 了 | She took the cup away.
+t: 我 | 把 | 钱 | 还[huán] 给 他 了 | I gave him the money back.
+- The verb never stands alone | *我 把 门 关* sounds cut off, because nobody hears what became of the door. After the verb you need a result (*关上*), a direction (*拿 出来*), a place (*放 在 桌子 上*), a person (*交给 他*), at the very least *了* (*把 药 吃 了*, take the medicine) or a repeated verb (*把 桌子 擦 一 擦*, give the table a wipe).
+- When you can't do without it | If the verb is followed by *在*, *到*, *给*, *进* or *成* and one more word, there is no room left for the thing, so *把* has to carry it: *把 书 放 在 桌子 上* (put the book on the table), *把 这 句 话 翻译 成 英文* (translate this sentence into English). The typical English mistake is *放 书 在 桌子 上*.
+- A certain thing, not just any | After *把* comes something both of you can identify: the door, my phone, that book. *把 书 给 我* is "Give me the book". If you just want some book or other, there is no *把*: *我 想 买 一 本 书*.
+- Verbs that don't go with it | The verb has to do something to the thing. *是*, *有*, *在*, *喜欢*, *知道*, *觉得*, *看见* and *去* don't, so they never go with *把*. Neither does "can" and "can't" from the last unit: *我 做 不 完 作业* is right, *把* is impossible there.
+- Small words go before *把* | *没*, *别*, *不要*, *想*, *能* and words of time all come first: *我 没 把 门 关上* (I didn't close the door), *别 把 手机 忘 在 家里* (Don't leave your phone at home), *你 能 把 窗户 打开 吗？* (Can you open the window?). Putting them after *把 门* is wrong.
+- *把* or not? | *我 做 完 作业 了* simply reports. *我 把 作业 做 完 了* answers the question what you have done about the homework. That is why orders and requests about things so often have *把*. The best-known joke about it, the elephant and the refrigerator, comes from a New Year's TV sketch of the year 2000 and is in this unit's reading.
+- Characters: the hand | *扌* is a hand squeezed in on the left. Nearly every character that has it is something you do with your hands: *打*, *找* (to look for), *挂* (to hang), *扫* (to sweep), *擦* (to wipe), *抱* (to hug), *推* (to push), *拉* (to pull), *换* (to change). *把* is one of them: it first meant "to hold", and you still count things with a handle by it, as in *一 把 伞*. The right side *巴* (bā) gives the sound, as in *爸* and *吧*.
+d: 外面 太 吵 了， 请 你 ___ 门 关上。 (the word of this unit) | 把 | -
+d: 你 把 书 放 ___ 桌子 上 吧。 (on) | 在 / 到 | -
+d: 我 已经 把 房间 打扫 ___ 了。 (clean) | 干净 | the verb needs its result
+d: 请 你 把 这 封 信 交 ___ 王 老师。 (to) | 给 | -
+d: 天气 冷 了， 快 把 外套 ___ 上！ (put on) | 穿 | -
+d: 别 把 雨伞 忘 ___ 车 上。 (on) | 在 | -
+d: 对不起， 我 ___ 把 报告 写 完。 (didn't) | 没 / 没有 | before 把
+d: 请 把 这 个 句子 翻译 ___ 中文。 (into) | 成 / 为[wéi] | -
+d: 她 把 行李箱 从 车 里 拿 ___ 了。 (out, to where I am) | 出来 | -
+d: Please open the window. (请, 把) | 请 把 窗户 打开 / 请 你 把 窗户 打开 / 请 您 把 窗户 打开 / 请 把 窗户 打开 一下 / 请 你 把 窗户 打开 一下 | -
+d: Give me that book. (把) | 把 那 本 书 给 我 / 请 把 那 本 书 给 我 / 你 把 那 本 书 给 我 / 把 那 本 书 给 我 吧 / 把 那 本 书 拿 给 我 | -
+d: He drank up my coffee. (把, 喝 完) | 他 把 我 的 咖啡 喝 完 了 | -
+d: I put the phone in the bag. (把, 放, 包 里) | 我 把 手机 放 在 包 里 了 / 我 把 手机 放 在 包 里 / 我 把 手机 放 进 包 里 了 / 我 把 手机 放 进 包 里 / 我 把 手机 放 到 包 里 了 / 我 把 手机 放 到 包 里 / 我 把 手机 放 在 了 包 里 / 我 把 手机 放 进 了 包 里 / 我 把 手机 放 到 了 包 里 | -
+d: He parked the car at the entrance. (把, 停, 门口) | 他 把 车 停 在 门口 了 / 他 把 车 停 在 了 门口 / 他 把 车 停 在 门口 / 他 把 车 停 到 门口 了 / 他 把 车 停 到 了 门口 | -
+d: Did you turn off the air conditioner? (把, 关 了) | 你 把 空调 关 了 吗？ / 你 把 空调 关 了 没有？ / 你 把 空调 关 了 没？ / 把 空调 关 了 吗？ / 您 把 空调 关 了 吗？ | -
+d: Don't throw this away. (把, 这 个, 扔 了) | 别 把 这 个 扔 了 / 不要 把 这 个 扔 了 / 你 别 把 这 个 扔 了 / 你 不要 把 这 个 扔 了 | 别 before 把
+d: Can you move the table over here? (能, 把, 搬 过来) | 你 能 把 桌子 搬 过来 吗？ / 你 能 不 能 把 桌子 搬 过来？ / 能 把 桌子 搬 过来 吗？ / 你 能 把 那 张 桌子 搬 过来 吗？ / 你 能 不 能 把 那 张 桌子 搬 过来？ / 能 不 能 把 桌子 搬 过来？ | -
+f: measure words : 镜子, 墙, 被子, 锅
+f: pinyin : 收拾, 擦, 邻居, 垃圾, 脱, 剩下, 切
+read: 沙发 和 大象
+> 星期六 我们 搬家， 朋友 们 都 来 帮忙。 || On Saturday we moved, and our friends all came to help.
+> 上午 很 顺利。 我 把 衣服 放 进 行李箱， 我 太太 把 照片 从 墙 上 拿 下来， 小[Xiǎo] 王 把 书 搬 到 车 上。 || The morning went smoothly. I put the clothes in the suitcases, my wife took the photos down from the wall, and Xiao Wang carried the books to the car.
+> 下午， 我们 把 东西 都 搬 进 了 新 家。 最后 只 剩下 一 张 旧 沙发。 || In the afternoon we carried everything into the new home. At last only an old sofa was left.
+> 那 是 爷爷 的 沙发， 很 大， 也 很 重。 新 家 在 十八 楼。 || It was my grandfather's sofa, very big and very heavy. The new home was on the eighteenth floor.
+> 我们 把 沙发 抬 到 电梯 门口， 可是 放 不 进去。 || We carried the sofa to the elevator, but it wouldn't go in.
+> 我们 把 它 转 过来， 又 转 过去， 还是 不行。 大家 都 坐 下来， 没有 办法 了。 || We turned it this way and that way, and it still didn't work. We all sat down and didn't know what to do.
+> 这时， 邻居 家 的 女孩 走 过来 了。 她 大概 六 岁。 || Just then the neighbors' little girl came over. She was about six.
+> “叔叔， 把 大象 放 进 冰箱， 需要 几 步？” || "Mister, how many steps does it take to put an elephant in a refrigerator?"
+> “三 步，” 我 笑 着 说， “把 冰箱 门 打开， 把 大象 放 进去， 把 冰箱 门 关上。” || "Three steps," I said with a smile. "Open the refrigerator door, put the elephant in, close the refrigerator door."
+> “那么， 把 沙发 放 进 电梯 呢？” 没有 人 能 回答。 || "And putting a sofa in an elevator?" Nobody could answer.
+> “四 步！ 把 门 打开， 把 沙发 的 腿 拿 下来， 把 沙发 放 进去， 把 门 关上。” || "Four steps! Open the door, take the legs off the sofa, put the sofa in, close the door."
+> 我们 看 了 看 沙发。 真 的， 四 条 腿 都 拿 得 下来。 || We looked at the sofa. It was true, all four legs came off.
+> 五 分钟 以后， 沙发 到 了 十八 楼。 || Five minutes later the sofa was on the eighteenth floor.
+> “你 怎么 知道 的？” 我 问 她。 || "How did you know that?" I asked her.
+> “昨天， 我 爸爸 把 我们 家 的 沙发 也 搬 上去 了。 他 想 了 三 个 小时。” || "Yesterday my dad took our sofa up too. He thought about it for three hours."
+q: Whose sofa is it? | The grandfather's | The neighbors' / Xiao Wang's / The little girl's
+q: What was the problem? | The sofa didn't fit in the elevator | The elevator was broken / The door was locked / It was raining
+q: What did the girl tell them to do? | Take the legs off the sofa | Use the stairs / Turn the sofa around / Throw the sofa away
+q: How did she know? | Her father had the same problem the day before | She learned it at school / She saw it on TV / Her grandfather makes sofas
+q: What comes first when you put an elephant in a refrigerator? | You open the door | You put the elephant in / You take the food out / You close the door
+talk: Friends are helping you set up your new apartment. Tell them where to put, hang and carry each thing, what to open, clean or throw away, and what they should not do with your things.

@@ -1,0 +1,64 @@
+name: Before leaving, in order to stay
+goal: Use the form in -ना as a noun, for purpose, for before and after, and for letting
+words: हॉस्टल, देखभाल, याद दिलाना, ध्यान रखना, समेटना, बिछाना, ओढ़ना, लपेटना, आज़माना, निभाना, अपनापन, छलकना, निश्चिंत, बेफ़िक्र, फ़िक्र, संतुलित, पौष्टिक, अनुशासन, व्यायाम, दिनचर्या, लाड़ला, चार्जर, मरहम, पालन-पोषण, सामान बाँधना, पोंछना, रोकथाम, फ़ुरसत, मन लगना, रटना, पाठ्यपुस्तक
+- The verb as a noun | The form in *-ना* is also a masculine noun, as English "swimming" is: *टहलना सेहत के लिए अच्छा है* (Walking is good for your health), *हिंदी सीखना मुश्किल नहीं है* (Learning Hindi isn't difficult). To say "not doing", put *न* before it: *कुछ न कहना भी जवाब है* (Saying nothing is an answer too).
+- It bends before small words | Before *में*, *से*, *के लिए* and the rest, *-ना* becomes *-ने*, like *लड़का* and *लड़के*. That gives you a whole set of phrases for which English needs a new sentence.
+t: Hindi | English
+t: सोने से पहले | before sleeping
+t: सोने के बाद | after sleeping
+t: सोने के लिए | in order to sleep
+t: सोने के बजाय | instead of sleeping
+t: सोने की वजह से | because of sleeping
+t: सोने तक | until (you) sleep
+- In order to | "To" in the sense of "in order to" is *के लिए*: *मैं काम करने के लिए दिल्ली आया* (I came to Delhi to work). With verbs of going and coming the bare *-ने* is enough and more natural: *मैं दूध लेने जा रही हूँ* (I'm going to get milk). *मैं दूध लेना जा रही हूँ* is the mistake to avoid.
+- Let: करने देना | *-ने* plus *देना* is "to let": *मुझे जाने दो* (Let me go), *माँ ने बच्चों को खेलने दिया* (Mother let the children play). Who is allowed takes *को*, who allows takes *ने* in the past. "Didn't let" is *नहीं करने दिया* or *करने नहीं दिया*. Keep it apart from unit 31: *बच्चों से काम करवाना* is to make them work, *बच्चों को काम करने देना* to let them.
+- Time it takes, joy it gives | Use *में*: *वहाँ पहुँचने में दो घंटे लगते हैं* (It takes two hours to get there), *हिंदी बोलने में मज़ा आता है* (Speaking Hindi is fun). *लगना* follows the time: *एक घंटा लगता है*, *दो घंटे लगते हैं*.
+- A wish to, time to, a way to | After a noun use *का*, which follows that noun: *सोने का समय* (time to sleep), *जाने की इजाज़त* (permission to go), *बात करने का तरीक़ा* (a way of speaking). *मेरा जाने का मन नहीं है* means "I don't feel like going".
+- As soon as, on doing | The form in *-ते* with *ही* is "as soon as": *घर पहुँचते ही मैं सो गया* (As soon as I got home I fell asleep). *-ने पर* is calmer, "when, on doing": *पूछने पर उसने सच बताया* (When asked, he told the truth).
+- From doing | Stopping, fearing and forbidding take *से*: *बोलने से डरना* (to be afraid of speaking), *उसे जाने से रोको* (Stop him from going). *से* also gives the cause: *रोने से कुछ नहीं होगा* (Crying won't help).
+d: ___ से पहले दाँत साफ़ करो। (सोना) | सोने | before a small word
+d: मैं हिंदी सीखने ___ लिए भारत आया हूँ। (in order to) | के | -
+d: मुझे ___ दो! (जाना, let me) | जाने | -
+d: वहाँ पहुँचने ___ दो घंटे लगते हैं। (the small word) | में | -
+d: इस काम में सिर्फ़ एक घंटा ___ है। (लगना) | लगता | like घंटा
+d: आज मेरा बाहर जाने ___ मन नहीं है। (the small word) | का | मन is masculine
+d: ज़्यादा मीठा ___ सेहत के लिए बुरा है। (खाना) | खाना | the subject: no change
+d: घर पहुँचते ___ मैं सो गया। (as soon as) | ही | -
+d: माँ ने बच्चों को बाहर ___ दिया। (खेलना, let) | खेलने | -
+d: पुलिस ने हमें अंदर जाने ___ रोका। (from) | से | -
+d: Let me speak! (तुम, बोलना) | मुझे बोलने दो! / मुझको बोलने दो! | -
+d: Learning Hindi is not difficult. (मुश्किल) | हिंदी सीखना मुश्किल नहीं है / हिंदी सीखना मुश्किल नहीं / हिंदी सीखना कोई मुश्किल काम नहीं है | -
+d: I am going to buy milk. (a woman speaking) | मैं दूध ख़रीदने जा रही हूँ / मैं दूध ख़रीदने के लिए जा रही हूँ | not ख़रीदना
+d: Call me before coming. (तुम, फ़ोन करना) | आने से पहले मुझे फ़ोन करना / आने से पहले मुझे फ़ोन करो / मुझे आने से पहले फ़ोन करना / मुझे आने से पहले फ़ोन करो / आने से पहले मुझे फ़ोन कर देना / आने से पहले मुझे फ़ोन कर लेना | -
+d: I don't have time to sleep. (समय) | मेरे पास सोने का समय नहीं है / मेरे पास सोने के लिए समय नहीं है | -
+d: Mother did not let me go. (जाना) | माँ ने मुझे जाने नहीं दिया / माँ ने मुझे नहीं जाने दिया / माँ ने मुझको जाने नहीं दिया / माँ ने मुझको नहीं जाने दिया | -
+d: Thank you for coming. (धन्यवाद) | आने के लिए धन्यवाद / आने के लिए आपका धन्यवाद / आपके आने के लिए धन्यवाद / आने के लिए बहुत धन्यवाद / आने के लिए बहुत-बहुत धन्यवाद | -
+f: commands : समेटना, पोंछना, ओढ़ना, देना
+f: simple past : देना, निभाना, आज़माना
+ok: ते, आरव
+read: सूटकेस के नीचे
+> आरव पढ़ने के लिए पहली बार घर से दूर, पुणे के एक हॉस्टल में रहने जा रहा था। || Aarav was going to live away from home for the first time, in a hostel in Pune, to study.
+> माँ ने सामान बाँधने में पूरे दो दिन लगाए। आरव को सूटकेस छूने भी नहीं दिया। || Mother took two whole days to pack his things. She didn't even let Aarav touch the suitcase.
+> "मैं बच्चा नहीं हूँ," उसने कहा। "मुझे अपना काम ख़ुद करने दो।" || "I'm not a child," he said. "Let me do my own work myself."
+> "ठीक है, ठीक है," माँ बोलीं और एक और स्वेटर रख दिया। || "All right, all right," said Mother, and put in one more sweater.
+> हॉस्टल पहुँचते ही आरव ने सूटकेस खोला। हर चीज़ पर एक छोटी पर्ची थी। || As soon as he reached the hostel Aarav opened the suitcase. On every thing there was a little note.
+> अचार पर लिखा था: "अकेले खाने के बजाय कमरे में सबको देना। दोस्त बनाने का यह सबसे आसान तरीक़ा है।" || On the pickle was written: "Instead of eating it alone, give some to everyone in the room. It is the easiest way to make friends."
+> चादर पर: "बिछाने से पहले एक बार झाड़ लेना।" || On the sheet: "Shake it out once before spreading it."
+> दवा पर: "बुख़ार होने पर मुझे फ़ोन करना, पड़ोस के लड़के को नहीं।" || On the medicine: "If you get a fever, phone me, not the boy next door."
+> जूतों पर: "कमरे में आने से पहले इन्हें बाहर उतारना।" || On the shoes: "Take these off outside before coming into the room."
+> अलार्म घड़ी पर: "इसे बंद करने के बाद दोबारा सोना मना है।" || On the alarm clock: "After turning this off it is forbidden to go back to sleep."
+> आरव हँसता रहा। शाम तक अचार ख़त्म हो गया था और उसके तीन दोस्त बन चुके थे। || Aarav kept laughing. By evening the pickle was gone and he had made three friends.
+> पहले हफ़्ते में उसे माँ की याद करने की फ़ुरसत ही नहीं मिली। || In the first week he didn't even find the time to miss his mother.
+> फिर दीवाली से पहले परीक्षा आ गई, और घर जाने का टिकट भी नहीं मिला। सब लड़के चले गए। || Then before Diwali there was an exam, and he couldn't get a ticket to go home either. All the boys left.
+> ख़ाली कमरे में उसका न पढ़ने का मन था, न सोने का। || In the empty room he felt like neither studying nor sleeping.
+> समय काटने के लिए उसने सूटकेस साफ़ करना शुरू किया। सबसे नीचे, अख़बार के नीचे, उसे एक लिफ़ाफ़ा मिला। || To pass the time he began to clean the suitcase. At the very bottom, under the newspaper, he found an envelope.
+> उस पर लिखा था: "यहाँ तक पहुँचने में तुम्हें कितने दिन लगे?" || On it was written: "How many days did it take you to get this far?"
+> अंदर कुछ पैसे थे, रेल का टिकट ख़रीदने के लिए नहीं, बस का। || Inside was some money, not for a train ticket but for the bus.
+> और आख़िरी पर्ची: "घर आने के लिए किसी वजह की ज़रूरत नहीं होती।" || And the last note: "You don't need any reason to come home."
+> आधे घंटे बाद आरव बस अड्डे पर खड़ा था। वह स्वेटर पहने हुए था। || Half an hour later Aarav was standing at the bus station. He was wearing the sweater.
+q: आरव पुणे क्यों गया? | पढ़ने के लिए | नौकरी करने के लिए / माँ से मिलने के लिए / घूमने के लिए
+q: माँ ने अचार के बारे में क्या लिखा? | उसे सबको देना | उसे अकेले खाना / उसे फेंक देना / उसे ठंडी जगह रखना
+q: दीवाली पर आरव घर क्यों नहीं गया था? | परीक्षा थी और टिकट नहीं मिला | वह बीमार था / वह माँ से नाराज़ था / दोस्तों ने उसे रोका
+q: उसे लिफ़ाफ़ा कब मिला? | सूटकेस साफ़ करते समय | पहले दिन / परीक्षा से पहले / बस अड्डे पर
+q: लिफ़ाफ़े में क्या था? | बस के टिकट के लिए पैसे | एक स्वेटर / रेल का टिकट / दवा
+talk: A young relative is moving out of the house for the first time. Give advice on what to do before leaving and after arriving, say what you yourself went abroad or to another city for, and argue about what the parents should let them do.

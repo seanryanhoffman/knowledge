@@ -1,0 +1,82 @@
+name: Old stories, real text
+goal: Read two famous pieces of classical prose, one fable and one joke, in the words of their authors
+words: وَثَبَ, أَبْطَأَ, كَافَأَ, أَحْكَمَ, رُوَيْدًا, رَيْثَمَا, أَقْبَلَ, غَدَر, عَبَسَ, طَافَ, فَاضَ, نَجَاة, نَفَعَ, خَاطَبَ, سَئِمَ, فِطْرَة, بَاحَ, نَبِيل, غَزِير, جَاهَدَ, اِنْقَضَى, خَابَ, فَصِيح, لِثَة, مَخْطُوطَة, غُرْبَة, بَخِيل
+- Two authors | *عَبْدُ اللَّهِ بْنُ الْمُقَفَّع* was a Persian who wrote the clearest Arabic of the 8th century. He translated *كَلِيلَة وَدِمْنَة* from Persian; the animal stories in it go back to India. *الْجَاحِظ* lived in Basra in the 9th century. He was curious about everything and laughed about most of it, and his book *الْبُخَلَاء* collects misers. The readings below are their own words; only the vowel signs were added, as is usual for old texts.
+- *زَعَمُوا أَنَّ*: "they say that" | In the news *زَعَمَ* carries doubt. In fables it is the "once upon a time". One animal tells the story to another, and before it begins the listener always asks *وَكَيْفَ كَانَ ذٰلِكَ؟* (And how was that?). So the whole book is one story inside another.
+- *فَـ* drives the story | Old manuscripts had no periods or commas. The small words did that work: *فَـ* means that this follows directly from what came before (so, and at once), *ثُمَّ* that some time passes, and *وَقَدْ* gives the state of things at that moment: *وَقَدْ جَاعَ* (and he was hungry by then). When the subject changes, often nobody tells you. *فَغَضِبَ ... فَقَالَ لَهَا*: only the "to her" shows that now the lion is speaking.
+- When all of them are female | The wild animals of the fable speak and act as a group of females, so you meet the forms in *-na* that textbooks often skip. They never change: the ending *-na* stays the same even after *أَنْ* and *لَمْ*.
+t: person | past | present | command
+t: you | قُلْتُنَّ | تَقُلْنَ | قُلْنَ
+t: they | قُلْنَ | يَقُلْنَ | -
+t: you | أَمَرْتُنَّ | تَأْمُرْنَ | -
+t: they | أَمَرْنَ | يَأْمُرْنَ | -
+- Pronouns to match | "You" is *أَنْتُنَّ*, "your, you" as an ending *-kunna*: *أُرِيحُكُنَّ* (I give you rest), and "their, them" *-hunna*: *أَعْلَمَتْهُنَّ* (she informed them). As always, when the verb stands before a named subject it stays singular: *قَالَتِ النِّسَاءُ*, but *النِّسَاءُ قُلْنَ*.
+- Old ways of putting it | These turns are still good Arabic, but today most people write the ones on the right.
+t: in the text | meaning | today
+t: لَكَ عَلَيْنَا دَابَّة | we owe you an animal | نَعِدُكَ بِحَيَوَان
+t: أَمْهَلَنِي | he gave me time | أَعْطَانِي وَقْتًا
+t: أَنَا أَوْلَى بِهِ | I have more right to it | أَنَا أَحَقُّ بِهِ
+t: أَثْبَتَهُ | he recognized him | عَرَفَهُ
+t: أُتِيَ مِنْ قِبَلِ الْعِمَامَة | the turban was the trouble | كَانَتِ الْعِمَامَةُ هِيَ السَّبَب
+t: لَيْتَ أَنِّي رَأَيْتُكَ | if only I had seen you | لَيْتَنِي رَأَيْتُكَ
+- Words for the two stories | Look at them once, then read each story in English, then in Arabic, and in the end in Arabic alone, aloud.
+t: word | meaning | word | meaning
+t: دَابَّة | animal | مَؤُونَة | expenses, upkeep
+t: الْقُرْعَة | the lot (drawn) | مُكَابَدَة | enduring, suffering
+t: جُبّ | deep well | وَحْشَة | loneliness
+t: غَامِر | deep, plentiful | الِاغْتِرَاب | being far from home
+t: غَصَبَ | to take by force | حَطَّ رَحْلَهُ | to unload, to stay
+t: صَنِيع | deed | أَكَبَّ عَلَيْهِ | to throw oneself on him
+t: الْبِرّ | kindness | قَلَنْسُوَة | cap (under a turban)
+t: اِنْتَسَبَ | to give one's name and family | الْقِنَاع | cloth over head and face
+- In Cairo: misers today | Egyptians have not run out of words for al-Jahiz's heroes.
+t: Cairo | sound | meaning
+t: دَه بِخِيل أَوِي | da bikhīl awi | He's very stingy
+t: إِيدُه نَاشْفَة | īdu nashfa | His hand is dry: nothing ever drips from it
+t: جِلْدَة | gilda | "leather": a real skinflint
+d: ___ أَنَّ ثَعْلَبًا كَانَ يَعِيشُ قُرْبَ نَهْر. (the first word of a fable: "they say") | زَعَمُوا | -
+d: يَا بَنَاتِي، لَا ___ الْبَابَ لِأَحَد. (فَتَحَ) | تَفْتَحْنَ | several women: -na
+d: النِّسَاءُ ___ الْآنَ فِي الْحَقْل. (عَمِلَ) | يَعْمَلْنَ | the subject comes first: -na
+d: هَلْ ___ الْحَقِيقَة، يَا سَيِّدَاتِي؟ (عَرَفَ, past) | عَرَفْتُنَّ | you, several women
+d: وَثَبَ الْأَسَدُ إِلَى الْمَاءِ ___ ظِلَّهُ. (قَاتَلَ: "in order to fight") | لِيُقَاتِلَ | -a after لِـ
+d: أَقْبَلَتِ الْأَرْنَبُ ___ لِتُخْبِرَهُ. (أَسْرَعَ: "hurrying") | مُسْرِعَةً | how she came: -an
+d: لَوْ خَرَجْتَ مِنْ جِلْدِكَ ___ أَعْرِفْكَ. ("not", for the past) | لَمْ | the punch line of the second story
+d: ___ رَأَيْتُكَ فِي بَلَدِي! ("if only I", one word) | لَيْتَنِي | -
+d: يَا نِسَاء، إِنْ ___ بِي سَاعَدْتُكُنَّ. (رَفَقَ, past) | رَفَقْتُنَّ | you, several women
+d: And how was that? (the listener's question before a fable) | وَكَيْفَ كَانَ ذٰلِكَ / كَيْفَ كَانَ ذٰلِكَ | -
+d: The women came and sat down. (جَاءَ first, then جَلَسَ) | جَاءَتِ النِّسَاءُ وَجَلَسْنَ | singular before them, -na after them
+d: He saw his shadow in the water. (رَأَى, ظِلّ) | رَأَى ظِلَّهُ فِي الْمَاء | -
+d: Perhaps he did not recognize me. (لَعَلَّ, عَرَفَ) | لَعَلَّهُ لَمْ يَعْرِفْنِي | -
+d: He ignored me in front of his friends. (تَجَاهَلَ, أَصْحَاب) | تَجَاهَلَنِي أَمَامَ أَصْحَابِهِ | to act as if one did not know
+d: The lion did not doubt her words. (لَمْ, شَكَّ فِي, قَوْل singular; verb first) | لَمْ يَشُكَّ الْأَسَدُ فِي قَوْلِهَا | -
+f: past : وَثَبَ, أَقْبَلَ, شَكَّ, جَاعَ
+f: present : أَبْطَأَ, عَانَقَ, نَفَعَ
+read: الْأَرْنَبُ وَالْأَسَد، وَضَيْفُ مَرْو
+src: Ibn al-Muqaffaʿ, Kalila wa-Dimna (8th century), the lion and the hare; al-Jahiz, The Book of Misers (9th century), the man from Merv; vowel signs added
+> زَعَمُوا أَنَّ أَسَدًا كَانَ فِي أَرْضٍ كَثِيرَةِ الْمِيَاهِ وَالْعُشْب، وَكَانَ فِي تِلْكَ الْأَرْضِ مِنَ الْوُحُوشِ فِي سَعَةِ الْمِيَاهِ وَالْمَرْعَى شَيْءٌ كَثِير، || They say that a lion lived in a land rich in water and grass, and in that land, with its plentiful water and pasture, there were a great many wild animals,
+> إِلَّا أَنَّهُ لَمْ يَكُنْ يَنْفَعُهَا ذٰلِكَ لِخَوْفِهَا مِنَ الْأَسَد. || only that this was of no use to them, because they were afraid of the lion.
+> فَاجْتَمَعَتْ وَأَتَتْ إِلَى الْأَسَد، فَقَالَتْ لَهُ: إِنَّكَ لَتُصِيبُ مِنَّا الدَّابَّةَ بَعْدَ الْجَهْدِ وَالتَّعَب، وَقَدْ رَأَيْنَا لَكَ رَأْيًا فِيهِ صَلَاحٌ لَكَ وَأَمْنٌ لَنَا. || So they gathered and went to the lion and said to him: You get an animal from among us only after effort and toil, and we have thought of something that is good for you and safe for us.
+> فَإِنْ أَنْتَ أَمَّنْتَنَا وَلَمْ تُخِفْنَا، فَلَكَ عَلَيْنَا فِي كُلِّ يَوْمٍ دَابَّةٌ نُرْسِلُ بِهَا إِلَيْكَ فِي وَقْتِ غَدَائِكَ. || If you leave us in safety and do not frighten us, we will owe you one animal every day, which we will send to you at the time of your lunch.
+> فَرَضِيَ الْأَسَدُ بِذٰلِكَ، وَصَالَحَ الْوُحُوشَ عَلَيْهِ، وَوَفَيْنَ لَهُ بِهِ. || The lion was content with that and made peace with the animals on these terms, and they kept their word to him.
+> ثُمَّ إِنَّ أَرْنَبًا أَصَابَتْهَا الْقُرْعَة، وَصَارَتْ غَدَاءَ الْأَسَد؛ فَقَالَتْ لِلْوُحُوش: إِنْ أَنْتُنَّ رَفَقْتُنَّ بِي فِيمَا لَا يَضُرُّكُنَّ، رَجَوْتُ أَنْ أُرِيحَكُنَّ مِنَ الْأَسَد. فَقَالَتِ الْوُحُوش: وَمَا الَّذِي تُكَلِّفِينَنَا مِنَ الْأُمُور؟ || Then the lot fell on a hare, and she was to be the lion's lunch. She said to the animals: If you are kind to me in something that does you no harm, I hope to rid you of the lion. The animals said: And what is it that you ask of us?
+> قَالَتْ: تَأْمُرْنَ الَّذِي يَنْطَلِقُ بِي إِلَى الْأَسَدِ أَنْ يُمْهِلَنِي رَيْثَمَا أُبْطِئُ عَلَيْهِ بَعْضَ الْإِبْطَاء. فَقُلْنَ لَهَا: ذٰلِكَ لَكِ. || She said: Order the one who takes me to the lion to give me time, so that I reach him a little late. They said to her: Granted.
+> فَانْطَلَقَتِ الْأَرْنَبُ مُتَبَاطِئَة، حَتَّى جَاوَزَتِ الْوَقْتَ الَّذِي كَانَ يَتَغَدَّى فِيهِ الْأَسَد. ثُمَّ تَقَدَّمَتْ إِلَيْهِ وَحْدَهَا رُوَيْدًا، وَقَدْ جَاعَ؛ فَغَضِبَ وَقَامَ مِنْ مَكَانِهِ نَحْوَهَا، فَقَالَ لَهَا: مِنْ أَيْنَ أَقْبَلْتِ؟ || So the hare set out, dawdling, until she had passed the time at which the lion used to have his lunch. Then she walked up to him alone, slowly, and by then he was hungry. He grew angry, rose from his place toward her and said to her: Where do you come from?
+> قَالَتْ: أَنَا رَسُولُ الْوُحُوشِ إِلَيْكَ: بَعَثَنِي وَمَعِي أَرْنَبٌ لَكَ، فَتَبِعَنِي أَسَدٌ فِي بَعْضِ تِلْكَ الطَّرِيق، فَأَخَذَهَا مِنِّي، وَقَالَ: أَنَا أَوْلَى بِهٰذِهِ الْأَرْضِ وَمَا فِيهَا مِنَ الْوَحْش. || She said: I am the animals' messenger to you. They sent me with a hare for you, but a lion followed me somewhere on that road, took her from me and said: I have more right to this land and to the animals in it.
+> فَقُلْتُ: إِنَّ هٰذَا غَدَاءُ الْمَلِك، أَرْسَلَنِي بِهِ الْوُحُوشُ إِلَيْهِ، فَلَا تَغْصِبَنَّهُ، فَسَبَّكَ وَشَتَمَكَ. فَأَقْبَلْتُ مُسْرِعَةً لِأُخْبِرَكَ. || I said: This is the king's lunch; the animals have sent me to him with it, so do not take it by force! And he cursed you and called you names. So I came hurrying to tell you.
+> فَقَالَ الْأَسَد: اِنْطَلِقِي مَعِي فَأَرِينِي مَوْضِعَ هٰذَا الْأَسَد. فَانْطَلَقَتِ الْأَرْنَبُ إِلَى جُبٍّ فِيهِ مَاءٌ غَامِرٌ صَافٍ؛ فَاطَّلَعَتْ فِيهِ، وَقَالَتْ: هٰذَا الْمَكَان. || The lion said: Come with me and show me where this lion is. So the hare went to a well with deep, clear water in it, looked down into it and said: This is the place.
+> فَاطَّلَعَ الْأَسَد، فَرَأَى ظِلَّهُ وَظِلَّ الْأَرْنَبِ فِي الْمَاء؛ فَلَمْ يَشُكَّ فِي قَوْلِهَا، وَوَثَبَ إِلَيْهِ لِيُقَاتِلَهُ، فَغَرِقَ فِي الْجُبّ. فَانْقَلَبَتِ الْأَرْنَبُ إِلَى الْوُحُوشِ فَأَعْلَمَتْهُنَّ صَنِيعَهَا بِالْأَسَد. || The lion looked down and saw his own reflection and the hare's in the water. He did not doubt her words, leapt at it to fight it, and drowned in the well. And the hare went back to the animals and told them what she had done to the lion.
+> وَمِنْ أَعَاجِيبِ أَهْلِ مَرْوَ مَا سَمِعْنَاهُ مِنْ مَشْيَخَتِنَا عَلَى وَجْهِ الدَّهْر، وَذٰلِكَ أَنَّ رَجُلًا مِنْ أَهْلِ مَرْوَ كَانَ وَلَا يَزَالُ يَحُجُّ وَيَتَّجِرُ، وَيَنْزِلُ عَلَى رَجُلٍ مِنْ أَهْلِ الْعِرَاق، فَيُكْرِمُهُ وَيَكْفِيهِ مَؤُونَتَهُ. || One of the wonders of the people of Merv is this, which we heard from our elders long ago. A man from Merv was always going on pilgrimage and trading, and he used to stay with a man from Iraq, who received him generously and paid his expenses.
+> ثُمَّ كَانَ كَثِيرًا مَا يَقُولُ لِذٰلِكَ الْعِرَاقِيّ: لَيْتَ أَنِّي قَدْ رَأَيْتُكَ بِمَرْو، حَتَّى أُكَافِئَكَ لِقَدِيمِ إِحْسَانِكَ، وَمَا تَجَدَّدَ لِي مِنَ الْبِرِّ فِي كُلِّ مَرَّة. فَأَمَّا هَا هُنَا فَقَدْ أَغْنَاكَ اللَّهُ عَنِّي. || And he would often say to that Iraqi: If only I could see you in Merv, so that I could repay you for your old generosity and for the new kindness you show me every time! For here, God has made you able to do without me.
+> قَالَ: فَعَرَضَتْ لِذٰلِكَ الْعِرَاقِيّ، بَعْدَ دَهْرٍ طَوِيل، حَاجَةٌ فِي تِلْكَ النَّاحِيَة؛ فَكَانَ مِمَّا هَوَّنَ عَلَيْهِ مُكَابَدَةَ السَّفَر، وَوَحْشَةَ الِاغْتِرَاب، مَكَانُ الْمَرْوَزِيِّ هُنَاكَ. || The story goes on: after a long time that Iraqi had some business in those parts. What made the strain of the journey and the loneliness of being abroad easier for him was that the man from Merv was there.
+> فَلَمَّا قَدِمَ مَضَى نَحْوَهُ فِي ثِيَابِ سَفَرِهِ، وَفِي عِمَامَتِهِ وَقَلَنْسُوَتِهِ وَكِسَائِهِ، لِيَحُطَّ رَحْلَهُ عِنْدَهُ، كَمَا يَصْنَعُ الرَّجُلُ بِثِقَتِهِ، وَمَوْضِعِ أُنْسِهِ. || When he arrived he went to him in his traveling clothes, in his turban, his cap and his cloak, to unload his things at his house, as a man does with someone he trusts and feels at home with.
+> فَلَمَّا وَجَدَهُ قَاعِدًا فِي أَصْحَابِهِ، أَكَبَّ عَلَيْهِ وَعَانَقَهُ، فَلَمْ يَرَهُ أَثْبَتَهُ، وَلَا سَأَلَ عَنْهُ سُؤَالَ مَنْ رَآهُ قَطُّ. || Finding him sitting among his friends, he threw himself on him and embraced him. But he did not see that the man recognized him, nor did he ask after him like someone who had ever seen him.
+> قَالَ الْعِرَاقِيُّ فِي نَفْسِهِ: لَعَلَّ إِنْكَارَهُ إِيَّايَ لِمَكَانِ الْقِنَاع؛ فَرَمَى بِقِنَاعِهِ، وَابْتَدَأَ مُسَاءَلَتَهُ، فَكَانَ لَهُ أَنْكَر. || The Iraqi said to himself: Perhaps he doesn't know me because of the cloth over my face. So he threw off the cloth and began to ask him how he was, and the man knew him even less.
+> فَقَالَ: لَعَلَّهُ أَنْ يَكُونَ إِنَّمَا أُتِيَ مِنْ قِبَلِ الْعِمَامَة؛ فَنَزَعَهَا ثُمَّ انْتَسَبَ، وَجَدَّدَ مُسَاءَلَتَهُ، فَوَجَدَهُ أَشَدَّ مَا كَانَ لَهُ إِنْكَارًا. || He said: Perhaps the trouble is only the turban. So he took it off, told him his name and family and asked him again, and found him knowing him less than ever.
+> قَالَ: فَلَعَلَّهُ إِنَّمَا أُتِيَ مِنْ قِبَلِ الْقَلَنْسُوَة. وَعَلِمَ الْمَرْوَزِيُّ أَنَّهُ لَمْ يَبْقَ شَيْءٌ يَتَعَلَّقُ بِهِ الْمُتَغَافِلُ وَالْمُتَجَاهِل، فَقَالَ: لَوْ خَرَجْتَ مِنْ جِلْدِكَ لَمْ أَعْرِفْكَ. || He said: Then perhaps the trouble is only the cap. The man from Merv understood that there was nothing left for someone who pretends not to notice and not to know, and he said: If you came out of your skin, I would not know you.
+q: لِمَاذَا لَمْ تَنْتَفِعِ الْوُحُوشُ بِالْمَاءِ وَالْعُشْب؟ | لِأَنَّهَا كَانَتْ تَخَافُ مِنَ الْأَسَد | لِأَنَّ الْمَاءَ كَانَ قَلِيلًا / لِأَنَّ الْأَرْضَ كَانَتْ بَعِيدَة / لِأَنَّهَا كَانَتْ مَرِيضَة
+q: لِمَاذَا وَصَلَتِ الْأَرْنَبُ مُتَأَخِّرَة؟ | لِأَنَّهَا أَرَادَتْ ذٰلِكَ | لِأَنَّهَا ضَلَّتِ الطَّرِيق / لِأَنَّ أَسَدًا آخَرَ أَمْسَكَ بِهَا / لِأَنَّهَا نَامَتْ
+q: مَنْ كَانَ «الْأَسَدُ الْآخَر» فِي الْمَاء؟ | ظِلُّ الْأَسَدِ نَفْسِهِ | أَخُو الْأَسَد / أَسَدٌ غَرِقَ قَبْلَهُ / صَدِيقُ الْأَرْنَب
+q: لِمَاذَا نَزَعَ الْعِرَاقِيُّ عِمَامَتَهُ؟ | لِيَعْرِفَهُ صَاحِبُهُ | لِأَنَّ الْجَوَّ كَانَ حَارًّا / لِيَنَامَ / لِيَبِيعَهَا
+q: لِمَاذَا قَالَ الْمَرْوَزِيُّ إِنَّهُ لَا يَعْرِفُهُ؟ | لِأَنَّهُ بَخِيلٌ لَا يُرِيدُ ضَيْفًا | لِأَنَّهُ نَسِيَ وَجْهَهُ / لِأَنَّ الْعِرَاقِيَّ كَذَبَ عَلَيْهِ / لِأَنَّهُ لَمْ يَرَهُ مِنْ قَبْلُ
+talk: Retell one of the two stories in modern Arabic, as if it had happened last week in your street. Then tell the tutor what makes the ending work.
+ok: الْمُقَفَّع, الْجَاحِظ, وَصَالَحَ, مُتَبَاطِئَة, تَغْصِبَنَّهُ, مَؤُونَتَهُ, الِاغْتِرَاب, الْمَرْوَزِيِّ, رَآهُ, الْمَرْوَزِيُّ, الْمُتَغَافِلُ, وَالْمُتَجَاهِل

@@ -1,0 +1,78 @@
+name: The throat, the heavy letters, he and she
+goal: Read all 28 letters and tell masculine from feminine words
+words: طَالِب, طَالِبَة, مَدْرَسَة, جَامِعَة, كَلِمَة, لُغَة, قَلَم, صُورَة, حَقِيبَة, اِمْرَأَة, طِفْل, صَدِيق, صَدِيقَة, أَخ, أُخْت, اِبْنَة, زَوْجَة, خَال, خَالَة, طَبِيب, طَبِيبَة, مَرِيض, سَعِيد, حَزِين, صَغِير, قَدِيم, صَعْب, ضَعِيف, خُبْز, قَهْوَة, حَلِيب, عَصِير, طَعَام, لَحْم, بَيْض, مِلْح, فَاكِهَة, بُرْتُقَال, بَصَل, مَطْعَم, مَطْبَخ, غُرْفَة, صَبَاح, ظُهْر, لَيْلَة, سَاعَة, مَدِينَة, شَارِع, طَرِيق, سُوق, قِطَار, مَطَار, بَحْر, صَيْف, قَلْب, عَيْن, شَعْر, مَعَ, عِنْدَ, وَلٰكِنْ
+- Five letters from the back of the mouth | English has none of these sounds, and they tell words apart, so practice them from the first day. For *ح* breathe out hard as if you were fogging up a pair of glasses. For *ع* say a long "ah" and squeeze your throat until the voice almost breaks off; in brackets it is written ʿ. *خ* and *غ* are made where you gargle, and *ق* is a k as far back as you can make it.
+t: letter | name and sound | alone | start | middle | end
+t: ح | ḥāʾ: ḥ, an h with much breath, from the throat | ح | حـ | ـحـ | ـح
+t: خ | khāʾ: kh, the ch of Scottish "loch" | خ | خـ | ـخـ | ـخ
+t: ع | ʿayn: ʿ, a squeeze in the throat with voice | ع | عـ | ـعـ | ـع
+t: غ | ghayn: gh, like a soft gargle, the French r | غ | غـ | ـغـ | ـغ
+t: ق | qāf: q, a k from far back | ق | قـ | ـقـ | ـق
+- Four heavy letters | *ص*, *ض*, *ط* and *ظ* are s, d, t and the th of "this" with a deep, dark color. Lower the middle of your tongue, as if you had a hot potato in your mouth. In brackets they have a dot below. With them you have the whole alphabet.
+t: letter | name and sound | alone | start | middle | end
+t: ص | ṣād: ṣ, a heavy s | ص | صـ | ـصـ | ـص
+t: ض | ḍād: ḍ, a heavy d | ض | ضـ | ـضـ | ـض
+t: ط | ṭāʾ: ṭ, a heavy t | ط | طـ | ـطـ | ـط
+t: ظ | ẓāʾ: ẓ, a heavy th as in "this" | ظ | ظـ | ـظـ | ـظ
+- Listen to the vowel | You hear a heavy letter best by the vowel next to it. After a light letter a is bright, close to the a of "cat". Next to *ص ض ط ظ* and *ق* it turns dark, close to the a of "father". If you get the vowel right, people will understand the consonant. Say these pairs aloud.
+t: light | heavy
+t: كَلْب = kalb, dog | قَلْب = qalb, heart
+t: سَيْف = sayf, sword | صَيْف = ṣayf, summer
+t: تِين = tīn, figs | طِين = ṭīn, mud, clay
+t: دَرْس = dars, lesson | ضِرْس = ḍirs, molar
+- Letters that look alike | The nine new letters come in families too. At the end of a word *ح*, *ع* and their sisters show a large open bowl; before another letter only the head remains.
+t: letters | how to tell them apart | words
+t: ج, ح, خ | dot in the belly is j, no dot ḥ, dot on top kh | جَبَل = jabal, mountain / حَلِيب = ḥalīb, milk / خُبْز = khubz, bread
+t: ع, غ | غ has a dot; in the middle of a word both are a small closed head | شَعْر = shaʿr, hair / لُغَة = lugha, language
+t: ف, ق | one dot is f, two are q, and ق has a deep bowl at the end | فَم = fam, mouth / قَلَم = qalam, pen
+t: ص, ض | ض has a dot | صَبَاح = ṣabāḥ, morning / مَرِيض = marīḍ, sick
+t: ط, ظ | a loop with an upright stroke; ظ has a dot | طَالِب = ṭālib, student / ظُهْر = ẓuhr, noon
+t: ص, ط, س | ص has a loop and one small tooth, ط a loop and a stroke, س no loop | بَصَل = baṣal, onions / مَطَار = maṭār, airport / مَسْجِد = masjid, mosque
+- The round t | *ة* stands only at the end of a word. It is a *ه* with two dots, and it is said just "a": *مَدْرَسَة* (madrasa; school), *قَهْوَة* (qahwa; coffee). It marks a feminine word. As soon as an ending follows, it opens up into a real *ت*, and you hear a t: *صَدِيقَة* (ṣadīqa; friend, a woman), *صَدِيقَتِي* (ṣadīqatī; my friend).
+- Every noun is he or she | Words in *ة* are feminine, nearly all others masculine. A school is a *هِيَ*, a house a *هُوَ*. For people, *ة* turns the man into the woman. A few words are feminine without showing it: women, such as *أُمّ* (umm; mother) and *أُخْت* (ukht; sister), parts of the body that come in pairs, such as *عَيْن* (ʿayn; eye) and *يَد*, cities and most countries, and *شَمْس* (sun).
+t: a man | a woman | meaning
+t: طَالِب (ṭālib) | طَالِبَة (ṭāliba) | student
+t: صَدِيق (ṣadīq) | صَدِيقَة (ṣadīqa) | friend
+t: طَبِيب (ṭabīb) | طَبِيبَة (ṭabība) | doctor
+t: زَوْج (zawj), husband | زَوْجَة (zawja), wife | the one you are married to
+t: اِبْن (ibn), son | اِبْنَة (ibna), daughter | child
+- The words around it change too | What you say about a feminine word needs *ة* as well: *هُوَ سَعِيد* (huwa saʿīd; He is happy), but *هِيَ سَعِيدَة* (hiya saʿīda; She is happy). It works the same way for things: *مَدِينَة قَدِيمَة* (madīna qadīma; an old city). A woman says *أَنَا مَرِيضَة* (I'm sick), a man *أَنَا مَرِيض*.
+- But, with, your heart | *وَلٰكِنْ* (wa-lākin) is "but". The small upright stroke over the *ل* is a dagger alif, a long ā that old spelling left out. You meet it in a handful of very common words. *مَعَ* (maʿa) is "with": *هُوَ مَعَ أُخْتِي* (He is with my sister). The ending of *اِسْمُكَ* fits other words too: *قَلْبُكَ* (qalbuka) is "your heart", said to a man.
+d: Which of these words is "heart": كَلْب or قَلْب? | قَلْب | kalb is a dog
+d: Which of these words is "milk": حَلِيب or جَمِيل? | حَلِيب | jamīl is "beautiful"
+d: How does صَبَاح sound? Write it in Latin letters. | ṣabāḥ | morning
+d: How does غُرْفَة sound? Write it in Latin letters. | ghurfa | a room
+d: What does خُبْز mean? (one word) | bread | khubz
+d: What does قَلَم mean? (one word) | pen | qalam
+d: هِيَ ___ فِي بَيْرُوت. (طَالِب) | طَالِبَة | -
+d: زَيْنَب ___. (سَعِيد) | سَعِيدَة | Zaynab is a woman
+d: بَيْرُوت مَدِينَة ___. (قَدِيم) | قَدِيمَة | madīna ends in ة
+d: ___ مِنْ لُبْنَان. (my friend, a woman) | صَدِيقَتِي | ة becomes ت
+d: هُوَ سَعِيد، ___ هِيَ حَزِينَة. (but) | وَلٰكِنْ / لٰكِنْ | -
+d: أَنَا ___ أَخِي. (with) | مَعَ | -
+d: My brother is a doctor. | أَخِي طَبِيب | akh + ī
+d: She is sick. | هِيَ مَرِيضَة | -
+d: My wife is a doctor. | زَوْجَتِي طَبِيبَة | both are feminine
+d: Where is my bag? | أَيْنَ حَقِيبَتِي | ḥaqība + ī: the t comes out
+d: My heart is big. | قَلْبِي كَبِير | not kalbī!
+ok: خَدِيجَة, بَيْرُوت, زَيْنَب
+read: قَلْب أَوْ كَلْب؟
+> خَدِيجَة: مَرْحَبًا! أَنَا طَبِيبَة، وَاسْمِي خَدِيجَة. مَا اسْمُكَ؟ || Khadija: Hello! I'm a doctor, and my name is Khadija. What's your name?
+> سَعِيد: اِسْمِي سَعِيد، وَلٰكِنْ أَنَا حَزِين. || Said: My name is Said ("happy"), but I'm sad.
+> خَدِيجَة: حَزِين؟ كَيْفَ؟ || Khadija: Sad? How come?
+> سَعِيد: كَلْبِي مَرِيض. || Said: My dog is sick.
+> خَدِيجَة: قَلْبُكَ مَرِيض؟ || Khadija: Your heart is sick?
+> سَعِيد: نَعَمْ. وَهُوَ كَبِير وَجَمِيل! || Said: Yes. And it's big and beautiful!
+> خَدِيجَة: كَبِير... وَجَمِيل؟ وَأَيْنَ قَلْبُكَ؟ || Khadija: Big... and beautiful? And where is your heart?
+> سَعِيد: فِي غُرْفَة صَغِيرَة مَعَ أُخْتِي. || Said: In a small room with my sister.
+> خَدِيجَة: قَلْبُكَ مَعَ أُخْتِكَ؟! || Khadija: Your heart is with your sister?!
+> سَعِيد: نَعَمْ، مَعَ خُبْز وَلَحْم وَحَلِيب. || Said: Yes, with bread, meat and milk.
+> خَدِيجَة: خُبْز وَلَحْم؟ كَلْب، لَا قَلْب! || Khadija: Bread and meat? A dog, not a heart!
+> سَعِيد: نَعَمْ، كَلْب! وَأَنْتِ طَبِيبَة! || Said: Yes, a dog! And you're a doctor!
+> خَدِيجَة: نَعَمْ، وَلٰكِنْ أَنَا طَبِيبَة قَلْب! || Khadija: Yes, but I'm a heart doctor!
+q: How does Said feel? | Sad | Happy / Sick / Hungry
+q: What does the doctor misunderstand? | She hears "heart" instead of "dog" | She hears "sister" instead of "wife" / She thinks that he is a doctor / She takes him for a student
+q: Where is the dog? | In a small room | In the street / In a restaurant / At the school
+q: Who is with the dog? | Said's sister | Said's wife / Khadija / A student
+q: What kind of doctor is Khadija? | A heart doctor | An animal doctor / A children's doctor / An eye doctor
+talk: You show someone photos of your family and friends. Say who each one is, a man or a woman, what they do, where they are, and whether they are happy, sad or sick.

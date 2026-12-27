@@ -1,0 +1,66 @@
+name: The conditional: would, could, should
+goal: Ask politely, give advice and imagine another life
+words: politesse, désirer, oser, risquer, suggérer, supposer, proposition, possibilité, occasion, opinion, situation, fortune, milliard, somme, dépenser, retraite, bonheur, gain, commerce, compagnie, embrasser, ridicule, honnête, sembler, chance, imaginer, refuser, bête, envie
+- One word for "would" | English puts "would" in front of the verb: "I would come". French puts it in the ending: *Je viendrais*. The form is easy because you know both halves: the stem of the future and the endings of the *imparfait*.
+t: person | parler | être | avoir
+t: je, j' | parlerais | serais | aurais
+t: tu | parlerais | serais | aurais
+t: il, elle, on | parlerait | serait | aurait
+t: nous | parlerions | serions | aurions
+t: vous | parleriez | seriez | auriez
+t: ils, elles | parleraient | seraient | auraient
+- The same odd stems | There is nothing new to learn: *j'irai*, *j'irais*; *je ferai*, *je ferais*; *je pourrai*, *je pourrais*; *il faudra*, *il faudrait*. In writing, one *s* separates *je viendrai* (I will come) from *je viendrais* (I would come). Many French people say the two alike.
+- Asking politely | *Je veux un café* sounds like a small child. Adults say *Je voudrais un café* or *J'aimerais un café*. For favors use *Pourriez-vous ... ?* or, more relaxed, *Vous pourriez ... ?* In a shop or on the phone: *Est-ce que vous auriez ... ?* (Would you have ...?), *Ce serait possible ?* (Would that be possible?).
+- Advice: should | "Should" is *devoir* in the conditional: *Tu devrais dormir* (You should sleep). Compare *Tu dois dormir* (You must sleep). Three more ways: *À ta place, je partirais* (If I were you, I would leave), *Il faudrait partir* (We ought to leave), *Tu ferais mieux de partir* (You'd better leave).
+- If I had, I would | To imagine something that is not so, put the *imparfait* after *si* and the conditional in the other half: *Si j'avais le temps, je viendrais* (If I had the time, I would come). You can turn it around: *Je viendrais si j'avais le temps*. Never put the conditional right after *si*. *Si j'aurais* is the mistake that every French child is told off for.
+- Two kinds of "if" | If the thing may really happen, use the present and the future, as in the last unit. If you are only dreaming, use the *imparfait* and the conditional.
+t: si + | other half | example
+t: present | future | Si je gagne, je t'inviterai. (I may win.)
+t: imparfait | conditional | Si je gagnais, je t'inviterais. (I'm only dreaming.)
+- Shall we? | *Si on* and the *imparfait*, said as a question, is a friendly suggestion: *Si on allait au cinéma ?* (How about going to the movies?). *On pourrait manger dehors* (We could eat out) does the same job.
+- When "would" and "could" are past | "On Sundays we would visit her" is a habit, so the *imparfait*: *Le dimanche, on lui rendait visite*. And "could" has two sides.
+t: English | French
+t: He could swim for hours. (he was able to) | Il pouvait nager pendant des heures.
+t: He could help us. (he would be able to) | Il pourrait nous aider.
+d: Je ___ un kilo de pommes, s'il vous plaît. (vouloir, politely) | voudrais | never je veux in a shop
+d: ___-vous m'aider, madame ? (pouvoir, politely) | Pourriez | -
+d: À ta place, je ___ la vérité. (dire) | dirais | advice
+d: Tu ___ dormir un peu. (devoir: should) | devrais | tu dois would be "you must"
+d: Si j'___ riche, je voyagerais toute l'année. (être) | étais | si + imparfait
+d: Si nous avions une voiture, nous ___ à la mer. (aller) | irions | -
+d: Si tu ___ moins de café, tu dormirais mieux. (boire) | buvais | never the conditional after si
+d: Qu'est-ce que vous ___ si vous gagniez au loto ? (faire) | feriez | -
+d: Si le bus ne vient pas, on ___ un taxi. (prendre, a real plan) | prendra | si + present, then future
+d: Si on ___ au restaurant ce soir ? (aller: how about) | allait | a suggestion
+d: Quand j'étais petit, ma mère me ___ une histoire tous les soirs. (lire: would read) | lisait | a habit, so imparfait
+d: I would like a glass of water. (aimer) | J'aimerais un verre d'eau / J'aimerais avoir un verre d'eau / J'aimerais bien un verre d'eau / J'aimerais bien avoir un verre d'eau | -
+d: You should see a doctor. (vous) | Vous devriez voir un médecin / Vous devriez voir un docteur | devoir in the conditional
+d: If I had the time, I would come. | Si j'avais le temps, je viendrais / Je viendrais si j'avais le temps | -
+d: Could you repeat, please? (vous, pouvoir) | Pourriez-vous répéter, s'il vous plaît ? / Vous pourriez répéter, s'il vous plaît ? / Est-ce que vous pourriez répéter, s'il vous plaît ? | -
+d: That would be great. (génial) | Ce serait génial / Ça serait génial | -
+d: What would you do in my place? (tu) | Qu'est-ce que tu ferais à ma place ? / Que ferais-tu à ma place ? / Tu ferais quoi à ma place ? / À ma place, qu'est-ce que tu ferais ? / À ma place, tu ferais quoi ? | -
+f: conditional : être, avoir, aller, faire, vouloir, pouvoir, devoir, venir
+read: Les croissants du vendredi
+> Tous les vendredis à huit heures, Nadia, Paul et le vieil Henri prennent leur café au bar de la gare. || Every Friday at eight o'clock, Nadia, Paul and old Henri have their coffee at the station bar.
+> Depuis dix ans, ils jouent au loto à trois. Chacun donne deux euros à Henri, qui s'occupe du billet. || For ten years the three of them have been playing the lottery together. Each gives two euros to Henri, who takes care of the ticket.
+> « Si on gagnait dix millions, dit Nadia, j'arrêterais de travailler et j'ouvrirais un hôtel pour chats. » || "If we won ten million," says Nadia, "I'd stop working and open a hotel for cats."
+> « Moi, dit Paul, j'achèterais un bateau. Je ferais le tour du monde et je ne répondrais plus jamais au téléphone. » || "Me," says Paul, "I'd buy a boat. I'd sail around the world and never answer the phone again."
+> « Tu serais malade au bout de deux jours, répond Nadia. Et vous, Henri, qu'est-ce que vous feriez ? » || "You'd be sick after two days," answers Nadia. "And you, Henri, what would you do?"
+> Henri regarde sa tasse. « Moi, je serais bien triste. » || Henri looks at his cup. "Me, I'd be quite sad."
+> « Triste ? Avec dix millions ? » || "Sad? With ten million?"
+> « Nadia serait avec ses chats, et Paul sur son bateau. Avec qui est-ce que je prendrais mon café ? » || "Nadia would be with her cats, and Paul on his boat. Who would I have my coffee with?"
+> Personne ne dit rien. Puis Paul a une drôle d'idée. || Nobody says anything. Then Paul has a strange thought.
+> « Henri... Vous avez acheté le billet, cette semaine ? On pourrait le voir ? » || "Henri... Did you buy the ticket this week? Could we see it?"
+> Henri devient tout rouge. « Pour être honnête, je n'en ai jamais acheté. » || Henri turns all red. "To be honest, I have never bought one."
+> « Jamais ? En dix ans ? Mais alors, notre argent ? » || "Never? In ten years? But then, our money?"
+> « Vous n'avez jamais demandé qui payait les croissants. » || "You never asked who was paying for the croissants."
+> Nadia et Paul regardent l'assiette au milieu de la table. Elle est pleine, comme tous les vendredis. || Nadia and Paul look at the plate in the middle of the table. It is full, as it is every Friday.
+> « On devrait être en colère », dit Paul. Il prend un croissant, puis il pose deux euros devant Henri. || "We ought to be angry," says Paul. He takes a croissant, then puts two euros down in front of Henri.
+> « Et si quelqu'un nous demandait combien on a gagné ? » demande Nadia. || "And if someone asked us how much we've won?" asks Nadia.
+> « On dirait la vérité, répond Henri : cinq cents petits déjeuners. » || "We'd tell the truth," answers Henri: "five hundred breakfasts."
+q: Que ferait Nadia avec l'argent ? | Elle ouvrirait un hôtel pour chats | Elle achèterait un bateau / Elle ferait le tour du monde / Elle achèterait le bar
+q: Pourquoi Henri serait-il triste ? | Il n'aurait plus ses amis le vendredi | Il n'aime pas l'argent / Il aurait peur des voleurs / Il devrait travailler
+q: Qu'est-ce qu'Henri n'a jamais fait ? | Acheter un billet de loto | Boire du café / Payer les croissants / Prendre le train
+q: Où est allé l'argent des autres ? | Dans les croissants | Dans la poche d'Henri / À la banque / Dans un bateau
+q: Que fait Paul à la fin ? | Il donne encore deux euros à Henri | Il part en colère / Il appelle la police / Il va acheter un billet
+talk: You are sitting in a café with a friend who hates their job. Order politely, give your friend advice, and then imagine together what you would both do if you won ten million euros.

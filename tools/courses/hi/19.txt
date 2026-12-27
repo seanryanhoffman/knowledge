@@ -1,0 +1,62 @@
+name: Whom, someone, each other
+goal: Say who does what to whom, and talk about someone, nobody and yourself
+words: आपस, एक दूसरे, कुछ नहीं, कोई नहीं, सब कुछ, कहीं, दुश्मन, मालिक, नौकर, सास, ससुर, बहू, दामाद, ससुराल, साली, साला, जीजा, भाभी, मौसी, मौसा, बुआ, भतीजा, भतीजी, रिश्ता, रिश्तेदार, जगाना, छूना, झगड़ना, सिखाना, पढ़ाना, पिलाना, खिलाना, पहनाना, ख़त, आलसी, शीशा
+- को for the one who gets it | The person who receives something has *को*, wherever English has "to" or nothing: *मैंने मीना को फूल दिए* (I gave Meena flowers), *राहुल को बताओ* (Tell Rahul). The thing that is given stands without anything.
+- को on a person who is the object | English "I saw Meena" has no small word, but Hindi marks a person as object: *मैंने मीना को देखा*. A thing has *को* only when it is a particular one that you point out, and even then it can be left off: *मैंने फ़िल्म देखी* (I saw a movie), *इस फ़िल्म को देखो* (Watch this movie). For things, leave it out when in doubt.
+- Two forms, one meaning | Each pronoun has a short form and a form with *को*. They mean the same. The short ones are more elegant, the long ones common in speech.
+t: who | short | with को
+t: मैं | मुझे | मुझको
+t: तुम | तुम्हें | तुमको
+t: यह, वह | इसे, उसे | इसको, उसको
+t: हम | हमें | हमको
+t: ये, वे | इन्हें, उन्हें | इनको, उनको
+t: कौन | किसे | किसको
+- Verbs that want से | With some verbs the other person has *से*, not *को*, because Hindi sees you talking or meeting "with" them. The English word gives you no hint, so learn the verb together with its small word.
+t: with को | with से
+t: बताना, to tell | कहना, to say to
+t: देना, to give | पूछना, to ask
+t: बुलाना, to call over | मिलना, to meet
+t: दिखाना, to show | बात करना, to talk to
+t: सिखाना, to teach | प्यार करना, to love
+t: फ़ोन करना, to phone | डरना, to be afraid of
+- Someone and something | *कोई* is "someone, anyone", *कुछ* "something, anything". With *नहीं* they turn into "nobody" and "nothing": *कोई नहीं आया* (Nobody came), *मैंने कुछ नहीं देखा* (I saw nothing). *कहीं* is "somewhere, anywhere": *वह कहीं नहीं गई* (She didn't go anywhere).
+- कोई becomes किसी | Before *को*, *से*, *ने*, *का* and the others *कोई* changes to *किसी*, also when a noun follows: *किसी को मत बताओ* (Don't tell anyone), *किसी ने पूछा* (Someone asked), *किसी दुकान में* (in some shop). *कुछ* stays as it is. *कोई दस लोग* means "some ten people".
+- Myself and each other | "Myself, yourself, himself" are all *अपने को* or *ख़ुद को*: *उसने शीशे में ख़ुद को देखा* (She saw herself in the mirror). "By oneself" is *अपने आप*: *दरवाज़ा अपने आप खुला* (The door opened by itself). "Each other" is *एक दूसरे* plus the small word of the verb: *वे एक दूसरे को जानते हैं*, *वे एक दूसरे से प्यार करते हैं*. *आपस में* means "among themselves".
+- को with time, but not with places | Days and parts of the day take *को*: *सोमवार को* (on Monday), *शाम को* (in the evening). The place you go to has nothing: *मैं दिल्ली गया*, *मैं घर गया*, not *घर को*.
+d: मैंने राहुल ___ एक ख़त लिखा। (to) | को | he gets it
+d: मैंने मीना ___ कहा कि मैं आ रहा हूँ। (to) | से | कहना wants से
+d: कल शाम मैं अपने पुराने टीचर ___ मिला। (the small word) | से | मिलना wants से
+d: शुक्रवार ___ मेरी छुट्टी है। (on) | को | days take को
+d: दरवाज़े पर ___ है। (someone) | कोई | -
+d: थैले में ___ है। (something) | कुछ | -
+d: यह बात ___ को मत बताओ। (anyone) | किसी | कोई before को
+d: क्या यहाँ ___ के पास क़लम है? (anyone) | किसी | कोई before a small word
+d: तुम ___ फ़ोन कर रहे हो? (whom) | किसे / किसको | -
+d: माँ ने बच्चों को ___। (जगाना) | जगाया | को, so the verb stands still
+d: वे एक दूसरे ___ बहुत प्यार करते हैं। (the small word) | से | प्यार करना wants से
+d: दरवाज़ा ___ खुला। (by itself) | अपने आप / ख़ुद / ख़ुद ब ख़ुद | -
+d: Ask the driver. (आप) | ड्राइवर से पूछिए | पूछना wants से
+d: Nobody came. | कोई नहीं आया / कोई भी नहीं आया | -
+d: I don't know anyone here. (a man speaking) | मैं यहाँ किसी को नहीं जानता / मैं यहाँ किसी को नहीं जानता हूँ / मैं यहाँ किसी को भी नहीं जानता / मैं यहाँ किसी को भी नहीं जानता हूँ / यहाँ मैं किसी को नहीं जानता / यहाँ मैं किसी को नहीं जानता हूँ / यहाँ मैं किसी को भी नहीं जानता / यहाँ मैं किसी को भी नहीं जानता हूँ | a person: को
+d: I called the doctor. (बुलाना) | मैंने डॉक्टर को बुलाया | a person as the object
+d: Show me that shirt. (आप) | मुझे वह कमीज़ दिखाइए / मुझे वो कमीज़ दिखाइए / वह कमीज़ मुझे दिखाइए / वो कमीज़ मुझे दिखाइए | the shirt has no को
+d: I told him everything. (सब कुछ, बताना) | मैंने उसे सब कुछ बताया / मैंने उसे सब कुछ बता दिया / मैंने उसको सब कुछ बताया / मैंने उसको सब कुछ बता दिया | -
+f: cases : लड़का, बहू, रिश्ता, दुश्मन, कमरा
+ok: ड्राइवर, पूछिए, दिखाइए, मुस्कुराईं
+read: मोहन की चिट्ठियाँ
+> कमला जी गाँव में अकेली रहती थीं। उनका बेटा मोहन मुंबई में काम करता था। || Kamla lived alone in a village. Her son Mohan worked in Mumbai.
+> उन्हें पढ़ना नहीं आता था। इसलिए डाकिया रहीम हर महीने उन्हें मोहन की चिट्ठी सुनाता था। || She didn't know how to read. So every month Rahim, the mailman, read Mohan's letter to her.
+> चिट्ठी में हमेशा अच्छी बातें होती थीं: "माँ, मैं ठीक हूँ। किसी बात की चिंता मत करना। मुझे तुम्हारी बहुत याद आती है।" || There were always good things in the letter: "Mother, I am well. Don't worry about anything. I miss you very much."
+> कमला जी रहीम को चाय पिलाती थीं और चिट्ठी को एक डिब्बे में रखती थीं। || Kamla used to give Rahim tea and put the letter in a box.
+> एक दिन रहीम बीमार था, और कोई दूसरा डाकिया आया। कमला जी ने उसे डिब्बा दिया और कहा: "मुझे कोई पुरानी चिट्ठी सुनाओ, बेटा।" || One day Rahim was sick, and some other mailman came. Kamla gave him the box and said: "Read me some old letter, son."
+> उसने चिट्ठियों को देखा। उसे कुछ अजीब लगा। किसी भी चिट्ठी पर टिकट नहीं था! || He looked at the letters. Something seemed strange to him. There was no stamp on any of the letters!
+> "अम्मा," वह बोला, "ये चिट्ठियाँ मुंबई से नहीं आईं। किसी ने इन्हें यहीं गाँव में लिखा।" || "Mother," he said, "these letters didn't come from Mumbai. Someone wrote them right here in the village."
+> कमला जी मुस्कुराईं। "मुझे पता है। मैं अपने मोहन को जानती हूँ। वह आलसी है और किसी को ख़त नहीं लिखता।" || Kamla smiled. "I know. I know my Mohan. He is lazy and doesn't write letters to anyone."
+> "तो आपने रहीम से कुछ नहीं कहा?" || "So you didn't say anything to Rahim?"
+> "नहीं। रहीम की माँ नहीं है। साल में बारह बार वह किसी को 'माँ' लिखता है। यह बात उसे मत बताना।" || "No. Rahim has no mother. Twelve times a year he writes 'Mother' to someone. Don't tell him about this."
+q: Why did Rahim read the letters aloud? | Kamla couldn't read | Kamla was sick / Mohan asked him to / They were in English
+q: What did the other mailman notice? | There were no stamps on the letters | The box was empty / The letters were very old / The name was wrong
+q: Who wrote the letters? | Rahim | Mohan / The other mailman / Kamla
+q: What does Kamla say about her son? | He is lazy and doesn't write | He is sick / He comes every month / He is Rahim's friend
+q: Why did Kamla say nothing to Rahim? | He has no mother and likes writing to one | She was afraid of him / She didn't know / She was angry with him
+talk: Tell a friend about your family: who phones whom, who helps whom, who is afraid of whom, and whom you haven't met for a long time. Then tell them about a secret that you didn't tell anyone.

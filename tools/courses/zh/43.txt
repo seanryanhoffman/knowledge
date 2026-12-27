@@ -1,0 +1,70 @@
+name: The written style
+goal: Read essays, reports and textbooks, and know what 以, 于, 而, 则, 所 and 之 are doing there
+words: 于, 若, 亦, 则, 及, 及其, 并非, 而已, 此后, 以往, 依旧, 如同, 之内, 毫无, 尚未, 由此, 以便, 而言, 基于, 高于, 低于, 善于, 过于, 从未, 源于, 出于, 足以, 即便, 此刻, 有所, 日益, 桥梁, 洪水, 减轻, 建造, 为止
+ok: 河北[Héběi], 石拱[shígǒng], 石桥[shíqiáo], 石料[shíliào], 建造者[jiànzàozhě], 何地[hédì], 点儿[diǎnr], 做好[zuòhǎo], 赵州桥[Zhàozhōu Qiáo], 赵县[Zhào Xiàn], 洨河[Xiáo Hé], 李春[Lǐ Chūn], 鲁班[Lǔ Bān], 张嘉贞[Zhāng Jiāzhēn], 赵郡[Zhàojùn], 隋代[Suídài], 王伟[Wáng Wěi]
+- Two styles, one language | Open a newspaper or an essay and the small words change. The reason is history: until about 1920 people wrote classical Chinese, whatever they spoke, and modern writing has kept its tightest tools. Nobody says *他 尚未 到达* over dinner, and nobody writes *他 还 没 来 呢* in a report.
+t: you say | you read | meaning
+t: 但是 | 然而， 但 | but
+t: 如果 | 若， 如 | if
+t: 和 | 与， 及 | and
+t: 也 | 亦 | also
+t: 没有 | 未， 无 | have not; there is no
+t: 还 没 | 尚未 | not yet
+t: 这 个 | 此， 该 | this; the said
+t: 就 要 | 即将 | about to
+- *于*: in, at, from, than | *于* does the work of *在*, and it stands after the verb: *他 生 于 1990 年* (He was born in 1990), *长城 位于 中国 北方*. After an adjective it means "than": *气温 高于 往年* (The temperature is higher than in past years). It has grown together with many verbs: *善于* (good at), *源于* (stem from), *出于* (out of, from a motive), *有利于* (be good for).
+- *以*: with, by, in order to | *以* is the written *用* or *拿*: *以 实际 行动 证明* (to prove it by deeds). *以 … 为[wéi] …* is "to take something as": *以 学生 为[wéi] 中心* (centered on the students). Between two verbs it gives the purpose: *减少 汽车， 以 保护 环境* (fewer cars, in order to protect the environment). *以便* is "so that one can", *以免* "so as not to".
+- *而*: the hinge | *而* joins two things the writer weighs against each other. It can mean "and", as in *简单 而 有力* (simple and powerful), or "whereas", as in *他 想 去， 而 我 不 想*. *不是 … 而 是 …* is "not … but …". It also ties a cause or a purpose to its verb: *因 病 而 死* (to die of an illness), *为 自由 而 战* (to fight for freedom). It joins verbs and adjectives, never two nouns.
+- *则*: as for the other | *则* comes after the subject and sets it against the one before: *哥哥 喜欢 安静， 弟弟 则 喜欢 热闹* (The older brother likes peace and quiet, the younger one likes a crowd). After a condition it means "then": *若 下雨， 则 改 在 室内* (If it rains, it will be moved indoors). In speech you would use *呢* or *就*.
+- *所*: that which | *所* before a verb turns it into "what is …": *我 所 知道 的* (what I know), *大家 所 关心 的 问题* (the question everyone cares about). You can leave it out; it adds weight. *为[wéi] … 所 …* is a written passive: *为[wéi] 人 所 知* (known to people). *有所* means "to some degree": *有所 提高* (improved somewhat).
+- *之*: the old *的* | *之* links like *的* but mostly in fixed places: *之一* (one of), *之间* (between), *三分之一* (one third), *之 所以* (the reason why). *世界 上 最 古老 的 桥 之一* is "one of the oldest bridges in the world". Note the frame *之所以 … 是 因为 …*: first the result, then the cause.
+- Characters: borrowed clothes | Words like "and" or "then" can't be drawn, so three thousand years ago writers borrowed a character that sounded the same. *而* was a picture of a beard. *其* was a basket. *来* was a stalk of wheat, *我* a weapon with teeth. *之* was a foot stepping off a line. The small words kept the pictures for good, and the basket had to get a new character with bamboo on top: *箕*.
+t: character | the picture | what it was borrowed for
+t: 而 | a beard | and, but
+t: 其 | a basket | his, her, its, that
+t: 来 | a stalk of wheat | to come
+t: 我 | a toothed weapon | I
+d: 他 生 ___ 1990 年。 (in; written style) | 于 | -
+d: 今年 的 气温 ___ 往年。 (higher than; two characters) | 高于 | adjective + 于
+d: 这 座 桥 简单 ___ 有力。 (and; joins two adjectives) | 而 | 和 is for nouns
+d: 学校 应该 ___ 学生 为[wéi] 中心。 (take ... as) | 以 | 以 … 为[wéi] …
+d: 哥哥 喜欢 安静， 弟弟 ___ 喜欢 热闹。 (as for him, on the other hand; written) | 则 | after the subject
+d: 这 正 是 大家 ___ 关心 的 问题。 (that which; written) | 所 | -
+d: 上海 是 世界 上 最 大 的 城市 ___。 (one of; two characters) | 之一 | at the very end
+d: 他 ___ 成功， 是 因为 他 从未 放弃。 (the reason why; three characters) | 之所以 | result first
+d: 这 不 是 他 的 错， ___ 是 我 的 错。 (but) | 而 | 不是 … 而 是 …
+d: 会议 时间 ___ 确定。 (not yet; written, two characters) | 尚未 | -
+d: 请 早 点儿 通知 我们， ___ 我们 做好 准备。 (so that we can; two characters) | 以便 | -
+d: He is good at listening. (善于, 倾听) | 他 善于 倾听 / 他 很 善于 倾听 / 他 非常 善于 倾听 | -
+d: One third of the students are from the south. (来自, 南方) | 三分之一 的 学生 来自 南方 / 有 三分之一 的 学生 来自 南方 / 学生 中 有 三分之一 来自 南方 | the whole comes first: of three parts, one
+d: The Yellow River is one of the longest rivers in the world. (黄河, 河流, 世界 上) | 黄河 是 世界 上 最 长 的 河流 之一 | -
+d: If it rains, the match will be cancelled. (written: 若, 则, 比赛, 取消) | 若 下雨， 则 比赛 取消 / 若 下雨， 则 取消 比赛 / 若 下雨， 比赛 则 取消 / 若 下雨 则 比赛 取消 / 若 下雨 则 取消 比赛 / 若 下雨， 则 比赛 将 取消 | -
+d: The situation has improved somewhat. (情况, 有所, 改善) | 情况 有所 改善 / 情况 已 有所 改善 / 情况 已经 有所 改善 | -
+d: He did it not for money but for his ideals. (他 这样 做, 为了, 理想) | 他 这样 做 不 是 为了 钱， 而 是 为了 理想 / 他 这样 做 不 是 为了 钱 而 是 为了 理想 / 他 这样 做， 不 是 为了 钱， 而 是 为了 理想 / 他 这样 做 不 是 为了 钱， 而 是 为了 自己 的 理想 | -
+f: pinyin : 尚未, 善于, 则, 及其, 依旧, 毫无
+f: measure words : 桥, 河流, 错误
+read: 一 座 桥 与 一 个 名字
+> 赵州桥 位于 河北 赵县 的 洨河 之上， 建 于 隋代， 距 今 已 有 一千 四百 多 年。 || The Zhaozhou Bridge stands over the Xiao River in Zhao County, Hebei. It was built in the Sui dynasty, more than 1,400 years ago.
+> 它 是 世界 上 现存 最 古老 的 大型 石拱桥 之一。 || It is one of the oldest large stone arch bridges still standing in the world.
+> 此 桥 全长 六十 余 米， 而 河 中 没有 一 个 桥墩。 || The bridge is over sixty meters long, and yet there is not a single pier in the river.
+> 整 座 桥 仅 以 一 个 三十七 米 宽 的 石拱 跨 过 河面。 || It crosses the water with a single stone arch 37 meters wide.
+> 当时 的 石桥 多 为[wéi] 半圆形， 桥 高 而 坡 陡， 车马 难以 通过。 || Most stone bridges of the time were semicircles: high, with steep slopes, and hard for carts and horses to cross.
+> 赵州桥 的 拱 则 十分 平缓， 人 与 车 皆 可 轻松 过 河。 || The arch of the Zhaozhou Bridge, by contrast, is very flat, so that people and carts alike could cross with ease.
+> 更 巧妙 的 是， 大 拱 的 两 端 各 有 两 个 小 拱。 || More ingenious still, there are two small arches at each end of the big one.
+> 小 拱 既 节省 了 石料， 减轻 了 桥 身 的 重量， 又 能 在 洪水 到来 时 让 水 通过。 || They saved stone and lightened the bridge, and when floods came they let the water through.
+> 千 余 年 来， 它 经历 了 多次 洪水、 地震 与 战争， 依旧 立 于 河 上。 || In more than a thousand years it has come through many floods, earthquakes and wars, and it still stands over the river.
+> 1961 年， 它 成为 中国 第一 批 受 国家 重点 保护 的 古迹。 || In 1961 it was among the first ancient monuments placed under special state protection.
+> 然而， 民间 长期 不 知 建造者 是 谁。 || Yet for a long time ordinary people did not know who had built it.
+> 传说 此 桥 为[wéi] 鲁班 所 建。 鲁班 是 木匠 的 祖师， 但 他 生活 的 年代 比 隋代 早 一千 年。 || Legend had it that the bridge was built by Lu Ban. Lu Ban is the patron of carpenters, but he lived a thousand years before the Sui.
+> 真正 的 答案 藏 于 唐代 官员 张嘉贞 的 一 篇 文章 之中： “赵郡 洨河 石桥， 隋 匠 李春 之 迹 也， 制造 奇特， 人 不 知 其 所以 为[wéi]。” || The true answer lay hidden in a text by Zhang Jiazhen, an official of the Tang: "The stone bridge over the Xiao River in Zhao is the work of the Sui craftsman Li Chun. It is made in so extraordinary a way that no one knows how he did it."
+> 关于 李春， 历史 所 留下 的 仅 此 一 句。 || About Li Chun, this one sentence is all that history has left.
+> 他 生 于 何时， 死 于 何地， 还 建 过 什么， 皆 无人 知晓。 || When he was born, where he died, what else he built: nobody knows.
+> 帝王 之所以 为[wéi] 后人 所 知， 是 因为 有人 为 他们 写 史。 || Emperors are known to later generations because somebody wrote history for them.
+> 而 李春 之所以 没有 被 完全 忘记， 则 是 因为 那 座 桥 至今 仍 有人 走过。 || Li Chun, however, has not been wholly forgotten, because people walk over his bridge to this day.
+> 对 一 个 工匠 而言， 这 或许 已 足够 了。 || For a craftsman, perhaps that is enough.
+q: 赵州桥 与 当时 其他 的 石桥 有 什么 不同？ | 它 的 拱 比较 平， 车马 容易 通过 | 它 是 用 木头 建 的 / 它 有 很 多 桥墩 / 它 比 别的 桥 更 高 更 陡
+q: 两 端 的 小 拱 有 什么 作用？ | 减轻 重量， 洪水 来 时 让 水 通过 | 让 小 船 停 在 下面 / 只 是 为了 好看 / 让 人 在 里面 休息
+q: 为什么 说 鲁班 不 可能 建 这 座 桥？ | 他 比 隋代 早 一千 年 | 他 不 会 用 石头 / 他 不 是 中国人 / 他 没 去 过 河北
+q: 我们 是 怎么 知道 李春 这 个 名字 的？ | 唐代 的 一 篇 文章 提到 了 他 | 桥 上 刻 着 他 的 照片 / 他 自己 写 了 一 本 书 / 鲁班 告诉 了 大家
+q: 作者 认为 李春 为什么 没有 被 忘记？ | 因为 他 的 桥 还 在 用 | 因为 皇帝 喜欢 他 / 因为 他 很 有钱 / 因为 他 的 后代 很 有名
+talk: Present an old building or bridge you know in a careful, written style, as if reading out a short text for a museum: when it was built, what makes it special, what it has lived through. Then the tutor asks you to say the same in everyday words.

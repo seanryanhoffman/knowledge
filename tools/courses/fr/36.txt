@@ -1,0 +1,71 @@
+name: Verbs and their little words
+goal: Put the right à, de or nothing after a verb, and the right pronoun in its place
+words: renoncer, parvenir, hésiter, méfier, obéir, résister, persuader, habituer, moquer, plonger, bassin, flotter, couler, trembler, respirer, souffle, profondeur, encourager, féliciter, débutant, vague, bonnet, tarder, apprentissage, vertige, inciter
+- Learn the verb with its word | When a second verb follows, the first one decides what stands between them: *à*, *de* or nothing. No rule tells you which, so learn *essayer de* and *réussir à* as one piece, the way you learned a noun with its article.
+t: with à | with de | with nothing
+t: apprendre à | essayer de | vouloir, pouvoir, devoir
+t: commencer à | arrêter de | aimer, préférer, détester
+t: réussir à, parvenir à | refuser de | espérer
+t: arriver à | oublier de | oser
+t: hésiter à | décider de | compter
+t: renoncer à | éviter de | faillir
+t: s'habituer à | accepter de | savoir
+t: tenir à | avoir envie de, avoir peur de | laisser, faire
+- English has a word, French has none | *Attendre le bus* (to wait for), *chercher ses clés* (to look for), *écouter la radio* (to listen to), *regarder la mer* (to look at), *demander l'addition* (to ask for), *payer le repas* (to pay for). Saying *j'attends pour le bus* is one of the most stubborn mistakes of English speakers.
+- French has a word, English has none | *Téléphoner à sa mère*, *répondre à une question*, *obéir à ses parents*, *résister à la tentation*, *plaire à quelqu'un*, *ressembler à son père*, *entrer dans une pièce*, *se souvenir de quelque chose*, *se servir d'un couteau*, *avoir besoin d'argent*, *changer de train*, *douter de tout*.
+- Two people in the sentence | You ask, forbid or allow *à* someone *de* do something: *J'ai demandé à Paul de venir*, *conseiller, dire, interdire, permettre, promettre, proposer à quelqu'un de*. Another group takes the person directly: *aider, encourager, inviter quelqu'un à* and *empêcher, persuader, convaincre, féliciter quelqu'un de*. So: *Je lui ai conseillé de partir*, but *Je l'ai encouragé à partir*.
+- One verb, two words, two meanings | Here the little word changes everything.
+t: this | means | and this | means
+t: penser à | have on your mind | penser de | have an opinion about
+t: finir de | finish doing | finir par | end up doing
+t: tenir à | care about, insist on | tenir de | take after
+t: manquer à | be missed by | manquer de | lack
+t: servir à | be used for | se servir de | use
+t: jouer à | play a game | jouer de | play an instrument
+- *Tu me manques* | *Manquer* works the other way round from "to miss". The one who is missed is the subject: *Tu me manques* (I miss you, literally "you are lacking to me"), *Paris lui manque* (He misses Paris). For a train it is as in English: *J'ai manqué le train*, or more often *j'ai raté le train*.
+- The right pronoun | For things and ideas, *à* + something is *y* and *de* + something is *en*: *J'y pense* (I'm thinking about it), *J'en ai besoin* (I need it), *Je m'en souviens*. For people, keep the preposition and use *moi, toi, lui, elle*: *Je pense à lui*, *J'ai besoin d'elle*. With *parler, répondre, téléphoner, plaire à* and most others, a person is simply *lui* or *leur*: *Je lui téléphone*.
+- In questions the word goes first | French does not end a question on a hanging preposition: *À quoi tu penses ?* (What are you thinking about?), *De quoi avez-vous besoin ?*, *À qui est-ce que tu parles ?* In easy speech you can also leave everything in its place: *Tu penses à quoi ?*
+d: Elle a réussi ___ ouvrir la porte. (one little word) | à | réussir à
+d: J'ai essayé ___ te joindre hier soir. (one little word) | de | essayer de
+d: Il refuse ___ répondre. (one little word) | de | refuser de
+d: Je n'arrive pas ___ dormir. (one little word) | à | arriver à: manage to
+d: Après des heures de discussion, on a fini ___ trouver une solution. (we ended up finding) | par | finir par
+d: Qu'est-ce que tu penses ___ ce film ? (one little word) | de | an opinion
+d: Il a demandé ___ sa sœur de l'aider. (one little word) | à | demander à quelqu'un de
+d: Son mari est mort, mais elle pense encore à ___. (him) | lui | a person after penser à
+d: Cette bague ? J'___ tiens beaucoup. (it) | y | tenir à, a thing
+d: Un dictionnaire ? Non, je n'___ ai pas besoin. (it) | en | avoir besoin de, a thing
+d: Je me souviens très bien ___ cette maison. (one little word) | de | se souvenir de
+d: I miss you. (tu) | Tu me manques | you are the subject
+d: I'm waiting for the bus. (attendre) | J'attends le bus / J'attends le car | no word for "for"
+d: What are you thinking about? (tu, penser) | À quoi tu penses / À quoi penses-tu / À quoi est-ce que tu penses / Tu penses à quoi | -
+d: She stopped smoking. (arrêter, fumer) | Elle a arrêté de fumer | -
+d: I advised Paul to wait. (conseiller, attendre) | J'ai conseillé à Paul d'attendre | -
+d: He encouraged me to continue. (encourager, continuer; a man speaking) | Il m'a encouragé à continuer | -
+d: I need you. (avoir besoin, tu) | J'ai besoin de toi | a person: de + toi
+f: present : convaincre, obéir, tenir, servir
+f: participles : convaincre, parvenir, résister, tenir
+read: Un bonnet rouge
+> Madeleine avait toujours eu peur de l'eau. À la plage, elle s'occupait des sacs pendant que les autres se baignaient. || Madeleine had always been afraid of water. At the beach she looked after the bags while the others went swimming.
+> Le jour de ses soixante-douze ans, elle a décidé d'apprendre à nager. Sa fille a essayé de la faire changer d'avis, mais elle a refusé de l'écouter. || On her seventy-second birthday she decided to learn to swim. Her daughter tried to make her change her mind, but she refused to listen to her.
+> À la piscine, le maître nageur s'appelait Karim. Il avait vingt-trois ans et il ne manquait pas de patience. || At the pool, the swimming teacher was called Karim. He was twenty-three and he had no lack of patience.
+> « Je ne vous demande pas de nager, a-t-il dit. Je vous demande d'entrer dans l'eau. » || "I'm not asking you to swim," he said. "I'm asking you to get into the water."
+> Elle a mis trois leçons à y entrer jusqu'aux épaules. Elle s'accrochait au bord, elle tremblait et elle en voulait à tout le monde. || It took her three lessons to get in up to her shoulders. She clung to the edge, she trembled and she was angry with everyone.
+> « À quoi pensez-vous ? » lui a demandé Karim. || "What are you thinking about?" Karim asked her.
+> « Au fond. » || "About the bottom."
+> « Alors pensez à autre chose. Parlez-moi de votre mari. » || "Then think about something else. Tell me about your husband."
+> Elle a commencé à raconter : le bal où ils s'étaient rencontrés, la moto qu'il avait accepté de vendre pour lui acheter une bague... || She began to tell him: the dance where they had met, the motorcycle he had agreed to sell to buy her a ring...
+> Madeleine tenait à finir son histoire. Elle ne s'est même pas aperçue que Karim avait retiré ses mains. || Madeleine was determined to finish her story. She didn't even notice that Karim had taken his hands away.
+> Elle flottait. || She was floating.
+> Elle a continué à venir tous les mardis. Elle a fini par traverser le bassin, lentement, avec son bonnet rouge, sans s'arrêter de parler. || She went on coming every Tuesday. In the end she swam across the pool, slowly, with her red cap, without ever ceasing to talk.
+> En juin, elle a demandé à Karim ce qu'il allait faire de ses vacances. Il a hésité à répondre. || In June she asked Karim what he was going to do with his vacation. He hesitated to answer.
+> Il rêvait d'aller voir sa sœur à Montréal, mais il avait trop peur de l'avion. || He dreamed of going to see his sister in Montreal, but he was too afraid of flying.
+> Madeleine a réfléchi. « Je ne vous demande pas de voler, a-t-elle dit. Je vous demande de monter dans l'avion. » || Madeleine thought about it. "I'm not asking you to fly," she said. "I'm asking you to get on the plane."
+> Il est parti en août. Pendant tout le vol, il a parlé à sa voisine d'une vieille dame au bonnet rouge. || He left in August. During the whole flight he talked to the woman next to him about an old lady with a red cap.
+q: Que faisait Madeleine à la plage ? | Elle gardait les sacs | Elle nageait loin / Elle lisait / Elle apprenait à nager
+q: Pourquoi Karim lui demande-t-il de parler de son mari ? | Pour qu'elle oublie sa peur | Parce qu'il le connaissait / Parce qu'il est curieux / Pour finir la leçon
+q: De quoi Madeleine ne s'est-elle pas aperçue ? | Que Karim ne la tenait plus | Que la leçon était finie / Que son mari était là / Que l'eau était froide
+q: De quoi Karim avait-il peur ? | De l'avion | De l'eau / De sa sœur / Des vieilles dames
+q: Qu'est-ce que Madeleine lui conseille ? | De monter dans l'avion | De rester en France / D'écrire à sa sœur / De prendre le bateau
+talk: Tell a friend about something you have always been afraid of. Say what you managed to do, what you gave up, who encouraged you and what you ended up doing.
+ok: Madeleine, Karim, Montréal, Paul

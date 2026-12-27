@@ -1,0 +1,94 @@
+name: Letters, forms and offices
+goal: Write a formal letter or email, fill in a form, and understand what an office is telling you
+words: महोदय, दस्तख़त, अर्ज़ी, आवेदक, पंजीकरण, सत्यापन, सत्यापित, संलग्न, उपर्युक्त, राजभाषा, खेद, स्थानांतरण, पात्रता, रिक्त, क्रमांक, अनुमोदन, अधीक्षक, निदेशालय, प्रयोजन, उपनाम, राष्ट्रीयता, अधिसूचना, औपचारिक, अनौपचारिक, आमंत्रण, निःशुल्क, अग्रिम, फ़ोटोकॉपी, आदरणीय, विलंब, सूचीबद्ध, अनुभाग, अनुसूची, पंजीकृत, कार्यालय, खंभा, नगरपालिका, त्रुटि
+- The frame of a formal letter | A letter to an office always has the same frame, and people notice when a piece is missing. The word for "yours" agrees with the writer: a man is *भवदीय*, a woman *भवदीया*.
+t: place | what you write | English
+t: top | सेवा में, | To: (literally "in the service of")
+t: subject | विषय: | Subject:
+t: greeting | महोदय, / महोदया, | Sir, / Madam,
+t: first words | सविनय निवेदन है कि ... | I respectfully beg to state that ...
+t: end | सधन्यवाद, | With thanks,
+t: above the name | भवदीय / भवदीया | Yours faithfully (a man / a woman)
+- Emails | *आदरणीय शर्मा जी* (respected) or *प्रिय अनिल जी* (dear) opens a letter to a person you know. *सादर* (respectfully) closes nearly every polite email. To friends you write *नमस्ते* and your name, or nothing at all. *सेवा में* in a private email sounds like a lawyer.
+- Asking on paper | The imperative with *-इए* is for talking. On paper *कृपया* goes with the *-एँ* form: *कृपया फ़ॉर्म भरें* (Please fill in the form). One step higher is *भरने की कृपा करें* (have the kindness to fill in), and *भरने का कष्ट करें* (take the trouble). A request in a letter is *आपसे अनुरोध है कि* plus the subjunctive: *आपसे अनुरोध है कि मुझे छुट्टी दी जाए* (I request that I be given leave).
+- Nobody does anything | Official Hindi hides the person behind the passive. The verb still agrees with the thing.
+t: on the notice | in plain words
+t: सूचित किया जाता है कि ... | हम बताते हैं कि ...
+t: आपका आवेदन प्राप्त हुआ। | हमें आपकी अर्ज़ी मिली।
+t: कार्रवाई की जाएगी। | हम कुछ करेंगे।
+t: प्रवेश वर्जित है। | अंदर मत आइए।
+t: शुल्क जमा किया जाना है। | आपको फ़ीस देनी है।
+- Small words in a suit | These pairs mean the same. Knowing them opens half of all notices.
+t: in speech | on paper | English
+t: और | तथा, एवं | and
+t: लेकिन | परंतु, किंतु | but
+t: इसलिए | अतः | therefore
+t: के बारे में | के संबंध में | about, regarding
+t: जल्दी | शीघ्र | soon, quickly
+t: देना | प्रदान करना | to give, to grant
+t: ऊपर लिखा हुआ | उपर्युक्त | the above
+t: साथ लगा हुआ | संलग्न | attached
+- Filling in a form | Most forms are in Hindi and English, but not all. In conversation the clerk uses English words himself: *यह फ़ॉर्म भरिए, दो फ़ोटो और आधार की फ़ोटोकॉपी लगाइए।*
+t: on the form | English
+t: नाम, उपनाम | first name, last name
+t: पिता / पति का नाम | father's / husband's name
+t: जन्मतिथि, जन्मस्थान | date of birth, place of birth
+t: लिंग: पुरुष / महिला / अन्य | sex: male / female / other
+t: स्थायी पता, वर्तमान पता | permanent address, present address
+t: दिनांक, हस्ताक्षर | date, signature
+t: लागू नहीं | not applicable
+- The language of the state | On 14 September 1949 the constituent assembly made Hindi in Devanagari the *राजभाषा* (official language) of the Indian union. English stayed in use beside it. That is why the day is Hindi Day, and why banks, stations and offices have signs in both. It is not the "national language" of India: the constitution names none, and saying so in Chennai starts an argument.
+d: ___, सविनय निवेदन है कि मैं कल कार्यालय नहीं आ सकूँगा। (Sir) | महोदय | -
+d: सधन्यवाद, ___, सुनीता वर्मा। (yours; the writer is a woman) | भवदीया | -
+d: कृपया अपना नाम साफ़ अक्षरों में ___। (लिखना, on paper) | लिखें | -एँ on paper, लिखिए in speech
+d: कृपया शीघ्र उत्तर देने ___ कृपा करें। (small word) | की | कृपा is feminine
+d: सूचित किया ___ है कि कार्यालय सोमवार को बंद रहेगा। (जाना) | जाता | -
+d: आपसे अनुरोध है कि मुझे दो दिन की छुट्टी दी ___। (जाना, a request) | जाए / जाये | subjunctive after अनुरोध है कि
+d: आपका पत्र ___ हुआ। (मिला, on paper) | प्राप्त | -
+d: शिकायत के संबंध में उचित कार्रवाई की ___। (जाना, future) | जाएगी / जायेगी | like कार्रवाई
+d: दो फ़ोटो आवेदन के साथ ___ हैं। (attached) | संलग्न | -
+d: ट्रेन दो घंटे ___ से चल रही है। (the formal word for "delay") | विलंब / विलम्ब | the word in station announcements
+d: "जन्मतिथि" का मतलब है वह दिन जब आप पैदा ___। (होना, past, आप) | हुए | -
+d: "इसलिए" को सरकारी पत्र में "___" लिखते हैं। (one word) | अतः / अत: | -
+d: Please fill in this form. (on paper, कृपया, फ़ॉर्म) | कृपया यह फ़ॉर्म भरें / कृपया ये फ़ॉर्म भरें / कृपया इस फ़ॉर्म को भरें / यह फ़ॉर्म कृपया भरें | -
+d: Admission is free. (प्रवेश, the formal word) | प्रवेश निःशुल्क है / प्रवेश नि:शुल्क है | -
+d: Thank you for your letter. (आप, पत्र, धन्यवाद) | आपके पत्र के लिए धन्यवाद / आपके पत्र के लिए बहुत धन्यवाद / आपके पत्र के लिए आपका धन्यवाद | -
+d: We regret that your application is incomplete. (हमें खेद है, आवेदन, अपूर्ण) | हमें खेद है कि आपका आवेदन अपूर्ण है | -
+f: subjunctive : भरना, लिखना, भेजना, देना
+f: cases : आवेदन, अर्ज़ी, कार्यालय, त्रुटि
+ok: विमला, विलम्ब, अत, भवदीय, भवदीया, सधन्यवाद, इए, एँ, सुनीता, नि
+read: खंभे की बत्ती
+> पहला पत्र || The first letter
+> सेवा में, अधीक्षक, बिजली विभाग, नगरपालिका कार्यालय। || To: The Superintendent, Electricity Department, Municipal Office.
+> विषय: गली नंबर चार की ख़राब बत्ती || Subject: The broken light in Lane Number Four
+> महोदय, सविनय निवेदन है कि हमारी गली के खंभे की बत्ती पिछले आठ महीनों से बंद है। || Sir, I respectfully beg to state that the light on the pole in our lane has been out for the past eight months.
+> अँधेरे के कारण दो बुज़ुर्ग गिर चुके हैं और एक साइकिल नाली में जा चुकी है। || Because of the darkness two elderly people have fallen and one bicycle has gone into the drain.
+> बच्चे शाम को खेल नहीं पाते, और मेरी बिल्ली ने भी घर से निकलना छोड़ दिया है। || The children cannot play in the evening, and even my cat has given up leaving the house.
+> अतः आपसे अनुरोध है कि बत्ती शीघ्र ठीक करवाने की कृपा करें। || I therefore request that you kindly have the light repaired soon.
+> सधन्यवाद, भवदीया, विमला वर्मा, सेवानिवृत्त शिक्षिका || With thanks, yours faithfully, Vimla Verma, retired teacher
+> कार्यालय का उत्तर || The reply of the office
+> महोदया, आपका आवेदन प्राप्त हुआ। खेद है कि वह अपूर्ण है, क्योंकि उसमें खंभे का क्रमांक नहीं दिया गया है। || Madam, your application has been received. We regret that it is incomplete, as it does not give the number of the pole.
+> आपका पत्र पंजीकृत कर लिया गया है और उपर्युक्त विषय अनुभाग तीन को भेज दिया गया है। || Your letter has been registered, and the above matter has been forwarded to Section Three.
+> क्रमांक के बिना कोई कार्रवाई नहीं की जा सकती। क्रमांक खंभे पर लिखा हुआ है। || Without a number no action can be taken. The number is written on the pole.
+> कृपया ध्यान दें कि जाँच रात को ही की जाए, क्योंकि दिन में सभी बत्तियाँ बंद रहती हैं। भवदीय, अधीक्षक || Please note that the inspection is to be made only at night, since in the daytime all lights are off. Yours faithfully, the Superintendent
+> दूसरा पत्र || The second letter
+> महोदय, आपके पत्र के लिए धन्यवाद। आपके नियम के अनुसार मैं तीन रात खंभे के नीचे खड़ी रही। || Sir, thank you for your letter. In accordance with your rule I stood under the pole for three nights.
+> पहली रात बारिश हुई, दूसरी रात मच्छरों ने काटा, और तीसरी रात पुलिस ने पूछा कि मैं वहाँ क्या कर रही हूँ। || The first night it rained, the second night the mosquitoes bit me, and the third night the police asked what I was doing there.
+> खेद है कि अँधेरे के कारण क्रमांक पढ़ा नहीं जा सका। || I regret that because of the darkness the number could not be read.
+> अतः निवेदन है कि कृपया कुछ दिनों के लिए बत्ती जला दी जाए, ताकि मैं क्रमांक पढ़ सकूँ। || I therefore request that the light kindly be switched on for a few days, so that I can read the number.
+> कार्यालय का दूसरा उत्तर || The second reply of the office
+> महोदया, आपके सुझाव पर विचार किया गया और उसे उचित पाया गया। || Madam, your suggestion was considered and found to be reasonable.
+> क्रमांक पढ़ने के प्रयोजन से बत्ती अस्थायी रूप से जला दी गई है। || For the purpose of reading the number, the light has been switched on temporarily.
+> क्रमांक प्राप्त होते ही बत्ती बंद कर दी जाएगी और मरम्मत का काम आरंभ किया जाएगा। || As soon as the number is received, the light will be switched off and the repair work will be started.
+> तीसरा पत्र || The third letter
+> महोदय, बत्ती पाँच दिनों से जल रही है। पूरी गली आपकी आभारी है, और बच्चे शाम को फिर बाहर खेलने लगे हैं। || Sir, the light has been burning for five days. The whole lane is grateful to you, and the children have begun to play outside again in the evening.
+> जहाँ तक क्रमांक का संबंध है, सूचित किया जाता है कि वह अभी पढ़ा जा रहा है। || As far as the number is concerned, you are hereby informed that it is still being read.
+> मेरी आयु और मेरी आँखों को देखते हुए इस कार्य में लगभग दस वर्ष लगने की संभावना है। || In view of my age and my eyes, this work is likely to take about ten years.
+> इस बीच यदि बत्ती जलती रहे, तो बड़ी कृपा होगी। || If in the meantime the light could stay on, it would be a great kindness.
+> विलंब के लिए खेद है। सादर, विमला वर्मा || I regret the delay. Respectfully, Vimla Verma
+q: विमला वर्मा ने पहला पत्र क्यों लिखा? | गली की बत्ती आठ महीने से बंद थी | उनकी साइकिल चोरी हो गई थी / उन्हें नौकरी चाहिए थी / उनके घर में बिजली नहीं थी
+q: कार्यालय ने पहले कुछ क्यों नहीं किया? | आवेदन में खंभे का क्रमांक नहीं था | आवेदन देर से पहुँचा था / शुल्क जमा नहीं हुआ था / अधीक्षक छुट्टी पर थे
+q: क्रमांक क्यों नहीं पढ़ा जा सका? | रात को वहाँ अँधेरा था | वह अँग्रेज़ी में लिखा था / खंभा टूट गया था / विमला वर्मा पढ़ नहीं सकती थीं
+q: बत्ती क्यों जलाई गई? | ताकि क्रमांक पढ़ा जा सके | ताकि बच्चे खेल सकें / क्योंकि मरम्मत पूरी हो गई थी / क्योंकि त्योहार आ रहा था
+q: विमला वर्मा क्रमांक क्यों नहीं भेजतीं? | भेजते ही बत्ती बंद कर दी जाएगी | वे उसे भूल गई हैं / वे अधीक्षक से नाराज़ हैं / वे शहर छोड़ रही हैं
+talk: You are at a counter in a government office because your application was sent back. Ask politely what is missing, have the official words explained in plain Hindi, and dictate a short letter that gets things moving.

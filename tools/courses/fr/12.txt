@@ -1,0 +1,62 @@
+name: Can, must, know
+goal: Ask for permission, say what you have to do and what you know
+words: pouvoir, devoir, savoir, connaître, falloir, conduire, nager, fumer, aider, réparer, chemin, code, mot de passe, permis de conduire, règle, possible, impossible, interdit, bibliothèque, paquet, apporter, frapper, camion, région
+- *Pouvoir*: can, may | *Pouvoir* says that something is possible or allowed. The next verb stays in its basic form: *Je peux venir demain* (I can come tomorrow). It is also the everyday way to ask permission: *Je peux entrer ?* (May I come in?). In very polite French you may hear *Puis-je ?* instead of *Je peux ?* The *v* in *ils peuvent* is pronounced (puhv).
+t: person | pouvoir | devoir
+t: je | peux | dois
+t: tu | peux | dois
+t: il, elle, on | peut | doit
+t: nous | pouvons | devons
+t: vous | pouvez | devez
+t: ils, elles | peuvent | doivent
+- *Devoir*: must, have to | *Je dois travailler* covers "I must work" and "I have to work". It can also be a guess, as in English: *Il doit être tard* (It must be late). With a sum of money it means "to owe": *Je te dois dix euros* (I owe you ten euros). That is why you ask in a café *Je vous dois combien ?* (How much do I owe you?).
+- Where *ne ... pas* goes | With two verbs, *ne* and *pas* stand around the first one: *Je ne peux pas dormir* (I can't sleep). Careful with *devoir*: *Tu ne dois pas venir* means "You must not come". For "You don't have to come" say *Tu n'es pas obligé de venir*, or *obligée* to a woman.
+- *Il faut*: it is necessary | *Il faut* never changes and names no person: *Il faut payer à la caisse* (You have to pay at the register), *Il ne faut pas fumer ici* (You mustn't smoke here). Use it for rules and general advice. With a noun it means that you need the thing: *Il faut du lait* (We need milk).
+- Two verbs for "to know" | *Savoir* is for facts and things you have learned. It is followed by *que*, *où*, *quand*, *comment*, *si* or another verb, or it stands alone: *Je sais où il habite* (I know where he lives). *Connaître* is to be familiar with a person, a place or a thing, and always needs a noun: *Je connais Marie*, *Tu connais Lyon ?*
+t: person | savoir | connaître
+t: je | sais | connais
+t: tu | sais | connais
+t: il, elle, on | sait | connaît
+t: nous | savons | connaissons
+t: vous | savez | connaissez
+t: ils, elles | savent | connaissent
+- "I can swim" is *savoir* | When "can" means "know how to", French uses *savoir*, with no word for "how": *Je sais nager*. *Je peux nager* means that nothing stops you: the pool is open, or your arm is better. English speakers often say *je peux* for both.
+- *Conduire* | *Conduire* (to drive) goes *je conduis*, *tu conduis*, *il conduit*, *nous conduisons*, *vous conduisez*, *ils conduisent*. *Elle sait conduire* (She can drive), but *Elle ne peut pas conduire ce soir* (She can't drive tonight), perhaps because she is drinking wine.
+d: Est-ce que je ___ ouvrir la fenêtre ? (pouvoir) | peux | asking permission
+d: Mes amis ___ rester ce soir. (pouvoir) | peuvent | -
+d: Nous ___ partir à six heures. (devoir) | devons | -
+d: Ils ne répondent pas. Ils ___ dormir. (devoir) | doivent | a guess: they must be asleep
+d: Il ___ remplir ce papier. (falloir) | faut | the only form in the present
+d: Tu ___ où sont mes clés ? (savoir or connaître) | sais | a fact, with où
+d: Vous ___ bien Paris ? (savoir or connaître) | connaissez | a place
+d: Ma fille a cinq ans et elle ___ lire. (savoir or pouvoir) | sait | she has learned how
+d: Je ne ___ pas cette chanson. (savoir or connaître) | connais | being familiar with something
+d: Can I pay by card? (par carte) | Je peux payer par carte ? / Est-ce que je peux payer par carte ? / Puis-je payer par carte ? | -
+d: I can't come tonight. | Je ne peux pas venir ce soir / Ce soir, je ne peux pas venir | ne and pas around the first verb
+d: Can you swim? (to a friend) | Tu sais nager ? / Est-ce que tu sais nager ? / Sais-tu nager ? | knowing how
+d: I have to work tomorrow. (devoir) | Je dois travailler demain / Demain, je dois travailler | -
+d: Do you know this restaurant? (vous) | Vous connaissez ce restaurant ? / Est-ce que vous connaissez ce restaurant ? / Connaissez-vous ce restaurant ? | -
+d: We don't know where he lives. (on) | On ne sait pas où il habite / On ne sait pas où il vit | a fact
+d: It must be late. (devoir) | Il doit être tard | a guess
+d: You must not smoke here. (vous, devoir) | Vous ne devez pas fumer ici | -
+f: present : pouvoir, devoir, savoir, connaître, conduire
+ok: Samir
+read: Madame Morel
+> Samir conduit un camion jaune. Ce matin, il doit apporter un paquet à madame Morel, dans un petit village de montagne. || Samir drives a yellow truck. This morning he has to take a package to Mrs. Morel, in a small mountain village.
+> Il ne connaît pas la région et son téléphone ne marche pas ici. Il faut demander le chemin. || He doesn't know the area and his phone doesn't work here. He has to ask the way.
+> Devant l'église, un vieux monsieur boit un café. || In front of the church, an old man is drinking coffee.
+> Samir: Bonjour, monsieur. Vous connaissez madame Morel ? || Samir: Hello, sir. Do you know Mrs. Morel?
+> Le monsieur: Bien sûr, mais quelle madame Morel ? Ici, tout le monde s'appelle Morel. || The man: Of course, but which Mrs. Morel? Here everybody is called Morel.
+> Samir regarde le paquet. Il ne peut pas lire le prénom. || Samir looks at the package. He can't read the first name.
+> Le monsieur: Vous devez demander à ma femme. Elle connaît tout le monde et elle sait tout. || The man: You have to ask my wife. She knows everyone and she knows everything.
+> Sa femme prend le paquet et réfléchit. || His wife takes the package and thinks.
+> La dame: Deux kilos... et ça sent le chocolat. C'est pour Jeanne Morel. Mais son mari ne doit pas savoir ! Vous pouvez laisser le paquet ici. || The lady: Two kilos... and it smells of chocolate. It's for Jeanne Morel. But her husband mustn't know! You can leave the package here.
+> Samir: Et madame Jeanne sait que son paquet est chez vous ? || Samir: And does Mrs. Jeanne know that her package is at your house?
+> La dame ouvre le paquet et prend un chocolat. || The lady opens the package and takes a chocolate.
+> La dame: Non, pas encore. Vous voulez un chocolat ? || The lady: No, not yet. Would you like a chocolate?
+q: What does Samir have to do? | Deliver a package | Visit his family / Buy chocolate / Repair a truck
+q: Why does he ask the way? | His phone doesn't work there | He has no truck / The road is closed / He can't read
+q: What is the problem with the name Morel? | Everybody in the village has it | Nobody knows it / It is the name of a shop / It is misspelled
+q: How does the lady guess whose package it is? | By its weight and smell | By the address / By the first name / She calls Jeanne
+q: What does she do at the end? | She eats some of the chocolate | She sends Samir away / She calls Jeanne's husband / She takes the package to Jeanne
+talk: You have just moved into an apartment building and meet a neighbor. Ask what you can and can't do there, what you have to know, and whether your neighbor knows a good doctor and a good bakery.

@@ -1,0 +1,64 @@
+name: Food and drink
+goal: Buy food, order in a café or restaurant, and say how much you want
+words: boire, vouloir, commander, pain, baguette, croissant, beurre, fromage, œuf, lait, viande, poulet, poisson, légume, fruit, pomme, tomate, pomme de terre, frites, salade, soupe, riz, pâte, sucre, sel, vin, bière, jus, verre, bouteille, kilo, gâteau, glace, chocolat, dessert, repas, petit-déjeuner, déjeuner, dîner, restaurant, serveur, addition, boulangerie, marché, peu, assez, trop, sans, bon appétit, banane, d'abord, ensuite, puis, service
+- Some: du, de la, de l', des | English can say "I'm eating bread" with no little word. French can't. An amount you don't count takes *du* (masculine), *de la* (feminine) or *de l'* (before a vowel); things you can count take *des*. It is "some", but you must say it even where English leaves it out: *Je mange du pain*.
+t: kind | French | English
+t: masculine | du pain, du fromage | bread, cheese
+t: feminine | de la viande, de la soupe | meat, soup
+t: before a vowel | de l'eau, de l'huile | water, oil
+t: several | des légumes, des frites | vegetables, fries
+- Some coffee or coffee in general | *Je bois du café* is about an amount: some coffee, now or every day. *J'aime le café* is about coffee as a whole. So verbs of liking, such as *aimer*, *adorer* and *détester*, take *le*, *la*, *les*, and eating, drinking, buying and wanting usually take *du*, *de la*, *des*. One portion can also be *un*: *un café*, *une bière*.
+- After no: just de | As with *un* and *une* in unit 6, *du*, *de la* and *des* shrink to *de* or *d'* after a negative: *Je ne mange pas de viande* (I don't eat meat), *Il n'y a plus d'eau* (There's no more water). But *le* stays: *Je n'aime pas le fromage*.
+- How much | After every word of quantity the link is plain *de* or *d'*, never *du* or *des*: *beaucoup de lait*, not "beaucoup du lait". *Un kilo de tomates*, *une bouteille d'eau* and *Combien de pommes ?* work the same way.
+t: French | English
+t: un peu de sucre | a little sugar
+t: assez de pain | enough bread
+t: beaucoup de fruits | a lot of fruit
+t: trop de sel | too much salt
+t: un verre de vin | a glass of wine
+- To want and to drink | *Vouloir* and *boire* change their middle, but the endings are nearly the usual ones. The forms for *je*, *tu* and *il* sound alike: *veux*, *veut* (vuh) and *bois*, *boit* (bwa).
+t: person | vouloir | boire
+t: je | veux | bois
+t: tu | veux | bois
+t: il, elle, on | veut | boit
+t: nous | voulons | buvons
+t: vous | voulez | buvez
+t: ils, elles | veulent | boivent
+- Ordering politely | *Je veux* sounds like a small child. Say *je voudrais* (zhuh voo-dreh), "I would like": *Bonjour, je voudrais une baguette, s'il vous plaît.* In a restaurant you will also hear *Je vais prendre le poulet* (I'll have the chicken). To pay, ask *L'addition, s'il vous plaît.* Call the server with *S'il vous plaît !* or *monsieur*, *madame*. *Garçon* is long out of date.
+- Meals and false friends | *Le petit-déjeuner* is breakfast, *le déjeuner* lunch and *le dîner* dinner; *déjeuner* and *dîner* are also verbs. On a French menu *l'entrée* is the starter, not the main course, which is *le plat*. The list of dishes is *la carte*, while *le menu* is a set meal at a fixed price. Before eating, people say *Bon appétit !*
+d: Je mange ___ pain. (some) | du | le pain
+d: Elle mange ___ salade. (some) | de la | la salade
+d: Vous avez ___ eau ? (some) | de l' | before a vowel
+d: On achète ___ légumes. (some) | des | -
+d: J'aime ___ fromage. (cheese in general) | le | liking takes le, la, les
+d: Je ne bois pas ___ café. (any) | de | du becomes de after pas
+d: un kilo ___ pommes (of) | de | -
+d: une bouteille ___ eau (of) | d' | not "de l'eau" after a quantity
+d: Tu ___ un café ? (vouloir) | veux | -
+d: Vous ___ un dessert ? (vouloir) | voulez | -
+d: Les enfants ___ une glace. (vouloir) | veulent | -
+d: Le matin, nous ___ du thé. (boire) | buvons | -
+d: I would like a coffee, please. (to a waiter) | Je voudrais un café, s'il vous plaît / S'il vous plaît, je voudrais un café / J'aimerais un café, s'il vous plaît | -
+d: The check, please. (to a waiter) | L'addition, s'il vous plaît / S'il vous plaît, l'addition | -
+d: I don't eat meat. | Je ne mange pas de viande / Je mange pas de viande | -
+d: She drinks a lot of water. | Elle boit beaucoup d'eau | beaucoup de
+d: There is too much salt in the soup. | Il y a trop de sel dans la soupe / Dans la soupe, il y a trop de sel | -
+d: We don't have any milk. (use on) | On n'a pas de lait / On a pas de lait | -
+f: present : vouloir, boire, manger
+read: Chez Gaston
+> Cliente: Bonjour. Je voudrais du poulet avec des frites, s'il vous plaît. || Customer: Hello. I would like some chicken with fries, please.
+> Serveur: Désolé, madame, il n'y a plus de poulet. || Waiter: Sorry, ma'am, there is no more chicken.
+> Cliente: Alors, je vais prendre du poisson. || Customer: Then I'll have some fish.
+> Serveur: Ah, nous n'avons pas de poisson le lundi. || Waiter: Ah, we don't have fish on Mondays.
+> Cliente: Et la soupe, elle est bonne ? || Customer: And the soup, is it good?
+> Serveur: Non. Il y a beaucoup trop de sel. || Waiter: No. There is far too much salt.
+> Cliente: Mais qu'est-ce que vous mangez, vous, à midi ? || Customer: But what do you eat at noon?
+> Serveur: Moi ? Je mange en face, chez Rosa. Il y a toujours du poulet, et un très bon gâteau au chocolat ! || Waiter: Me? I eat across the street, at Rosa's. There is always chicken, and a very good chocolate cake!
+> Cliente: Très bien. Alors, je vais chez Rosa. Merci, monsieur. || Customer: Very well. Then I'm going to Rosa's. Thank you, sir.
+> Serveur: Une minute, madame ! Je viens avec vous. || Waiter: One minute, ma'am! I'm coming with you.
+q: What does the customer want first? | Chicken and fries | Fish / Soup / Chocolate cake
+q: Why is there no fish? | It is Monday | It is too expensive / It is not good / There is too much salt in it
+q: What is wrong with the soup? | It is too salty | It is cold / There is none left / It has meat in it
+q: Where does the waiter eat? | At another restaurant | At home / In the kitchen / He never eats at noon
+q: What does the waiter do in the end? | He goes to Rosa's too | He brings the soup / He asks for the check / He calls Gaston
+talk: You are having lunch in a small French restaurant. Order a meal and something to drink, say what you don't eat, ask for a little of this and not too much of that, and pay.

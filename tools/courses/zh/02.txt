@@ -1,0 +1,71 @@
+name: To be or not to be
+goal: Say what you are and where you are from, say no, and ask yes-or-no questions
+words: 是, 不, 吗, 不是, 是不是, 中国, 中国人, 美国, 美国人, 英国, 日本, 韩国, 法国, 国家, 国, 外国, 外国人, 哪, 北京, 上海, 学生, 大学生, 医生, 司机, 警察, 服务员, 校长, 明星, 男, 女, 男人, 女人, 男生, 女生, 说, 中文, 汉语, 普通话, 英语, 英文, 外语, 语言, 懂, 明白, 知道, 忙, 累, 难, 容易, 不好, 真的, 客气, 聪明, 天, 日, 中, 东, 南, 西, 北
+- *是* joins two nouns | *是* (shì) is "am", "is" and "are" in one word, because Chinese verbs never change. Put it between two nouns: *我 是 学生* (wǒ shì xuésheng, I'm a student). There is no word for "a".
+t: Chinese | pinyin | English
+t: 我 是 美国人。 | wǒ shì Měiguórén | I'm American.
+t: 你 是 老师。 | nǐ shì lǎoshī | You're a teacher.
+t: 她 是 医生。 | tā shì yīshēng | She's a doctor.
+t: 他们 是 中国人。 | tāmen shì Zhōngguórén | They're Chinese.
+- No *是* before an adjective | English says "I am busy", but Chinese says *我 很 忙* (wǒ hěn máng), with *很* where English has "am". *我 是 忙* is the most common beginner's mistake. Use *是* only when a noun follows: a teacher, an American, David.
+- *不* says no | Put *不* (bù) right before the word you deny: *我 不 是 老师* (wǒ bù shì lǎoshī, I'm not a teacher), *我 不 忙* (wǒ bù máng, I'm not busy). With *不* you don't need *很*. Three lifesavers: *我 不 懂* (wǒ bù dǒng, I don't understand), *我 不 知道* (wǒ bù zhīdào, I don't know) and *中文 不 难* (Zhōngwén bù nán, Chinese isn't hard).
+- *不* changes its tone | Two falling tones in a row would sound harsh. So before another fourth tone, *不* rises to the second tone: bú. The pinyin in this course and in dictionaries still says bù, so make the change yourself.
+t: Chinese | spelled | said
+t: 不 是 not to be | bù shì | bú shì
+t: 不 对 not right | bù duì | bú duì
+t: 不客气 you're welcome | bù kèqi | bú kèqi
+t: 不 忙 not busy | bù máng | bù máng, no change
+t: 不 好 not good | bù hǎo | bù hǎo, no change
+- *吗* makes a question | Add *吗* (ma) to the end of a statement and it becomes a yes-or-no question. Nothing else moves: *你 是 学生。* (You're a student.) *你 是 学生 吗？* (nǐ shì xuésheng ma, Are you a student?) Chinese has no single word for "yes" or "no". Repeat the verb instead: *是* (yes, I am) or *不 是* (no, I'm not); *你 忙 吗？* is answered with *很 忙* or *不 忙*. *对* (duì, right) also works to agree.
+- Countries and people | Country plus *人* (rén, person) is the person: *中国* (Zhōngguó, China), *中国人*. Ask *你 是 哪 国 人？* (nǐ shì nǎ guó rén), "you are which country's person?" Cities work the same way: *北京 人* (Běijīng rén, someone from Beijing). Many names pair a sound with a nice meaning: *美国* (Měiguó, America) reads as "beautiful country".
+t: country | person | English
+t: 英国 (Yīngguó) | 英国人 | Britain, British
+t: 法国 (Fǎguó) | 法国人 | France, French
+t: 日本 (Rìběn) | 日本人 | Japan, Japanese
+t: 韩国 (Hánguó) | 韩国人 | South Korea, Korean
+- Sound: a puff of air or none | English "b" uses the voice. Pinyin b, d and g don't: they are the p in "spy", the t in "sty" and the k in "sky". Pinyin p, t and k have a strong puff. Hold a hand in front of your mouth: you should feel air for the second row of each pair and none for the first.
+t: pinyin | like | example
+t: b | the p in "spy" | 不 (bù), not
+t: p | the p in "pie", with more air | 朋友 (péngyou), friend
+t: d | the t in "sty" | 懂 (dǒng), to understand
+t: t | the t in "tie", with more air | 他 (tā), he
+t: g | the k in "sky" | 国 (guó), country
+t: k | the k in "kite", with more air | 客气 (kèqi), polite
+- Characters: strokes, and seven to know | Each character has a fixed number of strokes, written from top to bottom and from left to right. Some began as pictures or simple ideas. *人* is a person walking. *大* (dà, big) is a person with arms spread wide, and *天* (tiān, sky) adds a line above. 口 (kǒu) is a mouth. *中* (zhōng, middle) is a box with a line through its middle, and *国* is a piece of jade, 玉, inside a border. *日* (rì) is the sun, and 本 (běn) is a tree, 木, with its root marked. So *中国* is the middle country, and *日本* is where the sun has its root.
+d: 我 ___ 美国人。 (am) | 是 | one word for am, is and are
+d: 我 ___ 忙。 (I'm not busy.) | 不 | no 是 before an adjective
+d: 你 是 学生 ___？ (Are you a student?) | 吗 | the only change is at the end
+d: 他 是 中国 ___。 (He's Chinese.) | 人 | country + 人
+d: 你 是 ___ 国 人？ (which) | 哪 | -
+d: 我 ___ 中文。 (speak) | 说 / 讲 | -
+d: 他 ___ 是 老师。 (He's not a teacher.) | 不 | said bú before 是
+d: 她 ___ 是 医生。 (She's a doctor too.) | 也 | 也 stands before the verb
+d: She is a doctor. | 她 是 医生 / 她 是 大夫 | no word for "a"
+d: I'm not a teacher. | 我 不是 老师 | -
+d: Are you a student? (one friend) | 你 是 学生 吗 / 你 是不是 学生 | -
+d: I'm busy. | 我 很 忙 / 我 忙 | 很, not 是
+d: Are you tired? (one friend) | 你 累 吗 / 你 累 不 累 | -
+d: I don't know. | 我 不 知道 / 不 知道 | -
+d: I don't understand. (use 懂) | 我 不 懂 / 不 懂 | -
+d: Right! (you agree) | 对 / 没错 / 对 的 | -
+d: They're not American. (a group of men and women) | 他们 不是 美国人 | -
+f: pinyin : 中国, 美国, 学生, 医生, 知道, 朋友
+ok: 安娜[Ānnà]
+read: 你 是 哪 国 人？
+> 大卫: 你好！ 你 是 北京 人 吗？ || David: Hello! Are you from Beijing?
+> 安娜: 不是。 || Anna: No.
+> 大卫: 你 是 上海 人 吗？ || David: Are you from Shanghai?
+> 安娜: 也 不是。 我 不是 中国人。 || Anna: Not that either. I'm not Chinese.
+> 大卫: 对不起，我 不 懂。 你 是 哪 国 人？ || David: Sorry, I don't understand. What country are you from?
+> 安娜: 我 是 法国人。 你 呢？ 你 也 是 法国人 吗？ || Anna: I'm French. And you? Are you French too?
+> 大卫: 不是，我 是 美国人。 我 叫 大卫，我 是 学生。 || David: No, I'm American. My name is David, I'm a student.
+> 安娜: 我 叫 安娜，很 高兴 认识 你。 大卫，你 累 吗？ || Anna: My name is Anna, nice to meet you. David, are you tired?
+> 大卫: 很 累！ 中文 很 难。 || David: Very tired! Chinese is hard.
+> 安娜: 我 说 英语。 我们 说 英语，好 吗？ || Anna: I speak English. Let's speak English, OK?
+> 大卫: 不 好！ 我们 说 中文！ || David: No! We're speaking Chinese!
+q: Where is Anna from? | France | Beijing / Shanghai / The US
+q: Why is David surprised? | He took her for someone from China | She knows his name / She speaks no Chinese / She is a teacher
+q: How does David feel? | Tired | Busy / Angry / Bored
+q: What does Anna offer? | To speak English | To teach him French / To speak more slowly / To go home
+q: What does David want to do at the end? | Go on in Chinese | Switch to English / Say goodbye / Learn French
+talk: You start talking to someone in line at a cafe in Shanghai. Find out by yes-or-no questions where they are from and whether they are a student, and answer the same questions about yourself.

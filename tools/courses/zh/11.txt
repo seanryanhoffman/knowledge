@@ -1,0 +1,65 @@
+name: Done: a verb with 了
+goal: Say what you did, what you didn't do, and what you haven't done yet
+words: 刚才, 上周, 上次, 上个月, 丢, 忘, 忘记, 听到, 收到, 接, 打扫, 完成, 结束, 决定, 参加, 比赛, 赢, 输, 拍照, 感冒, 突然, 消息, 门口, 邻居, 一会儿, 害怕
+- 了 after the verb: it's done | Chinese verbs have no past form. To say that an action is finished, put *了* right after the verb: *我 买 了 三 本 书。* (I bought three books.) It is a light little syllable that leans on the verb. Think of it as "done", not as "past": it says that the action was carried out.
+- Didn't: 没, and then no 了 | For something that did not happen, put *没* or *没有* before the verb and drop *了*: *我 没 买 票。* (I didn't buy a ticket.) Not done means there is nothing for *了* to mark, so *我 没 买 了 票* is wrong. This is a common mistake of English speakers. Never use *不* here: *我 不 买 票* means "I'm not buying a ticket" or "I won't".
+t: what you say | what it means
+t: 他 买 了 一 张 票。 | He bought a ticket.
+t: 他 没 买 票。 | He didn't buy a ticket.
+t: 他 买 票 了 吗？ | Did he buy a ticket?
+t: 他 买 票 了 没有？ | Did he buy a ticket or not?
+t: 他 还 没 买 票。 | He hasn't bought a ticket yet.
+- Where 了 stands | If the thing has a number or a description with it, *了* follows the verb: *我 喝 了 两 杯 茶。* (I drank two cups of tea.) If it is just a bare word, *了* usually goes to the end of the sentence: *我 买 票 了。* (I bought the ticket.) *我 买 了 票* sounds unfinished, as if you were about to go on: I bought the ticket, and then ...
+- Not yet | *还 没* before the verb is "not yet". People often add *呢* at the end: *我 还 没 吃饭 呢。* (I haven't eaten yet.) As a short answer to "Did you ...?" say *没有* or *还 没 呢*.
+- Many sentences about the past have no 了 | *了* belongs to single finished actions. States, feelings and habits do without it, even when they are long over: *昨天 很 冷。* (Yesterday was cold.) *去年 我 常常 去 游泳。* (Last year I often went swimming.) *我 以前 在 上海 工作。* (I used to work in Shanghai.) A time word such as *昨天* already says when. So don't add *了* every time English has a past tense.
+- First this, then that | *了* also marks the first of two steps, even in the future: *我 下 了 课 就 去 找 你。* (I'll come and see you as soon as class is over.) A word such as *下课* or *吃饭* opens up to let *了* in: *下 了 课*, *吃 了 饭*. The *就* before the second verb says that it follows right away.
+- Sound: the vowel that isn't written | Pinyin shortens three endings, and the letter that is left out still has to be heard. -iu is really i-o-u: *六* (liù) sounds like "lee-oh" said in one beat. -ui is u-e-i: *水* (shuǐ) is close to "shway". -un is u-e-n: *春* (chūn) is "choo-un", not "choon". (After j, q, x and y it is ü plus n: *云*, yún, cloud.) You hear the hidden vowel best in the third and fourth tones.
+t: ending | say | words
+t: -iu | i-o-u | 丢 (diū), to lose; 就 (jiù), then; 酒 (jiǔ), alcohol
+t: -ui | u-e-i | 对 (duì), right; 贵 (guì), expensive; 会 (huì), can
+t: -un | u-e-n | 困 (kùn), sleepy; 春 (chūn), spring
+- Characters: pairs that look alike | Some of the most common characters differ by a single stroke. Don't try to remember the whole picture, look for the one place where the two differ. *了* has no arms, *子* (child) stretches them out. *买* and *卖* mean the opposite of each other: the seller has a *十* on top, as if to show the goods.
+t: this one | that one | where to look
+t: 买 mǎi, to buy | 卖 mài, to sell | 十 on top
+t: 问 wèn, to ask | 间 jiān, between, a room | in the door 门: a mouth 口 or the sun 日
+t: 找 zhǎo, to look for | 我 wǒ, I | the stroke at the top left
+t: 千 qiān, thousand | 干 gàn, to do | the top stroke: slanting or straight
+t: 牛 niú, cow | 午 wǔ, noon (下午) | the cow's stroke sticks out at the top
+t: 已 yǐ, already (已经) | 己 jǐ, self (自己) | the left stroke: 已 starts higher up
+d: 我 昨天 ___ 一 件 衣服。 (bought) | 买 了 | verb + 了
+d: 我 喝 ___ 两 杯 咖啡。 (it's done) | 了 | -
+d: 他 昨天 ___ 来。 (didn't) | 没 / 没有 | 没 for what did not happen, never 不
+d: 我 买 票 了，她 ___ 票。 (买: didn't buy) | 没 买 / 没有 买 | no 了 after 没
+d: 你 做 作业 了 ___？ (makes it a yes-no question) | 吗 / 没有 / 没 | -
+d: 我 ___ 没 吃饭 呢。 (yet) | 还 | 还 没 ... 呢
+d: 去年 我 常常 ___ 那 家 饭馆。 (went to) | 去 | a habit, so no 了
+d: 下 ___ 课，我们 去 打球 吧。 (first one thing, then the other) | 了 | done before the next thing starts
+d: I drank two cups of tea. | 我 喝 了 两 杯 茶 | -
+d: He didn't go to work yesterday. (上班) | 他 昨天 没 上班 / 昨天 他 没 上班 / 他 昨天 没有 上班 / 昨天 他 没有 上班 / 他 昨天 没 去 上班 / 昨天 他 没 去 上班 / 他 昨天 没有 去 上班 / 昨天 他 没有 去 上班 | -
+d: She bought three tickets. (张) | 她 买 了 三 张 票 | a number, so 了 goes right after the verb
+d: Yesterday was very cold. | 昨天 很 冷 / 昨天 非常 冷 / 昨天 天气 很 冷 | a state, so no 了
+d: I haven't eaten yet. (吃饭) | 我 还 没 吃饭 / 我 还 没有 吃饭 / 我 还 没 吃饭 呢 / 我 还 没有 吃饭 呢 | -
+d: Did you find your phone? (找到) | 你 找到 手机 了 吗？ / 你 找到 你 的 手机 了 吗？ / 你 找到 手机 了 没有？ / 你 找到 你 的 手机 了 没有？ / 你 的 手机 找到 了 吗？ / 你 手机 找到 了 吗？ / 手机 找到 了 吗？ / 你 找到 了 手机 吗？ / 你 找到 了 你 的 手机 吗？ | -
+d: He took a lot of photos. (拍) | 他 拍 了 很 多 照片 / 他 拍 了 好多 照片 / 他 拍 了 许多 照片 | -
+d: As soon as I finish work, I'm going home. (下班 with 了, 就) | 我 下 了 班 就 回家 / 下 了 班 我 就 回家 / 下 了 班 就 回家 | 下班 opens up: 下 了 班
+f: measure words : 衣服, 票, 照片, 书
+f: pinyin : 丢, 贵, 春天, 买, 卖
+read: 奶奶 的 手机
+ok: 小明[Xiǎomíng]
+> 昨天 上午，奶奶 去 了 超市。她 买 了 鱼、鸡蛋 和 苹果。 || Yesterday morning Grandma went to the supermarket. She bought fish, eggs and apples.
+> 回家 以后，她 做 了 午饭，吃 了 饭，睡 了 一会儿。 || After she got home she made lunch, ate and slept for a while.
+> 下午 三 点，她 突然 给 我 打 了 一 个 电话。 || At three in the afternoon she suddenly gave me a call.
+> 奶奶: 小明，我 的 手机 丢 了！ || Grandma: Xiaoming, I've lost my phone!
+> 小明: 您 找 了 没有？ || Xiaoming: Have you looked for it?
+> 奶奶: 找 了！我 找 了 厨房、客厅 和 卧室，都 没有。 || Grandma: I have! I looked in the kitchen, the living room and the bedroom, and it isn't in any of them.
+> 小明: 您 问 超市 了 吗？ || Xiaoming: Did you ask the supermarket?
+> 奶奶: 还 没 问 呢。上次 我 的 钱包 丢 了，他们 帮 我 找到 了。 || Grandma: I haven't asked yet. Last time I lost my wallet, and they found it for me.
+> 小明: 等 一下，奶奶。您 现在 用 什么 打电话？ || Xiaoming: Wait a second, Grandma. What are you calling with right now?
+> 奶奶 没 说话。过[guò] 了 一会儿，她 笑 了。 || Grandma didn't say anything. After a while she laughed.
+> 奶奶: 小明，谢谢 你！我 的 手机 找到 了！ || Grandma: Xiaoming, thank you! I've found my phone!
+q: What did Grandma do in the morning? | She went shopping | She called the supermarket / She slept / She visited Xiaoming
+q: Why does she call? | She thinks she has lost her phone | She has lost her wallet / She needs help with lunch / She wants to go shopping
+q: Has she asked at the supermarket? | No, not yet | Yes, they found the phone / Yes, but nobody answered / No, because it is closed
+q: What did the supermarket people do last time? | They found her wallet | They found her phone / They called Xiaoming / They sold her a phone
+q: Where was the phone? | In her hand | In the kitchen / At the supermarket / In the bedroom
+talk: A friend calls in the evening and asks about your day. Tell them what you did, what you bought and ate, and what you didn't do or haven't done yet, then ask about theirs.

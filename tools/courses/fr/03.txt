@@ -1,0 +1,68 @@
+name: To be: être
+goal: Say who and how you are, where you are from and what you do
+words: être, il, elle, ils, elles, nous, où, petit, grand, jeune, content, heureux, triste, fatigué, malade, gentil, sérieux, intelligent, prêt, seul, américain, espagnol, italien, allemand, canadien, étudiant, professeur, médecin, journaliste, France, États-Unis, Angleterre, Espagne, Italie, Allemagne, pays, ville, ici, là, avec, élève, important, difficile, certain, dernier
+- To be: être | The verb you will use most is as irregular as the English one, so learn it by heart, out loud. Note the sounds: *es* and *est* are both just (eh), and in *vous êtes* the s of *vous* comes back as a z.
+t: person | être | sound | meaning
+t: je | suis | zhuh swee | I am
+t: tu | es | tü eh | you are (one friend)
+t: il, elle | est | eel eh, el eh | he, she, it is
+t: nous | sommes | noo som | we are
+t: vous | êtes | voo-zet | you are (polite, or several)
+t: ils, elles | sont | eel sohⁿ, el sohⁿ | they are
+- He, she, it, they | French has no word for "it". A thing is *il* or *elle*, following its gender: *Où est la clé ? Elle est sur la table.* (Where is the key? It's on the table.) In the plural it is *ils* or *elles*, which sound just like *il* and *elle* before a consonant. *Elles* is for women or feminine things only. One man among ten women makes the group *ils*.
+- Where you are from, where you are | *De* is "from": *Je suis de Boston*, *Elle est d'Atlanta*. Ask *Vous êtes d'où ?* (You're from where?) For "in" and "to" the word depends on the place. A city takes *à*. A feminine country, which is nearly every one that ends in *-e*, takes *en* (but it is *au Mexique*). A masculine one takes *au* (oh), and a plural one *aux*.
+t: place | word | example
+t: city | à | à Paris, à New York
+t: feminine country | en | en France, en Italie
+t: masculine country | au | au Canada, au Japon
+t: plural country | aux | aux États-Unis (oh-zay-ta-zü-nee)
+- Adjectives agree | An adjective takes the gender and number of its noun: normally *-e* for the feminine and *-s* for the plural. The *-s* is silent, but the *-e* wakes up the consonant before it, so you can hear a woman: *il est content* (kohⁿ-tahⁿ), *elle est contente* (kohⁿ-tahⁿt). If the adjective already ends in *-e*, nothing changes: *il est jeune*, *elle est jeune*, *il est malade*, *elle est malade*.
+t: who | petit (small) | sound
+t: he, it | il est petit | puh-tee
+t: she, it | elle est petite | puh-teet
+t: they, men or mixed | ils sont petits | puh-tee
+t: they, women | elles sont petites | puh-teet
+- Other feminines | Some endings change more. In the pairs with *-n*, the masculine goes through the nose and the feminine has a real n: *américain* is (a-may-ree-kaⁿ), *américaine* is (a-may-ree-ken). An adjective in *-é* sounds the same for men and women: *fatigué*, *fatiguée*.
+t: masculine | feminine | meaning
+t: heureux (uh-ruh) | heureuse (uh-ruhz) | happy
+t: canadien (ka-na-dyaⁿ) | canadienne (ka-na-dyen) | Canadian
+t: bon (bohⁿ) | bonne (bon) | good
+t: gentil (zhahⁿ-tee) | gentille (zhahⁿ-tee-y) | kind
+t: actif (ak-teef) | active (ak-teev) | active
+t: étranger (ay-trahⁿ-zhay) | étrangère (ay-trahⁿ-zhehr) | foreign
+- Nationalities | They are ordinary adjectives with a small letter: *Je suis américain*, or *américaine* for a woman; *Il est allemand*, *Elle est allemande*. Languages are small too: *le français*. Only the person as a noun has a capital: *un Américain*, *une Française*.
+- Jobs have no "a" | Say *Je suis professeur* (I'm a teacher), *Elle est médecin* (She's a doctor). English speakers add *un* here, and it sounds wrong. The little word comes back after *c'est*, above all when you describe the person: *C'est un médecin. C'est un bon médecin.* (He's a good doctor.)
+d: Je ___ fatigué. (être) | suis | -
+d: Vous ___ d'où ? (être) | êtes | -
+d: Nous ___ à Paris. (être) | sommes | -
+d: Tu ___ étudiant ? (être) | es | sounds like est
+d: Les clés ___ sur la table. (être) | sont | several keys
+d: Où est la voiture ? — ___ est dans le jardin. (it) | Elle | la voiture
+d: Léa est ___. (petit) | petite | now you hear the t
+d: Anna est ___. (américain) | américaine | -
+d: Paul et Marie sont ___. (grand) | grands | a mixed group is masculine
+d: Sophie est ___. (heureux) | heureuse | -eux becomes -euse
+d: Ils sont ___ États-Unis. (in) | aux | a plural country
+d: I am American. (a woman is writing) | Je suis américaine | small letter
+d: He is a teacher. (start with il) | Il est professeur / Il est prof / Il est enseignant | no un with a job
+d: The house is small. | La maison est petite | -
+d: We are in France. (use nous) | Nous sommes en France | feminine country: en
+d: Are you from Lyon? (to a stranger) | Vous êtes de Lyon ? / Êtes-vous de Lyon ? / Est-ce que vous êtes de Lyon ? | -
+d: They are young and tired. (two women) | Elles sont jeunes et fatiguées / Elles sont fatiguées et jeunes | -
+f: present : être
+ok: Atlanta, Nobel, Voltaire
+read: Qui est-ce ?
+> Elle est jeune, sérieuse et très intelligente. Elle s'appelle Maria. || She is young, serious and very intelligent. Her name is Maria.
+> Elle est de Varsovie, en Pologne, mais elle est étudiante à Paris. || She is from Warsaw, in Poland, but she is a student in Paris.
+> La chambre est petite et froide. Maria est souvent seule, mais elle est contente. || The room is small and cold. Maria is often alone, but she is happy.
+> Pierre est français. Il est physicien, et Maria est physicienne aussi. Voilà un grand amour ! || Pierre is French. He is a physicist, and Maria is a physicist too. There you have a great love!
+> Le laboratoire est vieux. Ils sont toujours fatigués, mais ils sont heureux. || The laboratory is old. They are always tired, but they are happy.
+> En 1903, ils sont prix Nobel de physique. C'est la première femme prix Nobel ! || In 1903 they are Nobel Prize winners in physics. She is the first woman to win a Nobel Prize!
+> Aujourd'hui, ils sont au Panthéon, à Paris, avec Victor Hugo et Voltaire. || Today they are in the Panthéon, in Paris, with Victor Hugo and Voltaire.
+> Qui est-ce ? C'est Marie Curie. || Who is it? It's Marie Curie.
+q: Where is Maria from? | Warsaw | Paris / Lyon / Berlin
+q: What is her room like? | Small and cold | Big and old / Small and pretty / Warm
+q: What does Pierre do? | He is a physicist | He is a doctor / He is a writer / He is a student
+q: What is special about 1903? | She becomes the first woman with a Nobel Prize | She arrives in Paris / She meets Pierre / She dies
+q: Where are Marie and Pierre Curie now? | In the Panthéon | In Warsaw / In a laboratory / In a museum in Lyon
+talk: You are at a dinner in Paris where everyone comes from another country. Say who you are, where you are from and what you do, and ask the person next to you; then describe a friend you both know.

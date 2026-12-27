@@ -1,0 +1,62 @@
+name: It is made, it was built: the passive
+goal: Say what is done without naming who does it, and say that you just can't
+words: सरकार, राष्ट्रीय, संविधान, झंडा, तिरंगा, निर्माण, स्थापित, गिरफ़्तार, लागू, प्रकाशित, आयोजित, रद्द, द्वारा, विवाह, परंपरा, रिवाज, मूर्ति, सामग्री, उत्पादन, मृत्यु, बादशाह, युद्ध, सेना, विमान, बम, मुख्य, दिखाई, ढेर, ओर, ऐतिहासिक, सदी, शताब्दी, सन्, पुस्तक, संगमरमर, मज़दूर, सुरक्षा, अंग्रेज़
+- How it is made | Take the short past of the verb and add *जाना* (to go) in the time you need: *बेचा जाता है* (is sold), *बेचा गया* (was sold). The thing is now the center of the sentence, and both parts agree with it: *यहाँ चाय बेची जाती है* (Tea is sold here), *यहाँ अख़बार बेचे जाते हैं* (Newspapers are sold here).
+- Through all the times | Only *जाना* changes, so you already know all these forms.
+t: when | example | English
+t: usually | हिंदी यहाँ भी बोली जाती है। | Hindi is spoken here too.
+t: right now | सड़क बनाई जा रही है। | The road is being built.
+t: past | यह पुल 1932 में बनाया गया। | This bridge was built in 1932.
+t: future | नतीजा कल बताया जाएगा। | The result will be announced tomorrow.
+t: should | यह काम आज किया जाना चाहिए। | This job should be done today.
+- When to use it | Use it when the doer is unknown, obvious or unimportant: in the news, in rules, in recipes, in history. English says "The glass was broken by Rahul" quite easily, Hindi doesn't. If you know who did it, say so: *राहुल ने गिलास तोड़ा*. "By" in writing is *द्वारा* or *के द्वारा*: *सरकार द्वारा* (by the government).
+- People with को | If a person is caught, called or stopped, the person often keeps *को*, and the verb stands still in the *-ā* form: *चोर को पकड़ा गया* (The thief was caught), *मुझे नहीं बुलाया गया* (I wasn't invited). *चोर पकड़ा गया* is just as right.
+- It is said | *कहा जाता है कि* (it is said that) opens legends and rumors, *माना जाता है कि* (it is believed that) sounds more like a newspaper. In talk you simply say *लोग कहते हैं कि*. On signs you will read *मना है* (forbidden): *यहाँ फ़ोटो लेना मना है* (No photos).
+- I just can't: मुझसे नहीं होता | With *से* and *नहीं* the same form says that you can't bring yourself to do something, or your body won't let you: *मुझसे यह खाना नहीं खाया जाता* (I can't get this food down), *दादा जी से चला नहीं जाता* (Grandpa can't walk). It works even with verbs that have no object. *मुझसे रहा नहीं गया* means "I couldn't help myself".
+- It opened by itself | Many verbs come in pairs, and the one without a doer is what English often says with a passive. *दरवाज़ा खुला* (The door opened) names no one, *दरवाज़ा खोला गया* tells you that someone did it. *मुझसे गिलास टूट गया* is a polite confession: it broke, and I was there.
+t: it happens | someone does it
+t: खुलना, to open | खोलना, to open something
+t: बनना, to be made | बनाना, to make
+t: टूटना, to break | तोड़ना, to break something
+t: जलना, to burn | जलाना, to burn something
+t: रुकना, to stop | रोकना, to stop someone
+d: भारत में कई भाषाएँ ___ जाती हैं। (बोलना) | बोली | feminine, several: only हैं is nasal
+d: इस दुकान में पुराने सिक्के ___ जाते हैं। (बेचना) | बेचे | masculine, several
+d: यह मंदिर पाँच सौ साल पहले बनाया ___ था। (जाना) | गया | -
+d: अगले साल यहाँ एक अस्पताल बनाया ___। (जाना: future) | जाएगा | -
+d: अभी इस सड़क की मरम्मत की जा ___ है। (right now) | रही | मरम्मत is feminine
+d: कल रात चोर को ___ गया। (पकड़ना) | पकड़ा | को, so the verb stands still
+d: मुझे पार्टी में नहीं बुलाया ___। (जाना: past) | गया | I wasn't invited
+d: ___ जाता है कि यह महल एक रानी के लिए बना था। (कहना: it is said) | कहा | -
+d: यह फ़ॉर्म काले पेन से भरा जाना ___। (should) | चाहिए | -
+d: ___ इतनी मिर्च नहीं खाई जाती। (मैं: I just can't) | मुझसे | से and नहीं
+d: दादा जी से अब तेज़ चला नहीं ___। (जाना: he can't) | जाता | no object: masculine
+d: अचानक दरवाज़ा अपने आप ___। (खुलना or खोलना, short past) | खुला / खुल गया | nobody did it
+d: माफ़ कीजिए, गिलास ___ टूट गया। (I didn't mean to: मैं) | मुझसे | a polite confession
+d: Hindi is spoken here. (यहाँ first) | यहाँ हिंदी बोली जाती है | हिंदी is feminine
+d: This letter was written in 1950. (चिट्ठी) | यह चिट्ठी 1950 में लिखी गई / यह चिट्ठी 1950 में लिखी गई थी / ये चिट्ठी 1950 में लिखी गई / ये चिट्ठी 1950 में लिखी गई थी | -
+d: The match was canceled. (मैच, रद्द करना) | मैच रद्द किया गया / मैच रद्द कर दिया गया / मैच रद्द किया गया था / मैच रद्द कर दिया गया था | -
+d: Shoes are not worn here. (यहाँ first; जूते, पहनना) | यहाँ जूते नहीं पहने जाते / यहाँ जूते नहीं पहने जाते हैं | हैं may drop out after नहीं
+d: I just couldn't sleep all night. (मैं, रात भर, सोना) | मुझसे रात भर सोया नहीं गया / मुझसे रात भर नहीं सोया गया / रात भर मुझसे सोया नहीं गया / रात भर मुझसे नहीं सोया गया | -
+f: simple past : बोलना, बेचना, बनाना, खोलना, खुलना
+ok: मुमताज़, शाहजहाँ, आगरा, मकराना, गुंबद, सोलह
+read: ताज महल कहाँ गया?
+> सन् 1631 में मुग़ल बादशाह शाहजहाँ की पत्नी मुमताज़ की मृत्यु हुई। अगले साल आगरा में उनके लिए एक इमारत का निर्माण शुरू किया गया। || In the year 1631 Mumtaz, the wife of the Mughal emperor Shah Jahan, died. The next year the construction of a building for her was begun in Agra.
+> कहा जाता है कि वहाँ बीस हज़ार से ज़्यादा लोगों ने काम किया। संगमरमर राजस्थान के मकराना से लाया गया, और बैलों और हाथियों से खींचा गया। || It is said that more than twenty thousand people worked there. The marble was brought from Makrana in Rajasthan and pulled by oxen and elephants.
+> मुख्य इमारत लगभग सोलह साल में बनाई गई। आज उसे ताज महल के नाम से जाना जाता है। || The main building was built in about sixteen years. Today it is known by the name Taj Mahal.
+> लेकिन बहुत कम लोग जानते हैं कि ताज महल को दो बार छिपाया भी गया है। || But very few people know that the Taj Mahal has also been hidden twice.
+> 1942 में दुनिया में युद्ध चल रहा था। अंग्रेज़ सरकार को डर था कि जापानी विमान आगरा पर बम गिराएँगे। || In 1942 the world was at war. The British government was afraid that Japanese planes would drop bombs on Agra.
+> चाँदनी रात में सफ़ेद संगमरमर बहुत दूर से दिखाई देता है। इतनी बड़ी इमारत को कैसे छिपाया जाए? || On a moonlit night the white marble is visible from very far away. How is such a big building to be hidden?
+> उसे हटाया नहीं जा सकता था, इसलिए उसका रूप बदला गया। गुंबद के चारों ओर बाँस लगाए गए, ताकि वह ऊपर से बाँस का एक ढेर लगे। || It couldn't be moved, so its appearance was changed. Bamboo was put up all around the dome, so that from above it would look like a pile of bamboo.
+> 1971 में फिर युद्ध हुआ। इस बार ताज महल को हरे कपड़े से ढका गया, और कुछ दिन किसी को अंदर नहीं जाने दिया गया। || In 1971 there was war again. This time the Taj Mahal was covered with green cloth, and for some days nobody was allowed in.
+> सोचिए: कोई दुनिया की सबसे सुंदर इमारत देखने आया, और उसे एक बड़ी हरी पहाड़ी दिखाई गई! || Just think: someone came to see the most beautiful building in the world, and was shown a big green hill!
+> दोनों बार ताज महल पर एक भी बम नहीं गिरा। || Both times not a single bomb fell on the Taj Mahal.
+> आज उसे बमों से नहीं, गंदी हवा से बचाया जाता है। पेट्रोल की गाड़ियाँ उससे दूर रोकी जाती हैं। || Today it is protected not from bombs but from dirty air. Gasoline cars are stopped far away from it.
+> और कभी-कभी संगमरमर पर मिट्टी लगाई जाती है। जब मिट्टी सूखती है, तब उसे धोया जाता है, और पत्थर फिर चमकने लगता है। || And now and then mud is put on the marble. When the mud dries, it is washed off, and the stone begins to shine again.
+> इस तरह ताज महल को आज भी छिपाया जाता है, लेकिन अब सिर्फ़ इसलिए कि वह और सुंदर दिखे। || In this way the Taj Mahal is still hidden today, but now only so that it may look even more beautiful.
+q: ताज महल का संगमरमर कहाँ से लाया गया? | राजस्थान से | जापान से / दिल्ली से / मुंबई से
+q: 1942 में अंग्रेज़ सरकार को किसका डर था? | जापानी विमानों का | गंदी हवा का / बैलों और हाथियों का / बड़ी बारिश का
+q: बाँस क्यों लगाए गए? | ताकि इमारत ऊपर से ढेर जैसी लगे | ताकि मज़दूर ऊपर चढ़ें / ताकि पत्थर न गिरे / ताकि लोग फ़ोटो न लें
+q: 1971 में क्या किया गया? | इमारत को हरे कपड़े से ढका गया | गुंबद हटाया गया / संगमरमर बेचा गया / एक नई पहाड़ी बनाई गई
+q: आज संगमरमर पर मिट्टी क्यों लगाई जाती है? | ताकि वह साफ़ हो और चमके | ताकि वह छिप जाए / ताकि वह हरा दिखे / ताकि बम न गिरें
+talk: You are a guide at a famous old building of your choice. Tell visitors when and from what it was built, what is said about it, what has been changed, what is being repaired now, and what is forbidden here.

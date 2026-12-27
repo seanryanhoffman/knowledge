@@ -1,0 +1,67 @@
+name: At the restaurant
+goal: Order a meal, choose between two things, and pay
+words: 还, 还是, 或者, 点2, 点菜, 菜, 菜单, 饭馆, 餐厅, 请客, 买单, 别的, 够, 饭, 米饭, 面条, 面, 炒饭, 饺子, 包子, 汤, 火锅, 豆腐, 肉, 牛肉, 猪肉, 羊肉, 鸡肉, 鸡, 鸡蛋, 蔬菜, 西红柿, 土豆, 水果, 面包, 蛋糕, 糖, 盐, 牛奶, 果汁, 可乐, 啤酒, 酒, 饮料, 好吃, 辣, 甜, 酸, 咸, 饿, 渴, 饱, 碗, 筷子, 勺子, 双, 份, 做菜, 外卖, 干杯
+- Ordering with *来* | In a restaurant you say *来* (lái, "let come") and then number, measure word and dish: *来 一 个 炒饭* (lái yī ge chǎofàn, A fried rice, please). *我 要* (wǒ yào) works too. It is normal to call out *服务员！* (fúwùyuán, waiter, waitress) across the room, and short sentences without "please" are not rude. *菜* (cài) is a dish, and people order several for the whole table.
+t: you hear or say | pinyin | English
+t: 几 位？ | jǐ wèi | How many of you?
+t: 你们 要 点 什么？ | nǐmen yào diǎn shénme | What would you like to order?
+t: 来 两 碗 牛肉 面。 | lái liǎng wǎn niúròu miàn | Two bowls of beef noodles.
+t: 还 要 别的 吗？ | hái yào biéde ma | Would you like anything else?
+t: 够 了，谢谢。 | gòu le, xièxie | That's enough, thank you.
+t: 买单！ | mǎidān | The check, please!
+- Two words for "or" | In a question that offers a choice, "or" is *还是* (háishi): *你 喝 茶 还是 咖啡？* (nǐ hē chá háishi kāfēi, Would you like tea or coffee?). Don't add *吗*. In a statement, "or" is *或者* (huòzhě): *我 早上 喝 茶 或者 咖啡* (In the morning I drink tea or coffee). Test: if the other person has to pick one, it is *还是*.
+- Measure words on the table | The container or the shape does the counting. A dish from the menu that you can't count otherwise is simply *一 个 菜* (yī ge cài) or *一 份* (yī fèn, a portion).
+t: measure | pinyin | example
+t: 碗 | wǎn, bowl | 三 碗 米饭 three bowls of rice
+t: 杯 | bēi, glass, cup | 一 杯 果汁 a glass of juice
+t: 瓶 | píng, bottle | 两 瓶 啤酒 two bottles of beer
+t: 双 | shuāng, pair | 一 双 筷子 a pair of chopsticks
+t: 份 | fèn, portion | 一 份 饺子 a portion of dumplings
+- Say how it tastes | *好吃* (hǎochī, "good to eat") is for food and *好喝* (hǎohē, "good to drink") for drinks: *这个 菜 很 好吃！* (zhège cài hěn hǎochī). Then the tastes: *辣* (là, spicy), *甜* (tián, sweet), *酸* (suān, sour), *咸* (xián, salty). To order it milder, say *不要 太 辣* (bùyào tài là, not too spicy). An adjective with *的* can stand for the thing itself: *我 要 辣 的* (I want the spicy one).
+- *还*: also, and still more | *还* (hái) before a verb adds something to what has been said: *我 要 一 碗 汤，还 要 一 瓶 水* (wǒ yào yī wǎn tāng, hái yào yī píng shuǐ, I want a bowl of soup, and I also want a bottle of water). *也* compares two people or things ("me too"); *还* goes on with the same person's list. Before a noun, use *还有* (háiyǒu, and there's also).
+- Who pays? | Ask *一共 多少钱？* (yīgòng duōshao qián, How much is it altogether?). Friends often fight for the check, and *我 请客* (wǒ qǐngkè) or *我 请 你* (wǒ qǐng nǐ) means "It's on me". You usually pay by phone, there is no tip, and it is normal to take the leftovers home.
+- Sound: one tone apart | At the table, tones really matter. Say each pair aloud, slowly, then in a sentence. If people don't understand you, it is much more often the tone than the vowel.
+t: word | meaning | word | meaning
+t: 汤 (tāng) | soup | 糖 (táng) | sugar
+t: 买 (mǎi) | to buy | 卖 (mài) | to sell
+t: 盐 (yán) | salt | 烟 (yān) | cigarette
+t: 水饺 (shuǐjiǎo) | boiled dumplings | 睡觉 (shuìjiào) | to sleep
+- Characters: food | The part 饣 at the left is food. It is in *饭* (rice, meal), *饿* (è, hungry), *饱* (bǎo, full), *饺* in *饺子* (dumplings) and *馆* in *饭馆* (restaurant). The other side gives the sound: 包 is bāo in *包子* and bǎo in *饱*. Now a pair that everyone mixes up: *喝* (hē, to drink) has a mouth, 口, because you drink with it; *渴* (kě, thirsty) has water, 氵, because that is what you need.
+d: 服务员，___ 一 个 炒饭！ (the verb you order with, "let come") | 来 | -
+d: 你 喝 茶 ___ 咖啡？ (or) | 还是 | a question with a choice
+d: 我 早上 喝 茶 ___ 咖啡。 (or) | 或者 / 或 | a statement, not a question
+d: 我 要 一 ___ 米饭。 (bowl) | 碗 | -
+d: 来 两 ___ 啤酒！ (bottles) | 瓶 | -
+d: 我 要 一 ___ 筷子。 (pair) | 双 | -
+d: 这个 菜 太 ___ 了！ (spicy) | 辣 | -
+d: 我 很 ___，我 想 吃饭。 (hungry) | 饿 | food at the left: 饣
+d: 我 要 米饭，___ 要 一 碗 汤。 (I also want: the list goes on) | 还 | 还 for the same person's list
+d: Two bowls of noodles, please! (use 来) | 来 两 碗 面条 / 来 两 碗 面 / 请 来 两 碗 面条 / 请 来 两 碗 面 | -
+d: Do you want rice or noodles? (to a friend; use 要) | 你 要 米饭 还是 面条 / 你 要 米饭 还是 面 / 你 要 吃 米饭 还是 面条 / 你 要 吃 米饭 还是 面 | 还是, and no 吗
+d: The dumplings are delicious! | 饺子 很 好吃 / 饺子 真 好吃 / 饺子 非常 好吃 / 饺子 太 好吃 了 | -
+d: I don't eat beef. | 我 不 吃 牛肉 | -
+d: I'm thirsty. | 我 很 渴 / 我 渴 / 我 渴 了 / 我 口渴 / 我 好 渴 | -
+d: Not too spicy, please. (use 不要) | 不要 太 辣 / 请 不要 太 辣 / 不要 太 辣 的 / 不要 太 辣，谢谢 | -
+d: How much is it altogether? | 一共 多少钱 / 一共 是 多少钱 | -
+d: The check, please! | 买单 / 服务员，买单 / 结账 / 服务员，结账 / 请 买单 / 请 结账 | -
+f: measure words : 啤酒, 筷子, 面包, 菜单, 鸡蛋, 牛奶
+f: pinyin : 米饭, 辣, 还是, 筷子, 饺子, 啤酒
+ok: 咖啡馆[kāfēiguǎn], 多少钱
+read: 今天 吃 什么？
+> 服务员: 你们 好！ 两 位 吗？ 请坐。 || Waiter: Hello! Two of you? Please sit down.
+> 大卫: 谢谢，我 很 饿！ 来 两 碗 牛肉 面。 || David: Thanks, I'm hungry! Two bowls of beef noodles.
+> 服务员: 对不起，我们 没有 面条。 || Waiter: Sorry, we have no noodles.
+> 李娜: 来 一 份 饺子，还 要 一 个 豆腐，不要 太 辣。 || Li Na: A portion of dumplings, and a tofu too, not too spicy.
+> 服务员: 对不起，没有 饺子，也 没有 豆腐。 || Waiter: Sorry, no dumplings, and no tofu either.
+> 大卫: 米饭 呢？ || David: And rice?
+> 服务员: 也 没有。 || Waiter: No rice either.
+> 李娜: 你们 有 什么？ || Li Na: What do you have?
+> 服务员: 有 咖啡、茶 和 蛋糕。 你们 喝 茶 还是 咖啡？ || Waiter: We have coffee, tea and cake. Would you like tea or coffee?
+> 大卫: 请问，这儿 是 饭馆 还是 咖啡馆？ || David: Excuse me, is this a restaurant or a cafe?
+> 服务员: 是 咖啡馆。 饭馆 在 对面。 他们 的 饺子 非常 好吃，我 每天 都 在 那儿 吃 午饭！ || Waiter: It's a cafe. The restaurant is across the street. Their dumplings are really delicious, I have lunch there every day!
+q: What does David order first? | Beef noodles | Dumplings / Tofu / Coffee
+q: How does Li Na want her tofu? | Not too spicy | Very spicy / Sweet / With rice
+q: What does the waiter have? | Coffee, tea and cake | Only rice / Dumplings and soup / Beer and juice
+q: Why can't they get a meal? | They are in a cafe, not a restaurant | They are too late / The cook is sick / They have no money
+q: Where does the waiter have lunch? | At the restaurant across the street | At home / In the cafe / At school
+talk: You are having dinner with a friend in a small restaurant in Chengdu. Order several dishes and drinks, ask what is spicy and what isn't, choose between two things the waiter offers, and argue in a friendly way about who pays.

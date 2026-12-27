@@ -1,0 +1,76 @@
+name: Likes, activities and the weather
+goal: Say what you like and do in your free time, talk about the weather and point things out
+words: aimer, adorer, détester, préférer, faire, ce, ça, sport, football, film, chanson, courses, vaisselle, ménage, temps, soleil, pluie, neige, vent, nuage, pleuvoir, neiger, beau, mauvais, printemps, été, automne, hiver, saison, vêtement, robe, pantalon, chemise, pull, jupe, chaussure, manteau, couleur, rouge, bleu, vert, blanc, jaune, parfois, week-end, fois, plutôt, dormir, tee-shirt, chaussette, gris, rose, marron, orange, jeu, jean
+- Liking and loving | After *aimer*, *adorer*, *détester* and *préférer* use *le*, *la*, *les* or a plain verb: *J'aime le jazz* (I like jazz), *Elle adore danser* (She loves dancing). There is no word for "to" or "-ing". With people, be careful. *J'aime Paul* means "I love Paul"; add *bien* to make it weaker, *J'aime bien Paul* (I like Paul). With things, *j'aime bien* also means a mild "I like".
+t: from more to less | English
+t: J'adore le jazz. | I love jazz.
+t: J'aime beaucoup le jazz. | I like jazz a lot.
+t: J'aime bien le jazz. | I like jazz.
+t: Je n'aime pas beaucoup le jazz. | I don't like jazz much.
+t: Je n'aime pas du tout le jazz. | I don't like jazz at all.
+t: Je déteste le jazz. | I hate jazz.
+- To do and to make: faire | One verb covers both. *Qu'est-ce que tu fais ?* is "What are you doing?" Two forms surprise people: *vous faites* has no *-ez*, and *faisons* is said (fuh-zohⁿ), as if it were written with *e*.
+t: person | faire | sound
+t: je | fais | feh
+t: tu | fais | feh
+t: il, elle, on | fait | feh
+t: nous | faisons | fuh-zohⁿ
+t: vous | faites | fet
+t: ils, elles | font | fohⁿ
+- Everything you do with faire | Sports and hobbies take *faire du*, *de la*, *de l'*. Housework takes *faire le*, *la*, *les*. After a negative the first group shrinks to *de*, as with food: *Je ne fais pas de sport*. The second keeps its article: *Il ne fait jamais la vaisselle*.
+t: French | English
+t: faire du sport, du vélo, du ski | to play sports, to bike, to ski
+t: faire de la musique, de la natation | to make music, to swim
+t: faire les courses | to do the grocery shopping
+t: faire la cuisine, la vaisselle | to cook, to do the dishes
+t: faire le ménage | to clean the house
+- The weather | *Quel temps fait-il ?* (What's the weather like?) is answered with *il fait*, *il y a* or a verb of its own. *Il* is an empty "it" here. Keep three things apart: *il fait froid* is the weather, *j'ai froid* is how I feel, and *c'est froid* is the soup. The seasons are *en été*, *en automne*, *en hiver*, but *au printemps*.
+t: French | English
+t: Il fait beau. Il fait mauvais. | The weather is nice. The weather is bad.
+t: Il fait chaud. Il fait froid. | It's hot. It's cold.
+t: Il y a du soleil, du vent, des nuages. | It's sunny, windy, cloudy.
+t: Il pleut. Il neige. | It's raining. It's snowing.
+- This, that, these, those | One set of words does for "this" and "that". Before a vowel or a silent h, the masculine *ce* becomes *cet*, so that it can link: *cet ami* (seh-ta-mee). *Cet* and *cette* sound the same. If you need the difference, add *-ci* for near and *-là* for far to the noun: *ce livre-ci*, *ce livre-là*.
+t: kind | French | English
+t: masculine | ce film | this movie, that movie
+t: masculine before a vowel | cet hôtel | this hotel, that hotel
+t: feminine | cette robe | this dress, that dress
+t: several | ces chaussures | these shoes, those shoes
+- Ça | When there is no noun, "this" and "that" are *ça* (sa): *Qu'est-ce que c'est, ça ?* (What's that?), *J'aime ça* (I like that). It lives in dozens of everyday phrases: *Ça va*, *Ça coûte cher* (It's expensive), *C'est ça* (That's right). In formal writing it is *cela*.
+- Colors and clothes | A color comes after the noun and agrees with it: *un pull noir*, *une robe noire*, *des chaussures noires*. *Blanc* has the feminine *blanche* (blahⁿsh). Colors that are really names of things, such as *orange* and *marron* (chestnut), never change: *des chaussures marron*. *Un pantalon* is singular, although English says "pants".
+- Me too, me neither | Agree with *Moi aussi* (me too) or, after a sentence with *ne ... pas*, *Moi non plus* (me neither). Disagree with *Pas moi* (not me) or, after a negative, *Moi si* (I do).
+d: Je ___ du sport le samedi. (faire) | fais | -
+d: Qu'est-ce que vous ___ ? (faire) | faites | no -ez here
+d: Mes parents ___ les courses. (faire) | font | -
+d: Nous ___ la cuisine ensemble. (faire) | faisons | said fuh-zohⁿ
+d: Aujourd'hui, il ___ froid. (weather) | fait | -
+d: En hiver, il ___ beaucoup. (neiger) | neige | -
+d: J'aime ___ chocolat. (chocolate in general) | le | -
+d: ___ hôtel est très cher. (this) | Cet | masculine before a vowel sound
+d: J'aime bien ___ robe bleue. (this) | cette | -
+d: ___ chaussures sont trop petites. (these) | Ces | -
+d: une chemise ___ (blanc) | blanche | -
+d: Je n'aime pas la pluie. — Moi non ___. (me neither) | plus | after a negative
+d: It's raining. | Il pleut | -
+d: What's the weather like? | Quel temps fait-il ? / Il fait quel temps ? / Quel temps il fait ? / Quel temps est-ce qu'il fait ? | -
+d: She loves dancing. (use adorer) | Elle adore danser / Elle adore la danse | no word for "to"
+d: We hate this movie. (use on) | On déteste ce film | -
+d: He prefers the green shirt. | Il préfère la chemise verte | the color comes after and agrees
+d: I don't play sports. (use faire) | Je ne fais pas de sport / Je fais pas de sport | du becomes de
+f: present : faire, préférer, détester
+read: Vacances en Bretagne
+> Julie adore la mer. En août, elle va en Bretagne avec Marc. || Julie loves the sea. In August she goes to Brittany with Marc.
+> Marc préfère le sud. Il déteste la pluie. || Marc prefers the south. He hates the rain.
+> Samedi matin, il pleut. À midi, il fait beau. À deux heures, il y a du vent, et à quatre heures, il pleut encore. || On Saturday morning it's raining. At noon the weather is nice. At two it's windy, and at four it's raining again.
+> Marc: Et c'est l'été, ça ? || Marc: And they call this summer?
+> Dans un magasin, il achète un grand manteau jaune pour la pluie. || In a store he buys a big yellow coat for the rain.
+> Marc: Madame, est-ce qu'il fait beau, parfois, en Bretagne ? || Marc: Ma'am, is the weather ever nice in Brittany?
+> Vendeuse: Bien sûr, monsieur. Il fait beau cinq fois par jour ! || Saleswoman: Of course, sir. The weather is nice five times a day!
+> Ils rentrent à pied. Le soleil revient sur la mer. || They walk back. The sun comes back over the sea.
+> Julie: Alors, tu aimes la Bretagne, maintenant ? || Julie: So, do you like Brittany now?
+> Marc: Oui, c'est très beau. Mais j'ai trop chaud avec ce manteau ! || Marc: Yes, it's very beautiful. But I'm too hot in this coat!
+q: Why isn't Marc happy at first? | He hates rain | He hates the sea / He has no coat / The hotel is expensive
+q: What is the weather like at two o'clock? | Windy | Rainy / Snowy / Cloudy and cold
+q: What does the saleswoman mean? | The weather changes all day long | It never rains in Brittany / The store opens five times a day / Marc should go south
+q: What is Marc's problem at the end? | He is too hot in his new coat | He is cold / He is wet / He has lost his coat
+talk: You and a friend are planning a weekend, but you like very different things. Say what you love and hate doing, ask about the weather, choose clothes for it (this coat, those shoes), and agree on something you will both do.

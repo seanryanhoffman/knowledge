@@ -1,0 +1,73 @@
+name: Building words
+goal: Guess and make thousands of words by pouring a root into the right mold
+words: لُغَوِيّ, مُشْتَقّ, مِقْيَاس, مِنْظَار, مِضَخَّة, مَطْبَعَة, هَمْس, ثَرْثَرَة, زَعْزَعَ, وَاقِعِيَّة, شَعْبِيَّة, قَوْمِيَّة, رَأْسِمَالِيَّة, دِيمُقْرَاطِيَّة, نُحَاس, نَغَم, لَحْن, عَبْقَرِيّ, مَوْهُوب, مَلْجَأ, مَعْبَد, مَخْزَن, مَنْجَم, مُلْتَقًى, كُتَيِّب, كُوخ, اِصْطَدَمَ, فَأْس, نَوَاة
+- Places: *مَـ* | Every root is raw material, and the pattern tells you what it has become. *مَفْعَل* and its sisters mean the place where it happens: *مَطْبَخ* (kitchen) is where you do *طَبَخَ*, *مَلْجَأ* (shelter) is where you flee to. For long verbs the place looks like the passive participle: *مُسْتَوْدَع* (warehouse), *مُلْتَقًى* (meeting place). The short ones all have the same plural: *مَطَابِخ*, *مَلَاعِب*.
+t: pattern | examples | meaning
+t: مَفْعَل | مَخْبَز، مَصْنَع، مَخْزَن | bakery, factory, storeroom
+t: مَفْعِل | مَنْزِل، مَعْرِض، مَسْجِد | house, exhibition, mosque
+t: مَفْعَلَة | مَدْرَسَة، مَقْبَرَة، مَطْبَعَة | school, cemetery, print shop
+- Tools: *مِـ* | One vowel separates the place from the tool. *مِفْعَل*, *مِفْعَال* and *مِفْعَلَة* name the thing you do it with: *مِقَصّ* (scissors) from *قَصَّ* (to cut), *مِنْظَار* (binoculars) from *نَظَرَ*, *مِطْرَقَة* (hammer). Newer machines prefer the pattern of someone who does it all day, with *ة*: *غَسَّالَة* (washing machine), *سَيَّارَة* (car, "the one that keeps going").
+- Trades | *فَعَّال* is the person who does it for a living, and *فِعَالَة* is the trade. So one root gives you both. The same *فَعَّال* also describes someone who overdoes a thing: *كَذَّاب* (liar), *أَكَّال* (big eater).
+t: root | person | trade
+t: ن ج ر | نَجَّار (carpenter) | نِجَارَة (carpentry)
+t: خ ي ط | خَيَّاط (tailor) | خِيَاطَة (sewing)
+t: ط ب خ | طَبَّاخ (cook) | طِبَاخَة (cooking)
+t: ز ر ع | مُزَارِع (farmer) | زِرَاعَة (farming)
+- Ideas: *-iyya* | Put *ـِيَّة* on almost any noun or adjective and you have an abstract word, like English *-ness*, *-ity* or *-ism*: *حُرّ* gives *حُرِّيَّة* (freedom), *إِنْسَان* gives *إِنْسَانِيَّة* (humanity), *مَسْؤُول* gives *مَسْؤُولِيَّة* (responsibility), *وَاقِع* gives *وَاقِعِيَّة* (realism). They are all feminine. The press makes new ones every day.
+- Roots that repeat themselves | A pair of consonants said twice paints a sound or a movement that goes on and on: *زَلْزَلَ* (to shake), *هَمْهَمَ* (to mumble), *قَهْقَهَ* (to laugh out loud), *ثَرْثَرَ* (to chatter). They are conjugated like Form II: *يُثَرْثِرُ*, *لَا تُثَرْثِرْ!* The noun is *ثَرْثَرَة*, and an earthquake is *زِلْزَال*.
+- Illnesses, noises, small things | *فُعَال* is what hurts or what is heard: *صُدَاع* (headache), *زُكَام* (a cold), *سُعَال* (cough), *صُرَاخ* (screaming), *نُبَاح* (barking). *فُعَيْل* makes a thing small: *بَحْر* (sea) gives *بُحَيْرَة* (lake), *كِتَاب* gives *كُتَيِّب* (booklet), and *حَسَن* gives the name *حُسَيْن*.
+- Finding the root of a long word | Only ten letters can be additions, and an old catchword holds them all: *سَأَلْتُمُونِيهَا* ("you asked me for them"). Every other letter belongs to the root. Take *اِسْتِخْرَاج*: the *ا, س, ت* at the front and the long *ا* are additions, so the root is *خ ر ج*, and the word has to do with getting something out. Printed dictionaries are ordered by the root, so you need this to look anything up.
+- In Cairo: *-gi* and *bitāʿ* | Trades often have the Turkish ending *-gi*. And whoever sells or handles a thing is simply *bitāʿ* that thing.
+t: Cairo | sound | meaning
+t: قَهْوَجِي | ʾahwagi | the waiter in a coffeehouse
+t: مَكْوَجِي | makwagi | the man who irons your clothes
+t: بِتَاع الْخُضَار | bitāʿ il-khuḍār | the vegetable man
+d: يَلْعَبُ الْأَوْلَادُ فِي ___ كُلَّ يَوْم. (لَعِبَ: the place, with الـ) | الْمَلْعَبِ | مَـ for places
+d: أَيْنَ ___؟ أُرِيدُ أَنْ أَقُصَّ هٰذِهِ الْوَرَقَة. (قَصَّ: the tool, with الـ) | الْمِقَصّ | مِـ for tools
+d: ضَاعَ مِنِّي ___ الْبَيْت. (فَتَحَ: the tool) | مِفْتَاحُ | -
+d: يَصْنَعُ عَمِّي الْخُبْزَ مُنْذُ عِشْرِينَ سَنَة، فَهُوَ ___. (خَبَزَ: his job) | خَبَّاز | فَعَّال
+d: يُعَلِّمُ النَّجَّارُ ابْنَهُ ___. (the trade, with الـ) | النِّجَارَة | فِعَالَة
+d: ___ حَقٌّ لِكُلِّ إِنْسَان. (حُرّ: "freedom", with الـ) | الْحُرِّيَّةُ | ـِيَّة
+d: الْكِتَابُ الصَّغِيرُ جِدًّا يُسَمَّى ___. (كِتَاب, its small form) | كُتَيِّبًا | -
+d: لَا ___ فِي الْمَكْتَبَة، يَا أَوْلَاد! (ثَرْثَرَ, to several people) | تُثَرْثِرُوا | conjugated like Form II
+d: جَذْرُ كَلِمَةِ «اِسْتِعْمَال» هُوَ ___. (three letters) | ع م ل / عَمِلَ | the rest is added
+d: The washing machine is new. (غَسَلَ) | الْغَسَّالَةُ جَدِيدَة | فَعَّالَة for machines
+d: I have a headache. (عِنْدَ; root ص د ع) | عِنْدِي صُدَاع | فُعَال for what hurts
+d: This is a big responsibility. (مَسْؤُول) | هٰذِهِ مَسْؤُولِيَّةٌ كَبِيرَة | feminine
+d: My grandfather was a tailor. (root خ ي ط) | كَانَ جَدِّي خَيَّاطًا / جَدِّي كَانَ خَيَّاطًا | -
+d: Where is the hammer? (طَرَقَ) | أَيْنَ الْمِطْرَقَة | -
+d: The lake is small but beautiful. (from بَحْر; لٰكِنَّ with a pronoun) | الْبُحَيْرَةُ صَغِيرَةٌ لٰكِنَّهَا جَمِيلَة / الْبُحَيْرَةُ صَغِيرَة، لٰكِنَّهَا جَمِيلَة / الْبُحَيْرَةُ صَغِيرَةٌ وَلٰكِنَّهَا جَمِيلَة | a sea made small
+d: The bakery is near the school. | الْمَخْبَزُ قَرِيبٌ مِنَ الْمَدْرَسَة / الْمَخْبَزُ بِالْقُرْبِ مِنَ الْمَدْرَسَة / الْمَخْبَزُ قُرْبَ الْمَدْرَسَة | -
+f: plural : مَخْزَن, مَقْبَرَة, مِفْتَاح, مِطْرَقَة, مُعْجَم, عَمُود
+f: participles : اِسْتَخْرَجَ, اِصْطَدَمَ, رَتَّبَ
+read: ضَجِيجُ النُّحَاس
+> فِي الْقَرْنِ الثَّامِنِ عَاشَ فِي الْبَصْرَةِ عَالِمٌ اسْمُهُ الْخَلِيلُ بْنُ أَحْمَد. كَانَ يَسْكُنُ كُوخًا وَلَا يَمْلِكُ شَيْئًا، وَكَانَ تَلَامِيذُهُ يَكْسِبُونَ الْمَالَ بِعِلْمِهِ. || In the eighth century a scholar named al-Khalil ibn Ahmad lived in Basra. He lived in a hut and owned nothing, while his students made money with his learning.
+> يُحْكَى أَنَّهُ مَرَّ يَوْمًا بِسُوقِ النُّحَاس، فَسَمِعَ مَطَارِقَ الْعُمَّال: ضَرْبَةً طَوِيلَة، ثُمَّ ضَرْبَتَيْنِ قَصِيرَتَيْن، ثُمَّ ضَرْبَةً طَوِيلَة. || It is told that he passed through the coppersmiths' market one day and heard the workers' hammers: one long beat, then two short beats, then one long beat.
+> وَقَفَ فِي وَسَطِ السُّوقِ وَأَغْمَضَ عَيْنَيْهِ، فَقَدْ سَمِعَ فِي ذٰلِكَ الضَّجِيجِ مَا كَانَ يَسْمَعُهُ فِي الشِّعْر. || He stopped in the middle of the market and closed his eyes, for he had heard in that noise what he used to hear in poetry.
+> كَانَ الْعَرَبُ يَقُولُونَ الشِّعْرَ مُنْذُ قُرُون، وَلَمْ يَسْأَلْ أَحَدٌ مِنْهُمْ كَيْفَ يَفْعَلُ ذٰلِكَ. || The Arabs had been composing poetry for centuries, and not one of them had asked how he did it.
+> كَانُوا يُحِسُّونَ بِالْخَطَإِ إِذَا سَمِعُوهُ، كَمَا يُحِسُّ الْمَرْءُ بِحَجَرٍ فِي حِذَائِهِ، وَلٰكِنَّهُمْ لَمْ يَعْرِفُوا أَنْ يَقُولُوا أَيْنَ هُوَ. || They felt a mistake when they heard it, the way you feel a stone in your shoe, but they were not able to say where it was.
+> عَادَ الْخَلِيلُ إِلَى كُوخِهِ، وَأَخَذَ يُرَدِّدُ الْقَصَائِدَ وَيَضْرِبُ بِيَدِهِ، حَتَّى وَجَدَ لِلشِّعْرِ خَمْسَةَ عَشَرَ وَزْنًا. سَمَّاهَا «بُحُورًا»، وَمَا زِلْنَا نُسَمِّيهَا كَذٰلِكَ. || Al-Khalil went back to his hut and kept reciting poems and beating time with his hand until he had found fifteen meters in poetry. He called them "seas", and that is what we still call them.
+> وَيُرْوَى أَنَّ ابْنَهُ دَخَلَ عَلَيْهِ فَوَجَدَهُ يُقَطِّعُ بَيْتًا مِنَ الشِّعْرِ وَيُهَمْهِمُ، فَخَرَجَ إِلَى النَّاسِ وَصَاحَ: «لَقَدْ جُنَّ أَبِي!» || They say that his son came in and found him cutting up a line of verse and mumbling, so he went out to the people and shouted: "My father has gone mad!"
+> فَلَمَّا دَخَلُوا عَلَيْهِ، نَظَرَ الْخَلِيلُ إِلَى ابْنِهِ وَأَجَابَهُ شِعْرًا: || When they came in to him, al-Khalil looked at his son and answered him in verse:
+> «لَوْ كُنْتَ تَعْلَمُ مَا أَقُولُ عَذَرْتَنِي، أَوْ كُنْتَ تَعْلَمُ مَا تَقُولُ عَذَلْتُكَا، || "If you knew what I am saying, you would excuse me, or if you knew what you are saying, I would blame you.
+> لٰكِنْ جَهِلْتَ مَقَالَتِي فَعَذَلْتَنِي، وَعَلِمْتُ أَنَّكَ جَاهِلٌ فَعَذَرْتُكَا.» || But you did not understand my words, so you blamed me, and I knew that you are ignorant, so I excused you."
+> وَكَانَ يَمْشِي يَوْمًا مَعَ صَدِيقٍ لَهُ، فَانْقَطَعَ حِذَاءُ الصَّدِيق، فَخَلَعَ الْخَلِيلُ حِذَاءَهُ أَيْضًا وَمَشَى مَعَهُ حَافِيًا. || One day he was walking with a friend when the friend's shoe broke, so al-Khalil took off his own shoes too and walked along with him barefoot.
+> وَكَانَ مِنْ تَلَامِيذِهِ رَجُلٌ لَا يَفْهَمُ شَيْئًا. لَمْ يُرِدِ الْخَلِيلُ أَنْ يَجْرَحَهُ، فَطَلَبَ مِنْهُ يَوْمًا أَنْ يُقَطِّعَ هٰذَا الْبَيْتَ: || Among his students was a man who understood nothing. Al-Khalil did not want to hurt him, so one day he asked him to scan this line:
+> «إِذَا لَمْ تَسْتَطِعْ شَيْئًا فَدَعْهُ، وَجَاوِزْهُ إِلَى مَا تَسْتَطِيعُ.» || "If you are not able to do a thing, let it be, and move on to what you are able to do."
+> قَطَّعَهُ الرَّجُلُ كَمَا يَعْرِفُ، ثُمَّ قَامَ وَلَمْ يَرْجِعْ أَبَدًا. قَالَ الْخَلِيل: «عَجِبْتُ مِنْ ذَكَائِهِ!» || The man scanned it as well as he could, then got up and never came back. Al-Khalil said: "I was amazed at how clever he was!"
+> وَمَا زَالَ الْعَرَبُ يَقُولُونَ هٰذَا الْبَيْتَ لِمَنْ يُضَيِّعُ عُمْرَهُ فِي مَا لَا يُحْسِنُهُ. || The Arabs still quote this line to anyone who wastes his life on something he is no good at.
+> ثُمَّ أَرَادَ أَنْ يَجْمَعَ لُغَةَ الْعَرَبِ كُلَّهَا فِي كِتَابٍ وَاحِد. لَمْ يَبْدَأْ بِالْكَلِمَات، فَهِيَ كَثِيرَةٌ كَالرَّمْل، بَلْ بِالْحُرُوف، فَهِيَ أَقَلُّ مِنْ ثَلَاثِين. || Then he wanted to collect the whole language of the Arabs in one book. He did not start with the words, which are as many as the sand, but with the letters, which are fewer than thirty.
+> أَخَذَ ثَلَاثَةَ حُرُوف، وَرَتَّبَهَا بِكُلِّ طَرِيقَةٍ مُمْكِنَة، ثُمَّ سَأَلَ: أَيُّ هٰذِهِ الْكَلِمَاتِ يَسْتَعْمِلُهُ الْعَرَب، وَأَيُّهَا مُهْمَل؟ || He took three letters, arranged them in every possible way, and then asked: Which of these words do the Arabs use, and which are left unused?
+> فَمِنَ الْكَافِ وَالتَّاءِ وَالْبَاءِ مَثَلًا تَخْرُجُ «كَتَبَ»، وَتَخْرُجُ «كَبَتَ» أَيْ أَخْفَى غَضَبَهُ، وَهٰكَذَا فِي كُلِّ جَذْر. || From k, t and b, for example, comes "kataba" (he wrote), and also "kabata", meaning that he held back his anger, and so on for every root.
+> وَرَتَّبَ الْحُرُوفَ مِنَ الْحَلْقِ إِلَى الشَّفَتَيْن، فَبَدَأَ بِالْعَيْن. وَلِذٰلِكَ سُمِّيَ أَوَّلُ مُعْجَمٍ عَرَبِيٍّ «كِتَابَ الْعَيْن». || And he ordered the letters from the throat to the lips, so he began with the letter ʿayn. That is why the first Arabic dictionary was called "The Book of ʿAyn".
+> وَفِي آخِرِ عُمْرِهِ كَانَ يَبْحَثُ عَنْ طَرِيقَةٍ سَهْلَةٍ لِلْحِسَاب، حَتَّى لَا يَخْدَعَ الْبَائِعُ فَتَاةً صَغِيرَةً فِي السُّوق. || At the end of his life he was looking for an easy way of doing arithmetic, so that no seller could cheat a young girl in the market.
+> دَخَلَ الْمَسْجِدَ وَهُوَ يُفَكِّرُ فِي ذٰلِكَ، فَاصْطَدَمَ بِعَمُودٍ لَمْ يَرَهُ، وَمَاتَ. || He walked into the mosque thinking about it, bumped into a pillar that he had not seen, and died.
+> وَلَمْ يَكُنِ الْكِتَابُ قَدِ انْتَهَى، فَأَكْمَلَهُ تَلَامِيذُهُ. || The book was not finished, so his students completed it.
+> لَمْ يَتْرُكْ مَالًا. لٰكِنَّ كُلَّ مَنْ يَفْتَحُ مُعْجَمًا عَرَبِيًّا يَدْخُلُ بَيْتًا بَنَاهُ رَجُلٌ سَمِعَ الْقَوَاعِدَ فِي ضَجِيجِ السُّوق. || He left no money behind. But everyone who opens an Arabic dictionary enters a house built by a man who heard rules in the noise of the market.
+q: مَاذَا اكْتَشَفَ الْخَلِيلُ فِي سُوقِ النُّحَاس؟ | أَنَّ لِلشِّعْرِ وَزْنًا | أَنَّ النُّحَاسَ غَالٍ / أَنَّ الْعُمَّالَ شُعَرَاء / أَنَّ ابْنَهُ مَرِيض
+q: مَاذَا ظَنَّ ابْنُهُ عِنْدَمَا سَمِعَهُ؟ | أَنَّ أَبَاهُ مَجْنُون | أَنَّ أَبَاهُ يُغَنِّي لَهُ / أَنَّ أَبَاهُ مُتْعَب / أَنَّ أَبَاهُ يَبْكِي
+q: لِمَاذَا لَمْ يَرْجِعِ التِّلْمِيذُ إِلَى الدَّرْس؟ | لِأَنَّهُ فَهِمَ مَعْنَى الْبَيْت | لِأَنَّهُ غَضِبَ مِنَ الثَّمَن / لِأَنَّ الْخَلِيلَ طَرَدَهُ / لِأَنَّهُ سَافَرَ إِلَى الْيَمَن
+q: لِمَاذَا بَدَأَ الْمُعْجَمُ بِحَرْفِ الْعَيْن؟ | لِأَنَّهُ يَخْرُجُ مِنَ الْحَلْق | لِأَنَّهُ أَوَّلُ حَرْفٍ فِي الْأَبْجَدِيَّة / لِأَنَّهُ أَجْمَلُ الْحُرُوف / لِأَنَّهُ أَوَّلُ حَرْفٍ فِي اسْمِهِ
+q: كَيْفَ مَاتَ الْخَلِيل؟ | اِصْطَدَمَ بِعَمُود | سَقَطَ فِي بِئْر / مَاتَ مِنَ الْجُوع / ضَرَبَهُ عَامِلٌ بِمِطْرَقَة
+talk: You walk through an old market with a guide who names every workshop, tool and trade. Guess each new word aloud from its root and pattern, ask whether your guess is right, and explain how you got there.
+ok: مَفْعَل, مِفْعَل, مِفْعَال, مِفْعَلَة, فِعَالَة, فُعَال, فُعَيْل, هَمْهَمَ, وَيُهَمْهِمُ, سَأَلْتُمُونِيهَا, عَذَلْتُكَا, فَعَذَلْتَنِي, فَعَذَرْتُكَا, الْخَلِيل, الْبَصْرَة

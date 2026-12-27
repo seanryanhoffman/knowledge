@@ -1,0 +1,67 @@
+name: How it used to be
+goal: Describe the past: how things were, what people used to do
+words: طُفُولَة, رِيف, مَزْرَعَة, سَعَادَة, خَوْف, شُجَاع, كَسُول, غَنِيّ, فَقِير, حَرْب, صَبُور, مُنْذُ, سَابِقًا, وَقْتَئِذٍ, كُلَّمَا, بَيْنَمَا, مُجْتَهِد, عَجُوز, حَبْل, حَجَر, سَلَّة, سَحَبَ, سَبَحَ, تِلْمِيذ, سَهِرَ, عَاشَ, لُؤْلُؤَة, رَائِع, حِكَايَة, حُزْن
+- "Was" is a word, "is" is not | *الْبَيْت كَبِير* (The house is big) needs no verb. As soon as you move to the past, *كَانَ* appears: *كَانَ الْبَيْت كَبِيرًا* (The house was big). It is one of the verbs that lose a letter, *kun-* instead of *kān-*, with "I", "you" and "we".
+t: person | form | meaning
+t: أَنَا | كُنْتُ | I was
+t: أَنْتَ | كُنْتَ | you were (a man)
+t: أَنْتِ | كُنْتِ | you were (a woman)
+t: هُوَ | كَانَ | he, it was
+t: هِيَ | كَانَتْ | she, it was
+t: نَحْنُ | كُنَّا | we were
+t: أَنْتُمْ | كُنْتُمْ | you were (several)
+t: هُمْ | كَانُوا | they were
+- The description takes -an | After *كَانَ* the description behaves as after *لَيْسَ*: *كُنْتُ صَغِيرًا* (I was small, a man speaking), *كَانُوا فَلَّاحِينَ* (They were farmers), *كَانَ الْبَيْتَانِ قَدِيمَيْنِ* (The two houses were old). A place takes nothing: *كُنَّا فِي الْمَدْرَسَة* (We were at school).
+- There was, I had | "There was" is *كَانَ هُنَاكَ*, and "I had" is *كَانَ عِنْدِي*. The verb goes with the thing, not with you: *كَانَ عِنْدِي كَلْب* (I had a dog), *كَانَتْ عِنْدِي سَيَّارَة* (I had a car). Never *كُنْتُ عِنْدِي*. The thing gets no *-an*, just as after *لَيْسَ عِنْدِي*.
+- Used to do, was doing | Put *كَانَ* before a verb in the present and the whole sentence moves into the past: *يَكْتُبُ* (he writes), *كَانَ يَكْتُبُ* (he used to write, he was writing). Both verbs change with the person. Words like *كُلَّ يَوْم* or *عِنْدَمَا* show which of the two is meant.
+t: person | كَانَ + present | meaning
+t: أَنَا | كُنْتُ أَلْعَبُ | I used to play, I was playing
+t: هِيَ | كَانَتْ تَلْعَبُ | she used to play
+t: نَحْنُ | كُنَّا نَلْعَبُ | we used to play
+t: هُمْ | كَانُوا يَلْعَبُونَ | they used to play
+- Once, or as a habit | The plain past tells what happened: *ذَهَبْتُ إِلَى الْبَحْر* (I went to the sea). *كُنْتُ أَذْهَبُ إِلَى الْبَحْر* says that I used to go. One sentence can have both, the long action and the one that breaks in: *كُنْتُ أَقْرَأُ عِنْدَمَا دَخَلَ أَبِي* (I was reading when my father came in).
+- The subject likes the middle | With a noun as subject the usual order is *كَانَ*, then the noun, then the second verb: *كَانَ النَّاس يَعْمَلُونَ فِي الْبَحْر* (People used to work at sea). *كَانَ* stands first and stays singular, and *يَعْمَلُونَ*, after the noun, agrees in full.
+- It was not | *لَمْ* makes *كَانَ* very short: *لَمْ أَكُنْ* (I was not), *لَمْ تَكُنْ* (you were not, she was not), *لَمْ يَكُنْ* (he was not), *لَمْ نَكُنْ* (we were not), *لَمْ يَكُونُوا* (they were not). It works with both patterns: *لَمْ يَكُنِ الْبَيْت كَبِيرًا* (The house was not big), *لَمْ نَكُنْ نَأْكُلُ اللَّحْم كَثِيرًا* (We didn't use to eat meat often).
+- In Cairo: I was, I had | The same system, only shorter, and the second verb begins with *بـ*, as Cairo's present always does.
+t: Egyptian | sound | meaning
+t: كُنْت فِين؟ | kunt fēn? | Where were you? (to a man)
+t: كَان عَنْدِي عَرَبِيَّة | kān ʿandi ʿarabiyya | I had a car
+t: كُنَّا بِنِلْعَب هِنَا | kunna bnilʿab hina | We used to play here
+t: مَكَنْش مَوْجُود | makansh mawgūd | He wasn't there
+d: ___ الْبَيْت صَغِيرًا. (was) | كَانَ | -
+d: ___ الْمَدِينَة جَمِيلَة. (was) | كَانَتِ | feminine, helping vowel before الـ
+d: نَحْنُ ___ فِي مِصْر. (were) | كُنَّا | -
+d: كَانَ أَبِي ___. (فَلَّاح) | فَلَّاحًا | the description takes -an
+d: كَانُوا ___ فِي هٰذِهِ الْمَدْرَسَة. (مُدَرِّس) | مُدَرِّسِينَ | plural after كَانَ: -īna
+d: ___ عِنْدِي سَيَّارَة قَدِيمَة. (كَانَ) | كَانَتْ / كَانَ | it goes with the car, not with "I"
+d: كُنْتُ ___ إِلَى الْمَدْرَسَة كُلَّ يَوْم. (ذَهَبَ) | أَذْهَبُ | present after كَانَ
+d: كَانَتْ جَدَّتِي ___ الْخُبْز فِي الْبَيْت. (صَنَعَ) | تَصْنَعُ | both verbs are "she"
+d: كَانَ الْأَوْلَاد ___ فِي الشَّارِع. (لَعِبَ) | يَلْعَبُونَ | after the noun: they
+d: أَنَا لَمْ ___ فِي الْبَيْت أَمْسِ. (كَانَ) | أَكُنْ | -
+d: لَمْ ___ عِنْدَنَا مَال كَثِير. (كَانَ) | يَكُنْ | goes with مَال
+d: كُنْتُ أَقْرَأُ عِنْدَمَا ___ أُمِّي. (دَخَلَ) | دَخَلَتْ | it happened once: plain past
+d: I was sick. (a man speaks) | كُنْتُ مَرِيضًا / أَنَا كُنْتُ مَرِيضًا | the description takes -an
+d: Where were you yesterday? (to a woman) | أَيْنَ كُنْتِ أَمْسِ | -
+d: I had a small dog. | كَانَ عِنْدِي كَلْب صَغِير / كَانَ لَدَيَّ كَلْب صَغِير | the thing takes no -an
+d: We used to live in a village. (سَكَنَ) | كُنَّا نَسْكُنُ فِي قَرْيَة / نَحْنُ كُنَّا نَسْكُنُ فِي قَرْيَة | -
+d: She was sleeping when I arrived. | كَانَتْ تَنَامُ عِنْدَمَا وَصَلْتُ / كَانَتْ نَائِمَة عِنْدَمَا وَصَلْتُ / عِنْدَمَا وَصَلْتُ كَانَتْ تَنَامُ / عِنْدَمَا وَصَلْتُ كَانَتْ نَائِمَة | -
+d: The weather was not cold. (لَمْ) | لَمْ يَكُنِ الطَّقْس بَارِدًا / لَمْ يَكُنِ الْجَوّ بَارِدًا / الطَّقْس لَمْ يَكُنْ بَارِدًا / الْجَوّ لَمْ يَكُنْ بَارِدًا | -
+f: past : كَانَ, قَالَ, زَارَ, نَامَ
+read: رِجَال اللُّؤْلُؤ
+> كَانَ جَدِّي غَوَّاصًا فِي الْكُوَيْت. كَانَ النَّاس وَقْتَئِذٍ فُقَرَاء، وَكَانَ الْمَال فِي الْبَحْر: فِي اللُّؤْلُؤ. || My grandfather was a diver in Kuwait. People were poor at that time, and the money was in the sea: in the pearls.
+> كَانَتِ السُّفُن تَخْرُجُ فِي الصَّيْف، وَلَمْ تَكُنْ تَرْجِعُ قَبْلَ أَرْبَعَة شُهُور. || The ships used to go out in summer, and they would not come back before four months.
+> كَانَ جَدِّي يَحْمِلُ حَجَرًا ثَقِيلًا وَسَلَّة، وَيَنْزِلُ فِي الْمَاء بِسُرْعَةٍ. || My grandfather used to carry a heavy stone and a basket and go down into the water fast.
+> وَكَانَ صَدِيقُهُ يُوسُف يَقِفُ عَلَى السَّفِينَة وَفِي يَدَيْهِ حَبْل طَوِيل. || And his friend Yusuf used to stand on the ship with a long rope in his hands.
+> عِنْدَمَا كَانَ جَدِّي يَسْحَبُ الْحَبْل، كَانَ يُوسُف يَرْفَعُهُ إِلَى الْهَوَاء. كَانَتْ حَيَاتُهُ فِي يَد صَدِيقِهِ. || When my grandfather pulled the rope, Yusuf would lift him up to the air. His life was in his friend's hand.
+> لَمْ يَكُونُوا يَأْكُلُونَ كَثِيرًا: كَانُوا يَشْرَبُونَ الْقَهْوَة وَيَأْكُلُونَ التَّمْر، وَفِي اللَّيْل كَانُوا يُغَنُّونَ. || They did not eat much: they used to drink coffee and eat dates, and at night they used to sing.
+> فِي يَوْم مِنَ الْأَيَّام وَجَدَ جَدِّي لُؤْلُؤَة كَبِيرَة. كَانَتْ بَيْضَاء كَالْقَمَر. || One day my grandfather found a big pearl. It was white like the moon.
+> لٰكِنَّ التَّاجِر لَمْ يَدْفَعْ كَثِيرًا. قَالَ: «الْيَابَانِيُّونَ يَصْنَعُونَ اللُّؤْلُؤ الْآنَ، وَهُوَ رَخِيص.» || But the merchant did not pay much. He said: "The Japanese make pearls now, and they are cheap."
+> بَعْدَ سَنَوَات وَجَدَ النَّاس النِّفْط فِي الْكُوَيْت، وَلَمْ تَخْرُجِ السُّفُن بَعْدَ ذٰلِكَ. || Some years later people found oil in Kuwait, and the ships did not go out after that.
+> سَأَلْتُ جَدِّي: «هَلْ كُنْتَ تُحِبُّ الْبَحْر؟» || I asked my grandfather: "Did you love the sea?"
+> قَالَ: «كُنْتُ أَخَافُ مِنْهُ كُلَّ يَوْم. وَالْآنَ أَجْلِسُ أَمَامَهُ كُلَّ مَسَاء.» || He said: "I used to be afraid of it every day. And now I sit in front of it every evening."
+q: What was the grandfather's job? | He dived for pearls | He built ships / He sold fish / He worked in oil
+q: What did Yusuf do on the ship? | He held the rope | He cooked / He counted the pearls / He sang
+q: Why did the merchant pay so little? | Japanese pearls were cheap | The pearl was small / The pearl was not white / The merchant was poor
+q: Why did the ships stop going out? | Oil was found | There was a war / The sea was too dangerous / There were no more pearls
+q: How does the grandfather spend his evenings now? | He sits facing the sea | He sings / He swims / He visits Yusuf
+talk: You are looking at an old photo of yourself as a child with a friend from Beirut. Tell where you used to live, what your home was like, what you did every day, and what you did not have. Ask the same about the friend's childhood.

@@ -1,0 +1,58 @@
+name: It, him, her, them
+goal: Talk about things and people without repeating their names
+words: voir, croire, inviter, ranger, nettoyer, allumer, casser, oublier, laver, garder, remettre, fermer, machine à laver, armoire, tiroir, placard, étagère, lessive, poubelle, aspirateur, télécommande, lunettes, lampe, partout, ennuyeux
+- What the little words replace | You already know *le*, *la* and *les* as "the". The same words also mean "it", "him", "her" and "them": *Tu connais Paul ? Oui, je le connais* (Yes, I know him). French has no special word for "it". A thing is *le* or *la*, like its noun: *la lampe* becomes *la*, *le tiroir* becomes *le*.
+t: replaces | word | example
+t: le livre, Paul | le | Je le vois.
+t: la clé, Anne | la | Je la vois.
+t: l'hôtel, l'école, before a vowel sound | l' | Je l'aime.
+t: les clés, Paul et Anne | les | Je les vois.
+- Before the verb, not after | English says "I see them". French puts the pronoun in front: *Je les vois*, word for word "I them see". It helps to learn *je le*, *je la*, *je les* as one block. Saying *je vois les* is the classic mistake.
+- With *ne ... pas* | The pronoun sticks to the verb, so *ne* goes before both: *Je ne le connais pas* (I don't know him), *On ne la regarde pas* (We don't watch it).
+- With two verbs | When there are two verbs, the pronoun goes before the one it belongs to, usually the second: *Je vais les laver* (I'm going to wash them), *Tu peux la fermer ?* (Can you close it?), *Je ne veux pas le voir* (I don't want to see him). Here *le* and *les* do not melt into *du* or *au*: *Merci de les ranger* (Thank you for putting them away).
+- Some verbs surprise you | *Attendre* (to wait for), *chercher* (to look for), *écouter* (to listen to) and *regarder* (to look at) have no preposition in French. So they take these pronouns too: *Je l'attends* (I'm waiting for him, or her), *Je les cherche* (I'm looking for them).
+- *Le* for a whole idea | *Le* can also stand for everything that was just said: *Elle est malade. Oui, je le sais* (She's ill. Yes, I know). For things you like in general, use *ça* after the verb: *Le café ? J'aime ça* (Coffee? I like it). *Je l'aime* sounds as if you were in love with that one cup.
+- There it is! | With *voilà* the pronoun goes first as well: *Le voilà !* (There he is, or there it is!), *Les voilà !* (There they are!), *Me voilà !* (Here I am!).
+- *Voir* and *croire* | Two verbs you will often use with these words. In the *nous* and *vous* forms the *i* becomes a *y*: *Je ne le crois pas* (I don't believe it), *Vous la voyez ?* (Do you see her?). *Nettoyer* (to clean) does the opposite: *je nettoie*, *ils nettoient*, but *nous nettoyons*. *Jeter* (to throw out) doubles its *t*: *je jette*, *nous jetons*.
+t: person | voir | croire
+t: je | vois | crois
+t: tu | vois | crois
+t: il, elle, on | voit | croit
+t: nous | voyons | croyons
+t: vous | voyez | croyez
+t: ils, elles | voient | croient
+d: Ce livre est super. Je ___ lis le soir. (it) | le | le livre
+d: La télé est cassée. On ne ___ regarde pas. (it) | la | la télé
+d: Où sont mes clés ? Je ___ cherche partout. (them) | les | -
+d: Marc est en retard. Je ___ attends. (him) | l' | before a vowel sound
+d: Ton pull est sale. Je vais ___ laver. (it) | le | before the second verb
+d: Cette chanson est ennuyeuse. Je ne ___ aime pas. (it) | l' | -
+d: Où est ma lampe ? Ah, ___ voilà ! (it) | la | la lampe
+d: Léa a un nouveau travail. Oui, je ___ sais. (it) | le | le stands for the whole idea
+d: Nous ___ la mer de la fenêtre. (voir) | voyons | i becomes y
+d: I know her. | Je la connais | connaître for people
+d: I don't see them. | Je ne les vois pas | -
+d: We're waiting for him. (on) | On l'attend | no word for "for"
+d: He doesn't invite her. | Il ne l'invite pas | -
+d: I want to buy it. (la maison) | Je veux l'acheter | -
+d: You can take them. (to a friend, les livres) | Tu peux les prendre | -
+d: Here they are! (voilà) | Les voilà ! | -
+d: I'm looking for it. (le chat) | Je le cherche | -
+f: present : voir, croire, nettoyer, jeter
+read: À qui est ce chat ?
+> Dans la rue des Lilas, il y a un gros chat gris. || On Lilac Street there is a big gray cat.
+> Madame Roux le connaît bien. Tous les matins, elle l'appelle : « Minou ! » Il vient, il mange et il part. || Mrs. Roux knows him well. Every morning she calls him: "Minou!" He comes, eats and leaves.
+> Où est-ce qu'il va ? Madame Roux veut le savoir. || Where does he go? Mrs. Roux wants to know.
+> Un jour, elle met un petit papier au cou du chat : « À qui est ce chat ? Chez moi, il s'appelle Minou. Je le vois tous les matins. » || One day she puts a little note around the cat's neck: "Whose cat is this? At my house his name is Minou. I see him every morning."
+> Le soir, elle trouve une réponse : « Ici, il s'appelle César. Les enfants l'adorent. Il déjeune avec nous. » || In the evening she finds an answer: "Here his name is César. The children adore him. He has lunch with us."
+> Le lendemain, il y a deux autres messages : « Chez nous, c'est Biscuit. On l'attend tous les soirs à sept heures. » || The next day there are two more messages: "At our house he's Biscuit. We wait for him every evening at seven."
+> « Moi, je l'appelle Steak. Je ne l'invite pas, mais il vient quand même. Le boucher. » || "I call him Steak. I don't invite him, but he comes anyway. The butcher."
+> Quatre repas par jour ! Madame Roux comprend pourquoi il est si gros. || Four meals a day! Mrs. Roux understands why he is so fat.
+> Vendredi, elle lit un dernier message : « Je suis la vétérinaire du quartier et ce chat, je le connais aussi. » || On Friday she reads one last message: "I'm the neighborhood vet, and I know this cat too."
+> « C'est une chatte. Elle n'est pas trop grosse : elle attend cinq petits. Qui les veut ? » || "It's a female. She isn't too fat: she's expecting five little ones. Who wants them?"
+q: What does Mrs. Roux want to know? | Where the cat goes | How old the cat is / Why the cat is ill / Who hurt the cat
+q: How does she find out? | She puts a note on the cat | She follows the cat / She asks the children / She calls the butcher
+q: What does the butcher call the cat? | Steak | César / Biscuit / Minou
+q: Who writes the last message? | The vet | The butcher / A child / Mrs. Roux's sister
+q: Why is the cat so big? | She is expecting kittens | She eats four meals / She is old / She never moves
+talk: You and your roommate are cleaning up before guests come. Go through the things in the apartment: where are they, who washes them, who puts them away, who throws them out? Don't repeat the nouns.

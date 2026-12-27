@@ -1,0 +1,79 @@
+name: Almost, still, no longer
+goal: Say that something nearly happened, is still going on, has begun, or has stopped
+words: كَادَ, ظَلَّ, مَا زَالَ, صَارَ, مَا دَامَ, شَرَعَ, بَاتَ, وَاصَلَ, مُسْتَمِرّ, دَامَ, عَصًا, مُطْرِب, كَهْرَبَائِيّ, عَلَّقَ, طَبْل, زِفَاف, اِحْتِفَال, حَفْل, سِلْك, عَزَفَ, وِعَاء, صُرَاخ, مُؤَقَّت, دَائِم, بَهْجَة, اِعْتَادَ, عِنْدَئِذٍ, رَقْصَة, رَقَصَ, أَشْعَلَ, تَحَوَّلَ
+- *كَانَ* has sisters | A small family of verbs works like *كَانَ*. The first verb gives the person and the time, and then comes either a description in *-an* or a second verb in the present: *أَصْبَحَ الْجَوُّ بَارِدًا* (The weather became cold), *ظَلَّ يَعْمَلُ* (He kept working). English does this with small words like "still", "almost" and "again"; Arabic does it with verbs.
+t: past | present | meaning
+t: أَصْبَحَ | يُصْبِحُ | to become
+t: صَارَ | يَصِيرُ | to become (simpler)
+t: ظَلَّ | يَظَلُّ | to keep on, to remain
+t: بَقِيَ | يَبْقَى | to stay, to remain
+t: مَا زَالَ | لَا يَزَالُ | to be still
+t: كَادَ | يَكَادُ | to almost do
+- Still: *مَا زَالَ* | It means "has not ceased", and that is "still". The form is past, the meaning is present: *مَا زِلْتُ أَعْمَلُ هُنَا* (I still work here). *لَا يَزَالُ* says the same and sounds a little more written. "Not yet" is *لَمْ* with *بَعْدُ* at the end: *لَمْ يَصِلْ بَعْدُ* (He hasn't arrived yet).
+t: who | still
+t: أَنَا | مَا زِلْتُ
+t: أَنْتَ، أَنْتِ | مَا زِلْتَ، مَا زِلْتِ
+t: هُوَ، هِيَ | مَا زَالَ، مَا زَالَتْ
+t: نَحْنُ | مَا زِلْنَا
+t: هُمْ | مَا زَالُوا
+- Almost: *كَادَ* | *كَادَ يَسْقُطُ* is "He almost fell", with a plain present after it. *أَنْ* is possible but less usual. "I almost" is *كِدْتُ*. With a "not" it turns into "hardly": *لَا يَكَادُ يَسْمَعُ* (He can hardly hear). And with *حَتَّى* it gives "no sooner ... than": *لَمْ أَكَدْ أَنَامُ حَتَّى رَنَّ الْهَاتِف* (I had hardly fallen asleep when the phone rang).
+- Beginning | *بَدَأَ*, *أَخَذَ* and *جَعَلَ* all mean "began to" when a present verb follows: *بَدَأَ يَكْتُبُ*, *أَخَذَتْ تَبْكِي* (She began to cry). *أَخَذَ* has nothing to do with taking here. Do not put *أَنْ* between the two verbs, although English "to" invites you to. With a noun use *بَدَأَ* alone: *بَدَأَ الدَّرْسُ*.
+- Going on and stopping | "To keep on" is *ظَلَّ* or *بَقِيَ* plus a verb, or *اِسْتَمَرَّ فِي* plus a verbal noun. "To stop" is *تَوَقَّفَ عَنْ* plus a verbal noun: *تَوَقَّفَ عَنِ التَّدْخِين* (He stopped smoking).
+- Again and no longer | *عَادَ*, "to return", gives two very useful phrases. *عَادَ يَضْحَكُ* is "He was laughing again", and *لَمْ يَعُدْ* plus a present verb is "no longer": *لَمْ أَعُدْ أَشْرَبُ الْقَهْوَة* (I don't drink coffee anymore). English speakers tend to build this with *أَكْثَر* ("more"); that does not work.
+- As long as | *مَا دَامَ* takes a description in *-an* or a whole sentence: *سَأَبْقَى مَا دُمْتَ مَرِيضًا* (I'll stay as long as you're sick), *مَا دَامَ الْبَابُ مَفْتُوحًا* (as long as the door is open). It also means "since, now that": *مَا دُمْتَ هُنَا، فَسَاعِدْنِي* (Since you're here, help me).
+- In Cairo | One small word, *لِسَّه*, covers "still", "not yet" and "just now". "To become" is *بَقَى*, and "kept on" is *فِضِل*.
+t: Cairo | sound | meaning
+t: أَنَا لِسَّه هِنَا | ana lissa hina | I'm still here
+t: لِسَّه مَوِصِلْش | lissa mawiṣilsh | He hasn't arrived yet
+t: كُنْت حَاقَع | kunt ḥaʾaʿ | I almost fell
+t: فِضِل يِضْحَك | fiḍil yiḍḥak | He kept laughing
+t: بَقَى دُكْتُور | baʾa duktūr | He became a doctor
+d: ___ الطِّفْلُ يَسْقُطُ مِنَ السَّرِير. (almost) | كَادَ | -
+d: ___ أَنْسَى مَوْعِدَنَا. (I almost) | كِدْتُ | كَادَ with "I"
+d: أَصْبَحَ الْجَوُّ ___ فِي الْمَسَاء. (بَارِد) | بَارِدًا | -an, as after كَانَ
+d: ___ أَعْمَلُ فِي الْبَنْك. (I still, with مَا) | مَا زِلْتُ | -
+d: بَدَأَ الضُّيُوفُ ___ وَيُغَنُّونَ. (رَقَصَ: to dance) | يَرْقُصُونَ | present, no أَنْ
+d: أَخَذَتِ الْبِنْتُ ___ بِصَوْتٍ عَالٍ. (بَكَى: to cry) | تَبْكِي | أَخَذَ = began
+d: ___ أُمِّي تَنْتَظِرُنِي حَتَّى الْفَجْر. (ظَلَّ, past) | ظَلَّتْ | my mother is a she
+d: لَمْ ___ أَشْرَبُ الْقَهْوَة. (عَادَ: I no longer) | أَعُدْ | لَمْ + jussive
+d: سَأَبْقَى هُنَا مَا ___ مَرِيضًا. (دَامَ: as long as you are, to a man) | دُمْتَ | -
+d: ___ ابْنَتُهُمْ طَبِيبَةً مَشْهُورَة. (صَارَ, past) | صَارَتْ | -
+d: لَمْ ___ الْحَفْلَةُ تَبْدَأُ حَتَّى نَزَلَ الْمَطَر. (كَادَ: hardly) | تَكَدِ | jussive, and i before الـ
+d: تَوَقَّفَ جَدِّي عَنِ ___ قَبْلَ سَنَة. (دَخَّنَ) | التَّدْخِينِ | عَنْ + verbal noun
+d: لَمْ يَصِلِ الْقِطَارُ ___. (yet) | بَعْدُ | -
+d: I almost fell. (سَقَطَ) | كِدْتُ أَسْقُطُ / كِدْتُ أَنْ أَسْقُطَ | -
+d: She is still asleep. (نَائِم) | مَا زَالَتْ نَائِمَة / هِيَ مَا زَالَتْ نَائِمَة / لَا تَزَالُ نَائِمَة / هِيَ لَا تَزَالُ نَائِمَة | -
+d: He became famous. (أَصْبَحَ) | أَصْبَحَ مَشْهُورًا / هُوَ أَصْبَحَ مَشْهُورًا | -
+d: The children began to laugh. (بَدَأَ first, اَلْأَطْفَال) | بَدَأَ الْأَطْفَالُ يَضْحَكُونَ | -
+d: I no longer live here. (سَكَنَ) | لَمْ أَعُدْ أَسْكُنُ هُنَا / أَنَا لَمْ أَعُدْ أَسْكُنُ هُنَا | -
+f: past : كَادَ, ظَلَّ, صَارَ, أَصْبَحَ
+f: jussive : عَادَ, صَارَ, بَقِيَ
+read: عُرْسٌ بِلَا كَهْرَبَاء
+> تَزَوَّجَ مَرْوَان، كَهْرَبَائِيُّ الْقَرْيَة، قَبْلَ عِشْرِينَ سَنَة، وَمَا زَالَ النَّاسُ يَتَكَلَّمُونَ عَنْ تِلْكَ اللَّيْلَة. || Marwan, the village electrician, got married twenty years ago, and people still talk about that night.
+> عَلَّقَ مَرْوَانُ بِنَفْسِهِ أَلْفَ مِصْبَاحٍ بَيْنَ الْأَشْجَار، حَتَّى أَصْبَحَ اللَّيْلُ نَهَارًا. || Marwan himself hung a thousand lamps between the trees, until night turned into day.
+> قَالَتْ لَهُ أُمُّهُ: «مِئَةُ مِصْبَاحٍ تَكْفِي.» لٰكِنَّهُ ظَلَّ يَقُولُ: «أَنَا أَتَزَوَّجُ مَرَّةً وَاحِدَةً فِي حَيَاتِي!» || His mother told him: "A hundred lamps are enough." But he kept saying: "I'm getting married only once in my life!"
+> جَلَسَ ثَلَاثُمِئَةِ ضَيْفٍ إِلَى الطَّاوِلَات، وَوَقَفَ أَمَامَهُمْ مُطْرِبٌ مَعْرُوفٌ جَاءَ مِنَ الْمَدِينَة. || Three hundred guests sat at the tables, and before them stood a well-known singer who had come from the city.
+> وَلَمْ يَكَدِ الْمُطْرِبُ يَفْتَحُ فَمَهُ حَتَّى انْقَطَعَتِ الْكَهْرَبَاءُ عَنِ الْقَرْيَةِ كُلِّهَا. || The singer had hardly opened his mouth when the electricity went out in the whole village.
+> صَارَ الْمَكَانُ أَسْوَدَ مِثْلَ الْحِبْر. أَخَذَ الْأَطْفَالُ يَصْرُخُونَ، وَكَادَ الْجَدُّ يَجْلِسُ عَلَى الْكَعْكَة. || The place became as black as ink. The children began to scream, and the grandfather almost sat down on the cake.
+> رَكَضَ مَرْوَانُ إِلَى الْأَسْلَاكِ فِي مَلَابِسِ الْعُرْس، وَظَلَّ يَعْمَلُ سَاعَةً كَامِلَة، لٰكِنَّ الْمَصَابِيحَ بَقِيَتْ سَوْدَاء. || Marwan ran to the wires in his wedding clothes and kept working for a whole hour, but the lamps stayed dark.
+> سَأَلَهُ ضَيْف: «أَمَا زِلْتَ تَعْمَلُ؟» فَأَجَابَ مَرْوَان: «أَكَادُ أَنْتَهِي!» لٰكِنَّهُ لَمْ يَنْتَهِ. || A guest asked him: "Are you still working?" Marwan answered: "I'm almost done!" But he wasn't.
+> بَدَأَ بَعْضُ الضُّيُوفِ يَبْحَثُونَ عَنْ مَعَاطِفِهِمْ. وَكَادَتِ الْعَرُوسُ تَبْكِي. || Some of the guests began to look for their coats. The bride was close to tears.
+> عِنْدَئِذٍ قَالَتْ جَدَّتُهَا، وَهِيَ لَا تَكَادُ تَرَى حَتَّى فِي النَّهَار: «لِمَاذَا سَكَتُّمْ؟» || Then her grandmother, who could hardly see even by day, said: "Why have you gone quiet?"
+> «أَنَا تَزَوَّجْتُ قَبْلَ أَنْ تَصِلَ الْكَهْرَبَاءُ إِلَى الْقَرْيَة، وَمَا زِلْتُ مُتَزَوِّجَة!» || "I got married before electricity came to the village, and I am still married!"
+> «مَا دَامَتْ أَيْدِيكُمْ مَعَكُمْ، فَأَنْتُمْ لَا تَحْتَاجُونَ إِلَى كَهْرَبَاء!» || "As long as you have your hands with you, you don't need electricity!"
+> ثُمَّ طَلَبَتْ وِعَاءً كَبِيرًا مِنَ الْمَطْبَخ، وَجَعَلَتْ تَضْرِبُ عَلَيْهِ بِيَدَيْهَا وَتُغَنِّي أُغْنِيَةً قَدِيمَة. || Then she asked for a big pot from the kitchen, and she began to beat on it with her hands and sing an old song.
+> فِي الْبِدَايَةِ لَمْ يَكَدْ أَحَدٌ يَسْمَعُهَا. ثُمَّ أَخَذَتِ النِّسَاءُ يُغَنِّينَ مَعَهَا، ثُمَّ الرِّجَال. || At first hardly anyone heard her. Then the women began to sing with her, then the men.
+> وَضَعَ الْأَوْلَادُ شُمُوعًا فِي أَكْوَابِ الشَّاي، فَأَصْبَحَتِ السَّاحَةُ سَمَاءً صَغِيرَةً مَلِيئَةً بِالنُّجُوم. || The children put candles in the tea glasses, and the square became a small sky full of stars.
+> تَوَقَّفَ الْجَدُّ عَنِ الْبَحْثِ عَنْ عَصَاهُ وَأَخَذَ يَرْقُصُ مِنْ دُونِهَا، وَلَمْ يَعُدْ أَحَدٌ يَسْأَلُ عَنِ الْمَصَابِيح. || The grandfather stopped looking for his cane and began to dance without it, and nobody asked about the lamps anymore.
+> عَادَتِ الْعَرُوسُ تَضْحَكُ، وَعَادَ الضُّيُوفُ إِلَى أَمَاكِنِهِمْ، وَرَقَصُوا حَتَّى الْفَجْر. || The bride was laughing again, the guests went back to their places, and they danced until dawn.
+> أَمَّا الْمُطْرِبُ فَظَلَّ جَالِسًا يَأْكُلُ الْكَعْك، وَقَالَ إِنَّهَا أَجْمَلُ حَفْلَةٍ فِي حَيَاتِهِ. || As for the singer, he stayed in his seat eating cake, and he said it was the best party of his life.
+> فِي الصَّبَاحِ رَجَعَتِ الْكَهْرَبَاء، وَعَرَفَ الْجَمِيعُ السَّبَب: كَانَتْ مَصَابِيحُ مَرْوَانَ كَثِيرَةً جِدًّا عَلَى قَرْيَةٍ صَغِيرَة. || In the morning the electricity came back, and everybody learned the reason: Marwan's lamps had been far too many for a small village.
+> مُنْذُ ذٰلِكَ الْيَوْمِ لَمْ يَعُدْ مَرْوَانُ يُعَلِّقُ أَلْفَ مِصْبَاحٍ لِأَحَد. مِئَةٌ تَكْفِي. || Since that day Marwan no longer hangs a thousand lamps for anyone. A hundred are enough.
+> لٰكِنَّ النَّاسَ مَا زَالُوا يُطْفِئُونَ الْأَنْوَارَ فِي كُلِّ عُرْس، حَتَّى تَنْتَهِيَ أُغْنِيَةُ الْجَدَّة. || But people still turn off the lights at every wedding, until the grandmother's song is over.
+q: مَاذَا كَانَ مَرْوَانُ يَعْمَلُ؟ | كَانَ كَهْرَبَائِيًّا | كَانَ مُطْرِبًا / كَانَ طَبَّاخًا / كَانَ مُدَرِّسًا
+q: مَتَى انْقَطَعَتِ الْكَهْرَبَاء؟ | عِنْدَمَا كَادَ الْمُطْرِبُ يُغَنِّي | بَعْدَ أَنْ أَكَلُوا الْكَعْكَة / فِي الصَّبَاح / قَبْلَ أَنْ يَصِلَ الضُّيُوف
+q: مَاذَا فَعَلَتِ الْجَدَّة؟ | أَخَذَتْ تُغَنِّي أُغْنِيَةً قَدِيمَة | أَصْلَحَتِ الْأَسْلَاك / رَجَعَتْ إِلَى بَيْتِهَا / ظَلَّتْ تَبْكِي
+q: لِمَاذَا انْقَطَعَتِ الْكَهْرَبَاء؟ | لِأَنَّ الْمَصَابِيحَ كَانَتْ كَثِيرَةً جِدًّا | لِأَنَّ الْمَطَرَ نَزَل / لِأَنَّ الْأَطْفَالَ لَعِبُوا بِالْأَسْلَاك / لِأَنَّ الْمُطْرِبَ طَلَبَ ذٰلِك
+q: مَاذَا يَفْعَلُ النَّاسُ الْآنَ فِي كُلِّ عُرْس؟ | يُطْفِئُونَ الْأَنْوَارَ لِأُغْنِيَةٍ وَاحِدَة | يُعَلِّقُونَ أَلْفَ مِصْبَاح / يَدْعُونَ مُطْرِبًا مِنَ الْمَدِينَة / يَجْلِسُونَ بِلَا طَعَام
+talk: You meet a classmate you haven't seen for ten years. Tell each other what you still do, what you no longer do, what has become of your friends, and about one evening when everything almost went wrong.
+ok: مَرْوَان, مُطْرِب, الْمُطْرِبُ, الْأَسْلَاكِ
