@@ -2,6 +2,131 @@
  "month": "2026-12",
  "days": [
   {
+   "date": "2026-12-29",
+   "headline": "Cuba cut diplomatic ties with the US after the strike on Havana, and Trump said more strikes are possible; Iran confirmed a US offer of direct talks but set conditions first; clashes killed at least seven in Bangladesh as Sheikh Hasina tried to return.",
+   "stories": [
+    {
+     "t": "Cuba broke off diplomatic relations with the United States on 28 December 2026, hours after US jets struck a naval shipyard in Havana.",
+     "d": "Foreign Minister Bruno Rodríguez announced it and said US diplomats would be given a deadline to leave; the State Department said it had received none, and reports of 72 to 96 hours are unconfirmed. President Trump said 'Phase 1 is not the end' and that there 'could be more' strikes, while a US official said none are planned unless Cuba retaliates. Experts who reviewed the US photos for NBC News said the drones looked small and little threat to the US, and Trump said there was no evidence of a planned Cuban attack. UN Secretary-General António Guterres called the strike a violation of international law; Argentina and Colombia backed it. The Security Council is due to meet on 29 December.",
+     "area": "conflict",
+     "p": 98,
+     "impact": 50,
+     "src": [
+      [
+       "AFP via Times of Israel, 28 Dec 2026",
+       "https://www.timesofisrael.com/cuba-breaks-off-diplomatic-ties-with-us-following-american-airstrikes"
+      ],
+      [
+       "NBC News, 29 Dec 2026",
+       "https://www.nbcnews.com/world/cuba/live-blog/live-updates-us-launches-precision-strike-cuba-trump-rcna616709"
+      ],
+      [
+       "Security Council Report, 28 Dec 2026",
+       "https://www.securitycouncilreport.org/whatsinblue/2026/12/emergency-meeting-on-us-strikes-in-cuba.php"
+      ]
+     ]
+    },
+    {
+     "t": "Iran's Foreign Ministry confirmed by 28 December 2026 that it had received a US proposal for direct talks earlier in the month, and said it will not negotiate unless the US addresses sanctions and its naval blockade.",
+     "d": "Axios reported that Vice President JD Vance and Treasury Secretary Scott Bessent sent the message, dated 5 December, and that it ruled out immediate relief from sanctions or the blockade. The two sides' opening positions therefore conflict, and US officials told the New York Times that the effort appears to have stalled. Attacks on ships continue: the Qatari gas carrier Bu Samra was damaged in the Strait of Hormuz on 28 December with no injuries, and its owner named no attacker. Iran's Revolutionary Guard said on 29 December that three tankers hit mines there, which is not independently confirmed. Trump says the US has 'total control' of the strait.",
+     "area": "conflict",
+     "p": 95,
+     "impact": 40,
+     "src": [
+      [
+       "CNBC, 29 Dec 2026",
+       "https://cnbc.com/2026/12/29/us-trump-iran-war-oil.html"
+      ],
+      [
+       "CBS News, 28 Dec 2026",
+       "https://www.cbsnews.com/news/iran-war-us-jd-vance-scott-bessent-talks-proposal-within-days/"
+      ],
+      [
+       "Al Jazeera, on the gas carrier, 29 Dec 2026",
+       "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz"
+      ]
+     ]
+    },
+    {
+     "t": "Clashes in Bangladesh on 28 December 2026, the day former prime minister Sheikh Hasina tried to return from exile in India, killed at least seven people.",
+     "d": "Prothom Alo names seven dead in one clash, near Kalna Bridge, where security forces stopped supporters of her banned Awami League on their way to the border. Views Bangladesh counts 17 dead nationwide, but names no source for the total and includes two prisoners killed in a jail. AP counts at least 26 deaths in violence since she announced her plan in November. Hasina, 79, said the authorities 'locked the gates' at the Petrapole–Benapole crossing and that she will try again. A tribunal sentenced her to death in her absence over killings in the 2024 uprising, which she denies; the government says she will be arrested if she enters and wants India to extradite her.",
+     "area": "politics",
+     "p": 97,
+     "impact": 35,
+     "src": [
+      [
+       "AP via WSLS, 28 Dec 2026",
+       "https://www.wsls.com/news/world/2026/12/28/bangladeshs-ousted-pm-hasina-vows-return-despite-death-sentence/"
+      ],
+      [
+       "Prothom Alo, 28 Dec 2026",
+       "https://en.prothomalo.com/bangladesh/local-news/7wlqhecjyb"
+      ],
+      [
+       "Views Bangladesh, Dec 2026",
+       "https://viewsbangladesh.com/at-least-17-killed-more-than-100-injured-in-violence-across-bangladesh-in-one-day/"
+      ]
+     ]
+    },
+    {
+     "t": "Parts of Ukraine's Kyiv region faced scheduled power cuts of up to 21.5 hours a day on 29 December 2026.",
+     "d": "The state grid operator Ukrenergo gave the figure and said that, after Russian strikes, the grid cannot carry enough power for all consumers. Emergency cuts were also in effect in the city of Kyiv. Ukraine's Energy Ministry counted more than 100 Russian attacks on energy sites in the past week. How long the shortage lasts depends on repairs and on further strikes: President Zelensky says Russia is preparing a large attack, which cannot be checked. The next agreed pause in strikes is due around 31 December.",
+     "area": "conflict",
+     "p": 92,
+     "impact": 35,
+     "src": [
+      [
+       "Kyiv Post, 29 Dec 2026",
+       "https://www.kyivpost.com/post/94154"
+      ]
+     ]
+    },
+    {
+     "t": "On 28 December 2026 President Putin confirmed that the missile Finland shot down on 23 December was a Russian Kh-101 cruise missile.",
+     "d": "He told Finnish President Alexander Stubb by phone, and then Russian journalists, that it was Russian; he blames a technical malfunction and says it carried an ordinary high-explosive warhead, not a 'special' one. Stubb says Putin apologised. Putin also said an order to shoot it down came too late, when it was already close to the border. The cause has not been independently established: Finland is continuing its own investigation and has asked Russia for a full explanation. An admission and a call between leaders lower the risk of escalation with NATO, but do not rule out another stray missile.",
+     "area": "conflict",
+     "p": 99,
+     "impact": 30,
+     "src": [
+      [
+       "Yle, 29 Dec 2026",
+       "https://yle.fi/a/74-20264274"
+      ],
+      [
+       "RIA Novosti (Russian state agency, in Russian), 28 Dec 2026",
+       "https://ria.ru/20261228/putin-2142008885.html"
+      ],
+      [
+       "Kyiv Post, 28 Dec 2026",
+       "https://kyivpost.com/post/94119"
+      ]
+     ]
+    },
+    {
+     "t": "The UN Security Council met behind closed doors on 28 December 2026 on the fighting at the Sudan–Ethiopia border and issued no statement.",
+     "d": "A diplomatic source cited by a Sudanese journalist says Russia and China blocked a draft that traced the attack by the Rapid Support Forces (RSF) to Ethiopia; neither country has commented. Sudan asked the Council to condemn attacks from Ethiopian territory and to send independent investigators. Ethiopia denies supporting the RSF or letting it attack from its soil. Egypt has said outside aggression against Sudan would be aggression against Egypt, without naming Ethiopia, which raises the stakes if fighting spreads. The UN migration agency says almost 5,000 people fled the border town of Gallabat on 25 December.",
+     "area": "conflict",
+     "p": 88,
+     "impact": 35,
+     "src": [
+      [
+       "Darfur24, 29 Dec 2026",
+       "https://darfur24.com/en/2026/12/29/sudan-urges-un-action-against-ethiopia/"
+      ],
+      [
+       "Clash Report, on the blocked draft, Dec 2026",
+       "https://clashreport.com/world/articles/russia-and-china-block-un-statement-on-sudan-attack-diplomatic-source-says-p89meppmm8p"
+      ],
+      [
+       "AFP via Taipei Times, 29 Dec 2026",
+       "https://www.taipeitimes.com/News/world/archives/2026/12/29/2003870278"
+      ]
+     ],
+     "recheck": true
+    }
+   ]
+  },
+  {
    "date": "2026-12-28",
    "headline": "The US bombed a naval shipyard in Havana, its most direct attack on Cuba since 1961, and says no more strikes are planned unless Cuba retaliates; Trump will let the AI chip export bill become law unsigned; Sudan declared Ethiopia an 'aggressor state'.",
    "stories": [
