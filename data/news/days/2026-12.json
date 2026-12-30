@@ -2,6 +2,102 @@
  "month": "2026-12",
  "days": [
   {
+   "date": "2026-12-30",
+   "headline": "Russia fired about 55 missiles and 350 drones at Ukraine hours before a New Year truce, and a Ukrainian strike killed at least 10 in Russia's Kursk region; the Houthis threatened ships using Saudi Arabia's Red Sea ports; Trump is reported to be weighing new large-scale strikes on Iran.",
+   "stories": [
+    {
+     "t": "Russia launched about 55 missiles and 350 long-range drones at Ukraine from the night of 29 December to the morning of 30 December 2026, hours before a 48-hour New Year ceasefire was due to begin.",
+     "d": "The count is from Ukraine's air force, which says it stopped 38 of 40 cruise missiles and 310 drones, but only 2 of 15 ballistic missiles. President Zelensky said more than 420,000 families lost electricity; most of Odesa also lost heating and water. Local authorities' tolls for the past day come to at least eight killed and 56 injured across Ukraine. Russia says it hit drone factories and a power station in and around Kyiv. In Russia, the governor of Kursk region says a Ukrainian strike on the town of Lgov killed at least 10 people, two of them police officers; Ukraine had not commented in the reports seen. The truce is due to start at 23:01 Kyiv time on 30 December; the Christmas one mostly stopped long-range strikes, but not fighting at the front.",
+     "area": "conflict",
+     "p": 96,
+     "impact": 50,
+     "src": [
+      [
+       "Kyiv Independent, 30 Dec 2026",
+       "https://kyivindependent.com/russian-attacks-cut-power-heating-and-water-hours-before-new-years-ceasefire-as-8-killed-56-injured-across-ukraine"
+      ],
+      [
+       "NBC News, 30 Dec 2026",
+       "https://www.nbcnews.com/world/ukraine/ukraine-russia-war-miners-trapped-us-christmas-ceasefire-prisoner-swap-rcna617019"
+      ],
+      [
+       "The Moscow Times, 30 Dec 2026",
+       "https://www.themoscowtimes.com/2026/12/30/at-least-10-killed-in-ukrainian-strike-on-kursk-region-a812641"
+      ]
+     ]
+    },
+    {
+     "t": "Yemen's Houthis told ships to leave seven Saudi ports on the Red Sea, among them Jeddah and Yanbu, and warned that vessels calling there could be attacked, in a statement reported on 30 December 2026.",
+     "d": "They call it a response to Saudi strikes on Yemeni ports and on ships at Ras Isa. Yanbu is Saudi Arabia's main oil export port on the Red Sea, so real attacks there would matter for oil supply. The Houthis also claim to have hit energy storage sites in Najran and Jazan, an Aramco pumping station east of Yanbu and Abha airport; Saudi authorities had not confirmed any of it. The British maritime agency UKMTO says an unknown projectile hit a tanker at the Jazan refinery, with the crew safe. The Saudi-led coalition says it bombed Houthi missile and drone workshops. That the threat was made is well established; whether it will be carried out is not known.",
+     "area": "conflict",
+     "p": 97,
+     "impact": 45,
+     "src": [
+      [
+       "Al Jazeera, 30 Dec 2026",
+       "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports"
+      ]
+     ]
+    },
+    {
+     "t": "President Trump is considering a return to large-scale military operations against Iran in the coming weeks and has not decided, Axios reported on 29 December 2026.",
+     "d": "Axios cites two unnamed US sources. Vice President JD Vance met Israel's national security adviser, Nitzan Alon, for about three hours that day; a US official called it routine coordination with Israel's new government. In public Trump has said there is 'no immediate plan' for strikes and that he will decide the next steps in the new year. The number here is the chance that he is weighing it, not that he will attack: leaks of this kind can also be meant as pressure while Iran refuses direct talks.",
+     "area": "conflict",
+     "p": 88,
+     "impact": 40,
+     "recheck": true,
+     "src": [
+      [
+       "Yahoo News, citing Axios, 30 Dec 2026",
+       "https://www.yahoo.com/news/politics/articles/vance-meets-israeli-security-chief-013945538.html"
+      ],
+      [
+       "Iran International, citing Axios, 29 Dec 2026",
+       "https://www.iranintl.com/en/202612290787"
+      ],
+      [
+       "CNBC, 29 Dec 2026",
+       "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html"
+      ]
+     ]
+    },
+    {
+     "t": "The UN Security Council held an emergency meeting on the US strike on Havana on 29 December 2026 and ended it without taking action.",
+     "d": "US Ambassador Mike Waltz showed maps and photos of alleged drone boats and said the US need not wait to be attacked. Britain said it had seen no evidence that would justify the strike under international law, and France 'deplored' it; Russia and China condemned it. Cuba says it has no offensive weapons that could attack the US. The US can veto any resolution, so the Council is unlikely to restrain it. Democrats plan a war powers resolution once they control Congress on 3 January. Cuba has set no deadline for US diplomats to leave, according to the State Department, and staff were still working in both embassies, which may mean that both sides want to calm things down.",
+     "area": "politics",
+     "p": 98,
+     "impact": 35,
+     "src": [
+      [
+       "Al Jazeera, 29 Dec 2026",
+       "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law"
+      ],
+      [
+       "The Korea Herald, 30 Dec 2026",
+       "https://www.koreaherald.com/article/10984245"
+      ],
+      [
+       "The Rio Times, 29 Dec 2026",
+       "https://www.riotimesonline.com/us-diplomats-cuba-no-exit-date-set/"
+      ]
+     ]
+    },
+    {
+     "t": "The Indian state of Tamil Nadu declared all 38 of its districts drought-affected by 29 December 2026, after a weak north-east monsoon.",
+     "d": "The government had named 24 districts on 23 December and added 14 more, including Chennai. It set aside 60 billion rupees: half for paid rural work to replace lost farm labour, and the rest for crop losses, drinking water and other relief. The opposition DMK welcomed the declaration but says the money is not enough. The state had about 72 million people at the 2011 census. The size of the crop losses is not yet known: departments have 10 days to submit what they need.",
+     "area": "climate",
+     "p": 98,
+     "impact": 35,
+     "src": [
+      [
+       "The News Minute, 29 Dec 2026",
+       "https://www.thenewsminute.com/tamil-nadu/tn-declares-all-38-districts-drought-hit-allocates-rs-6000-crore-for-relief"
+      ]
+     ]
+    }
+   ]
+  },
+  {
    "date": "2026-12-29",
    "headline": "Cuba cut diplomatic ties with the US after the strike on Havana, and Trump said more strikes are possible; Iran confirmed a US offer of direct talks but set conditions first; clashes killed at least seven in Bangladesh as Sheikh Hasina tried to return.",
    "stories": [
@@ -51,7 +147,7 @@
      "t": "Clashes in Bangladesh on 28 December 2026, the day former prime minister Sheikh Hasina tried to return from exile in India, killed at least seven people.",
      "d": "Prothom Alo names seven dead in one clash, near Kalna Bridge, where security forces stopped supporters of her banned Awami League on their way to the border. Views Bangladesh counts 17 dead nationwide, but names no source for the total and includes two prisoners killed in a jail. AP counts at least 26 deaths in violence since she announced her plan in November. Hasina, 79, said the authorities 'locked the gates' at the Petrapole–Benapole crossing and that she will try again. A tribunal sentenced her to death in her absence over killings in the 2024 uprising, which she denies; the government says she will be arrested if she enters and wants India to extradite her.",
      "area": "politics",
-     "p": 97,
+     "p": 99,
      "impact": 35,
      "src": [
       [
@@ -66,7 +162,8 @@
        "Views Bangladesh, Dec 2026",
        "https://viewsbangladesh.com/at-least-17-killed-more-than-100-injured-in-violence-across-bangladesh-in-one-day/"
       ]
-     ]
+     ],
+     "fix": "30 Dec: raised from 97 because the authorities now count at least 17 dead in the unrest: at least nine near Gopalganj, according to hospitals, and eight in other districts, according to police (Dawn)."
     },
     {
      "t": "Parts of Ukraine's Kyiv region faced scheduled power cuts of up to 21.5 hours a day on 29 December 2026.",
