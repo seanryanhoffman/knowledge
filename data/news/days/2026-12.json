@@ -2,6 +2,466 @@
  "month": "2026-12",
  "days": [
   {
+   "date": "2026-12-30",
+   "headline": "Russia fired about 55 missiles and 350 drones at Ukraine hours before a New Year truce, and a Ukrainian strike killed at least 10 in Russia's Kursk region; the Houthis threatened ships using Saudi Arabia's Red Sea ports; Trump is reported to be weighing new large-scale strikes on Iran.",
+   "stories": [
+    {
+     "t": "Russia launched about 55 missiles and 350 long-range drones at Ukraine from the night of 29 December to the morning of 30 December 2026, hours before a 48-hour New Year ceasefire was due to begin.",
+     "d": "The count is from Ukraine's air force, which says it stopped 38 of 40 cruise missiles and 310 drones, but only 2 of 15 ballistic missiles. President Zelensky said more than 420,000 families lost electricity; most of Odesa also lost heating and water. Local authorities' tolls for the past day come to at least eight killed and 56 injured across Ukraine. Russia says it hit drone factories and a power station in and around Kyiv. In Russia, the governor of Kursk region says a Ukrainian strike on the town of Lgov killed at least 10 people, two of them police officers; Ukraine had not commented in the reports seen. The truce is due to start at 23:01 Kyiv time on 30 December; the Christmas one mostly stopped long-range strikes, but not fighting at the front.",
+     "area": "conflict",
+     "p": 96,
+     "impact": 50,
+     "src": [
+      [
+       "Kyiv Independent, 30 Dec 2026",
+       "https://kyivindependent.com/russian-attacks-cut-power-heating-and-water-hours-before-new-years-ceasefire-as-8-killed-56-injured-across-ukraine"
+      ],
+      [
+       "NBC News, 30 Dec 2026",
+       "https://www.nbcnews.com/world/ukraine/ukraine-russia-war-miners-trapped-us-christmas-ceasefire-prisoner-swap-rcna617019"
+      ],
+      [
+       "The Moscow Times, 30 Dec 2026",
+       "https://www.themoscowtimes.com/2026/12/30/at-least-10-killed-in-ukrainian-strike-on-kursk-region-a812641"
+      ]
+     ]
+    },
+    {
+     "t": "Yemen's Houthis told ships to leave seven Saudi ports on the Red Sea, among them Jeddah and Yanbu, and warned that vessels calling there could be attacked, in a statement reported on 30 December 2026.",
+     "d": "They call it a response to Saudi strikes on Yemeni ports and on ships at Ras Isa. Yanbu is Saudi Arabia's main oil export port on the Red Sea, so real attacks there would matter for oil supply. The Houthis also claim to have hit energy storage sites in Najran and Jazan, an Aramco pumping station east of Yanbu and Abha airport; Saudi authorities had not confirmed any of it. The British maritime agency UKMTO says an unknown projectile hit a tanker at the Jazan refinery, with the crew safe. The Saudi-led coalition says it bombed Houthi missile and drone workshops. That the threat was made is well established; whether it will be carried out is not known.",
+     "area": "conflict",
+     "p": 97,
+     "impact": 45,
+     "src": [
+      [
+       "Al Jazeera, 30 Dec 2026",
+       "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports"
+      ]
+     ]
+    },
+    {
+     "t": "President Trump is considering a return to large-scale military operations against Iran in the coming weeks and has not decided, Axios reported on 29 December 2026.",
+     "d": "Axios cites two unnamed US sources. Vice President JD Vance met Israel's national security adviser, Nitzan Alon, for about three hours that day; a US official called it routine coordination with Israel's new government. In public Trump has said there is 'no immediate plan' for strikes and that he will decide the next steps in the new year. The number here is the chance that he is weighing it, not that he will attack: leaks of this kind can also be meant as pressure while Iran refuses direct talks.",
+     "area": "conflict",
+     "p": 88,
+     "impact": 40,
+     "recheck": true,
+     "src": [
+      [
+       "Yahoo News, citing Axios, 30 Dec 2026",
+       "https://www.yahoo.com/news/politics/articles/vance-meets-israeli-security-chief-013945538.html"
+      ],
+      [
+       "Iran International, citing Axios, 29 Dec 2026",
+       "https://www.iranintl.com/en/202612290787"
+      ],
+      [
+       "CNBC, 29 Dec 2026",
+       "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html"
+      ]
+     ]
+    },
+    {
+     "t": "The UN Security Council held an emergency meeting on the US strike on Havana on 29 December 2026 and ended it without taking action.",
+     "d": "US Ambassador Mike Waltz showed maps and photos of alleged drone boats and said the US need not wait to be attacked. Britain said it had seen no evidence that would justify the strike under international law, and France 'deplored' it; Russia and China condemned it. Cuba says it has no offensive weapons that could attack the US. The US can veto any resolution, so the Council is unlikely to restrain it. Democrats plan a war powers resolution once they control Congress on 3 January. Cuba has set no deadline for US diplomats to leave, according to the State Department, and staff were still working in both embassies, which may mean that both sides want to calm things down.",
+     "area": "politics",
+     "p": 98,
+     "impact": 35,
+     "src": [
+      [
+       "Al Jazeera, 29 Dec 2026",
+       "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law"
+      ],
+      [
+       "The Korea Herald, 30 Dec 2026",
+       "https://www.koreaherald.com/article/10984245"
+      ],
+      [
+       "The Rio Times, 29 Dec 2026",
+       "https://www.riotimesonline.com/us-diplomats-cuba-no-exit-date-set/"
+      ]
+     ]
+    },
+    {
+     "t": "The Indian state of Tamil Nadu declared all 38 of its districts drought-affected by 29 December 2026, after a weak north-east monsoon.",
+     "d": "The government had named 24 districts on 23 December and added 14 more, including Chennai. It set aside 60 billion rupees: half for paid rural work to replace lost farm labour, and the rest for crop losses, drinking water and other relief. The opposition DMK welcomed the declaration but says the money is not enough. The state had about 72 million people at the 2011 census. The size of the crop losses is not yet known: departments have 10 days to submit what they need.",
+     "area": "climate",
+     "p": 98,
+     "impact": 35,
+     "src": [
+      [
+       "The News Minute, 29 Dec 2026",
+       "https://www.thenewsminute.com/tamil-nadu/tn-declares-all-38-districts-drought-hit-allocates-rs-6000-crore-for-relief"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "headline": "Cuba cut diplomatic ties with the US after the strike on Havana, and Trump said more strikes are possible; Iran confirmed a US offer of direct talks but set conditions first; clashes killed at least seven in Bangladesh as Sheikh Hasina tried to return.",
+   "stories": [
+    {
+     "t": "Cuba broke off diplomatic relations with the United States on 28 December 2026, hours after US jets struck a naval shipyard in Havana.",
+     "d": "Foreign Minister Bruno Rodríguez announced it and said US diplomats would be given a deadline to leave; the State Department said it had received none, and reports of 72 to 96 hours are unconfirmed. President Trump said 'Phase 1 is not the end' and that there 'could be more' strikes, while a US official said none are planned unless Cuba retaliates. Experts who reviewed the US photos for NBC News said the drones looked small and little threat to the US, and Trump said there was no evidence of a planned Cuban attack. UN Secretary-General António Guterres called the strike a violation of international law; Argentina and Colombia backed it. The Security Council is due to meet on 29 December.",
+     "area": "conflict",
+     "p": 98,
+     "impact": 50,
+     "src": [
+      [
+       "AFP via Times of Israel, 28 Dec 2026",
+       "https://www.timesofisrael.com/cuba-breaks-off-diplomatic-ties-with-us-following-american-airstrikes"
+      ],
+      [
+       "NBC News, 29 Dec 2026",
+       "https://www.nbcnews.com/world/cuba/live-blog/live-updates-us-launches-precision-strike-cuba-trump-rcna616709"
+      ],
+      [
+       "Security Council Report, 28 Dec 2026",
+       "https://www.securitycouncilreport.org/whatsinblue/2026/12/emergency-meeting-on-us-strikes-in-cuba.php"
+      ]
+     ]
+    },
+    {
+     "t": "Iran's Foreign Ministry confirmed by 28 December 2026 that it had received a US proposal for direct talks earlier in the month, and said it will not negotiate unless the US addresses sanctions and its naval blockade.",
+     "d": "Axios reported that Vice President JD Vance and Treasury Secretary Scott Bessent sent the message, dated 5 December, and that it ruled out immediate relief from sanctions or the blockade. The two sides' opening positions therefore conflict, and US officials told the New York Times that the effort appears to have stalled. Attacks on ships continue: the Qatari gas carrier Bu Samra was damaged in the Strait of Hormuz on 28 December with no injuries, and its owner named no attacker. Iran's Revolutionary Guard said on 29 December that three tankers hit mines there, which is not independently confirmed. Trump says the US has 'total control' of the strait.",
+     "area": "conflict",
+     "p": 95,
+     "impact": 40,
+     "src": [
+      [
+       "CNBC, 29 Dec 2026",
+       "https://cnbc.com/2026/12/29/us-trump-iran-war-oil.html"
+      ],
+      [
+       "CBS News, 28 Dec 2026",
+       "https://www.cbsnews.com/news/iran-war-us-jd-vance-scott-bessent-talks-proposal-within-days/"
+      ],
+      [
+       "Al Jazeera, on the gas carrier, 29 Dec 2026",
+       "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz"
+      ]
+     ]
+    },
+    {
+     "t": "Clashes in Bangladesh on 28 December 2026, the day former prime minister Sheikh Hasina tried to return from exile in India, killed at least seven people.",
+     "d": "Prothom Alo names seven dead in one clash, near Kalna Bridge, where security forces stopped supporters of her banned Awami League on their way to the border. Views Bangladesh counts 17 dead nationwide, but names no source for the total and includes two prisoners killed in a jail. AP counts at least 26 deaths in violence since she announced her plan in November. Hasina, 79, said the authorities 'locked the gates' at the Petrapole–Benapole crossing and that she will try again. A tribunal sentenced her to death in her absence over killings in the 2024 uprising, which she denies; the government says she will be arrested if she enters and wants India to extradite her.",
+     "area": "politics",
+     "p": 99,
+     "impact": 35,
+     "src": [
+      [
+       "AP via WSLS, 28 Dec 2026",
+       "https://www.wsls.com/news/world/2026/12/28/bangladeshs-ousted-pm-hasina-vows-return-despite-death-sentence/"
+      ],
+      [
+       "Prothom Alo, 28 Dec 2026",
+       "https://en.prothomalo.com/bangladesh/local-news/7wlqhecjyb"
+      ],
+      [
+       "Views Bangladesh, Dec 2026",
+       "https://viewsbangladesh.com/at-least-17-killed-more-than-100-injured-in-violence-across-bangladesh-in-one-day/"
+      ]
+     ],
+     "fix": "30 Dec: raised from 97 because the authorities now count at least 17 dead in the unrest: at least nine near Gopalganj, according to hospitals, and eight in other districts, according to police (Dawn)."
+    },
+    {
+     "t": "Parts of Ukraine's Kyiv region faced scheduled power cuts of up to 21.5 hours a day on 29 December 2026.",
+     "d": "The state grid operator Ukrenergo gave the figure and said that, after Russian strikes, the grid cannot carry enough power for all consumers. Emergency cuts were also in effect in the city of Kyiv. Ukraine's Energy Ministry counted more than 100 Russian attacks on energy sites in the past week. How long the shortage lasts depends on repairs and on further strikes: President Zelensky says Russia is preparing a large attack, which cannot be checked. The next agreed pause in strikes is due around 31 December.",
+     "area": "conflict",
+     "p": 92,
+     "impact": 35,
+     "src": [
+      [
+       "Kyiv Post, 29 Dec 2026",
+       "https://www.kyivpost.com/post/94154"
+      ]
+     ]
+    },
+    {
+     "t": "On 28 December 2026 President Putin confirmed that the missile Finland shot down on 23 December was a Russian Kh-101 cruise missile.",
+     "d": "He told Finnish President Alexander Stubb by phone, and then Russian journalists, that it was Russian; he blames a technical malfunction and says it carried an ordinary high-explosive warhead, not a 'special' one. Stubb says Putin apologised. Putin also said an order to shoot it down came too late, when it was already close to the border. The cause has not been independently established: Finland is continuing its own investigation and has asked Russia for a full explanation. An admission and a call between leaders lower the risk of escalation with NATO, but do not rule out another stray missile.",
+     "area": "conflict",
+     "p": 99,
+     "impact": 30,
+     "src": [
+      [
+       "Yle, 29 Dec 2026",
+       "https://yle.fi/a/74-20264274"
+      ],
+      [
+       "RIA Novosti (Russian state agency, in Russian), 28 Dec 2026",
+       "https://ria.ru/20261228/putin-2142008885.html"
+      ],
+      [
+       "Kyiv Post, 28 Dec 2026",
+       "https://kyivpost.com/post/94119"
+      ]
+     ]
+    },
+    {
+     "t": "The UN Security Council met behind closed doors on 28 December 2026 on the fighting at the Sudan–Ethiopia border and issued no statement.",
+     "d": "A diplomatic source cited by a Sudanese journalist says Russia and China blocked a draft that traced the attack by the Rapid Support Forces (RSF) to Ethiopia; neither country has commented. Sudan asked the Council to condemn attacks from Ethiopian territory and to send independent investigators. Ethiopia denies supporting the RSF or letting it attack from its soil. Egypt has said outside aggression against Sudan would be aggression against Egypt, without naming Ethiopia, which raises the stakes if fighting spreads. The UN migration agency says almost 5,000 people fled the border town of Gallabat on 25 December.",
+     "area": "conflict",
+     "p": 88,
+     "impact": 35,
+     "src": [
+      [
+       "Darfur24, 29 Dec 2026",
+       "https://darfur24.com/en/2026/12/29/sudan-urges-un-action-against-ethiopia/"
+      ],
+      [
+       "Clash Report, on the blocked draft, Dec 2026",
+       "https://clashreport.com/world/articles/russia-and-china-block-un-statement-on-sudan-attack-diplomatic-source-says-p89meppmm8p"
+      ],
+      [
+       "AFP via Taipei Times, 29 Dec 2026",
+       "https://www.taipeitimes.com/News/world/archives/2026/12/29/2003870278"
+      ]
+     ],
+     "recheck": true
+    }
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "headline": "The US bombed a naval shipyard in Havana, its most direct attack on Cuba since 1961, and says no more strikes are planned unless Cuba retaliates; Trump will let the AI chip export bill become law unsigned; Sudan declared Ethiopia an 'aggressor state'.",
+   "stories": [
+    {
+     "t": "US F-35 jets struck a naval shipyard in Havana, Cuba, at about 2 a.m. Washington time on 28 December 2026.",
+     "d": "President Trump said the strike destroyed the site and was meant to 'eliminate' a Cuban drone and missile programme. US officials say four warehouses holding air and sea drones were hit; ABC (Australia) could not verify the photos the US published, and AP journalists saw no visible damage from outside the gates. President Miguel Díaz-Canel said one person was injured, denied that Cuba has offensive weapons, and said it would try to avoid escalation but defend itself. Trump threatened a 'much more powerful' attack if Cuba retaliates; US officials say no further strikes are planned otherwise. Congress had not authorised the strike, and lawmakers including Republican Senator Mike Lee questioned that; Russia and China condemned it.",
+     "area": "conflict",
+     "p": 99,
+     "impact": 65,
+     "src": [
+      [
+       "AP via KSTP, 28 Dec 2026",
+       "https://kstp.com/kstp-news/top-news/cubas-president-says-1-person-was-injured-and-infrastructure-damaged-in-us-strikes-on-the-island"
+      ],
+      [
+       "NBC News, 28 Dec 2026",
+       "https://www.nbcnews.com/world/cuba/live-blog/live-updates-us-launches-precision-strike-cuba-trump-rcna616709"
+      ],
+      [
+       "ABC News (Australia), 28 Dec 2026",
+       "https://www.abc.net.au/news/2026-12-28/trump-launches-a-precision-strike-against-cuba/107541404"
+      ]
+     ]
+    },
+    {
+     "t": "On 27 December 2026 President Trump said he will not sign the bill limiting sales of advanced AI chips to China but will let it become law without his signature.",
+     "d": "Three days earlier he had said he would sign it. A bill becomes law if the president neither signs nor vetoes it within 10 days, not counting Sundays, while Congress can still receive a veto. He called it 'bad and dangerous' and said it seriously damages relations with China, which has threatened countermeasures without naming any. In the same post he wrote that almost all chips are made in 'China (Taiwan!)'. Taiwan's Foreign Ministry rejected the remark on 28 December; the reports cite no formal change in US policy on Taiwan.",
+     "area": "tech",
+     "p": 98,
+     "impact": 45,
+     "src": [
+      [
+       "CNBC, 27 Dec 2026",
+       "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html"
+      ],
+      [
+       "Reuters via The Spokesman-Review, 27 Dec 2026",
+       "https://www.spokesman.com/stories/2026/dec/27/trump-will-not-sign-china-ai-chip-bill-but-will-le/"
+      ],
+      [
+       "Al Jazeera, 28 Dec 2026",
+       "https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china"
+      ]
+     ]
+    },
+    {
+     "t": "On 27 December 2026 Sudan's government declared Ethiopia an 'aggressor state' and recalled its ambassador, over an attack near the border town of Gallabat on 25 December.",
+     "d": "Sudan says about 5,000 fighters of the Rapid Support Forces (RSF), its enemy in the civil war since 2023, crossed from Ethiopia, and that Ethiopian aircraft took part. Ethiopia 'categorically rejects' responsibility for the RSF's actions and accuses Sudan's army of backing armed groups against it. None of this is independently verified, and the army and the RSF each claim to have won the battle. The UN Security Council is due to discuss it on 28 December. The declaration raises the risk of a war between the two states but is not itself one.",
+     "area": "conflict",
+     "p": 96,
+     "impact": 45,
+     "src": [
+      [
+       "The Defense Post, 28 Dec 2026",
+       "https://thedefensepost.com/2026/12/28/sudan-recalls-ethiopia-ambassador/"
+      ],
+      [
+       "Dawan Africa, 26 Dec 2026",
+       "https://www.dawan.africa/news/ethiopia-denies-links-to-rsf-attacks-in-eastern-sudan"
+      ]
+     ]
+    },
+    {
+     "t": "On 28 December 2026 Russian Foreign Minister Sergei Lavrov said Russia will not agree to a permanent ceasefire in Ukraine.",
+     "d": "He told the state news agency TASS that Ukraine wants one in order to regroup, and that fighting will continue regardless of talks as long as there is no agreement. Russia has accepted only short holiday pauses, the next from 31 December to 2 January; President Zelensky had proposed extending the first until 8 January. Reports put the number killed by Russian strikes in Ukraine on 27 December at seven to nine. Russian governors said Ukrainian drones injured nine people in southern Russia on 28 December.",
+     "area": "conflict",
+     "p": 98,
+     "impact": 35,
+     "src": [
+      [
+       "Reuters via KELO, 28 Dec 2026",
+       "https://kelo.com/2026/12/27/russia-wont-agree-to-a-permanent-ceasefire-lavrov-tells-tass/"
+      ],
+      [
+       "Kyiv Independent, 28 Dec 2026",
+       "https://kyivindependent.com/moscow-rules-out-permanent-ceasefire-regardless-of-the-talks-lavrov-says"
+      ],
+      [
+       "LBC, 28 Dec 2026",
+       "https://www.lbc.co.uk/article/russia-permanent-ceasefire-ukraine-5HjdpyF_2/"
+      ]
+     ]
+    },
+    {
+     "t": "Radomir Saicic, the candidate backed by Serbia's student movement, won the presidential election of 27 December 2026.",
+     "d": "A near-complete official count gives him 84.7%, against 8.5% for the Socialist leader Ivica Dacic. Turnout was only about 33%, and the Progressive Party of former president Aleksandar Vucic boycotted the vote, so the share says little about support among all voters. The student list also won October's parliamentary election and has named former central bank governor Dejan Soskic to be prime minister. The president commands the army, but most executive power lies with the prime minister.",
+     "area": "politics",
+     "p": 98,
+     "impact": 25,
+     "src": [
+      [
+       "AP via WSLS, 28 Dec 2026",
+       "https://www.wsls.com/news/world/2026/12/28/early-official-tally-confirms-student-candidate-saicic-won-serbia-presidency/"
+      ]
+     ]
+    },
+    {
+     "t": "Four days of communal fighting in Tonj North County, in South Sudan's Warrap state, killed at least 120 people in December 2026.",
+     "d": "The toll comes from one official, state information minister William Wol Mayom, on 27 December. No independent count exists; local accounts on 23 December gave about 30 dead. He describes two disputes, one over cattle and one over naming an administrative unit. A military helicopter sent to evacuate wounded soldiers crashed on 24 December, killing all 15 on board, according to the same report.",
+     "area": "conflict",
+     "p": 70,
+     "impact": 25,
+     "src": [
+      [
+       "Anadolu, 27 Dec 2026",
+       "https://www.aa.com.tr/en/africa/communal-clashes-leave-120-dead-in-south-sudans-warrap-state/4172704"
+      ],
+      [
+       "The Rio Times, 28 Dec 2026",
+       "https://riotimesonline.com/south-sudan-tonj-north-violence-120-killed"
+      ]
+     ],
+     "recheck": true
+    }
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "headline": "Israel killed Hezbollah's military chief near Beirut and struck eastern Lebanon the next day; at least 22 US refuelling aircraft moved to Florida as Trump weighs action against Cuba; Russian strikes hit Ukraine's power supply again after the truce.",
+   "stories": [
+    {
+     "t": "An Israeli air strike south of Beirut on 26 December 2026 killed Bilal Abu Issa, Hezbollah's military chief of staff.",
+     "d": "Hezbollah confirmed the death on 27 December. Israel says he was leading efforts to rebuild the group's forces and was an 'immediate threat', for which it gave no public evidence in these reports. It is the first Israeli strike this close to the capital since June, when a US-brokered ceasefire was agreed. On 27 December Israel carried out a wave of strikes in the eastern Bekaa Valley; no full casualty count had been given. President Joseph Aoun called the attacks a 'flagrant violation' of Lebanon's sovereignty. Israel's army is on alert for retaliation, and none had been reported.",
+     "area": "conflict",
+     "p": 98,
+     "impact": 40,
+     "src": [
+      [
+       "Al Jazeera, 27 Dec 2026",
+       "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut"
+      ],
+      [
+       "CBS News, 27 Dec 2026",
+       "https://www.cbsnews.com/news/israel-strike-targets-hezbollah-chief-bilal-abu-issa/"
+      ],
+      [
+       "ABC News, 27 Dec 2026",
+       "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063"
+      ]
+     ]
+    },
+    {
+     "t": "The US military moved at least 22 aerial refuelling aircraft to Florida in a single day, by 26 December 2026.",
+     "d": "The count is AFP's, from public flight-tracking data; the Miami Herald counted at least 16 arriving on 25 and 26 December, at MacDill Air Force Base and Cecil Airport. Such aircraft would be needed for a sustained air operation, but their arrival does not show that an attack on Cuba has been ordered. A Pentagon official told Voice of America the movements were routine training, and US Southern Command declined to explain them. President Trump said on 24 December that he would decide within weeks. US officials told the Wall Street Journal that Cuba is assessed to have few drones and no clear intent to use them against the US.",
+     "area": "conflict",
+     "p": 93,
+     "impact": 40,
+     "src": [
+      [
+       "The Defense Post, 26 Dec 2026",
+       "https://thedefensepost.com/2026/12/26/us-moves-22-tanker-planes-to-florida-amid-cuba-tensions-report/"
+      ],
+      [
+       "Miami Herald via Yahoo News, 26 Dec 2026",
+       "https://www.yahoo.com/news/politics/articles/air-force-tankers-land-florida-154607560.html"
+      ]
+     ]
+    },
+    {
+     "t": "Russian attacks from the night of 26 December to the morning of 27 December 2026 damaged energy facilities in eight regions of Ukraine.",
+     "d": "President Zelensky named the regions and said four people were killed and 12 injured. Local authorities' reports for the whole past day add up to at least 10 killed and 36 injured, most of them in Kharkiv and Donetsk regions near the front. Ukraine's Energy Ministry reported power cuts in Kyiv and five regions, and parts of Kyiv had no running water. The air force counted 229 drones, 192 of them stopped. Zelensky, citing Ukrainian intelligence, says Russia is saving missiles for a large attack at the end of the year, which cannot be checked; the next agreed pause is due to start on 31 December.",
+     "area": "conflict",
+     "p": 90,
+     "impact": 35,
+     "src": [
+      [
+       "Kyiv Independent, 27 Dec 2026",
+       "https://kyivindependent.com/russian-attacks-kill-10-injure-36-across-ukraine-over-past-day-leaving-six-regions-partially-without-power/"
+      ],
+      [
+       "Ukrainska Pravda via MY.UA, 27 Dec 2026",
+       "https://my.ua/en/news/cluster/2026-12-27-zelenskii-rosiiani-poshkodili-energetiku-u-8-regionakh-ukrayini-chetvero-liudei-zaginuli/fb381bae-1255-cbc9-5607-3555724fe06f"
+      ]
+     ],
+     "recheck": true
+    },
+    {
+     "t": "A mudslide near San Gabán, in Peru's Puno region, on 21 December 2026 killed at least 73 people.",
+     "d": "The mayor gave 73 on 25 December, and the regional emergency centre has since listed 74 dead and 57 injured. Counts of the missing run from about 50 to 60, so the toll will probably rise. The slide buried about 2 km of highway and swept away two long-distance buses. In Ecuador, floods and landslides on 24 and 25 December killed at least 17 people in Esmeraldas province. The World Meteorological Organization, as cited by the Irish Times, links the rain around San Gabán to the strongest El Niño on record; that raises the odds of such rain and does not by itself prove the cause of one slide.",
+     "area": "climate",
+     "p": 95,
+     "impact": 35,
+     "src": [
+      [
+       "Irish Times, 26 Dec 2026",
+       "https://www.irishtimes.com/world/americas/2026/12/26/ecuador-landslides-kill-at-least-17-as-mudslide-death-toll-in-peru-climbs-over-70/"
+      ],
+      [
+       "Infobae (in Spanish), 26 Dec 2026",
+       "https://www.infobae.com/peru/2026/12/26/puno-en-emergencia-por-el-huaico-de-san-gaban-72-muertos-57-heridos-y-31-desaparecidos-tras-el-deslizamiento-en-thiuni/"
+      ]
+     ]
+    },
+    {
+     "t": "Debris from a Houthi cruise missile intercepted over Riyadh on 26 December 2026 killed two women.",
+     "d": "Saudi civil defence gave the toll, with 24 injured, and The National reports they are the first deaths in the capital from this fighting since October. The Houthis had not immediately confirmed firing the missile. The same day a drone hit a school sheltering displaced people in Taiz, Yemen, killing seven civilians, according to Yemen's government and two medical workers who spoke to Reuters; the government blames the Houthis, who had not commented. Houthi-run media say Saudi strikes on Sanaa then hit the presidential palace, a power plant and a warehouse, injuring seven; this is not independently verified.",
+     "area": "conflict",
+     "p": 95,
+     "impact": 30,
+     "src": [
+      [
+       "Asharq Al-Awsat, 26 Dec 2026",
+       "https://english.aawsat.com/gulf/5357151-civil-defense-2-women-killed-24-injured-debris-intercepted-houthi-missile-riyadh"
+      ],
+      [
+       "The National, 26 Dec 2026",
+       "https://thenationalnews.com/news/mena/2026/12/26/two-women-killed-by-debris-of-houthi-cruise-missile-in-riyadh"
+      ],
+      [
+       "Arab Times, 27 Dec 2026",
+       "https://www.arabtimesonline.com/news/iran-backed-houthis-say-saudi-strikes-hit-presidential-palace-power-plant-in-sanaa/"
+      ]
+     ]
+    },
+    {
+     "t": "Iraq put its security forces on their highest alert nationwide on 26 December 2026 after the militia Kataib Hezbollah told people to stay at least 250 metres from the US Embassy in Baghdad.",
+     "d": "The Iran-aligned militia issued the warning after Iraqi forces arrested some of its members, including commanders. Prime Minister Ali al-Zaidi has ordered it to disarm. No attack on the embassy had been reported by the morning of 27 December. Iraqi News, citing an unnamed source, says a mediator then got some detainees freed and the militia told its fighters to pause; the government has not confirmed a deal, and reports differ on how many were released.",
+     "area": "conflict",
+     "p": 97,
+     "impact": 30,
+     "src": [
+      [
+       "Al Jazeera, 26 Dec 2026",
+       "https://www.aljazeera.com/news/2026/12/26/iraq-deploys-forces-kataib-hezbollah-issues-us-embassy-alert-what-we-know"
+      ],
+      [
+       "KATU, 26 Dec 2026",
+       "https://katu.com/news/nation-world/iraq-raises-security-alert-after-militia-threat-near-us-embassy-in-baghdad"
+      ],
+      [
+       "Iraqi News, 27 Dec 2026",
+       "https://www.iraqinews.com/iraq/hadi-al-amiri-brokers-calm-al-zaidi-kataib-hezbollah-december-27-2026/"
+      ]
+     ]
+    }
+   ]
+  },
+  {
    "date": "2026-12-26",
    "headline": "Russia fired missiles at Kyiv about an hour after the Christmas truce ended; confirmed Ebola deaths in DR Congo passed 7,000; Trump said he will decide on military action against Cuba within weeks.",
    "stories": [
@@ -137,7 +597,8 @@
        "Al Jazeera, 25 Dec 2026",
        "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know"
       ]
-     ]
+     ],
+     "fix": "28 Dec: he did say this, so the number stays, but he reversed himself on 27 December: he will not sign the bill and will let it become law without his signature."
     },
     {
      "t": "Russia launched no large long-range missile or drone attack on Ukraine in the first day and a half of the Christmas truce that began at 00:01 Moscow time on 24 December 2026.",
@@ -162,7 +623,7 @@
      "t": "The object that Finnish fighter jets shot down over Finland on 23 December 2026 was a Russian cruise missile.",
      "d": "President Alexander Stubb said on 25 December that it was 'highly likely' a Russian Kh-101 carrying explosives, and that there is no reason to believe it was aimed at Finland, a NATO member. The air force believes it is the first time Finland has fired on a hostile target inside its borders since the Second World War. The investigation is still open, no wreckage analysis has been cited in these reports, and Finland says Russia has not answered its request for information.",
      "area": "conflict",
-     "p": 92,
+     "p": 99,
      "impact": 40,
      "src": [
       [
@@ -174,11 +635,11 @@
        "https://www.rte.ie/news/world/2026/1225/1604036-finland-russia/"
       ],
       [
-       "Daily Northern, citing Yle, 25 Dec 2026",
-       "https://dailynorthern.com/43337/finland-shoots-down-likely-russian-cruise-missile-in-pyhajarvi"
+       "UK Defence Journal, 27 Dec 2026",
+       "https://ukdefencejournal.org.uk/finland-confirms-downed-cruise-missile-was-russian/"
       ]
      ],
-     "recheck": true
+     "fix": "28 Dec: raised from 92 because Finland's National Bureau of Investigation confirmed on 27 December that the wreckage was a Russian Kh-101 cruise missile. Its intended target is still being investigated."
     },
     {
      "t": "Flooding in Kinshasa, DR Congo, killed at least 115 people between 21 and 24 December 2026.",
