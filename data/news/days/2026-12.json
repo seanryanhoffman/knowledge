@@ -2,6 +2,123 @@
  "month": "2026-12",
  "days": [
   {
+   "date": "2026-12-31",
+   "headline": "Trump met his security team on whether to resume major strikes on Iran and has not decided, and oil rose more than 4%; the New Year truce in Ukraine began and 700 more prisoners went home; the US set a 15% tariff on refined copper from tomorrow and banned Chinese cars until at least 2042.",
+   "stories": [
+    {
+     "t": "President Trump met his national security team on 30 December 2026 to discuss resuming major combat operations against Iran, and had not made a decision.",
+     "d": "This rests on unnamed US officials quoted by Axios, the New York Times and the Times of Israel; neither the White House nor the Pentagon issued a statement on the meeting. The options reported are a major strike, a limited one, or continuing the sanctions and naval blockade. One official called it 'the same discussion we have had multiple times', and Trump has pulled back before, so the meeting does not show that an attack is coming. Israel's security agencies are on high alert. Brent crude rose more than 4.5% on 31 December, to about $88 a barrel, in thin holiday trading. Iran's military says 13 vessels hit mines in or near the Strait of Hormuz in two days; that is not independently confirmed, and US officials have rejected earlier claims of this kind.",
+     "area": "conflict",
+     "p": 95,
+     "impact": 50,
+     "recheck": true,
+     "src": [
+      [
+       "The Defense Post, citing Axios, 31 Dec 2026",
+       "https://thedefensepost.com/2026/12/31/trump-aides-iran-strikes/"
+      ],
+      [
+       "The Times of Israel, 31 Dec 2026",
+       "https://www.timesofisrael.com/israel-on-high-alert-as-trump-huddles-with-aides-on-whether-to-renew-iran-strikes/"
+      ],
+      [
+       "Al Jazeera via Yahoo Finance, on oil, 31 Dec 2026",
+       "https://finance.yahoo.com/energy/articles/oil-prices-spike-reports-trump-083921776.html"
+      ]
+     ]
+    },
+    {
+     "t": "Russia and Ukraine each handed over 350 prisoners of war on 31 December 2026, the first full day of a 48-hour New Year truce, bringing the week's exchange to about 1,400 people.",
+     "d": "The United States and the United Arab Emirates brokered the swap, which took place in Belarus. Another, of 500 prisoners from each side, is planned for about 7 January. The truce began at 23:01 Kyiv time on 30 December. Russia's Defence Ministry accuses Ukraine of 420 violations but also says firing along the front has eased; no Ukrainian reply or count appeared in the reports seen, and neither side's figures can be checked. A third pause is planned for 6 to 8 January. These short truces and swaps are the only concrete results of the US-led talks so far, and the two sides remain far apart on ending the war.",
+     "area": "conflict",
+     "p": 98,
+     "impact": 40,
+     "src": [
+      [
+       "France 24, 31 Dec 2026",
+       "https://www.france24.com/en/europe/20261231-live-new-year-s-ceasefire-between-ukraine-and-russia-begins-as-us-monitors"
+      ],
+      [
+       "The Moscow Times, 31 Dec 2026",
+       "https://www.themoscowtimes.com/2026/12/31/russian-army-accuses-ukraine-of-violating-new-years-ceasefire-as-prisoner-swap-a812647"
+      ],
+      [
+       "Al Jazeera, 30 Dec 2026",
+       "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground"
+      ]
+     ]
+    },
+    {
+     "t": "On 30 December 2026 President Trump ordered a 15% tariff on US imports of refined copper from 1 January 2027, rising to 30% on 1 January 2028.",
+     "d": "The White House gives national security as the reason and says the aim is to revive US refining; the legal basis is Section 232 of the Trade Expansion Act. The US imports about half the copper it uses, and Chile supplies 46% of its refined imports. Copper rose by as much as 9% in London after the news. Copper goes into wiring, vehicles and power grids, so US makers of these could face higher costs; how much reaches consumers is not known. The duties can be suspended or changed for countries that reach trade agreements with the US. Some copper products have carried a 50% tariff since 2025.",
+     "area": "economy",
+     "p": 99,
+     "impact": 40,
+     "src": [
+      [
+       "White House fact sheet, 30 Dec 2026",
+       "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/"
+      ],
+      [
+       "The Nation (Thailand), 31 Dec 2026",
+       "https://www.nationthailand.com/news/world/40075276"
+      ]
+     ]
+    },
+    {
+     "t": "On 30 December 2026 President Trump signed a law that bars Chinese carmakers from importing, making or selling cars in the United States until at least 2042.",
+     "d": "The Commerce Department can extend the ban indefinitely, and limits on Chinese heavy trucks and buses run to 2032. Supporters in both parties cite the data that cars collect and the risk to US factories. Critics say it keeps out cheap electric cars while US firms are dropping models of their own. China's Foreign Ministry called it protectionist. The immediate effect is small, because a 2025 rule and tariffs above 100% already kept most Chinese cars out; the law makes that much harder to reverse. In September Trump had said he would not oppose Chinese companies building cars in the US.",
+     "area": "economy",
+     "p": 98,
+     "impact": 35,
+     "src": [
+      [
+       "CNBC, 31 Dec 2026",
+       "https://www.cnbc.com/2026/12/31/trump-car-ban-china-2042-legislation.html"
+      ],
+      [
+       "ABC News (Australia), 31 Dec 2026",
+       "https://www.abc.net.au/news/2026-12-31/trump-signs-law-banning-chinese-cars-until-2042/107548260"
+      ]
+     ]
+    },
+    {
+     "t": "An attacker stole code of two of Google's AI models, Gemini 4 Hydrogen and Gemini 4 Carbon, on 24 and 25 December 2026.",
+     "d": "Google's parent Alphabet disclosed it on 29 December in a filing to the US markets regulator. It says the attacker used a weakness involving an employee's credential to enter a cloud testing environment, and that it found no sign of access to user data or unreleased models. Google has not said whether the models' weights were taken. That is the main open question: with the weights, someone could run a copy without Google's safety limits, while a source told the Financial Times that rebuilding a model from the code would be 'hard'. No attacker has been named. The Financial Times reports that the FBI is investigating; the FBI would neither confirm nor deny it.",
+     "area": "tech",
+     "p": 97,
+     "impact": 35,
+     "src": [
+      [
+       "CNBC, 29 Dec 2026",
+       "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html"
+      ],
+      [
+       "The Next Web, citing the Financial Times, 30 Dec 2026",
+       "https://thenextweb.com/news/fbi-investigates-google-gemini-code-theft"
+      ],
+      [
+       "Al Jazeera, 30 Dec 2026",
+       "https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models"
+      ]
+     ]
+    },
+    {
+     "t": "Minutes published on 30 December 2026 show that almost all US Federal Reserve officials at the 8–9 December meeting thought further interest rate rises would probably be appropriate.",
+     "d": "At that meeting the Fed voted 12 to 0 to raise its target range by 0.25 points, to 4–4.25%. The minutes say most participants thought progress on bringing inflation down to 2% had stalled, and some worried that high inflation may be becoming entrenched. These are expectations that depend on the data, not a commitment, and the officials' views date from three weeks ago. For households, they are a reason not to count on cheaper US borrowing soon.",
+     "area": "economy",
+     "p": 98,
+     "impact": 30,
+     "src": [
+      [
+       "Federal Reserve, minutes of 8–9 Dec 2026",
+       "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm"
+      ]
+     ]
+    }
+   ]
+  },
+  {
    "date": "2026-12-30",
    "headline": "Russia fired about 55 missiles and 350 drones at Ukraine hours before a New Year truce, and a Ukrainian strike killed at least 10 in Russia's Kursk region; the Houthis threatened ships using Saudi Arabia's Red Sea ports; Trump is reported to be weighing new large-scale strikes on Iran.",
    "stories": [
@@ -24,7 +141,8 @@
        "The Moscow Times, 30 Dec 2026",
        "https://www.themoscowtimes.com/2026/12/30/at-least-10-killed-in-ukrainian-strike-on-kursk-region-a812641"
       ]
-     ]
+     ],
+     "fix": "31 Dec: the claim stands, so the number stays, but the toll in Lgov has risen from at least 10 to 21 dead and about 40 injured, according to Kursk's governor (The Moscow Times)."
     },
     {
      "t": "Yemen's Houthis told ships to leave seven Saudi ports on the Red Sea, among them Jeddah and Yanbu, and warned that vessels calling there could be attacked, in a statement reported on 30 December 2026.",
@@ -43,7 +161,7 @@
      "t": "President Trump is considering a return to large-scale military operations against Iran in the coming weeks and has not decided, Axios reported on 29 December 2026.",
      "d": "Axios cites two unnamed US sources. Vice President JD Vance met Israel's national security adviser, Nitzan Alon, for about three hours that day; a US official called it routine coordination with Israel's new government. In public Trump has said there is 'no immediate plan' for strikes and that he will decide the next steps in the new year. The number here is the chance that he is weighing it, not that he will attack: leaks of this kind can also be meant as pressure while Iran refuses direct talks.",
      "area": "conflict",
-     "p": 88,
+     "p": 96,
      "impact": 40,
      "recheck": true,
      "src": [
@@ -59,7 +177,8 @@
        "CNBC, 29 Dec 2026",
        "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html"
       ]
-     ]
+     ],
+     "fix": "31 Dec: raised from 88 because Axios and the New York Times report, citing US officials, that Trump met his national security team on 30 December to discuss it and has not decided; see 31 December."
     },
     {
      "t": "The UN Security Council held an emergency meeting on the US strike on Havana on 29 December 2026 and ended it without taking action.",
