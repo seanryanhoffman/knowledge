@@ -1,0 +1,123 @@
+{
+ "month": "2027-01",
+ "days": [
+  {
+   "date": "2027-01-01",
+   "headline": "Medicaid work requirements began in the US, though most states will not end coverage over them before July; Trump ordered a 35% tariff on Canadian cars, not yet in force; Saudi Arabia's coalition says the Houthis are mining the Red Sea; Los Angeles faces the highest level of flood risk today.",
+   "stories": [
+    {
+     "t": "US Medicaid work requirements took effect on 1 January 2027, but 30 states and Washington, D.C. have chosen not to end anyone's coverage over them before July.",
+     "d": "Most adults aged 19 to 64 covered by the Medicaid expansion must now show 80 hours a month of work, study, volunteering or a similar activity, an equivalent income, or an exemption, for example for pregnancy or serious illness. The count of states is from the health research group KFF as of 11 December and may have changed. Twelve states declined the pause: Arkansas, Idaho, Indiana, Iowa, Missouri, Montana, Nebraska, North Dakota, Oklahoma, South Dakota, Tennessee and Utah; some of them had already started. States that pause must still check people's status from January. An estimate by the Congressional Budget Office for an earlier version of the law was that about 5.2 million fewer adults would have federal Medicaid coverage by 2034; that is a projection. People covered this way can ask their state agency which proof it needs.",
+     "area": "health",
+     "p": 94,
+     "impact": 50,
+     "src": [
+      [
+       "KFF, 11 Dec 2026",
+       "https://www.kff.org/quick-insights/31-states-have-elected-to-delay-enforcing-medicaid-work-requirements-until-june-30-2027/"
+      ],
+      [
+       "Medical Daily, on who must comply and the 12 states, Dec 2026",
+       "https://www.medicaldaily.com/medicaid-work-requirements-states-delay-coverage-losses-2027-482391"
+      ],
+      [
+       "Ballotpedia News, 8 Dec 2026",
+       "https://news.ballotpedia.org/2026/12/08/most-states-subject-to-medicaid-work-requirements-plan-to-delay-enforcement/"
+      ]
+     ]
+    },
+    {
+     "t": "On 31 December 2026 President Trump signed a proclamation raising the US tariff on Canadian passenger vehicles and core auto parts from 25% to 35%.",
+     "d": "It is not yet in force: it starts within a week of a notice by the Commerce Department in the Federal Register, and none had appeared by that evening. Vehicles and parts that qualify under the North American trade agreement (USMCA) pay it only on their non-US content. The White House says Canada's retaliatory tariffs weaken a measure taken for national security. Prime Minister Mark Carney called the increase 'entirely unjustified' and a breach of the agreement, and said Canada will act to protect its workers and businesses if it takes effect; he has named no step. Trump had threatened 50% in August. Models built in Canada for the US include the Toyota RAV4 and Honda CR-V; how much prices will rise is not known.",
+     "area": "economy",
+     "p": 99,
+     "impact": 40,
+     "src": [
+      [
+       "White House fact sheet, 31 Dec 2026",
+       "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-action-to-bolster-the-american-automobile-sector-by-increasing-tariffs-on-canadian-passenger-vehicles-and-core-automobile-parts/"
+      ],
+      [
+       "Fox Business, 31 Dec 2026",
+       "https://www.foxbusiness.com/economy/trump-hikes-tariffs-canadian-cars-auto-parts-35-retaliation-against-ottawa"
+      ]
+     ]
+    },
+    {
+     "t": "Yemen's Houthis have begun laying naval mines in international shipping routes in the southern Red Sea, as the Saudi-led coalition said on 31 December 2026.",
+     "d": "The coalition, which is at war with the Houthis, says it found and removed 26 drifting mines. Yemen's government, its ally, says four more washed ashore on an island near Midi. No independent confirmation or Houthi reply appeared in the reports seen. An analyst at the maritime security firm Ambrey says the Houthis have mined waters near their own ports before, but doubts that they have mined the main lanes or the Bab el-Mandeb strait. The number here is for mines in the shipping routes, not for mines of any kind. It matters because Saudi Arabia sends much of its oil through the Red Sea while the Strait of Hormuz is dangerous. On Iran, Trump said late on 31 December that 'nothing' is 'imminent'; reports say he is still weighing strikes.",
+     "area": "conflict",
+     "p": 55,
+     "impact": 40,
+     "recheck": true,
+     "src": [
+      [
+       "CNBC, 31 Dec 2026",
+       "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html"
+      ],
+      [
+       "The National, 31 Dec 2026",
+       "https://www.thenationalnews.com/news/mena/2026/12/31/saudi-led-coalition-says-houthis-have-positioned-naval-mines-in-red-sea/"
+      ],
+      [
+       "AFP via Free Malaysia Today, on Iran, 1 Jan 2027",
+       "https://www.freemalaysiatoday.com/category/world/2027/01/01/trump-says-no-attacks-imminent-but-iran-is-misbehaving"
+      ]
+     ]
+    },
+    {
+     "t": "The US National Weather Service put coastal Southern California, including Los Angeles, at its highest flash-flood risk, level 4 of 4, for 1 January 2027.",
+     "d": "The heaviest rain in Los Angeles was forecast for about 8 a.m. to 3 p.m. local time on Friday, and in San Diego from Friday afternoon into the night, ending by sunrise on Saturday. The city expects 3 to 8 inches (8 to 20 cm) on the coast and in the valleys and 8 to 16 inches in the hills. More than 400 properties in and around Los Angeles are under evacuation orders, many near slopes burned in the Palisades fire, where debris flows can come without warning. A weak tornado hit Altadena on 31 December. The reports seen, from before the expected peak, list no deaths from this storm. Officials advise against travel that is not essential and against driving into flooded roads.",
+     "area": "climate",
+     "p": 98,
+     "impact": 35,
+     "src": [
+      [
+       "ABC News, 31 Dec 2026",
+       "https://abcnews.com/US/southern-california-braces-new-years-storm-potentially-life/story?id=139278282"
+      ],
+      [
+       "City of Los Angeles, 31 Dec 2026",
+       "https://ladwpnews.com/city-of-los-angeles-new-years-eve-storm-update/"
+      ],
+      [
+       "Yahoo News, live updates, 31 Dec 2026",
+       "https://www.yahoo.com/news/weather-news/live/california-storms-live-updates-rose-parade-postponed-as-heavy-rain-and-snow-pound-the-west-coast-093743811.html"
+      ]
+     ]
+    },
+    {
+     "t": "Since 1 January 2027 it has been illegal in the United Kingdom to sell tobacco to anyone born on or after 1 January 2009, at any age.",
+     "d": "The rule covers cigarettes, other tobacco, herbal smoking products and cigarette papers in all four nations, so the legal age in effect rises by a year every year. Shops can be fined, and so can adults who buy for someone in the banned group; smoking and possession are not crimes. Vapes are separate, with a minimum age of 18. About 4.9 million people in the UK smoke, and Cancer Research UK, which supports the law, says 9 in 10 smokers start before 21. Critics say it limits personal choice and will be hard to enforce. Its effect on smoking is not yet known and will take years to show.",
+     "area": "health",
+     "p": 99,
+     "impact": 35,
+     "src": [
+      [
+       "GOV.UK, guidance for retailers",
+       "https://www.gov.uk/guidance/selling-tobacco-herbal-smoking-products-and-cigarette-papers"
+      ],
+      [
+       "Cancer Research UK, 28 Dec 2026",
+       "https://news.cancerresearchuk.org/2026/12/28/tobacco-and-vapes-act-frequently-asked-questions-mythbusting/"
+      ]
+     ]
+    },
+    {
+     "t": "An avalanche that buried the village of GG Sheikh in the Gurez Valley, in Indian-controlled Kashmir, on about 27 December 2026 killed at least 30 people.",
+     "d": "Chief Minister Omar Abdullah said on 1 January that about 30 bodies had been recovered and 25 to 28 people were missing. Headlines of 60 or 65 dead come from a federal minister, Jitendra Singh, who said that many were feared dead, so they are not a count of bodies. The authorities learned of it only on 31 December, when residents reached a phone signal. One boy was rescued, and a resident of a nearby village says villagers had pulled out at least 17 people. Snow up to 12 to 14 feet deep is slowing the search.",
+     "area": "climate",
+     "p": 90,
+     "impact": 25,
+     "recheck": true,
+     "src": [
+      [
+       "AP via WTOP, 1 Jan 2027",
+       "https://wtop.com/world/2027/01/rescuers-search-for-survivors-after-avalanche-buries-village-in-kashmir-killing-at-least-65/"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}
