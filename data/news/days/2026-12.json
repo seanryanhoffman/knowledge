@@ -9,7 +9,7 @@
      "t": "President Trump met his national security team on 30 December 2026 to discuss resuming major combat operations against Iran, and had not made a decision.",
      "d": "This rests on unnamed US officials quoted by Axios, the New York Times and the Times of Israel; neither the White House nor the Pentagon issued a statement on the meeting. The options reported are a major strike, a limited one, or continuing the sanctions and naval blockade. One official called it 'the same discussion we have had multiple times', and Trump has pulled back before, so the meeting does not show that an attack is coming. Israel's security agencies are on high alert. Brent crude rose more than 4.5% on 31 December, to about $88 a barrel, in thin holiday trading. Iran's military says 13 vessels hit mines in or near the Strait of Hormuz in two days; that is not independently confirmed, and US officials have rejected earlier claims of this kind.",
      "area": "conflict",
-     "p": 95,
+     "p": 97,
      "impact": 50,
      "recheck": true,
      "src": [
@@ -25,7 +25,8 @@
        "Al Jazeera via Yahoo Finance, on oil, 31 Dec 2026",
        "https://finance.yahoo.com/energy/articles/oil-prices-spike-reports-trump-083921776.html"
       ]
-     ]
+     ],
+     "fix": "2 Jan: raised from 95 because Axios, citing a US official, reports that Trump made the decision on 31 December, the day after this meeting. The strikes began on 1 January; see 2 January."
     },
     {
      "t": "Russia and Ukraine each handed over 350 prisoners of war on 31 December 2026, the first full day of a 48-hour New Year truce, bringing the week's exchange to about 1,400 people.",

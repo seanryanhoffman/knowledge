@@ -2,6 +2,116 @@
  "month": "2027-01",
  "days": [
   {
+   "date": "2027-01-02",
+   "headline": "The US and Israel resumed large-scale strikes on Iran, which fired back at Israel and Gulf states; whether Iran's supreme leader was killed is disputed; Iran banned tankers from Gulf oil terminals and Qatar shut its gas export ports; the New Year truce in Ukraine ended.",
+   "stories": [
+    {
+     "t": "The United States and Israel began a new large-scale bombing campaign against Iran on the evening of 1 January 2027, US Eastern time.",
+     "d": "Iran's Health Ministry, cited by AP, counts at least 97 dead and 389 wounded; no independent count exists, and Iran's internet is almost fully cut. The Iranian Red Crescent says 27 of 31 provinces were hit, and Iran told the UN nuclear agency that its Fordow site was attacked; no rise in radiation off the site is reported. Iran fired missiles and drones at Israel and at Gulf states that host US forces; officials report three dead in Kuwait and one in Dubai. President Trump cites nuclear work, chemical weapons and plots against US officials. Iran denies making chemical weapons, and Jim Himes, the incoming Democratic chair of the House Intelligence Committee, says the intelligence he has seen shows no imminent threat. US officials expect at least two or three days of strikes; Trump says it will 'go on a long time'. Democrats, who take over Congress on 3 January, plan a binding vote to end the US part in the war. Much airspace in the region is closed or restricted, so travellers should check with their airline.",
+     "area": "conflict",
+     "p": 99,
+     "impact": 85,
+     "src": [
+      [
+       "NBC News, live updates, 2 Jan 2027",
+       "https://www.nbcnews.com/world/middle-east/live-blog/live-updates-iran-trump-us-israel-launch-attack-mojtaba-khamenei-rcna617414"
+      ],
+      [
+       "AP via WTOP, 2 Jan 2027",
+       "https://wtop.com/us-politics/2027/01/democrats-preparing-war-powers-resolutions-to-halt-trump-in-iran-cuba/"
+      ],
+      [
+       "The New Arab, 2 Jan 2027",
+       "https://www.newarab.com/news/us-and-israel-attack-iran-again-everything-we-know"
+      ]
+     ]
+    },
+    {
+     "t": "Iran's supreme leader, Mojtaba Khamenei, was killed in the strike on Mashhad in the night of 1 to 2 January 2027.",
+     "d": "This is disputed, and the number is an estimate. Israel's military confirms that it targeted him and says it is still assessing the result. Israel's Channel 12, citing unnamed Israeli sources, reports that he and the Revolutionary Guard's chief, Ahmad Vahidi, were killed. Iran's foreign minister, Abbas Araghchi, is reported to have told leaders in the region that Khamenei is alive. Neither side has shown proof. Trump put the chance that both men died at '50-50, maybe 70-30' and expects to know within 24 to 48 hours. Khamenei has not appeared in public since he succeeded his father, who was killed on 28 February 2026, so his absence alone proves little. Iran has confirmed the deaths of two other senior figures, Saeed Jalili and Ali Bagheri Kani.",
+     "area": "conflict",
+     "p": 55,
+     "impact": 60,
+     "recheck": true,
+     "src": [
+      [
+       "The Times of Israel, 2 Jan 2027",
+       "https://www.timesofisrael.com/liveblog_entry/khamenei-irgc-chief-killed-in-overnight-airstrike-israeli-sources-say-iran-said-to-deny"
+      ],
+      [
+       "The Irish Times, 2 Jan 2027",
+       "https://www.irishtimes.com/world/middle-east/2027/01/02/live-updates-israel-us-iran-airstrikes-attack/"
+      ],
+      [
+       "Al Jazeera, on Jalili and Bagheri Kani, 2 Jan 2027",
+       "https://aljazeera.com/features/2027/1/2/as-us-israel-resume-strikes-on-iran-what-happens-next"
+      ]
+     ]
+    },
+    {
+     "t": "QatarEnergy suspended all operations at its Ras Laffan and Mesaieed ports on 2 January 2027, after Iran's Revolutionary Guard barred oil tankers from terminals in the Gulf and the Gulf of Oman.",
+     "d": "The Guard said its ban would start at 5 p.m. Tehran time and that terminals which defy it are 'legitimate targets'. QatarEnergy cited a 'direct threat to regional ports' and gave no date for reopening. Qatar supplied about a fifth of the world's liquefied natural gas in 2025, nearly all of it through Ras Laffan, and the International Energy Agency says it has no other export route; its shipments were already reduced by the war. Bloomberg reports that the US military has also suspended its security support for ships crossing the Strait of Hormuz. Oil markets are closed for the weekend, so the effect on prices is not yet known. A long stoppage would raise fuel and gas costs first in Asia, where most of Qatar's customers are.",
+     "area": "economy",
+     "p": 97,
+     "impact": 60,
+     "src": [
+      [
+       "The News International, 2 Jan 2027",
+       "https://www.thenews.com.pk/latest/1429961-qatarenergy-suspends-operations-at-two-key-energy-ports-amid-middle-east-turmoil"
+      ],
+      [
+       "The Daily Star, with AFP and Reuters, 2 Jan 2027",
+       "https://www.thedailystar.net/news/world/news/us-israel-launches-fresh-strikes-iran-tehran-fires-missiles-across-mideast-4375586"
+      ]
+     ]
+    },
+    {
+     "t": "Israeli strikes killed at least 20 people in Gaza on 1 January 2027, the most in one day since Gadi Eisenkot became Israel's prime minister in December.",
+     "d": "The toll comes from Palestinian health officials, and Reuters reports it. Seven of the dead, among them a medic and a four-year-old, were killed by artillery fire on a home in Gaza City. Israel's military says it fires only at military targets and is looking into reports of civilian deaths in the north. Palestinian officials count more than 1,800 people killed in Gaza since the ceasefire of October 2025; Reuters could not verify the figures.",
+     "area": "conflict",
+     "p": 93,
+     "impact": 35,
+     "src": [
+      [
+       "Reuters via Arab News, 1 Jan 2027",
+       "https://www.arabnews.com/middle-east/israeli-strikes-in-gaza-kill-20-in-highest-daily-toll-under-eisenkot-3018470"
+      ]
+     ]
+    },
+    {
+     "t": "Russia launched guided missiles and 107 drones at Ukraine in the night of 1 to 2 January 2027, as the 48-hour New Year truce ended.",
+     "d": "The count is from Ukraine's air force, which says it stopped 92 drones and recorded hits at nine places; it was preliminary, and no death toll from this attack appeared in the reports seen. The truce ended at 23:01 Kyiv time on 1 January. Ukraine's General Staff alleges 9,775 Russian violations during it, with 16 civilians killed and 44 injured, but says Russia used no missiles or guided bombs in that time. Russia accuses Ukraine of thousands of violations. Neither count is independently verified.",
+     "area": "conflict",
+     "p": 95,
+     "impact": 35,
+     "src": [
+      [
+       "Kyiv Post, 2 Jan 2027",
+       "https://www.kyivpost.com/post/94360"
+      ]
+     ]
+    },
+    {
+     "t": "Crews rescued 111 people from a mobile home park in Victorville, California, after the Mojave River flooded it on 1 January 2027.",
+     "d": "San Bernardino County Fire gave the number and said late on Friday that at least eight people were still missing there. A man of 25 is also missing in nearby Apple Valley after the car he was in was swept off a closed road. No deaths had been reported in the coverage seen, and the count of the missing may change quickly. The US weather agency reported failed levees; the county later said that they appear undamaged and that heavy rain and river flow caused the flood. In Riverside, nearly 80 more people were rescued. Do not drive past road closure signs.",
+     "area": "climate",
+     "p": 96,
+     "impact": 25,
+     "recheck": true,
+     "src": [
+      [
+       "CBS Los Angeles, 1 Jan 2027",
+       "https://www.cbsnews.com/losangeles/news/hesperia-victorville-riverside-san-bernardino-county-flooding-mojave-river-breach-levees-broken/"
+      ],
+      [
+       "ABC7 via Yahoo News, 2 Jan 2027",
+       "https://www.yahoo.com/news/weather-news/articles/25-old-man-missing-being-082750464.html"
+      ]
+     ]
+    }
+   ]
+  },
+  {
    "date": "2027-01-01",
    "headline": "Medicaid work requirements began in the US, though most states will not end coverage over them before July; Trump ordered a 35% tariff on Canadian cars, not yet in force; Saudi Arabia's coalition says the Houthis are mining the Red Sea; Los Angeles faces the highest level of flood risk today.",
    "stories": [
@@ -107,7 +217,7 @@
      "t": "An avalanche that buried the village of GG Sheikh in the Gurez Valley, in Indian-controlled Kashmir, on about 27 December 2026 killed at least 30 people.",
      "d": "Chief Minister Omar Abdullah said on 1 January that about 30 bodies had been recovered and 25 to 28 people were missing. Headlines of 60 or 65 dead come from a federal minister, Jitendra Singh, who said that many were feared dead, so they are not a count of bodies. The authorities learned of it only on 31 December, when residents reached a phone signal. One boy was rescued, and a resident of a nearby village says villagers had pulled out at least 17 people. Snow up to 12 to 14 feet deep is slowing the search.",
      "area": "climate",
-     "p": 90,
+     "p": 99,
      "impact": 25,
      "recheck": true,
      "src": [
@@ -115,7 +225,8 @@
        "AP via WTOP, 1 Jan 2027",
        "https://wtop.com/world/2027/01/rescuers-search-for-survivors-after-avalanche-buries-village-in-kashmir-killing-at-least-65/"
       ]
-     ]
+     ],
+     "fix": "2 Jan: raised from 90 because the authorities now count 47 bodies recovered in this village, with 8 people missing. Their total of 72 dead covers five places, including 13 people killed by another avalanche in Abdulahan (The Wire)."
     }
    ]
   }
